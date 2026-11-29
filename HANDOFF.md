@@ -10,7 +10,20 @@
 
 ## Ghost failure triage
 
-### November 29 full run
+### November 29 follow-up run
+
+The local Ghost build at `3e5e1834ee72d95588436f63a7aa1a599a932b6f` ran all 18,507 simulation cases at suite commit `a5440948`. It recorded 18,333 passes and 174 failures. With identical test inputs, ten previous failures passed and no previously passing cases failed.
+
+- Fourteen failed cases led to 14 new sukimasim bug reports. Each issue includes a standalone reproducer with expected and observed output.
+- VPI callback payload, ordering, and eligible targets. [Callback vector storage #4012](https://github.com/kurochan001/sukimasim/issues/4012) · [Start-of-time ordering #4013](https://github.com/kurochan001/sukimasim/issues/4013) · [Scalar H and L states #4021](https://github.com/kurochan001/sukimasim/issues/4021) · [Whole-object callbacks #4024](https://github.com/kurochan001/sukimasim/issues/4024)
+- VPI net writes and release. [User-defined nettype selection #4014](https://github.com/kurochan001/sukimasim/issues/4014) · [Stale HDL read after release #4025](https://github.com/kurochan001/sukimasim/issues/4025)
+- VPI typespec names and variable storage. [Inline typespec names #4015](https://github.com/kurochan001/sukimasim/issues/4015) · [Whole-variable value access #4016](https://github.com/kurochan001/sukimasim/issues/4016) · [Specialization static storage #4023](https://github.com/kurochan001/sukimasim/issues/4023)
+- Legacy DPI packed selects. [64-bit reads #4017](https://github.com/kurochan001/sukimasim/issues/4017) · [Unaligned writes #4018](https://github.com/kurochan001/sukimasim/issues/4018) · [Four-state bit reads #4019](https://github.com/kurochan001/sukimasim/issues/4019)
+- VPI reset and log output. [Reset ordering and restoration #4020](https://github.com/kurochan001/sukimasim/issues/4020) · [Missing log output #4022](https://github.com/kurochan001/sukimasim/issues/4022)
+- Of the other failures, 19 already had a simulator issue or related report, 97 concern test expectations, execution setup, or outcomes the standard permits, and 44 still need a cause established.
+- The original workspace has the per-test results, triage, and issue list in `out/ghost-followup-20261129/` as `full.json`, `summary.json`, and `created.json`.
+
+### November 29 initial full run
 
 The full Ghost run at suite commit `c8683fea` exercised 18,507 simulation cases. It recorded 18,323 passes and 184 failures.
 

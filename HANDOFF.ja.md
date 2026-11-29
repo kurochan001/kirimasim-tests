@@ -10,7 +10,20 @@
 
 ## Ghost のFail調査
 
-### 11月29日の全体実行
+### 11月29日の再実行
+
+Ghost のローカルビルド `3e5e1834ee72d95588436f63a7aa1a599a932b6f` で、スイートのコミット `a5440948` に含まれるシミュレーションテスト18,507件をすべて実行しました。18,333件が通過し、174件が失敗しました。テスト入力は前回と同一で、前回失敗した10件が通過し、新たな失敗は0件でした。
+
+- 失敗した14ケースをもとに、sukimasim に Bug Issue を14件起票しました。各 Issue に単独で実行できる再現例、期待値、実測値を載せています。
+- VPI コールバックの値、順序、通知対象。[ベクター値の保持 #4012](https://github.com/kurochan001/sukimasim/issues/4012) · [時刻開始時の順序 #4013](https://github.com/kurochan001/sukimasim/issues/4013) · [スカラー値の H/L #4021](https://github.com/kurochan001/sukimasim/issues/4021) · [オブジェクト全体への通知 #4024](https://github.com/kurochan001/sukimasim/issues/4024)
+- VPI のネット書き込みと強制解除。[ユーザー定義ネット型の要素選択 #4014](https://github.com/kurochan001/sukimasim/issues/4014) · [強制解除直後の HDL 読み値 #4025](https://github.com/kurochan001/sukimasim/issues/4025)
+- VPI の型名と変数の値取得。[インライン型の名前 #4015](https://github.com/kurochan001/sukimasim/issues/4015) · [変数全体の値取得 #4016](https://github.com/kurochan001/sukimasim/issues/4016) · [クラス特殊化の静的メンバー #4023](https://github.com/kurochan001/sukimasim/issues/4023)
+- 旧 DPI 互換 API のパック配列選択。[64ビットの読み取り #4017](https://github.com/kurochan001/sukimasim/issues/4017) · [バイト境界をまたぐ書き込み #4018](https://github.com/kurochan001/sukimasim/issues/4018) · [4状態のビット読み取り #4019](https://github.com/kurochan001/sukimasim/issues/4019)
+- VPI のリセットとログ出力。[リセットの順序と状態復元 #4020](https://github.com/kurochan001/sukimasim/issues/4020) · [ログ出力の欠落 #4022](https://github.com/kurochan001/sukimasim/issues/4022)
+- 残る失敗のうち、19件はシミュレータの既報か関連報告があり、97件はテストの期待値、実行条件、規格上許される動作に関するものです。44件は原因未確定です。
+- 元のワークスペースでは、ケース別結果・分類・起票一覧を `out/ghost-followup-20261129/` の `full.json`、`summary.json`、`created.json` で確認できます。
+
+### 11月29日の初回全体実行
 
 スイートのコミット `c8683fea` で Ghost のシミュレーションテスト18,507件を実行し、18,323件が通過、184件が失敗しました。
 
