@@ -47905,6 +47905,870 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-11-29T06:49:49Z",
+   "suite_commit": "5c7536c02631eb065fa8f6ceed329aed33a249c7",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/46207649437",
+   "tests": 18188,
+   "chapters": {
+    "10": 954,
+    "11": 2734,
+    "12": 376,
+    "13": 812,
+    "14": 174,
+    "15": 218,
+    "16": 883,
+    "17": 142,
+    "18": 302,
+    "19": 260,
+    "20": 723,
+    "21": 1155,
+    "22": 1332,
+    "23": 528,
+    "24": 225,
+    "25": 284,
+    "26": 271,
+    "27": 295,
+    "28": 423,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 92,
+    "32": 80,
+    "33": 112,
+    "34": 59,
+    "35": 248,
+    "36": 105,
+    "37": 306,
+    "38": 194,
+    "39": 50,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1053,
+    "7": 1333,
+    "8": 517,
+    "9": 494
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1296-ga2f4a3ac)",
+     "counts": {
+      "pass": 10978,
+      "fail": 21,
+      "known": 6920,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       447,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       802,
+       1053
+      ],
+      "7": [
+       483,
+       1333
+      ],
+      "8": [
+       289,
+       517
+      ],
+      "9": [
+       380,
+       494
+      ],
+      "10": [
+       692,
+       954
+      ],
+      "11": [
+       2157,
+       2734
+      ],
+      "12": [
+       230,
+       376
+      ],
+      "13": [
+       446,
+       812
+      ],
+      "14": [
+       27,
+       174
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       165,
+       614
+      ],
+      "17": [
+       1,
+       142
+      ],
+      "18": [
+       65,
+       302
+      ],
+      "19": [
+       84,
+       260
+      ],
+      "20": [
+       429,
+       723
+      ],
+      "21": [
+       764,
+       1155
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       392,
+       528
+      ],
+      "24": [
+       47,
+       225
+      ],
+      "25": [
+       120,
+       284
+      ],
+      "26": [
+       103,
+       271
+      ],
+      "27": [
+       245,
+       295
+      ],
+      "28": [
+       339,
+       423
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       41,
+       74
+      ],
+      "31": [
+       25,
+       92
+      ],
+      "32": [
+       24,
+       80
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       248
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       306
+      ],
+      "38": [
+       75,
+       194
+      ],
+      "39": [
+       0,
+       50
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 4,
+      "failing": 0,
+      "passing_tests": [
+       "gen/ch13/test_gen_cross_litarg_exp_slogic12_default_escaped",
+       "gen/ch13/test_gen_cross_litarg_fill1_byte_default_escaped",
+       "gen/ch13/test_gen_cross_litarg_negreal_logic12_default_escaped",
+       "gen/ch13/test_gen_cross_litarg_real_int_default_plain"
+      ],
+      "failing_tests": [],
+      "added": 1024,
+      "added_passing": 408,
+      "removed": 0
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-432-g664f8840",
+     "counts": {
+      "pass": 9836,
+      "fail": 29,
+      "known": 8054,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       70,
+       166
+      ],
+      "4": [
+       393,
+       487
+      ],
+      "5": [
+       425,
+       533
+      ],
+      "6": [
+       637,
+       1053
+      ],
+      "7": [
+       809,
+       1333
+      ],
+      "8": [
+       365,
+       517
+      ],
+      "9": [
+       260,
+       494
+      ],
+      "10": [
+       413,
+       954
+      ],
+      "11": [
+       1425,
+       2734
+      ],
+      "12": [
+       262,
+       376
+      ],
+      "13": [
+       566,
+       812
+      ],
+      "14": [
+       126,
+       174
+      ],
+      "15": [
+       80,
+       218
+      ],
+      "16": [
+       250,
+       614
+      ],
+      "17": [
+       67,
+       142
+      ],
+      "18": [
+       181,
+       302
+      ],
+      "19": [
+       129,
+       260
+      ],
+      "20": [
+       371,
+       723
+      ],
+      "21": [
+       506,
+       1155
+      ],
+      "22": [
+       1258,
+       1332
+      ],
+      "23": [
+       258,
+       528
+      ],
+      "24": [
+       75,
+       225
+      ],
+      "25": [
+       176,
+       284
+      ],
+      "26": [
+       153,
+       271
+      ],
+      "27": [
+       160,
+       295
+      ],
+      "28": [
+       90,
+       423
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       15,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       29,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       170,
+       248
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       306
+      ],
+      "38": [
+       25,
+       194
+      ],
+      "39": [
+       1,
+       50
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 8,
+      "failing": 0,
+      "passing_tests": [
+       "gen/ch14/test_gen_cross_clockiff_1_bit_posedge_zero_blocking_wide_low_after",
+       "gen/ch14/test_gen_cross_clockiff_1_logic_posedge_step_blocking_wide_high_before",
+       "gen/ch14/test_gen_cross_clockiff_33_bit_negedge_zero_blocking_wide_high_before",
+       "gen/ch14/test_gen_cross_clockiff_33_logic_negedge_step_nba_wide_low_before",
+       "gen/ch14/test_gen_cross_clockiff_33_logic_posedge_zero_nba_wide_high_after",
+       "gen/ch14/test_gen_cross_clockiff_8_bit_negedge_step_blocking_wide_low_after",
+       "gen/ch14/test_gen_cross_clockiff_8_logic_negedge_step_nba_wide_high_after",
+       "gen/ch14/test_gen_cross_clockiff_8_logic_posedge_zero_nba_wide_low_before"
+      ],
+      "failing_tests": [],
+      "added": 1024,
+      "added_passing": 413,
+      "removed": 0
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.3.0 (commit 1c4a60c2339c), built with GNU 13.3.0",
+     "counts": {
+      "pass": 14380,
+      "fail": 198,
+      "known": 0,
+      "unsupported": 3341
+     },
+     "chapters": {
+      "3": [
+       141,
+       166
+      ],
+      "4": [
+       465,
+       487
+      ],
+      "5": [
+       510,
+       533
+      ],
+      "6": [
+       960,
+       1053
+      ],
+      "7": [
+       1080,
+       1333
+      ],
+      "8": [
+       411,
+       517
+      ],
+      "9": [
+       446,
+       494
+      ],
+      "10": [
+       902,
+       954
+      ],
+      "11": [
+       2612,
+       2734
+      ],
+      "12": [
+       352,
+       376
+      ],
+      "13": [
+       765,
+       812
+      ],
+      "14": [
+       75,
+       174
+      ],
+      "15": [
+       70,
+       218
+      ],
+      "16": [
+       258,
+       614
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       97,
+       302
+      ],
+      "19": [
+       73,
+       260
+      ],
+      "20": [
+       602,
+       723
+      ],
+      "21": [
+       1065,
+       1155
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       415,
+       528
+      ],
+      "24": [
+       185,
+       225
+      ],
+      "25": [
+       223,
+       284
+      ],
+      "26": [
+       262,
+       271
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       390,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       30,
+       74
+      ],
+      "31": [
+       12,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       80,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       23,
+       248
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       306
+      ],
+      "38": [
+       1,
+       194
+      ],
+      "39": [
+       0,
+       50
+      ],
+      "40": [
+       3,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 202,
+      "failing": 1,
+      "passing_tests": [
+       "ch11/test_expr_timescale_constants",
+       "ch13/test_illegal_constant_function_nonblocking_assignment",
+       "ch13/test_ref_static_accepted_actuals",
+       "ch16/test_illegal_triggered_ending_clock",
+       "ch16/test_illegal_triggered_ending_clock_differs",
+       "ch18/test_illegal_rand_join_parameter",
+       "ch18/test_illegal_randsequence_negative_weight",
+       "ch18/test_illegal_solve_before_size_associative",
+       "ch21/test_fopen_name_and_type_forms",
+       "ch21/test_plusargs_key_from_variable",
+       "ch21/test_vcd_dumpvars_all_filename_start",
+       "ch22/test_illegal_begin_keywords_without_end",
+       "ch23/test_defparam_block_task_function_parameters",
+       "ch26/test_package_wildcard_binding_across_functions",
+       "ch26/test_wildcard_reference_in_generate_binds_name_in_enclosing_scope",
+       "ch5/test_illegal_method_implicit_variable_without_parentheses",
+       "ch6/test_illegal_chandle_event_control",
+       "ch6/test_illegal_type_parameter_scope_prefix_in_variable",
+       "ch7/test_illegal_integral_index_with_real",
+       "ch7/test_illegal_integral_index_with_shortreal",
+       "ch7/test_illegal_string_in_untagged_union",
+       "ch8/test_illegal_interface_method_default_not_constant",
+       "ch8/test_illegal_interface_typedef_scope_prefix_in_variable_declaration",
+       "ch8/test_illegal_type_parameter_scope_prefix_in_variable_declaration",
+       "gen/ch7/test_gen_packed_lane_bits_down_down_w128",
+       "gen/ch7/test_gen_packed_lane_bits_down_down_w129",
+       "gen/ch7/test_gen_packed_lane_bits_down_down_w32",
+       "gen/ch7/test_gen_packed_lane_bits_down_down_w33",
+       "gen/ch7/test_gen_packed_lane_bits_down_down_w64",
+       "gen/ch7/test_gen_packed_lane_bits_down_down_w65",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_w128",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_w129",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_w32",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_w33",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_w64",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_w65",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_zero_w128",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_zero_w129",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_zero_w32",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_zero_w33",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_zero_w64",
+       "gen/ch7/test_gen_packed_lane_bits_down_up_zero_w65",
+       "gen/ch7/test_gen_packed_lane_bits_up_down_w128",
+       "gen/ch7/test_gen_packed_lane_bits_up_down_w129",
+       "gen/ch7/test_gen_packed_lane_bits_up_down_w32",
+       "gen/ch7/test_gen_packed_lane_bits_up_down_w33",
+       "gen/ch7/test_gen_packed_lane_bits_up_down_w64",
+       "gen/ch7/test_gen_packed_lane_bits_up_down_w65",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_w128",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_w129",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_w32",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_w33",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_w64",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_w65",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_zero_w128",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_zero_w129",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_zero_w32",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_zero_w33",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_zero_w64",
+       "gen/ch7/test_gen_packed_lane_bits_up_up_zero_w65",
+       "gen/ch7/test_gen_packed_lane_boundary_down_down_w128",
+       "gen/ch7/test_gen_packed_lane_boundary_down_down_w129",
+       "gen/ch7/test_gen_packed_lane_boundary_down_down_w32",
+       "gen/ch7/test_gen_packed_lane_boundary_down_down_w33",
+       "gen/ch7/test_gen_packed_lane_boundary_down_down_w64",
+       "gen/ch7/test_gen_packed_lane_boundary_down_down_w65",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_w128",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_w129",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_w32",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_w33",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_w64",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_w65",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_zero_w128",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_zero_w129",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_zero_w32",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_zero_w33",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_zero_w64",
+       "gen/ch7/test_gen_packed_lane_boundary_down_up_zero_w65",
+       "gen/ch7/test_gen_packed_lane_boundary_up_down_w128",
+       "gen/ch7/test_gen_packed_lane_boundary_up_down_w129",
+       "gen/ch7/test_gen_packed_lane_boundary_up_down_w32",
+       "gen/ch7/test_gen_packed_lane_boundary_up_down_w33",
+       "gen/ch7/test_gen_packed_lane_boundary_up_down_w64",
+       "gen/ch7/test_gen_packed_lane_boundary_up_down_w65",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_w128",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_w129",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_w32",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_w33",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_w64",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_w65",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_zero_w128",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_zero_w129",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_zero_w32",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_zero_w33",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_zero_w64",
+       "gen/ch7/test_gen_packed_lane_boundary_up_up_zero_w65",
+       "gen/ch7/test_gen_packed_lane_signatures_down_down_w128",
+       "gen/ch7/test_gen_packed_lane_signatures_down_down_w129",
+       "gen/ch7/test_gen_packed_lane_signatures_down_down_w32",
+       "gen/ch7/test_gen_packed_lane_signatures_down_down_w33"
+      ],
+      "failing_tests": [
+       [
+        "ch16/test_illegal_typed_formal_queue_actual",
+        "unsupported",
+        "sequence declaration (not implemented yet)"
+       ]
+      ],
+      "added": 1024,
+      "added_passing": 704,
+      "removed": 0
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit 8984c1560790)",
+     "counts": {
+      "pass": 14696,
+      "fail": 1232,
+      "known": 0,
+      "unsupported": 1991
+     },
+     "chapters": {
+      "3": [
+       132,
+       166
+      ],
+      "4": [
+       362,
+       487
+      ],
+      "5": [
+       519,
+       533
+      ],
+      "6": [
+       968,
+       1053
+      ],
+      "7": [
+       1123,
+       1333
+      ],
+      "8": [
+       470,
+       517
+      ],
+      "9": [
+       468,
+       494
+      ],
+      "10": [
+       898,
+       954
+      ],
+      "11": [
+       2572,
+       2734
+      ],
+      "12": [
+       363,
+       376
+      ],
+      "13": [
+       803,
+       812
+      ],
+      "14": [
+       161,
+       174
+      ],
+      "15": [
+       207,
+       218
+      ],
+      "16": [
+       387,
+       614
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       233,
+       302
+      ],
+      "19": [
+       215,
+       260
+      ],
+      "20": [
+       652,
+       723
+      ],
+      "21": [
+       899,
+       1155
+      ],
+      "22": [
+       1316,
+       1332
+      ],
+      "23": [
+       470,
+       528
+      ],
+      "24": [
+       216,
+       225
+      ],
+      "25": [
+       257,
+       284
+      ],
+      "26": [
+       262,
+       271
+      ],
+      "27": [
+       288,
+       295
+      ],
+      "28": [
+       84,
+       423
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       20,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       158,
+       248
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       306
+      ],
+      "38": [
+       1,
+       194
+      ],
+      "39": [
+       0,
+       50
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 2,
+      "failing": 0,
+      "passing_tests": [
+       "ch18/test_randcase_weight_precision",
+       "ch18/test_randcase_zero_weight"
+      ],
+      "failing_tests": [],
+      "added": 1074,
+      "added_passing": 812,
+      "removed": 0
+     }
+    }
+   }
   }
  ]
 }
