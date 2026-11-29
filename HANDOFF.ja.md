@@ -2,15 +2,25 @@
 
 [English](HANDOFF.md) / [日本語](HANDOFF.ja.md)
 
-## 現在地（2026-11-27 JST）
+## 現在地（2026-11-29 JST）
 
-- `main` の基準コミットは `06f00049` です。回帰テスト44件と検証記録を追加し、このコミットの GitHub Actions `Check` は4ジョブすべて成功しました。[コミット](https://github.com/kurochan001/kirimasim-tests/commit/06f00049d0ee834b9d7d54e8939c6078cd7f2cc3) · [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/45995209954)
+- コミット `c8683fea` で回帰テスト460件を追加し、スイートは合計18,776件になりました。このコミットの GitHub Actions `Check` は4ジョブすべて成功しました。 [コミット](https://github.com/kurochan001/kirimasim-tests/commit/c8683fea0d92d349a208abedee141a7b40eec2a7) · [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46236456292)
 - IEEE 1800-2023 の要件とテストの対応付けは **12,332 / 12,332件（100%）** です。保存済みの実行証跡は全環境で11,204件、公開ツールで再現可能な範囲は6,462件です。[集計JSON](coverage/behavior-summary.json) · [集計の読み方](docs/behavior-coverage-summary.md)
-- 一つ前のコミット `fcaeb425` の Nightly では Ghost と Lyra のビルドジョブが失敗し、Lyra の実行はスキップされました。Icarus、Verilator、kirimasim のジョブと結果公開は成功しました。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463)
+- コミット `fcaeb425` の Nightly では Ghost と Lyra のビルドジョブが失敗し、Lyra の実行はスキップされました。Icarus、Verilator、kirimasim のジョブと結果公開は成功しました。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463)
 
 ## Ghost のFail調査
 
-直近のローカル全体実行はシミュレーション16,895件で、Pass 16,650件、Fail 245件でした。調査の内訳は次のとおりです。
+### 11月29日の全体実行
+
+スイートのコミット `c8683fea` で Ghost のシミュレーションテスト18,507件を実行し、18,323件が通過、184件が失敗しました。
+
+- 最小再現例で14ケースを確認し、sukimasim に Bug Issue を12件起票しました。 [静的初期化 #3999](https://github.com/kurochan001/sukimasim/issues/3999) · [ワイルドカード import #4000](https://github.com/kurochan001/sukimasim/issues/4000) · [checker の既定値 #4001](https://github.com/kurochan001/sukimasim/issues/4001) · [checker の property 入力 #4002](https://github.com/kurochan001/sukimasim/issues/4002) · [解決関数付きネット型 #4003](https://github.com/kurochan001/sukimasim/issues/4003) · [scalared ネット #4004](https://github.com/kurochan001/sukimasim/issues/4004) · [名前のないアサーション #4005](https://github.com/kurochan001/sukimasim/issues/4005) · [配列ネットの値 #4006](https://github.com/kurochan001/sukimasim/issues/4006) · [VPI のエラー情報 #4007](https://github.com/kurochan001/sukimasim/issues/4007) · [interconnect 配列 #4008](https://github.com/kurochan001/sukimasim/issues/4008) · [エラボレーション診断のスコープ #4009](https://github.com/kurochan001/sukimasim/issues/4009) · [VPI のネットへの書き込み #4010](https://github.com/kurochan001/sukimasim/issues/4010)
+- 残る170件のうち、15件は既報に関連し、95件はテストの期待値・実行条件・規格上許される差に該当します。60件は原因未確定です。95件には、連続代入で禁止された駆動強度の指定を strict モードが正しく拒否した34件を含みます。 [駆動強度の Issue #3963](https://github.com/kurochan001/sukimasim/issues/3963)
+- 元のワークスペースでは、ケース別結果・分類・起票一覧を `out/ghost-full-20261129/` の `full.json`、`summary.json`、`created.json` で確認できます。
+
+### 11月27日の実行記録
+
+11月27日のローカル全体実行はシミュレーション16,895件で、16,650件が通過、245件が失敗しました。
 
 - 55ケースを `kirimasim-tests` の新規Issue 14件（#92〜#105）に登録しました。別の2ケースは既存の #76 と同じ論点です。[新規Issue一覧](https://github.com/kurochan001/kirimasim-tests/issues?q=is%3Aissue+label%3Abug+created%3A2026-11-26..2026-11-27) · [既存Issue #76](https://github.com/kurochan001/kirimasim-tests/issues/76)
 - 上記57ケースを除くと、83ケースは新規 `sukimasim` Issue 52件に対応し、10ケースは既存の `sukimasim` Issue に関連し、95ケースは原因未確定です。

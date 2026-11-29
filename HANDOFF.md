@@ -2,15 +2,25 @@
 
 [English](HANDOFF.md) / [日本語](HANDOFF.ja.md)
 
-## Status as of November 27, 2026 (JST)
+## Status as of November 29, 2026 (JST)
 
-- The handoff starts from `main` at `06f00049`, which adds 44 regression fixtures and their verification records. All four GitHub Actions `Check` jobs for that commit passed. [Commit](https://github.com/kurochan001/kirimasim-tests/commit/06f00049d0ee834b9d7d54e8939c6078cd7f2cc3) · [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/45995209954)
+- Commit `c8683fea` adds 460 regression tests and brings the suite to 18,776 tests. All four GitHub Actions `Check` jobs for that commit passed. [Commit](https://github.com/kurochan001/kirimasim-tests/commit/c8683fea0d92d349a208abedee141a7b40eec2a7) · [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46236456292)
 - The suite has reviewed test mappings for **all 12,332 IEEE 1800-2023 requirements (100%)**. Saved execution evidence covers 11,204 requirements across environments, including 6,462 reproducible with public tools. [Summary JSON](coverage/behavior-summary.json) · [How to read the summary](docs/behavior-coverage-summary.en.md)
-- The Nightly run for the previous commit, `fcaeb425`, failed to build Ghost and Lyra and skipped Lyra execution. The Icarus, Verilator, kirimasim, and publication jobs succeeded. [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463)
+- The Nightly run at `fcaeb425` failed to build Ghost and Lyra and skipped Lyra execution. The Icarus, Verilator, kirimasim, and publication jobs succeeded. [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463)
 
 ## Ghost failure triage
 
-The latest local full run recorded 16,895 simulation cases, with 16,650 passes and 245 failures. The triage accounts for them as follows.
+### November 29 full run
+
+The full Ghost run at suite commit `c8683fea` exercised 18,507 simulation cases. It recorded 18,323 passes and 184 failures.
+
+- Minimal reproducers confirmed 14 cases and led to 12 sukimasim bug reports. [Static initialization #3999](https://github.com/kurochan001/sukimasim/issues/3999) · [Wildcard imports #4000](https://github.com/kurochan001/sukimasim/issues/4000) · [Checker defaults #4001](https://github.com/kurochan001/sukimasim/issues/4001) · [Checker property inputs #4002](https://github.com/kurochan001/sukimasim/issues/4002) · [Resolved nettypes #4003](https://github.com/kurochan001/sukimasim/issues/4003) · [Scalared nets #4004](https://github.com/kurochan001/sukimasim/issues/4004) · [Unnamed assertions #4005](https://github.com/kurochan001/sukimasim/issues/4005) · [Array net values #4006](https://github.com/kurochan001/sukimasim/issues/4006) · [VPI error information #4007](https://github.com/kurochan001/sukimasim/issues/4007) · [Interconnect arrays #4008](https://github.com/kurochan001/sukimasim/issues/4008) · [Elaboration diagnostic scopes #4009](https://github.com/kurochan001/sukimasim/issues/4009) · [VPI net deposits #4010](https://github.com/kurochan001/sukimasim/issues/4010)
+- Of the other failures, 15 relate to existing simulator issues, 95 concern test expectations, setup, or behavior the standard permits, and 60 need further investigation. The group of 95 includes 34 cases where strict mode correctly rejected illegal continuous-assignment drive strengths. [Drive strength issue #3963](https://github.com/kurochan001/sukimasim/issues/3963)
+- The original workspace has the per-test results, triage, and issue links in `out/ghost-full-20261129/full.json`, `summary.json`, and `created.json`.
+
+### November 27 baseline
+
+The November 27 run recorded 16,895 simulation cases, with 16,650 passes and 245 failures.
 
 - 55 cases are tracked in 14 new `kirimasim-tests` issues (#92–#105). Two other cases share the question raised in existing issue #76. [New issues](https://github.com/kurochan001/kirimasim-tests/issues?q=is%3Aissue+label%3Abug+created%3A2026-11-26..2026-11-27) · [Existing issue #76](https://github.com/kurochan001/kirimasim-tests/issues/76)
 - Of the remaining cases, 83 are associated with 52 new `sukimasim` issues, 10 relate to existing `sukimasim` issues, and 95 still need a cause established.
