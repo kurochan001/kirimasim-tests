@@ -180,6 +180,9 @@ import queue_survivor_refs
 import enum_navigation_edges
 import runtime_array_reductions
 import fgets_line_windows
+import dynamic_resize_copies
+import legacy_dpi_select_windows
+import vpi_callback_vectors
 import negative_power_controls
 import wide_value_boundaries
 import constant_power_controls
@@ -241,7 +244,8 @@ GENERATORS = [interaction_progmod, interaction_progif, interaction_simend, inter
               unpacked_slice_updates, file_pushback_isolation, gated_past_histories,
               string_character_windows, nested_tag_patterns, assoc_traversal_updates,
               scan_failure_cursor, queue_survivor_refs, enum_navigation_edges,
-              runtime_array_reductions, fgets_line_windows]
+              runtime_array_reductions, fgets_line_windows, dynamic_resize_copies,
+              legacy_dpi_select_windows, vpi_callback_vectors]
 
 
 def oracle_problems(generators) -> list[str]:

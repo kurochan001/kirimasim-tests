@@ -16,7 +16,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 4 | [Scheduling semantics](ch4.md) | 487 | 386 |
 | 5 | [Lexical conventions](ch5.md) | 533 | 415 |
 | 6 | [Data types](ch6.md) | 1189 | 529 |
-| 7 | [Aggregate data types](ch7.md) | 1593 | 1056 |
+| 7 | [Aggregate data types](ch7.md) | 1705 | 1168 |
 | 8 | [Classes](ch8.md) | 517 | 138 |
 | 9 | [Processes](ch9.md) | 494 | 233 |
 | 10 | [Assignment statements](ch10.md) | 954 | 705 |
@@ -44,9 +44,9 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 32 | [Backannotation using the standard delay format](ch32.md) | 80 | 18 |
 | 33 | [Configuring the contents of a design](ch33.md) | 112 | 41 |
 | 34 | [Protected envelopes](ch34.md) | 59 ||
-| 35 | [Direct programming interface](ch35.md) | 248 | 48 |
+| 35 | [Direct programming interface](ch35.md) | 368 | 168 |
 | 36 | [Programming language interface (PLI/VPI) overview](ch36.md) | 105 ||
 | 37 | [VPI object model diagrams](ch37.md) | 306 ||
-| 38 | [VPI routine definitions](ch38.md) | 194 ||
+| 38 | [VPI routine definitions](ch38.md) | 278 | 84 |
 | 39 | [Assertion API](ch39.md) | 50 ||
 | 40 | [Code coverage control and API](ch40.md) | 46 ||

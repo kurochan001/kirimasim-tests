@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 18776 |
+| Tests | 19092 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -26,10 +26,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Oracle | Tests |
 | --- | ---: |
-| both releases | 1746 |
-| Icarus Verilog 13.0 only | 7947 |
-| Verilator 5.052 or 5.054 only | 3395 |
-| standard only | 5688 |
+| both releases | 1790 |
+| Icarus Verilog 13.0 only | 7995 |
+| Verilator 5.052 or 5.054 only | 3415 |
+| standard only | 5892 |
 
 <a id="章別"></a>
 
@@ -41,7 +41,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
 | 6 | Data types | 1189 | 76 | 15.6 | 0 | 222 |
-| 7 | Aggregate data types | 1593 | 49 | 32.5 | 0 | 646 |
+| 7 | Aggregate data types | 1705 | 49 | 34.8 | 0 | 646 |
 | 8 | Classes | 517 | 43 | 12.0 | 0 | 157 |
 | 9 | Processes | 494 | 25 | 19.8 | 0 | 83 |
 | 10 | Assignment statements | 954 | 18 | 53.0 | 0 | 192 |
@@ -69,10 +69,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 32 | Backannotation using the standard delay format | 80 | 11 | 7.3 | 0 | 61 |
 | 33 | Configuring the contents of a design | 112 | 19 | 5.9 | 0 | 96 |
 | 34 | Protected envelopes | 59 | 68 | 0.9 | 0 | 26 |
-| 35 | Direct programming interface | 248 | 21 | 11.8 | 0 | 112 |
+| 35 | Direct programming interface | 368 | 21 | 17.5 | 0 | 232 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 21 | 5.0 | 0 | 47 |
 | 37 | VPI object model diagrams | 306 | 96 | 3.2 | 0 | 285 |
-| 38 | VPI routine definitions | 194 | 47 | 4.1 | 0 | 114 |
+| 38 | VPI routine definitions | 278 | 47 | 5.9 | 0 | 198 |
 | 39 | Assertion API | 50 | 7 | 7.1 | 0 | 49 |
 | 40 | Code coverage control and API | 46 | 18 | 2.6 | 0 | 42 |
 

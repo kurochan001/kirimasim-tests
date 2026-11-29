@@ -4,7 +4,7 @@
 
 [English](generators.md) / [日本語](generators.ja.md)
 
-現在の181生成器から10,963件のテストを生成しています。
+現在の184生成器から11,279件のテストを生成しています。
 通常の全件数と、有限クロスモデルの短時間選択の件数は別です。各行は通常の生成件数です。
 
 この資料は`tools/generator_catalog.py`で生成します。生成器の因子・合法条件・観測点と期待値は、各ソースと[クロス設計](interaction-verification.md)を確認してください。
@@ -28,6 +28,7 @@
 | [`concat_slice_nba`](../generators/concat_slice_nba.py) | 10 | 48 | パックベクタとアンパック配列要素の部分選択を連結した非ブロッキング代入。予約時の添字と範囲外ビットの扱いを確認 |
 | [`constant_power_controls`](../generators/constant_power_controls.py) | 11 | 16 | 整数の負乗を定数と実行時で対にする16本。型を明示したlocalparamと実行時引数で、底ゼロ・一・符号付きマイナス一・符号なし三と指数幅3/8/32/65、自然幅・直接・保存後の値とbit変換をそれぞれ確認し、ケース等価でも照合。Xを要するゼロの4本と既知値の12本を分離し、広い文脈の区別を検査したとは主張しない。 |
 | [`division_boundaries`](../generators/division_boundaries.py) | 11 | 72 | 63/64/65・127/128/129・255/256/257ビットの実行時除算と剰余72本。符号の有無、小さい除数、2の冪の境界、端値と固定幅の桁あふれを確認。配列への複合代入は添字の評価回数、隣の要素、直接計算の対照を観測し、記録した実行時引数をオペランドへ反映。 |
+| [`dynamic_resize_copies`](../generators/dynamic_resize_copies.py) | 7 | 112 | 動的配列の構築112件。別配列からのコピーと自己リサイズ、空配列、既定値による補完、独立した書き込みを確認 |
 | [`enum_navigation_edges`](../generators/enum_navigation_edges.py) | 6 | 72 | 欠番のある列挙型を72件で確認。未定義の値、符号付き基底型、符号なしの移動回数を組み合わせる |
 | [`event_key_updates`](../generators/event_key_updates.py) | 7 | 24 | 直接参照・別名・配列要素・nullのイベントキーによる連想配列の更新、式の結果、他の要素を保つ削除を確認 |
 | [`fgets_line_windows`](../generators/fgets_line_windows.py) | 21 | 64 | バイト容量の境界をまたぐ行読み取り64件。LF・CRLF、途中のゼロバイト、読み取り開始位置を確認 |
@@ -154,6 +155,7 @@
 | [`keyed_array_patterns`](../generators/keyed_array_patterns.py) | 10 | 64 | 4種類の要素幅、固定配列の各次元の昇順・降順、4種類の代入パターンを組み合わせた64件。ネストした既定値、添字による上書き、型キー、繰り返し指定を、入力値の変更前後で照合する。 |
 | [`keywords`](../generators/keywords.py) | 5, 22 | 496 | 不正な設計。附属書Bの各予約語を``begin_keywords "1800-2023"``の下で変数名として宣言し、22.14で各版が追加する予約語もその版の``begin_keywords``の下で宣言する。ツールは拒否する必要がある |
 | [`keywords_inherited`](../generators/keywords_inherited.py) | 22 | 804 | 5種類のbegin_keywordsで継承される予約語と、1364-2001-noconfigの全予約語。既存の追加語テストと合わせ、各版の累積集合の全語を確認 |
+| [`legacy_dpi_select_windows`](../generators/legacy_dpi_select_windows.py) | 35 | 120 | 旧DPI互換APIのパック配列選択120件。範囲の起点と方向、ワード境界をまたぐ読み書き、選択範囲外の保持を確認 |
 | [`memory_address_windows`](../generators/memory_address_windows.py) | 21 | 48 | 二進・十六進メモリファイルの明示アドレス、コメント、桁区切り、昇順・降順の読み込み、範囲外アドレスでの中断を確認 |
 | [`memory_file_boundaries`](../generators/memory_file_boundaries.py) | 21 | 138 | 255/256/257・511/512/513ビットの型付きメモリファイル138本。既存の作成・参照処理を23通りの固定構成で再利用し、通常語・enum、bit/logic、2進・16進、既知値・X/Z、明示した書出し・読込み範囲と逆順の読込み、未更新領域を確認。独立した正規入力と、本文がスラッシュで始まる合法なブロックコメントを扱う拡張専用のアドレス検査を使い、元の有限モデルと生成入力は維持。 |
 | [`nba_boundaries`](../generators/nba_boundaries.py) | 10 | 192 | 63/64/65・127/128/129・255/256/257・511/512/513ビットの静的代入先のNBA192本。語全体・境界をまたぐ部分選択・順序のある重なり・固定配列を、bit/logicと即時・代入内遅延で確認。保存した入力、変更した実行時添字、変換済みのブロッキング対照、Activeと次の時刻の観測から、競合する書込みなしで予約と未更新領域を検査。 |
@@ -178,6 +180,7 @@
 | [`string_argument_updates`](../generators/string_argument_updates.py) | 13 | 48 | 4種類の引数方向、3種類の文字列格納先、4種類のメソッドまたは添字による更新を組み合わせた48本。呼出し中に見える更新、復帰時のコピー、保存した値と隣接要素の保持を確認する。 |
 | [`string_character_windows`](../generators/string_character_windows.py) | 6 | 64 | 文字列の読み書きと部分文字列を64件で確認。空文字列、ゼロバイトの代入、範囲内外の添字を組み合わせる |
 | [`unpacked_slice_updates`](../generators/unpacked_slice_updates.py) | 10 | 72 | 固定アンパック配列の重複スライス代入72件。添字の方向、要素幅、入れ子の行、代入のタイミングを組み合わせて確認 |
+| [`vpi_callback_vectors`](../generators/vpi_callback_vectors.py) | 38 | 84 | VPIのベクターコールバック84件。ネットと変数、4状態値、異なる形式や幅の値をコールバック内で取得した場合の保持を確認 |
 | [`wide_array_shapes`](../generators/wide_array_shapes.py) | 20 | 60 | 255/256/257・511/512/513ビットの配列形状60本で、従来のarray_shape_queriesの10形式をそのまま使う。宣言したパック／混在／入れ子のtypedef／単一要素／定数の形状・範囲外の次元・動的配列とキューの生成／変更／削除と要素の対照を扱い、実行時のbitsは別に検証する。固定の問い合わせは型を調べ、未初期化データを読まない。任意の要素内容や次元数の網羅とはしない。 |
 | [`wide_bitvector_queries`](../generators/wide_bitvector_queries.py) | 20 | 48 | 255/256/257・511/512/513ビットの問い合わせ48本で、従来のbitvector_queriesの8形式をそのまま使う。既知値と4値の個数・連続したビット書き込み・onehotと未知値の判定・関数と構造体の全体・重複した広い制御引数・定数の問い合わせで決まる型の幅を扱う。戻り値の幅も別に表示し、過去の処理と入力は変えず、全引数を網羅したとはしない。 |
 | [`wide_cast_boundaries`](../generators/wide_cast_boundaries.py) | 6 | 180 | 255/256/257・511/512/513ビットの明示的な型変換180本、各幅30通りを固定。幅・符号・型付きbit/logicへの変換と、符号付きの一の加算・最終格納の順序を確認。実行時引数で既知の入力ビットをゼロから一に戻し、入力・途中・最終の全ビットと幅を表示する。元の有限モデルの行・要求対応は変えず、選んだ組合せで全ての文脈を証明したとはしない。 |

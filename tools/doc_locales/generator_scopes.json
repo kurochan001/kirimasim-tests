@@ -1,6 +1,18 @@
 {
   "schema": 1,
   "scopes": {
+    "dynamic_resize_copies": {
+      "en": "112 dynamic-array constructor cases covering copy and self-resize, empty arrays, default filling, and independent writes",
+      "ja": "動的配列の構築112件。別配列からのコピーと自己リサイズ、空配列、既定値による補完、独立した書き込みを確認"
+    },
+    "legacy_dpi_select_windows": {
+      "en": "120 optional legacy DPI cases covering packed bit and logic selects with offset bounds, cross-word reads and writes, and untouched guards",
+      "ja": "旧DPI互換APIのパック配列選択120件。範囲の起点と方向、ワード境界をまたぐ読み書き、選択範囲外の保持を確認"
+    },
+    "vpi_callback_vectors": {
+      "en": "84 VPI vector callback cases covering net and variable targets, four-state payloads, and nested reads with different formats and widths",
+      "ja": "VPIのベクターコールバック84件。ネットと変数、4状態値、異なる形式や幅の値をコールバック内で取得した場合の保持を確認"
+    },
     "enum_navigation_edges": {
       "en": "72 sparse enum navigation cases using invalid encodings, signed base types, and unsigned wrap counts",
       "ja": "欠番のある列挙型を72件で確認。未定義の値、符号付き基底型、符号なしの移動回数を組み合わせる"

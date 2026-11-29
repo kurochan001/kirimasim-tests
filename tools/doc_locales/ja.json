@@ -3,6 +3,9 @@
   "draft_model": "google/madlad400-3b-mt",
   "draft_model_revision": "fa184c675da0b5c9e1c8694fccd4e12e2d422094",
   "translations": {
+    "Dynamic array construction preserves copied elements and defaults the tail": "動的配列の構築はコピーした要素を保持し、残りを既定値で補う",
+    "Legacy ZXQPH0QXZ ZXQPH1QXZ selects use normalized coordinates across ZXQPH2QXZ and word boundaries": "旧 ZXQPH0QXZ の ZXQPH1QXZ 配列選択は ZXQPH2QXZ 境界やワード境界をまたいでも正規化された添字を使う",
+    "A ZXQPH0QXZ vector callback retains its payload during nested value reads": "ZXQPH0QXZ のベクターコールバックは内部で別の値を読み取っても通知された値を保持する",
     "Enum navigation wraps in declaration order and handles invalid values": "列挙型の移動は宣言順に一周し、未定義の値を処理する",
     "Array reductions use the element or projected type at runtime": "実行時の配列縮約は要素型か変換後の型を使う",
     "Line input fills only whole bytes and includes the newline": "行の読み取りは完全なバイトだけを使い、改行も格納する",

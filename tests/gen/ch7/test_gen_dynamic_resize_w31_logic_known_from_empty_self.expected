@@ -1,0 +1,8 @@
+before source=0 resized=3
+resized[0]=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+resized[1]=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+resized[2]=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+after source=0 resized=3
+resized[0]=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+resized[1]=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+resized[2]=0000000000000000000000000000000
