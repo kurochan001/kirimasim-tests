@@ -10,6 +10,14 @@
 
 ## Ghost のFail調査
 
+### 11月30日の追加テスト実行
+
+スイートのコミット `350404bbe` で追加したシミュレーションテスト3,936件を、sukimasim の公開 `main`（`d97e0be9`）で実行しました。3,878件が通過し、58件が失敗しました。[スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · [シミュレータのコミット](https://github.com/kurochan001/sukimasim/commit/d97e0be9d7d9ef3b74e284a7fad653bd9df02365)
+
+- 56件で、パック部分選択に前置・後置の `++`／`--` を使うと添字が2回評価されました。[sukimasim #4041](https://github.com/kurochan001/sukimasim/issues/4041)
+- 2件で、正のゼロを保持する `real`／`shortreal` 配列要素に負のゼロをブロッキング代入すると、符号が失われました。[sukimasim #4042](https://github.com/kurochan001/sukimasim/issues/4042)
+- 58件の失敗はすべて既報の2件と一致しました。元のワークスペースでは、ケース別の結果と Issue への対応を `out/ghost-pushed-3936-20261130/ghost.json` と `out/ghost-pushed-3936-20261130/summary.json` で確認できます。
+
 ### 11月29日の再実行
 
 Ghost のローカルビルド `3e5e1834ee72d95588436f63a7aa1a599a932b6f` で、スイートのコミット `a5440948` に含まれるシミュレーションテスト18,507件をすべて実行しました。18,333件が通過し、174件が失敗しました。テスト入力は前回と同一で、前回失敗した10件が通過し、新たな失敗は0件でした。

@@ -10,6 +10,14 @@
 
 ## Ghost failure triage
 
+### November 30 run of newly added tests
+
+Ghost ran the 3,936 simulation tests introduced by suite commit `350404bbe` against sukimasim public `main` at `d97e0be9`. There were 3,878 passes and 58 failures. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · [Simulator commit](https://github.com/kurochan001/sukimasim/commit/d97e0be9d7d9ef3b74e284a7fad653bd9df02365)
+
+- In 56 cases, prefix or postfix increment and decrement evaluate an indexed packed part-select base twice. [sukimasim #4041](https://github.com/kurochan001/sukimasim/issues/4041)
+- In two cases, a blocking assignment loses the sign of negative zero when a `real` or `shortreal` array element holds positive zero. [sukimasim #4042](https://github.com/kurochan001/sukimasim/issues/4042)
+- All 58 failures matched these existing reports. The original workspace has the per-test results and case-to-issue mapping in `out/ghost-pushed-3936-20261130/ghost.json` and `out/ghost-pushed-3936-20261130/summary.json`.
+
 ### November 29 follow-up run
 
 The local Ghost build at `3e5e1834ee72d95588436f63a7aa1a599a932b6f` ran all 18,507 simulation cases at suite commit `a5440948`. It recorded 18,333 passes and 174 failures. With identical test inputs, ten previous failures passed and no previously passing cases failed.
