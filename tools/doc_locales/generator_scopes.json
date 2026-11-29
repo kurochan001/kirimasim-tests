@@ -1,6 +1,30 @@
 {
   "schema": 1,
   "scopes": {
+    "enum_navigation_edges": {
+      "en": "72 sparse enum navigation cases using invalid encodings, signed base types, and unsigned wrap counts",
+      "ja": "欠番のある列挙型を72件で確認。未定義の値、符号付き基底型、符号なしの移動回数を組み合わせる"
+    },
+    "runtime_array_reductions": {
+      "en": "108 runtime reduction cases across fixed arrays, dynamic arrays, and queues, with widening, narrowing, signedness, and X/Z",
+      "ja": "固定配列・動的配列・キューの縮約108件。型変換による幅の拡張・縮小、符号、X/Zを確認"
+    },
+    "fgets_line_windows": {
+      "en": "64 binary line reads around byte-capacity boundaries with LF or CRLF, embedded zero bytes, and seek offsets",
+      "ja": "バイト容量の境界をまたぐ行読み取り64件。LF・CRLF、途中のゼロバイト、読み取り開始位置を確認"
+    },
+    "assoc_traversal_updates": {
+      "en": "80 ordered traversal cases for wide signed, wide unsigned, and string keys across insertion and removal",
+      "ja": "幅の広い符号付き・符号なし整数と文字列の連想配列キーを、挿入・削除の前後で順にたどる80件"
+    },
+    "scan_failure_cursor": {
+      "en": "64 formatted scan cases for bounded assignment suppression, literal mismatches, and the next unread byte",
+      "ja": "幅を指定した代入抑制、リテラル不一致、次に読み取るバイトを確認する書式付き入力64件"
+    },
+    "queue_survivor_refs": {
+      "en": "72 queue-reference cases across index shifts caused by insertion, deletion, or a pop, including bounded queues and X/Z values",
+      "ja": "挿入・削除・先頭の取り出しで位置が変わるキュー要素の参照を72件で確認。上限付きキューとX/Z値も含む"
+    },
     "string_character_windows": {
       "en": "64 string read, write, and substring cases using empty and nonempty strings, zero-byte writes, and valid or invalid indices",
       "ja": "文字列の読み書きと部分文字列を64件で確認。空文字列、ゼロバイトの代入、範囲内外の添字を組み合わせる"

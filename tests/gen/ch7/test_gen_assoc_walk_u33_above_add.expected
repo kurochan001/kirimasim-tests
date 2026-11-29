@@ -1,0 +1,10 @@
+before size=4
+first=1 key=<000000002> value=63
+last=1 key=<1fffffffd> value=41
+next=0 key=<1fffffffe>
+prev=1 key=<1fffffffd> value=41
+after size=5
+first=1 key=<000000002> value=63
+last=1 key=<1fffffffd> value=41
+next=0 key=<1fffffffe>
+prev=1 key=<1fffffffd> value=41

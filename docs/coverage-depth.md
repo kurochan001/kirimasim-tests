@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 18316 |
+| Tests | 18776 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -27,9 +27,9 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | Oracle | Tests |
 | --- | ---: |
 | both releases | 1746 |
-| Icarus Verilog 13.0 only | 7825 |
-| Verilator 5.052 or 5.054 only | 3294 |
-| standard only | 5451 |
+| Icarus Verilog 13.0 only | 7947 |
+| Verilator 5.052 or 5.054 only | 3395 |
+| standard only | 5688 |
 
 <a id="章別"></a>
 
@@ -40,8 +40,8 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
-| 6 | Data types | 1117 | 76 | 14.7 | 0 | 198 |
-| 7 | Aggregate data types | 1333 | 49 | 27.2 | 0 | 459 |
+| 6 | Data types | 1189 | 76 | 15.6 | 0 | 222 |
+| 7 | Aggregate data types | 1593 | 49 | 32.5 | 0 | 646 |
 | 8 | Classes | 517 | 43 | 12.0 | 0 | 157 |
 | 9 | Processes | 494 | 25 | 19.8 | 0 | 83 |
 | 10 | Assignment statements | 954 | 18 | 53.0 | 0 | 192 |
@@ -55,7 +55,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 18 | Constrained random value generation | 302 | 44 | 6.9 | 0 | 159 |
 | 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
 | 20 | Utility system tasks and system functions | 723 | 32 | 22.6 | 0 | 201 |
-| 21 | Input/output system tasks and system functions | 1155 | 48 | 24.1 | 0 | 312 |
+| 21 | Input/output system tasks and system functions | 1283 | 48 | 26.7 | 0 | 338 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
 | 23 | Modules and hierarchy | 528 | 34 | 15.5 | 0 | 99 |
 | 24 | Programs | 225 | 7 | 32.1 | 0 | 149 |

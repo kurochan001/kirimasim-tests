@@ -1,0 +1,5 @@
+sum width=9 value=xxxxxxxxx
+product width=9 value=xxxxxxxxx
+and width=9 value=000000001
+or width=9 value=111111111
+xor width=9 value=x1110x110

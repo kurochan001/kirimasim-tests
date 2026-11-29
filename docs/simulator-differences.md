@@ -20,6 +20,9 @@ When a new test finds such a place, add it here, and say it in the comment of th
 
 | Clause | What Icarus Verilog 13.0 does | Tests |
 | --- | --- | --- |
+| 6.19.5.3, 6.19.5.4, 6.8 | At a zero step, navigation can retain a nonmember input. The enum base type's default is required for an invalid receiver. | `gen/ch6/test_gen_enum_nav_17_bit_invalid_zero`, `gen/ch6/test_gen_enum_nav_17_logic_invalid_zero` |
+| 6.19.5.6 | It reports empty names for the first and last members of the sparse signed 33-bit enum with a bit base type. | `gen/ch6/test_gen_enum_nav_33_bit_first_many` |
+| 21.3.4.2 | A packed-destination line read reports fewer bytes when the binary file contains zero within the line. The bytes `41 00 0a` give a count of one instead of three. A byte read from the same file confirms the embedded zero. | `gen/ch21/test_gen_fgets_window_24_blank_lf_start` |
 | 7.10.1 | In the one-element queue fixture with a Z in a slice bound, `vvp` aborts on a thread-context assertion after successful compilation. The expected slice is empty. | `gen/ch7/test_gen_queue_slice_1_copy_unknown` |
 | 6.12.1 | Converting −0.25 into a signed 65-bit packed value sets bit 64 and the result compares unequal to zero. Rounding to the nearest integer gives zero. A signed 64-bit `longint` conversion of the same input gives zero. | `gen/ch6/test_gen_real_round_zero_neg_assign` |
 | 6.12.1 | Converting a 129-bit signed vector with a known negative sign and scattered X bits to `real` yields negative zero for the first input. Clearing the X bits individually gives a nonzero negative value, as confirmed by the zero-substitution control. | `gen/ch6/test_gen_integral_real_129_signed_x_data_assign` |
@@ -1306,6 +1309,13 @@ Until then the tests that list `verilator@5.052` keep it, and the Check runs the
 Tests added from 2026-11-14 are run with Verilator 5.054 at seeds 1 and 73 instead, and list `verilator@5.054` when both match and Icarus Verilog 13.0 does not; the job `verilator-5054` of the Check runs them with 5.054 and lists any non-passing JSON results in its step summary. See the [Check workflow notes](../README.md#workflows) for how to read its status.
 `tools/lint_metadata.py` allows one Verilator release in `:oracle:`, and the execution coverage counts an illegal test with a Verilator run only when the run is of the release that `:oracle:` names.
 In a first run on 5.054 at seed 1, 3,047 of the 3,060 tests then recorded with 5.052 matched; the 13 others are decided from their clauses at the migration, when every test runs again on 5.054.
+
+The generated boundary tests added on 2026-11-29 include these observations.
+
+- A packed `$fgets` destination whose width is not divisible by eight can accept one byte beyond its whole-byte capacity (21.3.4.2). With a 65-bit variable and nine bytes before LF, the first call returns nine, and the standard gives eight. `gen/ch21/test_gen_fgets_window_65_crossing_crlf_start`
+
+- Associative traversal returns zero as the first key for the signed 33- and 65-bit maps, where the smallest key is negative (7.8.4, 7.9.4). With string or unsigned keys, an absent cursor can make `next()` or `prev()` return 0 despite an existing neighbor (7.9.6, 7.9.7). For example, with `aZ` and `z` in the map, the string cursor `aa` finds both neighbors only after inserting `aa`. `gen/ch7/test_gen_assoc_walk_s33_present_add`, `gen/ch7/test_gen_assoc_walk_text_gap_add`
+- A task holding a reference to a 65-bit queue element can read the original value after removing a different element and writing to the held element at its new index. The task's write also fails to reach the queue in the unbounded delete case (7.10.3, 13.5.2). `gen/ch7/test_gen_queue_hold_65_unbounded_delete_1_known`
 
 The generated boundary tests added on 2026-11-28 include these observations.
 

@@ -4,7 +4,7 @@
 
 [English](ch7.md) / [日本語](ch7.ja.md)
 
-[すべての章](README.ja.md) .テストは1333本で、そのうち796本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1593本で、そのうち1056本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -685,6 +685,95 @@
 | [`test_gen_assoc_locator_65_unsigned_mixed`](../../tests/gen/ch7/test_gen_assoc_locator_65_unsigned_mixed.sv) |連想配列の探索は宣言したキー幅と順序を保つ| 7.12.1 7.8.4 7.9.4 7.9.5 | Verilator 5.054 ||
 | [`test_gen_assoc_locator_65_unsigned_none`](../../tests/gen/ch7/test_gen_assoc_locator_65_unsigned_none.sv) |連想配列の探索は宣言したキー幅と順序を保つ| 7.12.1 7.8.4 7.9.4 7.9.5 | Verilator 5.054 ||
 | [`test_gen_assoc_locator_65_unsigned_one`](../../tests/gen/ch7/test_gen_assoc_locator_65_unsigned_one.sv) |連想配列の探索は宣言したキー幅と順序を保つ| 7.12.1 7.8.4 7.9.4 7.9.5 | Verilator 5.054 ||
+
+<a id="generated-by-generatorsassoc_traversal_updatespy"></a>
+
+## `generators/assoc_traversal_updates.py`が生成
+
+テスト80本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_assoc_walk_s33_above_add`](../../tests/gen/ch7/test_gen_assoc_walk_s33_above_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_above_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s33_above_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_above_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s33_above_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_above_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s33_above_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_below_add`](../../tests/gen/ch7/test_gen_assoc_walk_s33_below_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_below_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s33_below_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_below_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s33_below_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_below_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s33_below_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_gap_add`](../../tests/gen/ch7/test_gen_assoc_walk_s33_gap_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_gap_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s33_gap_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_gap_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s33_gap_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_gap_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s33_gap_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_present_add`](../../tests/gen/ch7/test_gen_assoc_walk_s33_present_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_present_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s33_present_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_present_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s33_present_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s33_present_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s33_present_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_above_add`](../../tests/gen/ch7/test_gen_assoc_walk_s65_above_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_above_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s65_above_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_above_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s65_above_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_above_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s65_above_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_below_add`](../../tests/gen/ch7/test_gen_assoc_walk_s65_below_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_below_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s65_below_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_below_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s65_below_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_below_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s65_below_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_gap_add`](../../tests/gen/ch7/test_gen_assoc_walk_s65_gap_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_gap_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s65_gap_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_gap_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s65_gap_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_gap_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s65_gap_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_present_add`](../../tests/gen/ch7/test_gen_assoc_walk_s65_present_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_present_clear`](../../tests/gen/ch7/test_gen_assoc_walk_s65_present_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_present_delete`](../../tests/gen/ch7/test_gen_assoc_walk_s65_present_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_s65_present_trim`](../../tests/gen/ch7/test_gen_assoc_walk_s65_present_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_text_above_add`](../../tests/gen/ch7/test_gen_assoc_walk_text_above_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_above_clear`](../../tests/gen/ch7/test_gen_assoc_walk_text_above_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_above_delete`](../../tests/gen/ch7/test_gen_assoc_walk_text_above_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_above_trim`](../../tests/gen/ch7/test_gen_assoc_walk_text_above_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_below_add`](../../tests/gen/ch7/test_gen_assoc_walk_text_below_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_below_clear`](../../tests/gen/ch7/test_gen_assoc_walk_text_below_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_below_delete`](../../tests/gen/ch7/test_gen_assoc_walk_text_below_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_below_trim`](../../tests/gen/ch7/test_gen_assoc_walk_text_below_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_gap_add`](../../tests/gen/ch7/test_gen_assoc_walk_text_gap_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_gap_clear`](../../tests/gen/ch7/test_gen_assoc_walk_text_gap_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_gap_delete`](../../tests/gen/ch7/test_gen_assoc_walk_text_gap_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_gap_trim`](../../tests/gen/ch7/test_gen_assoc_walk_text_gap_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_present_add`](../../tests/gen/ch7/test_gen_assoc_walk_text_present_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_text_present_clear`](../../tests/gen/ch7/test_gen_assoc_walk_text_present_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_text_present_delete`](../../tests/gen/ch7/test_gen_assoc_walk_text_present_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 |規格のみ||
+| [`test_gen_assoc_walk_text_present_trim`](../../tests/gen/ch7/test_gen_assoc_walk_text_present_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.2 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_u33_above_add`](../../tests/gen/ch7/test_gen_assoc_walk_u33_above_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_above_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u33_above_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_above_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u33_above_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_above_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u33_above_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_below_add`](../../tests/gen/ch7/test_gen_assoc_walk_u33_below_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_below_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u33_below_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_below_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u33_below_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_below_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u33_below_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_gap_add`](../../tests/gen/ch7/test_gen_assoc_walk_u33_gap_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_gap_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u33_gap_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_gap_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u33_gap_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_gap_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u33_gap_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_present_add`](../../tests/gen/ch7/test_gen_assoc_walk_u33_present_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_u33_present_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u33_present_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_u33_present_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u33_present_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u33_present_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u33_present_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_u65_above_add`](../../tests/gen/ch7/test_gen_assoc_walk_u65_above_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_above_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u65_above_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_above_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u65_above_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_above_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u65_above_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_below_add`](../../tests/gen/ch7/test_gen_assoc_walk_u65_below_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_below_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u65_below_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_below_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u65_below_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_below_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u65_below_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_gap_add`](../../tests/gen/ch7/test_gen_assoc_walk_u65_gap_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_gap_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u65_gap_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_gap_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u65_gap_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_gap_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u65_gap_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_present_add`](../../tests/gen/ch7/test_gen_assoc_walk_u65_present_add.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_u65_present_clear`](../../tests/gen/ch7/test_gen_assoc_walk_u65_present_clear.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 | Verilator 5.054 ||
+| [`test_gen_assoc_walk_u65_present_delete`](../../tests/gen/ch7/test_gen_assoc_walk_u65_present_delete.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 |規格のみ||
+| [`test_gen_assoc_walk_u65_present_trim`](../../tests/gen/ch7/test_gen_assoc_walk_u65_present_trim.sv) |連想配列の更新後もキーの順序に従い、探索失敗時は開始キーを保持する| 7.9.6 7.9.7 7.9.4 7.9.5 7.8.4 | Verilator 5.054 ||
 
 <a id="generated-by-generatorsevent_key_updatespy"></a>
 
@@ -1425,6 +1514,204 @@
 | [`test_gen_queue_slice_8_self_reverse`](../../tests/gen/ch7/test_gen_queue_slice_8_self_reverse.sv) |実行時のキュースライスを代入し、保存した元の値を保つ| 7.10.1 10.10 |規格のみ||
 | [`test_gen_queue_slice_8_self_tail`](../../tests/gen/ch7/test_gen_queue_slice_8_self_tail.sv) |実行時のキュースライスを代入し、保存した元の値を保つ| 7.10.1 10.10 | Verilator 5.054 ||
 | [`test_gen_queue_slice_8_self_unknown`](../../tests/gen/ch7/test_gen_queue_slice_8_self_unknown.sv) |実行時のキュースライスを代入し、保存した元の値を保つ| 7.10.1 10.10 |規格のみ| x/z |
+
+<a id="generated-by-generatorsqueue_survivor_refspy"></a>
+
+## `generators/queue_survivor_refs.py`が生成
+
+テスト72本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_queue_hold_33_bounded_delete_1_known`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_delete_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_bounded_delete_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_delete_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_bounded_delete_2_known`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_delete_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_bounded_delete_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_delete_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_bounded_insert_1_known`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_insert_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_33_bounded_insert_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_insert_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_bounded_insert_2_known`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_insert_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_33_bounded_insert_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_insert_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_bounded_pop_1_known`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_pop_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_bounded_pop_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_pop_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_bounded_pop_2_known`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_pop_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_bounded_pop_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_bounded_pop_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_unbounded_delete_1_known`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_delete_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_unbounded_delete_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_delete_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_unbounded_delete_2_known`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_delete_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_unbounded_delete_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_delete_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_unbounded_insert_1_known`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_insert_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_unbounded_insert_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_insert_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_unbounded_insert_2_known`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_insert_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_unbounded_insert_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_insert_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_unbounded_pop_1_known`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_pop_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_unbounded_pop_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_pop_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_33_unbounded_pop_2_known`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_pop_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_33_unbounded_pop_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_33_unbounded_pop_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_bounded_delete_1_known`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_delete_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_bounded_delete_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_delete_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_bounded_delete_2_known`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_delete_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_bounded_delete_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_delete_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_bounded_insert_1_known`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_insert_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_bounded_insert_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_insert_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_bounded_insert_2_known`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_insert_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_bounded_insert_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_insert_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_bounded_pop_1_known`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_pop_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_bounded_pop_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_pop_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_bounded_pop_2_known`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_pop_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_bounded_pop_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_bounded_pop_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_unbounded_delete_1_known`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_delete_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_unbounded_delete_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_delete_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_unbounded_delete_2_known`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_delete_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_unbounded_delete_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_delete_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_unbounded_insert_1_known`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_insert_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_unbounded_insert_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_insert_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_unbounded_insert_2_known`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_insert_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_unbounded_insert_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_insert_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_unbounded_pop_1_known`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_pop_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_unbounded_pop_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_pop_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_65_unbounded_pop_2_known`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_pop_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_65_unbounded_pop_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_65_unbounded_pop_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_bounded_delete_1_known`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_delete_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_bounded_delete_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_delete_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_bounded_delete_2_known`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_delete_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_bounded_delete_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_delete_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_bounded_insert_1_known`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_insert_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_8_bounded_insert_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_insert_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_bounded_insert_2_known`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_insert_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ||
+| [`test_gen_queue_hold_8_bounded_insert_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_insert_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_bounded_pop_1_known`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_pop_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_bounded_pop_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_pop_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_bounded_pop_2_known`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_pop_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_bounded_pop_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_bounded_pop_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_unbounded_delete_1_known`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_delete_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_unbounded_delete_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_delete_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_unbounded_delete_2_known`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_delete_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_unbounded_delete_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_delete_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_unbounded_insert_1_known`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_insert_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_unbounded_insert_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_insert_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_unbounded_insert_2_known`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_insert_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_unbounded_insert_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_insert_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_unbounded_pop_1_known`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_pop_1_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_unbounded_pop_1_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_pop_1_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+| [`test_gen_queue_hold_8_unbounded_pop_2_known`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_pop_2_known.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 | Verilator 5.054 ||
+| [`test_gen_queue_hold_8_unbounded_pop_2_xz`](../../tests/gen/ch7/test_gen_queue_hold_8_unbounded_pop_2_xz.sv) |添字が変わっても参照はキューに残った要素を指し続ける| 7.10.3 7.10.5 13.5.2 |規格のみ| x/z |
+
+<a id="generated-by-generatorsruntime_array_reductionspy"></a>
+
+## `generators/runtime_array_reductions.py`が生成
+
+テスト108本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_array_reduce_33_dynamic_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_dynamic_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_dynamic_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_dynamic_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_dynamic_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_dynamic_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_dynamic_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_dynamic_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_dynamic_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_dynamic_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_dynamic_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_dynamic_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_fixed_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_fixed_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_fixed_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_fixed_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_fixed_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_fixed_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_fixed_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_fixed_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_fixed_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_fixed_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_fixed_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_fixed_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_fixed_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_queue_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_queue_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_queue_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_queue_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_queue_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_queue_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_queue_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_queue_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_queue_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_33_queue_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_queue_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_33_queue_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_dynamic_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_dynamic_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_dynamic_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_dynamic_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_dynamic_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_dynamic_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_dynamic_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_dynamic_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_dynamic_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_dynamic_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_dynamic_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_dynamic_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_fixed_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_fixed_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_fixed_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_fixed_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_fixed_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_fixed_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_fixed_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_fixed_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_fixed_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_fixed_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_fixed_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_fixed_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_fixed_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_queue_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_queue_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_queue_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_queue_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_queue_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_queue_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_queue_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_queue_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_65_queue_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ||
+| [`test_gen_array_reduce_65_queue_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_queue_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_65_queue_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_dynamic_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_dynamic_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_dynamic_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_dynamic_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_dynamic_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_dynamic_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_dynamic_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_dynamic_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_dynamic_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_dynamic_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_dynamic_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_dynamic_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_fixed_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_fixed_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_fixed_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_fixed_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_fixed_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_fixed_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_fixed_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_fixed_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_fixed_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_fixed_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_fixed_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_fixed_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_fixed_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_queue_signed_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_signed_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_queue_signed_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_signed_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_queue_signed_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_signed_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_queue_signed_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_signed_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_queue_signed_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_signed_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_queue_signed_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_signed_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_queue_unsigned_known_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_queue_unsigned_known_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_queue_unsigned_known_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 | Verilator 5.054 ||
+| [`test_gen_array_reduce_9_queue_unsigned_xz_direct`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_direct.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_queue_unsigned_xz_narrow`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_narrow.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
+| [`test_gen_array_reduce_9_queue_unsigned_xz_widen`](../../tests/gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_widen.sv) |実行時の配列縮約は要素型か変換後の型を使う| 7.12.3 6.24.1 20.6.2 |規格のみ| x/z |
 
 <a id="generated-by-generatorswide_pathspy"></a>
 

@@ -1,0 +1,4 @@
+count=5 first=<ALPHA> last=<ECHO>
+current=10010 <ALPHA>
+ahead=00001 <DELTA>
+behind=01111 <CHARLIE>

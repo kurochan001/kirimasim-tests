@@ -1,0 +1,5 @@
+sum width=33 value=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+product width=33 value=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+and width=33 value=000000000000000100000000000000001
+or width=33 value=111111111111111101111111111111111
+xor width=33 value=x0010110011111100111010111110x110

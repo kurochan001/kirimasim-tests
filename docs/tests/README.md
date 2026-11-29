@@ -15,8 +15,8 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 3 | [Design and verification building blocks](ch3.md) | 166 | 48 |
 | 4 | [Scheduling semantics](ch4.md) | 487 | 386 |
 | 5 | [Lexical conventions](ch5.md) | 533 | 415 |
-| 6 | [Data types](ch6.md) | 1117 | 457 |
-| 7 | [Aggregate data types](ch7.md) | 1333 | 796 |
+| 6 | [Data types](ch6.md) | 1189 | 529 |
+| 7 | [Aggregate data types](ch7.md) | 1593 | 1056 |
 | 8 | [Classes](ch8.md) | 517 | 138 |
 | 9 | [Processes](ch9.md) | 494 | 233 |
 | 10 | [Assignment statements](ch10.md) | 954 | 705 |
@@ -30,7 +30,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 18 | [Constrained random value generation](ch18.md) | 302 | 57 |
 | 19 | [Functional coverage](ch19.md) | 260 | 50 |
 | 20 | [Utility system tasks and system functions](ch20.md) | 723 | 392 |
-| 21 | [Input/output system tasks and system functions](ch21.md) | 1155 | 892 |
+| 21 | [Input/output system tasks and system functions](ch21.md) | 1283 | 1020 |
 | 22 | [Compiler directives](ch22.md) | 1332 | 1206 |
 | 23 | [Modules and hierarchy](ch23.md) | 528 | 241 |
 | 24 | [Programs](ch24.md) | 225 | 171 |

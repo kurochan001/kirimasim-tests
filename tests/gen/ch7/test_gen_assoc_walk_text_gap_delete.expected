@@ -1,0 +1,10 @@
+before size=4
+first=1 key=<A> value=52
+last=1 key=<z> value=63
+next=1 key=<z> value=63
+prev=1 key=<aZ> value=41
+after size=3
+first=1 key=<A> value=52
+last=1 key=<z> value=63
+next=1 key=<z> value=63
+prev=1 key=<aZ> value=41

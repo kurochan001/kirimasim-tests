@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1117本で、そのうち457本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1189本で、そのうち529本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -692,6 +692,87 @@
 | --- | --- | --- | --- | --- |
 | [`test_gen_combo_event_automatic_scalar_control_capture`](../../tests/gen/ch6/test_gen_combo_event_automatic_scalar_control_capture.sv) |自動イベントハンドルは独立していて、フォークオーナーが戻ってきた後も生き残ります。| 6.21 6.8 6.17 9.3.2 15.5.2 15.5.5.2 |規格のみ||
 | [`test_gen_combo_event_automatic_struct_capture`](../../tests/gen/ch6/test_gen_combo_event_automatic_struct_capture.sv) |自動イベントハンドルは独立していて、フォークオーナーが戻ってきた後も生き残ります。| 6.21 6.8 6.17 9.3.2 15.5.2 15.5.5.2 7.2.2 |規格のみ||
+
+<a id="generated-by-generatorsenum_navigation_edgespy"></a>
+
+## `generators/enum_navigation_edges.py`が生成
+
+テスト72本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_enum_nav_17_bit_first_many`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_17_bit_last_many`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_bit_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_17_bit_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_logic_first_many`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_logic_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_logic_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_logic_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_17_logic_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_17_logic_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ| x/z |
+| [`test_gen_enum_nav_17_logic_last_many`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_logic_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_17_logic_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_17_logic_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_33_bit_first_many`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_last_many`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_bit_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_33_bit_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_33_logic_first_many`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_33_logic_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_33_logic_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_33_logic_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_33_logic_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_33_logic_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ| x/z |
+| [`test_gen_enum_nav_33_logic_last_many`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_33_logic_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_33_logic_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_33_logic_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_first_many`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_5_bit_last_many`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_bit_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_5_bit_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_logic_first_many`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_logic_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_logic_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_logic_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_5_logic_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_5_logic_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ| x/z |
+| [`test_gen_enum_nav_5_logic_last_many`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_logic_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_5_logic_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_5_logic_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_65_bit_first_many`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_last_many`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_bit_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_bit_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ||
+| [`test_gen_enum_nav_65_logic_first_many`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_first_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_65_logic_first_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_first_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_65_logic_first_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_first_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_65_logic_invalid_many`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_invalid_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_65_logic_invalid_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_invalid_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_enum_nav_65_logic_invalid_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_invalid_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 |規格のみ| x/z |
+| [`test_gen_enum_nav_65_logic_last_many`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_last_many.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_65_logic_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
+| [`test_gen_enum_nav_65_logic_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
 
 <a id="generated-by-generatorsintegral_real_contextspy"></a>
 

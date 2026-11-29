@@ -1,0 +1,5 @@
+sum width=6 value=101010
+product width=6 value=000111
+and width=6 value=000001
+or width=6 value=111111
+xor width=6 value=101110
