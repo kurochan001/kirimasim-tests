@@ -741,33 +741,55 @@ explains the scope, results and reproduction commands; the
 
 The tests under `tests/gen/` are written by the generators in `generators/`.
 Each generator has a reference model of the clauses it tests, written from the
-standard in Python without the help of any simulator, which gives the expected
-outputs, and it writes many small variations of one kind of test:
+standard in Python. The model computes the expected outputs for many small
+variations of a test.
+
+![The Python generator writes the test and expected output. Fixed simulator releases check those files and matching cases receive release tokens in the regenerated metadata.](docs/diagrams/generated-test-flow.en.svg)
 
 The [generator catalog](docs/generators.md) lists every current generator, its test count, chapters and observation scope. Counts and both language versions are generated from current metadata.
 
 The docstring of each generator says which rules its model follows and which
-combinations it leaves out because the standard does not decide them. A
-change goes into the generator, not into the generated files:
+combinations it leaves out because the standard does not decide them. Make
+changes in the generator and regenerate its files.
 
 ```sh
 python3 generators/generate.py            # write tests/gen/
 python3 generators/generate.py --check    # check that tests/gen/ is up to date
 ```
 
-Then update the tables of this README and the catalog as for any new test
-(see "Contributing").
+The runner JSON files confirm which releases match the model's output.
+`generators/record_oracles.py` records matching Icarus 13.0 and Verilator
+5.052 or 5.054 releases in `generators/oracles.txt`. The tool updates entries
+only for the supplied simulators and selected cases. For Verilator, run the
+same cases twice with seeds 1 and 73. A match requires success in both runs.
+Cases that depend on X/Z receive no Verilator token. `:oracle: spec` means
+the standard-derived model supplies the expectation and no simulator release
+is recorded for that case. Use the applicable clause to resolve differences.
 
-As for other tests, the expected outputs are then run with Icarus Verilog 13.0
-and Verilator 5.052, and `generators/record_oracles.py` records which of them
-produce them in `generators/oracles.txt`, from which `:oracle:` is written. A
-test that neither release produces follows the model alone (`:oracle: spec`);
-where the model and a simulator differ, the clause decides, as above.
-Generated tests added while the pin moves from 5.052 to 5.054 have
-`verilator@5.054` in `generators/oracles.txt` when Verilator 5.054 produced their
-output. `generators/record_oracles.py` records the token of the release that
-the results come from (5.052 or 5.054), and adds or removes only the tokens of
-the simulators given, for the tests in their results.
+To preview changes to the release tokens for one case, set `IVERILOG_BIN` to the
+directory containing Icarus 13.0's tools and `VERILATOR_TOOL` to the
+Verilator 5.054 executable. Run these commands from the repository root.
+
+```sh
+test_file=tests/gen/ch20/test_gen_clog2_limits_w65_signed_variable_top.sv
+python3 tools/run_icarus.py --iverilog-bin "$IVERILOG_BIN" --json out/oracle-icarus.json "$test_file"
+for seed in 1 73; do
+  python3 tools/run_verilator.py --verilator "$VERILATOR_TOOL" --seed "$seed" \
+    --json "out/oracle-verilator-$seed.json" "$test_file"
+done
+python3 generators/record_oracles.py --icarus out/oracle-icarus.json \
+  --verilator out/oracle-verilator-1.json out/oracle-verilator-73.json --dry-run
+```
+
+Read the per-test `status` in the Verilator result JSON. The runner's terminal
+tally counts entries pinned to 5.052, so this 5.054 example can print `0/0`
+with a `pass` in the JSON.
+
+Apply the reviewed changes by removing `--dry-run`, then regenerate the tests
+and update the README tables and catalogs. If you are saving execution evidence
+for the final files, run them again after regeneration. An oracle metadata edit
+also changes the input fingerprint. [Contributing](#contributing) ·
+[Comparing run snapshots](docs/nightly-results.en.md#compare-run-snapshots)
 
 <a id="スイートの実行"></a>
 
@@ -922,13 +944,14 @@ Use a private profile with strict LRM checking enabled for every Ghost run,
 including single-test reproductions. The same rule applies to Nightly's `GHOST_PROFILE`.
 
 ```sh
-python3 tools/run_ghost.py --simulator /path/to/private/simulator \
+python3 tools/run_ghost.py --simulator /path/to/sukimasim \
   --profile /path/to/private-strict-profile.json --include /path/to/include -j 8 \
   --json out/ghost.json
 ```
 
-Ghost is a temporary alias for an unreleased simulator. The private runtime
-profile supplies `arguments`, `environment`, `include_subdirs`, `trailer`,
+Ghost is the runner's label for the configured simulator. In the sukimasim
+runs recorded here, it refers to the selected sukimasim build. The private
+runtime profile supplies `arguments`, `environment`, `include_subdirs`, `trailer`,
 `banner_pattern` and `severity_pattern`; it stays outside this repository.
 The runner uses the common `:expected_stdout:`, checks exit codes and required
 diagnostics, and compiles DPI/VPI C sources into shared libraries. Every non-formal test
@@ -937,6 +960,8 @@ messages are removed as the profile specifies, while test output is kept.
 Only generic failure reasons and a hash identifying the executable enter
 public results. The executable's version and private diagnostics stay private.
 If the executable or profile changes during a run, its results are discarded.
+Use the simulator commit and binary hash to identify the build when replaying
+a result. [Comparing run snapshots](docs/nightly-results.en.md#compare-run-snapshots)
 
 The nightly job reads `GHOST_REPOSITORY`, `GHOST_DEPLOY_KEY`,
 `GHOST_PARSER_REPOSITORY`, `GHOST_PARSER_REF`, `GHOST_PARSER_PATH`,

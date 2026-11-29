@@ -639,6 +639,8 @@ oracleメタデータやシミュレータ実行確認率は変更しません�
 `tests/gen/`は`generators/`の生成器が作ります。各生成器には、シミュレータを使わず
 規格からPythonで書いた参照モデルがあり、期待出力を計算して、一つの種類の小さな変形を多数作ります。
 
+![Pythonの生成器がテストと期待出力を作る。固定版のシミュレータで照合し、一致した版を再生成後のメタデータに記録する。](docs/diagrams/generated-test-flow.ja.svg)
+
 [生成器カタログ](docs/generators.ja.md)に、現在の全生成器、テスト本数、章、観測範囲をまとめています。本数と両言語の資料は、現在のメタデータから生成します。
 
 各生成器のdocstringに、従う規則と、規格が結果を定めないため除いた組合せを記載しています。
@@ -649,13 +651,37 @@ python3 generators/generate.py            # tests/gen/を生成
 python3 generators/generate.py --check    # 生成内容が最新か検査
 ```
 
-その後は通常のテスト追加と同じく、両言語のREADMEの表とカタログを更新します（「変更への参加」を参照）。
-他のテストと同様にIcarus Verilog 13.0とVerilator 5.052で期待出力を確認し、
-`generators/record_oracles.py`が再現できたリリースを`generators/oracles.txt`に記録します。
-そこから`:oracle:`を書き出します。どちらも再現しないものはモデルだけが根拠の`:oracle: spec`です。
-固定版を5.052から5.054へ移す間に追加した生成テストは、Verilator 5.054で確認したものに
-`verilator@5.054`を`generators/oracles.txt`へ記録しています。`generators/record_oracles.py`は、渡した結果の版（5.052か5.054）の印を記録し、渡したシミュレータの印だけを、その結果にあるテストについて付け外しします。
-モデルとシミュレータが異なる場合は、ここでも条項で判断します。
+ランナーの結果 JSON は、参照モデルの出力と一致した版を示します。
+`generators/record_oracles.py` は、一致した Icarus 13.0 と Verilator 5.052 または 5.054 を
+`generators/oracles.txt` に記録します。更新対象は、渡したシミュレータとテストだけです。
+Verilator は同じテストを seed 1 と 73 で実行し、
+両方で成功したものを確認します。X/Z に依存するケースには Verilator の印を付けません。
+`:oracle: spec` は、規格に基づくモデルが期待値の根拠であることを示します。
+モデルとシミュレータが異なる場合は、該当する条項で判断します。
+
+1件で記録内容を確認するには、Icarus 13.0 の実行ファイルがあるディレクトリを
+`IVERILOG_BIN`、Verilator 5.054 の実行ファイルを `VERILATOR_TOOL` に設定し、
+リポジトリのルートで次のコマンドを実行します。
+
+```sh
+test_file=tests/gen/ch20/test_gen_clog2_limits_w65_signed_variable_top.sv
+python3 tools/run_icarus.py --iverilog-bin "$IVERILOG_BIN" --json out/oracle-icarus.json "$test_file"
+for seed in 1 73; do
+  python3 tools/run_verilator.py --verilator "$VERILATOR_TOOL" --seed "$seed" \
+    --json "out/oracle-verilator-$seed.json" "$test_file"
+done
+python3 generators/record_oracles.py --icarus out/oracle-icarus.json \
+  --verilator out/oracle-verilator-1.json out/oracle-verilator-73.json --dry-run
+```
+
+Verilator の合否は結果 JSON のケース別 `status` で確認します。
+端末の集計は 5.052 の印が付いたテストを数えるため、この 5.054 の例では JSON が `pass` でも
+`0/0` と表示されることがあります。
+
+内容を確認したら `--dry-run` を外して記録し、テストを再生成して README の表とカタログを更新します。
+最終版の実行証跡を保存する場合は、再生成後のファイルをもう一度実行します。
+`:oracle:` のメタデータだけが変わった場合も、入力の指紋は変わります。
+[変更への参加](#contributing) · [修正前後の実行の比較](docs/nightly-results.md#compare-run-snapshots)
 
 <a id="running-the-suite"></a>
 
@@ -782,12 +808,13 @@ Ghost のテストは、1件だけの再現実行も含め、毎回 LRM の厳�
 Nightly の `GHOST_PROFILE` にも同じ設定を使います。
 
 ```sh
-python3 tools/run_ghost.py --simulator /path/to/private/simulator \
+python3 tools/run_ghost.py --simulator /path/to/sukimasim \
   --profile /path/to/private-strict-profile.json --include /path/to/include -j 8 \
   --json out/ghost.json
 ```
 
-Ghostは、公開前のシミュレータが当面使う仮名です。非公開の実行プロファイルに
+Ghost は、設定したシミュレータをランナーで表示する名前です。このリポジトリの sukimasim の記録では、
+実行に使った sukimasim のビルドを指します。非公開の実行プロファイルに
 `arguments`、`environment`、`include_subdirs`、`trailer`、`banner_pattern`、
 `severity_pattern`を指定し、このリポジトリの外に置きます。
 共通の`:expected_stdout:`を使い、終了コードと必要な診断も確認します。
@@ -795,6 +822,8 @@ DPI/VPIのCコードは共有ライブラリにビルドします。formal以外
 プロファイルに従ってツール自身のバナーとseverityメッセージを除き、テストの出力は残します。
 公開結果に含めるのは、一般化した不一致理由と、実行ファイルを識別するハッシュです。
 実行ファイルの版表示と内部の診断は公開しません。実行中に実行ファイルやプロファイルが変わった場合、結果は破棄します。
+再実行時は、シミュレータのコミットと実行ファイルのハッシュでビルドを特定します。
+[修正前後の実行の比較](docs/nightly-results.md#compare-run-snapshots)
 
 NightlyはリポジトリのSecretsから`GHOST_REPOSITORY`、`GHOST_DEPLOY_KEY`、
 `GHOST_PARSER_REPOSITORY`、`GHOST_PARSER_REF`、`GHOST_PARSER_PATH`、

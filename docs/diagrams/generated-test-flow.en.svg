@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 438" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Generated tests and oracle evidence</title>
+  <desc id="desc">A Python generator uses the standard to produce SystemVerilog source and expected output. Run pinned simulators on those files, record releases that match, and regenerate metadata and catalogs.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5b7088"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="436" rx="22" fill="#f4f7fb" stroke="#c7d3df" stroke-width="2"/>
+  <g fill="none" stroke="#5b7088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M440 87 V108 H224 V127" marker-end="url(#arrow)"/>
+    <path d="M440 108 H656 V127" marker-end="url(#arrow)"/>
+    <path d="M224 206 V226 H440 V245" marker-end="url(#arrow)"/>
+    <path d="M656 206 V226 H440"/>
+    <path d="M440 328 V346" marker-end="url(#arrow)"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif">
+    <rect x="216" y="20" width="448" height="67" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="440" y="49" font-size="23" font-weight="700" fill="#172d46">Python generator</text>
+    <text x="440" y="73" font-size="17" fill="#314b65">Uses rules from the standard</text>
+    <rect x="40" y="133" width="368" height="73" rx="12" fill="#fff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="224" y="166" font-size="23" font-weight="700" fill="#172d46">SystemVerilog stimulus</text>
+    <text x="224" y="190" font-size="17" fill="#314b65">.sv file</text>
+    <rect x="472" y="133" width="368" height="73" rx="12" fill="#fff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="656" y="166" font-size="23" font-weight="700" fill="#172d46">Expected output</text>
+    <text x="656" y="190" font-size="17" fill="#314b65">.expected file from the Python model</text>
+    <rect x="216" y="251" width="448" height="77" rx="12" fill="#fff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="440" y="283" font-size="23" font-weight="700" fill="#172d46">Run pinned simulators</text>
+    <text x="440" y="309" font-size="17" fill="#314b65">Save results with --json</text>
+    <rect x="216" y="352" width="448" height="66" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="440" y="380" font-size="23" font-weight="700" fill="#172d46">Record confirmed releases</text>
+    <text x="440" y="404" font-size="17" fill="#314b65">Regenerate :oracle: and the catalogs</text>
+  </g>
+</svg>

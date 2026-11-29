@@ -8,6 +8,8 @@
 - The suite has reviewed test mappings for **all 12,332 IEEE 1800-2023 requirements (100%)**. Saved execution evidence covers 11,204 requirements across environments, including 6,462 reproducible with public tools. [Summary JSON](coverage/behavior-summary.json) · [How to read the summary](docs/behavior-coverage-summary.en.md)
 - The Nightly run at `fcaeb425` failed to build Ghost and Lyra and skipped Lyra execution. The Icarus, Verilator, kirimasim, and publication jobs succeeded. [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463)
 
+<a id="ghost-triage"></a>
+
 ## Ghost failure triage
 
 ### November 30 run of newly added tests
@@ -74,7 +76,7 @@ python3 -m unittest discover -s tools -p 'test_*.py'
 
 After changing tests, regenerate the affected reports with their `--update` commands. After editing paired handwritten documents, run `python3 tools/documentation_languages.py --record`. Ghost replays require an accessible executable and strict runtime profile. Individual records identify the portions reproducible with public tools. [Evidence and replay instructions](coverage/README.en.md) · [CI workflow](.github/workflows/check.yml)
 
-For a focused replay of one case from #92 and its control, set `GHOST_BIN`, `GHOST_INCLUDE`, and `GHOST_PROFILE` to local paths. Use separate `--json` destinations for the before and after runs so you can compare both results.
+For a focused replay of one case from #92 and its control, set `GHOST_BIN`, `GHOST_INCLUDE`, and `GHOST_PROFILE` to local paths. Use separate `--json` destinations for the before and after runs. Check input and runner fingerprints before comparing verdicts. [Comparing run snapshots](docs/nightly-results.en.md#compare-run-snapshots)
 
 ```sh
 python3 tools/run_ghost.py --simulator "$GHOST_BIN" --include "$GHOST_INCLUDE" \

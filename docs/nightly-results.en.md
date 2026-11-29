@@ -286,6 +286,18 @@ Use the [README statistics](../README.md#contents) and [catalog](tests/README.md
 
 The Match percentage counts matching tests for that simulator. It is not coverage of every IEEE 1800-2023 behavior; requirement coverage requires reviewed stimulus/expectation links to the registry.
 
+<a id="compare-run-snapshots"></a>
+
+### Comparing results before and after a simulator fix
+
+![Compare the before and after JSON files by test ID, input hash, runner and settings. Read verdict changes for comparable cases and record changed or missing cases separately.](diagrams/run-comparison.en.svg)
+
+1. Run the same test selection on both builds. Save each run to a separate `--json` file and record the suite commit and each simulator revision. Hold the runner, launch settings and any seeds constant. For Ghost, `configuration.profile_sha256` identifies the runtime profile and `configuration.binary_sha256` identifies the executable.
+2. In both JSON files, compare `runner_sha256` and the test entries under `tests`. For each common test ID, require the same `inputs_sha256`. Exclude results if `runner_changed` or `inputs_changed` is true. The input fingerprint covers the design, expected outputs and related inputs such as includes. List missing entries and changed inputs separately before comparing results.
+3. Count `fail` → `pass` and `pass` → `fail` among the comparable cases. Report the tested selection and its size alongside the counts. For a targeted replay, keep the full Nightly results as a separate record.
+
+The handoff records an added-test run of 3,936 cases and the two issues that account for its 58 failures. [Ghost failure triage](../HANDOFF.md#ghost-triage)
+
 <a id="要求カバレッジを確認する場所"></a>
 
 ## Where to find requirement coverage

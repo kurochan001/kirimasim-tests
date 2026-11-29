@@ -8,6 +8,8 @@
 - IEEE 1800-2023 の要件とテストの対応付けは **12,332 / 12,332件（100%）** です。保存済みの実行証跡は全環境で11,204件、公開ツールで再現可能な範囲は6,462件です。[集計JSON](coverage/behavior-summary.json) · [集計の読み方](docs/behavior-coverage-summary.md)
 - コミット `fcaeb425` の Nightly では Ghost と Lyra のビルドジョブが失敗し、Lyra の実行はスキップされました。Icarus、Verilator、kirimasim のジョブと結果公開は成功しました。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463)
 
+<a id="ghost-triage"></a>
+
 ## Ghost のFail調査
 
 ### 11月30日の追加テスト実行
@@ -74,7 +76,7 @@ python3 -m unittest discover -s tools -p 'test_*.py'
 
 テスト追加時は、対応する生成コマンドを `--update` で実行します。手書きの日英文書を更新した場合は `python3 tools/documentation_languages.py --record` で記録を更新します。Ghostの再実行にはアクセス可能な実行ファイルと strict プロファイルが必要です。公開ツールだけで再現できる範囲は各記録に記載しています。[検証記録と再実行手順](coverage/README.md) · [CIの定義](.github/workflows/check.yml)
 
-#92 の対象と対照を絞って再実行する場合は、`GHOST_BIN`、`GHOST_INCLUDE`、`GHOST_PROFILE` に手元のパスを設定してから実行します。変更前後で `--json` の出力先を変え、差分を照合します。
+#92 の対象と対照を絞って再実行する場合は、`GHOST_BIN`、`GHOST_INCLUDE`、`GHOST_PROFILE` に手元のパスを設定してから実行します。変更前後で `--json` の出力先を変え、入力とランナーの指紋を揃えて合否を比較します。[修正前後の実行の比較](docs/nightly-results.md#compare-run-snapshots)
 
 ```sh
 python3 tools/run_ghost.py --simulator "$GHOST_BIN" --include "$GHOST_INCLUDE" \
