@@ -131,34 +131,43 @@ class SampledValueTests(unittest.TestCase):
 
 
 class M4IntegrationTests(unittest.TestCase):
+    @staticmethod
+    def audited_sources(m4):
+        return set(json.loads(m4.MANIFEST.read_text(encoding="utf-8")))
+
     def test_all_outputs_generated_before_first_expectation_read(self):
         from sva_reference import m4
         original_read, original_generate = Path.read_text, m4.generate
-        generated = []
+        audited = self.audited_sources(m4)
+        generated = set()
         def generate(test, **kwargs):
             item = original_generate(test, **kwargs)
-            generated.append(test)
+            generated.add(test)
             return item
         def read(path, *args, **kwargs):
             if path.suffix == ".expected":
-                self.assertEqual(len(generated), 8)
+                self.assertEqual(generated, audited)
             return original_read(path, *args, **kwargs)
         with mock.patch.object(m4, "generate", generate), mock.patch.object(Path, "read_text", read):
             result = m4.run()
-        self.assertEqual(result["counts"], {"deferred": 59, "match": 8})
+        self.assertEqual(result["counts"], {"deferred": 59, "match": len(audited)})
 
     def test_emit_only_never_opens_expected_and_writes_evidence(self):
         from sva_reference import m4
         original = Path.read_text
+        audited = self.audited_sources(m4)
+        stems = {Path(test).stem for test in audited}
         def read(path, *args, **kwargs):
             if path.suffix == ".expected":
                 raise AssertionError("M4 generation read expected output")
             return original(path, *args, **kwargs)
         with tempfile.TemporaryDirectory() as directory, mock.patch.object(Path,"read_text",read):
             result = m4.run(emit_only=True, output_dir=directory)
-            self.assertEqual(result["counts"], {"deferred": 59, "generated": 8})
-            self.assertEqual(len(list(Path(directory).glob("*.actual"))), 8)
-            self.assertEqual(len(list(Path(directory).glob("*.events.json"))), 8)
+            self.assertEqual(result["counts"], {"deferred": 59, "generated": len(audited)})
+            self.assertEqual({p.name for p in Path(directory).glob("*.actual")},
+                             {name + ".actual" for name in stems})
+            self.assertEqual({p.name for p in Path(directory).glob("*.events.json")},
+                             {name + ".events.json" for name in stems})
 
     def test_region_separation_survives_nba_stimulus(self):
         from sva_reference import m4
@@ -204,7 +213,7 @@ class M4IntegrationTests(unittest.TestCase):
         from sva_reference import m4
         with mock.patch.object(m4.survey,"candidates",return_value=[]):
             rows=m4.inventory()
-        self.assertEqual(len(rows), 8)
+        self.assertEqual({row["test"] for row in rows}, self.audited_sources(m4))
         self.assertTrue(all(row["status"]=="unhandled" for row in rows))
 
     def test_generated_crosses_have_explicit_hashed_deferrals_not_successes(self):

@@ -3,6 +3,8 @@
   "draft_model": "google/madlad400-3b-mt",
   "draft_model_revision": "fa184c675da0b5c9e1c8694fccd4e12e2d422094",
   "translations": {
+    "String edits and substring extraction respect index boundaries": "文字の書き換えと部分文字列の抽出は添字の範囲に従う",
+    "Nested tagged patterns bind payloads only on a successful match": "入れ子のタグ付きパターンは照合が成功した場合に値を束縛する",
     "Overlapping ZXQPH0QXZ slices copy values in declaration order": "重複するZXQPH0QXZ配列のスライス間で宣言順に値をコピーする",
     "File repositioning cancels pushback on only the moved descriptor": "ファイル位置を変更した記述子のプッシュバックだけを解除する",
     "Gated past histories skip disabled clock ticks independently": "ゲートごとに無効なクロックイベントを除いて過去のサンプルを参照する",

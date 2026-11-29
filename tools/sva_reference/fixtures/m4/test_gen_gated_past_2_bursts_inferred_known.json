@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "protocol": "sva-reference-m0-v1",
+  "producer": "iverilog@13.0",
+  "inputs_sha256": "b0cb4c3ad4dbb585dc2d8ab51da9a3cc60d5cd59acf2d5176403fc88368171e6",
+  "signals": [
+    "test_gen_gated_past_2_bursts_inferred_known.data",
+    "test_gen_gated_past_2_bursts_inferred_known.gate_a",
+    "test_gen_gated_past_2_bursts_inferred_known.gate_b"
+  ],
+  "trace": {
+    "timescale": "1ns",
+    "clock": "test_gen_gated_past_2_bursts_inferred_known.clk",
+    "edge": "posedge",
+    "widths": {
+      "test_gen_gated_past_2_bursts_inferred_known.data": 8,
+      "test_gen_gated_past_2_bursts_inferred_known.gate_a": 1,
+      "test_gen_gated_past_2_bursts_inferred_known.gate_b": 1
+    },
+    "ticks": [
+      {
+        "time": 2,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "00110001",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "00110001",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 5,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "10100110",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "10100110",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 8,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "10110000",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "10110000",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 11,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "00001101",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "00001101",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 14,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "11100101",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "11100101",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 17,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "01000111",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "01000111",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 20,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "10001100",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "10001100",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 23,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "01011011",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "01011011",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 26,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "11110010",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "11110010",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 29,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "01101001",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "01101001",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 32,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "11010111",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "11010111",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "1",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 35,
+        "sampled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "00010100",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_2_bursts_inferred_known.data": "00010100",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_a": "0",
+          "test_gen_gated_past_2_bursts_inferred_known.gate_b": "1"
+        }
+      }
+    ],
+    "end_time": 36
+  },
+  "projection": {
+    "protocol": "m4-static-sampled-v1",
+    "source_sha256": "073eb73998d0532dbb5a61d4c54fea0c290f13882814c517c2aef29a4c829f2a",
+    "projection_sha256": "a6f7c090b07bb3b06afc5365cf8a26b72e8e5f7c079609456021b700d72be69a",
+    "clock": "test_gen_gated_past_2_bursts_inferred_known.clk",
+    "edge": "posedge",
+    "signals": [
+      "test_gen_gated_past_2_bursts_inferred_known.data",
+      "test_gen_gated_past_2_bursts_inferred_known.gate_a",
+      "test_gen_gated_past_2_bursts_inferred_known.gate_b"
+    ],
+    "types": {
+      "data": {
+        "width": 8,
+        "signed": false,
+        "two_state": true,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_a": {
+        "width": 1,
+        "signed": false,
+        "two_state": true,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_b": {
+        "width": 1,
+        "signed": false,
+        "two_state": true,
+        "lsb": 0,
+        "ascending": false
+      }
+    },
+    "defaults": {
+      "data": {
+        "bits": "11010011",
+        "signed": false,
+        "fill": false,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_a": {
+        "bits": "0",
+        "signed": false,
+        "fill": false,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_b": {
+        "bits": "0",
+        "signed": false,
+        "fill": false,
+        "lsb": 0,
+        "ascending": false
+      }
+    },
+    "current_mode": null
+  }
+}

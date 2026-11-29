@@ -76,13 +76,13 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **18188 tests** in 38 chapters. 10375 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **18316 tests** in 38 chapters. 10503 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 9571 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3230 |
-| The standard only, with no fixed-release simulator oracle recorded | 5387 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3294 |
+| The standard only, with no fixed-release simulator oracle recorded | 5451 |
 
 4270 tests depend on x or z values (`:fourstate: yes`). 983 tests include C code. 253 use DPI (`:dpi_c:`) and 734 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
@@ -91,13 +91,13 @@ The suite has **18188 tests** in 38 chapters. 10375 of them are generated. The [
 | 3 | Design and verification building blocks | 166 | 123 | 15 | 28 |
 | 4 | Scheduling semantics | 487 | 446 | 8 | 33 |
 | 5 | Lexical conventions | 533 | 447 | 31 | 55 |
-| 6 | Data types | 1053 | 664 | 191 | 198 |
+| 6 | Data types | 1117 | 664 | 255 | 198 |
 | 7 | Aggregate data types | 1333 | 327 | 547 | 459 |
 | 8 | Classes | 517 | 78 | 282 | 157 |
 | 9 | Processes | 494 | 353 | 58 | 83 |
 | 10 | Assignment statements | 954 | 647 | 115 | 192 |
 | 11 | Operators and expressions | 2734 | 2026 | 241 | 467 |
-| 12 | Procedural programming statements | 376 | 216 | 82 | 78 |
+| 12 | Procedural programming statements | 440 | 216 | 82 | 142 |
 | 13 | Tasks and functions (subroutines) | 812 | 335 | 299 | 178 |
 | 14 | Clocking blocks | 174 |  | 103 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 3 | 69 | 146 |

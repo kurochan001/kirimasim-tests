@@ -163,6 +163,8 @@ def action_events(module, trace):
 
 def _printf(format_string, arguments):
     items = iter(arguments)
+    conversion_pattern = r"%%|%0[1-9][0-9]*d|%0?[bds]"
+
     def replace(match):
         if match[0] == "%%":
             return "%"
@@ -176,11 +178,14 @@ def _printf(format_string, arguments):
                 raise Unsupported("binary display requires a declared bit width")
             return value.bits
         if conversion == "d":
-            return str(value.integer() if isinstance(value, Bits) else int(value))
+            integer = value.integer() if isinstance(value, Bits) else int(value)
+            width = match[0][2:-1] if match[0].startswith("%0") else ""
+            return str(integer).zfill(int(width)) if width else str(integer)
         return str(value)
-    if re.search(r"%(?!%|0?[bds])", format_string):
+
+    if "%" in re.sub(conversion_pattern, "", format_string):
         raise Unsupported("unhandled pilot display conversion")
-    result = re.sub(r"%%|%0?[bds]", replace, format_string)
+    result = re.sub(conversion_pattern, replace, format_string)
     if next(items, None) is not None:
         raise Unsupported("too many display arguments")
     return result

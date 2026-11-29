@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1053本で、そのうち393本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1117本で、そのうち457本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -924,6 +924,79 @@
 | [`test_gen_real_round_zero_pos_assign`](../../tests/gen/ch6/test_gen_real_round_zero_pos_assign.sv) |実数からの変換はちょうど中間の値をゼロから遠い側に丸める| 6.12.1 20.5 6.24.1 | Icarus Verilog 13.0 ||
 | [`test_gen_real_round_zero_pos_constant`](../../tests/gen/ch6/test_gen_real_round_zero_pos_constant.sv) |実数からの変換はちょうど中間の値をゼロから遠い側に丸める| 6.12.1 20.5 6.24.1 | Verilator 5.054 ||
 | [`test_gen_real_round_zero_pos_nba`](../../tests/gen/ch6/test_gen_real_round_zero_pos_nba.sv) |実数からの変換はちょうど中間の値をゼロから遠い側に丸める| 6.12.1 20.5 6.24.1 10.4.2 | Icarus Verilog 13.0 ||
+
+<a id="generated-by-generatorsstring_character_windowspy"></a>
+
+## `generators/string_character_windows.py`が生成
+
+テスト64本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_string_window_empty_after_index_letter`](../../tests/gen/ch6/test_gen_string_window_empty_after_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_after_index_zero`](../../tests/gen/ch6/test_gen_string_window_empty_after_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_after_method_letter`](../../tests/gen/ch6/test_gen_string_window_empty_after_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_after_method_zero`](../../tests/gen/ch6/test_gen_string_window_empty_after_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_before_index_letter`](../../tests/gen/ch6/test_gen_string_window_empty_before_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_before_index_zero`](../../tests/gen/ch6/test_gen_string_window_empty_before_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_before_method_letter`](../../tests/gen/ch6/test_gen_string_window_empty_before_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_before_method_zero`](../../tests/gen/ch6/test_gen_string_window_empty_before_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_first_index_letter`](../../tests/gen/ch6/test_gen_string_window_empty_first_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_first_index_zero`](../../tests/gen/ch6/test_gen_string_window_empty_first_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_first_method_letter`](../../tests/gen/ch6/test_gen_string_window_empty_first_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_first_method_zero`](../../tests/gen/ch6/test_gen_string_window_empty_first_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_last_index_letter`](../../tests/gen/ch6/test_gen_string_window_empty_last_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_last_index_zero`](../../tests/gen/ch6/test_gen_string_window_empty_last_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_last_method_letter`](../../tests/gen/ch6/test_gen_string_window_empty_last_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_empty_last_method_zero`](../../tests/gen/ch6/test_gen_string_window_empty_last_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_after_index_letter`](../../tests/gen/ch6/test_gen_string_window_long_after_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_after_index_zero`](../../tests/gen/ch6/test_gen_string_window_long_after_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_after_method_letter`](../../tests/gen/ch6/test_gen_string_window_long_after_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_after_method_zero`](../../tests/gen/ch6/test_gen_string_window_long_after_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_before_index_letter`](../../tests/gen/ch6/test_gen_string_window_long_before_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_before_index_zero`](../../tests/gen/ch6/test_gen_string_window_long_before_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_before_method_letter`](../../tests/gen/ch6/test_gen_string_window_long_before_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_before_method_zero`](../../tests/gen/ch6/test_gen_string_window_long_before_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_first_index_letter`](../../tests/gen/ch6/test_gen_string_window_long_first_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_first_index_zero`](../../tests/gen/ch6/test_gen_string_window_long_first_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_first_method_letter`](../../tests/gen/ch6/test_gen_string_window_long_first_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_first_method_zero`](../../tests/gen/ch6/test_gen_string_window_long_first_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_last_index_letter`](../../tests/gen/ch6/test_gen_string_window_long_last_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_last_index_zero`](../../tests/gen/ch6/test_gen_string_window_long_last_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_last_method_letter`](../../tests/gen/ch6/test_gen_string_window_long_last_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_long_last_method_zero`](../../tests/gen/ch6/test_gen_string_window_long_last_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_after_index_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_after_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_after_index_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_after_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_after_method_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_after_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_after_method_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_after_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_before_index_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_before_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_before_index_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_before_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_before_method_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_before_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_before_method_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_before_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_first_index_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_first_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_first_index_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_first_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_first_method_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_first_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_first_method_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_first_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_last_index_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_last_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_last_index_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_last_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_last_method_letter`](../../tests/gen/ch6/test_gen_string_window_mixed_last_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_mixed_last_method_zero`](../../tests/gen/ch6/test_gen_string_window_mixed_last_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_after_index_letter`](../../tests/gen/ch6/test_gen_string_window_short_after_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_after_index_zero`](../../tests/gen/ch6/test_gen_string_window_short_after_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_after_method_letter`](../../tests/gen/ch6/test_gen_string_window_short_after_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_after_method_zero`](../../tests/gen/ch6/test_gen_string_window_short_after_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_before_index_letter`](../../tests/gen/ch6/test_gen_string_window_short_before_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_before_index_zero`](../../tests/gen/ch6/test_gen_string_window_short_before_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_before_method_letter`](../../tests/gen/ch6/test_gen_string_window_short_before_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_before_method_zero`](../../tests/gen/ch6/test_gen_string_window_short_before_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_first_index_letter`](../../tests/gen/ch6/test_gen_string_window_short_first_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_first_index_zero`](../../tests/gen/ch6/test_gen_string_window_short_first_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_first_method_letter`](../../tests/gen/ch6/test_gen_string_window_short_first_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_first_method_zero`](../../tests/gen/ch6/test_gen_string_window_short_first_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_last_index_letter`](../../tests/gen/ch6/test_gen_string_window_short_last_index_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_last_index_zero`](../../tests/gen/ch6/test_gen_string_window_short_last_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_last_method_letter`](../../tests/gen/ch6/test_gen_string_window_short_last_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+| [`test_gen_string_window_short_last_method_zero`](../../tests/gen/ch6/test_gen_string_window_short_last_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
 
 <a id="generated-by-generatorswide_cast_boundariespy"></a>
 

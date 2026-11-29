@@ -15,13 +15,13 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 3 | [Design and verification building blocks](ch3.md) | 166 | 48 |
 | 4 | [Scheduling semantics](ch4.md) | 487 | 386 |
 | 5 | [Lexical conventions](ch5.md) | 533 | 415 |
-| 6 | [Data types](ch6.md) | 1053 | 393 |
+| 6 | [Data types](ch6.md) | 1117 | 457 |
 | 7 | [Aggregate data types](ch7.md) | 1333 | 796 |
 | 8 | [Classes](ch8.md) | 517 | 138 |
 | 9 | [Processes](ch9.md) | 494 | 233 |
 | 10 | [Assignment statements](ch10.md) | 954 | 705 |
 | 11 | [Operators and expressions](ch11.md) | 2734 | 2150 |
-| 12 | [Procedural programming statements](ch12.md) | 376 | 173 |
+| 12 | [Procedural programming statements](ch12.md) | 440 | 237 |
 | 13 | [Tasks and functions (subroutines)](ch13.md) | 812 | 552 |
 | 14 | [Clocking blocks](ch14.md) | 174 | 72 |
 | 15 | [Interprocess synchronization and communication](ch15.md) | 218 | 133 |

@@ -1,6 +1,14 @@
 {
   "schema": 1,
   "scopes": {
+    "string_character_windows": {
+      "en": "64 string read, write, and substring cases using empty and nonempty strings, zero-byte writes, and valid or invalid indices",
+      "ja": "文字列の読み書きと部分文字列を64件で確認。空文字列、ゼロバイトの代入、範囲内外の添字を組み合わせる"
+    },
+    "nested_tag_patterns": {
+      "en": "64 tagged-union and structure pattern matches across packed and unpacked layouts, two pattern forms, and four payload widths",
+      "ja": "タグ付き共用体と構造体のパターン照合を64件で確認。パックとアンパック、名前付きと位置指定、4種類のペイロード幅を組み合わせる"
+    },
     "unpacked_slice_updates": {
       "en": "72 overlapping fixed unpacked array slice assignments across index directions, element sizes, nested rows, and scheduling modes",
       "ja": "固定アンパック配列の重複スライス代入72件。添字の方向、要素幅、入れ子の行、代入のタイミングを組み合わせて確認"

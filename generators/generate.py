@@ -172,6 +172,8 @@ import nonansi_port_slices
 import unpacked_slice_updates
 import file_pushback_isolation
 import gated_past_histories
+import string_character_windows
+import nested_tag_patterns
 import negative_power_controls
 import wide_value_boundaries
 import constant_power_controls
@@ -230,7 +232,8 @@ GENERATORS = [interaction_progmod, interaction_progif, interaction_simend, inter
               array_order_keys, foreach_ragged_arrays, string_argument_updates,
               assoc_locator_widths, real_rounding_contexts, stream_window_layouts,
               integral_real_contexts, keyed_array_patterns, nonansi_port_slices,
-              unpacked_slice_updates, file_pushback_isolation, gated_past_histories]
+              unpacked_slice_updates, file_pushback_isolation, gated_past_histories,
+              string_character_windows, nested_tag_patterns]
 
 
 def oracle_problems(generators) -> list[str]:

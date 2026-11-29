@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "protocol": "sva-reference-m0-v1",
+  "producer": "iverilog@13.0",
+  "inputs_sha256": "2cb249fb00c6c1c204fa409b2388f3c0e68ac47b43e0cfb069525197ca2ff2c5",
+  "signals": [
+    "test_gen_gated_past_1_overlap_inferred_known.data",
+    "test_gen_gated_past_1_overlap_inferred_known.gate_a",
+    "test_gen_gated_past_1_overlap_inferred_known.gate_b"
+  ],
+  "trace": {
+    "timescale": "1ns",
+    "clock": "test_gen_gated_past_1_overlap_inferred_known.clk",
+    "edge": "posedge",
+    "widths": {
+      "test_gen_gated_past_1_overlap_inferred_known.data": 8,
+      "test_gen_gated_past_1_overlap_inferred_known.gate_a": 1,
+      "test_gen_gated_past_1_overlap_inferred_known.gate_b": 1
+    },
+    "ticks": [
+      {
+        "time": 2,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "00110001",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "00110001",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 5,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "10100110",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "10100110",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 8,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "10110000",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "10110000",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 11,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "00001101",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "00001101",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 14,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "11100101",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "11100101",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 17,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "01000111",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "01000111",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 20,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "10001100",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "10001100",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 23,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "01011011",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "01011011",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 26,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "11110010",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "11110010",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 29,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "01101001",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "01101001",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        }
+      },
+      {
+        "time": 32,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "11010111",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "11010111",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "0",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "1"
+        }
+      },
+      {
+        "time": 35,
+        "sampled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "00010100",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        },
+        "settled": {
+          "test_gen_gated_past_1_overlap_inferred_known.data": "00010100",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_a": "1",
+          "test_gen_gated_past_1_overlap_inferred_known.gate_b": "0"
+        }
+      }
+    ],
+    "end_time": 36
+  },
+  "projection": {
+    "protocol": "m4-static-sampled-v1",
+    "source_sha256": "768ed217dd45307e951074e14438f84cf8874db43d96657a0f48898ddc4557a8",
+    "projection_sha256": "03e07b32232c4dc096eb52c26972e504488b50ea6d7dd0ce29597ab13f00e002",
+    "clock": "test_gen_gated_past_1_overlap_inferred_known.clk",
+    "edge": "posedge",
+    "signals": [
+      "test_gen_gated_past_1_overlap_inferred_known.data",
+      "test_gen_gated_past_1_overlap_inferred_known.gate_a",
+      "test_gen_gated_past_1_overlap_inferred_known.gate_b"
+    ],
+    "types": {
+      "data": {
+        "width": 8,
+        "signed": false,
+        "two_state": true,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_a": {
+        "width": 1,
+        "signed": false,
+        "two_state": true,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_b": {
+        "width": 1,
+        "signed": false,
+        "two_state": true,
+        "lsb": 0,
+        "ascending": false
+      }
+    },
+    "defaults": {
+      "data": {
+        "bits": "11010011",
+        "signed": false,
+        "fill": false,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_a": {
+        "bits": "0",
+        "signed": false,
+        "fill": false,
+        "lsb": 0,
+        "ascending": false
+      },
+      "gate_b": {
+        "bits": "0",
+        "signed": false,
+        "fill": false,
+        "lsb": 0,
+        "ascending": false
+      }
+    },
+    "current_mode": null
+  }
+}

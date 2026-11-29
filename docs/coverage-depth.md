@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 18188 |
+| Tests | 18316 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -28,8 +28,8 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | --- | ---: |
 | both releases | 1746 |
 | Icarus Verilog 13.0 only | 7825 |
-| Verilator 5.052 or 5.054 only | 3230 |
-| standard only | 5387 |
+| Verilator 5.052 or 5.054 only | 3294 |
+| standard only | 5451 |
 
 <a id="章別"></a>
 
@@ -40,13 +40,13 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
-| 6 | Data types | 1053 | 76 | 13.9 | 0 | 198 |
+| 6 | Data types | 1117 | 76 | 14.7 | 0 | 198 |
 | 7 | Aggregate data types | 1333 | 49 | 27.2 | 0 | 459 |
 | 8 | Classes | 517 | 43 | 12.0 | 0 | 157 |
 | 9 | Processes | 494 | 25 | 19.8 | 0 | 83 |
 | 10 | Assignment statements | 954 | 18 | 53.0 | 0 | 192 |
 | 11 | Operators and expressions | 2734 | 42 | 65.1 | 0 | 467 |
-| 12 | Procedural programming statements | 376 | 20 | 18.8 | 0 | 78 |
+| 12 | Procedural programming statements | 440 | 20 | 22.0 | 0 | 142 |
 | 13 | Tasks and functions (subroutines) | 812 | 15 | 54.1 | 0 | 178 |
 | 14 | Clocking blocks | 174 | 15 | 11.6 | 0 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 21 | 10.4 | 0 | 146 |

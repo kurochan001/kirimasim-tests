@@ -97,5 +97,773 @@
         45
       ]
     ]
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_alternating_explicit_known.sv": {
+    "source_sha256": "d41a20a7235840d315e59e50cf9e17d2df3947ca90ef21bf3272fffaeae81057",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_alternating_explicit_xz.sv": {
+    "source_sha256": "fa80d348d210ccc7386286b30441d4d7ab3244f5ac901006ba35a57f4715c2a3",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_alternating_inferred_known.sv": {
+    "source_sha256": "ca842f808f1d8af9de51b42ff3fa7b6febd42535f337730804723760a5125754",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_alternating_inferred_xz.sv": {
+    "source_sha256": "82977af5aa21b90462b062e86aa7dc4083fe3f70b5d7b045a26e2fc9d9c9b1fa",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_bursts_explicit_known.sv": {
+    "source_sha256": "5d6891555232cea14e14cdcfa6a5f82db7635c816dd005d72215d3ff3c591fcc",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_bursts_explicit_xz.sv": {
+    "source_sha256": "aa85330277fd8ecf6c5d4373b91b82efb21df01c2645daffa1f3a5e34b3a1c47",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_bursts_inferred_known.sv": {
+    "source_sha256": "fecc7329375d11f81d80d74f1f4043a5add85cc2a89cf916909b134060889cf3",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_bursts_inferred_xz.sv": {
+    "source_sha256": "78512e69673d9d343c87080e8630046be05453e16976405981bd760cbd1b1f54",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_overlap_explicit_known.sv": {
+    "source_sha256": "914eacb3e76e74d08df62535f9df5f1383f45be6fbe6d2f4284ae75045c3be04",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_overlap_explicit_xz.sv": {
+    "source_sha256": "15f349fe43d82a2a194490e30b5bece61ed9b00d32726e5fd33ca39863726afb",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_overlap_inferred_known.sv": {
+    "source_sha256": "768ed217dd45307e951074e14438f84cf8874db43d96657a0f48898ddc4557a8",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_overlap_inferred_xz.sv": {
+    "source_sha256": "3dfa367fafa310d9a3aef803919af4fc2bea398dc74c27398e921ca8765c4132",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_sparse_explicit_known.sv": {
+    "source_sha256": "b773776973f3141e3eec39f49a512205b15dbd9e548b137da0afd986724f6936",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_sparse_explicit_xz.sv": {
+    "source_sha256": "c9ba7d99d1c603de6fb9a4683b36fd3319ec00e5e229086018c548e7f72d98bd",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_sparse_inferred_known.sv": {
+    "source_sha256": "45a269464fd1894f0c5e5e21a7eacc2a54a09472bbe01c51bff03acf0857ee00",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_1_sparse_inferred_xz.sv": {
+    "source_sha256": "86ecb01bc2ca6f9d068c71a88a96227d736c70b542752273c22202dfa0ebd907",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_alternating_explicit_known.sv": {
+    "source_sha256": "093aed7d1c04cd6550f24eeae062539ecba809b51c4460bf7eef29113d2a469d",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_alternating_explicit_xz.sv": {
+    "source_sha256": "c396ab104f461a96e1aad8289d124cd240bcb972099313bc3ad28678b710b643",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_alternating_inferred_known.sv": {
+    "source_sha256": "ad357a9addbca9863df7b4ff8db4dcc8fd3f49c45ff97fccb33c715d1647cb90",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_alternating_inferred_xz.sv": {
+    "source_sha256": "3136d1f9a18ae69f122fe5e163179de645bbc370927776523809bab4a49df5ce",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_bursts_explicit_known.sv": {
+    "source_sha256": "00dc5cdc9e716a07ce97f5d3f5105e3fb18d366a2d1ce32dcb463892b3b20218",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_bursts_explicit_xz.sv": {
+    "source_sha256": "51179add537c3f58e6d58f506e24252d96e9c4dded7599cfa477f408de3661f1",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_bursts_inferred_known.sv": {
+    "source_sha256": "073eb73998d0532dbb5a61d4c54fea0c290f13882814c517c2aef29a4c829f2a",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_bursts_inferred_xz.sv": {
+    "source_sha256": "b3f29943be33f1ffbe8eb17fe9e9b1ca6faa6f1109ec442b1714459f434d1695",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_overlap_explicit_known.sv": {
+    "source_sha256": "8140b572b1d7080338ca1682ebc121e1f169ddeb22907d59d4a2b7b4efc3819a",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_overlap_explicit_xz.sv": {
+    "source_sha256": "eb246754bffda4507fe918e5d772b4a399844f689cf8af7e2b52e4dcfba277b7",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_overlap_inferred_known.sv": {
+    "source_sha256": "3c03e56358e8e4e4ffd92028b19e2b51900ed0467be3a1f93946a0fc5e5f5822",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_overlap_inferred_xz.sv": {
+    "source_sha256": "6f1f908e41bbecfc34caef13048808675eb9b011cbeea4f4bbea7823d8d1c082",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_sparse_explicit_known.sv": {
+    "source_sha256": "7b9a9ebe020342a14572ee2bbc9cd9cb2ce5a8a6faaf4b5664d0c4e8ba1f0ab2",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_sparse_explicit_xz.sv": {
+    "source_sha256": "3995e028337f6d398d95c989ba25ccfe766393ef44ef48fe48aa9604e2b5abb6",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_sparse_inferred_known.sv": {
+    "source_sha256": "84dee774292a1a363d582127df9403bcf2cd08e8e080fc92887edfff06b3d517",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_2_sparse_inferred_xz.sv": {
+    "source_sha256": "87d271d0b6e4cf7a019aa01f79607f49e4b9f8621401f1f90be9657b1b2e202b",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_alternating_explicit_known.sv": {
+    "source_sha256": "887879765b750438d629ca3c1be911749a7abf656c788564936b95cca283ce1d",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_alternating_explicit_xz.sv": {
+    "source_sha256": "44860413b9bcf535a8aab4cd66b6785b6feaf7b1047017aed6672b1ecfc1c29e",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_alternating_inferred_known.sv": {
+    "source_sha256": "756f9a7c08231b4f2fcd69ce66071e2a232621c4defa4f734fbcb6ff8920dcf4",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_alternating_inferred_xz.sv": {
+    "source_sha256": "5cf13e2c706bc5e6cf83370656dc635aecb26413da30dd482fc610282405be88",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_bursts_explicit_known.sv": {
+    "source_sha256": "a7cf6690f44735648a3f813ea7b64bd5fd8261b6e6f2b4e6e4054f85b3b71cba",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_bursts_explicit_xz.sv": {
+    "source_sha256": "ea8bd61a66649fec632a897e65d504ef0052e1d7b0df5e925c5fe311631aa682",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_bursts_inferred_known.sv": {
+    "source_sha256": "497788e448fb608cb6f434d1172124301a4bc8a6602264447605900dbe23e32b",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_bursts_inferred_xz.sv": {
+    "source_sha256": "1401da27154b88d640ff7f6f98b11495876662cdf8d3071ce9c227bf79e24aa1",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_overlap_explicit_known.sv": {
+    "source_sha256": "79da19d14bd3652268320b5b4cd154e8f5228e8467845ca41a40e29cb63bc1ab",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_overlap_explicit_xz.sv": {
+    "source_sha256": "44fe044f6d8dccffbf2bc84832ea3fc22d636a76b3ec4cf4e3a417166fd55d92",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_overlap_inferred_known.sv": {
+    "source_sha256": "479c9c91a559cb3670e3963b30a3d251fb06c658129ded6468d177d9bb45c088",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_overlap_inferred_xz.sv": {
+    "source_sha256": "a74710383381c45977509ed72de1f60370a42775f8fb24a20f8648076cca7bc3",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_sparse_explicit_known.sv": {
+    "source_sha256": "8b59261442a278f95eba8b0d475e9ab4ef20169c1ea7105b6a2e91aa2d78f571",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_sparse_explicit_xz.sv": {
+    "source_sha256": "2f433098cd9e2ceb26dc0cbaeb8c747a3567d08a54aba4535e50f1509017ca48",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_sparse_inferred_known.sv": {
+    "source_sha256": "27c4601dfeac6141f7a3c4148c2605bdd25c749d6bdfc7f3164eda123397201f",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_3_sparse_inferred_xz.sv": {
+    "source_sha256": "22d7385ad4d9eeeed6d0b0fe926ba0c2c4e6663c74f14ff2d509af4faeb514bd",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_alternating_explicit_known.sv": {
+    "source_sha256": "f2df3b35e21c62df40a4d093e4eb7d9fd3ee288652def87d03a2b7123cde26a9",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_alternating_explicit_xz.sv": {
+    "source_sha256": "a840894795512f99689c699105f83ee6dfd2d428fb378a561da6c431bc8e002c",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_alternating_inferred_known.sv": {
+    "source_sha256": "5660c57b62089754fabc51be8f7baa00bf2ccd7b521e95cb28179bb1541338c0",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_alternating_inferred_xz.sv": {
+    "source_sha256": "5aa9c256cb05cd37090b4ba78565e3e7997c3baf0be7c34c8e0354d771deb87a",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_bursts_explicit_known.sv": {
+    "source_sha256": "439fa39cc404983d51e8e7d9af6bb30354568af3cb3489cfae207a8aad2df24a",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_bursts_explicit_xz.sv": {
+    "source_sha256": "58231c0aa2bbc5b237260ee6b806fedb21cac058f49899e301f10a9d89953056",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_bursts_inferred_known.sv": {
+    "source_sha256": "7dab18d94837445bb0ca3a443656ab38271f7b4b2076adcfe77a617a75c1bc15",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_bursts_inferred_xz.sv": {
+    "source_sha256": "80ce8daa1c56d7e928594a03c9698764486be2b72df76fc7a6c86e1f256c8ae2",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_overlap_explicit_known.sv": {
+    "source_sha256": "84c2a6a6f6e0a74f9b8dbbde07fcbfaba66e92727998baaf2b3e239f37fe9280",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_overlap_explicit_xz.sv": {
+    "source_sha256": "47f846d5ec4f49dd69f649e679983689afb57e92a0aed0e6074497267a1ee3f4",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_overlap_inferred_known.sv": {
+    "source_sha256": "93a0b9a4a44241073f988ba6fc6c880f332da693f96d4b043fca02a216001580",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_overlap_inferred_xz.sv": {
+    "source_sha256": "cfbfda9eb8146d697354b869421f6209adb58c6c0b4678f9194bd8eaecc1cf1d",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_sparse_explicit_known.sv": {
+    "source_sha256": "0773b3f69fd046e88a80dfa7bf57b7568ab7846e0d2f1dd476ec301a1f1f9801",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_sparse_explicit_xz.sv": {
+    "source_sha256": "28ea3bdc4876f2fc02e6c058890e1106fc47e24b9dc003babef854d417624343",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_sparse_inferred_known.sv": {
+    "source_sha256": "951b580bb4625944dcf2d60e1cab35369c8d13aa9cf672fe0f0cbb2a6d191a3c",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
+  },
+  "tests/gen/ch16/test_gen_gated_past_5_sparse_inferred_xz.sv": {
+    "source_sha256": "91eb38c3aee6de3494319cc99c13cbaa2236f85fb2eb457f71356712a0d45c2c",
+    "clock": "clk",
+    "edge": "posedge",
+    "signals": [
+      "data",
+      "gate_a",
+      "gate_b"
+    ],
+    "mode": "procedure",
+    "tick_counter": "tick"
   }
 }
