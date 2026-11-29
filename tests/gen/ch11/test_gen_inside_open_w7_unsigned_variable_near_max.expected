@@ -1,0 +1,6 @@
+value=00 matches=1010 closed=10
+value=01 matches=1010 closed=10
+value=7c matches=1010 closed=10
+value=7d matches=1010 closed=10
+value=7e matches=0000 closed=00
+value=7f matches=0110 closed=01

@@ -1,0 +1,6 @@
+input=00000000000000000 constant=0 runtime=0 extent=1
+input=00000000000000001 constant=0 runtime=0 extent=1
+input=000000000ffffffff constant=32 runtime=32 extent=33
+input=00000000100000000 constant=32 runtime=32 extent=33
+input=00000000100000001 constant=33 runtime=33 extent=34
+input=1ffffffffffffffff constant=65 runtime=65 extent=66

@@ -1,0 +1,8 @@
+outer lane 0 outer=0 inner=0
+outer lane 1 outer=1 inner=1
+both lane 0 outer=x inner=x
+both lane 1 outer=1 inner=1
+inner lane 0 outer=1 inner=1
+inner lane 1 outer=1 inner=1
+open lane 0 outer=z inner=z
+open lane 1 outer=z inner=z

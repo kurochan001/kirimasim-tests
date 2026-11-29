@@ -4,7 +4,7 @@
 
 [English](ch8.md) / [日本語](ch8.ja.md)
 
-[すべての章](README.ja.md) .テストは517本で、そのうち138本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは645本で、そのうち266本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -389,6 +389,143 @@
 | [`test_weak_reference_get_id_static_longint`](../../tests/ch8/test_weak_reference_get_id_static_longint.sv) |weak_reference の get_id () は、パラメータ型 T の引数 obj を 1 つ取り longint を返す static 関数である: weak_reference オブジェクトなしにクラススコープを通して呼ばれ、引数は位置か名前 obj で結合されて派生クラスのハンドルを受け付け、結果は符号付き 64 bit の longint である| 8.30.5 |規格のみ||
 | [`test_weak_reference_get_id_unique_across_types`](../../tests/ch8/test_weak_reference_get_id_unique_across_types.sv) |オブジェクトの get_id () の値は、クラスにかかわらず（ weak_reference オブジェクトを含め）同時に存在する他のどのオブジェクトの値とも異なり、他のオブジェクトを多数作っては捨てる間も変わらない| 8.30.5 |規格のみ||
 | [`test_weak_reference_static_id_associative_key`](../../tests/ch8/test_weak_reference_static_id_associative_key.sv) |弱参照の静的な longint は ID 型で、ハンドルの型が異なっても同じ生存オブジェクトを特定する| 8.30.5 G.7 |規格のみ||
+
+<a id="generated-by-generatorsclass_static_storagepy"></a>
+
+## `generators/class_static_storage.py`が生成
+
+テスト128本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_static_storage_w129_plain_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_plain_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_plain_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_plain_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_plain_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_plain_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w129_plain_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_plain_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_plain_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_type_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_type_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w129_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w129_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w129_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w129_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w32_plain_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_plain_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_plain_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_type_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_type_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w32_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w32_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w32_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w32_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_plain_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_plain_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w65_type_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_type_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_type_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w65_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w65_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w65_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w8_plain_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_plain_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_plain_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w8_plain_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_plain_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_plain_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_plain_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_plain_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_plain_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_type_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_type_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_local_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_value_local_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_local_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_value_local_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_local_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_value_local_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 | Verilator 5.054 ||
+| [`test_gen_static_storage_w8_value_local_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_value_local_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_packages_methods_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_value_packages_methods_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_packages_methods_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_value_packages_methods_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_packages_scoped_carry`](../../tests/gen/ch8/test_gen_static_storage_w8_value_packages_scoped_carry.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
+| [`test_gen_static_storage_w8_value_packages_scoped_negative`](../../tests/gen/ch8/test_gen_static_storage_w8_value_packages_scoped_negative.sv) |クラスの静的値はtypedefや特殊化を介しても元の宣言に対応する| 8.9 8.23 8.25 |規格のみ||
 
 <a id="generated-by-generatorsinteraction_class_arraypy"></a>
 

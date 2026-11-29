@@ -1,0 +1,9 @@
+p0 size=3/3
+value x0111xx x1100xx x1000xx
+source z0111xz x1100xz z1000xz
+p1 size=1/1
+value x1100xx
+source z1100xz
+p2 size=0/0
+value
+source

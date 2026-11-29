@@ -183,6 +183,31 @@ import fgets_line_windows
 import dynamic_resize_copies
 import legacy_dpi_select_windows
 import vpi_callback_vectors
+import class_static_storage
+import inout_array_resolution
+import repeat_assignment_capture
+import indexed_clip_windows
+import aggregate_array_compare
+import select_value_events
+import associative_copy_modes
+import soft_union_overlay
+import dpi_packed_array_modes
+import bitstream_cast_frames
+import enum_runtime_casts
+import select_signed_context
+import array_locator_coordinates
+import unpacked_concat_aliases
+import let_formal_conversion
+import array_cond_defaults
+import inside_open_bounds
+import integral_string_bytes
+import clog2_width_limits
+import array_map_projections
+import string_lexical_order
+import assoc_map_wide_keys
+import selected_incdec
+import pattern_lvalue_routes
+import real_bit_roundtrip
 import negative_power_controls
 import wide_value_boundaries
 import constant_power_controls
@@ -245,7 +270,15 @@ GENERATORS = [interaction_progmod, interaction_progif, interaction_simend, inter
               string_character_windows, nested_tag_patterns, assoc_traversal_updates,
               scan_failure_cursor, queue_survivor_refs, enum_navigation_edges,
               runtime_array_reductions, fgets_line_windows, dynamic_resize_copies,
-              legacy_dpi_select_windows, vpi_callback_vectors]
+              legacy_dpi_select_windows, vpi_callback_vectors, class_static_storage,
+              inout_array_resolution, repeat_assignment_capture, indexed_clip_windows,
+              aggregate_array_compare, select_value_events, associative_copy_modes,
+              soft_union_overlay, dpi_packed_array_modes, bitstream_cast_frames,
+              enum_runtime_casts, select_signed_context, array_locator_coordinates,
+              unpacked_concat_aliases, let_formal_conversion, array_cond_defaults,
+              inside_open_bounds, integral_string_bytes, clog2_width_limits,
+              array_map_projections, string_lexical_order, assoc_map_wide_keys,
+              selected_incdec, pattern_lvalue_routes, real_bit_roundtrip]
 
 
 def oracle_problems(generators) -> list[str]:

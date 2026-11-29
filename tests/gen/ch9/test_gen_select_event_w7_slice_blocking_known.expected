@@ -1,0 +1,10 @@
+change data=1010001/0000000 guard=1011
+hits=1/0 captured=1010001/0000000
+neighbor data=1010001/1011100 guard=1011
+hits=1/1 captured=1010001/1011100
+same data=1010001/1011100 guard=1011
+hits=1/1 captured=1010001/1011100
+one_bit data=1011001/1011100 guard=1011
+hits=2/1 captured=1011001/1011100
+restore data=0000000/1011100 guard=1011
+hits=3/1 captured=0000000/1011100

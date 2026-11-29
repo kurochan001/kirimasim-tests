@@ -1,0 +1,4 @@
+p0 lengths=8/9 compare=-1/1 rel=110100
+casefold=-1/1 case_equal=0/0
+p1 lengths=9/8 compare=1/-1 rel=000111
+casefold=1/-1 case_equal=0/0

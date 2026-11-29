@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 19092 |
+| Tests | 23028 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -26,10 +26,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Oracle | Tests |
 | --- | ---: |
-| both releases | 1790 |
-| Icarus Verilog 13.0 only | 7995 |
-| Verilator 5.052 or 5.054 only | 3415 |
-| standard only | 5892 |
+| both releases | 1822 |
+| Icarus Verilog 13.0 only | 8745 |
+| Verilator 5.052 or 5.054 only | 3559 |
+| standard only | 8902 |
 
 <a id="章別"></a>
 
@@ -40,12 +40,12 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
-| 6 | Data types | 1189 | 76 | 15.6 | 0 | 222 |
-| 7 | Aggregate data types | 1705 | 49 | 34.8 | 0 | 646 |
-| 8 | Classes | 517 | 43 | 12.0 | 0 | 157 |
-| 9 | Processes | 494 | 25 | 19.8 | 0 | 83 |
-| 10 | Assignment statements | 954 | 18 | 53.0 | 0 | 192 |
-| 11 | Operators and expressions | 2734 | 42 | 65.1 | 0 | 467 |
+| 6 | Data types | 1873 | 76 | 24.6 | 0 | 824 |
+| 7 | Aggregate data types | 2565 | 49 | 52.3 | 0 | 1456 |
+| 8 | Classes | 645 | 43 | 15.0 | 0 | 277 |
+| 9 | Processes | 774 | 25 | 31.0 | 0 | 83 |
+| 10 | Assignment statements | 1350 | 18 | 75.0 | 0 | 582 |
+| 11 | Operators and expressions | 3768 | 42 | 89.7 | 0 | 1173 |
 | 12 | Procedural programming statements | 440 | 20 | 22.0 | 0 | 142 |
 | 13 | Tasks and functions (subroutines) | 812 | 15 | 54.1 | 0 | 178 |
 | 14 | Clocking blocks | 174 | 15 | 11.6 | 0 | 71 |
@@ -54,10 +54,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 17 | Checkers | 142 | 11 | 12.9 | 0 | 93 |
 | 18 | Constrained random value generation | 302 | 44 | 6.9 | 0 | 159 |
 | 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
-| 20 | Utility system tasks and system functions | 723 | 32 | 22.6 | 0 | 201 |
+| 20 | Utility system tasks and system functions | 1061 | 32 | 33.2 | 0 | 373 |
 | 21 | Input/output system tasks and system functions | 1283 | 48 | 26.7 | 0 | 338 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
-| 23 | Modules and hierarchy | 528 | 34 | 15.5 | 0 | 99 |
+| 23 | Modules and hierarchy | 624 | 34 | 18.4 | 0 | 195 |
 | 24 | Programs | 225 | 7 | 32.1 | 0 | 149 |
 | 25 | Interfaces | 284 | 12 | 23.7 | 0 | 67 |
 | 26 | Packages | 271 | 6 | 45.2 | 0 | 103 |
@@ -69,7 +69,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 32 | Backannotation using the standard delay format | 80 | 11 | 7.3 | 0 | 61 |
 | 33 | Configuring the contents of a design | 112 | 19 | 5.9 | 0 | 96 |
 | 34 | Protected envelopes | 59 | 68 | 0.9 | 0 | 26 |
-| 35 | Direct programming interface | 368 | 21 | 17.5 | 0 | 232 |
+| 35 | Direct programming interface | 488 | 21 | 23.2 | 0 | 346 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 21 | 5.0 | 0 | 47 |
 | 37 | VPI object model diagrams | 306 | 96 | 3.2 | 0 | 285 |
 | 38 | VPI routine definitions | 278 | 47 | 5.9 | 0 | 198 |

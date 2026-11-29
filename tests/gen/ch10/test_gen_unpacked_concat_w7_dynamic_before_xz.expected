@@ -1,0 +1,8 @@
+p0 count=5 empty=0
+zx1001z xz0001z xz1100z zx1000z xz0000z
+source=xz1100z/zx1000z marker=xz0000z
+p1 count=5 empty=0
+zx1001z xz0001z zx0110z xz1010z zx0010z
+source=zx0110z/xz1010z marker=zx0010z
+saved
+zx0110z xz1111z zx1001z xz0001z zx1100z

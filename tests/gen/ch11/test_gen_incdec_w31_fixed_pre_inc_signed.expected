@@ -1,0 +1,4 @@
+p0 result=00000001 stored=00000001 guard=5897e91a calls=1
+p1 result=00000000 stored=00000000 guard=5897e91a calls=1
+p2 result=40000000 stored=40000000 guard=5897e91a calls=1
+p3 result=40000001 stored=40000001 guard=5897e91a calls=1

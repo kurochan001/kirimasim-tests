@@ -1,0 +1,2 @@
+p0 input=80000000 const=80000000 runtime=80000000 cmp=010 outside=0
+p1 input=bfc00000 const=bfc00000 runtime=bfc00000 cmp=100 outside=1

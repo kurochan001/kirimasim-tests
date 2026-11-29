@@ -1,0 +1,8 @@
+outer lane 0 outer=01xz011 inner=01xz011
+outer lane 1 outer=11z100x inner=11z100x
+both lane 0 outer=00x001x inner=00x001x
+both lane 1 outer=10x000x inner=10x000x
+inner lane 0 outer=10z001x inner=10z001x
+inner lane 1 outer=10x001z inner=10x001z
+open lane 0 outer=zzzzzzz inner=zzzzzzz
+open lane 1 outer=zzzzzzz inner=zzzzzzz

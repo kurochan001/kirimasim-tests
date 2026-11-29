@@ -1,0 +1,6 @@
+input=00 constant=0 runtime=0 extent=1
+input=01 constant=0 runtime=0 extent=1
+input=3f constant=6 runtime=6 extent=7
+input=40 constant=6 runtime=6 extent=7
+input=41 constant=7 runtime=7 extent=8
+input=7f constant=7 runtime=7 extent=8

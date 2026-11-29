@@ -1,0 +1,2 @@
+p0 input=3f800001 const=3f800001 runtime=3f800001 cmp=001 outside=1
+p1 input=3fc00000 const=3fc00000 runtime=3fc00000 cmp=001 outside=1

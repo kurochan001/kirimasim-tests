@@ -1,6 +1,106 @@
 {
   "schema": 1,
   "scopes": {
+    "selected_incdec": {
+      "en": "224 prefix and postfix increment and decrement cases checking returned values, selected writes, neighbors, and index evaluations",
+      "ja": "前置・後置の加減算224件。式の結果、選択した書き込み先、隣接値、添字の評価回数を確認"
+    },
+    "pattern_lvalue_routes": {
+      "en": "144 assignment pattern targets covering positional order, selected destinations, concatenated members, and X/Z",
+      "ja": "左辺の代入パターン144件。位置による対応、選択した代入先、連結したメンバー、X/Zを確認"
+    },
+    "real_bit_roundtrip": {
+      "en": "128 real and shortreal bit conversions checking signed zero, subnormal and normal boundaries, and constant and runtime round trips",
+      "ja": "real・shortrealのビット変換128件。符号付きゼロ、非正規数と正規数の境界、定数評価と実行時評価を確認"
+    },
+    "assoc_map_wide_keys": {
+      "en": "60 associative map cases with signed and unsigned wide indices, low-bit collisions, and key replacement",
+      "ja": "連想配列mapの60件。符号付き・符号なしの幅広の添字、下位ビットが同じキー、キーの入れ替えを確認"
+    },
+    "clog2_width_limits": {
+      "en": "210 clog2 cases comparing constant and runtime evaluation at powers of two, the sign bit, and word boundaries",
+      "ja": "clog2の210件。2の累乗、符号ビット、ワード境界で定数評価と実行時評価を比較"
+    },
+    "array_map_projections": {
+      "en": "192 array mapping cases with packed fields, width changes, iterator indices, and empty or resized containers",
+      "ja": "配列mapの192件。パック構造体のフィールド、ビット幅の変換、反復子の添字、空や再確保後の配列を確認"
+    },
+    "string_lexical_order": {
+      "en": "144 lexical string comparisons covering prefixes, empty strings, high bytes, and ASCII case folding",
+      "ja": "文字列の辞書順比較144件。共通接頭辞、空文字列、上位ビットを含むバイト、ASCIIの大文字小文字を確認"
+    },
+    "array_cond_defaults": {
+      "en": "210 array conditionals with X and Z selectors covering matched elements, type defaults, and unequal dynamic lengths",
+      "ja": "配列の条件演算210件。X・Zの条件、一致する要素の保持、要素型の既定値、長さが異なる動的配列を確認"
+    },
+    "inside_open_bounds": {
+      "en": "144 set membership cases comparing open bounds with explicit signed and unsigned limits at multiple operand widths",
+      "ja": "範囲への所属判定144件。ビット幅と符号を変え、片側を省略した範囲と上下限を明示した範囲を比較"
+    },
+    "integral_string_bytes": {
+      "en": "180 integral-to-string casts checking zero bytes, partial leading bytes, signed sources, and replacement of prior contents",
+      "ja": "整数から文字列へのキャスト180件。ゼロバイト、端数ビット、符号付き入力、既存文字列の置き換えを確認"
+    },
+    "array_locator_coordinates": {
+      "en": "200 array locator cases checking declared index positions, first and last matches, and explicit iterator index names",
+      "ja": "配列検索200件。宣言された添字、最初と最後の一致、反復子の添字メソッド名の指定を確認"
+    },
+    "unpacked_concat_aliases": {
+      "en": "252 unpacked array concatenations using an overlapping source slice, an empty dynamic array, and mixed-state elements",
+      "ja": "アンパック配列の連結252件。代入先と重なるスライス、空の動的配列、2状態と4状態の要素を組み合わせる"
+    },
+    "let_formal_conversion": {
+      "en": "144 typed let cases checking conversion, nested expansion, argument binding, and declaration scope defaults",
+      "ja": "型付きlet式144件。値の変換、入れ子の展開、引数の指定、宣言スコープの既定値を確認"
+    },
+    "bitstream_cast_frames": {
+      "en": "216 bit-stream cast cases for dynamic arrays, queues, and unpacked records, with resizing, greedy destination layout, and mixed-state fields",
+      "ja": "ビットストリームキャスト216件。動的配列・キュー・アンパック構造体の再確保、先頭の可変長フィールドへの配置、2状態と4状態の変換を確認"
+    },
+    "enum_runtime_casts": {
+      "en": "144 dynamic enum cast cases checking complete encodings, target preservation on failure, and evaluations of a source function",
+      "ja": "列挙型への動的キャスト144件。エンコード全体の照合、失敗時の代入先の保持、値を返す関数の評価回数を確認"
+    },
+    "select_signed_context": {
+      "en": "112 indexed part-select cases covering explicit signed extension, two-state destinations, and comparisons to zero",
+      "ja": "添字付き部分選択112件。明示的な符号拡張、2状態の代入先への変換、ゼロとの比較を確認"
+    },
+    "associative_copy_modes": {
+      "en": "192 associative array copies using string, int, enum, or wide integral keys and timed input, inout, or ref arguments",
+      "ja": "連想配列のコピー192件。文字列・int・列挙型・幅の広い整数キーと、待ち時間のあるinput・inout・ref引数を組み合わせる"
+    },
+    "soft_union_overlay": {
+      "en": "96 soft packed union cases with overlapping logic, bit, and struct fields, wrapped layouts, and blocking or NBA writes",
+      "ja": "soft packed共用体96件。logic・bit・構造体フィールドの重なり、外側の構造体、ブロッキング代入とNBAを確認"
+    },
+    "dpi_packed_array_modes": {
+      "en": "120 packed DPI open array cases for input, inout, and output with signed index bounds, one or two dimensions, and bit or logic elements",
+      "ja": "DPIのパック要素を持つ開放配列120件。input・inout・output、正負の添字、1次元と2次元、bitとlogicを確認"
+    },
+    "indexed_clip_windows": {
+      "en": "200 indexed packed windows with positive or negative bounds, both directions, clipped or invalid bases, and direct and NBA writes",
+      "ja": "添字付きパック部分選択200件。正負の範囲、両方向、範囲外や不定の基点、ブロッキング代入と非ブロッキング代入を確認"
+    },
+    "aggregate_array_compare": {
+      "en": "120 comparisons of whole unpacked arrays and slices across fixed arrays, dynamic arrays, and queues with packed vectors or records",
+      "ja": "アンパック配列の全体とスライスの比較120件。固定配列・動的配列・キューと、パックベクター・パック構造体を組み合わせる"
+    },
+    "select_value_events": {
+      "en": "120 explicit value change cases for negative and zero-based array elements, packed slices and fields across blocking, NBA, and delayed NBA writes",
+      "ja": "選択範囲の値変化イベント120件。負またはゼロ始まりの配列要素・パック部分選択・フィールドへのブロッキング代入、NBA、遅延付きNBAを確認"
+    },
+    "class_static_storage": {
+      "en": "128 class static storage cases using matching typedefs, different class declarations and specializations, and scoped or method updates",
+      "ja": "クラスの静的プロパティ128件。同一型のtypedef、別のクラス宣言と特殊化、スコープ指定とメソッドによる更新を確認"
+    },
+    "inout_array_resolution": {
+      "en": "96 inout net array cases observing both sides of equal, offset, reversed, and negative ranges with wire, wand, and wor resolution",
+      "ja": "inoutネット配列96件。同一・オフセット・逆方向・負の添字を使い、wire・wand・worの解決結果を両端で照合"
+    },
+    "repeat_assignment_capture": {
+      "en": "160 intra-assignment event repeat cases covering count and target capture, named events and edges, and fixed array or packed destinations",
+      "ja": "代入内イベント繰り返し160件。回数と代入先の評価時点、名前付きイベントとエッジ、固定配列とパック型の代入先を確認"
+    },
     "dynamic_resize_copies": {
       "en": "112 dynamic-array constructor cases covering copy and self-resize, empty arrays, default filling, and independent writes",
       "ja": "動的配列の構築112件。別配列からのコピーと自己リサイズ、空配列、既定値による補完、独立した書き込みを確認"

@@ -1,0 +1,8 @@
+value=00000000 matches=1010 closed=10
+value=00000001 matches=1010 closed=10
+value=40000000 matches=1010 closed=10
+value=40000001 matches=1010 closed=10
+value=40000002 matches=0000 closed=00
+value=40000003 matches=0110 closed=01
+value=fffffffe matches=0110 closed=01
+value=ffffffff matches=0110 closed=01

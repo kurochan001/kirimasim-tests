@@ -6,7 +6,7 @@
 
 [Requirement-coverage aggregation](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](../coverage/test-matching/) / [Content check errors](existing-test-matching-review-20261022.en.md)
 
-The reference candidates are listed from the citation section for all 19092 tests. The test which has registered the demand response based on stimulus and expected result is 7432 tests, and the test which is not registered is 11660 tests.
+The reference candidates are listed from the citation section for all 23028 tests. The test which has registered the demand response based on stimulus and expected result is 7432 tests, and the test which is not registered is 15596 tests.
 
 The mapping based on the verification content of all tests is not complete. The list of candidates is an automatic process and does not represent approval of the match. The number of registered units is the number of units that correspond to at least one requirement, and not the number of completed verification of each test. Multiple observations of one test and the response of another test verifying the same requirement are recorded in sequence.
 
@@ -42,12 +42,12 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch3 : All 166 tests, registered 101 tests, unregistered 65 tests.
 - ch4 : All 487 tests, registered 134 tests, unregistered 353 tests.
 - ch5 : All 533 tests, registered 349 tests, unregistered 184 tests.
-- ch6 : All 1189 tests, registered 467 tests, unregistered 722 tests.
-- ch7 : All 1705 tests, registered 357 tests, unregistered 1348 tests.
-- ch8 : All 517 tests, registered 263 tests, unregistered 254 tests.
-- ch9 : All 494 tests, registered 186 tests, unregistered 308 tests.
-- ch10 : All 954 tests, registered 166 tests, unregistered 788 tests.
-- ch11 : All 2734 tests, registered 420 tests, unregistered 2314 tests.
+- ch6 : All 1873 tests, registered 467 tests, unregistered 1406 tests.
+- ch7 : All 2565 tests, registered 357 tests, unregistered 2208 tests.
+- ch8 : All 645 tests, registered 263 tests, unregistered 382 tests.
+- ch9 : All 774 tests, registered 186 tests, unregistered 588 tests.
+- ch10 : All 1350 tests, registered 166 tests, unregistered 1184 tests.
+- ch11 : All 3768 tests, registered 420 tests, unregistered 3348 tests.
 - ch12 : All 440 tests, registered 125 tests, unregistered 315 tests.
 - ch13 : All 812 tests, registered 177 tests, unregistered 635 tests.
 - ch14 : All 174 tests, registered 79 tests, unregistered 95 tests.
@@ -56,10 +56,10 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch17 : All 142 tests, registered 87 tests, unregistered 55 tests.
 - ch18 : All 302 tests, registered 210 tests, unregistered 92 tests.
 - ch19 : All 260 tests, registered 190 tests, unregistered 70 tests.
-- ch20 : All 723 tests, registered 156 tests, unregistered 567 tests.
+- ch20 : All 1061 tests, registered 156 tests, unregistered 905 tests.
 - ch21 : All 1283 tests, registered 191 tests, unregistered 1092 tests.
 - ch22 : All 1332 tests, registered 1159 tests, unregistered 173 tests.
-- ch23 : All 528 tests, registered 216 tests, unregistered 312 tests.
+- ch23 : All 624 tests, registered 216 tests, unregistered 408 tests.
 - ch24 : All 225 tests, registered 43 tests, unregistered 182 tests.
 - ch25 : All 284 tests, registered 100 tests, unregistered 184 tests.
 - ch26 : All 271 tests, registered 57 tests, unregistered 214 tests.
@@ -71,7 +71,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch32 : All 80 tests, registered 48 tests, unregistered 32 tests.
 - ch33 : All 112 tests, registered 62 tests, unregistered 50 tests.
 - ch34 : All 59 tests, registered 59 tests, unregistered 0 tests.
-- ch35 : All 368 tests, registered 187 tests, unregistered 181 tests.
+- ch35 : All 488 tests, registered 187 tests, unregistered 301 tests.
 - ch36 : All 105 tests, registered 90 tests, unregistered 15 tests.
 - ch37 : All 306 tests, registered 285 tests, unregistered 21 tests.
 - ch38 : All 278 tests, registered 169 tests, unregistered 109 tests.

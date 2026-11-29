@@ -1,0 +1,4 @@
+p0 result=01 stored=01 guard=58 calls=1
+p1 result=00 stored=00 guard=58 calls=1
+p2 result=40 stored=40 guard=58 calls=1
+p3 result=41 stored=41 guard=58 calls=1

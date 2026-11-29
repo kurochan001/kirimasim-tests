@@ -1,0 +1,6 @@
+p0 part=x101100
+unsigned=00000000000x101100 signed=xxxxxxxxxxxx101100 bit=000000000000101100
+less=x/x
+p1 part=z010100
+unsigned=00000000000z010100 signed=zzzzzzzzzzzz010100 bit=000000000000010100
+less=x/x

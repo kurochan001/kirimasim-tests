@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1189本で、そのうち529本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1873本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -671,6 +671,231 @@
 | [`test_parameterized_data_types`](../../tests/ch6/test_parameterized_data_types.sv) |クラスパラメータを用いた仮想クラスの型定義は，クラスパラメーターによって特化したパラメータ化データ型を与える。| 6.25 8.25 8.23 | Verilator 5.052 ||
 | [`test_parameterized_typedef_specializations`](../../tests/ch6/test_parameterized_typedef_specializations.sv) |クラスパラメータの特化は異なる typedef 幅を生成し、明示的なデフォルトパラメータを暴露します。| 6.25 8.25.1 | Verilator 5.052 ||
 
+<a id="generated-by-generatorsbitstream_cast_framespy"></a>
+
+## `generators/bitstream_cast_frames.py`が生成
+
+テスト216本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_bitstream_frame_w129_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w129_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w129_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w129_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w129_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w129_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w129_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w129_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w129_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_fixed_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_fixed_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_fixed_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_fixed_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_fixed_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_fixed_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_fixed_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_fixed_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_fixed_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_fixed_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_frame_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_frame_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_greedy_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_greedy_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_greedy_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_greedy_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_greedy_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_greedy_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_greedy_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_greedy_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_greedy_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_greedy_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w129_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w129_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w129_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w31_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w31_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w31_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w31_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w31_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w31_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w31_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w31_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_fixed_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_fixed_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_fixed_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_fixed_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_fixed_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_fixed_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_fixed_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_fixed_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_fixed_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_fixed_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_frame_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_frame_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_greedy_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_greedy_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_greedy_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_greedy_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_greedy_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_greedy_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_greedy_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_greedy_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_greedy_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_greedy_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w31_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w31_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w31_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w33_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w33_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w33_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w33_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w33_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w33_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w33_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w33_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_fixed_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_fixed_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_fixed_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_fixed_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_fixed_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_fixed_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_fixed_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_fixed_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_fixed_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_fixed_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_frame_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_frame_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_greedy_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_greedy_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_greedy_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_greedy_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_greedy_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_greedy_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_greedy_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_greedy_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_greedy_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_greedy_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w33_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w33_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w33_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w65_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w65_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w65_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w65_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w65_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w65_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_bitstream_frame_w65_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w65_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_dynamic_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_fixed_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_fixed_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_fixed_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_fixed_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_fixed_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_fixed_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_fixed_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_fixed_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_fixed_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_fixed_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_frame_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_frame_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_greedy_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_greedy_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_greedy_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_greedy_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_greedy_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_greedy_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_greedy_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_greedy_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_greedy_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_greedy_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_queue_n1_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n1_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_queue_n1_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n1_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_queue_n1_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n1_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_queue_n2_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n2_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_queue_n2_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n2_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_queue_n2_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n2_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_queue_n4_known`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n4_known.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ||
+| [`test_gen_bitstream_frame_w65_queue_n4_to_bit`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n4_to_bit.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+| [`test_gen_bitstream_frame_w65_queue_n4_xz`](../../tests/gen/ch6/test_gen_bitstream_frame_w65_queue_n4_xz.sv) |ビットストリームキャストはフィールド順を保持し、可変長のデータを再確保する| 6.24.3 6.11.2 |規格のみ| x/z |
+
 <a id="generated-by-generatorscombination_aggregatespy"></a>
 
 ## `generators/combination_aggregates.py`が生成
@@ -774,6 +999,159 @@
 | [`test_gen_enum_nav_65_logic_last_wide`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_last_wide.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
 | [`test_gen_enum_nav_65_logic_last_zero`](../../tests/gen/ch6/test_gen_enum_nav_65_logic_last_zero.sv) |列挙型の移動は宣言順に一周し、未定義の値を処理する| 6.19.5.3 6.19.5.4 6.19.5.6 6.8 | Icarus Verilog 13.0 ||
 
+<a id="generated-by-generatorsenum_runtime_castspy"></a>
+
+## `generators/enum_runtime_casts.py`が生成
+
+テスト144本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_enum_runtime_w129_signed_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_signed_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_signed_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_signed_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_signed_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_signed_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_signed_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_signed_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_signed_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_signed_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_signed_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_signed_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_unsigned_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_unsigned_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_unsigned_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_unsigned_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_unsigned_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_unsigned_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_unsigned_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_unsigned_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_unsigned_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_unsigned_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w129_unsigned_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w129_unsigned_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_signed_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_signed_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_signed_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_signed_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_signed_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_signed_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_signed_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_signed_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_signed_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_signed_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_signed_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_signed_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_unsigned_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_unsigned_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_unsigned_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_unsigned_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_unsigned_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_unsigned_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_unsigned_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_unsigned_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_unsigned_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_unsigned_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w31_unsigned_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w31_unsigned_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_signed_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_signed_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 | Verilator 5.054 ||
+| [`test_gen_enum_runtime_w32_signed_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_signed_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_signed_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_signed_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_signed_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_signed_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_signed_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_signed_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_signed_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_signed_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_unsigned_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_unsigned_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 | Verilator 5.054 ||
+| [`test_gen_enum_runtime_w32_unsigned_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_unsigned_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_unsigned_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_unsigned_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_unsigned_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_unsigned_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_unsigned_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_unsigned_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w32_unsigned_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w32_unsigned_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_signed_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_signed_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_signed_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_signed_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_signed_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_signed_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_signed_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_signed_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_signed_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_signed_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_signed_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_signed_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_unsigned_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_unsigned_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_unsigned_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_unsigned_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_unsigned_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_unsigned_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_unsigned_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_unsigned_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_unsigned_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_unsigned_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w33_unsigned_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w33_unsigned_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_signed_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_signed_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_signed_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_signed_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_signed_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_signed_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_signed_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_signed_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_signed_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_signed_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_signed_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_signed_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_unsigned_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_unsigned_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_unsigned_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_unsigned_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_unsigned_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_unsigned_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_unsigned_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_unsigned_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_unsigned_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_unsigned_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w65_unsigned_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w65_unsigned_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_signed_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_signed_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_signed_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_signed_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_signed_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_signed_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_signed_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_signed_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_signed_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_signed_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 | Verilator 5.054 ||
+| [`test_gen_enum_runtime_w7_signed_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_signed_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_unsigned_array_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_unsigned_array_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_unsigned_array_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_unsigned_array_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_unsigned_record_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_unsigned_record_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_unsigned_record_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_unsigned_record_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_unsigned_scalar_known_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_known_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ||
+| [`test_gen_enum_runtime_w7_unsigned_scalar_known_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_known_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 | Verilator 5.054 ||
+| [`test_gen_enum_runtime_w7_unsigned_scalar_xz_function`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_function.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+| [`test_gen_enum_runtime_w7_unsigned_scalar_xz_variable`](../../tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_variable.sv) |動的 enum キャストはエンコード全体を照合し、失敗時は代入先を保持する| 6.24.2 6.19 6.19.3 |規格のみ| x/z |
+
 <a id="generated-by-generatorsintegral_real_contextspy"></a>
 
 ## `generators/integral_real_contexts.py`が生成
@@ -862,6 +1240,195 @@
 | [`test_gen_integral_real_65_unsigned_xz_sign_formal`](../../tests/gen/ch6/test_gen_integral_real_65_unsigned_xz_sign_formal.sv) |整数から実数への変換は符号を反映し、不定ビットをゼロにする| 6.12.1 6.12 20.5 10.8 13.5.1 | Icarus Verilog 13.0 | x/z |
 | [`test_gen_integral_real_65_unsigned_z_data_assign`](../../tests/gen/ch6/test_gen_integral_real_65_unsigned_z_data_assign.sv) |整数から実数への変換は符号を反映し、不定ビットをゼロにする| 6.12.1 6.12 20.5 | Icarus Verilog 13.0 | x/z |
 | [`test_gen_integral_real_65_unsigned_z_data_formal`](../../tests/gen/ch6/test_gen_integral_real_65_unsigned_z_data_formal.sv) |整数から実数への変換は符号を反映し、不定ビットをゼロにする| 6.12.1 6.12 20.5 10.8 13.5.1 | Icarus Verilog 13.0 | x/z |
+
+<a id="generated-by-generatorsintegral_string_bytespy"></a>
+
+## `generators/integral_string_bytes.py`が生成
+
+テスト180本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_string_bytes_w129_signed_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w129_signed_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w129_signed_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_signed_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_signed_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w129_unsigned_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w129_unsigned_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w129_unsigned_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w129_unsigned_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w129_unsigned_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w16_signed_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w16_signed_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w16_signed_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_signed_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_signed_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w16_unsigned_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w16_unsigned_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w16_unsigned_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w16_unsigned_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w16_unsigned_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w31_signed_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_signed_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_signed_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w31_unsigned_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w31_unsigned_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_signed_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_signed_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w33_unsigned_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w33_unsigned_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_signed_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_signed_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w64_unsigned_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w64_unsigned_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w65_signed_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w65_signed_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_signed_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_signed_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w65_unsigned_function_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_function_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_function_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_function_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_function_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_function_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w65_unsigned_function_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_function_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_function_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_function_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_member_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_member_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_member_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_member_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_member_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_member_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_member_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_member_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
+| [`test_gen_string_bytes_w65_unsigned_member_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_member_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_variable_all_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_variable_all_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_variable_ascii`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_variable_ascii.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_variable_edge_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_variable_edge_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_variable_high_bytes`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_variable_high_bytes.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 |規格のみ||
+| [`test_gen_string_bytes_w65_unsigned_variable_interior_zero`](../../tests/gen/ch6/test_gen_string_bytes_w65_unsigned_variable_interior_zero.sv) |整数から文字列へのキャストは端数をゼロで埋め、ゼロバイトを取り除く| 6.16 6.16.2 6.24.1 | Verilator 5.054 ||
 
 <a id="generated-by-generatorsinteraction_castpy"></a>
 
@@ -1078,6 +1645,159 @@
 | [`test_gen_string_window_short_last_index_zero`](../../tests/gen/ch6/test_gen_string_window_short_last_index_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
 | [`test_gen_string_window_short_last_method_letter`](../../tests/gen/ch6/test_gen_string_window_short_last_method_letter.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
 | [`test_gen_string_window_short_last_method_zero`](../../tests/gen/ch6/test_gen_string_window_short_last_method_zero.sv) |文字の書き換えと部分文字列の抽出は添字の範囲に従う| 6.16.2 6.16.3 6.16.8 6.16.1 | Verilator 5.054 ||
+
+<a id="generated-by-generatorsstring_lexical_orderpy"></a>
+
+## `generators/string_lexical_order.py`が生成
+
+テスト144本。スイートのREADMEの"Generated tests"を参照してください。
+
+|テスト|確認する内容|条項|期待出力を記録したリリース|注記|
+| --- | --- | --- | --- | --- |
+| [`test_gen_string_order_n17_array_case`](../../tests/gen/ch6/test_gen_string_order_n17_array_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_array_empty`](../../tests/gen/ch6/test_gen_string_order_n17_array_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_array_high_byte`](../../tests/gen/ch6/test_gen_string_order_n17_array_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_array_late_diff`](../../tests/gen/ch6/test_gen_string_order_n17_array_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_array_prefix`](../../tests/gen/ch6/test_gen_string_order_n17_array_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_array_same`](../../tests/gen/ch6/test_gen_string_order_n17_array_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_function_case`](../../tests/gen/ch6/test_gen_string_order_n17_function_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_function_empty`](../../tests/gen/ch6/test_gen_string_order_n17_function_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_function_high_byte`](../../tests/gen/ch6/test_gen_string_order_n17_function_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_function_late_diff`](../../tests/gen/ch6/test_gen_string_order_n17_function_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_function_prefix`](../../tests/gen/ch6/test_gen_string_order_n17_function_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_function_same`](../../tests/gen/ch6/test_gen_string_order_n17_function_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_local_case`](../../tests/gen/ch6/test_gen_string_order_n17_local_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_local_empty`](../../tests/gen/ch6/test_gen_string_order_n17_local_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_local_high_byte`](../../tests/gen/ch6/test_gen_string_order_n17_local_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_local_late_diff`](../../tests/gen/ch6/test_gen_string_order_n17_local_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_local_prefix`](../../tests/gen/ch6/test_gen_string_order_n17_local_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_local_same`](../../tests/gen/ch6/test_gen_string_order_n17_local_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_record_case`](../../tests/gen/ch6/test_gen_string_order_n17_record_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_record_empty`](../../tests/gen/ch6/test_gen_string_order_n17_record_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_record_high_byte`](../../tests/gen/ch6/test_gen_string_order_n17_record_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_record_late_diff`](../../tests/gen/ch6/test_gen_string_order_n17_record_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_record_prefix`](../../tests/gen/ch6/test_gen_string_order_n17_record_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n17_record_same`](../../tests/gen/ch6/test_gen_string_order_n17_record_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_array_case`](../../tests/gen/ch6/test_gen_string_order_n1_array_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_array_empty`](../../tests/gen/ch6/test_gen_string_order_n1_array_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_array_high_byte`](../../tests/gen/ch6/test_gen_string_order_n1_array_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_array_late_diff`](../../tests/gen/ch6/test_gen_string_order_n1_array_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_array_prefix`](../../tests/gen/ch6/test_gen_string_order_n1_array_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_array_same`](../../tests/gen/ch6/test_gen_string_order_n1_array_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_function_case`](../../tests/gen/ch6/test_gen_string_order_n1_function_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_function_empty`](../../tests/gen/ch6/test_gen_string_order_n1_function_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_function_high_byte`](../../tests/gen/ch6/test_gen_string_order_n1_function_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_function_late_diff`](../../tests/gen/ch6/test_gen_string_order_n1_function_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_function_prefix`](../../tests/gen/ch6/test_gen_string_order_n1_function_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_function_same`](../../tests/gen/ch6/test_gen_string_order_n1_function_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_local_case`](../../tests/gen/ch6/test_gen_string_order_n1_local_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_local_empty`](../../tests/gen/ch6/test_gen_string_order_n1_local_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_local_high_byte`](../../tests/gen/ch6/test_gen_string_order_n1_local_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_local_late_diff`](../../tests/gen/ch6/test_gen_string_order_n1_local_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_local_prefix`](../../tests/gen/ch6/test_gen_string_order_n1_local_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_local_same`](../../tests/gen/ch6/test_gen_string_order_n1_local_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_record_case`](../../tests/gen/ch6/test_gen_string_order_n1_record_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_record_empty`](../../tests/gen/ch6/test_gen_string_order_n1_record_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_record_high_byte`](../../tests/gen/ch6/test_gen_string_order_n1_record_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_record_late_diff`](../../tests/gen/ch6/test_gen_string_order_n1_record_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n1_record_prefix`](../../tests/gen/ch6/test_gen_string_order_n1_record_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n1_record_same`](../../tests/gen/ch6/test_gen_string_order_n1_record_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_array_case`](../../tests/gen/ch6/test_gen_string_order_n33_array_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_array_empty`](../../tests/gen/ch6/test_gen_string_order_n33_array_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_array_high_byte`](../../tests/gen/ch6/test_gen_string_order_n33_array_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_array_late_diff`](../../tests/gen/ch6/test_gen_string_order_n33_array_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_array_prefix`](../../tests/gen/ch6/test_gen_string_order_n33_array_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_array_same`](../../tests/gen/ch6/test_gen_string_order_n33_array_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_function_case`](../../tests/gen/ch6/test_gen_string_order_n33_function_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_function_empty`](../../tests/gen/ch6/test_gen_string_order_n33_function_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_function_high_byte`](../../tests/gen/ch6/test_gen_string_order_n33_function_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_function_late_diff`](../../tests/gen/ch6/test_gen_string_order_n33_function_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_function_prefix`](../../tests/gen/ch6/test_gen_string_order_n33_function_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_function_same`](../../tests/gen/ch6/test_gen_string_order_n33_function_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_local_case`](../../tests/gen/ch6/test_gen_string_order_n33_local_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_local_empty`](../../tests/gen/ch6/test_gen_string_order_n33_local_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_local_high_byte`](../../tests/gen/ch6/test_gen_string_order_n33_local_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_local_late_diff`](../../tests/gen/ch6/test_gen_string_order_n33_local_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_local_prefix`](../../tests/gen/ch6/test_gen_string_order_n33_local_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_local_same`](../../tests/gen/ch6/test_gen_string_order_n33_local_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_record_case`](../../tests/gen/ch6/test_gen_string_order_n33_record_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_record_empty`](../../tests/gen/ch6/test_gen_string_order_n33_record_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_record_high_byte`](../../tests/gen/ch6/test_gen_string_order_n33_record_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_record_late_diff`](../../tests/gen/ch6/test_gen_string_order_n33_record_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n33_record_prefix`](../../tests/gen/ch6/test_gen_string_order_n33_record_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n33_record_same`](../../tests/gen/ch6/test_gen_string_order_n33_record_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_array_case`](../../tests/gen/ch6/test_gen_string_order_n7_array_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_array_empty`](../../tests/gen/ch6/test_gen_string_order_n7_array_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_array_high_byte`](../../tests/gen/ch6/test_gen_string_order_n7_array_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_array_late_diff`](../../tests/gen/ch6/test_gen_string_order_n7_array_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_array_prefix`](../../tests/gen/ch6/test_gen_string_order_n7_array_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_array_same`](../../tests/gen/ch6/test_gen_string_order_n7_array_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_function_case`](../../tests/gen/ch6/test_gen_string_order_n7_function_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_function_empty`](../../tests/gen/ch6/test_gen_string_order_n7_function_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_function_high_byte`](../../tests/gen/ch6/test_gen_string_order_n7_function_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_function_late_diff`](../../tests/gen/ch6/test_gen_string_order_n7_function_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_function_prefix`](../../tests/gen/ch6/test_gen_string_order_n7_function_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_function_same`](../../tests/gen/ch6/test_gen_string_order_n7_function_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_local_case`](../../tests/gen/ch6/test_gen_string_order_n7_local_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_local_empty`](../../tests/gen/ch6/test_gen_string_order_n7_local_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_local_high_byte`](../../tests/gen/ch6/test_gen_string_order_n7_local_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_local_late_diff`](../../tests/gen/ch6/test_gen_string_order_n7_local_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_local_prefix`](../../tests/gen/ch6/test_gen_string_order_n7_local_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_local_same`](../../tests/gen/ch6/test_gen_string_order_n7_local_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_record_case`](../../tests/gen/ch6/test_gen_string_order_n7_record_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_record_empty`](../../tests/gen/ch6/test_gen_string_order_n7_record_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_record_high_byte`](../../tests/gen/ch6/test_gen_string_order_n7_record_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_record_late_diff`](../../tests/gen/ch6/test_gen_string_order_n7_record_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_record_prefix`](../../tests/gen/ch6/test_gen_string_order_n7_record_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n7_record_same`](../../tests/gen/ch6/test_gen_string_order_n7_record_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_array_case`](../../tests/gen/ch6/test_gen_string_order_n8_array_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_array_empty`](../../tests/gen/ch6/test_gen_string_order_n8_array_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_array_high_byte`](../../tests/gen/ch6/test_gen_string_order_n8_array_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_array_late_diff`](../../tests/gen/ch6/test_gen_string_order_n8_array_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_array_prefix`](../../tests/gen/ch6/test_gen_string_order_n8_array_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_array_same`](../../tests/gen/ch6/test_gen_string_order_n8_array_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_function_case`](../../tests/gen/ch6/test_gen_string_order_n8_function_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_function_empty`](../../tests/gen/ch6/test_gen_string_order_n8_function_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_function_high_byte`](../../tests/gen/ch6/test_gen_string_order_n8_function_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_function_late_diff`](../../tests/gen/ch6/test_gen_string_order_n8_function_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_function_prefix`](../../tests/gen/ch6/test_gen_string_order_n8_function_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_function_same`](../../tests/gen/ch6/test_gen_string_order_n8_function_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_local_case`](../../tests/gen/ch6/test_gen_string_order_n8_local_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_local_empty`](../../tests/gen/ch6/test_gen_string_order_n8_local_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_local_high_byte`](../../tests/gen/ch6/test_gen_string_order_n8_local_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_local_late_diff`](../../tests/gen/ch6/test_gen_string_order_n8_local_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_local_prefix`](../../tests/gen/ch6/test_gen_string_order_n8_local_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_local_same`](../../tests/gen/ch6/test_gen_string_order_n8_local_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_record_case`](../../tests/gen/ch6/test_gen_string_order_n8_record_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_record_empty`](../../tests/gen/ch6/test_gen_string_order_n8_record_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_record_high_byte`](../../tests/gen/ch6/test_gen_string_order_n8_record_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_record_late_diff`](../../tests/gen/ch6/test_gen_string_order_n8_record_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_record_prefix`](../../tests/gen/ch6/test_gen_string_order_n8_record_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n8_record_same`](../../tests/gen/ch6/test_gen_string_order_n8_record_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_array_case`](../../tests/gen/ch6/test_gen_string_order_n9_array_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_array_empty`](../../tests/gen/ch6/test_gen_string_order_n9_array_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_array_high_byte`](../../tests/gen/ch6/test_gen_string_order_n9_array_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_array_late_diff`](../../tests/gen/ch6/test_gen_string_order_n9_array_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_array_prefix`](../../tests/gen/ch6/test_gen_string_order_n9_array_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_array_same`](../../tests/gen/ch6/test_gen_string_order_n9_array_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_function_case`](../../tests/gen/ch6/test_gen_string_order_n9_function_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_function_empty`](../../tests/gen/ch6/test_gen_string_order_n9_function_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_function_high_byte`](../../tests/gen/ch6/test_gen_string_order_n9_function_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_function_late_diff`](../../tests/gen/ch6/test_gen_string_order_n9_function_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_function_prefix`](../../tests/gen/ch6/test_gen_string_order_n9_function_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_function_same`](../../tests/gen/ch6/test_gen_string_order_n9_function_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_local_case`](../../tests/gen/ch6/test_gen_string_order_n9_local_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_local_empty`](../../tests/gen/ch6/test_gen_string_order_n9_local_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_local_high_byte`](../../tests/gen/ch6/test_gen_string_order_n9_local_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_local_late_diff`](../../tests/gen/ch6/test_gen_string_order_n9_local_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_local_prefix`](../../tests/gen/ch6/test_gen_string_order_n9_local_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_local_same`](../../tests/gen/ch6/test_gen_string_order_n9_local_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_record_case`](../../tests/gen/ch6/test_gen_string_order_n9_record_case.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_record_empty`](../../tests/gen/ch6/test_gen_string_order_n9_record_empty.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_record_high_byte`](../../tests/gen/ch6/test_gen_string_order_n9_record_high_byte.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_record_late_diff`](../../tests/gen/ch6/test_gen_string_order_n9_record_late_diff.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
+| [`test_gen_string_order_n9_record_prefix`](../../tests/gen/ch6/test_gen_string_order_n9_record_prefix.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 | Verilator 5.054 ||
+| [`test_gen_string_order_n9_record_same`](../../tests/gen/ch6/test_gen_string_order_n9_record_same.sv) |文字列の演算子とメソッドは同じ辞書順を使う| 6.16 6.16.4 6.16.5 6.16.6 6.16.7 |規格のみ||
 
 <a id="generated-by-generatorswide_cast_boundariespy"></a>
 

@@ -4,22 +4,31 @@
 
 [English](generators.md) / [日本語](generators.ja.md)
 
-現在の184生成器から11,279件のテストを生成しています。
+現在の209生成器から15,215件のテストを生成しています。
 通常の全件数と、有限クロスモデルの短時間選択の件数は別です。各行は通常の生成件数です。
 
 この資料は`tools/generator_catalog.py`で生成します。生成器の因子・合法条件・観測点と期待値は、各ソースと[クロス設計](interaction-verification.md)を確認してください。
 
 | 生成器 | 章 | テスト数 | 確認する動作 |
 | --- | --- | ---: | --- |
+| [`aggregate_array_compare`](../generators/aggregate_array_compare.py) | 7 | 120 | アンパック配列の全体とスライスの比較120件。固定配列・動的配列・キューと、パックベクター・パック構造体を組み合わせる |
 | [`ambiguous_strength_union`](../generators/ambiguous_strength_union.py) | 28 | 20 | H/Lの強度16組と、既知値のまま複数の強度を持つ範囲4組の合成。X/Z制御と、単一強度strong0・supply0の対照を含む |
 | [`arithmetic_context`](../generators/arithmetic_context.py) | 11 | 90 | 63/64/65・127/128/129・255/256/257ビットの実行時演算と文脈90本。乗算、繰上がり、借り、単項マイナス、符号の混在で、直接の倍幅結果と、狭い語への保存、型変換、自己決定の連結、明示した符号の対照を比較し、全入力と上位語を観測。 |
+| [`array_cond_defaults`](../generators/array_cond_defaults.py) | 11 | 210 | 配列の条件演算210件。X・Zの条件、一致する要素の保持、要素型の既定値、長さが異なる動的配列を確認 |
 | [`array_element_refs`](../generators/array_element_refs.py) | 13 | 80 | 動的配列・連想配列の要素参照を、再確保・同値の全体代入・削除の前後で観測。幅1/8/32/33/65と符号の有無、即時の書込み共有・古い参照の存続・参照を保つ対照を含み、時間を分けて全要素を確認。 |
+| [`array_locator_coordinates`](../generators/array_locator_coordinates.py) | 7 | 200 | 配列検索200件。宣言された添字、最初と最後の一致、反復子の添字メソッド名の指定を確認 |
+| [`array_map_projections`](../generators/array_map_projections.py) | 7 | 192 | 配列mapの192件。パック構造体のフィールド、ビット幅の変換、反復子の添字、空や再確保後の配列を確認 |
 | [`array_order_keys`](../generators/array_order_keys.py) | 7 | 64 | 64/65ビットの境界を含む4種類のパックされたキー幅、4種類の非パック配列、符号付き・符号なし・複合キーの4形式を組み合わせた64本。sort、rsort、reverseの各段階で全レコードと独立したコピーを照合する。 |
 | [`array_shape_queries`](../generators/array_shape_queries.py) | 20 | 60 | 32/33・64/65・128/129ビットの配列形状照会60本。負・非ゼロのパック範囲、混在・typedefの段階的な次元展開、単一要素の向き、定数式の型幅、無効な次元、動的配列・キューのサイズ変更を確認。実行時のコンテナ全体のビット数照会は形状照会から分け、生きている要素の値も確認。 |
 | [`assoc_locator_widths`](../generators/assoc_locator_widths.py) | 7 | 56 | 符号付きと符号なしの7種類のキー幅、4種類の一致条件を組み合わせた連想配列の探索56件。走査の両端、最初と最後の一致キー、順序に依存しない全一致キーの集合と件数を照合する。 |
+| [`assoc_map_wide_keys`](../generators/assoc_map_wide_keys.py) | 7 | 60 | 連想配列mapの60件。符号付き・符号なしの幅広の添字、下位ビットが同じキー、キーの入れ替えを確認 |
 | [`assoc_traversal_updates`](../generators/assoc_traversal_updates.py) | 7 | 80 | 幅の広い符号付き・符号なし整数と文字列の連想配列キーを、挿入・削除の前後で順にたどる80件 |
+| [`associative_copy_modes`](../generators/associative_copy_modes.py) | 7 | 192 | 連想配列のコピー192件。文字列・int・列挙型・幅の広い整数キーと、待ち時間のあるinput・inout・ref引数を組み合わせる |
+| [`bitstream_cast_frames`](../generators/bitstream_cast_frames.py) | 6 | 216 | ビットストリームキャスト216件。動的配列・キュー・アンパック構造体の再確保、先頭の可変長フィールドへの配置、2状態と4状態の変換を確認 |
 | [`bitvector_queries`](../generators/bitvector_queries.py) | 20 | 48 | 32/33・64/65・128/129ビットのビット集計48本。既知値とX/Zの個数、更新後の再集計、onehot・isunknown、符号付き関数結果、パック構造体、下位1ビットが重複する広幅の可変制御引数、定数式による型の幅を確認。 |
 | [`cg_option_levels`](../generators/cg_option_levels.py) | 19 | 17 | 表19-2・19-4でNoとされるcoverpoint・crossの本体でのoption・type_option代入を違法系として生成し、19.10の暗黙の構造体と照合 |
+| [`class_static_storage`](../generators/class_static_storage.py) | 8 | 128 | クラスの静的プロパティ128件。同一型のtypedef、別のクラス宣言と特殊化、スコープ指定とメソッドによる更新を確認 |
+| [`clog2_width_limits`](../generators/clog2_width_limits.py) | 20 | 210 | clog2の210件。2の累乗、符号ビット、ワード境界で定数評価と実行時評価を比較 |
 | [`combination_aggregates`](../generators/combination_aggregates.py) | 6, 11, 13 | 18 | 境界条件18件。アンパック構造体の参照渡しと寿命、配列のinputコピー、ネストしたパック選択、文字列やネストした代入先へのストリーミングを確認 |
 | [`combination_events`](../generators/combination_events.py) | 6, 9, 15 | 9 | 境界条件9件。自動変数のeventの寿命、戻り値・条件式で選択したevent、計算したイベント制御、`iff`、遅延トリガ、名前付きforkの終了処理を確認 |
 | [`combination_io`](../generators/combination_io.py) | 9, 10, 21 | 13 | 境界条件13件。`$fread`の格納先とバイト順、キュー・動的配列の暗黙感度、SV内で読み戻したVCDの内容を確認 |
@@ -28,8 +37,10 @@
 | [`concat_slice_nba`](../generators/concat_slice_nba.py) | 10 | 48 | パックベクタとアンパック配列要素の部分選択を連結した非ブロッキング代入。予約時の添字と範囲外ビットの扱いを確認 |
 | [`constant_power_controls`](../generators/constant_power_controls.py) | 11 | 16 | 整数の負乗を定数と実行時で対にする16本。型を明示したlocalparamと実行時引数で、底ゼロ・一・符号付きマイナス一・符号なし三と指数幅3/8/32/65、自然幅・直接・保存後の値とbit変換をそれぞれ確認し、ケース等価でも照合。Xを要するゼロの4本と既知値の12本を分離し、広い文脈の区別を検査したとは主張しない。 |
 | [`division_boundaries`](../generators/division_boundaries.py) | 11 | 72 | 63/64/65・127/128/129・255/256/257ビットの実行時除算と剰余72本。符号の有無、小さい除数、2の冪の境界、端値と固定幅の桁あふれを確認。配列への複合代入は添字の評価回数、隣の要素、直接計算の対照を観測し、記録した実行時引数をオペランドへ反映。 |
+| [`dpi_packed_array_modes`](../generators/dpi_packed_array_modes.py) | 35 | 120 | DPIのパック要素を持つ開放配列120件。input・inout・output、正負の添字、1次元と2次元、bitとlogicを確認 |
 | [`dynamic_resize_copies`](../generators/dynamic_resize_copies.py) | 7 | 112 | 動的配列の構築112件。別配列からのコピーと自己リサイズ、空配列、既定値による補完、独立した書き込みを確認 |
 | [`enum_navigation_edges`](../generators/enum_navigation_edges.py) | 6 | 72 | 欠番のある列挙型を72件で確認。未定義の値、符号付き基底型、符号なしの移動回数を組み合わせる |
+| [`enum_runtime_casts`](../generators/enum_runtime_casts.py) | 6 | 144 | 列挙型への動的キャスト144件。エンコード全体の照合、失敗時の代入先の保持、値を返す関数の評価回数を確認 |
 | [`event_key_updates`](../generators/event_key_updates.py) | 7 | 24 | 直接参照・別名・配列要素・nullのイベントキーによる連想配列の更新、式の結果、他の要素を保つ削除を確認 |
 | [`fgets_line_windows`](../generators/fgets_line_windows.py) | 21 | 64 | バイト容量の境界をまたぐ行読み取り64件。LF・CRLF、途中のゼロバイト、読み取り開始位置を確認 |
 | [`file_pushback_isolation`](../generators/file_pushback_isolation.py) | 21 | 64 | ファイル位置を変更した記述子だけでプッシュバックが解除されるかを64件で確認。4種類の位置変更と、バイト・ワード単位の読み出しを組み合わせる |
@@ -40,7 +51,11 @@
 | [`function_result_ranges`](../generators/function_result_ranges.py) | 13 | 24 | 関数呼出し結果を直接選択する24本。非ゼロ・負・単一要素・広幅の6範囲、符号の有無、パッケージ呼出しと非nullのクラス参照の連鎖 |
 | [`gate_strength_truth`](../generators/gate_strength_truth.py) | 28 | 5 | nand・or・xnor・xorの非対称な駆動強度と、pull源の例外を含む表28-2の全ゲート種別の既定強度 |
 | [`gated_past_histories`](../generators/gated_past_histories.py) | 16 | 64 | 独立した2つのゲートでサンプリングした履歴を64件で確認。4種類の履歴の深さ、暗黙・明示クロック、既知値・X/Zを含む値を組み合わせる |
+| [`indexed_clip_windows`](../generators/indexed_clip_windows.py) | 11 | 200 | 添字付きパック部分選択200件。正負の範囲、両方向、範囲外や不定の基点、ブロッキング代入と非ブロッキング代入を確認 |
+| [`inout_array_resolution`](../generators/inout_array_resolution.py) | 23 | 96 | inoutネット配列96件。同一・オフセット・逆方向・負の添字を使い、wire・wand・worの解決結果を両端で照合 |
+| [`inside_open_bounds`](../generators/inside_open_bounds.py) | 11 | 144 | 範囲への所属判定144件。ビット幅と符号を変え、片側を省略した範囲と上下限を明示した範囲を比較 |
 | [`integral_real_contexts`](../generators/integral_real_contexts.py) | 6 | 80 | 5種類の幅、符号の有無、X/Zの4種類の配置、2種類の変換文脈を組み合わせた80件。符号ビットが不定のケースを含め、binary64の正確なビット列を、X/Zをゼロに置き換えた対照と比較する。 |
+| [`integral_string_bytes`](../generators/integral_string_bytes.py) | 6 | 180 | 整数から文字列へのキャスト180件。ゼロバイト、端数ビット、符号付き入力、既存文字列の置き換えを確認 |
 | [`interaction_agglit`](../generators/interaction_agglit.py) | 5 | 48 | 入れ子の構造体と配列を持つ構造体へ、位置・メンバー名・複製・default・型キーで値を与える。各メンバーの型への変換と、キーの優先順位を、初期値・代入・型付きの式・localparamで確かめる。 |
 | [`interaction_array`](../generators/interaction_array.py) | 7 | 36 | 2組の入力を配列全体／スライスへコピーし、宣言順の対応、非選択要素の保持、コピー元変更後の独立性と、読み出した要素の符号拡張を確認する。 |
 | [`interaction_arrayloop`](../generators/interaction_arrayloop.py) | 20 | 40 | 昇順・降順・オフセット・負の範囲の固定の次元、パックの次元、動的配列、キュー、空の動的配列を、変数・型の名前・2番目の次元・要素の選択から$left・$right・$low・$high・$increment・$sizeで問い合わせる。for・while・do-while・repeat・foreachで、左から右・小さい順・大きい順・個数で進むことを確かめる。 |
@@ -156,6 +171,7 @@
 | [`keywords`](../generators/keywords.py) | 5, 22 | 496 | 不正な設計。附属書Bの各予約語を``begin_keywords "1800-2023"``の下で変数名として宣言し、22.14で各版が追加する予約語もその版の``begin_keywords``の下で宣言する。ツールは拒否する必要がある |
 | [`keywords_inherited`](../generators/keywords_inherited.py) | 22 | 804 | 5種類のbegin_keywordsで継承される予約語と、1364-2001-noconfigの全予約語。既存の追加語テストと合わせ、各版の累積集合の全語を確認 |
 | [`legacy_dpi_select_windows`](../generators/legacy_dpi_select_windows.py) | 35 | 120 | 旧DPI互換APIのパック配列選択120件。範囲の起点と方向、ワード境界をまたぐ読み書き、選択範囲外の保持を確認 |
+| [`let_formal_conversion`](../generators/let_formal_conversion.py) | 11 | 144 | 型付きlet式144件。値の変換、入れ子の展開、引数の指定、宣言スコープの既定値を確認 |
 | [`memory_address_windows`](../generators/memory_address_windows.py) | 21 | 48 | 二進・十六進メモリファイルの明示アドレス、コメント、桁区切り、昇順・降順の読み込み、範囲外アドレスでの中断を確認 |
 | [`memory_file_boundaries`](../generators/memory_file_boundaries.py) | 21 | 138 | 255/256/257・511/512/513ビットの型付きメモリファイル138本。既存の作成・参照処理を23通りの固定構成で再利用し、通常語・enum、bit/logic、2進・16進、既知値・X/Z、明示した書出し・読込み範囲と逆順の読込み、未更新領域を確認。独立した正規入力と、本文がスラッシュで始まる合法なブロックコメントを扱う拡張専用のアドレス検査を使い、元の有限モデルと生成入力は維持。 |
 | [`nba_boundaries`](../generators/nba_boundaries.py) | 10 | 192 | 63/64/65・127/128/129・255/256/257・511/512/513ビットの静的代入先のNBA192本。語全体・境界をまたぐ部分選択・順序のある重なり・固定配列を、bit/logicと即時・代入内遅延で確認。保存した入力、変更した実行時添字、変換済みのブロッキング対照、Activeと次の時刻の観測から、競合する書込みなしで予約と未更新領域を検査。 |
@@ -164,21 +180,30 @@
 | [`nonansi_port_slices`](../generators/nonansi_port_slices.py) | 23 | 80 | 4種類のネット幅、宣言方向の昇順・降順、入力と出力、5種類のポート形式を組み合わせた80件。離れた範囲の連結、位置による接続、単一範囲の対照を2つの入力値で照合する。 |
 | [`packed_lanes`](../generators/packed_lanes.py) | 7 | 192 | 32/33・64/65・128/129ビットの2次元パック要素192本。外側・内側の両向き、内側の非ゼロ・0始まりの対照、可変ビット書込み、重なる範囲コピー、全体と要素・部分の符号、要素境界での切詰め、無効・未知の添字と回復を、全体と隣接要素の値で確認。 |
 | [`packed_read_controls`](../generators/packed_read_controls.py) | 7 | 96 | 256/512ビット前後の6つの幅、パック配列2次元それぞれの昇順／降順、内側のゼロ／非ゼロの起点、行／ビットを分けた読取り専用の対照96本。3行全てをリテラル／実行時の配列座標と、別に計算した平坦なベクトルの座標で観測する。値と実行時の添字は引数に依存し、全ての読み取りの前後で平坦／配列の全値を表示する。初期化後の要素書込みは行わず、従来の座標参照のヘルパーとケースは不変とする。 |
+| [`pattern_lvalue_routes`](../generators/pattern_lvalue_routes.py) | 10 | 144 | 左辺の代入パターン144件。位置による対応、選択した代入先、連結したメンバー、X/Zを確認 |
 | [`power_boundaries`](../generators/power_boundaries.py) | 11 | 72 | 63/64/65・127/128/129・255/256/257ビットの実行時整数べき乗72本。底の符号の有無、正と負の指数、65ビット指数全体の境界、明示した未知値を確認。直接の倍幅結果、狭い値からの保存、最後の2値変換を区別し、他のX/Zを保つ最下位ビットに実行時の依存を与える。 |
 | [`primitive_array_bounds`](../generators/primitive_array_bounds.py) | 28 | 61 | ゲート配列の端子幅が不正な56本と、負・降順・非ゼロ・単一要素の範囲およびスカラ共有を確認する合法5本 |
 | [`primitive_array_identity`](../generators/primitive_array_identity.py) | 28 | 15 | gate・switch・UDP配列をVPIで直接観測する15本。宣言範囲、実要素数と添字、親配列・添字検索の同一性、端子値、単独primitiveの対照 |
 | [`queue_slice_composition`](../generators/queue_slice_composition.py) | 7 | 48 | 4種類のキュー長、実行時に評価する6種類の境界、2種類の代入先を組み合わせた48本。スライスのコピー、同じキューへの連結代入、その後の追加、保存コピーの保持を照合する。 |
 | [`queue_survivor_refs`](../generators/queue_survivor_refs.py) | 7 | 72 | 挿入・削除・先頭の取り出しで位置が変わるキュー要素の参照を72件で確認。上限付きキューとX/Z値も含む |
+| [`real_bit_roundtrip`](../generators/real_bit_roundtrip.py) | 20 | 128 | real・shortrealのビット変換128件。符号付きゼロ、非正規数と正規数の境界、定数評価と実行時評価を確認 |
 | [`real_rounding_contexts`](../generators/real_rounding_contexts.py) | 6 | 48 | 6種類の大きさと正負の両方で、正確に表現できる4分の1刻みの実数を試す48件。定数キャスト、手続き代入、引数変換、ノンブロッキング代入を比較し、結果を表現できる範囲では切り捨ても照合する。 |
+| [`repeat_assignment_capture`](../generators/repeat_assignment_capture.py) | 9 | 160 | 代入内イベント繰り返し160件。回数と代入先の評価時点、名前付きイベントとエッジ、固定配列とパック型の代入先を確認 |
 | [`runtime_array_reductions`](../generators/runtime_array_reductions.py) | 7 | 108 | 固定配列・動的配列・キューの縮約108件。型変換による幅の拡張・縮小、符号、X/Zを確認 |
 | [`scan_failure_cursor`](../generators/scan_failure_cursor.py) | 21 | 64 | 幅を指定した代入抑制、リテラル不一致、次に読み取るバイトを確認する書式付き入力64件 |
 | [`scheduling`](../generators/scheduling.py) | 4 | 325 | 既存の8ビットの書き込みを、書き込み元・待機中の別プロセス・strobe・monitorから指定の時刻とイベント領域で観測する。既存の生成テストと期待値は変更しない。 |
+| [`select_signed_context`](../generators/select_signed_context.py) | 11 | 112 | 添字付き部分選択112件。明示的な符号拡張、2状態の代入先への変換、ゼロとの比較を確認 |
+| [`select_value_events`](../generators/select_value_events.py) | 9 | 120 | 選択範囲の値変化イベント120件。負またはゼロ始まりの配列要素・パック部分選択・フィールドへのブロッキング代入、NBA、遅延付きNBAを確認 |
+| [`selected_incdec`](../generators/selected_incdec.py) | 11 | 224 | 前置・後置の加減算224件。式の結果、選択した書き込み先、隣接値、添字の評価回数を確認 |
+| [`soft_union_overlay`](../generators/soft_union_overlay.py) | 7 | 96 | soft packed共用体96件。logic・bit・構造体フィールドの重なり、外側の構造体、ブロッキング代入とNBAを確認 |
 | [`sparse_file_writes`](../generators/sparse_file_writes.py) | 21 | 24 | 3種類のシーク起点、4種類の間隔、空または初期データ付きのファイルを組み合わせた24本。書き込み前後のファイルサイズ、先頭データの保持、間隔がゼロで埋まること、追加したバイトを確認する。 |
 | [`stream_boundaries`](../generators/stream_boundaries.py) | 11 | 96 | 63/64/65・127/128/129ビットと両方向のストリーミング96本。右側のゼロ埋めと通常の符号拡張、フィールドをまたぐ逆置換と上位ビットの消費、型・省略時の区画幅、入れ子の式、パック構造体のX/Z、降順の固定配列と明示した要素列の対照を確認。 |
 | [`stream_window_layouts`](../generators/stream_window_layouts.py) | 11 | 96 | 4種類の要素幅、4種類の配列、実行時の4種類の範囲指定と個別要素を列挙した2種類の対照を組み合わせた96件。両方向のパック、独立に求めたビット列からの逆変換、選択範囲外の要素の保持を照合する。 |
 | [`strength`](../generators/strength.py) | 28 | 135 | 異なる強度と値を持つ二つのドライバ。wire・tri・wand・triand・wor・trior・tri0・tri1とbufifゲートを通し、`%v`で表示 |
 | [`string_argument_updates`](../generators/string_argument_updates.py) | 13 | 48 | 4種類の引数方向、3種類の文字列格納先、4種類のメソッドまたは添字による更新を組み合わせた48本。呼出し中に見える更新、復帰時のコピー、保存した値と隣接要素の保持を確認する。 |
 | [`string_character_windows`](../generators/string_character_windows.py) | 6 | 64 | 文字列の読み書きと部分文字列を64件で確認。空文字列、ゼロバイトの代入、範囲内外の添字を組み合わせる |
+| [`string_lexical_order`](../generators/string_lexical_order.py) | 6 | 144 | 文字列の辞書順比較144件。共通接頭辞、空文字列、上位ビットを含むバイト、ASCIIの大文字小文字を確認 |
+| [`unpacked_concat_aliases`](../generators/unpacked_concat_aliases.py) | 10 | 252 | アンパック配列の連結252件。代入先と重なるスライス、空の動的配列、2状態と4状態の要素を組み合わせる |
 | [`unpacked_slice_updates`](../generators/unpacked_slice_updates.py) | 10 | 72 | 固定アンパック配列の重複スライス代入72件。添字の方向、要素幅、入れ子の行、代入のタイミングを組み合わせて確認 |
 | [`vpi_callback_vectors`](../generators/vpi_callback_vectors.py) | 38 | 84 | VPIのベクターコールバック84件。ネットと変数、4状態値、異なる形式や幅の値をコールバック内で取得した場合の保持を確認 |
 | [`wide_array_shapes`](../generators/wide_array_shapes.py) | 20 | 60 | 255/256/257・511/512/513ビットの配列形状60本で、従来のarray_shape_queriesの10形式をそのまま使う。宣言したパック／混在／入れ子のtypedef／単一要素／定数の形状・範囲外の次元・動的配列とキューの生成／変更／削除と要素の対照を扱い、実行時のbitsは別に検証する。固定の問い合わせは型を調べ、未初期化データを読まない。任意の要素内容や次元数の網羅とはしない。 |

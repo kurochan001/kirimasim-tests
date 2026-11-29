@@ -1,0 +1,3 @@
+equal array=1010 packed=1010
+different array=0101 packed=0101
+restored array=1010 packed=1010

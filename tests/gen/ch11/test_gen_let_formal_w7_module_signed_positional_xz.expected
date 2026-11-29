@@ -1,0 +1,6 @@
+p0 width=7/14 shadow=1
+wide=xxxxxx11011x default=zzzzzz10110x
+pair=x11011xz10110x override=x11011xx01100z
+p1 width=7/14 shadow=1
+wide=zzzzzz01010z default=xxxxxx01110z
+pair=z01010zx01110z override=z01010zz10101x

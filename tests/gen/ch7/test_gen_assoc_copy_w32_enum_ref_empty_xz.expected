@@ -1,0 +1,9 @@
+copied size=0 keys=0000
+local_before size=0 keys=0000
+local_after size=1 keys=0001
+key3=x101001010001100011011000110110z
+during size=1 keys=0001
+key3=x101001010001100011011000110110z
+after size=1 keys=0001
+key3=x101001010001100011011000110110z
+source size=0 keys=0000

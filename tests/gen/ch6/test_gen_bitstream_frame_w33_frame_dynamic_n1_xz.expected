@@ -1,0 +1,7 @@
+p0 count=1
+head=1xz tail=z1
+element[0]=x0111110100001011111001110101110z
+p0 packed=1xzx0111110100001011111001110101110zz1
+p1 count=0
+head=zx0 tail=0x
+p1 packed=zx00x

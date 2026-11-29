@@ -1,0 +1,17 @@
+copied size=2 keys=1100
+key0=z11001x
+key1=x10001z
+local_before size=2 keys=1100
+key0=z11001x
+key1=x10001z
+local_after size=2 keys=0101
+key1=x10001z
+key3=x10100z
+during size=2 keys=1100
+key0=z11001x
+key1=x10001z
+after size=2 keys=0101
+key1=x10001z
+key3=x10100z
+source size=1 keys=0100
+key1=z00001x

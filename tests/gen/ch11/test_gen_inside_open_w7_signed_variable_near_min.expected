@@ -1,0 +1,6 @@
+value=40 matches=1010 closed=10
+value=41 matches=1010 closed=10
+value=42 matches=0000 closed=00
+value=43 matches=0110 closed=01
+value=3e matches=0110 closed=01
+value=3f matches=0110 closed=01

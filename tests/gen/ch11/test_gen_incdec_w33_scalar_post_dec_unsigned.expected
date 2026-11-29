@@ -1,0 +1,4 @@
+p0 result=000000000 stored=1ffffffff guard=1625fa46a calls=0
+p1 result=1ffffffff stored=1fffffffe guard=1625fa46a calls=0
+p2 result=0ffffffff stored=0fffffffe guard=1625fa46a calls=0
+p3 result=100000000 stored=0ffffffff guard=1625fa46a calls=0

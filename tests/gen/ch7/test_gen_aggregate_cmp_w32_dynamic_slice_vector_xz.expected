@@ -1,0 +1,5 @@
+equal array=1010 packed=1010
+same_unknown array=xx10 packed=xx10
+different_unknown array=xx01 packed=xx01
+different array=0101 packed=0101
+restored array=1010 packed=1010
