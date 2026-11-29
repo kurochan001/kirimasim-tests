@@ -12,6 +12,14 @@
 
 ## Ghost failure triage
 
+### November 30 full run and follow-up
+
+Ghost ran 22,759 simulation cases at suite commit `cd8e5b5dc` using sukimasim `9b87bdaa8`. It recorded 22,602 passes and 157 failures. All 3,936 recently added tests passed in this run. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/cd8e5b5dc966e5aba38024d06d413bebb5fcebf6) · [Simulator commit](https://github.com/kurochan001/sukimasim/commit/9b87bdaa8dad3c0433bd4d07e11d120ebd5e9233)
+
+- The follow-up established causes for all 38 previously unclassified failures. It confirmed 32 cases of simulator defects and opened 25 sukimasim issues. The other six cases concern test expectations or execution setup and led to four kirimasim-tests issues. [All 38 cases and issue links](docs/ghost-followup-20261130.json)
+- After the follow-up, 38 of the 157 failures have new simulator reports, 15 relate to earlier simulator reports, and 104 concern test expectations, execution setup, or behavior the standard permits.
+- For the library fixture, the generic Ghost runner drops the library map. Explicit library selection produced the expected output, and a standalone Slang run exposed a separate checker fixture error. [Runner issue #95](https://github.com/kurochan001/kirimasim-tests/issues/95) · [Checker fixture issue #107](https://github.com/kurochan001/kirimasim-tests/issues/107)
+
 ### November 30 run of newly added tests
 
 Ghost ran the 3,936 simulation tests introduced by suite commit `350404bbe` against sukimasim public `main` at `d97e0be9`. There were 3,878 passes and 58 failures. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · [Simulator commit](https://github.com/kurochan001/sukimasim/commit/d97e0be9d7d9ef3b74e284a7fad653bd9df02365)

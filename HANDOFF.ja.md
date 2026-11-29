@@ -12,6 +12,14 @@
 
 ## Ghost のFail調査
 
+### 11月30日の全体実行と追跡調査
+
+スイートのコミット `cd8e5b5dc` を sukimasim `9b87bdaa8` で実行しました。シミュレーション22,759件のうち22,602件が通過し、157件が失敗しました。直前に追加した3,936件は、この全体実行ですべて通過しました。 [スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/cd8e5b5dc966e5aba38024d06d413bebb5fcebf6) · [シミュレータのコミット](https://github.com/kurochan001/sukimasim/commit/9b87bdaa8dad3c0433bd4d07e11d120ebd5e9233)
+
+- 原因未確定だった38件をすべて再実行しました。32件でシミュレータの不具合を確認し、sukimasim に25件を起票しました。残る6件はテストの期待値や実行条件に起因し、kirimasim-tests に4件を起票しました。 [38件の判定根拠と Issue の対応](docs/ghost-followup-20261130.json)
+- 追跡調査後の157件の内訳は、シミュレータの新規報告に対応する38件、既報に関連する15件、テストの期待値・実行条件・規格上許される動作に関する104件です。
+- ライブラリのテストでは、汎用 Ghost ランナーがライブラリマップを渡していませんでした。ライブラリを明示して期待出力を確認し、スタンドアロンの Slang では別途チェッカーのテスト記述の誤りを確認しました。 [ランナーの Issue #95](https://github.com/kurochan001/kirimasim-tests/issues/95) · [チェッカーの Issue #107](https://github.com/kurochan001/kirimasim-tests/issues/107)
+
 ### 11月30日の追加テスト実行
 
 スイートのコミット `350404bbe` で追加したシミュレーションテスト3,936件を、sukimasim の公開 `main`（`d97e0be9`）で実行しました。3,878件が通過し、58件が失敗しました。[スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · [シミュレータのコミット](https://github.com/kurochan001/sukimasim/commit/d97e0be9d7d9ef3b74e284a7fad653bd9df02365)
