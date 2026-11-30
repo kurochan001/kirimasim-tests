@@ -110,7 +110,7 @@ jobs:
   # counted as known differences when they do not match.
   verilator:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -164,7 +164,9 @@ jobs:
       # compiles through ccache (OBJCACHE). The cache is kept for the next
       # night, which reuses what the new commit of Verilator leaves unchanged.
       # A hit returns what the compiler made from the same sources and
-      # options, so the results do not change.
+      # options, so the results do not change. On 2026-11-29 the 1 GB cache was
+      # full (99.6%) with 17,919 tests; the suite then grew to 22,759, so the
+      # cache holds 2 GB.
       - name: Install z3 and ccache
         run: |
           sudo apt-get update || echo "::warning::apt-get update failed for some sources"
@@ -172,7 +174,7 @@ jobs:
           {
             echo "OBJCACHE=ccache"
             echo "CCACHE_DIR=$HOME/.ccache"
-            echo "CCACHE_MAXSIZE=1G"
+            echo "CCACHE_MAXSIZE=2G"
           } >> "$GITHUB_ENV"
 
       - name: Restore the compiler cache
@@ -187,7 +189,13 @@ jobs:
       # sequences of ch16/test_illegal_sequence_cycle_through_bodies, would
       # otherwise take all the memory of the runner, which then stops the job;
       # with the limit only that test fails.
+      #
+      # The run of 2026-11-30 reached the job's former 180-minute limit after
+      # the suite grew to 22,759 tests, and the cancelled job uploaded nothing.
+      # As in Lyra's job, the step stops 15 minutes before the job's limit, so
+      # that the cache and the partial log are still saved.
       - name: Run the suite
+        timeout-minutes: 345
         run: |
           mkdir -p results
           ccache -z
@@ -640,15 +648,31 @@ jobs:
           sudo apt-get update || echo "::warning::apt-get update failed for some sources"
           sudo apt-get install -y ninja-build zlib1g-dev libffi-dev
 
+      # Only the kind of failure is printed. From 2026-11-27 to 2026-11-30 the
+      # build failed every night with nothing else to go on; a local GCC 13
+      # build then showed a compile error that the macOS build did not have.
       - name: Build the private simulator
         working-directory: simulator
         env:
           BUILD_TARGET: ${{ secrets.GHOST_BUILD_TARGET }}
         run: |
+          build_log="$RUNNER_TEMP/ghost-build.log"
           if ! { cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF &&
                  cmake --build build --target "$BUILD_TARGET" --parallel "$(nproc)"
-               } > "$RUNNER_TEMP/ghost-build.log" 2>&1; then
-            echo "::error::The private simulator did not build; its build log stays private."
+               } > "$build_log" 2>&1; then
+            reason="unclassified failure"
+            if LC_ALL=C grep -Eqi 'Killed signal terminated program|virtual memory exhausted|out of memory' "$build_log"; then
+              reason="the compiler ran out of memory"
+            elif LC_ALL=C grep -Eqi 'No space left on device' "$build_log"; then
+              reason="the disk is full"
+            elif LC_ALL=C grep -Eq 'CMake Error' "$build_log"; then
+              reason="CMake configuration failed"
+            elif LC_ALL=C grep -Eq 'undefined reference to|ld returned [0-9]+ exit status' "$build_log"; then
+              reason="a link error"
+            elif LC_ALL=C grep -Eq '(error|fatal error): ' "$build_log"; then
+              reason="a compiler error"
+            fi
+            echo "::error::The private simulator did not build ($reason); its build log stays private."
             exit 1
           fi
 
