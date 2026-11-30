@@ -1,0 +1,16 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch6/test_real_unary_minus_zero_keeps_sign": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'init=0000000000000000 param=8000000000000000 run=00000000...', expected 'init=8000000000000000 param=8000000000000000 run=80000000...'",
+   "inputs_sha256": "ae7ff1790640efc09be7bc4c97be9466bb44d8f335163097c915f58e4c4b4638"
+  }
+ },
+ "generated_at": "2026-11-30T23:30:26.774260+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

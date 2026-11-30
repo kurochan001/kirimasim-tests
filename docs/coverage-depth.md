@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23038 |
+| Tests | 23039 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -28,7 +28,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | --- | ---: |
 | both releases | 1822 |
 | Icarus Verilog 13.0 only | 8751 |
-| Verilator 5.052 or 5.054 only | 3559 |
+| Verilator 5.052 or 5.054 only | 3560 |
 | standard only | 8906 |
 
 <a id="章別"></a>
@@ -40,7 +40,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
-| 6 | Data types | 1873 | 76 | 24.6 | 0 | 824 |
+| 6 | Data types | 1874 | 76 | 24.7 | 0 | 824 |
 | 7 | Aggregate data types | 2565 | 49 | 52.3 | 0 | 1456 |
 | 8 | Classes | 645 | 43 | 15.0 | 0 | 277 |
 | 9 | Processes | 774 | 25 | 31.0 | 0 | 83 |

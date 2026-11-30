@@ -1004,6 +1004,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `protect-table-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:56:59.857577+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `queue-allocation-failure-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T08:04:18.892188+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `real-negative-zero-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T23:30:34.522496+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `real-negative-zero-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T23:30:26.842021+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
@@ -10410,6 +10415,7 @@ Acceptance criterion: The real data type has the representation of a C double.
 Normative role: `definition`。
 
 - [test_real_ieee754_double_and_realtime.sv](../tests/ch6/test_real_ieee754_double_and_realtime.sv): store 1.0, -2.5, 0.1 + 0.2, 1.0 + 2 ** -52, the largest double, and the smallest subnormal in real; all $realtobits bits (such as 3ff0000000000000) match the bits copied with memcpy from the C double received through DPI ('same in C 1'). Doubles constructed from bits in C (3ff0000000000001, 3fb999999999999a) likewise equal 1.0 + 2 ** -52 and 0.1 in SV. Distinguishing observation: An implementation storing real differently from C double, such as at lower precision or in a custom internal representation, rounds 1.0 + 2 ** -52 to 1.0 and produces 3ff0000000000000, turns the smallest subnormal into 0, or disagrees with the C-side bits and produces 'same in C 0'.
+- [test_real_unary_minus_zero_keeps_sign.sv](../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv): A real zero made by unary minus or by a product with a negative number is the negative zero, as for a C double (8000000000000000 with $realtobits), in a variable initializer, a real parameter and a run-time expression; the sum of the negative and the positive zero is the positive zero (0000000000000000), and the two compare equal. Distinguishing observation: An implementation that keeps real values without a signed zero, or that drops the sign when it evaluates a constant, gives 0000000000000000 for one of the values.
 
 ### SV2023-6.12-EXTRACT-REAL-OPERATORS
 
@@ -28992,6 +28998,7 @@ Acceptance criterion: Unary minus negates its operand under expression width and
 Normative role: `mandatory`。
 
 - [test_ieee1800_2023_arithmetic_edge.sv](../tests/ch11/test_ieee1800_2023_arithmetic_edge.sv): Unary minus of unsigned 8-bit five produces FB in the 8-bit destination; directly checked result.
+- [test_real_unary_minus_zero_keeps_sign.sv](../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv): Unary minus applied to a real zero flips the sign to the negative zero (8000000000000000) in an initializer, a parameter and at run time. Distinguishing observation: An implementation that leaves a zero unchanged under unary minus keeps the positive zero (0000000000000000).
 
 ### SV2023-11.4.3-EXTRACT-UNARY-PLUS
 

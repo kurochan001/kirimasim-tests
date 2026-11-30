@@ -77,12 +77,12 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23038 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23039 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10573 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3559 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3560 |
 | The standard only, with no fixed-release simulator oracle recorded | 8906 |
 
 6165 tests depend on x or z values (`:fourstate: yes`). 1307 tests include C code. 493 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
@@ -92,7 +92,7 @@ The suite has **23038 tests** in 38 chapters. 15215 of them are generated. The [
 | 3 | Design and verification building blocks | 166 | 123 | 15 | 28 |
 | 4 | Scheduling semantics | 487 | 446 | 8 | 33 |
 | 5 | Lexical conventions | 533 | 447 | 31 | 55 |
-| 6 | Data types | 1873 | 748 | 301 | 824 |
+| 6 | Data types | 1874 | 748 | 302 | 824 |
 | 7 | Aggregate data types | 2565 | 419 | 690 | 1456 |
 | 8 | Classes | 645 | 78 | 290 | 277 |
 | 9 | Processes | 774 | 633 | 58 | 83 |

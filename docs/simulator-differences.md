@@ -1769,3 +1769,9 @@ The [waveform tests](wave-tests-20261201.md) read the VCD and FST dumps back wit
 - Verilator 5.054 writes every variable of a VCD dump as `wire`, where 21.7.5 gives `reg` and `integer`, and writes an unpacked array, which 21.7.5 leaves out (as one vector in VCD, as a scope of its elements in FST). `ch21/test_wave_hierarchy_and_variable_count`, `ch21/test_wave_values_four_state_and_real`, `ch21/test_wave_viewer_sensitive_names`, `ch21/test_wave_alias_nets_share_values`, `ch21/test_wave_vcd_var_types_of_net_kinds`, `ch21/test_wave_vcd_var_type_of_time_variable`
 - Verilator 5.054 ignores `$dumpoff`: it writes no checkpoint of x and goes on dumping changes until `$dumpon` (21.7.1.3). `ch21/test_wave_dump_off_on_all_flush_timing`
 - Verilator 5.054 ignores `$dumplimit` and dumps changes after the file has passed the limit (21.7.1.5). `ch21/test_wave_dump_limit_stops_changes`
+
+<a id="real-negative-zero-20261201"></a>
+
+## Negative zero of a real (2026-12-01)
+
+In `ch6/test_real_unary_minus_zero_keeps_sign`, Icarus Verilog 13.0 gives the positive zero for `-zero` at run time and for the initializer `-0.0` of a real variable, although §6.12 gives a real the representation of a C double and §11.4.3 has unary minus negate its operand; the real parameter `-0.0` keeps its sign. Verilator 5.054 gives the expected output at seeds 1 and 73. [Saved run](../coverage/results/real-negative-zero-20261201-icarus13.json)

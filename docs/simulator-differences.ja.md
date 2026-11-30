@@ -1768,3 +1768,9 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 - Verilator 5.054は、VCDのダンプですべての変数を`wire`と書く。21.7.5では`reg`と`integer`になる。また、21.7.5がダンプしない非パック配列を書く（VCDでは1本のベクタ、FSTでは要素を並べたスコープ）。`ch21/test_wave_hierarchy_and_variable_count`、`ch21/test_wave_values_four_state_and_real`、`ch21/test_wave_viewer_sensitive_names`、`ch21/test_wave_alias_nets_share_values`、`ch21/test_wave_vcd_var_types_of_net_kinds`、`ch21/test_wave_vcd_var_type_of_time_variable`
 - Verilator 5.054は`$dumpoff`を無視する。xのチェックポイントを書かず、`$dumpon`まで変化をダンプし続ける（21.7.1.3）。`ch21/test_wave_dump_off_on_all_flush_timing`
 - Verilator 5.054は`$dumplimit`を無視し、ファイルが上限を超えた後も変化をダンプする（21.7.1.5）。`ch21/test_wave_dump_limit_stops_changes`
+
+<a id="real-negative-zero-20261201"></a>
+
+## realの負のゼロ（2026-12-01）
+
+`ch6/test_real_unary_minus_zero_keeps_sign`で、Icarus Verilog 13.0は、実行時の`-zero`と、real変数の初期化子`-0.0`を正のゼロにします。§6.12はrealにCのdoubleの表現を与え、§11.4.3は単項マイナスがオペランドの符号を反転するとしています。realのパラメータ`-0.0`は符号を保ちます。Verilator 5.054は、seed 1・73の両方で期待どおりの出力でした。[保存した実行](../coverage/results/real-negative-zero-20261201-icarus13.json)

@@ -1004,6 +1004,11 @@
 - `protect-table-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:56:59.857577+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `queue-allocation-failure-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T08:04:18.892188+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `real-negative-zero-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T23:30:34.522496+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `real-negative-zero-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T23:30:26.842021+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
@@ -10410,6 +10415,7 @@ bit 選択や部分選択は実変数ではできない。
 規定の性質: `definition`。
 
 - [test_real_ieee754_double_and_realtime.sv](../tests/ch6/test_real_ieee754_double_and_realtime.sv): 1.0, -2.5, 0.1+0.2, 1.0+2**-52, 最大の double, 最小の非正規数を real に入れ、$realtobits のビット (3ff0000000000000 など) と、DPI で受け取った C の double を memcpy したビットが全て一致する ('same in C 1')。C がビットから作った double (3ff0000000000001, 3fb999999999999a) も SV の 1.0+2**-52 と 0.1 に等しい。 区別: real を C の double と異なる形式（例えば精度の低い形式や独自の内部表現）で持つ実装では、1.0+2**-52 が 1.0 に丸められて 3ff0000000000000 になる、最小非正規数が 0 になる、あるいは C 側のビットと一致せず 'same in C 0' になる。
+- [test_real_unary_minus_zero_keeps_sign.sv](../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv): 単項マイナスと負数との積で作った real のゼロが、C の double と同じく負のゼロ（$realtobits で 8000000000000000）になることを、変数の初期化子、real のパラメータ、実行時の式の三か所で照合し、負と正のゼロの和は正のゼロ（0000000000000000）、両者の比較は等しいことも確かめる。 区別: real を符号付きゼロを持たない形式で扱う実装や、定数の評価で符号を落とす実装では、いずれかの値が 0000000000000000 になる。
 
 ### SV2023-6.12-EXTRACT-REAL-OPERATORS
 
@@ -28992,6 +28998,7 @@ x／zを含む算術演算子は算術未知値則に従って全てのxの結�
 規定の性質: `mandatory`。
 
 - [test_ieee1800_2023_arithmetic_edge.sv](../tests/ch11/test_ieee1800_2023_arithmetic_edge.sv)：無記号8 - bitの一乗減5で得られる8 - bitの目的地はFBである。直接チェックした結果です。
+- [test_real_unary_minus_zero_keeps_sign.sv](../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv): real のゼロに単項マイナスを適用すると、初期化子・パラメータ・実行時のいずれでも符号が反転して負のゼロ（8000000000000000）になることを照合する。 区別: 単項マイナスをゼロに対して何もしない実装では、正のゼロ（0000000000000000）のままになる。
 
 ### SV2023-11.4.3-EXTRACT-UNARY-PLUS
 

@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1873本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1874本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -228,6 +228,7 @@
 | [`test_real_type`](../../tests/ch6/test_real_type.sv) |real/shortreal タイプをテスト| 6.12 | Icarus Verilog 13.0 ||
 | [`test_real_type_edge_cases`](../../tests/ch6/test_real_type_edge_cases.sv) |realの算術演算・比較・キャスト| 6.12 | Icarus Verilog 13.0 ||
 | [`test_real_types`](../../tests/ch6/test_real_types.sv) |章 6：データタイプ| 6.12 6.12.1 | Icarus Verilog 13.0 ||
+| [`test_real_unary_minus_zero_keeps_sign`](../../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv) |realのゼロに単項マイナスを適用すると、変数の初期化子、realのパラメータ、手続きの式のいずれでも、ゼロに-1を掛けたときと同じくCのdoubleの負のゼロになる。一方、負と正のゼロの和は正のゼロで、2つのゼロは等しいと比較される| 6.12 11.4.3 20.5 | Verilator 5.054 ||
 | [`test_reals_edge_cases`](../../tests/ch6/test_reals_edge_cases.sv) |実数演算、およびrealとintの間のキャスト| 6.12 6.12.1 | Icarus Verilog 13.0 ||
 | [`test_realtime_ops`](../../tests/ch6/test_realtime_ops.sv) |リアルタイム操作テスト| 6.12 6.12.1 11.4.3 | Icarus Verilog 13.0 ||
 | [`test_realtime_ops_2`](../../tests/ch6/test_realtime_ops_2.sv) |リアルタイム変数演算| 6.12 | Icarus Verilog 13.0 ||

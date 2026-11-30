@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1873 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1874 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -228,6 +228,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_real_type`](../../tests/ch6/test_real_type.sv) | Test real/shortreal types | 6.12 | Icarus Verilog 13.0 ||
 | [`test_real_type_edge_cases`](../../tests/ch6/test_real_type_edge_cases.sv) | real arithmetic, comparison and casting | 6.12 | Icarus Verilog 13.0 ||
 | [`test_real_types`](../../tests/ch6/test_real_types.sv) | Chapter 6: Data types | 6.12 6.12.1 | Icarus Verilog 13.0 ||
+| [`test_real_unary_minus_zero_keeps_sign`](../../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv) | unary minus on a real zero gives the negative zero of a C double in a variable initializer, in a real parameter and in a procedural expression, as multiplying zero by minus one does, while the sum of a negative and a positive zero is the positive zero and the two zeros compare equal | 6.12 11.4.3 20.5 | Verilator 5.054 ||
 | [`test_reals_edge_cases`](../../tests/ch6/test_reals_edge_cases.sv) | real arithmetic and casts between real and int | 6.12 6.12.1 | Icarus Verilog 13.0 ||
 | [`test_realtime_ops`](../../tests/ch6/test_realtime_ops.sv) | Realtime Operations Tests | 6.12 6.12.1 11.4.3 | Icarus Verilog 13.0 ||
 | [`test_realtime_ops_2`](../../tests/ch6/test_realtime_ops_2.sv) | Realtime variable operations | 6.12 | Icarus Verilog 13.0 ||
