@@ -6,7 +6,7 @@
 <text x="20.0" y="48.0" class="muted" text-anchor="start">latest / peer incremental elapsed; lower is faster; gaps are missing</text>
 <line class="line c-ratio" x1="20" x2="38" y1="70" y2="70"/>
 <circle class="mk c-ratio" cx="29.0" cy="70.0" r="7.5"/>
-<text x="44.0" y="74.0" text-anchor="start">last available latest / icarus: 0.333758</text>
+<text x="44.0" y="74.0" text-anchor="start">last available latest / icarus: 0.338097</text>
 <line class="grid" x1="64" x2="852" y1="340.0" y2="340.0"/>
 <text x="56.0" y="344.0" class="muted" text-anchor="end">0</text>
 <line class="grid" x1="64" x2="852" y1="290.4" y2="290.4"/>
@@ -20,14 +20,17 @@
 <line class="grid" x1="64" x2="852" y1="92.0" y2="92.0"/>
 <text x="56.0" y="96.0" class="muted" text-anchor="end">0.5</text>
 <line class="axis" x1="64" x2="852" y1="340" y2="340"/>
-<line class="axis" x1="159.3" x2="159.3" y1="340" y2="344"/>
-<text x="159.3" y="358.0" class="muted" text-anchor="middle">11-26</text>
-<line class="axis" x1="423.5" x2="423.5" y1="340" y2="344"/>
-<text x="423.5" y="358.0" class="muted" text-anchor="middle">11-27</text>
-<line class="axis" x1="687.8" x2="687.8" y1="340" y2="344"/>
-<text x="687.8" y="358.0" class="muted" text-anchor="middle">11-28</text>
-<polyline class="line c-ratio" points="64.0,172.3 593.3,172.4 852.0,174.5"/>
+<line class="axis" x1="135.9" x2="135.9" y1="340" y2="344"/>
+<text x="135.9" y="358.0" class="muted" text-anchor="middle">11-26</text>
+<line class="axis" x1="335.5" x2="335.5" y1="340" y2="344"/>
+<text x="335.5" y="358.0" class="muted" text-anchor="middle">11-27</text>
+<line class="axis" x1="535.1" x2="535.1" y1="340" y2="344"/>
+<text x="535.1" y="358.0" class="muted" text-anchor="middle">11-28</text>
+<line class="axis" x1="734.6" x2="734.6" y1="340" y2="344"/>
+<text x="734.6" y="358.0" class="muted" text-anchor="middle">11-29</text>
+<polyline class="line c-ratio" points="64.0,172.3 463.7,172.4 659.1,174.5 852.0,172.3"/>
 <circle class="mk c-ratio" cx="64.0" cy="172.3" r="7.5"/>
-<circle class="mk c-ratio" cx="593.3" cy="172.4" r="7.5"/>
-<circle class="mk c-ratio" cx="852.0" cy="174.5" r="7.5"/>
+<circle class="mk c-ratio" cx="463.7" cy="172.4" r="7.5"/>
+<circle class="mk c-ratio" cx="659.1" cy="174.5" r="7.5"/>
+<circle class="mk c-ratio" cx="852.0" cy="172.3" r="7.5"/>
 </svg>
