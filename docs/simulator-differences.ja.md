@@ -1760,8 +1760,11 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 
 ## wellen で読み戻す波形（2026-12-01）
 
-[波形のテスト](wave-tests-20261201.ja.md)は、VCD と FST のダンプを wellen で読み戻します。その[Verilator 5.054 での実行](../coverage/wave/wave-20261201-verilator5.054.json)は、次の差異を示します（Icarus Verilog 13.0 の `alias` のような未対応の構文は載せません）。
+[波形のテスト](wave-tests-20261201.ja.md)は、VCD と FST のダンプを wellen で読み戻します。その[Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)と[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)での実行は、次の差異を示します（Icarus Verilog 13.0 の `alias` のような未対応の構文は載せません）。
 
-- Verilator 5.054は、VCDのダンプですべての変数を`wire`と書く。21.7.5では`reg`と`integer`になる。また、21.7.5がダンプしない非パック配列を書く（VCDでは1本のベクタ、FSTでは要素を並べたスコープ）。`ch21/test_wave_hierarchy_and_variable_count`、`ch21/test_wave_values_four_state_and_real`、`ch21/test_wave_viewer_sensitive_names`、`ch21/test_wave_alias_nets_share_values`
+- Icarus Verilog 13.0は、すべてのネットを`wire`と書く。21.7.2.1にはネットの種類ごとにvar typeがあり、21.7.2.3で`wire`と書くのは`uwire`だけである。また、`tri0`と`tri1`のネットをまったくダンプしない。`ch21/test_wave_vcd_var_types_of_net_kinds`
+- Icarus Verilog 13.0は、`time`の変数を`time`ではなく大きさ64の`reg`と書く（21.7.2.1）。`ch21/test_wave_vcd_var_type_of_time_variable`
+
+- Verilator 5.054は、VCDのダンプですべての変数を`wire`と書く。21.7.5では`reg`と`integer`になる。また、21.7.5がダンプしない非パック配列を書く（VCDでは1本のベクタ、FSTでは要素を並べたスコープ）。`ch21/test_wave_hierarchy_and_variable_count`、`ch21/test_wave_values_four_state_and_real`、`ch21/test_wave_viewer_sensitive_names`、`ch21/test_wave_alias_nets_share_values`、`ch21/test_wave_vcd_var_types_of_net_kinds`、`ch21/test_wave_vcd_var_type_of_time_variable`
 - Verilator 5.054は`$dumpoff`を無視する。xのチェックポイントを書かず、`$dumpon`まで変化をダンプし続ける（21.7.1.3）。`ch21/test_wave_dump_off_on_all_flush_timing`
 - Verilator 5.054は`$dumplimit`を無視し、ファイルが上限を超えた後も変化をダンプする（21.7.1.5）。`ch21/test_wave_dump_limit_stops_changes`

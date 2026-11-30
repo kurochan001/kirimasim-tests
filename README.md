@@ -36,7 +36,7 @@ format is that of
 Most simulation expectations follow simulator-independent standard rules.
 Tests of implementation-defined behavior state the assumed format explicitly;
 the two [FST header tests](docs/fst-tests-20261029.md) expect a design's `$dumpfile("wave.fst")` to select FST. kirimasim selects FST with the explicit `--wave=<file>.fst` option.
-The six [waveform tests](docs/wave-tests-20261201.md) are also read back as a viewer reads them: `tools/run_wave.py` dumps each design as VCD and as FST and compares both files, read with wellen (the reader of the Surfer viewer), with one expected text.
+The eight [waveform tests](docs/wave-tests-20261201.md) are also read back as a viewer reads them: `tools/run_wave.py` dumps each design as VCD and as FST and compares both files, read with wellen (the reader of the Surfer viewer), with one expected text.
 
 What sets the suite apart:
 
@@ -77,15 +77,15 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23034 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23036 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10571 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3559 |
-| The standard only, with no fixed-release simulator oracle recorded | 8904 |
+| The standard only, with no fixed-release simulator oracle recorded | 8906 |
 
-6164 tests depend on x or z values (`:fourstate: yes`). 1307 tests include C code. 493 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6165 tests depend on x or z values (`:fourstate: yes`). 1307 tests include C code. 493 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -107,7 +107,7 @@ The suite has **23034 tests** in 38 chapters. 15215 of them are generated. The [
 | 18 | Constrained random value generation | 302 | 4 | 139 | 159 |
 | 19 | Functional coverage | 260 |  | 72 | 188 |
 | 20 | Utility system tasks and system functions | 1061 | 553 | 135 | 373 |
-| 21 | Input/output system tasks and system functions | 1289 | 798 | 151 | 340 |
+| 21 | Input/output system tasks and system functions | 1291 | 798 | 151 | 342 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
 | 24 | Programs | 225 | 38 | 38 | 149 |

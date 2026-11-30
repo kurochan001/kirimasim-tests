@@ -1761,8 +1761,11 @@ The first function reads the module’s wildcard-imported `token` and its own lo
 
 ## Waveforms read with wellen (2026-12-01)
 
-The [waveform tests](wave-tests-20261201.md) read the VCD and FST dumps back with wellen. Their [run with Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json) shows these differences (constructs that a release does not support, such as `alias` in Icarus Verilog 13.0, are left out):
+The [waveform tests](wave-tests-20261201.md) read the VCD and FST dumps back with wellen. Their runs with [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json) and [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json) show these differences (constructs that a release does not support, such as `alias` in Icarus Verilog 13.0, are left out):
 
-- Verilator 5.054 writes every variable of a VCD dump as `wire`, where 21.7.5 gives `reg` and `integer`, and writes an unpacked array, which 21.7.5 leaves out (as one vector in VCD, as a scope of its elements in FST). `ch21/test_wave_hierarchy_and_variable_count`, `ch21/test_wave_values_four_state_and_real`, `ch21/test_wave_viewer_sensitive_names`, `ch21/test_wave_alias_nets_share_values`
+- Icarus Verilog 13.0 writes every net as `wire`, where 21.7.2.1 has a var type for each kind of net and 21.7.2.3 makes only a `uwire` a `wire`, and does not dump `tri0` and `tri1` nets at all. `ch21/test_wave_vcd_var_types_of_net_kinds`
+- Icarus Verilog 13.0 writes a `time` variable as `reg` of size 64 instead of `time` (21.7.2.1). `ch21/test_wave_vcd_var_type_of_time_variable`
+
+- Verilator 5.054 writes every variable of a VCD dump as `wire`, where 21.7.5 gives `reg` and `integer`, and writes an unpacked array, which 21.7.5 leaves out (as one vector in VCD, as a scope of its elements in FST). `ch21/test_wave_hierarchy_and_variable_count`, `ch21/test_wave_values_four_state_and_real`, `ch21/test_wave_viewer_sensitive_names`, `ch21/test_wave_alias_nets_share_values`, `ch21/test_wave_vcd_var_types_of_net_kinds`, `ch21/test_wave_vcd_var_type_of_time_variable`
 - Verilator 5.054 ignores `$dumpoff`: it writes no checkpoint of x and goes on dumping changes until `$dumpon` (21.7.1.3). `ch21/test_wave_dump_off_on_all_flush_timing`
 - Verilator 5.054 ignores `$dumplimit` and dumps changes after the file has passed the limit (21.7.1.5). `ch21/test_wave_dump_limit_stops_changes`

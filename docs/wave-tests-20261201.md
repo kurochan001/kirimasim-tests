@@ -120,8 +120,11 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 
 ## Tests
 
-The six tests are written by hand in `tests/ch21/`; at this size a generator
-in `generators/` was not needed. Each comment says which parts the clauses
+The eight tests are written by hand in `tests/ch21/`; at this size a
+generator in `generators/` was not needed. The last two, added later the same
+day, check boundaries that the VCD tests reading the file in the design leave
+open: those tests require only that every var type is one of the list of
+21.7.2.1. Each comment says which parts the clauses
 decide and which parts are left to the tools.
 
 | Test | What it checks | Formats |
@@ -132,6 +135,8 @@ decide and which parts are left to the tools.
 | [`test_wave_dump_limit_stops_changes`](../tests/ch21/test_wave_dump_limit_stops_changes.sv) | No change after the file passes `$dumplimit` | VCD |
 | [`test_wave_viewer_sensitive_names`](../tests/ch21/test_wave_viewer_sensitive_names.sv) | Escaped names with a dot or a dollar sign, an escaped instance name, generate blocks of a loop and of an if, interface and program instances, and a two-dimensional packed array | VCD, FST |
 | [`test_wave_alias_nets_share_values`](../tests/ch21/test_wave_alias_nets_share_values.sv) | Both names of nets joined by `alias`, with the values of the one net | VCD, FST |
+| [`test_wave_vcd_var_types_of_net_kinds`](../tests/ch21/test_wave_vcd_var_types_of_net_kinds.sv) | Each kind of net with its own var type and `uwire` as `wire`, with the resolved values of wired, pulled and supply nets | VCD, FST |
+| [`test_wave_vcd_var_type_of_time_variable`](../tests/ch21/test_wave_vcd_var_type_of_time_variable.sv) | A `time` variable as `time` 64, next to `integer` and `real` | VCD, FST |
 
 The fourth item of the FST note, that the VCD and the FST file of one design
 are the same apart from what only one format has, is checked by every test:
@@ -145,7 +150,7 @@ VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
 
 ## Results (2026-12-01)
 
-| Test | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
+| Test | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
 | --- | --- | --- | --- | --- |
 | `test_wave_hierarchy_and_variable_count` | pass | pass | fail | fail (FST) |
 | `test_wave_values_four_state_and_real` | pass | pass | fail | fail (FST) |
@@ -153,8 +158,10 @@ VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
 | `test_wave_dump_limit_stops_changes` | pass | pass | fail | pass |
 | `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | fail |
 | `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail | fail (FST) |
+| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail | fail (FST) |
+| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail | fail (FST) |
 
-Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json),
+Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (the first run, of six tests on `6703a5b0`: [record](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)),
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
 [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json),
 [Ghost](../coverage/wave/wave-20261201-ghost.json).
@@ -163,7 +170,9 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json),
   backslash and the white space that ends it (`\u.x `), so a viewer shows a
   scope named `u.x ` with a space. The white space is not part of the name
   (5.6.1). The VCD file is right.
-- **Icarus Verilog 13.0** does not support `alias`. When `$dumplimit` is
+- **Icarus Verilog 13.0** does not support `alias`. It writes every net as
+  `wire`, leaves `tri0` and `tri1` nets out, and writes a `time` variable as
+  `reg` of size 64 ([differences](simulator-differences.md#waveforms-read-with-wellen-2026-12-01)). When `$dumplimit` is
   reached it also prints a warning on the standard output, so the simulation
   runner does not match that test, although the dump is right. Its FST file
   has an extra `$unit` scope without variables, and it lists parameters; the
@@ -174,17 +183,17 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json),
   In FST it writes the types of SystemVerilog (`logic`, `int`, `bit`), which
   FST allows; the tests expect the VCD types of 21.7.5 there too. It is a
   two-state simulator.
-- **Ghost** writes the VCD of the design's own dump as expected in five tests.
+- **Ghost** writes the VCD of the design's own dump as expected in seven tests.
   In VCD it splits an escaped instance name that holds a dot into nested
   scopes and declares parameters as `reg` variables. Its `--fst` dump leaves
   out the scopes of named blocks, dumps unpacked arrays, and, together with
   the design's own `$dumpvars`, declares every scope and variable twice. These
   were reported as private issues #4077 to #4080.
 
-The simulation runners matched the standard output of all six tests on
-kirimasim and of four on Icarus Verilog 13.0. Those four list
+The simulation runners matched the standard output of all eight tests on
+kirimasim and Ghost and of six on Icarus Verilog 13.0. Four list
 `iverilog@13.0` in `:oracle:`, because Icarus Verilog 13.0 also wrote the
-expected VCD and FST files. The other two list `spec` only.
+expected VCD and FST files. The other four list `spec` only.
 
 <a id="not-covered"></a>
 

@@ -110,7 +110,9 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 
 ## テスト
 
-6本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
+8本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
+同じ日の後から加えた2本は、設計の中で VCD を読む既存のテストが確かめていない境界を見ます。
+既存のテストが求めるのは、var type が 21.7.2.1 の一覧のどれかであることだけです。
 各テストのコメントに、規格が決める部分と、ツールに任された部分を書いています。
 
 | テスト | 確かめること | 形式 |
@@ -121,6 +123,8 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 | [`test_wave_dump_limit_stops_changes`](../tests/ch21/test_wave_dump_limit_stops_changes.sv) | ファイルが `$dumplimit` を超えた後は変化なし | VCD |
 | [`test_wave_viewer_sensitive_names`](../tests/ch21/test_wave_viewer_sensitive_names.sv) | ドットやドル記号を含むエスケープした名前、エスケープしたインスタンス名、ループと if の generate ブロック、interface と program のインスタンス、2次元のパック配列 | VCD、FST |
 | [`test_wave_alias_nets_share_values`](../tests/ch21/test_wave_alias_nets_share_values.sv) | `alias` で結んだネットの両方の名前と、1つのネットの値 | VCD、FST |
+| [`test_wave_vcd_var_types_of_net_kinds`](../tests/ch21/test_wave_vcd_var_types_of_net_kinds.sv) | ネットの種類ごとの var type と、`wire` になる `uwire`。wired、pull、supply のネットの解決後の値 | VCD、FST |
+| [`test_wave_vcd_var_type_of_time_variable`](../tests/ch21/test_wave_vcd_var_type_of_time_variable.sv) | `time` 64 になる `time` の変数と、比べる `integer` と `real` | VCD、FST |
 
 FST のノートの4項目めの、同じ設計の VCD と FST が、一方の形式にしかない部分を除いて
 同じになることは、すべてのテストで確かめています。1つの期待値が両方のファイルに一致しなければならないからです。
@@ -132,7 +136,7 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 
 ## 結果（2026-12-01）
 
-| テスト | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
+| テスト | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
 | --- | --- | --- | --- | --- |
 | `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 不合格（FST） |
 | `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 不合格（FST） |
@@ -140,8 +144,10 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 | `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 | 合格 |
 | `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 不合格 |
 | `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 | 不合格（FST） |
+| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 | 不合格（FST） |
+| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格 | 不合格（FST） |
 
-記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)、
+記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json)（最初の `6703a5b0` での6本の実行は[こちら](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)）、
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
 [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)、
 [Ghost](../coverage/wave/wave-20261201-ghost.json)。
@@ -149,7 +155,9 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 - **kirimasim:** FST では、エスケープしたインスタンス名 `\u.x` を、バックスラッシュと
   名前を終える空白ごと（`\u.x `）書きます。そのため、ビューアには `u.x `（空白付き）という
   スコープが見えます。空白は名前に含まれません（5.6.1）。VCD のファイルは正しいです。
-- **Icarus Verilog 13.0** は `alias` に対応していません。`$dumplimit` に達すると標準出力にも
+- **Icarus Verilog 13.0** は `alias` に対応していません。すべてのネットを `wire` と書き、
+  `tri0` と `tri1` のネットを書かず、`time` の変数を大きさ64の `reg` と書きます
+  （[差異](simulator-differences.ja.md#waveforms-read-with-wellen-2026-12-01)）。`$dumplimit` に達すると標準出力にも
   警告を出すので、ダンプは正しいものの、シミュレーションのランナーではそのテストが一致しません。
   FST のファイルには変数のない `$unit` のスコープが加わり、パラメータも並びます。
   読み手はどちらも出しません。
@@ -158,15 +166,15 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   （[差異](simulator-differences.ja.md#waveforms-read-with-wellen-2026-12-01)）。
   FST では SystemVerilog の型（`logic`、`int`、`bit`）を書きます。FST ではこれも許されますが、
   テストは FST でも 21.7.5 の VCD の型を期待します。Verilator は2値のシミュレータです。
-- **Ghost** は、設計自身のダンプの VCD では5本が期待どおりでした。VCD では、ドットを含む
+- **Ghost** は、設計自身のダンプの VCD では7本が期待どおりでした。VCD では、ドットを含む
   エスケープしたインスタンス名を入れ子のスコープに分け、パラメータを `reg` の変数として書きます。
   `--fst` のダンプでは、名前付きブロックのスコープを省き、非パック配列を書き、設計自身の
   `$dumpvars` と一緒に使うとすべてのスコープと変数を2重に宣言します。非公開 Issue #4077〜#4080
   として報告しました。
 
-シミュレーションのランナーでは、kirimasim が6本すべて、Icarus Verilog 13.0 が4本の
-標準出力に一致しました。その4本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
-`:oracle:` に `iverilog@13.0` を挙げています。残りの2本は `spec` だけです。
+シミュレーションのランナーでは、kirimasim と Ghost が8本すべて、Icarus Verilog 13.0 が6本の
+標準出力に一致しました。そのうち4本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
+`:oracle:` に `iverilog@13.0` を挙げています。残りの4本は `spec` だけです。
 
 <a id="not-covered"></a>
 
