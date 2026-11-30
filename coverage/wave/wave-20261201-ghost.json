@@ -20,6 +20,18 @@
    "inputs_sha256": "eca2a31382e060e20d5f9ff4c4d8b844eb17d7b9bad2fea63f81746a1b3cce26",
    "wave_expected_sha256": "028af4066612b6f79d192ed0f12de83fd9651920864f616b23855433279fdb50"
   },
+  "ch21/test_wave_dumpvars_level_two_and_added_variable": {
+   "status": "fail",
+   "reason": "VCD: differs at line 11",
+   "inputs_sha256": "55b47a9f14b9e85c6ae891b63ba52b7465e33a089880622560df6d904281d367",
+   "wave_expected_sha256": "f08e6252c895a4e2694c12b8da41e4a0fb39527938a7dbfcbe26a78c0c7e0cb6"
+  },
+  "ch21/test_wave_hierarchical_write_changes_one_instance": {
+   "status": "fail",
+   "reason": "VCD: differs at line 10; FST: differs at line 7",
+   "inputs_sha256": "0130f34533770acaad9839a6999f8fa4cbdd7a5eb9ff24ee381e617cb3a7e63d",
+   "wave_expected_sha256": "ca5bb9afa35dca5efd027fc5648ed740434c94fba0e28db57ef651844883f5e8"
+  },
   "ch21/test_wave_hierarchy_and_variable_count": {
    "status": "fail",
    "reason": "FST: differs at line 4",
@@ -51,7 +63,7 @@
    "wave_expected_sha256": "44c1816d100199e9cb163fb05474b63bd8e4a9474ff460d76dfdc18a18ea46cc"
   }
  },
- "generated_at": "2026-11-30T22:48:41.319404+00:00",
+ "generated_at": "2026-11-30T23:09:50.522197+00:00",
  "runner_sha256": "f98c652db62600265331431116fd0fbf266c032c031b276360ea52ad12759e1e",
  "runner_changed": false,
  "configuration": {

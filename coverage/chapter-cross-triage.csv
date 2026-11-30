@@ -1122,9 +1122,9 @@ tests/ch40/test_vpi_coverage_assertion_counts.sv",引用探索の候補とソー
 21,入出力用システムタスク・関数,22,コンパイラ指令,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,84,"tests/ch4/test_delta_cycles.sv
 tests/gen/ch21/test_gen_cross_litfmt_fill_wh_fdisplay_macro.sv
 tests/gen/ch21/test_gen_cross_litfmt_negate_wh_swrite_macro.sv",既存モデルの計画・実行証跡を維持する,,
-21,入出力用システムタスク・関数,23,モジュールと階層,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,98,"tests/ch21/test_evcd_explicit_port_range_from_internal_net.sv
-tests/ch23/test_port_collapse_trireg_charge_strength.sv
-tests/ch23/test_port_collapse_trireg_external_charge.sv",既存モデルの計画・実行証跡を維持する,,
+21,入出力用システムタスク・関数,23,モジュールと階層,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,99,"tests/ch21/test_evcd_explicit_port_range_from_internal_net.sv
+tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv
+tests/ch23/test_port_collapse_trireg_charge_strength.sv",既存モデルの計画・実行証跡を維持する,,
 21,入出力用システムタスク・関数,24,プログラム,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,26,"tests/ch21/test_wave_viewer_sensitive_names.sv
 tests/ch4/test_postponed_strobe_monitor_after_reactive_writes.sv
 tests/gen/ch24/test_gen_cross_progmod_child_inst_one_absolute_default_none_ignored.sv",既存モデルの計画・実行証跡を維持する,,

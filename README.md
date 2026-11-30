@@ -36,7 +36,7 @@ format is that of
 Most simulation expectations follow simulator-independent standard rules.
 Tests of implementation-defined behavior state the assumed format explicitly;
 the two [FST header tests](docs/fst-tests-20261029.md) expect a design's `$dumpfile("wave.fst")` to select FST. kirimasim selects FST with the explicit `--wave=<file>.fst` option.
-The eight [waveform tests](docs/wave-tests-20261201.md) are also read back as a viewer reads them: `tools/run_wave.py` dumps each design as VCD and as FST and compares both files, read with wellen (the reader of the Surfer viewer), with one expected text.
+The ten [waveform tests](docs/wave-tests-20261201.md) are also read back as a viewer reads them: `tools/run_wave.py` dumps each design as VCD and as FST and compares both files, read with wellen (the reader of the Surfer viewer), with one expected text.
 
 What sets the suite apart:
 
@@ -77,11 +77,11 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23036 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23038 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10571 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10573 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3559 |
 | The standard only, with no fixed-release simulator oracle recorded | 8906 |
 
@@ -107,7 +107,7 @@ The suite has **23036 tests** in 38 chapters. 15215 of them are generated. The [
 | 18 | Constrained random value generation | 302 | 4 | 139 | 159 |
 | 19 | Functional coverage | 260 |  | 72 | 188 |
 | 20 | Utility system tasks and system functions | 1061 | 553 | 135 | 373 |
-| 21 | Input/output system tasks and system functions | 1291 | 798 | 151 | 342 |
+| 21 | Input/output system tasks and system functions | 1293 | 800 | 151 | 342 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
 | 24 | Programs | 225 | 38 | 38 | 149 |
