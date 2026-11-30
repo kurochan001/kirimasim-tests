@@ -9,8 +9,9 @@ extern "C" {
 static void show(const char *label, vpiHandle event_handle)
 {
     int named_event = event_handle != NULL && vpi_get(vpiType, event_handle) == vpiNamedEvent;
-    int is_member = event_handle != NULL ? (int)vpi_get(vpiArray, event_handle) : -1;
-    vpi_printf("%s named event=%d legacy array=%d\n", label, named_event, is_member);
+    PLI_INT32 legacy = event_handle != NULL ? vpi_get(vpiArray, event_handle) : -1;
+    vpi_printf("%s named event=%d legacy array boolean=%d\n", label, named_event,
+               legacy == 0 || legacy == 1);
 }
 
 static PLI_INT32 observe(PLI_BYTE8 *unused)

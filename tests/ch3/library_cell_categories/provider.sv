@@ -14,11 +14,12 @@ program provider_program(output logic [7:0] value);
   end
 endprogram
 
+// A checker initial procedure may hold assertions but not a lone $display
+// (17.5), so the pass action of the assertion prints the marker (17.2).
 checker provider_checker(input logic marker);
-  initial begin
-    assert (marker) else $fatal(1, "mapped checker received the wrong value");
-    $display("checker marker=%b", marker);
-  end
+  initial
+    assert (marker) $display("checker marker=%b", marker);
+    else $fatal(1, "mapped checker received the wrong value");
 endchecker
 
 primitive provider_udp (output y, input x);

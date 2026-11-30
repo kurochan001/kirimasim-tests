@@ -1,2 +1,2 @@
-standalone named event=1 legacy array=0
-array element named event=1 legacy array=1
+standalone named event=1 legacy array boolean=1
+array element named event=1 legacy array boolean=1

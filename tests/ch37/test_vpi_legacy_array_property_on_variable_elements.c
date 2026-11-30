@@ -11,14 +11,20 @@ static int property(PLI_INT32 key, vpiHandle object)
     return object != NULL ? (int)vpi_get(key, object) : -1;
 }
 
+static int boolean(PLI_INT32 property_id, vpiHandle object)
+{
+    PLI_INT32 value = object != NULL ? vpi_get(property_id, object) : -1;
+    return value == 0 || value == 1;
+}
+
 static void check_membership(vpiHandle scope, const char *label, const char *single_name,
                              const char *array_name, PLI_INT32 index)
 {
     vpiHandle single = vpi_handle_by_name((PLI_BYTE8 *)single_name, scope);
     vpiHandle array = vpi_handle_by_name((PLI_BYTE8 *)array_name, scope);
     vpiHandle element = array != NULL ? vpi_handle_by_index(array, index) : NULL;
-    vpi_printf("%s legacy=%d/%d member=%d/%d\n", label,
-               property(vpiArray, single), property(vpiArray, element),
+    vpi_printf("%s legacy boolean=%d/%d member=%d/%d\n", label,
+               boolean(vpiArray, single), boolean(vpiArray, element),
                property(vpiArrayMember, single), property(vpiArrayMember, element));
 }
 

@@ -1,6 +1,6 @@
 /*
 :name: test_vpi_gen_scope_array_relations
-:description: Module, interface and program instances iterate their gen scope arrays; a gen scope array gives its name, full name, module and instance, and its elements by genvar value with vpi_handle_by_index and vpi_handle_by_multi_index; a genvar gives its full name and the gen scope arrays of all loops that use it; a gen scope gives its gen scope array and vpiArray, and a named conditional one its name (IEEE 1800-2023 Section 37.85)
+:description: Module, interface and program instances iterate their gen scope arrays; a gen scope array gives its name, full name, module and instance, and its elements by genvar value with vpi_handle_by_index and vpi_handle_by_multi_index; a genvar gives its full name and the gen scope arrays of all loops that use it; a gen scope gives its gen scope array and a Boolean vpiArray, and a named conditional one its name (IEEE 1800-2023 Section 37.85)
 :tags: ch37
 :type: simulation
 :lrm: 1800-2023 37.85 27.4 27.5 37.10 38.19 38.20
@@ -17,8 +17,10 @@
 // 3: the immediate instance). It has vpiName and vpiFullName and gives its
 // elements by index (vpi_handle_by_index, vpi_handle_by_multi_index). A gen
 // var has vpiName and vpiFullName and iterates the gen scope arrays of the
-// loops it controls. A gen scope leads to its gen scope array, and vpiArray
-// (deprecated) tells whether it is an element of one; it has vpiName. §27.4:
+// loops it controls. A gen scope leads to its gen scope array, which tells
+// whether it is an element of one, and it has vpiName. vpiArray is deprecated
+// and keeps only a limited use in the 1364 compatibility modes (Annex C.4.3),
+// so only its being a Boolean is checked. §27.4:
 // a named loop generate block is an array of block instances whose indices
 // are the values of the genvar, so gsp has the elements 0, 2 and 4 only, and
 // one genvar can control several loops that are not nested; §27.5: a named

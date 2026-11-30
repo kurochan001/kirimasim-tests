@@ -13,6 +13,12 @@ extern "C" {
 #define MAX 8
 #define LEN 256
 
+static int is_boolean(PLI_INT32 property, vpiHandle h)
+{
+    PLI_INT32 v = h != NULL ? vpi_get(property, h) : -1;
+    return v == 0 || v == 1;
+}
+
 static char lines[MAX][LEN];
 static int n_lines;
 
@@ -100,9 +106,10 @@ static void describe(vpiHandle h, int with_strength, int with_inputs)
     if (with_strength)
         snprintf(tail + strlen(tail), sizeof tail - strlen(tail), ", strengths %s0 %s1",
                  strength(vpi_get(vpiStrength0, h)), strength(vpi_get(vpiStrength1, h)));
-    snprintf(line, sizeof line, "%s: %s %s, full name %s%s, module %s, array member %d %d%s",
+    snprintf(line, sizeof line,
+             "%s: %s %s, full name %s%s, module %s, array member %d, vpiArray boolean %d%s",
              name, kind(h), prim_type(h), full, inputs, mod, (int)vpi_get(vpiArrayMember, h),
-             (int)vpi_get(vpiArray, h), tail);
+             is_boolean(vpiArray, h), tail);
     if (n_lines < MAX)
         snprintf(lines[n_lines++], LEN, "%s", line);
 }
@@ -165,11 +172,12 @@ static void gate_array(void)
         module_of(h, mod, sizeof mod);
         if (n_lines < MAX)
             snprintf(lines[n_lines++], LEN,
-                     "  element with index %d: %s %s, inputs %d, module %s, array member %d %d, "
+                     "  element with index %d: %s %s, inputs %d, module %s, array member %d, "
+                     "vpiArray boolean %d, "
                      "its array is ga %d, strengths %s0 %s1",
                      int_value(vpi_handle(vpiIndex, h)), kind(h), prim_type(h),
                      (int)vpi_get(vpiSize, h), mod, (int)vpi_get(vpiArrayMember, h),
-                     (int)vpi_get(vpiArray, h), back != NULL && vpi_compare_objects(back, ga),
+                     is_boolean(vpiArray, h), back != NULL && vpi_compare_objects(back, ga),
                      strength(vpi_get(vpiStrength0, h)), strength(vpi_get(vpiStrength1, h)));
         n++;
     }

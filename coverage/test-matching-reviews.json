@@ -54572,9 +54572,9 @@
     },
     {
       "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
-      "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
-      "reviewed_on": "2026-10-27",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
+      "reviewed_on": "2026-12-01",
+      "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -54583,8 +54583,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "The row allows vpi_put_value only on a sequential UDP; a put on another primitive is an error whose reaction (return and message) is not defined.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",

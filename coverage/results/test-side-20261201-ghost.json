@@ -1,0 +1,50 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 3d86caa7d4c5",
+ "tests": {
+  "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu": {
+   "status": "pass",
+   "inputs_sha256": "5fbecf541b987bf62654fa5771e01f969f9deede272c310a22eaa57831fe2477"
+  },
+  "ch3/test_include_text_joins_compilation_unit": {
+   "status": "pass",
+   "inputs_sha256": "2239b24aaf362ef05372af24ddd95ef81e73f640a7422f86e5fcfb052e9160ab"
+  },
+  "ch37/test_vpi_gen_scope_array_relations": {
+   "status": "pass",
+   "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f"
+  },
+  "ch37/test_vpi_legacy_array_property_on_module_instances": {
+   "status": "pass",
+   "inputs_sha256": "65abfce6e6876fef93801cf94e10449aa683ee7fdd0d9a61ae88c69ec1909a8a"
+  },
+  "ch37/test_vpi_legacy_array_property_on_named_event_elements": {
+   "status": "pass",
+   "inputs_sha256": "911161009513c64131775a30533bb918d3c51dd61a6f13451d7045c272a8bcc9"
+  },
+  "ch37/test_vpi_legacy_array_property_on_net_elements": {
+   "status": "pass",
+   "inputs_sha256": "d2ac33c08fbfe7b0ca7b189b198a3dabd16e4ab7cca67c6afa5397a31dd50732"
+  },
+  "ch37/test_vpi_legacy_array_property_on_variable_elements": {
+   "status": "pass",
+   "inputs_sha256": "662330ac5dc39345f5f610510ca9e987d081adfb1641a83f887069fad28f4fc1"
+  },
+  "ch37/test_vpi_primitive_kinds_properties": {
+   "status": "pass",
+   "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993"
+  },
+  "ch9/test_intraassignment_repeat_counts_two_edges_at_one_time": {
+   "status": "pass",
+   "inputs_sha256": "63b947f43cb96165df751f21ced909c56ca9cacecf146881f6842475b5f88265"
+  }
+ },
+ "generated_at": "2026-11-30T22:20:18.896804+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "3d86caa7d4c5acfffa71de3ee269dd347a7ca7b0ea40a4a9b9c1d97b7bf79bb0",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

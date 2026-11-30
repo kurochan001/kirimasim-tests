@@ -3240,7 +3240,7 @@
           "test": "tests/ch3/test_library_contains_all_seven_cell_categories.sv",
           "observation": "名前付きライブラリの構成を選び、同じライブラリに収めたモジュール、インターフェース、プログラム、チェッカー、プリミティブ、パッケージを使った値を照合し、work の同名構成では別の設計が出力されることを確かめる。",
           "evidence_profile": "ghost-library-cells",
-          "inputs_sha256": "aa5e8ccb873a70992284d8f8877f8cdee4bbe6016981fd6d0578f20b6b920cbb",
+          "inputs_sha256": "0c7c2cca792e8245f72d725c59abb7c27aa664f5a7bffdba116ee9893ad7f77b",
           "evidence": [
             {
               "file": "tests/ch3/test_library_contains_all_seven_cell_categories.sv",
@@ -3299,8 +3299,8 @@
               "contains": "\"-v\", f\"{library}={source}\", str(test)"
             }
           ],
-          "reviewed_on": "2026-11-25",
-          "reviewer": "Codex (AI)"
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review"
         }
       ],
       "source_spans": [
@@ -4602,9 +4602,9 @@
         {
           "test": "tests/ch3/test_include_text_joins_compilation_unit.sv",
           "observation": "どのスコープにも属さない位置で include したファイルが変数 inc_count=3、enum 型 inc_color_t、関数 inc_double を宣言し、取り込む側のコンパイル単位変数 after_include がその変数から 4 に初期化される。モジュールは $unit::inc_count と $unit::after_include を 3 と 4、取り込んだ型の変数 INC_BLUE=2、関数呼出し 42 として表示する。 区別: include したテキストを取り込む側とは別のコンパイル単位とする誤実装では、$unit::inc_count や after_include の初期化、型名と関数名が解決できずコンパイルエラーとなるか、別の値を表示する。",
-          "reviewed_on": "2026-11-07",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "289be4766884f4dcb2ffa1d4086bfc4c2410f67462aa0244e16d9e8e14831425",
+          "inputs_sha256": "2239b24aaf362ef05372af24ddd95ef81e73f640a7422f86e5fcfb052e9160ab",
           "evidence": [
             {
               "file": "tests/ch3/test_include_text_joins_compilation_unit.sv",
@@ -96455,10 +96455,10 @@
         },
         {
           "test": "tests/ch9/test_intraassignment_repeat_counts_two_edges_at_one_time.sv",
-          "observation": "同じアクティブ処理から二種類の対象エッジを起こし、同じ時間スロット内で保存済みの右辺値をブロッキング代入とノンブロッキング代入に反映することを照合する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "b874495b3790b94986c9a44a502922b36f589bee3fb7d84a1bafaaa4b10eb3f4",
+          "observation": "同じ処理から#0を挟んで二種類の対象エッジを同じ時間スロット内に起こし、保存済みの右辺値をブロッキング代入とノンブロッキング代入に反映することを照合する。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "63b947f43cb96165df751f21ced909c56ca9cacecf146881f6842475b5f88265",
           "evidence": [
             {
               "file": "tests/ch9/test_intraassignment_repeat_counts_two_edges_at_one_time.sv",
@@ -96795,9 +96795,9 @@
         {
           "test": "tests/ch9/test_intraassignment_repeat_counts_two_edges_at_one_time.sv",
           "observation": "予約後に繰返し数を四に変更し、最初に評価した二回で代入することを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "b874495b3790b94986c9a44a502922b36f589bee3fb7d84a1bafaaa4b10eb3f4",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "63b947f43cb96165df751f21ced909c56ca9cacecf146881f6842475b5f88265",
           "evidence": [
             {
               "file": "tests/ch9/test_intraassignment_repeat_counts_two_edges_at_one_time.sv",
@@ -219906,9 +219906,9 @@
         {
           "test": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
           "observation": "時刻三十七で終了し、時刻と場所に加えて、メモリとプロセッサの統計値を診断に含めることを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "7ec7ee3f0e7a4cdaef8e5f5e6f5e9011df971ccb57a4a3c6c4936b279b053db2",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "5fbecf541b987bf62654fa5771e01f969f9deede272c310a22eaa57831fe2477",
           "evidence": [
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
@@ -219916,7 +219916,7 @@
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
-              "contains": ":expected_stderr_regex: \\A(?=[\\s\\S]*(?im:^[^\\n]*(?:\\$finish\\b|simulation time)[^\\n]*\\b37\\b))(?=[\\s\\S]*(?im:^[^\\n]*(?:\\.sv:20\\b|\\blocation\\b)))(?=[\\s\\S]*(?im:^(?=[^\\n]*\\d)[^\\n]*\\b(?:memory|RSS|heap)\\b))(?=[\\s\\S]*(?im:^(?=[^\\n]*\\d)[^\\n]*\\b(?:CPU|processor)\\b))"
+              "contains": ":expected_stderr_regex: \\A(?=[\\s\\S]*(?im:^[^\\n]*(?:\\$finish\\b|simulation time)[^\\n]*\\b37\\b))(?=[\\s\\S]*(?im:^[^\\n]*(?:\\.sv:20\\b|\\blocation\\b)))(?=[\\s\\S]*(?im:^(?=[^\\n]*\\d)[^\\n]*(?:\\b(?:memory|RSS|heap)\\b|\\b\\d+(?:\\.\\d+)?\\s*(?:[KMGT]i?B|bytes)\\b)))(?=[\\s\\S]*(?im:^(?=[^\\n]*\\d)[^\\n]*\\b(?:CPU|processor)\\b))"
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.expected",
@@ -313715,10 +313715,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
-          "observation": "範囲を書かない and g_and、buf g_buf、nmos s_nmos、UDP u_or/u_and を VPI の vpiPrimitive で列挙し、各宣言が 1 個のハンドル（top 全体で 5 個）として得られ、vpiArray/vpiArrayMember が 0 であることを示す。範囲付き ga[1:0] は 2 要素で array member 1 になる対照を持つ。 区別: 範囲省略時に配列や複数インスタンスを作る実装では、primitive 数、vpiArray、full name が変わり期待出力と一致しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "observation": "範囲を書かない and g_and、buf g_buf、nmos s_nmos、UDP u_or/u_and を VPI の vpiPrimitive で列挙し、各宣言が 1 個のハンドル（top 全体で 5 個）として得られ、vpiArrayMember が 0 であることを示す。範囲付き ga[1:0] は 2 要素で array member 1 になる対照を持つ。 区別: 範囲省略時に配列や複数インスタンスを作る実装では、primitive 数、vpiArrayMember、full name が変わり期待出力と一致しない。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -313726,7 +313726,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0 0, strengths strong0 weak1"
+              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths strong0 weak1"
             }
           ]
         }
@@ -408276,10 +408276,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_legacy_array_property_on_module_instances.sv",
-          "observation": "通常のインスタンスと配列要素で旧来の配列属性がそれぞれ偽と真になり、新しい属性の観測と一致することを確かめる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f503297c03ee6b9be488522c85421269d523b23d67b3834c030cfe708d6ff3f5",
+          "observation": "通常のインスタンスと配列要素で、非推奨の配列属性vpiArrayが真偽値を返し、要素かどうかは現行の属性vpiArrayMemberがそれぞれ偽と真で区別することを確かめる。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "65abfce6e6876fef93801cf94e10449aa683ee7fdd0d9a61ae88c69ec1909a8a",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_module_instances.sv",
@@ -408291,11 +408291,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_module_instances.c",
-              "contains": "property(vpiArray, single), property(vpiArray, member)"
+              "contains": "boolean(vpiArray, single), boolean(vpiArray, member)"
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_module_instances.expected",
-              "contains": "instances legacy=0/1 member=0/1"
+              "contains": "instances legacy boolean=1/1 member=0/1"
             }
           ]
         }
@@ -421215,10 +421215,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_legacy_array_property_on_net_elements.sv",
-          "observation": "パックされた一つのベクトルとアンパックされたネット配列の要素で、旧来の配列属性がそれぞれ偽と真であることを要求する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "2ed358897850fbf094a68688e02727e877da0bf4cf2ac6c614bc429058a60ce6",
+          "observation": "パックされた一つのベクトルとアンパックされたネット配列の要素で、非推奨の配列属性vpiArrayが真偽値を返し、vpiArrayMemberがそれぞれ偽と真であることを要求する。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "d2ac33c08fbfe7b0ca7b189b198a3dabd16e4ab7cca67c6afa5397a31dd50732",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_net_elements.sv",
@@ -421230,11 +421230,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_net_elements.c",
-              "contains": "property(vpiArray, single), property(vpiArray, member)"
+              "contains": "boolean(vpiArray, single), boolean(vpiArray, member)"
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_net_elements.expected",
-              "contains": "nets legacy=0/1 member=0/1"
+              "contains": "nets legacy boolean=1/1 member=0/1"
             }
           ]
         }
@@ -427240,10 +427240,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_legacy_array_property_on_variable_elements.sv",
-          "observation": "単独の変数とアンパック配列の要素を二つの変数型で比較し、旧プロパティと現行プロパティの両方が要素だけを真とすることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f5cbcbaa2c6f46fea377b3a388668f62e43b3865cd9289f6882d19fc5dd9c7be",
+          "observation": "単独の変数とアンパック配列の要素を二つの変数型で比較し、非推奨のvpiArrayが真偽値を返し、現行のvpiArrayMemberが要素だけを真とすることを確認する。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "662330ac5dc39345f5f610510ca9e987d081adfb1641a83f887069fad28f4fc1",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_variable_elements.sv",
@@ -427251,11 +427251,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_variable_elements.c",
-              "contains": "property(vpiArray, single), property(vpiArray, element),"
+              "contains": "boolean(vpiArray, single), boolean(vpiArray, element),"
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_variable_elements.expected",
-              "contains": "logic legacy=0/1 member=0/1\nint legacy=0/1 member=0/1"
+              "contains": "logic legacy boolean=1/1 member=0/1\nint legacy boolean=1/1 member=0/1"
             }
           ]
         }
@@ -437592,10 +437592,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_legacy_array_property_on_named_event_elements.sv",
-          "observation": "単独のイベントと負の添字を持つ配列要素がともに名前付きイベントとして取得でき、旧プロパティが配列要素だけを真とすることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "9f863d4856849eabf8bf763cf6db8e308f25c7b5afbdf646f6011a31270a972c",
+          "observation": "単独のイベントと負の添字を持つ配列要素がともに名前付きイベントとして取得でき、非推奨のvpiArrayがどちらでも真偽値を返すことを確認する。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "911161009513c64131775a30533bb918d3c51dd61a6f13451d7045c272a8bcc9",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_named_event_elements.sv",
@@ -437607,7 +437607,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_legacy_array_property_on_named_event_elements.expected",
-              "contains": "standalone named event=1 legacy array=0\narray element named event=1 legacy array=1"
+              "contains": "standalone named event=1 legacy array boolean=1\narray element named event=1 legacy array boolean=1"
             }
           ]
         }
@@ -445870,9 +445870,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "トップモジュールのvpiPrimitive反復にnmosスイッチs_nmosが含まれ、vpiTypeがvpiSwitch、プリミティブ群のプロパティvpiPrimTypeがvpiNmosPrim、vpiFullName・vpiModule・vpiArrayMemberも取得できることを期待出力のs_nmos行で比較する。 区別: スイッチをプリミティブ群に含めない実装では反復の件数が5でなく4になりs_nmos行が消え、群のプロパティ/関係を適用しない実装ではs_nmos行のswitch nmos・full name・moduleの値が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -445884,7 +445884,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "s_nmos: switch nmos, full name test_vpi_primitive_kinds_properties.s_nmos, module test_vpi_primitive_kinds_properties, array member 0 0"
+              "contains": "s_nmos: switch nmos, full name test_vpi_primitive_kinds_properties.s_nmos, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1"
             }
           ]
         }
@@ -445956,9 +445956,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "トップモジュールでvpi_iterate(vpiPrimitive, module)を走査し、ゲート3種・スイッチ・UDPインスタンス2個の計5個を名前順に1行ずつ出し、件数5と各名前(g_and g_buf s_nmos u_and u_or)、さらに子インスタンスsubでは自身のnand n1の1個だけを比較する。 区別: module→primitiveの反復が一部の種類(スイッチやUDP)を落とす、子インスタンスのプリミティブを混ぜる、配列要素を含めるなどの誤実装では『primitives of the top module: 5』『primitives of sub: 1』の件数や列挙される名前が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446003,9 +446003,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "各プリミティブにvpi_handle(vpiModule, prim)を適用し、返るハンドルのvpiTypeがvpiModuleであることと、そのvpiFullNameがトップのゲートでは test_vpi_primitive_kinds_properties、子インスタンスのn1では test_vpi_primitive_kinds_properties.sub、配列要素では ...arr であることを比較する。 区別: primitive→moduleの関係が常にトップを返す、NULLを返す、モジュール以外を返す実装では、n1行や配列要素行の『module test_vpi_primitive_kinds_properties.sub/.arr』がトップ名・NULL・(not a module)に変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446017,7 +446017,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "n1: gate nand, full name test_vpi_primitive_kinds_properties.sub.n1, inputs 2, module test_vpi_primitive_kinds_properties.sub, array member 0 0"
+              "contains": "n1: gate nand, full name test_vpi_primitive_kinds_properties.sub.n1, inputs 2, module test_vpi_primitive_kinds_properties.sub, array member 0, vpiArray boolean 1"
             }
           ]
         }
@@ -446046,9 +446046,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "子インスタンスarrのvpiPrimitiveArray反復で得たゲート配列ga(nor ga[1:0])にvpi_iterate(vpiPrimitive, ga)を適用し、要素が2個で、各要素がvpiGateかつnorで、vpiIndexが0と1であることを比較する。 区別: primitive array→primitiveの反復が要素を返さない、1個だけ返す、配列以外のプリミティブを返す実装では『elements of ga: 2』や index 0/1 の2行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446064,7 +446064,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "  element with index 1: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1 1, its array is ga 1, strengths pull0 strong1"
+              "contains": "  element with index 1: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1, vpiArray boolean 1, its array is ga 1, strengths pull0 strong1"
             }
           ]
         }
@@ -446093,9 +446093,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "ゲート配列gaの各要素にvpi_handle(vpiPrimitiveArray, elem)を適用し、返るハンドルがモジュールの反復で得たgaとvpi_compare_objectsで同一であることを要素ごとに『its array is ga 1』として比較する。 区別: primitive→primitive arrayの関係がNULLや別のオブジェクトを返す実装では、index 0/1 の両行で『its array is ga 0』に変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446107,7 +446107,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "  element with index 0: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1 1, its array is ga 1, strengths pull0 strong1"
+              "contains": "  element with index 0: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1, vpiArray boolean 1, its array is ga 1, strengths pull0 strong1"
             }
           ]
         }
@@ -446555,10 +446555,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
-          "observation": "非推奨の真偽プロパティvpiArrayを、配列外のゲート・スイッチ・UDP(各行のarray memberの2番目の値0)と、ゲート配列gaの要素(index 0/1の行の2番目の値1)の両方で読み、偽と真を比較する。 区別: vpiArrayを常に0(未対応)や常に1を返す実装では、配列要素行の『array member 1 1』か配列外の行の『array member 0 0』の2番目の数値が変わる。",
-          "reviewed_on": "2026-10-24",
+          "observation": "非推奨の真偽プロパティvpiArrayを、配列外のゲート・スイッチ・UDPとゲート配列gaの要素で読み、どれも真偽値(0か1)を返すことを各行の『vpiArray boolean 1』で比較する。値そのものは附属書C.4.3により互換モード以外では定まらないので比較しない。 区別: vpiArrayに真偽値以外(未定義値-1など)を返す実装では、その行が『vpiArray boolean 0』になる。",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446566,15 +446566,15 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.c",
-              "contains": "(int)vpi_get(vpiArray, h), back != NULL && vpi_compare_objects(back, ga),"
+              "contains": "is_boolean(vpiArray, h), back != NULL && vpi_compare_objects(back, ga),"
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0 0, strengths strong0 weak1"
+              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths strong0 weak1"
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "  element with index 0: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1 1, its array is ga 1, strengths pull0 strong1"
+              "contains": "  element with index 0: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1, vpiArray boolean 1, its array is ga 1, strengths pull0 strong1"
             }
           ]
         }
@@ -446603,9 +446603,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "真偽プロパティvpiArrayMemberを、配列外のプリミティブ5個とn1(各行array memberの1番目が0)と、ゲート配列gaの要素2個(1番目が1)で読み、配列の要素かどうかで値が変わることを比較する。 区別: vpiArrayMemberを常に0や常に1にする実装、あるいは配列要素を識別しない実装では、要素行の『array member 1』か配列外の行の『array member 0』が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446617,11 +446617,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "u_or: udp combinational, full name test_vpi_primitive_kinds_properties.u_or, inputs 2, module test_vpi_primitive_kinds_properties, array member 0 0, definition test_vpi_primitive_kinds_properties_or2"
+              "contains": "u_or: udp combinational, full name test_vpi_primitive_kinds_properties.u_or, inputs 2, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, definition test_vpi_primitive_kinds_properties_or2"
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "  element with index 1: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1 1, its array is ga 1, strengths pull0 strong1"
+              "contains": "  element with index 1: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1, vpiArray boolean 1, its array is ga 1, strengths pull0 strong1"
             }
           ]
         }
@@ -446650,9 +446650,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "定義の異なる2つのUDPインスタンスu_or・u_andについてvpi_get_str(vpiDefName)を読み、それぞれtest_vpi_primitive_kinds_properties_or2とtest_vpi_primitive_kinds_properties_and2であることを比較する。 区別: vpiDefNameがインスタンス名を返す、NULLを返す、または定義を取り違える実装では、u_and行・u_or行の『definition ...』がu_and/(none)/逆の定義名に変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446664,7 +446664,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "u_and: udp combinational, full name test_vpi_primitive_kinds_properties.u_and, inputs 2, module test_vpi_primitive_kinds_properties, array member 0 0, definition test_vpi_primitive_kinds_properties_and2"
+              "contains": "u_and: udp combinational, full name test_vpi_primitive_kinds_properties.u_and, inputs 2, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, definition test_vpi_primitive_kinds_properties_and2"
             }
           ]
         }
@@ -446693,9 +446693,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "名前付きのゲート・スイッチ・UDPインスタンス(g_and g_buf s_nmos u_and u_or、子のn1)のvpiNameを各行の先頭に出し、宣言したインスタンス名そのものであることを比較する。 区別: vpiNameが定義名や階層名を返す、NULLを返す実装では、各行の先頭の名前(例えば『u_and:』が定義名や(none)に)と並び順が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446707,7 +446707,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0 0, strengths supply0 pull1"
+              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths supply0 pull1"
             }
           ]
         }
@@ -446736,9 +446736,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "各プリミティブのvpiFullNameを出し、トップのものはtest_vpi_primitive_kinds_properties.<名前>、子インスタンスsubのnandはtest_vpi_primitive_kinds_properties.sub.n1という階層名であることを比較する。 区別: vpiFullNameが単なるインスタンス名を返す、親の階層を落とす、NULLを返す実装では『full name test_vpi_primitive_kinds_properties.sub.n1』などの値が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446750,7 +446750,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "n1: gate nand, full name test_vpi_primitive_kinds_properties.sub.n1, inputs 2, module test_vpi_primitive_kinds_properties.sub, array member 0 0"
+              "contains": "n1: gate nand, full name test_vpi_primitive_kinds_properties.sub.n1, inputs 2, module test_vpi_primitive_kinds_properties.sub, array member 0, vpiArray boolean 1"
             }
           ]
         }
@@ -446822,9 +446822,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "vpiSizeを入力数として読み、3入力and(端子4個)で3、出力2個・入力1個のbufで1、2入力のnand・nor配列要素・2入力UDPで2であることを比較する。 区別: vpiSizeを端子総数や出力数で返す実装では、g_andが4、g_bufが3(または2)になるなど『inputs 3』『inputs 1』『inputs 2』の値が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446836,11 +446836,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0 0, strengths strong0 weak1"
+              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths strong0 weak1"
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0 0, strengths supply0 pull1"
+              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths supply0 pull1"
             }
           ]
         }
@@ -446869,9 +446869,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "駆動強度を明示した3つのゲート(g_and: strong0、g_buf: supply0、nor配列要素: pull0)のvpiStrength0をAnnex Kの強度定数として読み、strong/supply/pullの各値を比較する。 区別: vpiStrength0が常にstrongを返す、0側と1側を取り違える、配列要素に配列の強度を与えない実装では『strengths strong0』『supply0』『pull0』のいずれかが変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446883,11 +446883,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0 0, strengths supply0 pull1"
+              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths supply0 pull1"
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0 0, strengths strong0 weak1"
+              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths strong0 weak1"
             }
           ]
         }
@@ -446916,9 +446916,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "駆動強度を明示した3つのゲート(g_and: weak1、g_buf: pull1、nor配列要素: strong1)のvpiStrength1をAnnex Kの強度定数として読み、weak/pull/strongの各値を比較する。 区別: vpiStrength1が常にstrongを返す、0側の強度を返す実装では『weak1』『pull1』が変わる(例えばg_andがstrong1、g_bufがsupply1になる)。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -446930,11 +446930,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0 0, strengths strong0 weak1"
+              "contains": "g_and: gate and, full name test_vpi_primitive_kinds_properties.g_and, inputs 3, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths strong0 weak1"
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "  element with index 0: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1 1, its array is ga 1, strengths pull0 strong1"
+              "contains": "  element with index 0: gate nor, inputs 2, module test_vpi_primitive_kinds_properties.arr, array member 1, vpiArray boolean 1, its array is ga 1, strengths pull0 strong1"
             }
           ]
         }
@@ -447003,9 +447003,9 @@
         {
           "test": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
           "observation": "detail 1の『vpiSizeは入力数』を、出力が2個で入力が1個のbuf g_buf(1)、3入力and g_and(3)、2入力のnand n1・UDP u_and/u_or・nor配列要素(2)で比較する。端子総数と入力数が異なるケースを含む。 区別: 端子総数を返す実装はg_andで4・g_bufで3、出力を除いた数え方を誤り複数出力を入力に数える実装はg_bufで2となり、期待出力の『inputs 3』『inputs 1』が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8362e15ae5eade41eb8bb2fade4722764903ff66944bf9f30da2104a75e0d731",
+          "inputs_sha256": "d35ce0b1254192f5c3f24efc3101d6ad9730f5c5ef9258f3e82db410e4d28993",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.sv",
@@ -447021,7 +447021,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_primitive_kinds_properties.expected",
-              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0 0, strengths supply0 pull1"
+              "contains": "g_buf: gate buf, full name test_vpi_primitive_kinds_properties.g_buf, inputs 1, module test_vpi_primitive_kinds_properties, array member 0, vpiArray boolean 1, strengths supply0 pull1"
             }
           ]
         }
@@ -479359,9 +479359,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "module instance の vpi_iterate(vpiGenScopeArray, top) の名前を整列して出し、module 直下の4つの loop generate（ga、gb、gsp、gc）だけで、gc の中の gd、interface / program instance 内の ig / pg、条件付きの gif / gcase は含まれないことを期待出力と照合する。 区別: iteration が NULL なら none、入れ子の gd や子 instance 内の ig / pg、条件付き generate の gen scope を混ぜる誤実装なら名前が増え、一部の loop を落とせば減る。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479411,9 +479411,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "module 直下の gen scope array ga と、gen scope gc[1] の中の gd の vpi_handle(vpiModule, gsa) の vpiFullName がどちらも module instance test_vpi_gen_scope_array_relations であることを期待出力と照合する。 区別: gsa → module が NULL なら module NULL、入れ子の gd で囲む gen scope gc[1] などを返す誤実装なら module 欄が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479467,9 +479467,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "gen scope array の vpi_handle(vpiInstance, gsa) を出し、module 直下の ga と gc[1] 内の gd は module test_vpi_gen_scope_array_relations、interface instance u_ifc 内の ig は test_vpi_gen_scope_array_relations.u_ifc、program instance u_prog 内の pg は test_vpi_gen_scope_array_relations.u_prog（37.10 detail 3 の直近の instance）であることを期待出力と照合する。 区別: vpiInstance が NULL なら instance NULL、常に最上位 module を返す誤実装なら ig / pg の行が module 名になり、囲む gen scope を返す誤実装なら gd の行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479527,9 +479527,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "interface instance u_ifc と program instance u_prog（および module instance）で vpi_iterate(vpiGenScopeArray, instance) を走査し、それぞれの中の loop generate ig と pg だけ（module では ga gb gc gsp）が返ることを期待出力と照合する。 区別: interface / program instance で iteration が NULL なら none、親 module の gen scope array を返す誤実装なら u_ifc / u_prog の行に ga などが入り、互いの配列を取り違えれば ig と pg が入れ替わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479587,9 +479587,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "module で宣言した genvar i を3つの入れ子でない loop（ga、gb、gsp）で使い、ga の vpiGenVar で得た gen var から vpi_iterate(vpiGenScopeArray, genvar) を走査して、整列した名前が ga gb gsp であること（genvar j の gc や k の gd は含まない）を期待出力と照合する。 区別: genvar → gsa の iteration が NULL なら none、取得元の ga だけを返す誤実装なら gb / gsp が欠け、他の genvar の loop（gc、gd）を混ぜれば名前が増える。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479735,9 +479735,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "loop の要素 gen scope ga[1] と入れ子の gc[1].gd[0] で vpi_handle(vpiGenScopeArray, gs) の vpiFullName がそれぞれ test_vpi_gen_scope_array_relations.ga と test_vpi_gen_scope_array_relations.gc[1].gd であり、配列の要素でない条件付き generate の gif / gcase では NULL であることを期待出力と照合する。 区別: gen scope → gsa が NULL なら配列要素の行も NULL、外側の配列（gc）を返す誤実装なら gd[0] の行が …gc になり、条件付きの gen scope に何かを返す誤実装は gif / gcase の行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479757,7 +479757,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.expected",
-              "contains": "ga[1]: gen scope array test_vpi_gen_scope_array_relations.ga, vpiArray 1\ngc[1].gd[0]: gen scope array test_vpi_gen_scope_array_relations.gc[1].gd, vpiArray 1\ngif: name gif, gen scope array NULL, vpiArray 0\ngcase: name gcase, gen scope array NULL, vpiArray 0"
+              "contains": "ga[1]: gen scope array test_vpi_gen_scope_array_relations.ga, vpiArray boolean 1\ngc[1].gd[0]: gen scope array test_vpi_gen_scope_array_relations.gc[1].gd, vpiArray boolean 1\ngif: name gif, gen scope array NULL, vpiArray boolean 1\ngcase: name gcase, gen scope array NULL, vpiArray boolean 1"
             }
           ]
         }
@@ -479887,9 +479887,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "module で宣言した genvar i を ga の vpiGenVar で取り、vpiFullName が test_vpi_gen_scope_array_relations.i（vpiName は i）であることを期待出力と照合する。 区別: vpiFullName が NULL なら full name (no name)、loop 内の局所 parameter の名前（…ga[0].i など）を返す誤実装や名前だけを返す誤実装なら full name 欄が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -479983,9 +479983,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "gen scope array ga、gc[1] 内の gd、u_ifc 内の ig、u_prog 内の pg の vpi_get_str(vpiName) が、それぞれ index のない block 名 ga、gd、ig、pg であることを期待出力と照合する。 区別: vpiName が NULL なら name NULL / (no name)、full name を返す誤実装なら階層付きの名前、要素名を返す誤実装なら ga[0] のように index が付く。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -480043,9 +480043,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "gen scope array の vpi_get_str(vpiFullName) が、ga は test_vpi_gen_scope_array_relations.ga、gc[1] 内の gd は test_vpi_gen_scope_array_relations.gc[1].gd、ig は test_vpi_gen_scope_array_relations.u_ifc.ig、pg は test_vpi_gen_scope_array_relations.u_prog.pg であることを期待出力と照合する。 区別: vpiFullName が NULL なら full name NULL、囲む gen scope の index を落とす誤実装なら …gc.gd になり、instance の階層を落とせば ig / pg の行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -480106,10 +480106,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
-          "observation": "loop の要素 gen scope ga[1] と gc[1].gd[0] で vpi_get(vpiArray) が 1（TRUE）、条件付き generate の gif と gcase で 0（FALSE）であることを期待出力と照合する。 区別: 非推奨の vpiArray を常に FALSE（未対応）とする誤実装なら配列要素の行が 0、常に TRUE なら gif / gcase の行が 1 になる。",
-          "reviewed_on": "2026-10-24",
+          "observation": "loop の要素 gen scope ga[1] と gc[1].gd[0]、条件付き generate の gif と gcase で、非推奨の vpi_get(vpiArray) が真偽値を返すことを期待出力の『vpiArray boolean 1』と照合する。要素かどうかは gen scope array の関係（名前か NULL）で区別する。 区別: vpiArray に真偽値以外（未定義値 -1 など）を返す実装では、その行が『vpiArray boolean 0』になる。",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -480121,15 +480121,15 @@
             },
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.c",
-              "contains": "gs != NULL ? (int)vpi_get(vpiArray, gs) : -1);"
+              "contains": "is_boolean(vpiArray, gs));"
             },
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.expected",
-              "contains": "ga[1]: gen scope array test_vpi_gen_scope_array_relations.ga, vpiArray 1"
+              "contains": "ga[1]: gen scope array test_vpi_gen_scope_array_relations.ga, vpiArray boolean 1"
             },
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.expected",
-              "contains": "gif: name gif, gen scope array NULL, vpiArray 0\ngcase: name gcase, gen scope array NULL, vpiArray 0"
+              "contains": "gif: name gif, gen scope array NULL, vpiArray boolean 1\ngcase: name gcase, gen scope array NULL, vpiArray boolean 1"
             }
           ]
         }
@@ -480211,9 +480211,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "if 形式と case 形式の名前付き条件付き generate block（gif、gcase）の gen scope で vpi_get_str(vpiName) が block 名 gif、gcase であることを期待出力と照合する。 区別: gen scope の vpiName が NULL なら name NULL、full name を返す誤実装なら階層付きの名前になり、暗黙名（genblkN）を付ける誤実装なら gif / gcase 以外になる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
@@ -480229,7 +480229,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.expected",
-              "contains": "gif: name gif, gen scope array NULL, vpiArray 0\ngcase: name gcase, gen scope array NULL, vpiArray 0"
+              "contains": "gif: name gif, gen scope array NULL, vpiArray boolean 1\ngcase: name gcase, gen scope array NULL, vpiArray boolean 1"
             }
           ]
         }
@@ -480403,9 +480403,9 @@
         {
           "test": "tests/ch37/test_vpi_gen_scope_array_relations.sv",
           "observation": "gen scope array ga（index 0〜2）で vpi_handle_by_index(ga, 2) が test_vpi_gen_scope_array_relations.ga[2]、vpi_handle_by_multi_index(ga, 1, {1}) が test_vpi_gen_scope_array_relations.ga[1]、範囲外の index 5 が NULL、genvar が 0, 2, 4 を取る gsp で index 4 が test_vpi_gen_scope_array_relations.gsp[4]、存在しない index 1 が NULL であることを期待出力と照合する（index は genvar の値、27.4）。 区別: index を位置（0 始まりの順番）として扱う誤実装なら gsp の index 4 が NULL、index 1 が gsp[2] になり、by index / multi-index が未対応なら NULL、範囲外で要素を返す誤実装なら ga by index 5 の行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-01",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "658fc8824bc25fca60b78fe921cdb6e9d406a93f35358afd6b18cd1127b83f7e",
+          "inputs_sha256": "03b93a98908104a98447e84c68d8889271d4a5ee02dfbf3784b5f356fe3a6f1f",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_gen_scope_array_relations.sv",

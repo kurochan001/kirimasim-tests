@@ -10,6 +10,16 @@
 :nondeterministic: no
 :expected_stdout: @test_intraassignment_repeat_counts_two_edges_at_one_time.expected
 */
+// IEEE 1800-2023 §9.4.5: a repeat event control waits for the given number of
+// occurrences of its event, here 2, read when the assignment starts (the
+// count changes to 4 later). Both edges of phi1 and phi2 happen at time 4,
+// but a #0 separates them: §4.4.2.2 and §4.6 leave open whether a process
+// woken by the first edge waits again before the same process makes the
+// second one, so without the #0 a waiter could see one edge only. After the
+// #0 the waiters of both assignments have waited again (§4.4.2.3, §9.4.1),
+// and both see two edges in the same time slot. The blocking assignment then
+// writes 31 before the #0 that precedes the first display, and the
+// nonblocking one at the end of that time step (§10.4.2).
 `timescale 1ns/1ns
 module test_intraassignment_repeat_counts_two_edges_at_one_time;
   bit phi1, phi2 = 1;
@@ -39,6 +49,7 @@ module test_intraassignment_repeat_counts_two_edges_at_one_time;
     payload = 99;
     #2;
     phi1 = 1;
+    #0;
     phi2 = 0;
     #0;
     $display("before NBA blocked=%0d queued=%0d caller=%0d",

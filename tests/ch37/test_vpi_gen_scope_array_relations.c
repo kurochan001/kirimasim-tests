@@ -64,6 +64,12 @@ static void array_props(const char *label, vpiHandle a, int with_module)
     }
 }
 
+static int is_boolean(PLI_INT32 property, vpiHandle h)
+{
+    PLI_INT32 v = h != NULL ? vpi_get(property, h) : -1;
+    return v == 0 || v == 1;
+}
+
 static void scope_props(const char *label, vpiHandle gs, int with_name)
 {
     char name[32], arr[96];
@@ -71,11 +77,11 @@ static void scope_props(const char *label, vpiHandle gs, int with_name)
     str_into(vpiName, gs, name, sizeof name);
     str_into(vpiFullName, gs != NULL ? vpi_handle(vpiGenScopeArray, gs) : NULL, arr, sizeof arr);
     if (with_name)
-        vpi_printf((PLI_BYTE8 *)"%s: name %s, gen scope array %s, vpiArray %d\n", label, name,
-                   arr, gs != NULL ? (int)vpi_get(vpiArray, gs) : -1);
+        vpi_printf((PLI_BYTE8 *)"%s: name %s, gen scope array %s, vpiArray boolean %d\n", label,
+                   name, arr, is_boolean(vpiArray, gs));
     else
-        vpi_printf((PLI_BYTE8 *)"%s: gen scope array %s, vpiArray %d\n", label, arr,
-                   gs != NULL ? (int)vpi_get(vpiArray, gs) : -1);
+        vpi_printf((PLI_BYTE8 *)"%s: gen scope array %s, vpiArray boolean %d\n", label, arr,
+                   is_boolean(vpiArray, gs));
 }
 
 static void element(const char *label, vpiHandle h)

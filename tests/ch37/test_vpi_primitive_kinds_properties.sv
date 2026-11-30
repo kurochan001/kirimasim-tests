@@ -24,9 +24,11 @@
 // module instance that holds the primitive, the top module or the instance
 // sub. The gate array ga of the instance arr (28.3.5, 37.11) is a
 // vpiGateArray, which iterates its two elements with vpiPrimitive;
-// vpiPrimitiveArray of an element gives ga again, and vpiArrayMember and the
-// deprecated vpiArray are TRUE for an element and FALSE for a primitive
-// outside an array. The elements are told apart by their vpiIndex (detail 4).
+// vpiPrimitiveArray of an element gives ga again, and vpiArrayMember is TRUE
+// for an element and FALSE for a primitive outside an array. The deprecated
+// vpiArray keeps only a limited use in the 1364 compatibility modes (Annex
+// C.4.3), so only its being a Boolean is checked. The elements are told apart
+// by their vpiIndex (detail 4).
 // Strengths are printed only for the primitives that are given drive
 // strengths, and the switch has no inputs printed. Lists are sorted by name.
 

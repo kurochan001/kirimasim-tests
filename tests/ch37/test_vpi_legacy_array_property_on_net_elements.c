@@ -12,10 +12,16 @@ static int property(PLI_INT32 property_id, vpiHandle object)
     return object != NULL ? (int)vpi_get(property_id, object) : -1;
 }
 
+static int boolean(PLI_INT32 property_id, vpiHandle object)
+{
+    PLI_INT32 value = object != NULL ? vpi_get(property_id, object) : -1;
+    return value == 0 || value == 1;
+}
+
 static void report(const char *label, vpiHandle single, vpiHandle member)
 {
-    vpi_printf("%s legacy=%d/%d member=%d/%d\n", label,
-               property(vpiArray, single), property(vpiArray, member),
+    vpi_printf("%s legacy boolean=%d/%d member=%d/%d\n", label,
+               boolean(vpiArray, single), boolean(vpiArray, member),
                property(vpiArrayMember, single), property(vpiArrayMember, member));
 }
 

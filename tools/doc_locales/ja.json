@@ -26768,6 +26768,11 @@
     "the values that a viewer reads with wellen from the ZXQPH0QXZ and the ZXQPH1QXZ dump are the values of the design at each time: ZXQPH2QXZ - ZXQPH3QXZ and vector values with ZXQPH4QXZ , ZXQPH5QXZ , x and z, a real, and at the time of ZXQPH6QXZ the values at the end of that time step rather than those before later assignments of the same time step": "ZXQPH0QXZとZXQPH1QXZのダンプからビューアがwellenで読む値は、各時刻の設計の値である。対象はZXQPH4QXZ、ZXQPH5QXZ、x、zをとるZXQPH2QXZ-ZXQPH3QXZとベクタの値、およびrealで、ZXQPH6QXZの時刻の値は、同じタイムステップの後の代入より前の値ではなく、そのタイムステップの終わりの値である",
     "after the ZXQPH0QXZ file of a dump reaches the size given to ZXQPH1QXZ , no later change is dumped, so a viewer reading the file with wellen sees the changes before the limit and none after it": "ダンプのZXQPH0QXZファイルがZXQPH1QXZで与えた大きさに達すると、それより後の変化はダンプしない。そのため、ファイルをwellenで読むビューアには、上限より前の変化が見え、上限より後の変化は見えない",
     "two nets joined by alias are one net under two names;": "aliasで結んだ2つのネットは、2つの名前を持つ1つのネットである。",
-    "a viewer reading the ZXQPH0QXZ and the ZXQPH1QXZ dump with wellen finds both names, each with the values of the one net at every time": "ZXQPH0QXZとZXQPH1QXZのダンプをwellenで読むビューアには両方の名前が見え、どちらにも各時刻のその1つのネットの値がある"
+    "a viewer reading the ZXQPH0QXZ and the ZXQPH1QXZ dump with wellen finds both names, each with the values of the one net at every time": "ZXQPH0QXZとZXQPH1QXZのダンプをwellenで読むビューアには両方の名前が見え、どちらにも各時刻のその1つのネットの値がある",
+    "a gen scope gives its gen scope array and a Boolean ZXQPH0QXZ , and a named conditional one its name": "gen scopeはgen scope arrayと真偽値のZXQPH0QXZを返し、名前付きの条件付きgen scopeは名前を返す",
+    "The deprecated ZXQPH0QXZ property answers with a Boolean for an ordinary module instance and for an instance array member, which ZXQPH1QXZ tells apart": "非推奨のZXQPH0QXZプロパティは、通常のモジュールインスタンスとインスタンス配列の要素のどちらにも真偽値を返し、両者はZXQPH1QXZで区別できる",
+    "The deprecated ZXQPH0QXZ property answers with a Boolean for a ZXQPH1QXZ vector net and for an ZXQPH2QXZ net array element, which ZXQPH3QXZ tells apart": "非推奨のZXQPH0QXZプロパティは、ZXQPH1QXZのベクタのネットとZXQPH2QXZのネット配列の要素のどちらにも真偽値を返し、両者はZXQPH3QXZで区別できる",
+    "The deprecated ZXQPH0QXZ property answers with a Boolean for a standalone variable and for an array element, of two variable types, which ZXQPH1QXZ tells apart": "非推奨のZXQPH0QXZプロパティは、2つの変数型について、単独の変数と配列の要素のどちらにも真偽値を返し、両者はZXQPH1QXZで区別できる",
+    "The deprecated ZXQPH0QXZ property answers with a Boolean for a standalone named event and for an element of an event array, both of type ZXQPH1QXZ": "非推奨のZXQPH0QXZプロパティは、単独の名前付きイベントとイベント配列の要素のどちらにも真偽値を返し、どちらも型はZXQPH1QXZである"
   }
 }
