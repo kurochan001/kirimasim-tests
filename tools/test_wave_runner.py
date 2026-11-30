@@ -40,6 +40,8 @@ class WaveRunnerTests(unittest.TestCase):
         self.simulator.write_text(
             f"#!{sys.executable}\n"
             "import shutil, sys\n"
+            "if '--version' in sys.argv:\n"
+            "    sys.exit(print('fake kirimasim'))\n"
             "wave = [a[7:] for a in sys.argv if a.startswith('--wave=')]\n"
             f"shutil.copy({str(fst_source or FIXTURE)!r} if wave else {str(self.vcd)!r},"
             " wave[0] if wave else 'wave.vcd')\n"
@@ -122,6 +124,39 @@ class WaveRunnerTests(unittest.TestCase):
         self.assertEqual(configuration["wave_reader_sha256"], run_wave.reader_digest())
         self.assertFalse(configuration["wave_reader_changed"])
         self.assertEqual(configuration["pywellen"], wave_reader.version())
+
+    def test_ghost_reasons_and_records_keep_its_output_private(self):
+        profile = self.root / "profile.json"
+        profile.write_text(json.dumps({"arguments": ["--quiet"], "environment": {"X": "1"}}),
+                           encoding="utf-8")
+        ghost = self.root / "fake-ghost"
+        ghost.write_text(
+            f"#!{sys.executable}\n"
+            "import os, shutil, sys\n"
+            "assert sys.argv[1] == '--quiet' and os.environ['X'] == '1'\n"
+            "fst = sys.argv[sys.argv.index('--fst') + 1] if '--fst' in sys.argv else None\n"
+            f"shutil.copy({str(FIXTURE)!r} if fst else {str(self.vcd)!r}, fst or 'wave.vcd')\n",
+            encoding="utf-8")
+        ghost.chmod(0o755)
+        loaded = json.loads(profile.read_text(encoding="utf-8"))
+        self.assertEqual(run_wave.run("ghost", str(ghost), self.test, run_wave.FORMATS, loaded),
+                         ("pass", ""))
+        self.expected.write_text(test_wave_reader.SIMPLE.replace("top.b=1", "top.b=0"),
+                                 encoding="utf-8")
+        self.assertEqual(run_wave.run("ghost", str(ghost), self.test, run_wave.FORMATS, loaded),
+                         ("fail", "VCD: differs at line 6; FST: differs at line 6"))
+        out = self.root / "ghost.json"
+        argv = ["run_wave.py", "--simulator", "ghost", "--exe", str(ghost), "--profile",
+                str(profile), "--json", str(out), str(self.test)]
+        with mock.patch.object(suite_results, "ROOT", self.root), \
+                mock.patch.object(suite_results, "runner_digest", return_value="r" * 64), \
+                mock.patch("sys.argv", argv), mock.patch("sys.stdout", io.StringIO()):
+            self.assertEqual(run_wave.main(), 1)
+        data = json.loads(out.read_text(encoding="utf-8"))
+        self.assertRegex(data["version"], r"^private build [0-9a-f]{12}$")
+        self.assertRegex(data["configuration"]["binary_sha256"], r"^[0-9a-f]{64}$")
+        self.assertRegex(data["configuration"]["profile_sha256"], r"^[0-9a-f]{64}$")
+        self.assertNotIn("top.b", json.dumps(data))
 
     def test_selection_requires_wave_expected(self):
         other = self.test.parent / "test_other.sv"

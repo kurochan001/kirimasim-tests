@@ -86,11 +86,15 @@ with `$dumpfile`:
 | kirimasim | the design's own dump | `--wave=<file>.fst`, which dumps everything from time 0 and ignores the design's `$dumpfile` and `$dumpvars` |
 | Icarus Verilog | `vvp` | `vvp ... -fst`, under the name of `$dumpfile` |
 | Verilator | built with `--trace` | built with `--trace-fst`, under the name of `$dumpfile` |
+| Ghost | the design's own dump | `--fst <file>.fst` |
 
 Because of kirimasim's `--wave`, the tests that check FST call `$dumpfile` and
 `$dumpvars` without arguments at time 0, which selects the same as `--wave`.
 Verilator's FST writer needs liblz4; on macOS with Homebrew, set
-`CPATH=/opt/homebrew/include` and `LIBRARY_PATH=/opt/homebrew/lib`.
+`CPATH=/opt/homebrew/include` and `LIBRARY_PATH=/opt/homebrew/lib`. Ghost
+runs with the arguments and environment of its private profile, as in
+`tools/run_ghost.py`; its records keep only hashes of the executable and the
+profile, and a failure says on which line the text differs, not what it holds.
 
 The file has to be of the format asked for, and the run has to end with exit
 code 0 (or that of `:expected_exit:`). The standard output is left to the
@@ -106,6 +110,8 @@ there.
 python3 tools/run_wave.py --simulator kirimasim --exe /path/to/kirimasim
 python3 tools/run_wave.py --simulator icarus --exe /path/to/iverilog
 python3 tools/run_wave.py --simulator verilator --exe /path/to/verilator
+python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
+  --profile /path/to/profile.json
 ```
 
 `tools/test_wave_runner.py` checks the runner with a stand-in simulator.
@@ -139,18 +145,19 @@ VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
 
 ## Results (2026-12-01)
 
-| Test | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 |
-| --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | pass | pass | fail |
-| `test_wave_values_four_state_and_real` | pass | pass | fail |
-| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail |
-| `test_wave_dump_limit_stops_changes` | pass | pass | fail |
-| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail |
-| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail |
+| Test | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
+| --- | --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | pass | pass | fail | fail (FST) |
+| `test_wave_values_four_state_and_real` | pass | pass | fail | fail (FST) |
+| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail | fail (FST) |
+| `test_wave_dump_limit_stops_changes` | pass | pass | fail | pass |
+| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | fail |
+| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail | fail (FST) |
 
 Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json),
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
-[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json).
+[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json),
+[Ghost](../coverage/wave/wave-20261201-ghost.json).
 
 - **kirimasim:** in FST, the escaped instance name `\u.x` is written with its
   backslash and the white space that ends it (`\u.x `), so a viewer shows a
@@ -167,6 +174,12 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json),
   In FST it writes the types of SystemVerilog (`logic`, `int`, `bit`), which
   FST allows; the tests expect the VCD types of 21.7.5 there too. It is a
   two-state simulator.
+- **Ghost** writes the VCD of the design's own dump as expected in five tests.
+  In VCD it splits an escaped instance name that holds a dot into nested
+  scopes and declares parameters as `reg` variables. Its `--fst` dump leaves
+  out the scopes of named blocks, dumps unpacked arrays, and, together with
+  the design's own `$dumpvars`, declares every scope and variable twice. These
+  were reported as private issues #4077 to #4080.
 
 The simulation runners matched the standard output of all six tests on
 kirimasim and of four on Icarus Verilog 13.0. Those four list

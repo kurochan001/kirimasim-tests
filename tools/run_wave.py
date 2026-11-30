@@ -2,9 +2,9 @@
 """Run waveform tests and read the VCD and FST files back with wellen.
 
 Usage:
-    python3 tools/run_wave.py --simulator kirimasim|icarus|verilator
-                              [--exe PATH] [--formats vcd,fst]
-                              [-j N] [--json FILE] [TEST ...]
+    python3 tools/run_wave.py --simulator kirimasim|icarus|verilator|ghost
+                              [--exe PATH] [--profile PRIVATE.json]
+                              [--formats vcd,fst] [-j N] [--json FILE] [TEST ...]
 
 A test opts in with these metadata fields:
 
@@ -29,6 +29,11 @@ with $dumpfile:
 - Verilator writes VCD when built with --trace and FST with --trace-fst, under
   the name of $dumpfile. Its FST writer needs liblz4: on macOS with Homebrew,
   set CPATH and LIBRARY_PATH to /opt/homebrew/include and lib.
+- Ghost, the unreleased simulator of tools/run_ghost.py, runs with the
+  arguments and environment of its private profile (--profile). It writes VCD
+  for the design's own dump and FST with --fst <file>.fst. As in
+  tools/run_ghost.py, the results keep only a hash of the executable and of
+  the profile, and a failure says where the text differs, not what it holds.
 
 The file has to be of the format asked for, the run has to end with exit code
 0 (or the one of :expected_exit:), and its messages have to match
@@ -49,6 +54,7 @@ import argparse
 import concurrent.futures
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -60,7 +66,7 @@ import wave_reader
 
 ROOT = Path(__file__).resolve().parent.parent
 FORMATS = ("vcd", "fst")
-KINDS = ("kirimasim", "icarus", "verilator")
+KINDS = ("kirimasim", "icarus", "verilator", "ghost")
 RUN_TIMEOUT = 120
 BUILD_TIMEOUT = 600
 
@@ -87,12 +93,13 @@ def formats(test: Path, wanted: tuple[str, ...]) -> list[str]:
     return [f for f in FORMATS if f in declared and f in wanted]
 
 
-def execute(command: list[str], cwd: str, timeout: int) -> subprocess.CompletedProcess:
+def execute(command: list[str], cwd: str, timeout: int,
+            env: dict | None = None) -> subprocess.CompletedProcess:
     return subprocess.run(command, capture_output=True, text=True, errors="replace",
-                          cwd=cwd, timeout=timeout)
+                          cwd=cwd, timeout=timeout, env=env)
 
 
-def simulate(kind: str, exe: str, test: Path, fmt: str, tmp: str):
+def simulate(kind: str, exe: str, test: Path, fmt: str, tmp: str, profile: dict | None = None):
     """Run the test; the result of the run and the file it wrote, or a reason."""
     test = test.resolve()
     sources, include_dirs = suite_results.files(test)
@@ -108,6 +115,16 @@ def simulate(kind: str, exe: str, test: Path, fmt: str, tmp: str):
         run = execute([exe, *option, *[f"+incdir+{d}" for d in include_dirs],
                        *[f"+define+{d}" for d in defines], *([f"--top={top}"] if top else []),
                        *map(str, sources), str(test), *args], tmp, RUN_TIMEOUT)
+    elif kind == "ghost":
+        option = []
+        if fmt == "fst":
+            wave = str(Path(wave).with_suffix(".fst"))
+            option = ["--fst", wave]
+        run = execute([exe, *profile["arguments"], *option,
+                       *[f"+incdir+{d}" for d in include_dirs],
+                       *[f"+define+{d}" for d in defines], *(["-top", top] if top else []),
+                       *map(str, sources), str(test), *args], tmp, RUN_TIMEOUT,
+                      env={**os.environ, **profile["environment"]})
     elif kind == "icarus":
         compiled = Path(tmp) / "a.vvp"
         build = execute([exe, "-g2012", "-gspecify", "-ginterconnect",
@@ -135,11 +152,12 @@ def simulate(kind: str, exe: str, test: Path, fmt: str, tmp: str):
     return run, Path(tmp) / wave, ""
 
 
-def check(kind: str, exe: str, test: Path, fmt: str, want: str) -> str:
+def check(kind: str, exe: str, test: Path, fmt: str, want: str,
+          profile: dict | None = None) -> str:
     """Why the dump of one format is not the one expected, or ""."""
     with tempfile.TemporaryDirectory() as tmp:
         try:
-            run, path, why = simulate(kind, exe, test, fmt, tmp)
+            run, path, why = simulate(kind, exe, test, fmt, tmp, profile)
         except subprocess.TimeoutExpired:
             return "timed out"
         if why:
@@ -152,9 +170,16 @@ def check(kind: str, exe: str, test: Path, fmt: str, want: str) -> str:
             wave = wave_reader.load(path)
             got = wave_reader.text(wave)
         except RuntimeError as error:
-            return str(error).replace(tmp, "<tmp>")
+            return "wellen cannot read the file" if kind == "ghost" else (
+                str(error).replace(tmp, "<tmp>"))
     if wave.file_format.lower() != fmt:
         return f"wrote {wave.file_format}, not {fmt.upper()}"
+    if got != want and kind == "ghost":
+        # The private simulator's output stays private: say only where.
+        lines = zip(got.splitlines(), want.splitlines())
+        line = next((n for n, (a, b) in enumerate(lines, 1) if a != b),
+                    min(len(got.splitlines()), len(want.splitlines())) + 1)
+        return f"differs at line {line}"
     if got != want:
         return "differs: " + suite_results.first_difference(got, want)
     if header_field(test, "expected_exit") is None and run.returncode != 0:
@@ -162,7 +187,8 @@ def check(kind: str, exe: str, test: Path, fmt: str, want: str) -> str:
     return suite_results.judge_run(test, run.returncode, run.stdout + run.stderr)
 
 
-def run(kind: str, exe: str, test: Path, wanted: tuple[str, ...]) -> tuple[str, str]:
+def run(kind: str, exe: str, test: Path, wanted: tuple[str, ...],
+        profile: dict | None = None) -> tuple[str, str]:
     """The status of a test and the reason, over the formats it checks."""
     try:
         want = expected_file(test).read_text(encoding="utf-8")
@@ -173,7 +199,7 @@ def run(kind: str, exe: str, test: Path, wanted: tuple[str, ...]) -> tuple[str, 
         return "unsupported", "no format of :wave_formats: was asked for"
     reasons = []
     for fmt in selected:
-        why = check(kind, exe, test, fmt, want)
+        why = check(kind, exe, test, fmt, want, profile)
         if why:
             # A reason names files from the root of the suite, as in the JSON.
             reasons.append(f"{fmt.upper()}: " + why.replace(f"{ROOT}/", ""))
@@ -190,7 +216,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--simulator", choices=KINDS, required=True)
     ap.add_argument("--exe", default=None,
-                    help="kirimasim, iverilog (vvp next to it) or verilator; default: PATH")
+                    help="kirimasim, iverilog (vvp next to it), verilator or Ghost; default: PATH")
+    ap.add_argument("--profile", type=Path, default=None,
+                    help="the private runtime profile of Ghost (see tools/run_ghost.py)")
     ap.add_argument("--formats", default="vcd,fst", help="vcd, fst or vcd,fst")
     ap.add_argument("-j", "--jobs", type=int, default=1)
     ap.add_argument("--json", type=Path, default=None)
@@ -202,6 +230,11 @@ def main() -> int:
     wanted = tuple(args.formats.split(","))
     if not wanted or not set(wanted) <= set(FORMATS):
         ap.error("--formats takes vcd, fst or vcd,fst")
+    profile = None
+    if args.simulator == "ghost":
+        if args.exe is None or args.profile is None:
+            ap.error("Ghost needs --exe and --profile")
+        profile = json.loads(args.profile.read_text(encoding="utf-8"))
     name = args.exe or {"icarus": "iverilog"}.get(args.simulator, args.simulator)
     exe = shutil.which(name)
     if exe is None:
@@ -219,7 +252,7 @@ def main() -> int:
     failed = unsupported = 0
     statuses = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        results = pool.map(lambda t: run(args.simulator, exe, t, wanted), tests)
+        results = pool.map(lambda t: run(args.simulator, exe, t, wanted, profile), tests)
         for test, (status, why) in zip(tests, results):
             test_name = suite_results.test_id(test)
             if status == "unsupported":
@@ -232,15 +265,20 @@ def main() -> int:
     print(f"{len(tests) - failed - unsupported}/{len(tests)} tests match"
           + (f"; {unsupported} unsupported" if unsupported else ""))
     if args.json:
-        version_option = {"icarus": "-V"}.get(args.simulator, "--version")
+        configuration = {"simulator": args.simulator, "formats": list(wanted),
+                         "pywellen": wave_reader.version(), "wave_reader_sha256": reader_hash,
+                         "wave_reader_changed": reader_hash != reader_digest()}
+        if profile is not None:
+            binary = hashlib.sha256(Path(exe).read_bytes()).hexdigest()
+            version = f"private build {binary[:12]}"
+            configuration.update(binary_sha256=binary, profile_sha256=hashlib.sha256(
+                args.profile.read_bytes()).hexdigest())
+        else:
+            version_option = {"icarus": "-V"}.get(args.simulator, "--version")
+            version = suite_results.tool_version([exe, version_option])
         suite_results.write(args.json, "wave", f"Waveforms read with wellen ({args.simulator})",
-                            suite_results.tool_version([exe, version_option]), statuses,
-                            inputs=inputs, runner_sha256=runner_hash,
-                            configuration={"simulator": args.simulator,
-                                           "formats": list(wanted),
-                                           "pywellen": wave_reader.version(),
-                                           "wave_reader_sha256": reader_hash,
-                                           "wave_reader_changed": reader_hash != reader_digest()})
+                            version, statuses, inputs=inputs, runner_sha256=runner_hash,
+                            configuration=configuration)
         data = json.loads(args.json.read_text(encoding="utf-8"))
         paths = {suite_results.test_id(t): t for t in tests}
         for test_name, entry in data["tests"].items():

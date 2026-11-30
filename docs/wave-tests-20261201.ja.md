@@ -79,11 +79,14 @@ pywellen か libfst がなければ、これらのテストは skip します。
 | kirimasim | 設計自身のダンプ | `--wave=<file>.fst`。時刻0からすべてをダンプし、設計の `$dumpfile` と `$dumpvars` を無視する |
 | Icarus Verilog | `vvp` | `vvp ... -fst`。名前は `$dumpfile` のもの |
 | Verilator | `--trace` でビルド | `--trace-fst` でビルド。名前は `$dumpfile` のもの |
+| Ghost | 設計自身のダンプ | `--fst <file>.fst` |
 
 kirimasim の `--wave` があるので、FST も確かめるテストは、時刻0に引数なしで `$dumpfile`
 と `$dumpvars` を呼びます。これは `--wave` と同じものを選びます。Verilator の FST の書き手は
 liblz4 を使います。Homebrew の macOS では `CPATH=/opt/homebrew/include` と
-`LIBRARY_PATH=/opt/homebrew/lib` を設定します。
+`LIBRARY_PATH=/opt/homebrew/lib` を設定します。Ghost は、`tools/run_ghost.py` と同じく
+非公開のプロファイルの引数と環境変数で動かします。記録に残すのは実行ファイルとプロファイルの
+ハッシュだけで、不一致の理由も、テキストのどの行が違うかだけを書き、中身は書きません。
 
 ファイルは求めた形式でなければならず、実行は終了コード 0（または `:expected_exit:` の値）
 で終わらなければなりません。標準出力は、いつもどおりこれらのテストを実行するシミュレーションの
@@ -97,6 +100,8 @@ liblz4 を使います。Homebrew の macOS では `CPATH=/opt/homebrew/include`
 python3 tools/run_wave.py --simulator kirimasim --exe /path/to/kirimasim
 python3 tools/run_wave.py --simulator icarus --exe /path/to/iverilog
 python3 tools/run_wave.py --simulator verilator --exe /path/to/verilator
+python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
+  --profile /path/to/profile.json
 ```
 
 `tools/test_wave_runner.py` は、代わりのシミュレータでランナーを確かめます。
@@ -127,18 +132,19 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 
 ## 結果（2026-12-01）
 
-| テスト | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 |
-| --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 |
-| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 |
-| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 |
-| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 |
-| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 |
-| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 |
+| テスト | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
+| --- | --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 不合格（FST） |
+| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 不合格（FST） |
+| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 | 不合格（FST） |
+| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 | 合格 |
+| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 不合格 |
+| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 | 不合格（FST） |
 
 記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)、
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
-[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)。
+[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)、
+[Ghost](../coverage/wave/wave-20261201-ghost.json)。
 
 - **kirimasim:** FST では、エスケープしたインスタンス名 `\u.x` を、バックスラッシュと
   名前を終える空白ごと（`\u.x `）書きます。そのため、ビューアには `u.x `（空白付き）という
@@ -152,6 +158,11 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   （[差異](simulator-differences.ja.md#waveforms-read-with-wellen-2026-12-01)）。
   FST では SystemVerilog の型（`logic`、`int`、`bit`）を書きます。FST ではこれも許されますが、
   テストは FST でも 21.7.5 の VCD の型を期待します。Verilator は2値のシミュレータです。
+- **Ghost** は、設計自身のダンプの VCD では5本が期待どおりでした。VCD では、ドットを含む
+  エスケープしたインスタンス名を入れ子のスコープに分け、パラメータを `reg` の変数として書きます。
+  `--fst` のダンプでは、名前付きブロックのスコープを省き、非パック配列を書き、設計自身の
+  `$dumpvars` と一緒に使うとすべてのスコープと変数を2重に宣言します。非公開 Issue #4077〜#4080
+  として報告しました。
 
 シミュレーションのランナーでは、kirimasim が6本すべて、Icarus Verilog 13.0 が4本の
 標準出力に一致しました。その4本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
