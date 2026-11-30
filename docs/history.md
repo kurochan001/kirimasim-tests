@@ -1118,3 +1118,7 @@ The README describes only the current state, so the following text of README.md 
 ## 2026-11-23
 
 - All 16,071 simulations matched in strict LRM mode on Ghost. Later that day the timeout for the 33-bit dynamic array product constraint test rose from 90 to 180 seconds. The eight-worker rerun matched all 16,071 cases, with the product test finishing in 66.78 seconds. [Run log](../coverage/results/ghost-local-20261123-strict-timeout180.log)
+
+## 2026-12-01
+
+- Six [waveform tests](wave-tests-20261201.md) and `tools/run_wave.py` read the VCD and FST dumps back with wellen, the reader of the Surfer viewer, for kirimasim's P13 ([Issue #110](https://github.com/kurochan001/kirimasim-tests/issues/110)). kirimasim `6703a5b0` and Icarus Verilog 13.0 matched five each; kirimasim writes an escaped instance name in FST with the white space that ends it.

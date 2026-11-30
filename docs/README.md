@@ -143,6 +143,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Existing-test requirement matching: VPI and 10% milestones reached (2026-10-23) | [English](existing-test-matching-vpi-20261023.en.md) | [日本語](existing-test-matching-vpi-20261023.md) |
 | Adding tests for observations missing from the expression review (2026-10-23) | [English](expression-gap-tests-20261023.en.md) | [日本語](expression-gap-tests-20261023.md) |
 | FST tests for the kirimasim waveform backend (2026-10-29) | [English](fst-tests-20261029.md) | [日本語](fst-tests-20261029.ja.md) |
+| Waveform tests read with wellen (2026-12-01) | [English](wave-tests-20261201.md) | [日本語](wave-tests-20261201.ja.md) |
 | New tests for unmapped requirements, round 2 (2026-10-24) | [English](gap-tests-2-20261024.en.md) | [日本語](gap-tests-2-20261024.md) |
 | New test for unresolved requirement (50% arrived, 2026-10-24) | [English](gap-tests-20261024.en.md) | [日本語](gap-tests-20261024.md) |
 | Handoff 2026-10-28 (updated 2026-10-29) | [English](handover-20261028.en.md) | [日本語](handover-20261028.md) |

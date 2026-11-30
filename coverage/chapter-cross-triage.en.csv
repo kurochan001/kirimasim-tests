@@ -279,7 +279,7 @@ tests/gen/ch13/test_gen_cross_litarg_based_byte_return_escaped.sv",Maintaining t
 5,Lexical conventions,20,Utility system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,122,"tests/ch20/test_real_literal_type.sv
 tests/ch3/test_delay_time_unit_suffix.sv
 tests/ch36/test_36_extra_builtin_systf_names.sv",Maintaining the planning and execution evidence of existing models.,,
-5,Lexical conventions,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,466,"tests/ch21/test_display_backslash_escapes.sv
+5,Lexical conventions,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,467,"tests/ch21/test_display_backslash_escapes.sv
 tests/ch21/test_format_special.sv
 tests/ch21/test_sformat_assignment_rules.sv",Maintaining the planning and execution evidence of existing models.,,
 5,Lexical conventions,22,Compiler directives,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,137,"tests/ch22/test_macro_comments_and_string_continuation.sv
@@ -288,16 +288,16 @@ tests/ch22/test_macro_grave_triple_quote_expansion_steps.sv",Maintaining the pla
 5,Lexical conventions,23,Modules and hierarchy,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,57,"tests/ch23/test_module_or_generate_item_attributes.sv
 tests/ch5/test_escaped_identifier_with_dot.sv
 tests/ch5/test_time_literal_parameter_overrides_use_instantiating_scope_units.sv",Maintaining the planning and execution evidence of existing models.,,
-5,Lexical conventions,24,Programs,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
+5,Lexical conventions,24,Programs,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch21/test_wave_viewer_sensitive_names.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 5,Lexical conventions,25,Interfaces,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,10,"tests/gen/ch3/test_gen_cross_timescope_directive_interface_10ns_tenth_argument_tie_finer_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_directive_interface_10ns_tenth_real_down_coarser_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_keyword_interface_100ps_same_suffix_down_finer_statement.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 5,Lexical conventions,26,Packages,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,9,"tests/gen/ch3/test_gen_cross_timescope_directive_package_100ps_milli_fine_up_coarser_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_directive_package_1us_same_argument_down_finer_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_keyword_package_10ns_milli_argument_exact_coarser_nba.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-5,Lexical conventions,27,Generate constructs,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,7,"tests/ch5/test_attribute_latch_generate.sv
-tests/ch5/test_identifier_categories_in_declarations.sv
-tests/ch5/test_identifier_forms.sv",Maintaining the planning and execution evidence of existing models.,,
+5,Lexical conventions,27,Generate constructs,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,8,"tests/ch21/test_wave_viewer_sensitive_names.sv
+tests/ch5/test_attribute_latch_generate.sv
+tests/ch5/test_identifier_categories_in_declarations.sv",Maintaining the planning and execution evidence of existing models.,,
 5,Lexical conventions,28,Gate-level and switch-level modeling,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch23/test_module_or_generate_item_attributes.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 5,Lexical conventions,29,User-defined primitives,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch23/test_module_or_generate_item_attributes.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 5,Lexical conventions,30,Specify blocks,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
@@ -642,9 +642,9 @@ tests/gen/ch17/test_gen_cross_checksample_1_interface_wildcard_edge_nba_negedge_
 10,Assignment statements,20,Utility system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,447,"tests/ch10/test_contassign_system_function_operand.sv
 tests/ch23/test_module_common_item_kinds.sv
 tests/ch7/test_array_init.sv",Maintaining the planning and execution evidence of existing models.,,
-10,Assignment statements,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,707,"tests/ch10/test_alias_bidirectional_shared_drivers.sv
+10,Assignment statements,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,708,"tests/ch10/test_alias_bidirectional_shared_drivers.sv
 tests/ch21/test_format_p_struct.sv
-tests/ch28/test_drive_strength_components_on_gates_and_assigns.sv",Maintaining the planning and execution evidence of existing models.,,
+tests/ch21/test_wave_alias_nets_share_values.sv",Maintaining the planning and execution evidence of existing models.,,
 10,Assignment statements,22,Compiler directives,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,89,"tests/ch37/test_vpi_module_relations.sv
 tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_assign_same.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_brace_assign_unit.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -1125,18 +1125,18 @@ tests/gen/ch21/test_gen_cross_litfmt_negate_wh_swrite_macro.sv",Maintaining the 
 21,Input/output system tasks and system functions,23,Modules and hierarchy,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,98,"tests/ch21/test_evcd_explicit_port_range_from_internal_net.sv
 tests/ch23/test_port_collapse_trireg_charge_strength.sv
 tests/ch23/test_port_collapse_trireg_external_charge.sv",Maintaining the planning and execution evidence of existing models.,,
-21,Input/output system tasks and system functions,24,Programs,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,25,"tests/ch4/test_postponed_strobe_monitor_after_reactive_writes.sv
-tests/gen/ch24/test_gen_cross_progmod_child_inst_one_absolute_default_none_ignored.sv
-tests/gen/ch24/test_gen_cross_progmod_child_inst_one_absolute_default_none_none.sv",Maintaining the planning and execution evidence of existing models.,,
+21,Input/output system tasks and system functions,24,Programs,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,26,"tests/ch21/test_wave_viewer_sensitive_names.sv
+tests/ch4/test_postponed_strobe_monitor_after_reactive_writes.sv
+tests/gen/ch24/test_gen_cross_progmod_child_inst_one_absolute_default_none_ignored.sv",Maintaining the planning and execution evidence of existing models.,,
 21,Input/output system tasks and system functions,25,Interfaces,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,40,"tests/gen/ch3/test_gen_cross_timescope_directive_interface_10ns_tenth_argument_tie_finer_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_directive_interface_10ns_tenth_real_down_coarser_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_keyword_interface_100ps_same_suffix_down_finer_statement.sv",Maintaining the planning and execution evidence of existing models.,,
 21,Input/output system tasks and system functions,26,Packages,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,10,"tests/ch26/test_scope_resolution.sv
 tests/gen/ch3/test_gen_cross_timescope_directive_package_100ps_milli_fine_up_coarser_statement.sv
 tests/gen/ch3/test_gen_cross_timescope_directive_package_1us_same_argument_down_finer_statement.sv",Maintaining the planning and execution evidence of existing models.,,
-21,Input/output system tasks and system functions,27,Generate constructs,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,57,"tests/gen/ch21/test_gen_cross_hiername_loopgen_auto_up_initial.sv
-tests/gen/ch21/test_gen_cross_hiername_loopgen_block_own_initial.sv
-tests/gen/ch21/test_gen_cross_hiername_loopgen_fork_own_initial.sv",Maintaining the planning and execution evidence of existing models.,,
+21,Input/output system tasks and system functions,27,Generate constructs,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,58,"tests/ch21/test_wave_viewer_sensitive_names.sv
+tests/gen/ch21/test_gen_cross_hiername_loopgen_auto_up_initial.sv
+tests/gen/ch21/test_gen_cross_hiername_loopgen_block_own_initial.sv",Maintaining the planning and execution evidence of existing models.,,
 21,Input/output system tasks and system functions,28,Gate-level and switch-level modeling,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,300,"tests/ch21/test_display_strength_format.sv
 tests/ch21/test_evcd_small_medium_large_strength_components.sv
 tests/ch28/test_ambiguous_strength_ranges_and_levels.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -1234,9 +1234,9 @@ tests/ch16/test_default_clocking_assertion_clocks.sv",Maintaining the planning a
 24,Programs,26,Packages,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,4,"tests/ch24/test_program_declaration_all_header_elements.sv
 tests/ch26/test_package_declaration_forms.sv
 tests/ch26/test_package_import_program_header.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-24,Programs,27,Generate constructs,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,3,"tests/ch16/test_concurrent_assertion_places_and_kinds.sv
+24,Programs,27,Generate constructs,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,4,"tests/ch16/test_concurrent_assertion_places_and_kinds.sv
 tests/ch16/test_default_disable_iff_scopes.sv
-tests/ch24/test_program_attributed_and_generate_items.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
+tests/ch21/test_wave_viewer_sensitive_names.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 24,Programs,28,Gate-level and switch-level modeling,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,2,"tests/ch3/test_module_instantiates_each_block_kind.sv
 tests/ch37/test_vpi_instance_array_kinds.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 24,Programs,29,User-defined primitives,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch3/test_module_instantiates_each_block_kind.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,

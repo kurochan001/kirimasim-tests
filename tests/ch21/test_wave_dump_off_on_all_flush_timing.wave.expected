@@ -1,0 +1,10 @@
+timescale=1ns
+scope test_wave_dump_off_on_all_flush_timing
+var reg 1 test_wave_dump_off_on_all_flush_timing.a
+var reg 4 test_wave_dump_off_on_all_flush_timing.n
+t=0 test_wave_dump_off_on_all_flush_timing.a=0 test_wave_dump_off_on_all_flush_timing.n=0011
+t=10 test_wave_dump_off_on_all_flush_timing.a=1 test_wave_dump_off_on_all_flush_timing.n=0100
+t=20 test_wave_dump_off_on_all_flush_timing.a=x test_wave_dump_off_on_all_flush_timing.n=xxxx
+t=30 test_wave_dump_off_on_all_flush_timing.a=0 test_wave_dump_off_on_all_flush_timing.n=0110
+t=50 test_wave_dump_off_on_all_flush_timing.n=0111
+t=60 test_wave_dump_off_on_all_flush_timing.a=x test_wave_dump_off_on_all_flush_timing.n=xxxx

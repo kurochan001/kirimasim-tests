@@ -26758,6 +26758,16 @@
     "Compare event identity and use the same event handles as associative indices": "イベントの同一性を比較し、同じイベントハンドルを連想配列のインデックスに使う",
     "Observe the ZXQPH0QXZ memory view specified by the dated ZXQPH1QXZ ZXQPH2QXZ reference": "ZXQPH1QXZ ZXQPH2QXZ の版指定参照に従う ZXQPH0QXZ のメモリビューを観測する",
     "ZXQPH0QXZ subnormal arithmetic, rounding, and signed zero follow the ZXQPH1QXZ ZXQPH2QXZ reference": "ZXQPH1QXZ ZXQPH2QXZ に基づく ZXQPH0QXZ の非正規化数の算術、丸め、符号付きゼロを確認する",
-    "Control processes from initial and always procedures and their fork descendants": "initialとalwaysおよびそのforkの子孫として生成されたプロセスを制御する"
+    "Control processes from initial and always procedures and their fork descendants": "initialとalwaysおよびそのforkの子孫として生成されたプロセスを制御する",
+    "ZXQPH0QXZ with no arguments dumps the variables and nets of every scope, a module instance and a named block below the top included, with the ZXQPH1QXZ types of ZXQPH2QXZ , ZXQPH3QXZ , ZXQPH4QXZ and ZXQPH5QXZ arrays;": "引数のないZXQPH0QXZは、トップの下のモジュールインスタンスと名前付きブロックを含むすべてのスコープの変数とネットを、ZXQPH2QXZ、ZXQPH3QXZ、ZXQPH4QXZ、ZXQPH5QXZ配列に対するZXQPH1QXZの型でダンプする。",
+    "an ZXQPH0QXZ array is not dumped;": "ZXQPH0QXZ配列はダンプしない。",
+    "a viewer reading the ZXQPH0QXZ or the ZXQPH1QXZ file with wellen sees these scopes and variables and their values": "ZXQPH0QXZまたはZXQPH1QXZのファイルをwellenで読むビューアには、これらのスコープと変数とその値が見える",
+    "a viewer reading the ZXQPH0QXZ and the ZXQPH1QXZ dump with wellen finds each dumped variable under its own name and scope when the names hold a dot or a dollar sign in an escaped identifier, an escaped instance name, generate blocks of a loop and of an if, an interface instance, a program instance and a ZXQPH2QXZ array of two dimensions;": "ZXQPH0QXZとZXQPH1QXZのダンプをwellenで読むビューアは、エスケープした識別子の中のドットやドル記号、エスケープしたインスタンス名、ループとifのgenerateブロック、interfaceのインスタンス、programのインスタンス、2次元のZXQPH2QXZ配列が名前に入るときも、ダンプした各変数をその変数自身の名前とスコープで見つける。",
+    "an ZXQPH0QXZ array is not dumped": "ZXQPH0QXZ配列はダンプしない",
+    "a viewer reading the ZXQPH0QXZ and the ZXQPH1QXZ dump with wellen sees every variable as x from the time of ZXQPH2QXZ , no change until ZXQPH3QXZ , the values of the time of ZXQPH4QXZ from then, and no change of value at ZXQPH5QXZ or ZXQPH6QXZ": "ZXQPH0QXZとZXQPH1QXZのダンプをwellenで読むビューアには、ZXQPH2QXZの時刻からすべての変数がxに見え、ZXQPH3QXZまでは変化がなく、そこからはZXQPH4QXZの時刻の値が見え、ZXQPH5QXZとZXQPH6QXZでは値が変わらない",
+    "the values that a viewer reads with wellen from the ZXQPH0QXZ and the ZXQPH1QXZ dump are the values of the design at each time: ZXQPH2QXZ - ZXQPH3QXZ and vector values with ZXQPH4QXZ , ZXQPH5QXZ , x and z, a real, and at the time of ZXQPH6QXZ the values at the end of that time step rather than those before later assignments of the same time step": "ZXQPH0QXZとZXQPH1QXZのダンプからビューアがwellenで読む値は、各時刻の設計の値である。対象はZXQPH4QXZ、ZXQPH5QXZ、x、zをとるZXQPH2QXZ-ZXQPH3QXZとベクタの値、およびrealで、ZXQPH6QXZの時刻の値は、同じタイムステップの後の代入より前の値ではなく、そのタイムステップの終わりの値である",
+    "after the ZXQPH0QXZ file of a dump reaches the size given to ZXQPH1QXZ , no later change is dumped, so a viewer reading the file with wellen sees the changes before the limit and none after it": "ダンプのZXQPH0QXZファイルがZXQPH1QXZで与えた大きさに達すると、それより後の変化はダンプしない。そのため、ファイルをwellenで読むビューアには、上限より前の変化が見え、上限より後の変化は見えない",
+    "two nets joined by alias are one net under two names;": "aliasで結んだ2つのネットは、2つの名前を持つ1つのネットである。",
+    "a viewer reading the ZXQPH0QXZ and the ZXQPH1QXZ dump with wellen finds both names, each with the values of the one net at every time": "ZXQPH0QXZとZXQPH1QXZのダンプをwellenで読むビューアには両方の名前が見え、どちらにも各時刻のその1つのネットの値がある"
   }
 }

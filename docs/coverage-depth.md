@@ -14,22 +14,22 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23028 |
+| Tests | 23034 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
 | Clauses with at least two direct tests | 1095/1095 |
 | Clauses with one test | 0 |
-| Clauses with two tests or fewer | 123 |
+| Clauses with two tests or fewer | 122 |
 | Clauses with only standard-only tests | 255 |
 | Clauses with one test and only a standard-only test | 0 |
 
 | Oracle | Tests |
 | --- | ---: |
 | both releases | 1822 |
-| Icarus Verilog 13.0 only | 8745 |
+| Icarus Verilog 13.0 only | 8749 |
 | Verilator 5.052 or 5.054 only | 3559 |
-| standard only | 8902 |
+| standard only | 8904 |
 
 <a id="章別"></a>
 
@@ -55,7 +55,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 18 | Constrained random value generation | 302 | 44 | 6.9 | 0 | 159 |
 | 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
 | 20 | Utility system tasks and system functions | 1061 | 32 | 33.2 | 0 | 373 |
-| 21 | Input/output system tasks and system functions | 1283 | 48 | 26.7 | 0 | 338 |
+| 21 | Input/output system tasks and system functions | 1289 | 48 | 26.9 | 0 | 340 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
 | 23 | Modules and hierarchy | 624 | 34 | 18.4 | 0 | 195 |
 | 24 | Programs | 225 | 7 | 32.1 | 0 | 149 |

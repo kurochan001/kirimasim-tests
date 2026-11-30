@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "c79757dc4f02cb76f115db218b63f0511b8ef90135ece181150ea163e6f18a03",
-        "ja": "41a46523bf90672be3d75e0df1f920f1aecc6b451f57ecb4fe5ecb7114e789c1"
+        "en": "18430fd66f0f35af98d87efab469a5944f1c4b00f3aeffdf8ebbc7405f39a334",
+        "ja": "c0ae15803e18c56ae705f3fe27c0366e15435d109e0222f12f699e5bec6ad2d8"
       }
     },
     {
@@ -363,8 +363,19 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "ad6581f2a7aa372c04b2eb0a615dae081aa477548a795eec3c4e8bc89807f045",
-        "ja": "d7473037904b5d233de5cb8b3e340446223b6faf5e00fac0178035a31e3121bb"
+        "en": "0b554613d578ed7d377ad8605e356100465759c306c15138bdfe98fc93dc2d7d",
+        "ja": "6094208fe3d8bee56cf8740c7927f1e1dcf7ccb9f7ab41afdafcad16fcd48bd8"
+      }
+    },
+    {
+      "en": "docs/wave-tests-20261201.md",
+      "ja": "docs/wave-tests-20261201.ja.md",
+      "source": "docs/wave-tests-20261201.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "3b3d45fdad145f12d6050e88be4b353e1dbfb87ed83ec19881db95a726e3d5e8",
+        "ja": "b1914f22bd7d986dcce4a1fd30499a8d24a6be48f202f936d84a40a221903c4e"
       }
     },
     {
@@ -436,8 +447,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "23e1950f538f9a63a02970f7f10147472c838260318786ec6f66a32a104c93d7",
-        "ja": "e08cc8c0e6456ad0765b3a385107f760dfb6456032e6d965c6a2e6c25711828c"
+        "en": "df05d45b5453686d3a891ad6b73317915649b50b1bdc0135ed8bab53536f0cf4",
+        "ja": "7508c792ad302622daf89d535173916eb77c3589a94d40f1688ebb2765501bc3"
       }
     },
     {
@@ -648,8 +659,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "8ac3652c7ed93e73682fd1d5b9b3d8cde4b29852776ab2debc740ac07b5a30dd",
-        "ja": "481b45dd11210d1f23516c34864af18419d6d24deed465ad66b686b451bf2f21"
+        "en": "dec2cd4534e6503fb69f7577c1674167e85ede6c9453ce4fbd5fb6678309f82b",
+        "ja": "aba240b3c732f44d7190d2245b338304185f7eae79154f55923ee970ed84f037"
       }
     },
     {

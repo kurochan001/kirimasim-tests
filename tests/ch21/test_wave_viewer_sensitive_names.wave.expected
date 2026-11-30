@@ -1,0 +1,20 @@
+timescale=1ns
+scope test_wave_viewer_sensitive_names
+scope test_wave_viewer_sensitive_names.blk
+scope test_wave_viewer_sensitive_names.bus
+scope test_wave_viewer_sensitive_names.gen[0]
+scope test_wave_viewer_sensitive_names.gen[0].u
+scope test_wave_viewer_sensitive_names.gen[1]
+scope test_wave_viewer_sensitive_names.gen[1].u
+scope test_wave_viewer_sensitive_names.prog
+scope test_wave_viewer_sensitive_names.u.x
+var reg 1 test_wave_viewer_sensitive_names.a.b
+var reg 1 test_wave_viewer_sensitive_names.blk.inner
+var reg 2 test_wave_viewer_sensitive_names.bus.req
+var reg 1 test_wave_viewer_sensitive_names.gen[0].u.q
+var reg 2 test_wave_viewer_sensitive_names.gen[1].u.q
+var reg 8 test_wave_viewer_sensitive_names.packed2
+var reg 1 test_wave_viewer_sensitive_names.prog.done
+var reg 1 test_wave_viewer_sensitive_names.sp$x
+var reg 1 test_wave_viewer_sensitive_names.u.x.q
+t=0 test_wave_viewer_sensitive_names.a.b=1 test_wave_viewer_sensitive_names.blk.inner=1 test_wave_viewer_sensitive_names.bus.req=01 test_wave_viewer_sensitive_names.gen[0].u.q=1 test_wave_viewer_sensitive_names.gen[1].u.q=11 test_wave_viewer_sensitive_names.packed2=01011010 test_wave_viewer_sensitive_names.prog.done=1 test_wave_viewer_sensitive_names.sp$x=0 test_wave_viewer_sensitive_names.u.x.q=1

@@ -1,0 +1,51 @@
+{
+ "simulator": "wave",
+ "name": "Waveforms read with wellen (kirimasim)",
+ "version": "kirimasim 0.3.0 (commit 6703a5b03034), built with AppleClang 21.0.0.21000334",
+ "tests": {
+  "ch21/test_wave_alias_nets_share_values": {
+   "status": "pass",
+   "inputs_sha256": "02ad57c51d64ce2585cb35b2f2d586523bc0407843c79063f6a6e4387e50ed82",
+   "wave_expected_sha256": "177a47c14a7d21898fd6d59bb8bdf652a6f1a296b1ece1a0c7e0e522f3ddebeb"
+  },
+  "ch21/test_wave_dump_limit_stops_changes": {
+   "status": "pass",
+   "inputs_sha256": "ae9a76b8e413a5b2195e57e279c60a40ccdc6fa1ed68d97d281857d514ef68d4",
+   "wave_expected_sha256": "30326c9bc32bdb28604b494e375dd618587925c1e0899ea79ebb0adb087df996"
+  },
+  "ch21/test_wave_dump_off_on_all_flush_timing": {
+   "status": "pass",
+   "inputs_sha256": "eca2a31382e060e20d5f9ff4c4d8b844eb17d7b9bad2fea63f81746a1b3cce26",
+   "wave_expected_sha256": "028af4066612b6f79d192ed0f12de83fd9651920864f616b23855433279fdb50"
+  },
+  "ch21/test_wave_hierarchy_and_variable_count": {
+   "status": "pass",
+   "inputs_sha256": "08b2422d240585cfb1258ecc1b02b3bcdf36a2e48919f3258ee504442385ce68",
+   "wave_expected_sha256": "863b61a68a48e4540e4e02c3e448840aee2dd3fd862f6fcf37b1b0487f76e547"
+  },
+  "ch21/test_wave_values_four_state_and_real": {
+   "status": "pass",
+   "inputs_sha256": "fbc8f7113f15d8cbc3f42c78c158d7a01ac0842d276066762d1fbf00e7d2366e",
+   "wave_expected_sha256": "30efd2e83dd0c52431bab836dbcdeb9b08168fb65d3d912a2dc4d365b7b5b669"
+  },
+  "ch21/test_wave_viewer_sensitive_names": {
+   "status": "fail",
+   "reason": "FST: differs: line 10 is 'scope test_wave_viewer_sensitive_names.u.x ', expected 'scope test_wave_viewer_sensitive_names.u.x'",
+   "inputs_sha256": "0b57dd73a59bfed4aa9f5f6ec6d72b9320e79116e437a9ea55002355fbb0b1e4",
+   "wave_expected_sha256": "44c1816d100199e9cb163fb05474b63bd8e4a9474ff460d76dfdc18a18ea46cc"
+  }
+ },
+ "generated_at": "2026-11-30T20:30:21.554696+00:00",
+ "runner_sha256": "f5a89fdf8bdb0c63088b0d0fb07d68b4a6156a22306f39522876d39c976b7aae",
+ "runner_changed": false,
+ "configuration": {
+  "simulator": "kirimasim",
+  "formats": [
+   "vcd",
+   "fst"
+  ],
+  "pywellen": "0.25.7",
+  "wave_reader_sha256": "d245b97321daf63ca86d6bdc41025b8e20429cbe7a3b071ebb71a33fdc5cdb1a",
+  "wave_reader_changed": false
+ }
+}

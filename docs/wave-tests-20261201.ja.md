@@ -1,0 +1,168 @@
+<a id="waveform-tests-read-with-wellen-2026-12-01"></a>
+
+# wellen で読み戻す波形のテスト（2026-12-01）
+
+[English](wave-tests-20261201.md) / [日本語](wave-tests-20261201.ja.md)
+
+kirimasim の P13 は、波形ビューア Surfer との連携です。Surfer は VCD と FST
+を wellen というライブラリで読みます。ここのテストは、そうしたビューアに何が見えるかを確かめます。
+各テストを VCD のダンプで1回、FST のダンプで1回実行し、両方のファイルを wellen
+で読んで、1つの期待値と比べます（[Issue #110](https://github.com/kurochan001/kirimasim-tests/issues/110)）。
+[FST テスト](fst-tests-20261029.ja.md#limits-and-next-tests)が後に回した4項目と、
+ビューアで読み違えやすい名前を扱います。
+
+読み手は pywellen 0.25.7（BSD-3-Clause、Python 3.9 以降）を使います。
+2026-11-30 に PyPI で確かめ、保守者が承認した版です。下の実行では、macOS（arm64）の
+Python 3.14 で使いました。
+
+<a id="the-reader"></a>
+
+## 読み手
+
+`tools/wave_reader.py` は pywellen で VCD か FST のファイルを開き、
+同じダンプなら形式によらず同じになるテキストを出します。
+
+```text
+timescale=1ns
+scope top
+scope top.c
+var reg 4 top.c.cnt
+var real - top.r
+t=0 top.c.cnt=0010 top.r=1.5
+t=10 top.c.cnt=1001
+```
+
+- `timescale` は、ファイルの中の時刻の単位です（21.7.2.3）。
+- `scope` の行は、ダンプした変数を持つスコープの名前です。型は出しません。FST
+  には独自の型（generate、interface、package）があり、ツールによって使い方が違います。
+  VCD のスコープの型は、設計の中で VCD を読み戻すテストが確かめています。
+- `var` の行は、型、大きさ、名前です。wellen では real に大きさがありません（`-`）。
+  パラメータは出しません。`$dumpvars` がダンプするのは変数で（21.7.1.2）、
+  パラメータも並べるかはツールの選択です。
+- `t=` の行は、値が変わった時刻ごとに、前に示した値と違う変数を並べます。ベクタは全幅で、
+  x と z は小文字で書きます。real は `%.16g` の形です（21.7.2.1）。
+- 名前は、スコープの名前と変数の名前をドットでつないだ道筋です。エスケープした識別子の
+  バックスラッシュは含めません（5.6.1）。名前の中のドットとスコープの区切りは、
+  `scope` の行で見分けられます。
+
+読んでみて分かった wellen の制約は次のとおりです。テストはこれらを避けています。
+
+- 前と同じ値を繰り返す記録は残りません。そのため、`$dumpall` の区間のほとんどは見えません。
+- `\c[0]` のように `[n]` で終わる名前は、ビット選択として読まれ、変数は `c` になります。
+- real に大きさがありません。
+- 存在しないファイルを渡すと pywellen が panic で止まるので、読み手が先にパスを確かめます。
+
+`tools/test_wave_reader.py` は、シミュレータなしで読み手を確かめます。libfst のハーネスの
+FST フィクスチャ（`tools/fixtures/fst/simple.fst`）と、同じダンプの VCD テキストを読み、
+同じテキストになることを確かめます。libfst のソースツリーも見つかれば、フィクスチャを
+`tools/fst_reader.py` でも読み、その出力を読み手の形（`fstapi.h` の型コードを名前に、
+名前の前にスコープを付ける）に書き換えて、同じテキストになることを求めます。
+pywellen か libfst がなければ、これらのテストは skip します。Check ワークフローには、
+どちらも入れていません。
+
+<a id="the-runner"></a>
+
+## ランナー
+
+`tools/run_wave.py` は、`:wave_expected:` を持つテストをすべて実行します。
+
+```text
+:wave_expected: @test_x.wave.expected   # tools/wave_reader.py のテキスト
+:wave_file: wave.vcd                    # 省略可：$dumpfile のファイル
+:wave_formats: vcd                      # 省略可：vcd、fst または両方
+```
+
+形式の選び方はシミュレータごとに違います。ファイルの名前は設計が `$dumpfile` で決めます。
+
+| シミュレータ | VCD | FST |
+| --- | --- | --- |
+| kirimasim | 設計自身のダンプ | `--wave=<file>.fst`。時刻0からすべてをダンプし、設計の `$dumpfile` と `$dumpvars` を無視する |
+| Icarus Verilog | `vvp` | `vvp ... -fst`。名前は `$dumpfile` のもの |
+| Verilator | `--trace` でビルド | `--trace-fst` でビルド。名前は `$dumpfile` のもの |
+
+kirimasim の `--wave` があるので、FST も確かめるテストは、時刻0に引数なしで `$dumpfile`
+と `$dumpvars` を呼びます。これは `--wave` と同じものを選びます。Verilator の FST の書き手は
+liblz4 を使います。Homebrew の macOS では `CPATH=/opt/homebrew/include` と
+`LIBRARY_PATH=/opt/homebrew/lib` を設定します。
+
+ファイルは求めた形式でなければならず、実行は終了コード 0（または `:expected_exit:` の値）
+で終わらなければなりません。標準出力は、いつもどおりこれらのテストを実行するシミュレーションの
+ランナーに任せます。`--json` は、ほかのランナーと同じく、各テストの入力の指紋とランナーの
+ダイジェストを記録します。入力の指紋が含まない `:wave_expected:` のファイルのダイジェストも
+テストごとに記録し、読み手のダイジェストと pywellen の版は `configuration` に入れます。
+記録は `coverage/results/` ではなく [`coverage/wave/`](../coverage/wave/) に置きます。
+網羅率の報告は `coverage/results/` のファイルをすべて読むからです。
+
+```sh
+python3 tools/run_wave.py --simulator kirimasim --exe /path/to/kirimasim
+python3 tools/run_wave.py --simulator icarus --exe /path/to/iverilog
+python3 tools/run_wave.py --simulator verilator --exe /path/to/verilator
+```
+
+`tools/test_wave_runner.py` は、代わりのシミュレータでランナーを確かめます。
+
+<a id="tests"></a>
+
+## テスト
+
+6本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
+各テストのコメントに、規格が決める部分と、ツールに任された部分を書いています。
+
+| テスト | 確かめること | 形式 |
+| --- | --- | --- |
+| [`test_wave_hierarchy_and_variable_count`](../tests/ch21/test_wave_hierarchy_and_variable_count.sv) | トップの下のモジュールインスタンスと名前付きブロック、21.7.5 の VCD の型を持つ7個の変数、ダンプしない非パック配列 | VCD、FST |
+| [`test_wave_values_four_state_and_real`](../tests/ch21/test_wave_values_four_state_and_real.sv) | x と z を含む1ビットとベクタの値、real、`$dumpvars` のタイムステップの終わりの値 | VCD、FST |
+| [`test_wave_dump_off_on_all_flush_timing`](../tests/ch21/test_wave_dump_off_on_all_flush_timing.sv) | `$dumpoff` からの x、`$dumpon` までは変化なし、`$dumpon` の時刻の値、`$dumpall` と `$dumpflush` では変化なし | VCD、FST |
+| [`test_wave_dump_limit_stops_changes`](../tests/ch21/test_wave_dump_limit_stops_changes.sv) | ファイルが `$dumplimit` を超えた後は変化なし | VCD |
+| [`test_wave_viewer_sensitive_names`](../tests/ch21/test_wave_viewer_sensitive_names.sv) | ドットやドル記号を含むエスケープした名前、エスケープしたインスタンス名、ループと if の generate ブロック、interface と program のインスタンス、2次元のパック配列 | VCD、FST |
+| [`test_wave_alias_nets_share_values`](../tests/ch21/test_wave_alias_nets_share_values.sv) | `alias` で結んだネットの両方の名前と、1つのネットの値 | VCD、FST |
+
+FST のノートの4項目めの、同じ設計の VCD と FST が、一方の形式にしかない部分を除いて
+同じになることは、すべてのテストで確かめています。1つの期待値が両方のファイルに一致しなければならないからです。
+
+ファイルの大きさが決まっているのは VCD のテキストだけなので、`$dumplimit` は VCD だけで
+確かめます。`$dumpfile` そのものは FST では確かめません。kirimasim の `--wave` が無視するからです。
+
+<a id="results-2026-12-01"></a>
+
+## 結果（2026-12-01）
+
+| テスト | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 |
+| --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 |
+| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 |
+| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 |
+| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 |
+| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 |
+| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 |
+
+記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)、
+[Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
+[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)。
+
+- **kirimasim:** FST では、エスケープしたインスタンス名 `\u.x` を、バックスラッシュと
+  名前を終える空白ごと（`\u.x `）書きます。そのため、ビューアには `u.x `（空白付き）という
+  スコープが見えます。空白は名前に含まれません（5.6.1）。VCD のファイルは正しいです。
+- **Icarus Verilog 13.0** は `alias` に対応していません。`$dumplimit` に達すると標準出力にも
+  警告を出すので、ダンプは正しいものの、シミュレーションのランナーではそのテストが一致しません。
+  FST のファイルには変数のない `$unit` のスコープが加わり、パラメータも並びます。
+  読み手はどちらも出しません。
+- **Verilator 5.054** は、VCD ですべての変数を `wire` と書き、非パック配列も書き、
+  `$dumpoff` と `$dumplimit` を無視します
+  （[差異](simulator-differences.ja.md#waveforms-read-with-wellen-2026-12-01)）。
+  FST では SystemVerilog の型（`logic`、`int`、`bit`）を書きます。FST ではこれも許されますが、
+  テストは FST でも 21.7.5 の VCD の型を期待します。Verilator は2値のシミュレータです。
+
+シミュレーションのランナーでは、kirimasim が6本すべて、Icarus Verilog 13.0 が4本の
+標準出力に一致しました。その4本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
+`:oracle:` に `iverilog@13.0` を挙げています。残りの2本は `spec` だけです。
+
+<a id="not-covered"></a>
+
+## まだ扱っていないこと
+
+- Check ワークフローも Nightly も `tools/run_wave.py` を実行しません。どちらにも pywellen
+  を入れていないからです。
+- Issue の後の段階は kirimasim 側を待ちます。1つは、実物の Surfer に対する WCP のスモークテスト
+  （P13 M2）で、Surfer を画面なしで動かせると確かめてから検討します。もう1つは、CDSP ブリッジの
+  `query_interval` の値を、同じ実行の FST を wellen で読んだ値と比べるテスト（P13 M4）です。

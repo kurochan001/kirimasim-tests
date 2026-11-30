@@ -1756,3 +1756,13 @@ At seeds 1 and 73, the first `randomize()` in `ch18/test_product_constraint_sign
 ## Package imports across sibling functions (Verilator 5.054)
 
 The first function reads the module’s wildcard-imported `token` and its own local `spare`. The sibling should read the same `token` (11) and the explicitly imported `spare` (23). At seeds 1 and 73 Verilator printed `first=1103 sibling=1113`, giving the sibling the first package’s `spare` (13). It also accepted a conflicting explicit import of `token` after the first function had referenced it. Icarus Verilog 13.0 produced `first=1103 sibling=1123` and diagnosed the conflict. [Legal case](../tests/ch26/test_package_wildcard_binding_across_functions.sv) · [Conflicting import](../tests/ch26/test_illegal_package_explicit_import_after_nested_reference.sv)
+
+<a id="waveforms-read-with-wellen-2026-12-01"></a>
+
+## Waveforms read with wellen (2026-12-01)
+
+The [waveform tests](wave-tests-20261201.md) read the VCD and FST dumps back with wellen. Their [run with Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json) shows these differences (constructs that a release does not support, such as `alias` in Icarus Verilog 13.0, are left out):
+
+- Verilator 5.054 writes every variable of a VCD dump as `wire`, where 21.7.5 gives `reg` and `integer`, and writes an unpacked array, which 21.7.5 leaves out (as one vector in VCD, as a scope of its elements in FST). `ch21/test_wave_hierarchy_and_variable_count`, `ch21/test_wave_values_four_state_and_real`, `ch21/test_wave_viewer_sensitive_names`, `ch21/test_wave_alias_nets_share_values`
+- Verilator 5.054 ignores `$dumpoff`: it writes no checkpoint of x and goes on dumping changes until `$dumpon` (21.7.1.3). `ch21/test_wave_dump_off_on_all_flush_timing`
+- Verilator 5.054 ignores `$dumplimit` and dumps changes after the file has passed the limit (21.7.1.5). `ch21/test_wave_dump_limit_stops_changes`

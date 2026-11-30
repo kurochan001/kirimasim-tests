@@ -143,6 +143,7 @@
 | 既存テストの要求照合：VPIと10%到達（2026-10-23） | [日本語](existing-test-matching-vpi-20261023.md) | [English](existing-test-matching-vpi-20261023.en.md) |
 | 式のレビューで不足していた観測へのテスト追加（2026-10-23） | [日本語](expression-gap-tests-20261023.md) | [English](expression-gap-tests-20261023.en.md) |
 | kirimasim波形バックエンド（2026-10-29）に対するFSTテスト | [日本語](fst-tests-20261029.ja.md) | [English](fst-tests-20261029.md) |
+| wellen で読み戻す波形のテスト（2026-12-01） | [日本語](wave-tests-20261201.ja.md) | [English](wave-tests-20261201.md) |
 | 未対応要求への新規テスト、2回目（2026-10-24） | [日本語](gap-tests-2-20261024.md) | [English](gap-tests-2-20261024.en.md) |
 | 未対応要求への新規テスト（50%到達、2026-10-24） | [日本語](gap-tests-20261024.md) | [English](gap-tests-20261024.en.md) |
 | 引き継ぎ 2026-10-28（2026-10-29更新） | [日本語](handover-20261028.md) | [English](handover-20261028.en.md) |

@@ -1,0 +1,11 @@
+timescale=1ns
+scope test_wave_values_four_state_and_real
+var reg 8 test_wave_values_four_state_and_real.bus
+var reg 4 test_wave_values_four_state_and_real.mixed
+var reg 1 test_wave_values_four_state_and_real.one
+var real - test_wave_values_four_state_and_real.r
+t=0 test_wave_values_four_state_and_real.bus=0000zzzz test_wave_values_four_state_and_real.mixed=1x0z test_wave_values_four_state_and_real.one=0 test_wave_values_four_state_and_real.r=-0.25
+t=10 test_wave_values_four_state_and_real.bus=10100101 test_wave_values_four_state_and_real.one=1 test_wave_values_four_state_and_real.r=0.001
+t=20 test_wave_values_four_state_and_real.bus=xxxxxxxx test_wave_values_four_state_and_real.mixed=zzzz test_wave_values_four_state_and_real.r=123456.789
+t=30 test_wave_values_four_state_and_real.bus=00000001 test_wave_values_four_state_and_real.mixed=0001 test_wave_values_four_state_and_real.one=z
+t=40 test_wave_values_four_state_and_real.r=0.1

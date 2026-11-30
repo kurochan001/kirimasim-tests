@@ -1755,3 +1755,13 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 ## 兄弟関数からのパッケージ import（Verilator 5.054）
 
 最初の関数はモジュールのワイルドカード import から `token` を取り込み、局所宣言した `spare` を読みます。兄弟関数が読む値は同じ `token`（11）と明示的に import した `spare`（23）です。Verilator は seed 1・73 の両方で `first=1103 sibling=1113` を表示し、兄弟関数で最初のパッケージの `spare`（13）を読みました。また、関数内で参照済みの `token` と衝突する明示的な import を受理しました。Icarus Verilog 13.0 は `first=1103 sibling=1123` を表示し、衝突も診断しました。[正常系](../tests/ch26/test_package_wildcard_binding_across_functions.sv)・[衝突する import](../tests/ch26/test_illegal_package_explicit_import_after_nested_reference.sv)
+
+<a id="waveforms-read-with-wellen-2026-12-01"></a>
+
+## wellen で読み戻す波形（2026-12-01）
+
+[波形のテスト](wave-tests-20261201.ja.md)は、VCD と FST のダンプを wellen で読み戻します。その[Verilator 5.054 での実行](../coverage/wave/wave-20261201-verilator5.054.json)は、次の差異を示します（Icarus Verilog 13.0 の `alias` のような未対応の構文は載せません）。
+
+- Verilator 5.054は、VCDのダンプですべての変数を`wire`と書く。21.7.5では`reg`と`integer`になる。また、21.7.5がダンプしない非パック配列を書く（VCDでは1本のベクタ、FSTでは要素を並べたスコープ）。`ch21/test_wave_hierarchy_and_variable_count`、`ch21/test_wave_values_four_state_and_real`、`ch21/test_wave_viewer_sensitive_names`、`ch21/test_wave_alias_nets_share_values`
+- Verilator 5.054は`$dumpoff`を無視する。xのチェックポイントを書かず、`$dumpon`まで変化をダンプし続ける（21.7.1.3）。`ch21/test_wave_dump_off_on_all_flush_timing`
+- Verilator 5.054は`$dumplimit`を無視し、ファイルが上限を超えた後も変化をダンプする（21.7.1.5）。`ch21/test_wave_dump_limit_stops_changes`

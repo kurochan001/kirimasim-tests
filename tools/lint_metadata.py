@@ -42,8 +42,8 @@ without ".sv". The rules:
                         without :expected_stderr_regex:, or with an expected
                         output; or :type: elaboration without
                         :should_fail_because:
-    file                a file or directory that :files:, :incdirs:, :dpi_c:
-                        or :vpi_c: names does not exist
+    file                a file or directory that :files:, :incdirs:, :dpi_c:,
+                        :vpi_c: or :wave_expected: names does not exist
     top-module          :top_module: names a module or config that the test and its
                         :files: do not declare
     width               a comment line is longer than 80 columns, or a line
@@ -264,7 +264,7 @@ def check(test: Path) -> list[tuple[str, str]]:
         for name in fields.get(f, "").split():
             if not (test.parent / name).exists():
                 bad("file", f":{f}: {name} does not exist")
-    for f in ("dpi_c", "vpi_c"):
+    for f in ("dpi_c", "vpi_c", "wave_expected"):
         if f in fields and not (test.parent / fields[f].removeprefix("@")).is_file():
             bad("file", f":{f}: {fields[f]} does not exist")
     top = fields.get("top_module")

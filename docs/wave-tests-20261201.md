@@ -1,0 +1,185 @@
+<a id="waveform-tests-read-with-wellen-2026-12-01"></a>
+
+# Waveform tests read with wellen (2026-12-01)
+
+[English](wave-tests-20261201.md) / [日本語](wave-tests-20261201.ja.md)
+
+kirimasim's P13 connects it to the Surfer waveform viewer, which reads VCD and
+FST files with the wellen library. These tests check what such a viewer sees:
+each test is run once with a VCD dump and once with an FST dump, and both
+files are read with wellen and compared with one expected text
+([Issue #110](https://github.com/kurochan001/kirimasim-tests/issues/110)). They
+cover the four items that the [FST tests](fst-tests-20261029.md#limits-and-next-tests)
+left for later, and names that are easy to misread in a viewer.
+
+The reader uses pywellen 0.25.7 (BSD-3-Clause, Python 3.9 or later), the
+version checked on PyPI and approved by the maintainer on 2026-11-30. The runs
+below used it on macOS (arm64) with Python 3.14.
+
+<a id="the-reader"></a>
+
+## The reader
+
+`tools/wave_reader.py` opens a VCD or FST file with pywellen and prints a text
+that is the same for both formats of one dump:
+
+```text
+timescale=1ns
+scope top
+scope top.c
+var reg 4 top.c.cnt
+var real - top.r
+t=0 top.c.cnt=0010 top.r=1.5
+t=10 top.c.cnt=1001
+```
+
+- `timescale` is the unit of the times in the file (21.7.2.3).
+- `scope` lines name the scopes that hold a dumped variable. Their types are
+  not printed: FST has types of its own (generate, interface, package) that
+  tools use in different ways, and the scope types of VCD are checked by the
+  tests that read a VCD file back inside the design.
+- `var` lines give the type, the size and the name. A real has no size in
+  wellen (`-`). Parameters are left out: `$dumpvars` dumps variables
+  (21.7.1.2), and whether a tool also lists parameters is its choice.
+- `t=` lines list, for each time at which a value changed, the variables whose
+  value is not the one shown before. Vectors are written in full, with x and z
+  in lower case; reals in the `%.16g` form (21.7.2.1).
+- A name is the path of scope names and the variable name joined by dots,
+  without the backslash of an escaped identifier (5.6.1). The scope lines tell
+  a name that holds a dot from a scope.
+
+Reading the files showed these limits of wellen. The tests avoid them:
+
+- wellen keeps no record that repeats the value before, so most of a
+  `$dumpall` section is not seen.
+- A name that ends in `[n]`, such as `\c[0]`, is read as a bit select: the
+  variable becomes `c`.
+- A real has no size.
+- pywellen stops with a panic for a file that does not exist, so the reader
+  checks the path first.
+
+`tools/test_wave_reader.py` checks the reader without a simulator. It reads
+the FST fixture of the libfst harness (`tools/fixtures/fst/simple.fst`) and a
+VCD text of the same dump, which give the same text. When a libfst source
+tree is also found, it reads the fixture with `tools/fst_reader.py` too,
+rewrites that output into the reader's form (the type codes of `fstapi.h` as
+names, the scope before each name) and requires the same text. Without
+pywellen or libfst, these tests skip; the Check workflow installs neither.
+
+<a id="the-runner"></a>
+
+## The runner
+
+`tools/run_wave.py` runs every test that has `:wave_expected:`:
+
+```text
+:wave_expected: @test_x.wave.expected   # the text of tools/wave_reader.py
+:wave_file: wave.vcd                    # optional: the file of $dumpfile
+:wave_formats: vcd                      # optional: vcd, fst or both
+```
+
+Each simulator chooses the format in its own way. The design names the file
+with `$dumpfile`:
+
+| Simulator | VCD | FST |
+| --- | --- | --- |
+| kirimasim | the design's own dump | `--wave=<file>.fst`, which dumps everything from time 0 and ignores the design's `$dumpfile` and `$dumpvars` |
+| Icarus Verilog | `vvp` | `vvp ... -fst`, under the name of `$dumpfile` |
+| Verilator | built with `--trace` | built with `--trace-fst`, under the name of `$dumpfile` |
+
+Because of kirimasim's `--wave`, the tests that check FST call `$dumpfile` and
+`$dumpvars` without arguments at time 0, which selects the same as `--wave`.
+Verilator's FST writer needs liblz4; on macOS with Homebrew, set
+`CPATH=/opt/homebrew/include` and `LIBRARY_PATH=/opt/homebrew/lib`.
+
+The file has to be of the format asked for, and the run has to end with exit
+code 0 (or that of `:expected_exit:`). The standard output is left to the
+simulation runners, which run these tests as usual. `--json` records the input
+fingerprint of each test and the digest of the runner, as the other runners
+do. It also records the digest of each `:wave_expected:` file, which the input
+fingerprint does not cover, and the reader's digest and the pywellen version in
+`configuration`. The records are kept in [`coverage/wave/`](../coverage/wave/),
+not in `coverage/results/`, because the coverage reports read every file
+there.
+
+```sh
+python3 tools/run_wave.py --simulator kirimasim --exe /path/to/kirimasim
+python3 tools/run_wave.py --simulator icarus --exe /path/to/iverilog
+python3 tools/run_wave.py --simulator verilator --exe /path/to/verilator
+```
+
+`tools/test_wave_runner.py` checks the runner with a stand-in simulator.
+
+<a id="tests"></a>
+
+## Tests
+
+The six tests are written by hand in `tests/ch21/`; at this size a generator
+in `generators/` was not needed. Each comment says which parts the clauses
+decide and which parts are left to the tools.
+
+| Test | What it checks | Formats |
+| --- | --- | --- |
+| [`test_wave_hierarchy_and_variable_count`](../tests/ch21/test_wave_hierarchy_and_variable_count.sv) | A module instance and a named block below the top, seven variables with the VCD types of 21.7.5, and an unpacked array that is not dumped | VCD, FST |
+| [`test_wave_values_four_state_and_real`](../tests/ch21/test_wave_values_four_state_and_real.sv) | 1-bit and vector values with x and z, a real, and the values at the end of the time step of `$dumpvars` | VCD, FST |
+| [`test_wave_dump_off_on_all_flush_timing`](../tests/ch21/test_wave_dump_off_on_all_flush_timing.sv) | x from `$dumpoff`, no change until `$dumpon`, the values of `$dumpon`, and no change at `$dumpall` and `$dumpflush` | VCD, FST |
+| [`test_wave_dump_limit_stops_changes`](../tests/ch21/test_wave_dump_limit_stops_changes.sv) | No change after the file passes `$dumplimit` | VCD |
+| [`test_wave_viewer_sensitive_names`](../tests/ch21/test_wave_viewer_sensitive_names.sv) | Escaped names with a dot or a dollar sign, an escaped instance name, generate blocks of a loop and of an if, interface and program instances, and a two-dimensional packed array | VCD, FST |
+| [`test_wave_alias_nets_share_values`](../tests/ch21/test_wave_alias_nets_share_values.sv) | Both names of nets joined by `alias`, with the values of the one net | VCD, FST |
+
+The fourth item of the FST note, that the VCD and the FST file of one design
+are the same apart from what only one format has, is checked by every test:
+one expected text has to match both files.
+
+The size of a file is fixed only for VCD text, so `$dumplimit` is checked with
+VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
+`--wave` ignores it.
+
+<a id="results-2026-12-01"></a>
+
+## Results (2026-12-01)
+
+| Test | kirimasim `6703a5b0` | Icarus Verilog 13.0 | Verilator 5.054 |
+| --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | pass | pass | fail |
+| `test_wave_values_four_state_and_real` | pass | pass | fail |
+| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail |
+| `test_wave_dump_limit_stops_changes` | pass | pass | fail |
+| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail |
+| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail |
+
+Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json),
+[Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
+[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json).
+
+- **kirimasim:** in FST, the escaped instance name `\u.x` is written with its
+  backslash and the white space that ends it (`\u.x `), so a viewer shows a
+  scope named `u.x ` with a space. The white space is not part of the name
+  (5.6.1). The VCD file is right.
+- **Icarus Verilog 13.0** does not support `alias`. When `$dumplimit` is
+  reached it also prints a warning on the standard output, so the simulation
+  runner does not match that test, although the dump is right. Its FST file
+  has an extra `$unit` scope without variables, and it lists parameters; the
+  reader leaves out both.
+- **Verilator 5.054** writes every variable as `wire` in VCD, writes an
+  unpacked array, and ignores `$dumpoff` and `$dumplimit`
+  ([differences](simulator-differences.md#waveforms-read-with-wellen-2026-12-01)).
+  In FST it writes the types of SystemVerilog (`logic`, `int`, `bit`), which
+  FST allows; the tests expect the VCD types of 21.7.5 there too. It is a
+  two-state simulator.
+
+The simulation runners matched the standard output of all six tests on
+kirimasim and of four on Icarus Verilog 13.0. Those four list
+`iverilog@13.0` in `:oracle:`, because Icarus Verilog 13.0 also wrote the
+expected VCD and FST files. The other two list `spec` only.
+
+<a id="not-covered"></a>
+
+## Not covered yet
+
+- Neither the Check workflow nor the Nightly runs `tools/run_wave.py`;
+  pywellen is not installed there.
+- The later steps of the issue wait for kirimasim: a smoke test of WCP against
+  a real Surfer (P13 M2), after it is confirmed that Surfer can run without a
+  screen, and a comparison of the CDSP bridge's `query_interval` with the FST
+  file of the same run read with wellen (P13 M4).

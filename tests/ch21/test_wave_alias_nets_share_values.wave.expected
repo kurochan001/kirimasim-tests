@@ -1,0 +1,8 @@
+timescale=1ns
+scope test_wave_alias_nets_share_values
+var reg 1 test_wave_alias_nets_share_values.d
+var wire 1 test_wave_alias_nets_share_values.left
+var wire 1 test_wave_alias_nets_share_values.right
+t=0 test_wave_alias_nets_share_values.d=0 test_wave_alias_nets_share_values.left=0 test_wave_alias_nets_share_values.right=0
+t=10 test_wave_alias_nets_share_values.d=1 test_wave_alias_nets_share_values.left=1 test_wave_alias_nets_share_values.right=1
+t=20 test_wave_alias_nets_share_values.d=0 test_wave_alias_nets_share_values.left=0 test_wave_alias_nets_share_values.right=0
