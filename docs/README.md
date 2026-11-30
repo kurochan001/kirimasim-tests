@@ -26,6 +26,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | --- | --- | --- |
 | kirimasim-tests | [English](../README.md) | [日本語](../README.ja.md) |
 | OpenCode handoff | [English](../HANDOFF.md) | [日本語](../HANDOFF.ja.md) |
+| Claude Code handoff | [English](../CLAUDE-HANDOFF.md) | [日本語](../CLAUDE-HANDOFF.ja.md) |
 | Managing the coverage of the standard requirements. | [English](../coverage/README.en.md) | [日本語](../coverage/README.md) |
 | Auxiliary evidence for cross-functional verification | [English](../coverage/interaction-qualification/README.en.md) | [日本語](../coverage/interaction-qualification/README.md) |
 | Chapter interaction matrix | [English](chapter-cross-matrix.en.md) | [日本語](chapter-cross-matrix.md) |

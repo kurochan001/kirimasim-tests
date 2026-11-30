@@ -25,6 +25,17 @@
       }
     },
     {
+      "en": "CLAUDE-HANDOFF.md",
+      "ja": "CLAUDE-HANDOFF.ja.md",
+      "source": "CLAUDE-HANDOFF.ja.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "64d26e162246a4faeecd5356aa0c403b5da90158902f710b574d55cab00f052a",
+        "ja": "09a2c65b6fbb8a18164a07c975613d4a77faa5777c434e891879aef8aec1be2f"
+      }
+    },
+    {
       "en": "coverage/README.en.md",
       "ja": "coverage/README.md",
       "source": "coverage/README.md",
