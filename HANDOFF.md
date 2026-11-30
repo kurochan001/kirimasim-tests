@@ -14,30 +14,30 @@
 
 ### November 30 full run and follow-up
 
-Ghost ran 22,759 simulation cases at suite commit `cd8e5b5dc` using sukimasim `9b87bdaa8`. It recorded 22,602 passes and 157 failures. All 3,936 recently added tests passed in this run. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/cd8e5b5dc966e5aba38024d06d413bebb5fcebf6) · [Simulator commit](https://github.com/kurochan001/sukimasim/commit/9b87bdaa8dad3c0433bd4d07e11d120ebd5e9233)
+Ghost ran 22,759 simulation cases at suite commit `cd8e5b5dc` using simulator build `9b87bdaa8`. It recorded 22,602 passes and 157 failures. All 3,936 recently added tests passed in this run. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/cd8e5b5dc966e5aba38024d06d413bebb5fcebf6) · Simulator commit `9b87bdaa8`
 
-- The follow-up established causes for all 38 previously unclassified failures. It confirmed 32 cases of simulator defects and opened 25 sukimasim issues. The other six cases concern test expectations or execution setup and led to four kirimasim-tests issues. [All 38 cases and issue links](docs/ghost-followup-20261130.json)
+- The follow-up established causes for all 38 previously unclassified failures. It confirmed 32 cases of simulator defects and opened 25 simulator issues. The other six cases concern test expectations or execution setup and led to four kirimasim-tests issues. [All 38 cases and issue links](docs/ghost-followup-20261130.json)
 - After the follow-up, 38 of the 157 failures have new simulator reports, 15 relate to earlier simulator reports, and 104 concern test expectations, execution setup, or behavior the standard permits.
 - For the library fixture, the generic Ghost runner drops the library map. Explicit library selection produced the expected output, and a standalone Slang run exposed a separate checker fixture error. [Runner issue #95](https://github.com/kurochan001/kirimasim-tests/issues/95) · [Checker fixture issue #107](https://github.com/kurochan001/kirimasim-tests/issues/107)
 
 ### November 30 run of newly added tests
 
-Ghost ran the 3,936 simulation tests introduced by suite commit `350404bbe` against sukimasim public `main` at `d97e0be9`. There were 3,878 passes and 58 failures. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · [Simulator commit](https://github.com/kurochan001/sukimasim/commit/d97e0be9d7d9ef3b74e284a7fad653bd9df02365)
+Ghost ran the 3,936 simulation tests introduced by suite commit `350404bbe` against the simulator's pushed `main` at `d97e0be9`. There were 3,878 passes and 58 failures. [Suite commit](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · Simulator commit `d97e0be9d`
 
-- In 56 cases, prefix or postfix increment and decrement evaluate an indexed packed part-select base twice. [sukimasim #4041](https://github.com/kurochan001/sukimasim/issues/4041)
-- In two cases, a blocking assignment loses the sign of negative zero when a `real` or `shortreal` array element holds positive zero. [sukimasim #4042](https://github.com/kurochan001/sukimasim/issues/4042)
+- In 56 cases, prefix or postfix increment and decrement evaluate an indexed packed part-select base twice. private issue #4041
+- In two cases, a blocking assignment loses the sign of negative zero when a `real` or `shortreal` array element holds positive zero. private issue #4042
 - All 58 failures matched these existing reports. The original workspace has the per-test results and case-to-issue mapping in `out/ghost-pushed-3936-20261130/ghost.json` and `out/ghost-pushed-3936-20261130/summary.json`.
 
 ### November 29 follow-up run
 
 The local Ghost build at `3e5e1834ee72d95588436f63a7aa1a599a932b6f` ran all 18,507 simulation cases at suite commit `a5440948`. It recorded 18,333 passes and 174 failures. With identical test inputs, ten previous failures passed and no previously passing cases failed.
 
-- Fourteen failed cases led to 14 new sukimasim bug reports. Each issue includes a standalone reproducer with expected and observed output.
-- VPI callback payload, ordering, and eligible targets. [Callback vector storage #4012](https://github.com/kurochan001/sukimasim/issues/4012) · [Start-of-time ordering #4013](https://github.com/kurochan001/sukimasim/issues/4013) · [Scalar H and L states #4021](https://github.com/kurochan001/sukimasim/issues/4021) · [Whole-object callbacks #4024](https://github.com/kurochan001/sukimasim/issues/4024)
-- VPI net writes and release. [User-defined nettype selection #4014](https://github.com/kurochan001/sukimasim/issues/4014) · [Stale HDL read after release #4025](https://github.com/kurochan001/sukimasim/issues/4025)
-- VPI typespec names and variable storage. [Inline typespec names #4015](https://github.com/kurochan001/sukimasim/issues/4015) · [Whole-variable value access #4016](https://github.com/kurochan001/sukimasim/issues/4016) · [Specialization static storage #4023](https://github.com/kurochan001/sukimasim/issues/4023)
-- Legacy DPI packed selects. [64-bit reads #4017](https://github.com/kurochan001/sukimasim/issues/4017) · [Unaligned writes #4018](https://github.com/kurochan001/sukimasim/issues/4018) · [Four-state bit reads #4019](https://github.com/kurochan001/sukimasim/issues/4019)
-- VPI reset and log output. [Reset ordering and restoration #4020](https://github.com/kurochan001/sukimasim/issues/4020) · [Missing log output #4022](https://github.com/kurochan001/sukimasim/issues/4022)
+- Fourteen failed cases led to 14 new simulator bug reports. Each issue includes a standalone reproducer with expected and observed output.
+- VPI callback payload, ordering, and eligible targets. Callback vector storage #4012 · Start-of-time ordering #4013 · Scalar H and L states #4021 · Whole-object callbacks #4024
+- VPI net writes and release. User-defined nettype selection #4014 · Stale HDL read after release #4025
+- VPI typespec names and variable storage. Inline typespec names #4015 · Whole-variable value access #4016 · Specialization static storage #4023
+- Legacy DPI packed selects. 64-bit reads #4017 · Unaligned writes #4018 · Four-state bit reads #4019
+- VPI reset and log output. Reset ordering and restoration #4020 · Missing log output #4022
 - Of the other failures, 19 already had a simulator issue or related report, 97 concern test expectations, execution setup, or outcomes the standard permits, and 44 still need a cause established.
 - The original workspace has the per-test results, triage, and issue list in `out/ghost-followup-20261129/` as `full.json`, `summary.json`, and `created.json`.
 
@@ -45,8 +45,8 @@ The local Ghost build at `3e5e1834ee72d95588436f63a7aa1a599a932b6f` ran all 18,5
 
 The full Ghost run at suite commit `c8683fea` exercised 18,507 simulation cases. It recorded 18,323 passes and 184 failures.
 
-- Minimal reproducers confirmed 14 cases and led to 12 sukimasim bug reports. [Static initialization #3999](https://github.com/kurochan001/sukimasim/issues/3999) · [Wildcard imports #4000](https://github.com/kurochan001/sukimasim/issues/4000) · [Checker defaults #4001](https://github.com/kurochan001/sukimasim/issues/4001) · [Checker property inputs #4002](https://github.com/kurochan001/sukimasim/issues/4002) · [Resolved nettypes #4003](https://github.com/kurochan001/sukimasim/issues/4003) · [Scalared nets #4004](https://github.com/kurochan001/sukimasim/issues/4004) · [Unnamed assertions #4005](https://github.com/kurochan001/sukimasim/issues/4005) · [Array net values #4006](https://github.com/kurochan001/sukimasim/issues/4006) · [VPI error information #4007](https://github.com/kurochan001/sukimasim/issues/4007) · [Interconnect arrays #4008](https://github.com/kurochan001/sukimasim/issues/4008) · [Elaboration diagnostic scopes #4009](https://github.com/kurochan001/sukimasim/issues/4009) · [VPI net deposits #4010](https://github.com/kurochan001/sukimasim/issues/4010)
-- Of the other failures, 15 relate to existing simulator issues, 95 concern test expectations, setup, or behavior the standard permits, and 60 need further investigation. The group of 95 includes 34 cases where strict mode correctly rejected illegal continuous-assignment drive strengths. [Drive strength issue #3963](https://github.com/kurochan001/sukimasim/issues/3963)
+- Minimal reproducers confirmed 14 cases and led to 12 simulator bug reports. Static initialization #3999 · Wildcard imports #4000 · Checker defaults #4001 · Checker property inputs #4002 · Resolved nettypes #4003 · Scalared nets #4004 · Unnamed assertions #4005 · Array net values #4006 · VPI error information #4007 · Interconnect arrays #4008 · Elaboration diagnostic scopes #4009 · VPI net deposits #4010
+- Of the other failures, 15 relate to existing simulator issues, 95 concern test expectations, setup, or behavior the standard permits, and 60 need further investigation. The group of 95 includes 34 cases where strict mode correctly rejected illegal continuous-assignment drive strengths. Drive strength issue #3963
 - The original workspace has the per-test results, triage, and issue links in `out/ghost-full-20261129/full.json`, `summary.json`, and `created.json`.
 
 ### November 27 baseline
@@ -54,8 +54,8 @@ The full Ghost run at suite commit `c8683fea` exercised 18,507 simulation cases.
 The November 27 run recorded 16,895 simulation cases, with 16,650 passes and 245 failures.
 
 - 55 cases are tracked in 14 new `kirimasim-tests` issues (#92–#105). Two other cases share the question raised in existing issue #76. [New issues](https://github.com/kurochan001/kirimasim-tests/issues?q=is%3Aissue+label%3Abug+created%3A2026-11-26..2026-11-27) · [Existing issue #76](https://github.com/kurochan001/kirimasim-tests/issues/76)
-- Of the remaining cases, 83 are associated with 52 new `sukimasim` issues, 10 relate to existing `sukimasim` issues, and 95 still need a cause established.
-- This workspace has `full.json` (full results), `suite-side/created.json` (suite issue-to-case mapping), and `created-issues.json` (sukimasim issue records) under `out/ghost-triage-20261127/`. Git ignores `out/`. Use independently written reproducers in public issues and keep private diagnostics and runtime profiles local. [Posting policy](docs/faq.en.md#q45-may-i-post-commercial-simulator-output-or-diagnostics-in-an-issue)
+- Of the remaining cases, 83 are associated with 52 new simulator issues, 10 relate to existing simulator issues, and 95 still need a cause established.
+- This workspace has `full.json` (full results), `suite-side/created.json` (suite issue-to-case mapping), and `created-issues.json` (simulator issue records) under `out/ghost-triage-20261127/`. Git ignores `out/`. Use independently written reproducers in public issues and keep private diagnostics and runtime profiles local. [Posting policy](docs/faq.en.md#q45-may-i-post-commercial-simulator-output-or-diagnostics-in-an-issue)
 
 ## Resume work
 

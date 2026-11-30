@@ -944,13 +944,13 @@ Use a private profile with strict LRM checking enabled for every Ghost run,
 including single-test reproductions. The same rule applies to Nightly's `GHOST_PROFILE`.
 
 ```sh
-python3 tools/run_ghost.py --simulator /path/to/sukimasim \
+python3 tools/run_ghost.py --simulator /path/to/simulator \
   --profile /path/to/private-strict-profile.json --include /path/to/include -j 8 \
   --json out/ghost.json
 ```
 
-Ghost is the runner's label for the configured simulator. In the sukimasim
-runs recorded here, it refers to the selected sukimasim build. The private
+Ghost is the runner's label for the configured simulator. In the runs
+recorded here, it refers to the private build that was used. The private
 runtime profile supplies `arguments`, `environment`, `include_subdirs`, `trailer`,
 `banner_pattern` and `severity_pattern`; it stays outside this repository.
 The runner uses the common `:expected_stdout:`, checks exit codes and required

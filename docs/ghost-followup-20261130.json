@@ -1,7 +1,7 @@
 {
   "date_jst": "2026-11-30",
   "suite_commit": "cd8e5b5dc966e5aba38024d06d413bebb5fcebf6",
-  "sukimasim_commit": "9b87bdaa8dad3c0433bd4d07e11d120ebd5e9233",
+  "simulator_commit": "9b87bdaa8dad3c0433bd4d07e11d120ebd5e9233",
   "binary_sha256": "079271684fb87e51007b9e42139fe07165f1d9f88ea9200eec76ee2d996cd49b",
   "full_run": {
     "simulation_cases": 22759,
@@ -9,75 +9,75 @@
     "fail": 157,
     "recent_additions_passed": 3936,
     "triage_after_followup": {
-      "new_sukimasim_issue_cases": 38,
-      "existing_or_related_sukimasim_issue_cases": 15,
+      "new_simulator_issue_cases": 38,
+      "existing_or_related_simulator_issue_cases": 15,
       "suite_setup_expectation_or_permitted_outcome_cases": 104
     }
   },
   "followup": {
     "cases": 38,
     "cases_by_cause": {
-      "sukimasim": 32,
+      "simulator": 32,
       "kirimasim-tests": 6
     },
     "new_issues_by_repository": {
-      "sukimasim": 25,
+      "simulator": 25,
       "kirimasim-tests": 4
     }
   },
   "cases": [
     {
       "test": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 16.12.2 16.12.3 16.14.3",
       "finding_ja": "強いシーケンスにマッチがない有限トレースで、暗黙の strong を否定した cover のヒット数が 0。正の strong assert は終了時に失敗を報告。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4064"
+        "simulator#4064"
       ]
     },
     {
       "test": "tests/ch16/test_cover_property_negated_explicit_strong_matches_at_end_of_trace.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 16.12.2 16.12.3 16.14.3",
       "finding_ja": "明示した strong を否定した cover でも同じ。起票対象はヒットの欠落で、終了時の pass action の厳密な実行リージョンは未確定。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4064"
+        "simulator#4064"
       ]
     },
     {
       "test": "tests/ch20/test_elaboration_messages_identify_selected_scope_without_user_formatting.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 20.10.1",
       "finding_ja": "選択されたエラボレーション時の $warning と $info のマーカーが両ストリームにない。非 quiet でも再現。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4049"
+        "simulator#4049"
       ]
     },
     {
       "test": "tests/ch20/test_elaboration_warning_selected_scope_observation.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 20.10.1",
       "finding_ja": "選択ブロックのメッセージが欠落。ランタイムの同名タスクの対照は出力される。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4049"
+        "simulator#4049"
       ]
     },
     {
       "test": "tests/ch20/test_finish_diagnostic_default.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 20.2",
       "finding_ja": "引数なしの $finish に時刻のみ。名前付き子インスタンスの対照で $finish(2) には呼び出し元の階層名が出る。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4050"
+        "simulator#4050"
       ]
     },
     {
       "test": "tests/ch20/test_finish_diagnostic_one.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 20.2",
       "finding_ja": "$finish(1) と引数省略は同様に呼び出し元の位置を欠く。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4050"
+        "simulator#4050"
       ]
     },
     {
@@ -91,11 +91,11 @@
     },
     {
       "test": "tests/ch23/test_uwire_nonmerge_warns_when_port_width_conversion_is_required.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 23.3.3.6 23.3.3.7 23.3.3.3 6.6.2",
       "finding_ja": "符号付きの幅変換結果は一致するが、uwire の非マージ警告を出さない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4051"
+        "simulator#4051"
       ]
     },
     {
@@ -112,111 +112,111 @@
     },
     {
       "test": "tests/ch32/test_sdf_interconnect_diagnoses_primitive_pins_as_endpoints.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 32.4.4",
       "finding_ja": "プリミティブを始点とする項目には警告し、プリミティブを終点とする項目には警告しない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4055"
+        "simulator#4055"
       ]
     },
     {
       "test": "tests/ch32/test_sdf_interconnect_invalid_source_resets_both_driver_delays.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 32.4.4 32.5",
       "finding_ja": "警告は出るが 7/9 tick のフォールバックが従来の 2/4 tick の個別遅延を上書きしない。単一ドライバのフォールバックは動く。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4056"
+        "simulator#4056"
       ]
     },
     {
       "test": "tests/ch32/test_sdf_interconnect_keeps_twenty_four_queued_transitions.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 32.4.4 32.5",
       "finding_ja": "24遷移の期待に対し実測2遷移。パルス制限付き SDF タプルを用いた単一立ち上がりでも先行する遅延なしの変化を再現。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4057"
+        "simulator#4057"
       ]
     },
     {
       "test": "tests/ch32/test_sdf_interconnect_overlaps_parent_and_child_loads.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 32.4.4 32.5",
       "finding_ja": "親から子へ順にアノテートすると子固有の 29 tick の観測が 24 になる。逆順の 24 は一致。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4058"
+        "simulator#4058"
       ]
     },
     {
       "test": "tests/ch32/test_sdf_interconnect_rejects_reversed_port_directions.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 32.4.4 32.3",
       "finding_ja": "入力専用の始点に警告し、出力専用の終点に警告しない。正常経路の遅延は一致。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4055"
+        "simulator#4055"
       ]
     },
     {
       "test": "tests/ch32/test_sdf_interconnect_uses_trailing_transition_pulse_limits.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 32.4.4 30.7 32.5",
       "finding_ja": "単純な遅延値だけなら伝搬遅延が効く。明示的な reject/error 値を追加すると単一エッジの遅延が消える。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4057"
+        "simulator#4057"
       ]
     },
     {
       "test": "tests/ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 36.12.2.1 M.2",
       "finding_ja": "1364-2001 の専用シンボルへリンク済み。NULL ハンドルを用いた互換モード取得がエラー。1364-2005でも再現。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4059"
+        "simulator#4059"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_callback_relationship_arrows.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.4.3 37.80 37.81 38.36.2",
       "finding_ja": "登録ハンドルとコールバック情報は取れるが、4種類すべてで一対一の vpiCallback 関係が未対応。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4065"
+        "simulator#4065"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_direct_modport_expression.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.29 37.14",
       "finding_ja": "名前から modport を個別に取得できるが、直接指定した RHS は親インターフェースを返す。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4060"
+        "simulator#4060"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_indexed_ports_and_input_delays.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.14 37.3.4 38.10 38.19 38.20 38.32",
       "finding_ja": "有効な単一・複数インデックスでポートビットを取得できない。独立に、設定後の遅延値は読み戻せるが HDL は遅延しない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4062",
-        "https://github.com/kurochan001/sukimasim/issues/4063"
+        "simulator#4062",
+        "simulator#4063"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_interconnect_delay_device_one_fanout_branch.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.45 37.46 32.4.4",
       "finding_ja": "分岐の HDL 遅延は正しいが、VPI の遅延デバイスと端子が取得できない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4052"
+        "simulator#4052"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_interconnect_delay_device_single_load.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.45 37.46 32.4.4",
       "finding_ja": "単一負荷の HDL 遅延は正しいが、VPI の遅延デバイスと端子が取得できない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4052"
+        "simulator#4052"
       ]
     },
     {
@@ -248,119 +248,119 @@
     },
     {
       "test": "tests/ch37/test_vpi_property_variables_expose_declarations_without_values.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.52 16.10",
       "finding_ja": "プロパティ変数の宣言ハンドルからエラーなしで 0 を読み、書き換え後に 255 を読み戻せる。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4066"
+        "simulator#4066"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_ref_port_simple_expression_use.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.58 37.15",
       "finding_ja": "2つの ref port と actual は別々に取得できる。対応する連続代入が両方とも vpiUse の列挙から欠落。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4067"
+        "simulator#4067"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_resolved_net_type_strings_match_distinct_interconnect_merges.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.3.2 37.16 23.3.3.7.1",
       "finding_ja": "AND/OR の解決型は整数 API で正しく取得できるが、文字列 API が NULL。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4053"
+        "simulator#4053"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_sdf_delay_device_and_terminal_type_names.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.3.2 37.3.1 37.45 32.4.4",
       "finding_ja": "HDL から遅延は確認できるがデバイスと端子が存在しないため、その種別の確認にも到達しない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4052"
+        "simulator#4052"
       ]
     },
     {
       "test": "tests/ch37/test_vpi_simulated_net_is_shared_across_interconnect_merges.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 37.16 23.3.3.7.1 6.6.8",
       "finding_ja": "interconnect の必須マージで HDL 値は解決するが、元ネットすべてから vpiSimNet を取得できない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4061"
+        "simulator#4061"
       ]
     },
     {
       "test": "tests/ch38/test_vpi_bulk_array_checks_element_type_and_storage_lifetime.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 38.16 38.35",
       "finding_ja": "string 要素配列の bulk get は拒否するが、bulk put はエラーなしで戻る。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4068"
+        "simulator#4068"
       ]
     },
     {
       "test": "tests/ch38/test_vpi_force_and_release_concatenated_net_selections_and_variable.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 38.34 10.6.2",
       "finding_ja": "合法な連結全体への force が未適用。単独ネットは動作し、全体ネット2本の連結だけでも欠落する。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4069"
+        "simulator#4069"
       ]
     },
     {
       "test": "tests/ch38/test_vpi_force_release_rejects_variable_and_user_nettype_selections.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 38.34 10.6.2 37.17",
       "finding_ja": "変数のビット・部分選択を force し、エラーも報告しない。通常の wire の選択は合法対照。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4070"
+        "simulator#4070"
       ]
     },
     {
       "test": "tests/ch38/test_vpi_force_release_whole_resolved_user_nettype.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 38.34 10.6.2 6.6.7",
       "finding_ja": "解決済み nettype は release 直後 0011、次の時刻に 00bb。VPI の読み戻しも初期値は 0011。HDL release のみで再現。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4071"
+        "simulator#4071"
       ]
     },
     {
       "test": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 38.36.1",
       "finding_ja": "変数ビットへの誤登録は拒否される。一方で合法な wire ビットへの force/release コールバックが配送されない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4072"
+        "simulator#4072"
       ]
     },
     {
       "test": "tests/ch39/test_vpi_assertion_initialization_callback_guards_controls.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 39.4.1 39.5.2",
       "finding_ja": "初期化コールバック内で vpiAssertionDisable が同期的に適用されるため、本来の最初の試行を失う。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4073"
+        "simulator#4073"
       ]
     },
     {
       "test": "tests/ch39/test_vpi_assertion_system_notifications_follow_lifecycle.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 39.4.1 39.5.1 36.10.2",
       "finding_ja": "初期化と最初の HDL アサーション成功を観測できるが、デフォルト起動時の cbAssertionSysOn が来ない。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4054"
+        "simulator#4054"
       ]
     },
     {
       "test": "tests/ch6/test_uwire_padded_port_connection_warns.sv",
-      "cause": "sukimasim",
+      "cause": "simulator",
       "lrm": "1800-2023 6.6.2 23.3.3.1 23.3.3.6",
       "finding_ja": "uwire のスカラからベクタへの接続に非マージ警告が出ない。幅を揃えた対照を併設。",
       "issues": [
-        "https://github.com/kurochan001/sukimasim/issues/4051"
+        "simulator#4051"
       ]
     },
     {

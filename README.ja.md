@@ -808,13 +808,13 @@ Ghost のテストは、1件だけの再現実行も含め、毎回 LRM の厳�
 Nightly の `GHOST_PROFILE` にも同じ設定を使います。
 
 ```sh
-python3 tools/run_ghost.py --simulator /path/to/sukimasim \
+python3 tools/run_ghost.py --simulator /path/to/simulator \
   --profile /path/to/private-strict-profile.json --include /path/to/include -j 8 \
   --json out/ghost.json
 ```
 
-Ghost は、設定したシミュレータをランナーで表示する名前です。このリポジトリの sukimasim の記録では、
-実行に使った sukimasim のビルドを指します。非公開の実行プロファイルに
+Ghost は、設定したシミュレータをランナーで表示する名前です。このリポジトリの記録では、
+実行に使った非公開ビルドを指します。非公開の実行プロファイルに
 `arguments`、`environment`、`include_subdirs`、`trailer`、`banner_pattern`、
 `severity_pattern`を指定し、このリポジトリの外に置きます。
 共通の`:expected_stdout:`を使い、終了コードと必要な診断も確認します。

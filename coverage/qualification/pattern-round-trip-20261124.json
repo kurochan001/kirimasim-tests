@@ -8,7 +8,7 @@
   ],
   "fixture": "tools/test_ghost_pattern_round_trip.py",
   "fixture_sha256": "7e2bf47e20861653a7c30c8219d9b617cdc7deb210205809f419f894dcfe6c05",
-  "formatting_tool": "Ghost (sukimasim)",
+  "formatting_tool": "Ghost",
   "binary_sha256_prefix": "84e9883c2828",
   "parser": "Slang 12.1.0+0 (82ed79add4bdc3bc730c00b8fe0c04b1a7714fdb)",
   "observations": {

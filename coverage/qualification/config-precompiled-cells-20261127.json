@@ -19,7 +19,7 @@
       "yosys": "Yosys 0.70+post (git sha1 0c11ea098be065e585a90a06e7b7da49936cf231, Release, AppleClang clang++ 21.0.0.21000334)",
       "slang": "slang version 12.0.0+0",
       "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
-      "ghost": "sukimasim version 0.9.9.2"
+      "ghost": "Ghost version 0.9.9.2"
     },
     "tests": {
       "ch33/test_config_precompiled_cells": {

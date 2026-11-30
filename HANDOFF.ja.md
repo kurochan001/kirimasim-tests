@@ -14,30 +14,30 @@
 
 ### 11月30日の全体実行と追跡調査
 
-スイートのコミット `cd8e5b5dc` を sukimasim `9b87bdaa8` で実行しました。シミュレーション22,759件のうち22,602件が通過し、157件が失敗しました。直前に追加した3,936件は、この全体実行ですべて通過しました。 [スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/cd8e5b5dc966e5aba38024d06d413bebb5fcebf6) · [シミュレータのコミット](https://github.com/kurochan001/sukimasim/commit/9b87bdaa8dad3c0433bd4d07e11d120ebd5e9233)
+スイートのコミット `cd8e5b5dc` をシミュレータのビルド `9b87bdaa8` で実行しました。シミュレーション22,759件のうち22,602件が通過し、157件が失敗しました。直前に追加した3,936件は、この全体実行ですべて通過しました。 [スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/cd8e5b5dc966e5aba38024d06d413bebb5fcebf6) · シミュレータのコミット `9b87bdaa8`
 
-- 原因未確定だった38件をすべて再実行しました。32件でシミュレータの不具合を確認し、sukimasim に25件を起票しました。残る6件はテストの期待値や実行条件に起因し、kirimasim-tests に4件を起票しました。 [38件の判定根拠と Issue の対応](docs/ghost-followup-20261130.json)
+- 原因未確定だった38件をすべて再実行しました。32件でシミュレータの不具合を確認し、シミュレータ側に25件を起票しました。残る6件はテストの期待値や実行条件に起因し、kirimasim-tests に4件を起票しました。 [38件の判定根拠と Issue の対応](docs/ghost-followup-20261130.json)
 - 追跡調査後の157件の内訳は、シミュレータの新規報告に対応する38件、既報に関連する15件、テストの期待値・実行条件・規格上許される動作に関する104件です。
 - ライブラリのテストでは、汎用 Ghost ランナーがライブラリマップを渡していませんでした。ライブラリを明示して期待出力を確認し、スタンドアロンの Slang では別途チェッカーのテスト記述の誤りを確認しました。 [ランナーの Issue #95](https://github.com/kurochan001/kirimasim-tests/issues/95) · [チェッカーの Issue #107](https://github.com/kurochan001/kirimasim-tests/issues/107)
 
 ### 11月30日の追加テスト実行
 
-スイートのコミット `350404bbe` で追加したシミュレーションテスト3,936件を、sukimasim の公開 `main`（`d97e0be9`）で実行しました。3,878件が通過し、58件が失敗しました。[スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · [シミュレータのコミット](https://github.com/kurochan001/sukimasim/commit/d97e0be9d7d9ef3b74e284a7fad653bd9df02365)
+スイートのコミット `350404bbe` で追加したシミュレーションテスト3,936件を、シミュレータの push 済み `main`（`d97e0be9`）で実行しました。3,878件が通過し、58件が失敗しました。[スイートのコミット](https://github.com/kurochan001/kirimasim-tests/commit/350404bbee823146ad0a5cc8faac9dc54edc6bcf) · シミュレータのコミット `d97e0be9d`
 
-- 56件で、パック部分選択に前置・後置の `++`／`--` を使うと添字が2回評価されました。[sukimasim #4041](https://github.com/kurochan001/sukimasim/issues/4041)
-- 2件で、正のゼロを保持する `real`／`shortreal` 配列要素に負のゼロをブロッキング代入すると、符号が失われました。[sukimasim #4042](https://github.com/kurochan001/sukimasim/issues/4042)
+- 56件で、パック部分選択に前置・後置の `++`／`--` を使うと添字が2回評価されました。非公開 Issue #4041
+- 2件で、正のゼロを保持する `real`／`shortreal` 配列要素に負のゼロをブロッキング代入すると、符号が失われました。非公開 Issue #4042
 - 58件の失敗はすべて既報の2件と一致しました。元のワークスペースでは、ケース別の結果と Issue への対応を `out/ghost-pushed-3936-20261130/ghost.json` と `out/ghost-pushed-3936-20261130/summary.json` で確認できます。
 
 ### 11月29日の再実行
 
 Ghost のローカルビルド `3e5e1834ee72d95588436f63a7aa1a599a932b6f` で、スイートのコミット `a5440948` に含まれるシミュレーションテスト18,507件をすべて実行しました。18,333件が通過し、174件が失敗しました。テスト入力は前回と同一で、前回失敗した10件が通過し、新たな失敗は0件でした。
 
-- 失敗した14ケースをもとに、sukimasim に Bug Issue を14件起票しました。各 Issue に単独で実行できる再現例、期待値、実測値を載せています。
-- VPI コールバックの値、順序、通知対象。[ベクター値の保持 #4012](https://github.com/kurochan001/sukimasim/issues/4012) · [時刻開始時の順序 #4013](https://github.com/kurochan001/sukimasim/issues/4013) · [スカラー値の H/L #4021](https://github.com/kurochan001/sukimasim/issues/4021) · [オブジェクト全体への通知 #4024](https://github.com/kurochan001/sukimasim/issues/4024)
-- VPI のネット書き込みと強制解除。[ユーザー定義ネット型の要素選択 #4014](https://github.com/kurochan001/sukimasim/issues/4014) · [強制解除直後の HDL 読み値 #4025](https://github.com/kurochan001/sukimasim/issues/4025)
-- VPI の型名と変数の値取得。[インライン型の名前 #4015](https://github.com/kurochan001/sukimasim/issues/4015) · [変数全体の値取得 #4016](https://github.com/kurochan001/sukimasim/issues/4016) · [クラス特殊化の静的メンバー #4023](https://github.com/kurochan001/sukimasim/issues/4023)
-- 旧 DPI 互換 API のパック配列選択。[64ビットの読み取り #4017](https://github.com/kurochan001/sukimasim/issues/4017) · [バイト境界をまたぐ書き込み #4018](https://github.com/kurochan001/sukimasim/issues/4018) · [4状態のビット読み取り #4019](https://github.com/kurochan001/sukimasim/issues/4019)
-- VPI のリセットとログ出力。[リセットの順序と状態復元 #4020](https://github.com/kurochan001/sukimasim/issues/4020) · [ログ出力の欠落 #4022](https://github.com/kurochan001/sukimasim/issues/4022)
+- 失敗した14ケースをもとに、シミュレータ側に Bug Issue を14件起票しました。各 Issue に単独で実行できる再現例、期待値、実測値を載せています。
+- VPI コールバックの値、順序、通知対象。ベクター値の保持 #4012 · 時刻開始時の順序 #4013 · スカラー値の H/L #4021 · オブジェクト全体への通知 #4024
+- VPI のネット書き込みと強制解除。ユーザー定義ネット型の要素選択 #4014 · 強制解除直後の HDL 読み値 #4025
+- VPI の型名と変数の値取得。インライン型の名前 #4015 · 変数全体の値取得 #4016 · クラス特殊化の静的メンバー #4023
+- 旧 DPI 互換 API のパック配列選択。64ビットの読み取り #4017 · バイト境界をまたぐ書き込み #4018 · 4状態のビット読み取り #4019
+- VPI のリセットとログ出力。リセットの順序と状態復元 #4020 · ログ出力の欠落 #4022
 - 残る失敗のうち、19件はシミュレータの既報か関連報告があり、97件はテストの期待値、実行条件、規格上許される動作に関するものです。44件は原因未確定です。
 - 元のワークスペースでは、ケース別結果・分類・起票一覧を `out/ghost-followup-20261129/` の `full.json`、`summary.json`、`created.json` で確認できます。
 
@@ -45,8 +45,8 @@ Ghost のローカルビルド `3e5e1834ee72d95588436f63a7aa1a599a932b6f` で、
 
 スイートのコミット `c8683fea` で Ghost のシミュレーションテスト18,507件を実行し、18,323件が通過、184件が失敗しました。
 
-- 最小再現例で14ケースを確認し、sukimasim に Bug Issue を12件起票しました。 [静的初期化 #3999](https://github.com/kurochan001/sukimasim/issues/3999) · [ワイルドカード import #4000](https://github.com/kurochan001/sukimasim/issues/4000) · [checker の既定値 #4001](https://github.com/kurochan001/sukimasim/issues/4001) · [checker の property 入力 #4002](https://github.com/kurochan001/sukimasim/issues/4002) · [解決関数付きネット型 #4003](https://github.com/kurochan001/sukimasim/issues/4003) · [scalared ネット #4004](https://github.com/kurochan001/sukimasim/issues/4004) · [名前のないアサーション #4005](https://github.com/kurochan001/sukimasim/issues/4005) · [配列ネットの値 #4006](https://github.com/kurochan001/sukimasim/issues/4006) · [VPI のエラー情報 #4007](https://github.com/kurochan001/sukimasim/issues/4007) · [interconnect 配列 #4008](https://github.com/kurochan001/sukimasim/issues/4008) · [エラボレーション診断のスコープ #4009](https://github.com/kurochan001/sukimasim/issues/4009) · [VPI のネットへの書き込み #4010](https://github.com/kurochan001/sukimasim/issues/4010)
-- 残る170件のうち、15件は既報に関連し、95件はテストの期待値・実行条件・規格上許される差に該当します。60件は原因未確定です。95件には、連続代入で禁止された駆動強度の指定を strict モードが正しく拒否した34件を含みます。 [駆動強度の Issue #3963](https://github.com/kurochan001/sukimasim/issues/3963)
+- 最小再現例で14ケースを確認し、シミュレータ側に Bug Issue を12件起票しました。 静的初期化 #3999 · ワイルドカード import #4000 · checker の既定値 #4001 · checker の property 入力 #4002 · 解決関数付きネット型 #4003 · scalared ネット #4004 · 名前のないアサーション #4005 · 配列ネットの値 #4006 · VPI のエラー情報 #4007 · interconnect 配列 #4008 · エラボレーション診断のスコープ #4009 · VPI のネットへの書き込み #4010
+- 残る170件のうち、15件は既報に関連し、95件はテストの期待値・実行条件・規格上許される差に該当します。60件は原因未確定です。95件には、連続代入で禁止された駆動強度の指定を strict モードが正しく拒否した34件を含みます。 駆動強度の Issue #3963
 - 元のワークスペースでは、ケース別結果・分類・起票一覧を `out/ghost-full-20261129/` の `full.json`、`summary.json`、`created.json` で確認できます。
 
 ### 11月27日の実行記録
@@ -54,8 +54,8 @@ Ghost のローカルビルド `3e5e1834ee72d95588436f63a7aa1a599a932b6f` で、
 11月27日のローカル全体実行はシミュレーション16,895件で、16,650件が通過、245件が失敗しました。
 
 - 55ケースを `kirimasim-tests` の新規Issue 14件（#92〜#105）に登録しました。別の2ケースは既存の #76 と同じ論点です。[新規Issue一覧](https://github.com/kurochan001/kirimasim-tests/issues?q=is%3Aissue+label%3Abug+created%3A2026-11-26..2026-11-27) · [既存Issue #76](https://github.com/kurochan001/kirimasim-tests/issues/76)
-- 上記57ケースを除くと、83ケースは新規 `sukimasim` Issue 52件に対応し、10ケースは既存の `sukimasim` Issue に関連し、95ケースは原因未確定です。
-- このワークスペースの `out/ghost-triage-20261127/` に `full.json`（全体結果）、`suite-side/created.json`（スイート側のIssueとケースの対応表）、`created-issues.json`（sukimasim側の起票記録）があります。`out/` はGit管理対象外です。公開Issueには独立した再現例を使い、非公開の診断や実行プロファイルはローカルで扱います。[投稿方針](docs/faq.md#q45-issueに商用シミュレータの出力診断を載せてもよいですか)
+- 上記57ケースを除くと、83ケースはシミュレータ側の新規 Issue 52件に対応し、10ケースはシミュレータ側の既存 Issue に関連し、95ケースは原因未確定です。
+- このワークスペースの `out/ghost-triage-20261127/` に `full.json`（全体結果）、`suite-side/created.json`（スイート側のIssueとケースの対応表）、`created-issues.json`（シミュレータ側の起票記録）があります。`out/` はGit管理対象外です。公開Issueには独立した再現例を使い、非公開の診断や実行プロファイルはローカルで扱います。[投稿方針](docs/faq.md#q45-issueに商用シミュレータの出力診断を載せてもよいですか)
 
 ## 作業の再開
 

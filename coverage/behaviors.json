@@ -397599,7 +397599,7 @@
             },
             {
               "file": "tools/run_ghost_vpi_runtime_release.py",
-              "contains": "sukimasim::vpi::VPICallbackManager::getCallbackInfo"
+              "contains": "VPICallbackManager::getCallbackInfo"
             },
             {
               "file": "tools/run_ghost_vpi_runtime_release.py",

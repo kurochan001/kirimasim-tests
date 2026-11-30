@@ -3,7 +3,7 @@
   "platform": "Darwin arm64",
   "legacy_open_arrays": {
     "fixture": "tests/ch35/test_legacy_dpi_open_array_copies_multichunk_elements.sv",
-    "simulator": "Ghost (sukimasim)",
+    "simulator": "Ghost",
     "reported_bounds": "bit=11 logic=11",
     "specialized_and_variadic_reads_and_writes": "pass"
   },
@@ -14,7 +14,7 @@
     "source_compiles": 1,
     "simulations": [
       {
-        "name": "Ghost (sukimasim)",
+        "name": "Ghost",
         "matches_expected": true
       },
       {
@@ -28,7 +28,7 @@
   "evcd_closure": {
     "test": "tools/test_ghost_evcd_close.py",
     "fixture": "tests/ch21/test_evcd_dumps_whole_port_when_connected_to_slice_and_expression.sv",
-    "simulator": "Ghost (sukimasim)",
+    "simulator": "Ghost",
     "last_change": 4,
     "end_of_simulation": 17,
     "close_record": "$vcdclose #17 $end"

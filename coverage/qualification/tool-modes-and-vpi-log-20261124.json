@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "simulator": "Ghost (sukimasim)",
+  "simulator": "Ghost",
   "simulator_sha256_prefix": "84e9883c2828",
   "execution": {
     "compilation_unit_modes": {

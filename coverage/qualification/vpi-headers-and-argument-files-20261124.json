@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "simulator": "Ghost (sukimasim)",
+  "simulator": "Ghost",
   "simulator_sha256_prefix": "84e9883c2828",
   "vpi_compatibility_preprocessing": {
     "check": "tools/test_vpi_compatibility_preprocessing.py",

@@ -36,7 +36,7 @@
             "storage_trace": [
               [
                 "PackedStructValue",
-                "sukimasim::eval::ExpressionEvaluator::tryInvokeDpiImport"
+                "<simulator>::eval::ExpressionEvaluator::tryInvokeDpiImport"
               ]
             ],
             "canonical_buffer": "svBitVecVal",
@@ -54,11 +54,11 @@
             "storage_trace": [
               [
                 "LogicVectorValue",
-                "sukimasim::dpi::DPIMarshaller::marshalToC_BitVector"
+                "<simulator>::dpi::DPIMarshaller::marshalToC_BitVector"
               ],
               [
                 "LogicVectorValue",
-                "sukimasim::eval::ExpressionEvaluator::tryInvokeDpiImport"
+                "<simulator>::eval::ExpressionEvaluator::tryInvokeDpiImport"
               ]
             ],
             "canonical_buffer": "svBitVecVal",
@@ -76,7 +76,7 @@
             "storage_trace": [
               [
                 "PackedStructValue",
-                "sukimasim::eval::ExpressionEvaluator::tryInvokeDpiImport"
+                "<simulator>::eval::ExpressionEvaluator::tryInvokeDpiImport"
               ]
             ],
             "canonical_buffer": "svLogicVecVal",
@@ -94,11 +94,11 @@
             "storage_trace": [
               [
                 "LogicVectorValue",
-                "sukimasim::dpi::DPIMarshaller::marshalToC_LogicVector"
+                "<simulator>::dpi::DPIMarshaller::marshalToC_LogicVector"
               ],
               [
                 "LogicVectorValue",
-                "sukimasim::eval::ExpressionEvaluator::tryInvokeDpiImport"
+                "<simulator>::eval::ExpressionEvaluator::tryInvokeDpiImport"
               ]
             ],
             "canonical_buffer": "svLogicVecVal",
