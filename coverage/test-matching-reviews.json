@@ -59459,9 +59459,9 @@
     },
     {
       "test": "tests/ch20/test_finish_diagnostic_default.sv",
-      "inputs_sha256": "92aa5ac22d0b5e0a8115fd6c74f6c458843831f1ce1d1d880e1c06186db6e78c",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
+      "inputs_sha256": "2a879df3b00e9212077cc9ce118b42dddc89480a1fffd82a94b0ef4685374bf2",
+      "reviewed_on": "2026-11-30",
+      "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
         {
@@ -59470,8 +59470,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "終了の省略形と明示の診断レベル1で時刻と呼び出し位置を照合するが、このテストは停止の省略形や診断レベル2を実行しない。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-11-30",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch20/test_finish_diagnostic_default.sv",
@@ -59479,7 +59479,7 @@
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_default.sv",
-              "contains": ":expected_stderr_regex: (?im)^[^\\n]*test_finish_diagnostic_default\\.sv:20\\b[^\\n]*\\$finish[^\\n]*\\b37\\b"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*test_finish_diagnostic_default\\.sv:20\\b)(?=[^\\n]*\\$finish)[^\\n]*\\b37\\b"
             }
           ]
         }

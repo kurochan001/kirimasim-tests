@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.40%, execution with Ghost and kirimasim 90.85%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.40%, execution with Ghost and kirimasim 90.86%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.40% without Ghost, 90.85% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.40% without Ghost, 90.86% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -17,7 +17,7 @@ Requirement coverage (test design): 100.00%. Requirement execution-confirmation 
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11204/12332 ( 90.85% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11205/12332 ( 90.86% ).
 - Registered but not tested: 0.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -520,13 +520,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-bw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:04:55.701118+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.043549+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.063287+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:15:41.480196+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:15:40.553212+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287319+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287320+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.309812+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.287575+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-bx-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:15:41.480196+00:00` / 2/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bx-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:15:40.553212+00:00` / 2/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287319+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287320+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bx-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.309812+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bx-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.287575+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-by-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:32:04.485961+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:32:04.525644+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:32:04.138072+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
@@ -794,11 +794,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-p-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:36:30.477562+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-q-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:41:26.519552+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-q-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:39:55.692170+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-q-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:41:26.519552+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-q-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:39:55.692170+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-r-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:34:55.618672+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-r-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:34:55.513892+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -1003,6 +1003,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `protect-table-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:56:59.857577+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `queue-allocation-failure-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T08:04:18.892188+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap-20261114-kirimasim-77c27531.json`: `kirimasim 0.0.0 (commit 77c27531437c), built with AppleClang 21.0.0.21000401` / `2026-11-14T02:15:42.861980+00:00` / 14/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:04.150898+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
@@ -1190,7 +1192,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-options-and-action-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:55:23.398976+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-options-and-action-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:55:35.227439+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-other-transient-20261127-ghost.json`: `private build 2f3874bf7b63` / `2026-11-26T19:45:09.929948+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-other-transient-20261127-ghost.json`: `private build 2f3874bf7b63` / `2026-11-26T19:45:09.929948+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-program-checkpoint-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:05:27.274635+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-program-ports-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:04:05.788500+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -1199,10 +1201,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-scope-net-bits-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T22:55:46.489186+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-scope-net-bits-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:55:46.073330+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T21:45:17.433674+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:45:16.654028+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:45:16.648345+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-side-effects-callbacks-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T21:45:17.433674+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
+- `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
+- `vpi-side-effects-callbacks-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:45:16.654028+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `vpi-side-effects-callbacks-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:45:16.648345+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-start-callbacks-20261125-frame-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:50:57.999628+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-start-callbacks-20261125-thread-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:50:57.998977+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-subtypes-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T22:44:11.471932+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -116712,7 +116714,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.39-EXTRACT-REMOVED-CB-HANDLE
 
-`38.39` / `normal` / Test mapped; execution unconfirmed
+`38.39` / `normal` / Execution confirmed
 
 After remove_cb is called on a callback handle, that handle is invalid.
 
@@ -116720,8 +116722,8 @@ Acceptance criterion: After remove_cb is called on a callback handle, that handl
 
 Normative role: `mandatory`。
 
-- [test_vpi_removed_value_callback_disappears_from_iteration.sv](../tests/ch38/test_vpi_removed_value_callback_disappears_from_iteration.sv): Remove one of two value callbacks, check the reduced count through a fresh iterator, and verify both signal transitions reach only the remaining callback.
-- [test_vpi_removed_timer_callback_disappears_from_iteration.sv](../tests/ch38/test_vpi_removed_timer_callback_disappears_from_iteration.sv): Remove one of two pending timer callbacks, check the reduced count through a fresh iterator, and verify that only the other timer fires.
+- [test_vpi_removed_value_callback_disappears_from_iteration.sv](../tests/ch38/test_vpi_removed_value_callback_disappears_from_iteration.sv): Register two callbacks on the same signal, remove one, check that a fresh iteration from that signal lists one fewer, and verify that the two signal changes reach only the other callback.
+- [test_vpi_removed_timer_callback_disappears_from_iteration.sv](../tests/ch38/test_vpi_removed_timer_callback_disappears_from_iteration.sv): Remove one of two pending timer callbacks, check that a fresh iteration from the time queue of that time lists one fewer, and verify that only the other timer fires.
 
 ### SV2023-38.40-EXTRACT-SCAN-NULL-INVALID
 

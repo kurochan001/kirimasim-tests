@@ -10,7 +10,7 @@
 :nondeterministic: no
 :expected_exit: 0
 :expected_stdout: @test_finish_diagnostic_one.expected
-:expected_stderr_regex: (?im)^[^\n]*test_finish_diagnostic_one\.sv:20\b[^\n]*\$finish[^\n]*\b37\b
+:expected_stderr_regex: (?im)^(?=[^\n]*test_finish_diagnostic_one\.sv:20\b)(?=[^\n]*\$finish)[^\n]*\b37\b
 */
 `timescale 1ns/1ns
 module test_finish_diagnostic_one;

@@ -219866,9 +219866,9 @@
         {
           "test": "tests/ch20/test_finish_diagnostic_one.sv",
           "observation": "明示の診断レベル1が時刻37と実際の呼び出し行を生の出力に出すことを照合し、終了後の表示が無いことを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "8e92a926dd1758afcdc1457927410da1aace15f5b82aa520544f2f7b1a6bb9ea",
+          "reviewed_on": "2026-11-30",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "2414597d7c8168dc79cb24f705d935bf183d60584c27c6c8b36db63a2b27ad55",
           "evidence": [
             {
               "file": "tests/ch20/test_finish_diagnostic_one.sv",
@@ -219876,7 +219876,7 @@
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_one.sv",
-              "contains": ":expected_stderr_regex: (?im)^[^\\n]*test_finish_diagnostic_one\\.sv:20\\b[^\\n]*\\$finish[^\\n]*\\b37\\b"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*test_finish_diagnostic_one\\.sv:20\\b)(?=[^\\n]*\\$finish)[^\\n]*\\b37\\b"
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_one.expected",
@@ -223435,9 +223435,9 @@
         {
           "test": "tests/ch20/test_illegal_isunbounded_constant_expression_not_parameter_name.sv",
           "observation": "算術式でパラメータの値を使ってもパラメータ名にはならないことを、呼び出し行で診断する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "5edd5d9f9de0626526c5887dd653b1dcb782d12d3aec61cb6f21bbbaa237d6bf",
+          "reviewed_on": "2026-11-30",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "11b56bdec5cd8718c0d8a9926bebb680c48cfd7ec4b309a91a091bf0de8fa049",
           "evidence": [
             {
               "file": "tests/ch20/test_illegal_isunbounded_constant_expression_not_parameter_name.sv",
@@ -223445,7 +223445,7 @@
             },
             {
               "file": "tests/ch20/test_illegal_isunbounded_constant_expression_not_parameter_name.sv",
-              "contains": ":expected_stderr_regex: test_illegal_isunbounded_constant_expression_not_parameter_name\\.sv:17:(?:\\d+:)?[^\\n]*(?i:(?:\\$isunbounded[^\\n]*parameter|parameter[^\\n]*\\$isunbounded))"
+              "contains": ":expected_stderr_regex: ^(?=[^\\n]*test_illegal_isunbounded_constant_expression_not_parameter_name\\.sv:17:)[^\\n]*(?i:\\$isunbounded[^\\n]*parameter|parameter[^\\n]*\\$isunbounded)"
             }
           ]
         }
@@ -502058,10 +502058,10 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_removed_value_callback_disappears_from_iteration.sv",
-          "observation": "同じ信号の二つの通知を登録し、一方のハンドルを削除した後、新しい列挙の件数が一つ減り、二回の信号変化が残した通知だけに届くことを確認する。",
-          "reviewed_on": "2026-11-25",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "bb8b6bb7b73e0576ab988ad8e1d490ffb571c098dc9693fde1c16bc66d7c3f2a",
+          "observation": "同じ信号の二つの通知を登録し、一方のハンドルを削除した後、その信号から新たに列挙した通知の件数が一つ減り、二回の信号変化が残した通知だけに届くことを確認する。",
+          "reviewed_on": "2026-11-30",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "cefce207d53a06ce537fd5de8a1a6972c757ed435b0cc63819300ecd650a8671",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_removed_value_callback_disappears_from_iteration.sv",
@@ -502081,7 +502081,7 @@
             },
             {
               "file": "tests/ch38/test_vpi_removed_callback_disappears_from_iteration.c",
-              "contains": "vpiHandle iterator = vpi_iterate(vpiCallback, NULL);"
+              "contains": "vpiHandle iterator = related == NULL ? NULL : vpi_iterate(vpiCallback, related);"
             },
             {
               "file": "tests/ch38/test_vpi_removed_value_callback_disappears_from_iteration.expected",
@@ -502099,10 +502099,10 @@
         },
         {
           "test": "tests/ch38/test_vpi_removed_timer_callback_disappears_from_iteration.sv",
-          "observation": "同じ待ち時間の二つの通知を登録し、一方のハンドルを削除した後、新しい列挙の件数が一つ減り、残りの通知だけが起動することを確認する。",
-          "reviewed_on": "2026-11-25",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "2730abbe3798fb36b2e0a8e4bb834f4f4b495de6c0a0725614fb5ff161848d1d",
+          "observation": "同じ待ち時間の二つの通知を登録し、一方のハンドルを削除した後、その時刻の time queue から新たに列挙した通知の件数が一つ減り、残りの通知だけが起動することを確認する。",
+          "reviewed_on": "2026-11-30",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3edb7ea5aa63b52e05962e9d2a25cb9cd007840cee856b01fe46e8dbad2796ee",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_removed_timer_callback_disappears_from_iteration.sv",
@@ -502118,7 +502118,7 @@
             },
             {
               "file": "tests/ch38/test_vpi_removed_callback_disappears_from_iteration.c",
-              "contains": "vpiHandle iterator = vpi_iterate(vpiCallback, NULL);"
+              "contains": "vpiHandle iterator = related == NULL ? NULL : vpi_iterate(vpiCallback, related);"
             },
             {
               "file": "tests/ch38/test_vpi_removed_timer_callback_disappears_from_iteration.expected",

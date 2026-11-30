@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "e3690d36494798e56223bfd68510d9564d58bf6b4581f60fd1964f3011fb878a",
+  "registry_sha256": "f1ae0b6ab2704bdc156918226a62835fc663ed5476720f7ebe166d217c369a1b",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -25,17 +25,17 @@
   "denominator_reviewed": true,
   "extraction_progress_percent": 100.0,
   "unmapped": 0,
-  "executed": 11204,
+  "executed": 11205,
   "executed_reproducible": 6462,
-  "executed_simulated": 10912,
+  "executed_simulated": 10913,
   "executed_reproducible_simulated": 6170,
   "whole_standard_percent": 100.0,
-  "whole_standard_executed_percent": 90.85306519623744,
+  "whole_standard_executed_percent": 90.86117418099253,
   "registered_percent": 100.0,
   "metric_policy_version": 3,
   "whole_standard_status": "confirmed",
   "provisional_design_percent": 100.0,
-  "provisional_execution_percent": 90.85306519623744,
+  "provisional_execution_percent": 90.86117418099253,
   "reproducible_simulators": [
     "icarus",
     "verilator",
@@ -57,8 +57,8 @@
   },
   "collective_requirement_count": 880,
   "requirement_status_counts": {
-    "pass": 11204,
-    "mapped_without_pass": 1128,
+    "pass": 11205,
+    "mapped_without_pass": 1127,
     "unmapped": 0,
     "interpretation_pending": 0
   },
@@ -512,10 +512,10 @@
       "title": "VPI routine definitions",
       "registered": 348,
       "mapped": 348,
-      "executed": 305,
+      "executed": 306,
       "executed_reproducible": 152,
       "design_percent": 100.0,
-      "execution_percent": 87.64367816091954,
+      "execution_percent": 87.93103448275862,
       "execution_reproducible_percent": 43.67816091954023,
       "interpretation_pending": 0
     },
@@ -35002,14 +35002,14 @@
           "SV2023-20.2-EXTRACT-DIAGNOSTICS-ZERO",
           "SV2023-21.2.1.6-EXTRACT-PATTERN-LIMIT"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 2,
-          "fail": 2,
+          "fail": 1,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -35021,17 +35021,16 @@
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-24T05:15:40.576392+00:00",
         "executed": [
-          "SV2023-20.2-EXTRACT-DIAGNOSTICS-ONE",
           "SV2023-20.2-EXTRACT-DIAGNOSTICS-ZERO"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
-          "pass": 2,
+          "pass": 1,
           "fail": 0,
           "known": 2,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -35043,18 +35042,17 @@
         "version": "kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334",
         "generated_at": "2026-11-24T05:15:40.553212+00:00",
         "executed": [
-          "SV2023-20.2-EXTRACT-DIAGNOSTICS-ONE",
           "SV2023-20.2-EXTRACT-DIAGNOSTICS-ZERO",
           "SV2023-21.2.1.6-EXTRACT-PATTERN-LIMIT"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
-          "pass": 3,
+          "pass": 2,
           "fail": 1,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -35066,14 +35064,14 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T05:15:43.287319+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -35085,14 +35083,14 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T05:15:43.287320+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -35104,14 +35102,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-24T05:15:43.309812+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -35123,14 +35121,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-24T05:15:43.287575+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -40646,14 +40644,14 @@
         "version": "private build 38ca497df395",
         "generated_at": "2026-11-23T22:41:26.519552+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
-          "fail": 2,
+          "fail": 1,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 1,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -40665,14 +40663,14 @@
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-23T22:39:56.292641+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 2,
+          "known": 1,
           "unsupported": 0,
           "unreviewed_oracle": 1,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -40684,14 +40682,14 @@
         "version": "kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334",
         "generated_at": "2026-11-23T22:39:55.692170+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
-          "fail": 2,
+          "fail": 1,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 1,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -40703,14 +40701,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-23T22:40:05.977260+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 2,
+          "known": 1,
           "unsupported": 0,
           "unreviewed_oracle": 1,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -40722,14 +40720,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-23T22:40:06.107353+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 2,
+          "known": 1,
           "unsupported": 0,
           "unreviewed_oracle": 1,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -52308,6 +52306,49 @@
         }
       },
       {
+        "file": "regex-order-callback-relations-20261130-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 3d86caa7d4c5",
+        "generated_at": "2026-11-30T13:13:24.816091+00:00",
+        "executed": [
+          "SV2023-20.2-EXTRACT-DIAGNOSTICS-ONE",
+          "SV2023-38.39-EXTRACT-REMOVED-CB-HANDLE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "regex-order-callback-relations-20261130-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-11-30T13:13:24.480860+00:00",
+        "executed": [
+          "SV2023-20.2-EXTRACT-DIAGNOSTICS-ONE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 2,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
         "file": "reqgap-20261114-icarus13.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
@@ -56329,14 +56370,14 @@
         "executed": [
           "SV2023-37.3.7-EXTRACT-OTHER-TRANSIENT"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 1,
-          "fail": 1,
+          "fail": 0,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12330,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -56527,14 +56568,14 @@
         "executed": [
           "SV2023-37.3.5-EXTRACT-AVOID-EFFECT-INDICES"
         ],
-        "stale_links": 0,
+        "stale_links": 2,
         "status_counts": {
           "pass": 1,
-          "fail": 3,
+          "fail": 2,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -56548,14 +56589,14 @@
         "executed": [
           "SV2023-37.3.5-EXTRACT-AVOID-EFFECT-INDICES"
         ],
-        "stale_links": 0,
+        "stale_links": 2,
         "status_counts": {
           "pass": 1,
           "fail": 0,
-          "known": 3,
+          "known": 2,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -56567,14 +56608,14 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T21:45:16.654028+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 2,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -56586,14 +56627,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-24T21:45:16.648345+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 2,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0

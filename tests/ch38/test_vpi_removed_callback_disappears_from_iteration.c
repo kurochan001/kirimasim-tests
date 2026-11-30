@@ -35,9 +35,32 @@ static vpiHandle subscribe(PLI_INT32 reason, vpiHandle object, struct subscripti
     return vpi_register_cb(&descriptor);
 }
 
-static int callback_count(void)
+/* 37.80: a callback is reached from the object it is related to. A value
+   change belongs to its expression and a delay to the time queue of its time;
+   iterating from NULL lists only callbacks related to none of those objects. */
+static vpiHandle delay_queue(void)
 {
-    vpiHandle iterator = vpi_iterate(vpiCallback, NULL);
+#ifndef vpiTimeQueue
+    /* A header without time queues (Icarus 13.0) still builds the value-change test. */
+    return NULL;
+#else
+    s_vpi_time now = {.type = vpiSimTime};
+    vpi_get_time(NULL, &now);
+    vpiHandle iterator = vpi_iterate(vpiTimeQueue, NULL), member, queue = NULL;
+    while (iterator != NULL && (member = vpi_scan(iterator)) != NULL) {
+        s_vpi_time time = {.type = vpiSimTime};
+        vpi_get_time(member, &time);
+        if (queue == NULL && time.high == now.high && time.low == now.low + delay_time.low)
+            queue = member;
+    }
+    return queue;
+#endif
+}
+
+static int callback_count(PLI_INT32 reason, vpiHandle object)
+{
+    vpiHandle related = reason == cbAfterDelay ? delay_queue() : object;
+    vpiHandle iterator = related == NULL ? NULL : vpi_iterate(vpiCallback, related);
     int count = 0;
     while (iterator != NULL && vpi_scan(iterator) != NULL)
         ++count;
@@ -46,14 +69,14 @@ static int callback_count(void)
 
 static void observe_removal(PLI_INT32 reason, vpiHandle object)
 {
-    int baseline = callback_count();
+    int baseline = callback_count(reason, object);
     vpiHandle to_remove = subscribe(reason, object, &removed);
     vpiHandle to_keep = subscribe(reason, object, &kept);
     vpi_printf("registered=%d%d\n", to_remove != NULL, to_keep != NULL);
-    vpi_printf("before added=%d\n", callback_count() - baseline);
+    vpi_printf("before added=%d\n", callback_count(reason, object) - baseline);
     int result = to_remove != NULL && vpi_remove_cb(to_remove);
     vpi_printf("remove result=%d\n", result);
-    vpi_printf("after added=%d\n", callback_count() - baseline);
+    vpi_printf("after added=%d\n", callback_count(reason, object) - baseline);
 }
 
 static PLI_INT32 value_change(PLI_BYTE8 *unused)
