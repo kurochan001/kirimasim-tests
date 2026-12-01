@@ -356,9 +356,9 @@ tests/gen/ch18/test_gen_cross_randreduce_33_signed_dynamic_sum_wide_2_sat_fail_s
 6,Data types,20,Utility system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1925,"tests/ch11/test_const_expr.sv
 tests/ch11/test_real_operand_result_types.sv
 tests/ch11/test_shortreal_result_and_condition_types.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1675,"tests/ch21/test_comb_systask_string_format.sv
-tests/ch21/test_wave_vcd_var_type_of_time_variable.sv
-tests/ch21/test_wave_vcd_var_types_of_net_kinds.sv",Maintaining the planning and execution evidence of existing models.,,
+6,Data types,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1676,"tests/ch21/test_comb_systask_string_format.sv
+tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv
+tests/ch21/test_wave_vcd_var_type_of_time_variable.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,22,Compiler directives,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,151,"tests/ch22/test_define_value_in_parameters.sv
 tests/ch22/test_resetall_default_nettype.sv
 tests/ch5/test_literals_macros_specify.sv",Maintaining the planning and execution evidence of existing models.,,

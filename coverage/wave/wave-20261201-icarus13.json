@@ -9,6 +9,12 @@
    "inputs_sha256": "02ad57c51d64ce2585cb35b2f2d586523bc0407843c79063f6a6e4387e50ed82",
    "wave_expected_sha256": "177a47c14a7d21898fd6d59bb8bdf652a6f1a296b1ece1a0c7e0e522f3ddebeb"
   },
+  "ch21/test_wave_automatic_block_variables_are_not_dumped": {
+   "status": "fail",
+   "reason": "VCD: compile failed: tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv:37: sorry: Overriding the default variable lifetime is not yet supported.; FST: compile failed: tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv:37: sorry: Overriding the default variable lifetime is not yet supported.",
+   "inputs_sha256": "5b1f69be8c474a2534b674e5d339c80e1af2751144f04dbba09c956826387b33",
+   "wave_expected_sha256": "a54161e8106e9a261651d74aa994a702e823ea186d991fd154af47636387f444"
+  },
   "ch21/test_wave_dump_limit_stops_changes": {
    "status": "pass",
    "inputs_sha256": "ae9a76b8e413a5b2195e57e279c60a40ccdc6fa1ed68d97d281857d514ef68d4",
@@ -63,7 +69,7 @@
    "wave_expected_sha256": "44c1816d100199e9cb163fb05474b63bd8e4a9474ff460d76dfdc18a18ea46cc"
   }
  },
- "generated_at": "2026-12-01T00:45:18.549143+00:00",
+ "generated_at": "2026-12-01T01:03:32.246399+00:00",
  "runner_sha256": "f98c652db62600265331431116fd0fbf266c032c031b276360ea52ad12759e1e",
  "runner_changed": false,
  "configuration": {
