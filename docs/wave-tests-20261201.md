@@ -55,6 +55,10 @@ Reading the files showed these limits of wellen. The tests avoid them:
 - A name that ends in `[n]`, such as `\c[0]`, is read as a bit select: the
   variable becomes `c`.
 - A real has no size.
+- An event has no value (its width is 0), so the text shows when it is
+  declared but not when it is triggered. What a tool writes for an event in
+  the `$dumpvars` section at time 0 also differs (1, 0 or nothing), so no
+  test dumps an event.
 - pywellen stops with a panic for a file that does not exist, so the reader
   checks the path first.
 
