@@ -158,25 +158,26 @@ VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
 
 ## Results (2026-12-01)
 
-| Test | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
-| --- | --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | pass | pass | fail | fail (FST) |
-| `test_wave_values_four_state_and_real` | pass | pass | fail | fail (FST) |
-| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail | fail (FST) |
-| `test_wave_dump_limit_stops_changes` | pass | pass | fail | pass |
-| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | fail |
-| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail | fail (FST) |
-| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail | fail (FST) |
-| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail | fail (FST) |
-| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail | fail |
-| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail | fail |
-| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (no interface port) | fail | fail |
-| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (no `automatic` in a static block) | fail | fail |
+| Test | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost | Ghost, later build |
+| --- | --- | --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | pass | pass | fail | fail (FST) | pass |
+| `test_wave_values_four_state_and_real` | pass | pass | fail | fail (FST) | pass |
+| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail | fail (FST) | pass |
+| `test_wave_dump_limit_stops_changes` | pass | pass | fail | pass | pass |
+| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | fail | fail (FST) |
+| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail | fail (FST) | pass |
+| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail | fail (FST) | fail (FST) |
+| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail | fail (FST) | fail (FST) |
+| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail | fail | pass |
+| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail | fail | pass |
+| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (no interface port) | fail | fail | pass |
+| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (no `automatic` in a static block) | fail | fail | pass |
 
 Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (the first run, of six tests on `6703a5b0`: [record](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)),
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
 [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json),
-[Ghost](../coverage/wave/wave-20261201-ghost.json).
+[Ghost](../coverage/wave/wave-20261201-ghost.json),
+[Ghost, later build](../coverage/wave/wave-20261201-ghost-59b6819e.json).
 
 - **kirimasim:** in FST, the escaped instance name `\u.x` is written with its
   backslash and the white space that ends it (`\u.x `), so a viewer shows a
@@ -207,6 +208,12 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (th
   out the scopes of named blocks, dumps unpacked arrays, and, together with
   the design's own `$dumpvars`, declares every scope and variable twice. These
   were reported as private issues #4077 to #4084 (#4082 is not a waveform issue).
+- **Ghost, later build** (after the fixes for #4077 to #4084) matches nine
+  tests in both formats. Its FST still declares the nets `supply0`, `supply1`,
+  `tri`, `tri0`, `tri1`, `triand` and `trior` and a `time` variable as `wire`,
+  and it merges a generate block and the instance inside it into one scope
+  named `gen[0].u`. The VCD is right in both. These were reported as private
+  issues #4086 and #4087.
 
 The simulation runners matched the standard output of all twelve tests on
 kirimasim and Ghost and of eight on Icarus Verilog 13.0. Six list

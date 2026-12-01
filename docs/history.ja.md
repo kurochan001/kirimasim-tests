@@ -1096,3 +1096,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 ## 2026-12-01
 
 - kirimasim の P13 のため、6本の[波形のテスト](wave-tests-20261201.ja.md)と `tools/run_wave.py` を加えました。VCD と FST のダンプを、波形ビューア Surfer の読み込みライブラリ wellen で読み戻します（[Issue #110](https://github.com/kurochan001/kirimasim-tests/issues/110)）。kirimasim `6703a5b0` と Icarus Verilog 13.0 がそれぞれ5本に一致しました。kirimasim は FST で、エスケープしたインスタンス名を、名前を終える空白ごと書きます。
+- 波形のテストは12本になりました。そこから起票した非公開 Issue の修正後の Ghost のビルドは、12本中9本に一致しました。FST ではまだ、ネットの種類と `time` の変数を `wire` と宣言し、generate ブロックとその中のインスタンスを1つのスコープにまとめます（[結果](wave-tests-20261201.ja.md#results-2026-12-01)）。

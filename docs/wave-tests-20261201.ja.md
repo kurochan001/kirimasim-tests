@@ -144,25 +144,26 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 
 ## 結果（2026-12-01）
 
-| テスト | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost |
-| --- | --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 不合格（FST） |
-| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 不合格（FST） |
-| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 | 不合格（FST） |
-| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 | 合格 |
-| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 不合格 |
-| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 | 不合格（FST） |
-| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 | 不合格（FST） |
-| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格 | 不合格（FST） |
-| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格 | 不合格 |
-| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 | 不合格 |
-| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（インターフェースのポートなし） | 不合格 | 不合格 |
-| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（static なブロックの `automatic` なし） | 不合格 | 不合格 |
+| テスト | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost | Ghost（後のビルド） |
+| --- | --- | --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 不合格（FST） | 合格 |
+| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 不合格（FST） | 合格 |
+| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 | 不合格（FST） | 合格 |
+| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 | 合格 | 合格 |
+| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 不合格 | 不合格（FST） |
+| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 | 不合格（FST） | 合格 |
+| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 | 不合格（FST） | 不合格（FST） |
+| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格 | 不合格（FST） | 不合格（FST） |
+| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格 | 不合格 | 合格 |
+| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 | 不合格 | 合格 |
+| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（インターフェースのポートなし） | 不合格 | 不合格 | 合格 |
+| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（static なブロックの `automatic` なし） | 不合格 | 不合格 | 合格 |
 
 記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json)（最初の `6703a5b0` での6本の実行は[こちら](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)）、
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
 [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)、
-[Ghost](../coverage/wave/wave-20261201-ghost.json)。
+[Ghost](../coverage/wave/wave-20261201-ghost.json)、
+[Ghost（後のビルド）](../coverage/wave/wave-20261201-ghost-59b6819e.json)。
 
 - **kirimasim:** FST では、エスケープしたインスタンス名 `\u.x` を、バックスラッシュと
   名前を終える空白ごと（`\u.x `）書きます。そのため、ビューアには `u.x `（空白付き）という
@@ -187,6 +188,10 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   `--fst` のダンプでは、名前付きブロックのスコープを省き、非パック配列を書き、設計自身の
   `$dumpvars` と一緒に使うとすべてのスコープと変数を2重に宣言します。非公開 Issue #4077〜#4084
   として報告しました（#4082 は波形以外の Issue です）。
+- **Ghost の後のビルド**（#4077〜#4084 の修正後）は、9本で両方の形式が一致しました。FST では
+  まだ、`supply0`、`supply1`、`tri`、`tri0`、`tri1`、`triand`、`trior` のネットと `time` の変数を
+  `wire` と宣言し、generate ブロックとその中のインスタンスを `gen[0].u` という1つのスコープに
+  まとめます。どちらも VCD は正しいです。非公開 Issue #4086 と #4087 として報告しました。
 
 シミュレーションのランナーでは、kirimasim と Ghost が12本すべて、Icarus Verilog 13.0 が8本の
 標準出力に一致しました。そのうち6本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
