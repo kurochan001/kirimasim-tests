@@ -120,8 +120,8 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 
 ## Tests
 
-The ten tests are written by hand in `tests/ch21/`; at this size a
-generator in `generators/` was not needed. The last four, added later the same
+The eleven tests are written by hand in `tests/ch21/`; at this size a
+generator in `generators/` was not needed. The last five, added later the same
 day, check boundaries that the VCD tests reading the file in the design leave
 open: those tests require only that every var type is one of the list of
 21.7.2.1, and use `$dumpvars` levels 0 and 1 only. Each comment says which parts the clauses
@@ -139,6 +139,7 @@ decide and which parts are left to the tools.
 | [`test_wave_vcd_var_type_of_time_variable`](../tests/ch21/test_wave_vcd_var_type_of_time_variable.sv) | A `time` variable as `time` 64, next to `integer` and `real` | VCD, FST |
 | [`test_wave_dumpvars_level_two_and_added_variable`](../tests/ch21/test_wave_dumpvars_level_two_and_added_variable.sv) | `$dumpvars` level 2 stops above the grandchildren, and a second call at the same time adds one deeper variable | VCD |
 | [`test_wave_hierarchical_write_changes_one_instance`](../tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv) | A write through a hierarchical name changes one instance's variable, not the same variable of another instance | VCD, FST |
+| [`test_wave_interface_port_is_not_a_dumped_variable`](../tests/ch21/test_wave_interface_port_is_not_a_dumped_variable.sv) | An interface port is not dumped, and writes through it are dumped for the interface's variable | VCD, FST |
 
 The fourth item of the FST note, that the VCD and the FST file of one design
 are the same apart from what only one format has, is checked by every test:
@@ -164,6 +165,7 @@ VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
 | `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail | fail (FST) |
 | `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail | fail |
 | `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail | fail |
+| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (no interface port) | fail | fail |
 
 Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (the first run, of six tests on `6703a5b0`: [record](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)),
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
@@ -190,17 +192,19 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (th
 - **Ghost** writes the VCD of the design's own dump as expected in seven tests.
   A write through a hierarchical name to one instance's variable is dumped as
   a change of the same variable in every instance of the module, although the
-  other instance keeps its value in the simulation.
+  other instance keeps its value in the simulation. Writes through an
+  interface port are not dumped at all, and the port is dumped as a wire of
+  value x.
   In VCD it splits an escaped instance name that holds a dot into nested
   scopes and declares parameters as `reg` variables. Its `--fst` dump leaves
   out the scopes of named blocks, dumps unpacked arrays, and, together with
   the design's own `$dumpvars`, declares every scope and variable twice. These
-  were reported as private issues #4077 to #4081.
+  were reported as private issues #4077 to #4083 (#4082 is not a waveform issue).
 
-The simulation runners matched the standard output of all ten tests on
+The simulation runners matched the standard output of all eleven tests on
 kirimasim and Ghost and of eight on Icarus Verilog 13.0. Six list
 `iverilog@13.0` in `:oracle:`, because Icarus Verilog 13.0 also wrote the
-expected VCD and FST files. The other four list `spec` only.
+expected VCD and FST files. The other five list `spec` only.
 
 <a id="not-covered"></a>
 

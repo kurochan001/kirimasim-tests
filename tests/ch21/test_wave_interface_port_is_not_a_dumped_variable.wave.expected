@@ -1,0 +1,7 @@
+timescale=1ns
+scope test_wave_interface_port_is_not_a_dumped_variable
+scope test_wave_interface_port_is_not_a_dumped_variable.link
+var reg 1 test_wave_interface_port_is_not_a_dumped_variable.link.v
+t=0 test_wave_interface_port_is_not_a_dumped_variable.link.v=0
+t=10 test_wave_interface_port_is_not_a_dumped_variable.link.v=1
+t=20 test_wave_interface_port_is_not_a_dumped_variable.link.v=0

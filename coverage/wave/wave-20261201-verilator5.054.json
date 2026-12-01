@@ -39,6 +39,12 @@
    "inputs_sha256": "08b2422d240585cfb1258ecc1b02b3bcdf36a2e48919f3258ee504442385ce68",
    "wave_expected_sha256": "863b61a68a48e4540e4e02c3e448840aee2dd3fd862f6fcf37b1b0487f76e547"
   },
+  "ch21/test_wave_interface_port_is_not_a_dumped_variable": {
+   "status": "fail",
+   "reason": "VCD: differs: line 4 is 'var wire 1 test_wave_interface_port_is_not_a_dumped_varia...', expected 'var reg 1 test_wave_interface_port_is_not_a_dumped_variab...'; FST: differs: line 4 is 'var logic 1 test_wave_interface_port_is_not_a_dumped_vari...', expected 'var reg 1 test_wave_interface_port_is_not_a_dumped_variab...'",
+   "inputs_sha256": "0f78f7fabd3df6c51536294410f38f17f7acf6a024848d98a89e2230026f1978",
+   "wave_expected_sha256": "643ee1ba1891b4ac49d5f32aa90c3a85ef8b57275afd3cedd8ac997a5753e7b6"
+  },
   "ch21/test_wave_values_four_state_and_real": {
    "status": "fail",
    "reason": "VCD: differs: line 3 is 'var wire 8 test_wave_values_four_state_and_real.bus', expected 'var reg 8 test_wave_values_four_state_and_real.bus'; FST: differs: line 3 is 'var logic 8 test_wave_values_four_state_and_real.bus', expected 'var reg 8 test_wave_values_four_state_and_real.bus'",
@@ -64,7 +70,7 @@
    "wave_expected_sha256": "44c1816d100199e9cb163fb05474b63bd8e4a9474ff460d76dfdc18a18ea46cc"
   }
  },
- "generated_at": "2026-11-30T23:09:50.360346+00:00",
+ "generated_at": "2026-12-01T00:45:36.223256+00:00",
  "runner_sha256": "f98c652db62600265331431116fd0fbf266c032c031b276360ea52ad12759e1e",
  "runner_changed": false,
  "configuration": {

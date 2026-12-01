@@ -110,8 +110,8 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 
 ## テスト
 
-10本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
-同じ日の後から加えた4本は、設計の中で VCD を読む既存のテストが確かめていない境界を見ます。
+11本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
+同じ日の後から加えた5本は、設計の中で VCD を読む既存のテストが確かめていない境界を見ます。
 既存のテストが求めるのは、var type が 21.7.2.1 の一覧のどれかであることだけで、`$dumpvars` の
 段数も 0 と 1 しか使っていません。
 各テストのコメントに、規格が決める部分と、ツールに任された部分を書いています。
@@ -128,6 +128,7 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 | [`test_wave_vcd_var_type_of_time_variable`](../tests/ch21/test_wave_vcd_var_type_of_time_variable.sv) | `time` 64 になる `time` の変数と、比べる `integer` と `real` | VCD、FST |
 | [`test_wave_dumpvars_level_two_and_added_variable`](../tests/ch21/test_wave_dumpvars_level_two_and_added_variable.sv) | 段数 2 の `$dumpvars` が孫の手前で止まり、同じ時刻の2つめの呼び出しがより深い変数を1つ加える | VCD |
 | [`test_wave_hierarchical_write_changes_one_instance`](../tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv) | 階層名による代入は1つのインスタンスの変数だけを変え、別のインスタンスの同じ変数は変えない | VCD、FST |
+| [`test_wave_interface_port_is_not_a_dumped_variable`](../tests/ch21/test_wave_interface_port_is_not_a_dumped_variable.sv) | インターフェースのポートはダンプせず、ポートを通した書き込みはインターフェースの変数の変化としてダンプする | VCD、FST |
 
 FST のノートの4項目めの、同じ設計の VCD と FST が、一方の形式にしかない部分を除いて
 同じになることは、すべてのテストで確かめています。1つの期待値が両方のファイルに一致しなければならないからです。
@@ -151,6 +152,7 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 | `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格 | 不合格（FST） |
 | `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格 | 不合格 |
 | `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 | 不合格 |
+| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（インターフェースのポートなし） | 不合格 | 不合格 |
 
 記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json)（最初の `6703a5b0` での6本の実行は[こちら](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)）、
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
@@ -173,15 +175,16 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   テストは FST でも 21.7.5 の VCD の型を期待します。Verilator は2値のシミュレータです。
 - **Ghost** は、設計自身のダンプの VCD では7本が期待どおりでした。階層名で1つのインスタンスの
   変数に代入すると、シミュレーションでは別のインスタンスの値は変わらないのに、ダンプには同じモジュールの
-  すべてのインスタンスの同じ変数の変化として書きます。VCD では、ドットを含む
+  すべてのインスタンスの同じ変数の変化として書きます。インターフェースのポートを通した書き込みは
+  まったくダンプせず、ポートそのものを値が x の wire としてダンプします。VCD では、ドットを含む
   エスケープしたインスタンス名を入れ子のスコープに分け、パラメータを `reg` の変数として書きます。
   `--fst` のダンプでは、名前付きブロックのスコープを省き、非パック配列を書き、設計自身の
-  `$dumpvars` と一緒に使うとすべてのスコープと変数を2重に宣言します。非公開 Issue #4077〜#4081
-  として報告しました。
+  `$dumpvars` と一緒に使うとすべてのスコープと変数を2重に宣言します。非公開 Issue #4077〜#4083
+  として報告しました（#4082 は波形以外の Issue です）。
 
-シミュレーションのランナーでは、kirimasim と Ghost が10本すべて、Icarus Verilog 13.0 が8本の
+シミュレーションのランナーでは、kirimasim と Ghost が11本すべて、Icarus Verilog 13.0 が8本の
 標準出力に一致しました。そのうち6本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
-`:oracle:` に `iverilog@13.0` を挙げています。残りの4本は `spec` だけです。
+`:oracle:` に `iverilog@13.0` を挙げています。残りの5本は `spec` だけです。
 
 <a id="not-covered"></a>
 
