@@ -1,0 +1,15 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334",
+ "tests": {
+  "ch6/test_real_negative_zero_in_static_initializers": {
+   "status": "pass",
+   "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d"
+  }
+ },
+ "generated_at": "2026-12-01T00:20:16.238840+00:00",
+ "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+ "runner_changed": false,
+ "configuration": {}
+}

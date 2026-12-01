@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1874 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1875 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -155,6 +155,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_logic_type`](../../tests/ch6/test_logic_type.sv) | Test logic type | 6.8 | Icarus Verilog 13.0 ||
 | [`test_logic_val`](../../tests/ch6/test_logic_val.sv) | Logic Value Tests | 6.8 | Icarus Verilog 13.0 ||
 | [`test_package_call_matrix`](../../tests/imported/ch6/test_package_call_matrix.sv) | a package's function, task and variable, and a function that reads the variable, used from initial, always_comb, always_ff, always @*, a continuous assignment, a net declaration assignment, an initial value, a module function, a final procedure, a generate block, an instance and its port connection | 6.8 9.2 10.3 13.4 23.3.2 26.3 | standard only | top module, x/z |
+| [`test_real_negative_zero_in_static_initializers`](../../tests/ch6/test_real_negative_zero_in_static_initializers.sv) | the initializers of static variables keep the sign of a negative zero, for a shortreal, an element of an unpacked real array, the real and shortreal members of an unpacked structure, a real initialized by a function call, a package variable and a product of minus one and zero, as the initializer of an automatic variable does | 6.8 6.12 11.4.3 20.5 | standard only ||
 | [`test_reg_edge_cases`](../../tests/ch6/test_reg_edge_cases.sv) | reg variables: initial x, x and z values, selects, signed reg | 6.8 6.11 | Icarus Verilog 13.0 | x/z |
 | [`test_reg_init`](../../tests/ch6/test_reg_init.sv) | Test register initialization | 6.8 10.5 | Icarus Verilog 13.0 ||
 | [`test_uninitialized_package_and_class_variables`](../../tests/ch6/test_uninitialized_package_and_class_variables.sv) | 4-state variables in a package and class properties without an initializer start as x, and 2-state ones as 0 | 6.8 26.2 8.7 | Icarus Verilog 13.0 | x/z |

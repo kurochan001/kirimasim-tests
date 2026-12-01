@@ -1009,6 +1009,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `real-negative-zero-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T23:30:26.842021+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `real-zero-static-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-12-01T00:20:24.496155+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `real-zero-static-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-12-01T00:20:16.238840+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
@@ -9490,6 +9495,7 @@ Acceptance criterion: A variable initializer may use runtime expressions, includ
 Normative role: `permission`。
 
 - [test_virtual_interface_null.sv](../tests/ch25/test_virtual_interface_null.sv): constructs a dynamic class with declaration initializer new(bus) and compares the nonnull judgment of the virtual interface saved by the constructor.
+- [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): A static real variable is initialized by a call of a function that returns -0.0, and its value is the negative zero the function returned (8000000000000000). Distinguishing observation: An implementation that does not evaluate the function call of the initializer, or that drops the sign of its result, gives function = 0000000000000000.
 
 ### SV2023-6.8-EXTRACT-SIGNED-ATOM-DEFAULTS
 
@@ -9514,6 +9520,7 @@ Acceptance criterion: Observe initialized static values from procedures without 
 Normative role: `mandatory`。
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): Initial from +3 / +5 to static class made = 10 /package total = 100 and compare whether the initializer completes before the procedure.
+- [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): The first display shows that the initializer -0.0 of static variables (a shortreal, an element of an unpacked array and the members of an unpacked structure) was applied as the negative zero before the initial procedure started. The initializer of an automatic variable is the control. Distinguishing observation: An implementation that drops the sign in static initialization gives 0 for the static values only, unlike the control local = 8000000000000000.
 
 ### SV2023-6.8-EXTRACT-TYPE-REFERENCE-PREFIX
 
@@ -10466,6 +10473,7 @@ Acceptance criterion: The shortreal data type has the representation of a C floa
 Normative role: `definition`。
 
 - [test_dpi_shortreal.sv](../tests/ch35/test_dpi_shortreal.sv): shortreal 1/3 is strictly compared with the C float current value, and 1.5 * 2.5 = 3.75 is also checked in float argument/result.
+- [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): A shortreal variable and the shortreal member of a structure are initialized with -0.0, and $shortrealtobits returns 80000000, the negative zero of a C float. Distinguishing observation: An implementation that keeps shortreal without a signed zero, or as a real of 64 bits, gives 00000000 or a value of 16 digits.
 
 ### SV2023-6.12.1-EXTRACT-ASSIGNMENT-IMPLICIT-INTEGER
 

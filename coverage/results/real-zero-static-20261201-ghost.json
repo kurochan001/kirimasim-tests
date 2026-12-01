@@ -1,0 +1,19 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 3d86caa7d4c5",
+ "tests": {
+  "ch6/test_real_negative_zero_in_static_initializers": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d"
+  }
+ },
+ "generated_at": "2026-12-01T00:20:24.496155+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "3d86caa7d4c5acfffa71de3ee269dd347a7ca7b0ea40a4a9b9c1d97b7bf79bb0",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

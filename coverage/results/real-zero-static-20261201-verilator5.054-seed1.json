@@ -1,0 +1,18 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch6/test_real_negative_zero_in_static_initializers": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'shortreal=8000000000000000 array=8000000000000000/0000000...', expected 'shortreal=80000000 array=8000000000000000/0000000000000000'",
+   "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d"
+  }
+ },
+ "generated_at": "2026-12-01T00:20:20.389146+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

@@ -1009,6 +1009,11 @@
 - `real-negative-zero-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T23:30:26.842021+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `real-zero-static-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-12-01T00:20:24.496155+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `real-zero-static-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-12-01T00:20:16.238840+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
@@ -9490,6 +9495,7 @@ packed packed 次元をインライン構造／ユニオン型で使用するに
 規定の性質: `permission`。
 
 - [test_virtual_interface_null.sv](../tests/ch25/test_virtual_interface_null.sv): declaration initializer new(bus)で動的classを構築し、constructorが保存したvirtual interfaceのnonnull判定を比較する。
+- [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): static な real 変数を、-0.0 を返す関数の呼出しで初期化し、その値が関数の返した負のゼロ（8000000000000000）であることを照合する。 区別: 初期化子の関数呼出しを評価しない実装や、結果の符号を落とす実装では、function=0000000000000000 になる。
 
 ### SV2023-6.8-EXTRACT-SIGNED-ATOM-DEFAULTS
 
@@ -9514,6 +9520,7 @@ packed packed 次元をインライン構造／ユニオン型で使用するに
 規定の性質: `mandatory`。
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): static class made=10/package total=100にinitialから+3/+5し、initializerが手続きより先に完了することを比較する。
+- [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): static な変数（shortreal、アンパック配列の要素、アンパック構造体のメンバー）の初期化子 -0.0 が、initial 手続きの始まる前に負のゼロのまま適用されていることを、最初の表示で照合する。automatic な変数の初期化子を対照に置く。 区別: static な初期化で符号を落とす実装では、static の値だけが 0 になり、対照の local=8000000000000000 とずれる。
 
 ### SV2023-6.8-EXTRACT-TYPE-REFERENCE-PREFIX
 
@@ -10466,6 +10473,7 @@ shortrealデータ型はC浮動小数点の表現を持つ。
 規定の性質: `definition`。
 
 - [test_dpi_shortreal.sv](../tests/ch35/test_dpi_shortreal.sv): shortreal 1/3をC float最近値と厳密比較し、float引数/resultで1.5*2.5=3.75も確認する。
+- [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): shortreal の変数と構造体の shortreal メンバーを -0.0 で初期化し、$shortrealtobits が C の float の負のゼロ 80000000 を返すことを照合する。 区別: shortreal を符号付きゼロを持たない形式で扱う実装や、real として 64 ビットのまま扱う実装では、00000000 や 16 桁の値になる。
 
 ### SV2023-6.12.1-EXTRACT-ASSIGNMENT-IMPLICIT-INTEGER
 

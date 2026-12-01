@@ -31937,6 +31937,23 @@
               "contains": "Test 3 PASS: class virtual interface"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+          "observation": "static な real 変数を、-0.0 を返す関数の呼出しで初期化し、その値が関数の返した負のゼロ（8000000000000000）であることを照合する。 区別: 初期化子の関数呼出しを評価しない実装や、結果の符号を落とす実装では、function=0000000000000000 になる。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+              "contains": "real from_func = neg_zero();"
+            },
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.expected",
+              "contains": "function=8000000000000000"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -32011,6 +32028,31 @@
             {
               "file": "tests/ch6/test_class_static_init_order.expected",
               "contains": "made = 13, total = 105"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+          "observation": "static な変数（shortreal、アンパック配列の要素、アンパック構造体のメンバー）の初期化子 -0.0 が、initial 手続きの始まる前に負のゼロのまま適用されていることを、最初の表示で照合する。automatic な変数の初期化子を対照に置く。 区別: static な初期化で符号を落とす実装では、static の値だけが 0 になり、対照の local=8000000000000000 とずれる。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+              "contains": "real arr_init [0:1] = '{-0.0, 0.0};"
+            },
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+              "contains": "pair_t pair_init = '{r: -0.0, s: -0.0};"
+            },
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.expected",
+              "contains": "shortreal=80000000 array=8000000000000000/0000000000000000"
+            },
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.expected",
+              "contains": "local=8000000000000000"
             }
           ]
         }
@@ -35808,6 +35850,27 @@
             {
               "file": "tests/ch35/test_dpi_shortreal.c",
               "contains": "volatile float f = (float)(1.0 / 3.0);"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+          "observation": "shortreal の変数と構造体の shortreal メンバーを -0.0 で初期化し、$shortrealtobits が C の float の負のゼロ 80000000 を返すことを照合する。 区別: shortreal を符号付きゼロを持たない形式で扱う実装や、real として 64 ビットのまま扱う実装では、00000000 や 16 桁の値になる。",
+          "reviewed_on": "2026-12-01",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.sv",
+              "contains": "shortreal sr_init = -0.0;"
+            },
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.expected",
+              "contains": "shortreal=80000000"
+            },
+            {
+              "file": "tests/ch6/test_real_negative_zero_in_static_initializers.expected",
+              "contains": "struct=8000000000000000/80000000"
             }
           ]
         }

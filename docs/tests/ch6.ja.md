@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1874本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1875本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -155,6 +155,7 @@
 | [`test_logic_type`](../../tests/ch6/test_logic_type.sv) |テスト logic タイプ| 6.8 | Icarus Verilog 13.0 ||
 | [`test_logic_val`](../../tests/ch6/test_logic_val.sv) |論理値テスト| 6.8 | Icarus Verilog 13.0 ||
 | [`test_package_call_matrix`](../../tests/imported/ch6/test_package_call_matrix.sv) |パッケージの関数、タスク、変数、変数を読み込む関数、初期から使用する、always_comb , always_ff、常に@*、連続代入、ネット宣言代入、初期値、モジュール関数、最終手順、生成ブロック、インスタンスとそのポート接続| 6.8 9.2 10.3 13.4 23.3.2 26.3 |規格のみ|上部モジュール x/z|
+| [`test_real_negative_zero_in_static_initializers`](../../tests/ch6/test_real_negative_zero_in_static_initializers.sv) |static変数の初期化子は、shortreal、unpackedのreal配列の要素、unpacked構造体のrealとshortrealのメンバー、関数呼出しで初期化するreal、パッケージの変数、-1とゼロの積のいずれでも、automatic変数の初期化子と同じく負のゼロの符号を保つ| 6.8 6.12 11.4.3 20.5 |規格のみ||
 | [`test_reg_edge_cases`](../../tests/ch6/test_reg_edge_cases.sv) |変数 reg: 初期 x, x, z 値、選択、符号 reg| 6.8 6.11 | Icarus Verilog 13.0 | x/z |
 | [`test_reg_init`](../../tests/ch6/test_reg_init.sv) |テストレジスタ初期化| 6.8 10.5 | Icarus Verilog 13.0 ||
 | [`test_uninitialized_package_and_class_variables`](../../tests/ch6/test_uninitialized_package_and_class_variables.sv) |パッケージとクラスのプロパティにおける4-state変数は初期化子がないときはxで始まり、2-state変数は0で始まる。| 6.8 26.2 8.7 | Icarus Verilog 13.0 | x/z |

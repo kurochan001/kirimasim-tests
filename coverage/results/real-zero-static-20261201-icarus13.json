@@ -1,0 +1,16 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch6/test_real_negative_zero_in_static_initializers": {
+   "status": "known",
+   "reason": "compile failed: tests/ch6/test_real_negative_zero_in_static_initializers.sv:32: sorry: Unpacked structs not supported.",
+   "inputs_sha256": "dedce345ef31514a95b9f4aa1965bcaee7511ba65b787cbbf0ea4e76dee07e9d"
+  }
+ },
+ "generated_at": "2026-12-01T00:20:16.161204+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

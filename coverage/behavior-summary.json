@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "0501100689df569d912b694843d8d8bc3b9ab6e3b652ff84655a88614117ba57",
+  "registry_sha256": "6a33d8681b7e339794bc55e327928064e6da37c441ef8fe99d48117890e10e0e",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23039,
-    "linked_test_files": 7433,
+    "suite_test_files": 23040,
+    "linked_test_files": 7434,
     "unlinked_test_files": 15606
   },
   "collective_requirement_count": 880,
@@ -52388,6 +52388,105 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12330,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "real-zero-static-20261201-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 3d86caa7d4c5",
+        "generated_at": "2026-12-01T00:20:24.496155+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 3,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "real-zero-static-20261201-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-01T00:20:16.161204+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 3,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "real-zero-static-20261201-kirimasim-9d87e712.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334",
+        "generated_at": "2026-12-01T00:20:16.238840+00:00",
+        "executed": [
+          "SV2023-6.12-EXTRACT-SHORTREAL-C-FLOAT",
+          "SV2023-6.8-EXTRACT-RUNTIME-INITIAL-EXPRESSION",
+          "SV2023-6.8-EXTRACT-STATIC-PREINITIALIZATION"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "real-zero-static-20261201-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-01T00:20:20.389146+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 3,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "real-zero-static-20261201-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-01T00:20:24.386576+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 3,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
         }
