@@ -163,7 +163,8 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
 [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)、
 [Ghost](../coverage/wave/wave-20261201-ghost.json)、
-[Ghost（後のビルド）](../coverage/wave/wave-20261201-ghost-59b6819e.json)。
+[Ghost（後のビルド）](../coverage/wave/wave-20261201-ghost-59b6819e.json)、
+[Ghost（2026-12-02 のビルド）](../coverage/wave/wave-20261202-ghost-a6bccd89.json)。
 
 - **kirimasim:** FST では、エスケープしたインスタンス名 `\u.x` を、バックスラッシュと
   名前を終える空白ごと（`\u.x `）書きます。そのため、ビューアには `u.x `（空白付き）という
@@ -192,6 +193,8 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   まだ、`supply0`、`supply1`、`tri`、`tri0`、`tri1`、`triand`、`trior` のネットと `time` の変数を
   `wire` と宣言し、generate ブロックとその中のインスタンスを `gen[0].u` という1つのスコープに
   まとめます。どちらも VCD は正しいです。非公開 Issue #4086 と #4087 として報告しました。
+- **Ghost の 2026-12-02 のビルド**（#4086 と #4087 の修正後）は、12本すべてで両方の形式が
+  一致しました。
 
 シミュレーションのランナーでは、kirimasim と Ghost が12本すべて、Icarus Verilog 13.0 が8本の
 標準出力に一致しました。そのうち6本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、

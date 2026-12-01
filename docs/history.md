@@ -1123,3 +1123,7 @@ The README describes only the current state, so the following text of README.md 
 
 - Six [waveform tests](wave-tests-20261201.md) and `tools/run_wave.py` read the VCD and FST dumps back with wellen, the reader of the Surfer viewer, for kirimasim's P13 ([Issue #110](https://github.com/kurochan001/kirimasim-tests/issues/110)). kirimasim `6703a5b0` and Icarus Verilog 13.0 matched five each; kirimasim writes an escaped instance name in FST with the white space that ends it.
 - The waveform tests grew to twelve. A later Ghost build, after fixes for the private issues filed from them, matches nine of the twelve; its FST still declares net kinds and `time` variables as `wire` and merges a generate block with the instance inside it ([results](wave-tests-20261201.md#results-2026-12-01)).
+
+## 2026-12-02
+
+- A Ghost build after the fixes for the two remaining FST problems matches all twelve [waveform tests](wave-tests-20261201.md#results-2026-12-01) in both formats.

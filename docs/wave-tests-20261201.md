@@ -177,7 +177,8 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (th
 [Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
 [Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json),
 [Ghost](../coverage/wave/wave-20261201-ghost.json),
-[Ghost, later build](../coverage/wave/wave-20261201-ghost-59b6819e.json).
+[Ghost, later build](../coverage/wave/wave-20261201-ghost-59b6819e.json),
+[Ghost, build of 2026-12-02](../coverage/wave/wave-20261202-ghost-a6bccd89.json).
 
 - **kirimasim:** in FST, the escaped instance name `\u.x` is written with its
   backslash and the white space that ends it (`\u.x `), so a viewer shows a
@@ -214,6 +215,8 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (th
   and it merges a generate block and the instance inside it into one scope
   named `gen[0].u`. The VCD is right in both. These were reported as private
   issues #4086 and #4087.
+- **Ghost, build of 2026-12-02** (after the fixes for #4086 and #4087) matches
+  all twelve tests in both formats.
 
 The simulation runners matched the standard output of all twelve tests on
 kirimasim and Ghost and of eight on Icarus Verilog 13.0. Six list
