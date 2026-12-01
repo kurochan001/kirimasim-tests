@@ -874,6 +874,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `namespace-vpi-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.330268+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.353417+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.369678+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
+- `narrow-priority-scoped-controls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-01T21:33:11.029906+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json`: `kirimasim 0.4.0 (commit 4133d0dffc11), built with AppleClang 21.0.0.21000334` / `2026-12-01T21:32:31.923749+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:40.043357+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:41.969708+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -48011,6 +48013,7 @@ Acceptance criterion: Random function arguments establish higher solve priority;
 Normative role: `mandatory`。
 
 - [test_constraint_function_order.sv](../tests/ch18/test_constraint_function_order.sv): Observe the chain of random variables of the function arguments that create priority: c_y { y inside { \[ 2:5 \] }; } is solved first because it contains only y, and then x == sq(y) with y as the state value, and z == inc(x) with x as the state value. 30 every time x == y*y and z == x+ 1,w in \[ 1:3 \] and t == 10 *w('30 calls: failed=0 violations=0'),with {y == 4'd4 ; Then 'y==4: ok=1 x=16 z=17'. Distinguishing observation: In the incorrect implementation where the function is evaluated by the values of y and x before the call, without first resolving the variables of the arguments, x is not the 2 power of the new y, the violations are counted, and the rows of y == 4 are not x = 16 z = 17. Ignoring solve priority, attempting to solve y together with x and failing to invert the function causes failure (failed \> 0).
+- [test_constraint_function_argument_priority_holds_for_narrow_arguments.sv](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv): Only the function argument is a higher-priority random variable, and no constraint contains only the argument, so the argument is drawn uniformly over its whole range, and a call that draws a value other than 0 conflicts with the lower constraints and fails. Widths of 1, 2 and 4 bits are each called 128 times; the test checks that at least 32, 64 and 96 calls fail (a correct implementation falls below with a probability under 1e-8), that every successful call has y == 0, and that the control without a function never fails. Distinguishing observation: An implementation that chooses the argument with the lower constraints in view does not fail with a narrow argument.
 
 ### SV2023-18.5.11-EXTRACT-FUNCTION-DIRECTIONS
 
@@ -48072,6 +48075,7 @@ Acceptance criterion: Function-argument priority partitions the solution space w
 Normative role: `mandatory`。
 
 - [test_constraint_function_priority_does_not_prune_high_randc_cycle.sv](../tests/ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle.sv): Compare the partitioned two-value cycle with a direct joint relation and the isolated high cycle. A mixed lower group with a fixed high argument checks that its cyclic variable still completes one permutation.
+- [test_constraint_function_argument_priority_holds_for_narrow_arguments.sv](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv): Only the function argument is a higher-priority random variable, and no constraint contains only the argument, so the argument is drawn uniformly over its whole range, and a call that draws a value other than 0 conflicts with the lower constraints and fails. Widths of 1, 2 and 4 bits are each called 128 times; the test checks that at least 32, 64 and 96 calls fail (a correct implementation falls below with a probability under 1e-8), that every successful call has y == 0, and that the control without a function never fails. Distinguishing observation: An implementation that chooses the argument with the lower constraints in view does not fail with a narrow argument.
 
 ### SV2023-18.5.11-EXTRACT-UNSPECIFIED-FUNCTION-CALLS
 
@@ -117689,6 +117693,7 @@ Acceptance criterion: vpiAssertionSysOff: prevent new attempts without affecting
 Normative role: `mandatory`。
 
 - [test_vpi_assertion_system_off_kill_on.sv](../tests/ch39/test_vpi_assertion_system_off_kill_on.sv): Call vpi_control (vpiAssertionSysOff, NULL) at 10. The attempt started at time 5 (a = 1 and 25 require b = 1) succeeds at 25 while stopped and passes to 1 ('30: after off: a1 pass 1'), and the attempt does not start at time 15 and 25 while stopped (15 , 25 is not in the list of starting times). The cbAssertionStart at the time 1 is called after the 35 after on. Distinguishing observation: In an implementation where the off discards the running attempts, the pass of 30 becomes 0. In an implementation that starts a new attempt after Off, 15 25 is added to the list of start times, and the attempt of 25 is vacuous passed, and the pass is greater than 2. In an implementation that removes the existing assay callback with Off, the list of start times is only 5.
+- [test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv): The action blocks of an always-passing and an always-failing assertion are counted in two instances of the same module; pass actions are disabled and re-enabled with one instance's scope, then SysOff and SysOn are applied to that scope, then pass actions are disabled for all scopes with null, and the pass and failure counts after each clock are compared. Distinguishing observation: In an implementation that ignores the scope and acts on all assertions, the counts of the control instance stop as well.
 
 ### SV2023-39.5.1-EXTRACT-CONTROL-VPIASSERTIONSYSON
 
@@ -117701,6 +117706,7 @@ Acceptance criterion: vpiAssertionSysOn: resume all assertion attempts after off
 Normative role: `mandatory`。
 
 - [test_vpi_assertion_system_off_kill_on.sv](../tests/ch39/test_vpi_assertion_system_off_kill_on.sv): Call vpi_control (vpiAssertionSysOn , NULL) after 30 off and 2 kill (60 , 90). Each time, the attempts of both assumptions (the topmost a1 and the a2 of instance u) start again from the next time (start time 35 , 65 , 75 , 95 , 105 , 115), with the attempt of 95 and the vacuum pass of 105 , 115 making the pass 120 to 5. The cbAssertionStart before on is called as it is. Distinguishing observation: In an implementation that does not restart the trial with On, or that restarts only one of the assay, the list of start times will disappear after 35 and the pass of '120: after third on' will remain 1. In an implementation where an existing callback is replaced or deleted with On, the list of start times changes.
+- [test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv): The action blocks of an always-passing and an always-failing assertion are counted in two instances of the same module; pass actions are disabled and re-enabled with one instance's scope, then SysOff and SysOn are applied to that scope, then pass actions are disabled for all scopes with null, and the pass and failure counts after each clock are compared. Distinguishing observation: In an implementation that ignores the scope and acts on all assertions, the counts of the control instance stop as well.
 
 ### SV2023-39.5.1-EXTRACT-CONTROL-VPIASSERTIONSYSRESET
 
@@ -117738,6 +117744,7 @@ Acceptance criterion: Assertion-system vpi_control uses a scope handle as second
 Normative role: `mandatory`。
 
 - [test_vpi_assertion_system_fail_action_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_fail_action_controls_respect_scope.sv): Observe two instances of the same design. Check which failure actions run after disabling and re-enabling one scope and then disabling both with a null handle.
+- [test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv): The action blocks of an always-passing and an always-failing assertion are counted in two instances of the same module; pass actions are disabled and re-enabled with one instance's scope, then SysOff and SysOn are applied to that scope, then pass actions are disabled for all scopes with null, and the pass and failure counts after each clock are compared. Distinguishing observation: In an implementation that ignores the scope and acts on all assertions, the counts of the control instance stop as well.
 
 ### SV2023-39.5.2-EXTRACT-ASSERTION-CONTROL-TARGET
 

@@ -874,6 +874,8 @@
 - `namespace-vpi-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.330268+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.353417+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.369678+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
+- `narrow-priority-scoped-controls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-01T21:33:11.029906+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json`: `kirimasim 0.4.0 (commit 4133d0dffc11), built with AppleClang 21.0.0.21000334` / `2026-12-01T21:32:31.923749+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:40.043357+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:41.969708+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -48011,6 +48013,7 @@ solve beforeは、コンマで区切った制約一次式の乱数変数リス�
 規定の性質: `mandatory`。
 
 - [test_constraint_function_order.sv](../tests/ch18/test_constraint_function_order.sv): 関数引数の乱数変数が優先度を作る連鎖を観測する: c_y { y inside {\[2:5\]}; } は y だけを含むので先に解かれ、その y を状態値として x == sq(y) が、さらにその x を状態値として z == inc(x) が解かれる。30回すべてで x == y*y かつ z == x+1、w in \[1:3\] かつ t == 10*w（'30 calls: failed=0 violations=0'）、with { y == 4'd4; } では 'y==4: ok=1 x=16 z=17'。 区別: 引数の変数を先に解かず、呼び出し前の y や x の値で関数を評価する誤実装では x が新しい y の2乗にならず違反が数えられ、y==4 の行も x=16 z=17 にならない。優先度を無視して y を x と同時に解こうとし関数を逆算できない実装は失敗（failed\>0）となる。
+- [test_constraint_function_argument_priority_holds_for_narrow_arguments.sv](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv): 関数の引数だけを上位の乱数変数とし、どの制約も引数だけを含まないので、引数は値域全体から一様に引かれ、0 以外を引いた呼び出しは下位の制約と矛盾して失敗する。幅 1・2・4 ビットでそれぞれ 128 回呼び、失敗が 32・64・96 回以上（正しい実装で下回る確率は 1e-8 未満）であること、成功した呼び出しは y == 0 であること、関数のない対照は一度も失敗しないことを確かめる。 区別: 下位の制約を見て引数を選ぶ実装は、狭い引数で失敗しない。
 
 ### SV2023-18.5.11-EXTRACT-FUNCTION-DIRECTIONS
 
@@ -48072,6 +48075,7 @@ solve beforeは、コンマで区切った制約一次式の乱数変数リス�
 規定の性質: `mandatory`。
 
 - [test_constraint_function_priority_does_not_prune_high_randc_cycle.sv](../tests/ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle.sv): 関数引数の二値周期の片方だけを低優先度の制約で許し、関数なしの対照、上位だけの周期、上位値を固定した低優先度群の周期と比較して、優先度による分割を確認する。
+- [test_constraint_function_argument_priority_holds_for_narrow_arguments.sv](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv): 関数の引数だけを上位の乱数変数とし、どの制約も引数だけを含まないので、引数は値域全体から一様に引かれ、0 以外を引いた呼び出しは下位の制約と矛盾して失敗する。幅 1・2・4 ビットでそれぞれ 128 回呼び、失敗が 32・64・96 回以上（正しい実装で下回る確率は 1e-8 未満）であること、成功した呼び出しは y == 0 であること、関数のない対照は一度も失敗しないことを確かめる。 区別: 下位の制約を見て引数を選ぶ実装は、狭い引数で失敗しない。
 
 ### SV2023-18.5.11-EXTRACT-UNSPECIFIED-FUNCTION-CALLS
 
@@ -117689,6 +117693,7 @@ vpiAssertionSysOff：実行中のアサーションや既存のコールバッ�
 規定の性質: `mandatory`。
 
 - [test_vpi_assertion_system_off_kill_on.sv](../tests/ch39/test_vpi_assertion_system_off_kill_on.sv): 時刻 10 に vpi_control(vpiAssertionSysOff, NULL) を呼ぶ。時刻 5 に始まった試行（a=1、25 に b=1 が必要）は停止中の 25 に成功して pass が 1 になり（'30: after off: a1 pass 1'）、停止中の刻み 15 と 25 には試行が始まらない（開始時刻の一覧に 15, 25 がない）。時刻 1 に置いた cbAssertionStart は on の後の 35 以降も呼ばれる。 区別: Off で実行中の試行も捨てる実装では 30 の pass が 0 になる。Off の後も新しい試行を始める実装では開始時刻の一覧に 15 25 が入り、25 の試行がvacuous passして pass が 2 以上になる。Off で既存のアサーションコールバックを外す実装では開始時刻の一覧が 5 だけになる。
+- [test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv): 同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。 区別: スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。
 
 ### SV2023-39.5.1-EXTRACT-CONTROL-VPIASSERTIONSYSON
 
@@ -117701,6 +117706,7 @@ vpiAssertionSysOn: off/kill 後のすべてのアサーション試みを再開�
 規定の性質: `mandatory`。
 
 - [test_vpi_assertion_system_off_kill_on.sv](../tests/ch39/test_vpi_assertion_system_off_kill_on.sv): off の後（30）と2回の kill の後（60, 90）に vpi_control(vpiAssertionSysOn, NULL) を呼ぶ。そのたびに両方のアサーション（最上位の a1 とインスタンス u の a2）の試行が次の刻みから再び始まり（開始時刻 35, 65, 75, 95, 105, 115）、95 の試行と 105, 115 のvacuous passで pass が 120 に 5 になる。on より前に置いた cbAssertionStart がそのまま呼ばれる。 区別: On で試行を再開しない実装、または一方のアサーションだけ再開する実装では、開始時刻の一覧から 35 以降が消え、'120: after third on' の pass が 1 のままになる。On で既存のコールバックを置き直しや削除する実装では開始時刻の一覧が変わる。
+- [test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv): 同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。 区別: スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。
 
 ### SV2023-39.5.1-EXTRACT-CONTROL-VPIASSERTIONSYSRESET
 
@@ -117738,6 +117744,7 @@ vpi_control はスコープハンドルを第 2 の引数として使用しま�
 規定の性質: `mandatory`。
 
 - [test_vpi_assertion_system_fail_action_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_fail_action_controls_respect_scope.sv): 同型の二インスタンスを個別に監視し、一方のスコープを指定した無効化と再有効化、およびヌルで行った全スコープの無効化をそれぞれ失敗回数で調べる。
+- [test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv](../tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv): 同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。 区別: スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。
 
 ### SV2023-39.5.2-EXTRACT-ASSERTION-CONTROL-TARGET
 

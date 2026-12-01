@@ -6,7 +6,7 @@
 
 [Requirement-coverage aggregation](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](../coverage/test-matching/) / [Content check errors](existing-test-matching-review-20261022.en.md)
 
-The reference candidates are listed from the citation section for all 23043 tests. The test which has registered the demand response based on stimulus and expected result is 7434 tests, and the test which is not registered is 15609 tests.
+The reference candidates are listed from the citation section for all 23045 tests. The test which has registered the demand response based on stimulus and expected result is 7436 tests, and the test which is not registered is 15609 tests.
 
 The mapping based on the verification content of all tests is not complete. The list of candidates is an automatic process and does not represent approval of the match. The number of registered units is the number of units that correspond to at least one requirement, and not the number of completed verification of each test. Multiple observations of one test and the response of another test verifying the same requirement are recorded in sequence.
 
@@ -54,7 +54,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch15 : All 218 tests, registered 64 tests, unregistered 154 tests.
 - ch16 : All 883 tests, registered 629 tests, unregistered 254 tests.
 - ch17 : All 142 tests, registered 87 tests, unregistered 55 tests.
-- ch18 : All 302 tests, registered 210 tests, unregistered 92 tests.
+- ch18 : All 303 tests, registered 211 tests, unregistered 92 tests.
 - ch19 : All 260 tests, registered 190 tests, unregistered 70 tests.
 - ch20 : All 1061 tests, registered 156 tests, unregistered 905 tests.
 - ch21 : All 1296 tests, registered 191 tests, unregistered 1105 tests.
@@ -75,7 +75,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch36 : All 105 tests, registered 90 tests, unregistered 15 tests.
 - ch37 : All 306 tests, registered 285 tests, unregistered 21 tests.
 - ch38 : All 278 tests, registered 169 tests, unregistered 109 tests.
-- ch39 : All 50 tests, registered 42 tests, unregistered 8 tests.
+- ch39 : All 51 tests, registered 43 tests, unregistered 8 tests.
 - ch40 : All 46 tests, registered 36 tests, unregistered 10 tests.
 
 <a id="更新検査"></a>

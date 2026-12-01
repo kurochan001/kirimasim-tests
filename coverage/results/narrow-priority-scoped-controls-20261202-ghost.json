@@ -1,0 +1,24 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build a6bccd89d849",
+ "tests": {
+  "ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "a427384865ec99f05c56536024c44d27cb4938197c92229ffa25525a402991e0"
+  },
+  "ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "a629339d10093851b5e8a69b3d80e177fd42de2a1ea2d42e1a9e9e34930a8580"
+  }
+ },
+ "generated_at": "2026-12-01T21:33:11.029906+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "a6bccd89d8490fbe5a662285cc767dcf4fb1ba33603e1290dafe4b10da1acb7e",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

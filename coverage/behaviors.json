@@ -198354,6 +198354,31 @@
               "contains": "30 calls: failed=0 violations=0\ny==4: ok=1 x=16 z=17"
             }
           ]
+        },
+        {
+          "test": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv",
+          "observation": "関数の引数だけを上位の乱数変数とし、どの制約も引数だけを含まないので、引数は値域全体から一様に引かれ、0 以外を引いた呼び出しは下位の制約と矛盾して失敗する。幅 1・2・4 ビットでそれぞれ 128 回呼び、失敗が 32・64・96 回以上（正しい実装で下回る確率は 1e-8 未満）であること、成功した呼び出しは y == 0 であること、関数のない対照は一度も失敗しないことを確かめる。 区別: 下位の制約を見て引数を選ぶ実装は、狭い引数で失敗しない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a427384865ec99f05c56536024c44d27cb4938197c92229ffa25525a402991e0",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv",
+              "contains": "constraint lower { x == idf(y); x == 0; }"
+            },
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv",
+              "contains": "if (!one.randomize()) failures[0]++;"
+            },
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.expected",
+              "contains": "width 1: at least 32 of 128 calls fail 1"
+            },
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.expected",
+              "contains": "joint control failures 0, bad solutions 0"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -198593,6 +198618,31 @@
             {
               "file": "tests/ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle.expected",
               "contains": "lower cycle=1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv",
+          "observation": "関数の引数だけを上位の乱数変数とし、どの制約も引数だけを含まないので、引数は値域全体から一様に引かれ、0 以外を引いた呼び出しは下位の制約と矛盾して失敗する。幅 1・2・4 ビットでそれぞれ 128 回呼び、失敗が 32・64・96 回以上（正しい実装で下回る確率は 1e-8 未満）であること、成功した呼び出しは y == 0 であること、関数のない対照は一度も失敗しないことを確かめる。 区別: 下位の制約を見て引数を選ぶ実装は、狭い引数で失敗しない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a427384865ec99f05c56536024c44d27cb4938197c92229ffa25525a402991e0",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv",
+              "contains": "constraint lower { x == idf(y); x == 0; }"
+            },
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv",
+              "contains": "if (!one.randomize()) failures[0]++;"
+            },
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.expected",
+              "contains": "width 1: at least 32 of 128 calls fail 1"
+            },
+            {
+              "file": "tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.expected",
+              "contains": "joint control failures 0, bad solutions 0"
             }
           ]
         }
@@ -506146,6 +506196,43 @@
               "contains": "a1 attempts started at: 5 35 65 75 95 105 115"
             }
           ]
+        },
+        {
+          "test": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+          "observation": "同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。 区別: スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a629339d10093851b5e8a69b3d80e177fd42de2a1ea2d42e1a9e9e34930a8580",
+          "evidence": [
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+              "contains": "always_passes: assert property (@(posedge clk) 1'b1) passes++;"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+              "contains": "#2 $vt_scoped_control(2);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.c",
+              "contains": "vpi_control(controls[step], scope);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.c",
+              "contains": "scope = vpi_handle_by_name((PLI_BYTE8 *)TOP \".left\", NULL);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "pass actions off in left: left=0/1 right=1/1"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "left off: left=1/2 right=3/3"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "pass actions off everywhere: left=2/4 right=4/5"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -506192,6 +506279,43 @@
             {
               "file": "tests/ch39/test_vpi_assertion_system_off_kill_on.expected",
               "contains": "u.a2 attempts started at: 5 35 65 75 95 105 115"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+          "observation": "同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。 区別: スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a629339d10093851b5e8a69b3d80e177fd42de2a1ea2d42e1a9e9e34930a8580",
+          "evidence": [
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+              "contains": "always_passes: assert property (@(posedge clk) 1'b1) passes++;"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+              "contains": "#2 $vt_scoped_control(2);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.c",
+              "contains": "vpi_control(controls[step], scope);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.c",
+              "contains": "scope = vpi_handle_by_name((PLI_BYTE8 *)TOP \".left\", NULL);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "pass actions off in left: left=0/1 right=1/1"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "left off: left=1/2 right=3/3"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "pass actions off everywhere: left=2/4 right=4/5"
             }
           ]
         }
@@ -506389,6 +506513,43 @@
             {
               "file": "tests/ch39/test_vpi_assertion_system_fail_action_controls_respect_scope.expected",
               "contains": "after global disable=1,2"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+          "observation": "同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。 区別: スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a629339d10093851b5e8a69b3d80e177fd42de2a1ea2d42e1a9e9e34930a8580",
+          "evidence": [
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+              "contains": "always_passes: assert property (@(posedge clk) 1'b1) passes++;"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.sv",
+              "contains": "#2 $vt_scoped_control(2);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.c",
+              "contains": "vpi_control(controls[step], scope);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.c",
+              "contains": "scope = vpi_handle_by_name((PLI_BYTE8 *)TOP \".left\", NULL);"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "pass actions off in left: left=0/1 right=1/1"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "left off: left=1/2 right=3/3"
+            },
+            {
+              "file": "tests/ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope.expected",
+              "contains": "pass actions off everywhere: left=2/4 right=4/5"
             }
           ]
         }

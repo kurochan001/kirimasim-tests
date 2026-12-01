@@ -27,7 +27,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 15 | [Interprocess synchronization and communication](ch15.md) | 218 | 133 |
 | 16 | [Assertions](ch16.md) | 883 | 197 |
 | 17 | [Checkers](ch17.md) | 142 | 27 |
-| 18 | [Constrained random value generation](ch18.md) | 302 | 57 |
+| 18 | [Constrained random value generation](ch18.md) | 303 | 57 |
 | 19 | [Functional coverage](ch19.md) | 260 | 50 |
 | 20 | [Utility system tasks and system functions](ch20.md) | 1061 | 730 |
 | 21 | [Input/output system tasks and system functions](ch21.md) | 1296 | 1020 |
@@ -48,5 +48,5 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 36 | [Programming language interface (PLI/VPI) overview](ch36.md) | 105 ||
 | 37 | [VPI object model diagrams](ch37.md) | 306 ||
 | 38 | [VPI routine definitions](ch38.md) | 278 | 84 |
-| 39 | [Assertion API](ch39.md) | 50 ||
+| 39 | [Assertion API](ch39.md) | 51 ||
 | 40 | [Code coverage control and API](ch40.md) | 46 ||

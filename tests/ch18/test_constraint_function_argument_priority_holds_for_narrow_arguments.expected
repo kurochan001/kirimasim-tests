@@ -1,0 +1,4 @@
+width 1: at least 32 of 128 calls fail 1
+width 2: at least 64 of 128 calls fail 1
+width 4: at least 96 of 128 calls fail 1
+joint control failures 0, bad solutions 0

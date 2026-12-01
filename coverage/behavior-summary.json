@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "6a33d8681b7e339794bc55e327928064e6da37c441ef8fe99d48117890e10e0e",
+  "registry_sha256": "b57e4da3ed8ec311186f4ea49e09c2faca8ba225e56712e4e145b7d1deb97f29",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23043,
-    "linked_test_files": 7434,
+    "suite_test_files": 23045,
+    "linked_test_files": 7436,
     "unlinked_test_files": 15609
   },
   "collective_requirement_count": 880,
@@ -42217,6 +42217,44 @@
           "unreviewed_oracle": 0,
           "stale": 3,
           "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "narrow-priority-scoped-controls-20261202-ghost.json",
+        "simulator": "ghost",
+        "version": "private build a6bccd89d849",
+        "generated_at": "2026-12-01T21:33:11.029906+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 5,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12327,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.0 (commit 4133d0dffc11), built with AppleClang 21.0.0.21000334",
+        "generated_at": "2026-12-01T21:32:31.923749+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 5,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12327,
           "unmapped": 0,
           "interpretation_pending": 0
         }

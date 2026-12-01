@@ -1,0 +1,21 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.0 (commit 4133d0dffc11), built with AppleClang 21.0.0.21000334",
+ "tests": {
+  "ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments": {
+   "status": "unsupported",
+   "reason": "system function randomize (not implemented yet)",
+   "inputs_sha256": "a427384865ec99f05c56536024c44d27cb4938197c92229ffa25525a402991e0"
+  },
+  "ch39/test_vpi_assertion_system_pass_and_off_controls_respect_scope": {
+   "status": "unsupported",
+   "reason": "kirimasim cannot load C code yet",
+   "inputs_sha256": "a629339d10093851b5e8a69b3d80e177fd42de2a1ea2d42e1a9e9e34930a8580"
+  }
+ },
+ "generated_at": "2026-12-01T21:32:31.923749+00:00",
+ "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+ "runner_changed": false,
+ "configuration": {}
+}

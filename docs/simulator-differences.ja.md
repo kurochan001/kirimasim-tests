@@ -1774,3 +1774,9 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 ## realの負のゼロ（2026-12-01）
 
 `ch6/test_real_unary_minus_zero_keeps_sign`で、Icarus Verilog 13.0は、実行時の`-zero`と、real変数の初期化子`-0.0`を正のゼロにします。§6.12はrealにCのdoubleの表現を与え、§11.4.3は単項マイナスがオペランドの符号を反転するとしています。realのパラメータ`-0.0`は符号を保ちます。Verilator 5.054は、seed 1・73の両方で期待どおりの出力でした。[保存した実行](../coverage/results/real-negative-zero-20261201-icarus13.json)
+
+<a id="narrow-function-argument-priority-20261202"></a>
+
+## 制約での狭い関数引数の優先度（Verilator 5.054）
+
+`ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments`で、Verilator 5.054は、seed 1・73の両方で、1・2・4ビットの引数のどの呼び出しも失敗させません。下位の制約を見て`y == 0`を選んでいます。§18.5.11は関数の乱数引数を先に、「下位の制約をまったく考えずに」解くので、`y`は値域全体から引かれ（§18.4.1）、0以外を引いた呼び出しは失敗します。テストは128回のうち32・64・96回以上の失敗を期待します。[テスト](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv)

@@ -1775,3 +1775,9 @@ The [waveform tests](wave-tests-20261201.md) read the VCD and FST dumps back wit
 ## Negative zero of a real (2026-12-01)
 
 In `ch6/test_real_unary_minus_zero_keeps_sign`, Icarus Verilog 13.0 gives the positive zero for `-zero` at run time and for the initializer `-0.0` of a real variable, although §6.12 gives a real the representation of a C double and §11.4.3 has unary minus negate its operand; the real parameter `-0.0` keeps its sign. Verilator 5.054 gives the expected output at seeds 1 and 73. [Saved run](../coverage/results/real-negative-zero-20261201-icarus13.json)
+
+<a id="narrow-function-argument-priority-20261202"></a>
+
+## Priority of a narrow function argument in a constraint (Verilator 5.054)
+
+In `ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments`, Verilator 5.054 never fails a call at seeds 1 and 73 for arguments of 1, 2 and 4 bits: it picks `y == 0` with the lower constraints in view. §18.5.11 solves a random function argument first, "without considering lower priority constraints at all", so `y` is drawn over all its values (§18.4.1) and a call fails whenever it is not 0; the test expects at least 32, 64 and 96 failures of 128 calls. [Test](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv)

@@ -1,0 +1,5 @@
+pass actions off in left: left=0/1 right=1/1
+pass actions on in left: left=1/2 right=2/2
+left off: left=1/2 right=3/3
+left on: left=2/3 right=4/4
+pass actions off everywhere: left=2/4 right=4/5
