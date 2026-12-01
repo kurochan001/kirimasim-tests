@@ -124,7 +124,7 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 
 ## Tests
 
-The twelve tests are written by hand in `tests/ch21/`; at this size a
+The thirteen tests are written by hand in `tests/ch21/`; at this size a
 generator in `generators/` was not needed. The last six, added later the same
 day, check boundaries that the VCD tests reading the file in the design leave
 open: those tests require only that every var type is one of the list of
@@ -145,6 +145,7 @@ decide and which parts are left to the tools.
 | [`test_wave_hierarchical_write_changes_one_instance`](../tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv) | A write through a hierarchical name changes one instance's variable, not the same variable of another instance | VCD, FST |
 | [`test_wave_interface_port_is_not_a_dumped_variable`](../tests/ch21/test_wave_interface_port_is_not_a_dumped_variable.sv) | An interface port is not dumped, and writes through it are dumped for the interface's variable | VCD, FST |
 | [`test_wave_automatic_block_variables_are_not_dumped`](../tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv) | Variables declared `automatic` in blocks of static procedures, a class handle among them, are not dumped; a `static` one is | VCD, FST |
+| [`test_wave_dumpon_dumps_values_written_through_hierarchical_names`](../tests/ch21/test_wave_dumpon_dumps_values_written_through_hierarchical_names.sv) | `$dumpon` dumps the values written while dumping was off, through a hierarchical name or a hierarchical task call as well as from inside the instance (added 2026-12-02) | VCD, FST |
 
 The fourth item of the FST note, that the VCD and the FST file of one design
 are the same apart from what only one format has, is checked by every test:
@@ -222,6 +223,44 @@ The simulation runners matched the standard output of all twelve tests on
 kirimasim and Ghost and of eight on Icarus Verilog 13.0. Six list
 `iverilog@13.0` in `:oracle:`, because Icarus Verilog 13.0 also wrote the
 expected VCD and FST files. The other six list `spec` only.
+
+<a id="results-2026-12-02"></a>
+
+## Results (2026-12-02)
+
+The thirteenth test was added on 2026-12-02, and all thirteen were run again
+on the builds of that day.
+
+| Test | kirimasim `4133d0df` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost, build of 2026-12-02 |
+| --- | --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | pass | pass | fail | pass |
+| `test_wave_values_four_state_and_real` | pass | pass | fail | pass |
+| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail | pass |
+| `test_wave_dump_limit_stops_changes` | pass | pass | fail (VCD) | pass |
+| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | pass |
+| `test_wave_alias_nets_share_values` | pass | fail (compile) | fail | pass |
+| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail | pass |
+| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail (VCD) | pass |
+| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail (VCD) | pass |
+| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail | pass |
+| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (compile) | fail | pass |
+| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (compile) | fail | pass |
+| `test_wave_dumpon_dumps_values_written_through_hierarchical_names` | pass | pass | fail | fail (VCD) |
+Records: [kirimasim](../coverage/wave/wave-20261202-kirimasim-4133d0df.json),
+[Icarus Verilog 13.0](../coverage/wave/wave-20261202-icarus13.json),
+[Verilator 5.054](../coverage/wave/wave-20261202-verilator5.054.json),
+[Ghost](../coverage/wave/wave-20261202-ghost-a6bccd89.json).
+
+- **kirimasim `4133d0df`** still writes the escaped instance name `\u.x` with
+  its ending white space in FST (kirimasim #147).
+- **Icarus Verilog 13.0** and **Verilator 5.054** give the same results as on
+  2026-12-01; Icarus Verilog matches the new test, so it lists
+  `iverilog@13.0`.
+- **Ghost** writes the new test's FST right, but its VCD keeps, after
+  `$dumpon`, the value that `first.v` had before `$dumpoff`: a write through
+  a hierarchical name while dumping is off does not reach the VCD writer,
+  although the simulation has the new value. This came with the fix of the
+  hierarchical-write issue and was reported as private issue #4093.
 
 <a id="not-covered"></a>
 

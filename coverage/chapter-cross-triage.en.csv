@@ -1122,9 +1122,9 @@ tests/ch40/test_vpi_coverage_assertion_counts.sv","The candidates and sources of
 21,Input/output system tasks and system functions,22,Compiler directives,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,84,"tests/ch4/test_delta_cycles.sv
 tests/gen/ch21/test_gen_cross_litfmt_fill_wh_fdisplay_macro.sv
 tests/gen/ch21/test_gen_cross_litfmt_negate_wh_swrite_macro.sv",Maintaining the planning and execution evidence of existing models.,,
-21,Input/output system tasks and system functions,23,Modules and hierarchy,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,99,"tests/ch21/test_evcd_explicit_port_range_from_internal_net.sv
-tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv
-tests/ch23/test_port_collapse_trireg_charge_strength.sv",Maintaining the planning and execution evidence of existing models.,,
+21,Input/output system tasks and system functions,23,Modules and hierarchy,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,100,"tests/ch21/test_evcd_explicit_port_range_from_internal_net.sv
+tests/ch21/test_wave_dumpon_dumps_values_written_through_hierarchical_names.sv
+tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv",Maintaining the planning and execution evidence of existing models.,,
 21,Input/output system tasks and system functions,24,Programs,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,26,"tests/ch21/test_wave_viewer_sensitive_names.sv
 tests/ch4/test_postponed_strobe_monitor_after_reactive_writes.sv
 tests/gen/ch24/test_gen_cross_progmod_child_inst_one_absolute_default_none_ignored.sv",Maintaining the planning and execution evidence of existing models.,,

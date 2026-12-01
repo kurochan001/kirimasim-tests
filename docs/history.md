@@ -1127,3 +1127,4 @@ The README describes only the current state, so the following text of README.md 
 ## 2026-12-02
 
 - A Ghost build after the fixes for the two remaining FST problems matches all twelve [waveform tests](wave-tests-20261201.md#results-2026-12-01) in both formats.
+- A thirteenth waveform test checks that `$dumpon` dumps values written while dumping was off through a hierarchical name or a hierarchical task call; kirimasim `4133d0df` and Icarus Verilog 13.0 match it ([results](wave-tests-20261201.md#results-2026-12-02)).

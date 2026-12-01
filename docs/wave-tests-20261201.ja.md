@@ -113,7 +113,7 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 
 ## テスト
 
-12本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
+13本は `tests/ch21/` に手で書きました。この本数なら `generators/` の生成器は要りませんでした。
 同じ日の後から加えた6本は、設計の中で VCD を読む既存のテストが確かめていない境界を見ます。
 既存のテストが求めるのは、var type が 21.7.2.1 の一覧のどれかであることだけで、`$dumpvars` の
 段数も 0 と 1 しか使っていません。
@@ -133,6 +133,7 @@ python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
 | [`test_wave_hierarchical_write_changes_one_instance`](../tests/ch21/test_wave_hierarchical_write_changes_one_instance.sv) | 階層名による代入は1つのインスタンスの変数だけを変え、別のインスタンスの同じ変数は変えない | VCD、FST |
 | [`test_wave_interface_port_is_not_a_dumped_variable`](../tests/ch21/test_wave_interface_port_is_not_a_dumped_variable.sv) | インターフェースのポートはダンプせず、ポートを通した書き込みはインターフェースの変数の変化としてダンプする | VCD、FST |
 | [`test_wave_automatic_block_variables_are_not_dumped`](../tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv) | static な手続きのブロックで `automatic` と宣言した変数（クラスハンドルを含む）はダンプせず、`static` の変数はダンプする | VCD、FST |
+| [`test_wave_dumpon_dumps_values_written_through_hierarchical_names`](../tests/ch21/test_wave_dumpon_dumps_values_written_through_hierarchical_names.sv) | ダンプを止めている間に、階層名や階層名でのタスク呼び出しで別のインスタンスから書いた値も、インスタンスの中で書いた値も、`$dumpon` がダンプする（2026-12-02 追加） | VCD、FST |
 
 FST のノートの4項目めの、同じ設計の VCD と FST が、一方の形式にしかない部分を除いて
 同じになることは、すべてのテストで確かめています。1つの期待値が両方のファイルに一致しなければならないからです。
@@ -199,6 +200,40 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 シミュレーションのランナーでは、kirimasim と Ghost が12本すべて、Icarus Verilog 13.0 が8本の
 標準出力に一致しました。そのうち6本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
 `:oracle:` に `iverilog@13.0` を挙げています。残りの6本は `spec` だけです。
+
+<a id="results-2026-12-02"></a>
+
+## 結果（2026-12-02）
+
+13本目のテストを 2026-12-02 に加え、13本すべてをその日のビルドで流し直しました。
+
+| テスト | kirimasim `4133d0df` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost（2026-12-02 のビルド） |
+| --- | --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 合格 |
+| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 合格 |
+| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 | 合格 |
+| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格（VCD） | 合格 |
+| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 合格 |
+| `test_wave_alias_nets_share_values` | 合格 | 不合格（コンパイル） | 不合格 | 合格 |
+| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 | 合格 |
+| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格（VCD） | 合格 |
+| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格（VCD） | 合格 |
+| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 | 合格 |
+| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（コンパイル） | 不合格 | 合格 |
+| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（コンパイル） | 不合格 | 合格 |
+| `test_wave_dumpon_dumps_values_written_through_hierarchical_names` | 合格 | 合格 | 不合格 | 不合格（VCD） |
+記録：[kirimasim](../coverage/wave/wave-20261202-kirimasim-4133d0df.json)、
+[Icarus Verilog 13.0](../coverage/wave/wave-20261202-icarus13.json)、
+[Verilator 5.054](../coverage/wave/wave-20261202-verilator5.054.json)、
+[Ghost](../coverage/wave/wave-20261202-ghost-a6bccd89.json)。
+
+- **kirimasim `4133d0df`** は、FST でまだエスケープしたインスタンス名 `\u.x` を名前を終える空白ごと書きます
+  （kirimasim #147）。
+- **Icarus Verilog 13.0** と **Verilator 5.054** の結果は 2026-12-01 と同じです。Icarus Verilog は新しいテストに
+  一致したので、`iverilog@13.0` を挙げています。
+- **Ghost** は新しいテストの FST を正しく書きますが、VCD では `$dumpon` の後も `first.v` に `$dumpoff` の前の値を
+  書きます。ダンプを止めている間に階層名で書いた値が VCD の書き手に届かず、シミュレーションの値は新しいままです。
+  階層名の書き込みの Issue を直した時に入ったもので、非公開 Issue #4093 として報告しました。
 
 <a id="not-covered"></a>
 
