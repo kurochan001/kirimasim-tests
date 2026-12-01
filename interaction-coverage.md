@@ -2337,8 +2337,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build c8db9a021ea7。
-- 実行日時: 2026-12-01T05:38:34.564770+00:00。
+- 環境: private build 76eee0624130。
+- 実行日時: 2026-12-01T09:58:09.753704+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2620,10 +2620,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 4/4。
   - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - array_reduction_constraint:
-  - 2因子の合格確認済み組合せ: 95/96。
-  - 3因子の合格確認済み組合せ: 37/40。
+  - 2因子の合格確認済み組合せ: 96/96。
+  - 3因子の合格確認済み組合せ: 40/40。
   - 必須ケース: 4/4。
-  - ケース状態: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 93/93。
   - 3因子の合格確認済み組合せ: 54/54。
@@ -2898,7 +2898,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/icarus.json
 
 - 環境: Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e)。
-- 実行日時: 2026-12-01T05:11:08.060144+00:00。
+- 実行日時: 2026-12-01T09:39:17.458030+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3458,7 +3458,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/kirimasim.json
 
 - 環境: kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0。
-- 実行日時: 2026-12-01T05:19:57.789873+00:00。
+- 実行日時: 2026-12-01T09:34:15.695556+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4017,8 +4017,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit 8f078873e71a)。
-- 実行日時: 2026-12-01T09:03:35.729714+00:00。
+- 環境: Lyra (commit c5472293f928)。
+- 実行日時: 2026-12-01T11:57:00.793512+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4577,8 +4577,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-469-gb90547e6。
-- 実行日時: 2026-12-01T07:28:29.716403+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-470-ge1f0587c。
+- 実行日時: 2026-12-01T09:52:02.930055+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。

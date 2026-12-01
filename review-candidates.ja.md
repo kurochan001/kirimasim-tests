@@ -8,11 +8,11 @@
 
 | シミュレータ | 版 | 時刻 | スイートのコミット |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e)` | 2026-12-01T09:08:19Z | `974102c4` |
-| Verilator | `Verilator 5.055 devel rev v5.054-469-gb90547e6` | 2026-12-01T09:08:19Z | `974102c4` |
-| kirimasim | `kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0` | 2026-12-01T09:08:19Z | `974102c4` |
-| Lyra | `Lyra (commit 8f078873e71a)` | 2026-12-01T09:08:19Z | `974102c4` |
-| Ghost | `private build c8db9a021ea7` | 2026-12-01T09:08:19Z | `974102c4` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e)` | 2026-12-01T11:57:30Z | `974102c4` |
+| Verilator | `Verilator 5.055 devel rev v5.054-470-ge1f0587c` | 2026-12-01T11:57:30Z | `974102c4` |
+| kirimasim | `kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0` | 2026-12-01T11:57:30Z | `974102c4` |
+| Lyra | `Lyra (commit c5472293f928)` | 2026-12-01T11:57:30Z | `974102c4` |
+| Ghost | `private build 76eee0624130` | 2026-12-01T11:57:30Z | `974102c4` |
 
 ## 件数
 
@@ -20,7 +20,7 @@
 | --- | ---: |
 | specのみで、Ghost・kirimasim・Lyraのすべてでfail | 22 |
 | specのみで、kirimasimだけがpass | 25 |
-| specのみで、どこでもpassしないその他のテスト | 34 |
+| specのみで、どこでもpassしないその他のテスト | 33 |
 | 固定版のoracleがあり、GhostとLyraの両方でfail | 6 |
 | 引用するテストがすべてspecのみの条項 | 255 |
 | 読み方が割れるテスト | 82 |
@@ -90,7 +90,6 @@
 | --- | --- |
 | [`ch14/test_illegal_clocking_cycle_delay_negative_integer`](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv) | `Ik Vk Ku Lf Gf` |
 | [`ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle`](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/tests/ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle.sv) | `Ik Vk Ku Lf Gf` |
-| [`ch18/test_constraint_function_priority_partition`](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/tests/ch18/test_constraint_function_priority_partition.sv) | `Ik Vk Ku Lf Gf` |
 | [`ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns`](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv) | `Ik Vk Ku Lf Gf` |
 | [`ch19/test_default_sequence_catches_first_unmatched_transition`](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/tests/ch19/test_default_sequence_catches_first_unmatched_transition.sv) | `Ik Vk Ku Lf Gf` |
 | [`ch20/test_stacktrace_resumed_task_context`](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/tests/ch20/test_stacktrace_resumed_task_context.sv) | `Ik Vk Kf Lu Gf` |

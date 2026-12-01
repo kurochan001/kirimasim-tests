@@ -6,8 +6,8 @@ The [list of differences](https://github.com/kurochan001/kirimasim-tests/blob/97
 
 | Simulator | Version of the run | Run (UTC) | Suite | Named tests | Still differ | Now match | Not run |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e) | 2026-12-01 09:08 | [`974102c`](https://github.com/kurochan001/kirimasim-tests/commit/974102c4aa2ee6ab28802d19aea24a26913f2c3b) | 253 | 207 | 46 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-469-gb90547e6 | 2026-12-01 09:08 | [`974102c`](https://github.com/kurochan001/kirimasim-tests/commit/974102c4aa2ee6ab28802d19aea24a26913f2c3b) | 647 | 561 | 86 | 0 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e) | 2026-12-01 11:57 | [`974102c`](https://github.com/kurochan001/kirimasim-tests/commit/974102c4aa2ee6ab28802d19aea24a26913f2c3b) | 253 | 207 | 46 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-470-ge1f0587c | 2026-12-01 11:57 | [`974102c`](https://github.com/kurochan001/kirimasim-tests/commit/974102c4aa2ee6ab28802d19aea24a26913f2c3b) | 647 | 561 | 86 | 0 |
 
 Named tests counts each test once per simulator. Patterns and the items under "To check in the list" are not in these counts.
 

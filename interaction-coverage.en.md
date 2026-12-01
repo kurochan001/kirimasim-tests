@@ -2337,8 +2337,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build c8db9a021ea7.
-- Execution timestamp: 2026-12-01T05:38:34.564770+00:00.
+- Environment: private build 76eee0624130.
+- Execution timestamp: 2026-12-01T09:58:09.753704+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2620,10 +2620,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 4/4.
   - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - array_reduction_constraint:
-  - The confirmed combination of the 2 factor: 95/96.
-  - The confirmed combination of the 3 factor: 37/40.
+  - The confirmed combination of the 2 factor: 96/96.
+  - The confirmed combination of the 3 factor: 40/40.
   - Mandatory case: 4/4.
-  - Case statuses: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 93/93.
   - The confirmed combination of the 3 factor: 54/54.
@@ -2898,7 +2898,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 ### results/icarus.json
 
 - Environment: Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e).
-- Execution timestamp: 2026-12-01T05:11:08.060144+00:00.
+- Execution timestamp: 2026-12-01T09:39:17.458030+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3458,7 +3458,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 ### results/kirimasim.json
 
 - Environment: kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-01T05:19:57.789873+00:00.
+- Execution timestamp: 2026-12-01T09:34:15.695556+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -4017,8 +4017,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit 8f078873e71a).
-- Execution timestamp: 2026-12-01T09:03:35.729714+00:00.
+- Environment: Lyra (commit c5472293f928).
+- Execution timestamp: 2026-12-01T11:57:00.793512+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4577,8 +4577,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-469-gb90547e6.
-- Execution timestamp: 2026-12-01T07:28:29.716403+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-470-ge1f0587c.
+- Execution timestamp: 2026-12-01T09:52:02.930055+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.

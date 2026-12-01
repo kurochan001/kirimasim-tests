@@ -65211,8 +65211,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build c8db9a021ea7",
-      "generated_at": "2026-12-01T05:38:34.564770+00:00",
+      "version": "private build 76eee0624130",
+      "generated_at": "2026-12-01T09:58:09.753704+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -66947,8 +66947,8 @@
         },
         "array_reduction_constraint": {
           "case_statuses": {
-            "pass": 12,
-            "fail": 1,
+            "pass": 13,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -66956,14 +66956,14 @@
           },
           "coverage": {
             "2": {
-              "passed": 95,
+              "passed": 96,
               "total": 96,
-              "missing": 1
+              "missing": 0
             },
             "3": {
-              "passed": 37,
+              "passed": 40,
               "total": 40,
-              "missing": 3
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
@@ -66973,7 +66973,7 @@
             "tests/gen/ch18/test_gen_cross_randreduce_33_signed_dynamic_sum_wide_2_sat_fail_sat.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "associative_array_queries": {
           "case_statuses": {
@@ -68763,7 +68763,7 @@
       "source": "results/icarus.json",
       "simulator": "icarus",
       "version": "Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e)",
-      "generated_at": "2026-12-01T05:11:08.060144+00:00",
+      "generated_at": "2026-12-01T09:39:17.458030+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -72314,7 +72314,7 @@
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
       "version": "kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0",
-      "generated_at": "2026-12-01T05:19:57.789873+00:00",
+      "generated_at": "2026-12-01T09:34:15.695556+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -75864,8 +75864,8 @@
     {
       "source": "results/lyra.json",
       "simulator": "lyra",
-      "version": "Lyra (commit 8f078873e71a)",
-      "generated_at": "2026-12-01T09:03:35.729714+00:00",
+      "version": "Lyra (commit c5472293f928)",
+      "generated_at": "2026-12-01T11:57:00.793512+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -79415,8 +79415,8 @@
     {
       "source": "results/verilator.json",
       "simulator": "verilator",
-      "version": "Verilator 5.055 devel rev v5.054-469-gb90547e6",
-      "generated_at": "2026-12-01T07:28:29.716403+00:00",
+      "version": "Verilator 5.055 devel rev v5.054-470-ge1f0587c",
+      "generated_at": "2026-12-01T09:52:02.930055+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
