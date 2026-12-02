@@ -124,6 +124,10 @@
 - `class-string-containers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:25:36.624228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `class-typed-queues-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T06:06:45.802538+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `class-typed-queues-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T06:06:36.969275+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `class-typed-queues-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:41.412316+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `class-typed-queues-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:45.678054+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `config-expansion-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T13:14:43.443698+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-ghost-strict.json`: `private build 698058bc29ba` / `2026-11-23T12:19:55.008109+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -10462,6 +10466,7 @@ bit 選択や部分選択は実変数ではできない。
 
 - [test_real_ieee754_double_and_realtime.sv](../tests/ch6/test_real_ieee754_double_and_realtime.sv): 1.0, -2.5, 0.1+0.2, 1.0+2**-52, 最大の double, 最小の非正規数を real に入れ、$realtobits のビット (3ff0000000000000 など) と、DPI で受け取った C の double を memcpy したビットが全て一致する ('same in C 1')。C がビットから作った double (3ff0000000000001, 3fb999999999999a) も SV の 1.0+2**-52 と 0.1 に等しい。 区別: real を C の double と異なる形式（例えば精度の低い形式や独自の内部表現）で持つ実装では、1.0+2**-52 が 1.0 に丸められて 3ff0000000000000 になる、最小非正規数が 0 になる、あるいは C 側のビットと一致せず 'same in C 0' になる。
 - [test_real_unary_minus_zero_keeps_sign.sv](../tests/ch6/test_real_unary_minus_zero_keeps_sign.sv): 単項マイナスと負数との積で作った real のゼロが、C の double と同じく負のゼロ（$realtobits で 8000000000000000）になることを、変数の初期化子、real のパラメータ、実行時の式の三か所で照合し、負と正のゼロの和は正のゼロ（0000000000000000）、両者の比較は等しいことも確かめる。 区別: real を符号付きゼロを持たない形式で扱う実装や、定数の評価で符号を落とす実装では、いずれかの値が 0000000000000000 になる。
+- [test_class_property_queue_initializers_keep_element_types.sv](../tests/ch8/test_class_property_queue_initializers_keep_element_types.sv): クラスのインスタンスプロパティにしたreal・shortreal・列挙・byte・構造体のキューに初期化子を置き、二つのオブジェクトで要素の値と型の性質（実数の小数部、列挙の名前、構造体のメンバー）を照合し、初期化子付きのrealのキューにあとでpush_backした要素、あとで詰めたrealのキューのプロパティ、moduleのrealのキューを対照にする。 区別: 初期化子付きのキューのプロパティの要素の型を失う実装では、実数が整数に丸められる。
 
 ### SV2023-6.12-EXTRACT-REAL-OPERATORS
 
@@ -18604,6 +18609,7 @@ unpacked位置配列は，一定時間のエンドポイント挿入／削除と
 規定の性質: `definition`。
 
 - [test_queue_edge_2.sv](../tests/ch7/test_queue_edge_2.sv): int q\[$\]が空(size0)から両端への追加・除去で伸縮し、push_front後の先頭がq\[0\]=5、'{100,200,300,400}代入後はq\[2\]=300、最後の要素q\[$\]=400、q\[size-2\]=300と、位置0が先頭・$が末尾の序数添字で参照できることを比較する。 区別: $を末尾以外(例: size)に解釈する、あるいは添字0を末尾側とする誤実装ではq\[$\]!=400やq\[0\]!=5となりFAIL行が出て、期待出力 'PASS: Queue edge cases' と一致しない。両端の追加除去でサイズが変わらなければsize比較が失敗する。
+- [test_class_property_queue_initializers_keep_element_types.sv](../tests/ch8/test_class_property_queue_initializers_keep_element_types.sv): クラスのインスタンスプロパティにしたreal・shortreal・列挙・byte・構造体のキューに初期化子を置き、二つのオブジェクトで要素の値と型の性質（実数の小数部、列挙の名前、構造体のメンバー）を照合し、初期化子付きのrealのキューにあとでpush_backした要素、あとで詰めたrealのキューのプロパティ、moduleのrealのキューを対照にする。 区別: 初期化子付きのキューのプロパティの要素の型を失う実装では、実数が整数に丸められる。
 
 ### SV2023-7.10-EXTRACT-QUEUE-DIMENSION
 
@@ -20593,6 +20599,7 @@ new は関数でありブロックできないので、コンストラクタの�
 - [test_class_property_init_after_base_constructor.sv](../tests/ch8/test_class_property_init_after_base_constructor.sv): base_cのコンストラクタ本体の先頭で、宣言初期値10の b1、初期値なしの int b2・logic \[3:0\] b3、初期値"init"の b4 を記録して 10 / 0 / xxxx / init、本体で b1=11 とした後、derived_c の d1 = b1 + 1 が super.new() 完了後に初期化されて12、d2 の初期値7がコンストラクタ本体で読まれてから8になることを表示する。 区別: プロパティの初期化を本体の後に行う誤実装では b1 が10に戻り(b1=11 が崩れ)、派生クラスのプロパティを super.new() より前に初期化する誤実装では d1 が11になり、初期値なしの4-stateプロパティに0を与える誤実装では b3=xxxx が0000になる。
 - [test_class_property_initializers_of_containers_and_structures.sv](../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv): クラスのstaticプロパティとインスタンスプロパティに、キュー・動的配列・intとstringをキーにする連想配列のリテラル・名前付き代入パターンによるアンパック構造体・固定配列の初期化子を置き、staticプロパティはオブジェクトを作る前にクラス名から、作った後にハンドルから読み、インスタンスプロパティは一つ目のオブジェクトを変えた後に二つ目のオブジェクトで読んで、要素数・num()・要素の値を照合する。 区別: プロパティの初期化子を落とす実装では、要素数や num() が0になるか、メンバーが既定値のままになる。
 - [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。
+- [test_class_property_queue_initializers_keep_element_types.sv](../tests/ch8/test_class_property_queue_initializers_keep_element_types.sv): クラスのインスタンスプロパティにしたreal・shortreal・列挙・byte・構造体のキューに初期化子を置き、二つのオブジェクトで要素の値と型の性質（実数の小数部、列挙の名前、構造体のメンバー）を照合し、初期化子付きのrealのキューにあとでpush_backした要素、あとで詰めたrealのキューのプロパティ、moduleのrealのキューを対照にする。 区別: 初期化子付きのキューのプロパティの要素の型を失う実装では、実数が整数に丸められる。
 
 ### SV2023-8.7-EXTRACT-UNTYPED-TARGET-TYPE
 

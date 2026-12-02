@@ -1,0 +1,16 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch8/test_class_property_queue_initializers_keep_element_types": {
+   "status": "unsupported",
+   "reason": "type 'struct{int x;string tag;}typed_queues::s$1' (not implemented yet)",
+   "inputs_sha256": "a1d458a3ed6cd35c0c963af3ae210cd51b17730f78968a6e3a1f3ab2535ec176"
+  }
+ },
+ "generated_at": "2026-12-02T06:06:36.969275+00:00",
+ "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+ "runner_changed": false,
+ "configuration": {}
+}

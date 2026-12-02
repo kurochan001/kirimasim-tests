@@ -26796,6 +26796,7 @@
     "Tasks and functions of an interface change and query the interface's own queue with ZXQPH0QXZ , ZXQPH1QXZ , insert, delete and size, and the module that calls them sees the queue they left": "interfaceのtaskとfunctionは、ZXQPH0QXZ・ZXQPH1QXZ・insert・delete・sizeでinterface自身のキューを変えたり調べたりし、それを呼んだmoduleにはそのキューの状態が見える",
     "Array reduction and ordering methods and string methods applied to variables of an interface give the same results inside an interface function and through the instance name as on module variables": "interfaceの変数に適用した配列の縮約・順序のメソッドと文字列のメソッドは、interfaceの関数の中でもインスタンス名を通しても、moduleの変数に適用したときと同じ結果になる",
     "The elements of string queues and dynamic arrays held in class properties, initialized or filled later, are strings whose len, toupper and copies give their full text": "クラスのプロパティにした文字列のキューと動的配列の要素は、初期化したものもあとで詰めたものも文字列であり、len・toupper・写しはその全体の文字列を与える",
-    "putc changes, and getc, len and toupper read, a string that is an element of a fixed array, a queue or a dynamic array, or a member of an ZXQPH0QXZ structure, as they do a string variable": "固定配列・キュー・動的配列の要素やZXQPH0QXZの構造体のメンバーである文字列も、文字列変数と同じく、putcで変わり、getc・len・toupperで読める"
+    "putc changes, and getc, len and toupper read, a string that is an element of a fixed array, a queue or a dynamic array, or a member of an ZXQPH0QXZ structure, as they do a string variable": "固定配列・キュー・動的配列の要素やZXQPH0QXZの構造体のメンバーである文字列も、文字列変数と同じく、putcで変わり、getc・len・toupperで読める",
+    "The elements of initialized queue properties of a class keep the element type of the queue, real, ZXQPH0QXZ , enumeration, ZXQPH1QXZ or structure, in each new object and in elements pushed later": "初期化子を持つクラスのキューのプロパティの要素は、新しいオブジェクトごとにも、あとで追加した要素でも、キューの要素の型（real・ZXQPH0QXZ・列挙・ZXQPH1QXZ・構造体）を保つ"
   }
 }

@@ -4,7 +4,7 @@
 
 [English](ch8.md) / [日本語](ch8.ja.md)
 
-[すべての章](README.ja.md) .テストは647本で、そのうち266本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは648本で、そのうち266本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -95,6 +95,7 @@
 | [`test_class_new_args`](../../tests/ch8/test_class_new_args.sv) |テスト: 様々な引数タイプを持つクラス構造子| 8.7 13.5.3 | Verilator 5.052 ||
 | [`test_class_property_before_initializer_observation`](../../tests/ch8/test_class_property_before_initializer_observation.sv) |派生クラスのプロパティの初期化前に基底コンストラクタへ渡る引数を観測する| 8.7 | Icarus Verilog 13.0 ||
 | [`test_class_property_init_after_base_constructor`](../../tests/ch8/test_class_property_init_after_base_constructor.sv) |クラスのプロパティは、ベース構造子が返ってきて、 構造子の残りが実行される前に、 宣言された初期値またはデフォルト値を取得します。| 8.7 8.15 | Icarus Verilog 13.0 | x/z |
+| [`test_class_property_queue_initializers_keep_element_types`](../../tests/ch8/test_class_property_queue_initializers_keep_element_types.sv) |初期化子を持つクラスのキューのプロパティの要素は、新しいオブジェクトごとにも、あとで追加した要素でも、キューの要素の型（real・shortreal・列挙・byte・構造体）を保つ| 8.7 7.10 7.10.2.7 6.12 6.19 7.2 | Verilator 5.054 ||
 | [`test_class_property_string_containers_hold_full_strings`](../../tests/ch8/test_class_property_string_containers_hold_full_strings.sv) |クラスのプロパティにした文字列のキューと動的配列の要素は、初期化したものもあとで詰めたものも文字列であり、len・toupper・写しはその全体の文字列を与える| 8.7 8.9 6.16 6.16.1 6.16.4 7.5 7.10 | Verilator 5.054 ||
 | [`test_illegal_constructor_delay_control`](../../tests/ch8/test_illegal_constructor_delay_control.sv) |new は関数で、ブロックしてはならないので、クラスのコンストラクタは遅延制御を含められない| 8.7 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_constructor_event_control`](../../tests/ch8/test_illegal_constructor_event_control.sv) |new は関数で、ブロックしてはならないので、クラスのコンストラクタはイベント制御を含められない| 8.7 | Icarus Verilog 13.0 |規格違反の設計|

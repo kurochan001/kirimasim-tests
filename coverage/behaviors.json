@@ -35707,6 +35707,31 @@
               "contains": "product=8000000000000000 sum=0000000000000000 equal=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+          "observation": "クラスのインスタンスプロパティにしたreal・shortreal・列挙・byte・構造体のキューに初期化子を置き、二つのオブジェクトで要素の値と型の性質（実数の小数部、列挙の名前、構造体のメンバー）を照合し、初期化子付きのrealのキューにあとでpush_backした要素、あとで詰めたrealのキューのプロパティ、moduleのrealのキューを対照にする。 区別: 初期化子付きのキューのプロパティの要素の型を失う実装では、実数が整数に丸められる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a1d458a3ed6cd35c0c963af3ae210cd51b17730f78968a6e3a1f3ab2535ec176",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+              "contains": "  real reals [$] = {1.5, -2.25};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+              "contains": "    first.reals.push_back(3.125);"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.expected",
+              "contains": "real: 1.500 -2.250 pushed=3.125 filled=-0.500 control=-2.250"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.expected",
+              "contains": "shortreal: 0.75 enum: MID HIGH byte: AB"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -69542,6 +69567,31 @@
               "contains": "PASS: Queue edge cases"
             }
           ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+          "observation": "クラスのインスタンスプロパティにしたreal・shortreal・列挙・byte・構造体のキューに初期化子を置き、二つのオブジェクトで要素の値と型の性質（実数の小数部、列挙の名前、構造体のメンバー）を照合し、初期化子付きのrealのキューにあとでpush_backした要素、あとで詰めたrealのキューのプロパティ、moduleのrealのキューを対照にする。 区別: 初期化子付きのキューのプロパティの要素の型を失う実装では、実数が整数に丸められる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a1d458a3ed6cd35c0c963af3ae210cd51b17730f78968a6e3a1f3ab2535ec176",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+              "contains": "  real reals [$] = {1.5, -2.25};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+              "contains": "    first.reals.push_back(3.125);"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.expected",
+              "contains": "real: 1.500 -2.250 pushed=3.125 filled=-0.500 control=-2.250"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.expected",
+              "contains": "shortreal: 0.75 enum: MID HIGH byte: AB"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -79650,6 +79700,31 @@
             {
               "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
               "contains": "pushed later: len=4 upper=TUVW"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+          "observation": "クラスのインスタンスプロパティにしたreal・shortreal・列挙・byte・構造体のキューに初期化子を置き、二つのオブジェクトで要素の値と型の性質（実数の小数部、列挙の名前、構造体のメンバー）を照合し、初期化子付きのrealのキューにあとでpush_backした要素、あとで詰めたrealのキューのプロパティ、moduleのrealのキューを対照にする。 区別: 初期化子付きのキューのプロパティの要素の型を失う実装では、実数が整数に丸められる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a1d458a3ed6cd35c0c963af3ae210cd51b17730f78968a6e3a1f3ab2535ec176",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+              "contains": "  real reals [$] = {1.5, -2.25};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.sv",
+              "contains": "    first.reals.push_back(3.125);"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.expected",
+              "contains": "real: 1.500 -2.250 pushed=3.125 filled=-0.500 control=-2.250"
+            },
+            {
+              "file": "tests/ch8/test_class_property_queue_initializers_keep_element_types.expected",
+              "contains": "shortreal: 0.75 enum: MID HIGH byte: AB"
             }
           ]
         }
