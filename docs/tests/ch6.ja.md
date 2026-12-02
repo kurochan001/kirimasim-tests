@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1876本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1877本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -305,6 +305,7 @@
 | [`test_string_substr`](../../tests/ch6/test_string_substr.sv) |テスト: 文字列の下位メソッド| 6.16.1 6.16.8 | Icarus Verilog 13.0 ||
 | [`test_illegal_string_putc_result_assigned`](../../tests/ch6/test_illegal_string_putc_result_assigned.sv) |文字列のメソッド putc は void を返すので、その呼び出しを代入の右辺にはできない| 6.16.2 13.4.1 |規格のみ|規格違反の設計|
 | [`test_illegal_string_putc_result_in_expression`](../../tests/ch6/test_illegal_string_putc_result_in_expression.sv) |文字列のメソッド putc は void を返すので、その呼び出しを演算子のオペランドにはできない| 6.16.2 13.4.1 |規格のみ|規格違反の設計|
+| [`test_string_methods_on_array_elements_and_structure_members`](../../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv) |固定配列・キュー・動的配列の要素やunpackedの構造体のメンバーである文字列も、文字列変数と同じく、putcで変わり、getc・len・toupperで読める| 6.16.2 6.16 6.16.3 6.16.1 6.16.4 7.2 7.4 7.5 7.10 |規格のみ||
 | [`test_string_putc`](../../tests/ch6/test_string_putc.sv) |テスト文字列 putc| 6.16.2 | Verilator 5.052 ||
 | [`test_string_putc_2`](../../tests/ch6/test_string_putc_2.sv) |テスト: 文字列プット法| 6.16.2 | Verilator 5.052 ||
 | [`test_string_putc_getc`](../../tests/ch6/test_string_putc_getc.sv) |文字列データタイプ| 6.16.2 6.16.3 | Verilator 5.052 ||

@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1876 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1877 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -305,6 +305,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_string_substr`](../../tests/ch6/test_string_substr.sv) | Test: String substr method | 6.16.1 6.16.8 | Icarus Verilog 13.0 ||
 | [`test_illegal_string_putc_result_assigned`](../../tests/ch6/test_illegal_string_putc_result_assigned.sv) | the string method putc returns void, so a call of it cannot be the right-hand side of an assignment | 6.16.2 13.4.1 | standard only | illegal design |
 | [`test_illegal_string_putc_result_in_expression`](../../tests/ch6/test_illegal_string_putc_result_in_expression.sv) | the string method putc returns void, so a call of it cannot be an operand of an operator | 6.16.2 13.4.1 | standard only | illegal design |
+| [`test_string_methods_on_array_elements_and_structure_members`](../../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv) | putc changes, and getc, len and toupper read, a string that is an element of a fixed array, a queue or a dynamic array, or a member of an unpacked structure, as they do a string variable | 6.16.2 6.16 6.16.3 6.16.1 6.16.4 7.2 7.4 7.5 7.10 | standard only ||
 | [`test_string_putc`](../../tests/ch6/test_string_putc.sv) | Test string putc | 6.16.2 | Verilator 5.052 ||
 | [`test_string_putc_2`](../../tests/ch6/test_string_putc_2.sv) | Test: String putc method | 6.16.2 | Verilator 5.052 ||
 | [`test_string_putc_getc`](../../tests/ch6/test_string_putc_getc.sv) | String data type | 6.16.2 6.16.3 | Verilator 5.052 ||

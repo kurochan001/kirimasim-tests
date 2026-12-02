@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "468d18ee55f0a84502d5290bec3dd8fcdd515e83a6dae136f59e332d27b5c5d3",
+  "registry_sha256": "c2942c964806abe3e14598c9f116217f657baecd7e6c4186b89877ca7e03be89",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23064,
-    "linked_test_files": 7445,
+    "suite_test_files": 23065,
+    "linked_test_files": 7446,
     "unlinked_test_files": 15619
   },
   "collective_requirement_count": 880,
@@ -54850,6 +54850,50 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12326,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "string-element-methods-20261202-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 8c8387128de7",
+        "generated_at": "2026-12-02T05:44:49.393240+00:00",
+        "executed": [
+          "SV2023-6.16-EXTRACT-STRING-METHOD-DOT",
+          "SV2023-6.16.2-EXTRACT-REPLACE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12330,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "string-element-methods-20261202-kirimasim-78813921.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-02T05:44:49.288869+00:00",
+        "executed": [
+          "SV2023-6.16-EXTRACT-STRING-METHOD-DOT",
+          "SV2023-6.16.2-EXTRACT-REPLACE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12330,
           "unmapped": 0,
           "interpretation_pending": 0
         }

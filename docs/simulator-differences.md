@@ -1781,3 +1781,9 @@ In `ch6/test_real_unary_minus_zero_keeps_sign`, Icarus Verilog 13.0 gives the po
 ## Priority of a narrow function argument in a constraint (Verilator 5.054)
 
 In `ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments`, Verilator 5.054 never fails a call at seeds 1 and 73 for arguments of 1, 2 and 4 bits: it picks `y == 0` with the lower constraints in view. §18.5.11 solves a random function argument first, "without considering lower priority constraints at all", so `y` is drawn over all its values (§18.4.1) and a call fails whenever it is not 0; the test expects at least 32, 64 and 96 failures of 128 calls. [Test](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv)
+
+<a id="string-element-methods-20261202"></a>
+
+## String methods on array elements and structure members (2026-12-02)
+
+In `ch6/test_string_methods_on_array_elements_and_structure_members`, Icarus Verilog 13.0 rejects `putc` called on an element of a string array as an enable of an unknown task, and Verilator 5.054 stops with an internal error (`AstNode is not of expected type, but instead has type 'ARRAYSEL'`) on the same call. §6.16 lets the string methods apply to any string expression with the dot notation, and §6.16.2 has `putc` replace a character of its receiver. Icarus Verilog 13.0 also has no unpacked structures. [Test](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv)

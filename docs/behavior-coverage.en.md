@@ -1120,6 +1120,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `strength-events-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T01:33:42.310174+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:41.184186+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:42.187059+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `string-element-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:44:49.393240+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `string-element-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:44:49.288869+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:56:47.861496+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T04:56:47.816145+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -11368,6 +11370,7 @@ Acceptance criterion: A string method is invoked using the dot method notation.
 Normative role: `definition`。
 
 - [test_string_methods.sv](../tests/ch6/test_string_methods.sv): Invokes len, case conversion, substring, getc and putc through the string receiver dot notation and observes results.
+- [test_string_methods_on_array_elements_and_structure_members.sv](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv): putc replaces 1 character of strings that are elements of a fixed array, a queue and a dynamic array and a member of an unpacked structure; getc, len and toupper read them, and the same calls on a string variable are the control. Distinguishing observation: In an implementation that cannot use an element or a member as the receiver of a method, putc changes a copy and leaves the original string, or the call is rejected.
 
 ### SV2023-6.16-EXTRACT-STRING-NO-FIXED-TRUNCATION
 
@@ -11467,6 +11470,7 @@ Normative role: `mandatory`。
 - [test_string_putc_2.sv](../tests/ch6/test_string_putc_2.sv): First, last and middle positions receive nonzero ASCII replacements; exact receiver strings are checked after each call.
 - [test_string_putc.sv](../tests/ch6/test_string_putc.sv): Checks nonzero character replacement at first, middle and last valid positions; invalid-index and zero-character rules are not inferred.
 - [test_string_putc_getc.sv](../tests/ch6/test_string_putc_getc.sv): Checks nonzero character replacement at first, middle and last valid positions; invalid-index and zero-character rules are not inferred.
+- [test_string_methods_on_array_elements_and_structure_members.sv](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv): putc replaces 1 character of strings that are elements of a fixed array, a queue and a dynamic array and a member of an unpacked structure; getc, len and toupper read them, and the same calls on a string variable are the control. Distinguishing observation: In an implementation that cannot use an element or a member as the receiver of a method, putc changes a copy and leaves the original string, or the call is rejected.
 
 ### SV2023-6.16.2-EXTRACT-SIGNATURE
 

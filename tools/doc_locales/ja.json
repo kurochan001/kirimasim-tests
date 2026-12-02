@@ -26795,6 +26795,7 @@
     "A package variable of an ZXQPH0QXZ structure type whose members are a queue, a dynamic array, a string and a nested structure starts with every member of its initializer, as the same variable in a module does": "キュー・動的配列・文字列・入れ子の構造体をメンバーに持つZXQPH0QXZの構造体型のパッケージ変数は、moduleに置いた同じ変数と同じく、初期化子のすべてのメンバーの値から始まる",
     "Tasks and functions of an interface change and query the interface's own queue with ZXQPH0QXZ , ZXQPH1QXZ , insert, delete and size, and the module that calls them sees the queue they left": "interfaceのtaskとfunctionは、ZXQPH0QXZ・ZXQPH1QXZ・insert・delete・sizeでinterface自身のキューを変えたり調べたりし、それを呼んだmoduleにはそのキューの状態が見える",
     "Array reduction and ordering methods and string methods applied to variables of an interface give the same results inside an interface function and through the instance name as on module variables": "interfaceの変数に適用した配列の縮約・順序のメソッドと文字列のメソッドは、interfaceの関数の中でもインスタンス名を通しても、moduleの変数に適用したときと同じ結果になる",
-    "The elements of string queues and dynamic arrays held in class properties, initialized or filled later, are strings whose len, toupper and copies give their full text": "クラスのプロパティにした文字列のキューと動的配列の要素は、初期化したものもあとで詰めたものも文字列であり、len・toupper・写しはその全体の文字列を与える"
+    "The elements of string queues and dynamic arrays held in class properties, initialized or filled later, are strings whose len, toupper and copies give their full text": "クラスのプロパティにした文字列のキューと動的配列の要素は、初期化したものもあとで詰めたものも文字列であり、len・toupper・写しはその全体の文字列を与える",
+    "putc changes, and getc, len and toupper read, a string that is an element of a fixed array, a queue or a dynamic array, or a member of an ZXQPH0QXZ structure, as they do a string variable": "固定配列・キュー・動的配列の要素やZXQPH0QXZの構造体のメンバーである文字列も、文字列変数と同じく、putcで変わり、getc・len・toupperで読める"
   }
 }

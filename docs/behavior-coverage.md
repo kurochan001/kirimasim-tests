@@ -1120,6 +1120,8 @@
 - `strength-events-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T01:33:42.310174+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `strength-events-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:41.184186+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `strength-events-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:42.187059+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `string-element-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:44:49.393240+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `string-element-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:44:49.288869+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:56:47.861496+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T04:56:47.816145+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
@@ -11368,6 +11370,7 @@ packed bit 文字列の整数表現は，文字列変数とは異なる。
 規定の性質: `definition`。
 
 - [test_string_methods.sv](../tests/ch6/test_string_methods.sv)：文字列受信ドット記法を通して，len，大文字変換，サブ文字列，getc，putcを呼び出し，結果を観察する。
+- [test_string_methods_on_array_elements_and_structure_members.sv](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv): 固定配列・キュー・動的配列の要素と、アンパック構造体のメンバーである文字列にputcで1文字を置き換え、getc・len・toupperで読んで、文字列変数への同じ呼出しを対照として照合する。 区別: 要素やメンバーをメソッドの受け手として扱えない実装では、putcが写しを変えて元の文字列が変わらないか、呼出しを受け付けない。
 
 ### SV2023-6.16-EXTRACT-STRING-NO-FIXED-TRUNCATION
 
@@ -11467,6 +11470,7 @@ putc(i,c) は i が範囲内で c がゼロでないときに i を置き換え�
 - [test_string_putc_2.sv](../tests/ch6/test_string_putc_2.sv): ASCII 置換は最初の、最後の、中間の位置に非ゼロで与えられます。受信者の正確な文字列は 毎回の通話後にチェックされます
 - [test_string_putc.sv](../tests/ch6/test_string_putc.sv): ゼロ以外の文字の置換を最初、中、最後の有効な位置でチェックします。無効なインデックスとゼロ文字のルールは推論されません。
 - [test_string_putc_getc.sv](../tests/ch6/test_string_putc_getc.sv): ゼロ以外の文字の置換を最初、中、最後の有効な位置でチェックします。無効なインデックスとゼロ文字のルールは推論されません。
+- [test_string_methods_on_array_elements_and_structure_members.sv](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv): 固定配列・キュー・動的配列の要素と、アンパック構造体のメンバーである文字列にputcで1文字を置き換え、getc・len・toupperで読んで、文字列変数への同じ呼出しを対照として照合する。 区別: 要素やメンバーをメソッドの受け手として扱えない実装では、putcが写しを変えて元の文字列が変わらないか、呼出しを受け付けない。
 
 ### SV2023-6.16.2-EXTRACT-SIGNATURE
 

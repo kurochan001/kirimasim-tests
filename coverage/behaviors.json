@@ -39310,6 +39310,31 @@
               "contains": "PASS: len() = 11"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv",
+          "observation": "固定配列・キュー・動的配列の要素と、アンパック構造体のメンバーである文字列にputcで1文字を置き換え、getc・len・toupperで読んで、文字列変数への同じ呼出しを対照として照合する。 区別: 要素やメンバーをメソッドの受け手として扱えない実装では、putcが写しを変えて元の文字列が変わらないか、呼出しを受け付けない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "f07b985b87a8feecfe74ccc65294a84ecb771176a724639d9667dd0a3817ed9c",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv",
+              "contains": "    fixed[1].putc(0, \"T\");"
+            },
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv",
+              "contains": "    record.name.putc(2, \"d\");"
+            },
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.expected",
+              "contains": "putc: Two bXb xZ red control=Two"
+            },
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.expected",
+              "contains": "getc=105 len=3 3 upper=ONE RED"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -39683,6 +39708,31 @@
             {
               "file": "tests/ch6/test_string_putc_getc.expected",
               "contains": "s[0] = 'A' (0x41)\n  s[1] = 'B' (0x42)\n  s[2] = 'C' (0x43)\nPASS: String putc/getc methods"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv",
+          "observation": "固定配列・キュー・動的配列の要素と、アンパック構造体のメンバーである文字列にputcで1文字を置き換え、getc・len・toupperで読んで、文字列変数への同じ呼出しを対照として照合する。 区別: 要素やメンバーをメソッドの受け手として扱えない実装では、putcが写しを変えて元の文字列が変わらないか、呼出しを受け付けない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "f07b985b87a8feecfe74ccc65294a84ecb771176a724639d9667dd0a3817ed9c",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv",
+              "contains": "    fixed[1].putc(0, \"T\");"
+            },
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv",
+              "contains": "    record.name.putc(2, \"d\");"
+            },
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.expected",
+              "contains": "putc: Two bXb xZ red control=Two"
+            },
+            {
+              "file": "tests/ch6/test_string_methods_on_array_elements_and_structure_members.expected",
+              "contains": "getc=105 len=3 3 upper=ONE RED"
             }
           ]
         }

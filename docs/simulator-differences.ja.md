@@ -1780,3 +1780,9 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 ## 制約での狭い関数引数の優先度（Verilator 5.054）
 
 `ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments`で、Verilator 5.054は、seed 1・73の両方で、1・2・4ビットの引数のどの呼び出しも失敗させません。下位の制約を見て`y == 0`を選んでいます。§18.5.11は関数の乱数引数を先に、「下位の制約をまったく考えずに」解くので、`y`は値域全体から引かれ（§18.4.1）、0以外を引いた呼び出しは失敗します。テストは128回のうち32・64・96回以上の失敗を期待します。[テスト](../tests/ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments.sv)
+
+<a id="string-element-methods-20261202"></a>
+
+## 配列の要素と構造体のメンバーへの文字列メソッド（2026-12-02）
+
+`ch6/test_string_methods_on_array_elements_and_structure_members`で、Icarus Verilog 13.0は文字列の配列の要素に対する`putc`を未知のtaskの呼出しとして拒み、Verilator 5.054は同じ呼出しで内部エラー（`AstNode is not of expected type, but instead has type 'ARRAYSEL'`）を出して止まります。§6.16は文字列のメソッドをドット記法で任意の文字列の式に適用でき、§6.16.2の`putc`は受け手の1文字を置き換えます。Icarus Verilog 13.0はアンパック構造体にも未対応です。[テスト](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv)

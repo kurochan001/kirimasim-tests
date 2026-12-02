@@ -1,0 +1,15 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch6/test_string_methods_on_array_elements_and_structure_members": {
+   "status": "pass",
+   "inputs_sha256": "f07b985b87a8feecfe74ccc65294a84ecb771176a724639d9667dd0a3817ed9c"
+  }
+ },
+ "generated_at": "2026-12-02T05:44:49.288869+00:00",
+ "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+ "runner_changed": false,
+ "configuration": {}
+}
