@@ -1,0 +1,17 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance": {
+   "status": "pass",
+   "inputs_sha256": "5af56066ac8db9a7854e71634746c4863f39d4f32b3a1c73a2a52acdf7d277d3"
+  }
+ },
+ "generated_at": "2026-12-02T02:55:34.104196+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

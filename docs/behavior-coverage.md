@@ -1154,6 +1154,10 @@
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `vif-subroutine-calls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-02T02:55:24.077500+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `vif-subroutine-calls-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T02:55:14.719988+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `vif-subroutine-calls-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:38.589718+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-kirimasim-77c27531.json`: `kirimasim 0.0.0 (commit 77c27531437c), built with AppleClang 21.0.0.21000401` / `2026-11-14T02:58:21.742365+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:11.624866+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -71970,6 +71974,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 規定の性質: `definition`。
 
 - [test_virtual_interface_type_forms.sv](../tests/ch25/test_virtual_interface_type_forms.sv): virtual vt_if、virtual interface vt_if、virtual vt_if #(.W(8))、virtual vt_if.rd、virtual interface vt_if #(.W(8)).rd の 5 つの型形式で変数を宣言し、W=4 と W=8 の実体を代入して各変数経由の d（9、9、c3、9、c3）を比較する。さらに v_kw 経由で d に 6 を書くと、実体 a.d と a を指す他の変数が 6 を示すことで、仮想インタフェースが実体そのものを表す変数であることを比較している。 区別: interface キーワード、パラメータ値、modport 選択のいずれかの形式を受け付けない実装はコンパイルに失敗し、パラメータ値を無視する実装では W=8 の実体の代入が型不一致になるか v_par が c3 を示さない。仮想インタフェースを実体のコピーとして扱う実装では v_kw.d への書き込み後の a.d と v_plain/v_mod が 9 のままになる。
+- [test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv](../tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv): 同じinterfaceの二つのインスタンスの一方をvirtual interfaceの変数に代入し、それを通してinterfaceのtask・void function・結果を返すfunctionを呼ぶと、そのインスタンスの変数が変わり、もう一方は変わらないこと、直接の呼出しが書いた値をvirtual interfaceを通して読めること、変数に別のインスタンスを代入し直すと呼出しがそちらへ届くことを照合する。 区別: virtual interfaceを通した呼出しを代入されたインスタンスではなく別の記憶に対して行う実装では、インスタンスの値が変わらない。
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-INTERFACE-PASSING
 
@@ -71983,6 +71988,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 
 - [test_virtual_interface_modport.sv](../tests/ch25/test_virtual_interface_modport.sv): constructorへinterfaceをvirtual型引数として渡し、同じclass propertyを実行中にb0からb1へ差し替えて、元instanceを保持しつつ新しい参照先を更新することを検査する。
 - [test_virtual_modport_task_wait_selects_rebound_interface.sv](../tests/ch25/test_virtual_modport_task_wait_selects_rebound_interface.sv): 同じタスクに二つのインターフェースを順に渡し、選択した側のエッジだけで待機から戻り、そのデータを読むことを確認する。
+- [test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv](../tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv): 同じinterfaceの二つのインスタンスの一方をvirtual interfaceの変数に代入し、それを通してinterfaceのtask・void function・結果を返すfunctionを呼ぶと、そのインスタンスの変数が変わり、もう一方は変わらないこと、直接の呼出しが書いた値をvirtual interfaceを通して読めること、変数に別のインスタンスを代入し直すと呼出しがそちらへ届くことを照合する。 区別: virtual interfaceを通した呼出しを代入されたインスタンスではなく別の記憶に対して行う実装では、インスタンスの値が変わらない。
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-MODPORT-NARROWING
 

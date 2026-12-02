@@ -305825,6 +305825,31 @@
               "contains": "v_plain=9 v_kw=9 v_par=c3 v_mod=9 v_all=c3\na.d=6 v_plain=6 v_mod=6"
             }
           ]
+        },
+        {
+          "test": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv",
+          "observation": "同じinterfaceの二つのインスタンスの一方をvirtual interfaceの変数に代入し、それを通してinterfaceのtask・void function・結果を返すfunctionを呼ぶと、そのインスタンスの変数が変わり、もう一方は変わらないこと、直接の呼出しが書いた値をvirtual interfaceを通して読めること、変数に別のインスタンスを代入し直すと呼出しがそちらへ届くことを照合する。 区別: virtual interfaceを通した呼出しを代入されたインスタンスではなく別の記憶に対して行う実装では、インスタンスの値が変わらない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "5af56066ac8db9a7854e71634746c4863f39d4f32b3a1c73a2a52acdf7d277d3",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv",
+              "contains": "    v.put(8'h5a);"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv",
+              "contains": "    v = second;"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.expected",
+              "contains": "task through v: first=5a second=11"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.expected",
+              "contains": "after reassignment: first=7c second=2d get=2d"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -305885,6 +305910,31 @@
             {
               "file": "tests/ch25/test_virtual_modport_task_wait_selects_rebound_interface.expected",
               "contains": "first t=4 payload=23\nsecond t=8 payload=51"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv",
+          "observation": "同じinterfaceの二つのインスタンスの一方をvirtual interfaceの変数に代入し、それを通してinterfaceのtask・void function・結果を返すfunctionを呼ぶと、そのインスタンスの変数が変わり、もう一方は変わらないこと、直接の呼出しが書いた値をvirtual interfaceを通して読めること、変数に別のインスタンスを代入し直すと呼出しがそちらへ届くことを照合する。 区別: virtual interfaceを通した呼出しを代入されたインスタンスではなく別の記憶に対して行う実装では、インスタンスの値が変わらない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "5af56066ac8db9a7854e71634746c4863f39d4f32b3a1c73a2a52acdf7d277d3",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv",
+              "contains": "    v.put(8'h5a);"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.sv",
+              "contains": "    v = second;"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.expected",
+              "contains": "task through v: first=5a second=11"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance.expected",
+              "contains": "after reassignment: first=7c second=2d get=2d"
             }
           ]
         }

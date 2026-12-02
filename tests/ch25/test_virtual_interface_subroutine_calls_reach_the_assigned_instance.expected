@@ -1,0 +1,4 @@
+task through v: first=5a second=11
+function through v: first=6b second=11
+direct task, read through v: 7c 7c
+after reassignment: first=7c second=2d get=2d
