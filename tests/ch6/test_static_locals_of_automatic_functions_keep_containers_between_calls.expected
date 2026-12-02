@@ -1,0 +1,4 @@
+first: q=4 d=2 s=ab n=11 fresh=4
+second: q=5 d=3 s=abb n=12 fresh=4
+third: q=6 d=4 s=abbb n=13 fresh=4
+task: 2 3

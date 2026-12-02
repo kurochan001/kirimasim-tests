@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "48ba71e4737e1c0f0a6e2f902a165f9a1374cc93f37fc350910e15d5a007accf",
+  "registry_sha256": "a974b080e665e265ffc36fa3ac78638232acbba2a1cebee67f30de2878c3679a",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23058,
-    "linked_test_files": 7439,
+    "suite_test_files": 23060,
+    "linked_test_files": 7441,
     "unlinked_test_files": 15619
   },
   "collective_requirement_count": 880,
@@ -54158,6 +54158,97 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12332,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "static-locals-interface-methods-20261202-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 8c8387128de7",
+        "generated_at": "2026-12-02T03:57:37.235614+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 4,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12328,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "static-locals-interface-methods-20261202-kirimasim-78813921.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-02T03:57:18.063948+00:00",
+        "executed": [
+          "SV2023-23.6-EXTRACT-HIERARCHICAL-USES",
+          "SV2023-6.21-EXTRACT-AUTOMATIC-SUBROUTINES",
+          "SV2023-6.21-EXTRACT-STATIC-OVERRIDE",
+          "SV2023-7.10.2.1-EXTRACT-COUNT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12328,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "static-locals-interface-methods-20261202-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T03:57:27.881568+00:00",
+        "executed": [
+          "SV2023-23.6-EXTRACT-HIERARCHICAL-USES",
+          "SV2023-6.21-EXTRACT-AUTOMATIC-SUBROUTINES",
+          "SV2023-6.21-EXTRACT-STATIC-OVERRIDE",
+          "SV2023-7.10.2.1-EXTRACT-COUNT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12328,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "static-locals-interface-methods-20261202-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T03:57:37.084540+00:00",
+        "executed": [
+          "SV2023-23.6-EXTRACT-HIERARCHICAL-USES",
+          "SV2023-6.21-EXTRACT-AUTOMATIC-SUBROUTINES",
+          "SV2023-6.21-EXTRACT-STATIC-OVERRIDE",
+          "SV2023-7.10.2.1-EXTRACT-COUNT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12328,
           "unmapped": 0,
           "interpretation_pending": 0
         }

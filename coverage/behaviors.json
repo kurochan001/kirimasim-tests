@@ -49640,6 +49640,31 @@
               "contains": "fact(5)=120"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv",
+          "observation": "automaticの関数とtaskでstaticと宣言し初期化子を付けたキュー・動的配列・文字列・intを各呼出しで伸ばし、3回の呼出しが前の呼出しの変化を引き継ぐこと、同じ初期化子のautomaticなローカルは毎回初期値から始まることを照合する。 区別: staticなローカルの初期化子を呼出しごとに適用し直す実装では、要素数が増えない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "4ba1ede6420c237b953f7c1e05e54fa19635038be62f22f1a966cbf8c09233e0",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv",
+              "contains": "    static int q [$] = {1, 2, 3};"
+            },
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv",
+              "contains": "    automatic int fresh [$] = {1, 2, 3};"
+            },
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.expected",
+              "contains": "third: q=6 d=4 s=abbb n=13 fresh=4"
+            },
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.expected",
+              "contains": "task: 2 3"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -50515,6 +50540,31 @@
             {
               "file": "tests/ch13/test_task_static.expected",
               "contains": "Test 1 PASS: count_calls() called 3 times, count = 3"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv",
+          "observation": "automaticの関数とtaskでstaticと宣言し初期化子を付けたキュー・動的配列・文字列・intを各呼出しで伸ばし、3回の呼出しが前の呼出しの変化を引き継ぐこと、同じ初期化子のautomaticなローカルは毎回初期値から始まることを照合する。 区別: staticなローカルの初期化子を呼出しごとに適用し直す実装では、要素数が増えない。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "4ba1ede6420c237b953f7c1e05e54fa19635038be62f22f1a966cbf8c09233e0",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv",
+              "contains": "    static int q [$] = {1, 2, 3};"
+            },
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv",
+              "contains": "    automatic int fresh [$] = {1, 2, 3};"
+            },
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.expected",
+              "contains": "third: q=6 d=4 s=abbb n=13 fresh=4"
+            },
+            {
+              "file": "tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.expected",
+              "contains": "task: 2 3"
             }
           ]
         }
@@ -70090,6 +70140,31 @@
             {
               "file": "tests/ch7/test_queue_method_edges.expected",
               "contains": "from empty queues: 0 0 xxxx, sizes 0 0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",
+          "observation": "interfaceで宣言したキュー・動的配列・文字列のsize()とlen()を、interface自身の関数、インスタンスの階層名、interfaceをポートで受けるmoduleから呼び、同じ値になること、階層名からpush_backした後はどの経路からも増えた要素数が見えることを照合する。 区別: interfaceの変数への組込みメソッドの呼出しを正しく解決しない実装では、経路によって値がxになるか古いままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "dee7f290654ba67e409d021abb30dd5ae4330a85550e8bdf864ea04964b3f45e",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",
+              "contains": "    $display(\"instance name: q=%0d d=%0d s=%0d\", u.q.size(), u.d.size(), u.s.len());"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",
+              "contains": "    u.q.push_back(3);"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.expected",
+              "contains": "instance name: q=2 d=3 s=3"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.expected",
+              "contains": "after push_back: inside q=3 d=3 s=3, instance q=3 [2]=3, port q=3 d=3 s=3"
             }
           ]
         }
@@ -298309,6 +298384,31 @@
             {
               "file": "tests/ch23/test_hierarchy_branches_syntax_and_uses.expected",
               "contains": "low read=6 hits=1 fn=6 v=42"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",
+          "observation": "interfaceで宣言したキュー・動的配列・文字列のsize()とlen()を、interface自身の関数、インスタンスの階層名、interfaceをポートで受けるmoduleから呼び、同じ値になること、階層名からpush_backした後はどの経路からも増えた要素数が見えることを照合する。 区別: interfaceの変数への組込みメソッドの呼出しを正しく解決しない実装では、経路によって値がxになるか古いままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "dee7f290654ba67e409d021abb30dd5ae4330a85550e8bdf864ea04964b3f45e",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",
+              "contains": "    $display(\"instance name: q=%0d d=%0d s=%0d\", u.q.size(), u.d.size(), u.s.len());"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",
+              "contains": "    u.q.push_back(3);"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.expected",
+              "contains": "instance name: q=2 d=3 s=3"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.expected",
+              "contains": "after push_back: inside q=3 d=3 s=3, instance q=3 [2]=3, port q=3 d=3 s=3"
             }
           ]
         }

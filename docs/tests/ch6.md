@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1875 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1876 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -577,6 +577,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_parallel_method_output_handle_after_forever_delay`](../../tests/ch6/test_parallel_method_output_handle_after_forever_delay.sv) | Concurrent method activations retain their own output handle across a delay | 6.21 8.6 13.5.1 12.7.6 | Verilator 5.054 | exit code |
 | [`test_scope_resolution_edge_cases`](../../tests/ch6/test_scope_resolution_edge_cases.sv) | Module, block and nested block variables, and a name hidden by an inner block | 6.21 | Icarus Verilog 13.0 ||
 | [`test_static_initializer_runs_once`](../../tests/ch6/test_static_initializer_runs_once.sv) | The initializer of a static variable declared in a procedural block runs once before time 0, not on each entry to the block | 6.21 6.8 | Icarus Verilog 13.0 ||
+| [`test_static_locals_of_automatic_functions_keep_containers_between_calls`](../../tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv) | A variable declared static in an automatic function or task has one copy whose initializer is applied once, so a queue, a dynamic array and a string with initializers keep what each call changed, like an initialized int | 6.21 6.8 13.3.2 13.4.2 7.5 7.10 | Verilator 5.054 ||
 | [`test_static_var`](../../tests/ch6/test_static_var.sv) | Static and Automatic Variable Tests | 6.21 13.4.2 | Icarus Verilog 13.0 ||
 | [`test_static_var_edge_cases`](../../tests/ch6/test_static_var_edge_cases.sv) | Module variables keep their values across statements | 6.21 | Icarus Verilog 13.0 ||
 | [`test_static_var_edge_cases_2`](../../tests/ch6/test_static_var_edge_cases_2.sv) | Static variables edge cases | 6.21 13.4.2 | Verilator 5.052 ||

@@ -1,0 +1,24 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 8c8387128de7",
+ "tests": {
+  "ch25/test_interface_variable_methods_through_instance_names_and_ports": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "dee7f290654ba67e409d021abb30dd5ae4330a85550e8bdf864ea04964b3f45e"
+  },
+  "ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "4ba1ede6420c237b953f7c1e05e54fa19635038be62f22f1a966cbf8c09233e0"
+  }
+ },
+ "generated_at": "2026-12-02T03:57:37.235614+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "8c8387128de7e4954922b18002a89e0585402d4ef0cb3ec2d5bc6310f33045d0",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

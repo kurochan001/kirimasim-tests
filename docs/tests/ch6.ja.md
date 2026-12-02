@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1875本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1876本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -577,6 +577,7 @@
 | [`test_parallel_method_output_handle_after_forever_delay`](../../tests/ch6/test_parallel_method_output_handle_after_forever_delay.sv) |並行するメソッド呼び出しは遅延をまたいでも、それぞれが受け取った出力ハンドルを保つ| 6.21 8.6 13.5.1 12.7.6 | Verilator 5.054 |出口コード|
 | [`test_scope_resolution_edge_cases`](../../tests/ch6/test_scope_resolution_edge_cases.sv) |モジュール、ブロック、ネストブロック変数、内部ブロックで隠された名前| 6.21 | Icarus Verilog 13.0 ||
 | [`test_static_initializer_runs_once`](../../tests/ch6/test_static_initializer_runs_once.sv) |プロセスブロックに宣言された静的変数の初期化子は、ブロックの各エントリではなく、時間 0 の前に一度実行されます。| 6.21 6.8 | Icarus Verilog 13.0 ||
+| [`test_static_locals_of_automatic_functions_keep_containers_between_calls`](../../tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv) |automaticの関数やtaskでstaticと宣言した変数は一つだけで、その初期化子は一度だけ適用されるので、初期化子を持つキュー・動的配列・文字列は、初期化したintと同じく、各呼出しの変化を保つ| 6.21 6.8 13.3.2 13.4.2 7.5 7.10 | Verilator 5.054 ||
 | [`test_static_var`](../../tests/ch6/test_static_var.sv) |静的および自動的変数テスト| 6.21 13.4.2 | Icarus Verilog 13.0 ||
 | [`test_static_var_edge_cases`](../../tests/ch6/test_static_var_edge_cases.sv) |モジュール変数は、ステートメント間で値を保持します。| 6.21 | Icarus Verilog 13.0 ||
 | [`test_static_var_edge_cases_2`](../../tests/ch6/test_static_var_edge_cases_2.sv) |静的変数のエッジケース| 6.21 13.4.2 | Verilator 5.052 ||

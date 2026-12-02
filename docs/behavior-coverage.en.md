@@ -1088,6 +1088,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `stacktrace-coverage-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:35:08.068911+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `static-locals-interface-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:57:37.235614+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `static-locals-interface-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:57:18.063948+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:25.317816+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:26.285358+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -14119,6 +14123,7 @@ Acceptance criterion: Tasks/functions can be declared automatic; their variables
 Normative role: `permission`。
 
 - [test_lifetime_automatic_calls_blocks_static_locals.sv](../tests/ch6/test_lifetime_automatic_calls_blocks_static_locals.sv): function automatic count int fresh = 10 is initialized at each call and becomes 11 every time (more than a hundred returns remain 11: 1101 , 1102 , 1103), each recursive call of function automatic fact has its own here, fact(5)=120, and the variables of task automatic loop_blocks are also initialized within the call. Distinguishing observation: If the automatic declaration is ignored and the static variable is used, fresh is added to 11 , 12 , 13 and the count row becomes 1101 1202 1303, and here is shared recursively so that fact(5) is no longer 120 (e.g., accumulation of 1 and 5).
+- [test_static_locals_of_automatic_functions_keep_containers_between_calls.sv](../tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv): A queue, a dynamic array, a string and an int declared static with initializers in an automatic function and task grow at each call; the test checks that 3 calls carry the changes of the earlier calls, and that an automatic local with the same initializer starts from its initial value every time. Distinguishing observation: In an implementation that applies the initializer of a static local again at every call, the sizes do not grow.
 
 ### SV2023-6.21-EXTRACT-CLASS-LOOP-AUTOMATIC
 
@@ -14323,6 +14328,7 @@ Normative role: `mandatory`。
 
 - [test_func_static.sv](../tests/ch13/test_func_static.sv): An explicit static count inside an automatic function retains state1/2/3; other static locals retain accumulated/toggled/tracked values.
 - [test_task_static.sv](../tests/ch13/test_task_static.sv): An explicit static local counter inside an automatic task persists across calls; history/static accumulators are checked as additional examples.
+- [test_static_locals_of_automatic_functions_keep_containers_between_calls.sv](../tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv): A queue, a dynamic array, a string and an int declared static with initializers in an automatic function and task grow at each call; the test checks that 3 calls carry the changes of the earlier calls, and that an automatic local with the same initializer starts from its initial value every time. Distinguishing observation: In an implementation that applies the initializer of a static local again at every call, the sizes do not grow.
 
 ### SV2023-6.21-EXTRACT-UNIT-STATIC
 
@@ -18790,6 +18796,7 @@ Normative role: `mandatory`。
 
 - [test_queue_size_method.sv](../tests/ch7/test_queue_size_method.sv): Checks zero before insertion, three after pushes, two after deletion, four after a pattern and zero after clearing a string queue.
 - [test_queue_method_edges.sv](../tests/ch7/test_queue_method_edges.sv): Observes counts before insertion, after valid/invalid inserts, and after removal/empty pops for int and four-state vector queues.
+- [test_interface_variable_methods_through_instance_names_and_ports.sv](../tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv): size() and len() of a queue, a dynamic array and a string declared in an interface are called from a function of the interface, through the hierarchical name of the instance and from a module that takes the interface as a port; the test checks that they agree, and that after push_back through the hierarchical name every way sees the larger size. Distinguishing observation: In an implementation that does not resolve built-in method calls on interface variables correctly, some ways give x or a stale value.
 
 ### SV2023-7.10.2.1-EXTRACT-SIGNATURE
 
@@ -70228,6 +70235,7 @@ Acceptance criterion: Subject to object restrictions, hierarchical references pe
 Normative role: `permission`。
 
 - [test_hierarchy_branches_syntax_and_uses.sv](../tests/ch23/test_hierarchy_branches_syntax_and_uses.sv): The lower hb_low writes to $root.hb_top.v, triggers $root.hb_top.u_one.e, calls $root.hb_top.u_one.bump() and get(), and reads u_one.v and u_one.hits. The read/write and event subroutine references are performed from the lower hierarchy. Distinguishing observation: Implementations that do not allow any of the 4 uses from the lower hierarchy change the corresponding value of low read = 6 hits = 1 fn = 6 v = 42 or reject the design.
+- [test_interface_variable_methods_through_instance_names_and_ports.sv](../tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv): size() and len() of a queue, a dynamic array and a string declared in an interface are called from a function of the interface, through the hierarchical name of the instance and from a module that takes the interface as a port; the test checks that they agree, and that after push_back through the hierarchical name every way sees the larger size. Distinguishing observation: In an implementation that does not resolve built-in method calls on interface variables correctly, some ways give x or a stale value.
 
 ### SV2023-23.6-EXTRACT-INSTANCE-SELECT
 

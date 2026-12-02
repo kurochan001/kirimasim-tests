@@ -1088,6 +1088,10 @@
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `stacktrace-coverage-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:35:08.068911+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `static-locals-interface-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:57:37.235614+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `static-locals-interface-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:57:18.063948+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:25.317816+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:26.285358+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -14119,6 +14123,7 @@ $isunbounded bit はパッケージスコープまたは階層的パラメータ
 規定の性質: `permission`。
 
 - [test_lifetime_automatic_calls_blocks_static_locals.sv](../tests/ch6/test_lifetime_automatic_calls_blocks_static_locals.sv): function automatic count の int fresh = 10 が呼出しごとに初期化されて毎回 11 になり（戻り値の百の位以上が 11 のまま：1101, 1102, 1103）、再帰する function automatic fact の各呼出しが自分の here を持って fact(5)=120、task automatic loop_blocks の変数も呼出し内で初期化されることを比較している。 区別: automatic 宣言を無視して静的な変数にする誤実装なら fresh が 11, 12, 13 と増えて count 行が 1101 1202 1303 になり、再帰で here を共有して fact(5) が 120 でなくなる（例えば 1 や 5 の累乗）。
+- [test_static_locals_of_automatic_functions_keep_containers_between_calls.sv](../tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv): automaticの関数とtaskでstaticと宣言し初期化子を付けたキュー・動的配列・文字列・intを各呼出しで伸ばし、3回の呼出しが前の呼出しの変化を引き継ぐこと、同じ初期化子のautomaticなローカルは毎回初期値から始まることを照合する。 区別: staticなローカルの初期化子を呼出しごとに適用し直す実装では、要素数が増えない。
 
 ### SV2023-6.21-EXTRACT-CLASS-LOOP-AUTOMATIC
 
@@ -14323,6 +14328,7 @@ $isunbounded bit はパッケージスコープまたは階層的パラメータ
 
 - [test_func_static.sv](../tests/ch13/test_func_static.sv)：state1 / 2/3を保持する自動関数の内部の明示的な静的カウント。その他の静的ローカルは累積/トグル/追跡値を保持します。
 - [test_task_static.sv](../tests/ch13/test_task_static.sv) : 自動タスク内の明示的な静的ローカルカウンタが呼び出しを通して持続します。さらに，歴史／静的蓄積器をチェックした。
+- [test_static_locals_of_automatic_functions_keep_containers_between_calls.sv](../tests/ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls.sv): automaticの関数とtaskでstaticと宣言し初期化子を付けたキュー・動的配列・文字列・intを各呼出しで伸ばし、3回の呼出しが前の呼出しの変化を引き継ぐこと、同じ初期化子のautomaticなローカルは毎回初期値から始まることを照合する。 区別: staticなローカルの初期化子を呼出しごとに適用し直す実装では、要素数が増えない。
 
 ### SV2023-6.21-EXTRACT-UNIT-STATIC
 
@@ -18790,6 +18796,7 @@ Queue size() は、空の場合を含めて、現在の要素数を返します�
 
 - [test_queue_size_method.sv](../tests/ch7/test_queue_size_method.sv): 挿入前にゼロ、プッシュ後に3、削除後に2、パターン後に4、文字列キューをクリアした後に0をチェックします。
 - [test_queue_method_edges.sv](../tests/ch7/test_queue_method_edges.sv)：intおよび4状態ベクトルキューの挿入前，有効／無効挿入後，および除去／空のポップ後のカウントを観察する。
+- [test_interface_variable_methods_through_instance_names_and_ports.sv](../tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv): interfaceで宣言したキュー・動的配列・文字列のsize()とlen()を、interface自身の関数、インスタンスの階層名、interfaceをポートで受けるmoduleから呼び、同じ値になること、階層名からpush_backした後はどの経路からも増えた要素数が見えることを照合する。 区別: interfaceの変数への組込みメソッドの呼出しを正しく解決しない実装では、経路によって値がxになるか古いままになる。
 
 ### SV2023-7.10.2.1-EXTRACT-SIGNATURE
 
@@ -70228,6 +70235,7 @@ externのモジュール宣言は、宣言した階層のレベルでだけ可�
 規定の性質: `permission`。
 
 - [test_hierarchy_branches_syntax_and_uses.sv](../tests/ch23/test_hierarchy_branches_syntax_and_uses.sv): 下位の hb_low が $root.hb_top.v へ書き込み、$root.hb_top.u_one.e をトリガし、$root.hb_top.u_one.bump() と get() を呼び、u_one.v と u_one.hits を読む。読み・書き・イベント・サブルーチン参照を下位階層から行う。 区別: 4つの用途のいずれかを下位階層から許さない実装は、low read=6 hits=1 fn=6 v=42 の対応する値を変えるか設計を拒否する。
+- [test_interface_variable_methods_through_instance_names_and_ports.sv](../tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv): interfaceで宣言したキュー・動的配列・文字列のsize()とlen()を、interface自身の関数、インスタンスの階層名、interfaceをポートで受けるmoduleから呼び、同じ値になること、階層名からpush_backした後はどの経路からも増えた要素数が見えることを照合する。 区別: interfaceの変数への組込みメソッドの呼出しを正しく解決しない実装では、経路によって値がxになるか古いままになる。
 
 ### SV2023-23.6-EXTRACT-INSTANCE-SELECT
 
