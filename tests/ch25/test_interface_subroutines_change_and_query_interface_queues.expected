@@ -1,0 +1,4 @@
+after push_back: count=3 direct=3 [2]=5
+after insert: count=4 [1]=9 [2]=4
+take=3 count=3 [0]=9
+after delete: count=2 [0]=9 [1]=5

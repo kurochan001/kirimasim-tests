@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.43%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.43% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -267,6 +267,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `interface-queue-subroutines-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:42:28.784852+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `interface-queue-subroutines-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:42:20.372204+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T02:46:56.224616+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -18826,6 +18831,7 @@ Acceptance criterion: insert(index,item) inserts the item at the given position,
 Normative role: `mandatory`。
 
 - [test_queue_insert_positions.sv](../tests/ch7/test_queue_insert_positions.sv): Insertion into an empty queue, front, middle, and size index shifts existing elements; complete int/string queues are output and checked.
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): Tasks and functions of an interface apply push_back, insert, pop_front and delete to the interface's own queue and return size(). The module calls them through the instance name and, after each step, reads the results and the queue elements directly through the instance name, checking that both show the same state. Distinguishing observation: In an implementation that loses the results or the changes of queue methods inside an interface, size() gives x, or the element remains after pop_front.
 
 ### SV2023-7.10.2.2-EXTRACT-INVALID-INSERT
 
@@ -18876,6 +18882,7 @@ Normative role: `mandatory`。
 
 - [test_queue_size_method.sv](../tests/ch7/test_queue_size_method.sv): Removes the middle of 0,1,2 and observes count and both survivor values.
 - [test_queue_delete.sv](../tests/ch7/test_queue_delete.sv): Deletes index two from five values and checks count four and that the following value shifts into index two.
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): Tasks and functions of an interface apply push_back, insert, pop_front and delete to the interface's own queue and return size(). The module calls them through the instance name and, after each step, reads the results and the queue elements directly through the instance name, checking that both show the same state. Distinguishing observation: In an implementation that loses the results or the changes of queue methods inside an interface, size() gives x, or the element remains after pop_front.
 
 ### SV2023-7.10.2.3-EXTRACT-INVALID-DELETE
 
@@ -18925,6 +18932,7 @@ Acceptance criterion: pop_front() removes and returns the first queue element.
 Normative role: `mandatory`。
 
 - [test_queue_pop_front_order.sv](../tests/ch7/test_queue_pop_front_order.sv): Checks the returned endpoint value, decremented count, and the new endpoint through draining a three-element string queue; also checks integer queue removal.
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): Tasks and functions of an interface apply push_back, insert, pop_front and delete to the interface's own queue and return size(). The module calls them through the instance name and, after each step, reads the results and the queue elements directly through the instance name, checking that both show the same state. Distinguishing observation: In an implementation that loses the results or the changes of queue methods inside an interface, size() gives x, or the element remains after pop_front.
 
 ### SV2023-7.10.2.4-EXTRACT-SIGNATURE
 
@@ -71757,6 +71765,7 @@ Acceptance criterion: Interface subroutines may be defined in the interface or c
 Normative role: `permission`。
 
 - [test_modport_import_export_prototypes_clocking_and_named_port.sv](../tests/ch25/test_modport_import_export_prototypes_clocking_and_named_port.sv) : defines function twice in interface bus_if , defines task store and function get_stored in connected module tgt as task b.store / function int b.get_stored , and exports them in modport target. The caller ini imports these in modport initiator (an import from another module is a full prototype); b.store ( b.twice ( 21 )) puts 42 into variable stored of tgt, b.get_stored () returns 42 , and tgt itself also prints stored 42 . Distinguishing observation: An implementation that cannot import a subroutine defined in an interface, or cannot call a subroutine defined in a connected module through export/import, cannot compile. An implementation that resolves the body of the module-side definition in the interface scope cannot find stored and stops, or writes to a different variable and changes 'tgt: stored 42' to 'stored -1' .
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): Tasks and functions of an interface apply push_back, insert, pop_front and delete to the interface's own queue and return size(). The module calls them through the instance name and, after each step, reads the results and the queue elements directly through the instance name, checking that both show the same state. Distinguishing observation: In an implementation that loses the results or the changes of queue methods inside an interface, size() gives x, or the element remains after pop_front.
 
 ### SV2023-25.7-EXTRACT-MISSING-MISMATCHED-EXPORT
 

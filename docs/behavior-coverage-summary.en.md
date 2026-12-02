@@ -13,7 +13,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 ## Value for all standards in the required table
 
 - Requirement coverage (test design): 100.00% ( 12332/12332 ).
-- Execution confirmation rate without Ghost: 52.42% ( 6465/12332 ). Union of successes on Icarus Verilog, Verilator and SymbiYosys, which third parties can reproduce. Of these, 6173 rows are confirmed by a simulator and 292 rows by formal checks alone.
+- Execution confirmation rate without Ghost: 52.43% ( 6466/12332 ). Union of successes on Icarus Verilog, Verilator and SymbiYosys, which third parties can reproduce. Of these, 6174 rows are confirmed by a simulator and 292 rows by formal checks alone.
 - The execution confirmation rate is 90.89% ( 11209/12332 ). Union of successes across environments. Of these, 10917 rows are confirmed by a simulator and 292 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. We do not exclude non-implemented and non-supported.
 - The registration unit is the occurrence point, condition, and observation case of the requirement, and the duplication of meaning is integrated by the review of the denominator. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
@@ -22,7 +22,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Aggregation of existing tests
 
-- 7442 of 23061 tests have a registered correspondence with the requirements. 15619 tests remain unregistered.
+- 7443 of 23062 tests have a registered correspondence with the requirements. 15619 tests remain unregistered.
 - The above coverage rate is calculated only for the part which registered the response to the demand by confirming the stimulus and the expected result. Existing tests that are not registered are also useful for verification, but their contribution is not yet reflected in the proportion.
 - The number of registered units is the number of units that correspond to at least one requirement, not the number of completed reviews of the whole test.
 
@@ -33,7 +33,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 ## Definite value
 
 - Requirement coverage (test design): 100.00%.
-- Requirement execution-confirmation rate: 52.42% without Ghost, 90.89% with Ghost and kirimasim.
+- Requirement execution-confirmation rate: 52.43% without Ghost, 90.89% with Ghost and kirimasim.
 - Approval of denominator: Approval. The measured state is `confirmed`.
 - The method was confirmed after document verification, resolution of the reservation interpretation, duplication of the requirement unit, and review of the denominator.
 
@@ -289,6 +289,11 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-14T10:26:39.847047+00:00` / `intcompat-20261114-verilator5.054-seed1.json` 。 Failures 0; known mismatches 1; unsupported 0; not run 12331; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-14T10:26:46.053076+00:00` / `intcompat-20261114-verilator5.054-seed73.json` 。 Failures 0; known mismatches 1; unsupported 0; not run 12331; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 2/12332 ( 0.02% )。 Measurement source: `2026-11-24T20:16:39.312745+00:00` / `interactive-control-20261125-icarus.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12330; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build 8c8387128de7` : 0/12332 ( 0.00% )。 Measurement source: `2026-12-02T04:42:28.784852+00:00` / `interface-queue-subroutines-20261202-ghost.json` 。 Failures 4; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-02T04:42:20.464442+00:00` / `interface-queue-subroutines-20261202-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `kirimasim` / `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-02T04:42:20.372204+00:00` / `interface-queue-subroutines-20261202-kirimasim-78813921.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-02T04:42:24.634262+00:00` / `interface-queue-subroutines-20261202-verilator5.054-seed1.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-02T04:42:28.660464+00:00` / `interface-queue-subroutines-20261202-verilator5.054-seed73.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 150/12332 ( 1.22% )。 Measurement source: `2026-11-15T02:46:05.877247+00:00` / `keywords-inherited-20261115-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12182; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `kirimasim` / `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-15T02:46:56.224616+00:00` / `keywords-inherited-20261115-kirimasim-d1d8a178.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12182; stale evidence 0; unapproved judgment evidence for illegal-design tests 150 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-15T02:46:27.050750+00:00` / `keywords-inherited-20261115-verilator5.054-seed1.json` 。 Failures 0; known mismatches 3; unsupported 0; not run 12182; stale evidence 0; unapproved judgment evidence for illegal-design tests 146 rows.
@@ -1398,7 +1403,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 22 Compiler directives: test mapping 363/363 ( 100.00% ), execution confirmed 353/363 ( 97.25% ), execution confirmed without Ghost 349/363 ( 96.14% ), interpretation pending 0 rows.
 - 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 230/260 ( 88.46% ), execution confirmed without Ghost 128/260 ( 49.23% ), interpretation pending 0 rows.
 - 24 Programs: test mapping 29/29 ( 100.00% ), execution confirmed 25/29 ( 86.21% ), execution confirmed without Ghost 6/29 ( 20.69% ), interpretation pending 0 rows.
-- 25 Interfaces: test mapping 63/63 ( 100.00% ), execution confirmed 41/63 ( 65.08% ), execution confirmed without Ghost 25/63 ( 39.68% ), interpretation pending 0 rows.
+- 25 Interfaces: test mapping 63/63 ( 100.00% ), execution confirmed 41/63 ( 65.08% ), execution confirmed without Ghost 26/63 ( 41.27% ), interpretation pending 0 rows.
 - 26 Packages: test mapping 44/44 ( 100.00% ), execution confirmed 39/44 ( 88.64% ), execution confirmed without Ghost 35/44 ( 79.55% ), interpretation pending 0 rows.
 - 27 Generate constructs: test mapping 32/32 ( 100.00% ), execution confirmed 28/32 ( 87.50% ), execution confirmed without Ghost 23/32 ( 71.88% ), interpretation pending 0 rows.
 - 28 Gate-level and switch-level modeling: test mapping 384/384 ( 100.00% ), execution confirmed 381/384 ( 99.22% ), execution confirmed without Ghost 294/384 ( 76.56% ), interpretation pending 0 rows.

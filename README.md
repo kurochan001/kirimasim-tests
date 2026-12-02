@@ -77,11 +77,11 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23061 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23062 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10574 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10575 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3572 |
 | The standard only, with no fixed-release simulator oracle recorded | 8915 |
 
@@ -111,7 +111,7 @@ The suite has **23061 tests** in 38 chapters. 15225 of them are generated. The [
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
 | 24 | Programs | 235 | 38 | 44 | 153 |
-| 25 | Interfaces | 286 | 90 | 129 | 67 |
+| 25 | Interfaces | 287 | 91 | 129 | 67 |
 | 26 | Packages | 273 | 98 | 72 | 103 |
 | 27 | Generate constructs | 295 | 238 | 21 | 36 |
 | 28 | Gate-level and switch-level modeling | 423 | 329 | 3 | 91 |

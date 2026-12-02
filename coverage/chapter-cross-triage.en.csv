@@ -449,9 +449,9 @@ tests/ch23/test_variable_array_output_ports_preserve_order_after_element_nbas.sv
 7,Aggregate data types,24,Programs,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,36,"tests/gen/ch24/test_gen_cross_progframe_129_bit_known_u_output_scalar_before_end_ab.sv
 tests/gen/ch24/test_gen_cross_progframe_129_bit_x_u_inout_scalar_natural_end_ab.sv
 tests/gen/ch24/test_gen_cross_progframe_129_bit_z_s_output_scalar_before_end_ab.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-7,Aggregate data types,25,Interfaces,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,74,"tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv
-tests/ch37/test_vpi_variable_kinds_flags_sizes.sv
-tests/gen/ch10/test_gen_cross_loop_nba_129_bit_known_for_2_same_blocking_module.sv",Maintaining the planning and execution evidence of existing models.,,
+7,Aggregate data types,25,Interfaces,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,75,"tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv
+tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv
+tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",Maintaining the planning and execution evidence of existing models.,,
 7,Aggregate data types,26,Packages,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,112,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
 tests/ch26/test_package_typedef.sv
 tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",Maintaining the planning and execution evidence of existing models.,,

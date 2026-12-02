@@ -70264,6 +70264,31 @@
               "contains": "q0=1\nq1=3\nq2=2\nq3=4"
             }
           ]
+        },
+        {
+          "test": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+          "observation": "interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "f0cf6614176bf9fdd14187eae48a83bfaabfdb1080a4219bb59e64a19ef8ef9c",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    return q.pop_front();"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    u.put_at(1, 9);"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "take=3 count=3 [0]=9"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "after delete: count=2 [0]=9 [1]=5"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -70442,6 +70467,31 @@
               "contains": "Queue delete tests: 3/3 passed"
             }
           ]
+        },
+        {
+          "test": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+          "observation": "interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "f0cf6614176bf9fdd14187eae48a83bfaabfdb1080a4219bb59e64a19ef8ef9c",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    return q.pop_front();"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    u.put_at(1, 9);"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "take=3 count=3 [0]=9"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "after delete: count=2 [0]=9 [1]=5"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -70614,6 +70664,31 @@
             {
               "file": "tests/ch7/test_queue_pop_front_order.expected",
               "contains": "popped 'a' size=2 first='b'\npopped 'b' size=1 first='c'\npopped 'c' size=0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+          "observation": "interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "f0cf6614176bf9fdd14187eae48a83bfaabfdb1080a4219bb59e64a19ef8ef9c",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    return q.pop_front();"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    u.put_at(1, 9);"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "take=3 count=3 [0]=9"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "after delete: count=2 [0]=9 [1]=5"
             }
           ]
         }
@@ -304927,6 +305002,31 @@
             {
               "file": "tests/ch25/test_modport_import_export_prototypes_clocking_and_named_port.expected",
               "contains": "tgt: stored 42, low a"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+          "observation": "interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "f0cf6614176bf9fdd14187eae48a83bfaabfdb1080a4219bb59e64a19ef8ef9c",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    return q.pop_front();"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv",
+              "contains": "    u.put_at(1, 9);"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "take=3 count=3 [0]=9"
+            },
+            {
+              "file": "tests/ch25/test_interface_subroutines_change_and_query_interface_queues.expected",
+              "contains": "after delete: count=2 [0]=9 [1]=5"
             }
           ]
         }

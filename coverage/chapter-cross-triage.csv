@@ -449,9 +449,9 @@ tests/ch23/test_variable_array_output_ports_preserve_order_after_element_nbas.sv
 7,集合データ型,24,プログラム,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,36,"tests/gen/ch24/test_gen_cross_progframe_129_bit_known_u_output_scalar_before_end_ab.sv
 tests/gen/ch24/test_gen_cross_progframe_129_bit_x_u_inout_scalar_natural_end_ab.sv
 tests/gen/ch24/test_gen_cross_progframe_129_bit_z_s_output_scalar_before_end_ab.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-7,集合データ型,25,インターフェース,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,74,"tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv
-tests/ch37/test_vpi_variable_kinds_flags_sizes.sv
-tests/gen/ch10/test_gen_cross_loop_nba_129_bit_known_for_2_same_blocking_module.sv",既存モデルの計画・実行証跡を維持する,,
+7,集合データ型,25,インターフェース,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,75,"tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv
+tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv
+tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",既存モデルの計画・実行証跡を維持する,,
 7,集合データ型,26,パッケージ,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,112,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
 tests/ch26/test_package_typedef.sv
 tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",既存モデルの計画・実行証跡を維持する,,

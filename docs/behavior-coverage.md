@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.42%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.43%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.42%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.43%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
@@ -267,6 +267,11 @@
 - `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `interface-queue-subroutines-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:42:28.784852+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `interface-queue-subroutines-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:42:20.372204+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T02:46:56.224616+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -18826,6 +18831,7 @@ Queue size() は、空の場合を含めて、現在の要素数を返します�
 規定の性質: `mandatory`。
 
 - [test_queue_insert_positions.sv](../tests/ch7/test_queue_insert_positions.sv): 空のキューに挿入すると、フロント、ミドル、サイズインデックスは既存の要素をシフトします。完了 int /文字列キューが出力されチェックされます。
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。
 
 ### SV2023-7.10.2.2-EXTRACT-INVALID-INSERT
 
@@ -18876,6 +18882,7 @@ Queue size() は、空の場合を含めて、現在の要素数を返します�
 
 - [test_queue_size_method.sv](../tests/ch7/test_queue_size_method.sv)：0,1,2の中央を除去し，カウントと生存者の両方の値を観察する。
 - [test_queue_delete.sv](../tests/ch7/test_queue_delete.sv): 5 つの値から指数 2 を削除し、4 つの数をチェックし、次の値が指数 2 にシフトするかどうかをチェックします。
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。
 
 ### SV2023-7.10.2.3-EXTRACT-INVALID-DELETE
 
@@ -18925,6 +18932,7 @@ pop_front() はキューの最初の要素を削除して返します。
 規定の性質: `mandatory`。
 
 - [test_queue_pop_front_order.sv](../tests/ch7/test_queue_pop_front_order.sv)：返されるエンドポイント値、減算されたカウント、および新しいエンドポイントを、3要素文字列キューをドレインすることによりチェックします。また integer キュー削除もチェックします。
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。
 
 ### SV2023-7.10.2.4-EXTRACT-SIGNATURE
 
@@ -71757,6 +71765,7 @@ modport表現は自己決定的であり，代入のようなものではなく�
 規定の性質: `permission`。
 
 - [test_modport_import_export_prototypes_clocking_and_named_port.sv](../tests/ch25/test_modport_import_export_prototypes_clocking_and_named_port.sv): 関数 twice を interface bus_if 内で定義し、タスク store と関数 get_stored を接続モジュール tgt で task b.store / function int b.get_stored として定義して modport target で export する。呼び出し側 ini は modport initiator でこれらを import 宣言し（他モジュールからの import は完全な prototype）、b.store(b.twice(21)) が tgt の変数 stored に 42 を入れ、b.get_stored() が 42 を返し、tgt 自身も stored 42 を表示する。 区別: interface で定義したサブルーチンを import できない実装、または接続モジュールで定義したサブルーチンを export/import で呼べない実装はコンパイルできない。モジュール側の定義の本体を interface のスコープで解決する実装では stored が見つからず止まるか、別の変数に書いて 'tgt: stored 42' が 'stored -1' に変わる。
+- [test_interface_subroutines_change_and_query_interface_queues.sv](../tests/ch25/test_interface_subroutines_change_and_query_interface_queues.sv): interfaceのtaskとfunctionが、interface自身のキューにpush_back・insert・pop_front・deleteを行い、size()を返す。moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。 区別: interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、pop_frontの後も要素が残る。
 
 ### SV2023-25.7-EXTRACT-MISSING-MISMATCHED-EXPORT
 
