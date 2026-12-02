@@ -4,7 +4,7 @@
 
 [English](ch8.md) / [日本語](ch8.ja.md)
 
-[All chapters](README.md). 646 tests, 266 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 647 tests, 266 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -95,6 +95,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_class_new_args`](../../tests/ch8/test_class_new_args.sv) | Test: Class constructor with various argument types | 8.7 13.5.3 | Verilator 5.052 ||
 | [`test_class_property_before_initializer_observation`](../../tests/ch8/test_class_property_before_initializer_observation.sv) | A base constructor observes the argument before a derived property initializes | 8.7 | Icarus Verilog 13.0 ||
 | [`test_class_property_init_after_base_constructor`](../../tests/ch8/test_class_property_init_after_base_constructor.sv) | class properties get their declared or default initial values after the base constructor returns and before the rest of the constructor runs | 8.7 8.15 | Icarus Verilog 13.0 | x/z |
+| [`test_class_property_string_containers_hold_full_strings`](../../tests/ch8/test_class_property_string_containers_hold_full_strings.sv) | The elements of string queues and dynamic arrays held in class properties, initialized or filled later, are strings whose len, toupper and copies give their full text | 8.7 8.9 6.16 6.16.1 6.16.4 7.5 7.10 | Verilator 5.054 ||
 | [`test_illegal_constructor_delay_control`](../../tests/ch8/test_illegal_constructor_delay_control.sv) | A class constructor cannot contain a delay control, because new is a function and shall be nonblocking | 8.7 | Icarus Verilog 13.0 | illegal design |
 | [`test_illegal_constructor_event_control`](../../tests/ch8/test_illegal_constructor_event_control.sv) | A class constructor cannot contain an event control, because new is a function and shall be nonblocking | 8.7 | Icarus Verilog 13.0 | illegal design |
 | [`test_illegal_constructor_wait_statement`](../../tests/ch8/test_illegal_constructor_wait_statement.sv) | A class constructor cannot contain a wait statement, because new is a function and shall be nonblocking | 8.7 | Icarus Verilog 13.0 | illegal design |

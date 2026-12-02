@@ -38812,6 +38812,31 @@
               "contains": "Test 1 PASS: Assignment = Hello"
             }
           ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+          "observation": "クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3875be54cc39fc5d9d9fd581226cb1eacad98f9da3db672a60c16a923463db9a",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+              "contains": "  string initialized [$] = {\"ab\", \"cde\"};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+              "contains": "    copy = h.initialized[1];"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
+              "contains": "initialized: cde len=3 copy=cde/3 upper=CDE"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
+              "contains": "pushed later: len=4 upper=TUVW"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -39391,6 +39416,31 @@
             {
               "file": "tests/ch6/test_string_len_2.expected",
               "contains": "Test 5 PASS: longer string len"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+          "observation": "クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3875be54cc39fc5d9d9fd581226cb1eacad98f9da3db672a60c16a923463db9a",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+              "contains": "  string initialized [$] = {\"ab\", \"cde\"};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+              "contains": "    copy = h.initialized[1];"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
+              "contains": "initialized: cde len=3 copy=cde/3 upper=CDE"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
+              "contains": "pushed later: len=4 upper=TUVW"
             }
           ]
         }
@@ -79525,6 +79575,31 @@
             {
               "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
               "contains": "second: q=1 9 aa=2 20 s=4 44"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+          "observation": "クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3875be54cc39fc5d9d9fd581226cb1eacad98f9da3db672a60c16a923463db9a",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+              "contains": "  string initialized [$] = {\"ab\", \"cde\"};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.sv",
+              "contains": "    copy = h.initialized[1];"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
+              "contains": "initialized: cde len=3 copy=cde/3 upper=CDE"
+            },
+            {
+              "file": "tests/ch8/test_class_property_string_containers_hold_full_strings.expected",
+              "contains": "pushed later: len=4 upper=TUVW"
             }
           ]
         }

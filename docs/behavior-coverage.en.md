@@ -120,6 +120,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-stream-cycle-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T11:35:19.289928+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `class-string-containers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:25:45.039566+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `class-string-containers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:25:36.624228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `config-expansion-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T13:14:43.443698+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-ghost-strict.json`: `private build 698058bc29ba` / `2026-11-23T12:19:55.008109+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -11258,6 +11262,7 @@ Normative role: `permission`。
 - [test_core_types.sv](../tests/ch6/test_core_types.sv): Directly assigns a literal to a string and checks the resulting full text; this approves only direct assignment, not every observation in the file.
 - [test_string_operations.sv](../tests/ch6/test_string_operations.sv): Directly assigns a literal to a string and checks the resulting full text; this approves only direct assignment, not every observation in the file.
 - [test_string_ops_edge_cases.sv](../tests/ch6/test_string_ops_edge_cases.sv): Directly assigns a literal to a string and checks the resulting full text; this approves only direct assignment, not every observation in the file.
+- [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): For class properties that are string queues, initialized or filled later, an initialized static string queue and a string dynamic array, the test compares len() and toupper() of elements, the length of a string variable assigned from an element, and an element added to the initialized queue later with push_back. Distinguishing observation: In an implementation that does not treat the elements of an initialized string-queue property as strings, they still print, but len() gives 0 and toupper() is empty.
 
 ### SV2023-6.16-EXTRACT-STRING-EQUALITY
 
@@ -11399,6 +11404,7 @@ Acceptance criterion: len() returns the number of characters in its receiver.
 Normative role: `mandatory`。
 
 - [test_string_len_2.sv](../tests/ch6/test_string_len_2.sv): Empty, single-character, five-character and space-containing strings require lengths 0, 1, 5, 11 and 18.
+- [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): For class properties that are string queues, initialized or filled later, an initialized static string queue and a string dynamic array, the test compares len() and toupper() of elements, the length of a string variable assigned from an element, and an element added to the initialized queue later with push_back. Distinguishing observation: In an implementation that does not treat the elements of an initialized string-queue property as strings, they still print, but len() gives 0 and toupper() is empty.
 
 ### SV2023-6.16.1-EXTRACT-SIGNATURE
 
@@ -20582,6 +20588,7 @@ Normative role: `mandatory`。
 
 - [test_class_property_init_after_base_constructor.sv](../tests/ch8/test_class_property_init_after_base_constructor.sv): At the start of the constructor body of base_c, record b1 with declaration initializer 10, uninitialized int b2 and logic \[ 3:0 \] b3, and b4 initialized to "init", yielding 10/0/xxxx/init. After setting b1=11 in the body, print that d1=b1+1 of derived_c is initialized after super.new() completes, yielding 12, and that the initial value 7 of d2 is read in the constructor body before becoming 8. Distinguishing observation: In a incorrect implementation that initializes a property after the body, b1 returns to 10 (the b1 = 11 is broken), in a incorrect implementations that initializes a derivative class property before super.new (), d1 becomes 11, and in a mis-implimentation that gives 4-state property with no initial value 0 becomes b3=xxxx 0000.
 - [test_class_property_initializers_of_containers_and_structures.sv](../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv): Static and instance properties of a class get initializers of a queue, a dynamic array, associative array literals keyed by int and string, an unpacked structure from a named assignment pattern and a fixed array; the static properties are read through the class name before any object exists and through a handle afterwards, and the instance properties are read in a second object after the first object changed its own, comparing sizes, num() and element values. Distinguishing observation: In an implementation that drops property initializers, sizes or num() become 0, or members keep their default values.
+- [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): For class properties that are string queues, initialized or filled later, an initialized static string queue and a string dynamic array, the test compares len() and toupper() of elements, the length of a string variable assigned from an element, and an element added to the initialized queue later with push_back. Distinguishing observation: In an implementation that does not treat the elements of an initialized string-queue property as strings, they still print, but len() gives 0 and toupper() is empty.
 
 ### SV2023-8.7-EXTRACT-UNTYPED-TARGET-TYPE
 

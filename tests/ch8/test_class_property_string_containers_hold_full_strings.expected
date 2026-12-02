@@ -1,0 +1,4 @@
+initialized: cde len=3 copy=cde/3 upper=CDE
+filled: len=3 upper=QRS
+static: len=3 dynamic: len=4 upper=MNOP
+pushed later: len=4 upper=TUVW

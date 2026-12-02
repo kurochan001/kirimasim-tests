@@ -120,6 +120,10 @@
 - `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-stream-cycle-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T11:35:19.289928+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `class-string-containers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:25:45.039566+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `class-string-containers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:25:36.624228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `config-expansion-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T13:14:43.443698+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-ghost-strict.json`: `private build 698058bc29ba` / `2026-11-23T12:19:55.008109+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -11258,6 +11262,7 @@ packed bit 文字列の整数表現は，文字列変数とは異なる。
 - [test_core_types.sv](../tests/ch6/test_core_types.sv): 文字列に直接リテラルを割り当て、結果のフルテキストをチェックします。これは直接の任務のみを承認する ファイルの全ての観察は許可しない
 - [test_string_operations.sv](../tests/ch6/test_string_operations.sv): 文字列に直接リテラルを割り当て、結果のフルテキストをチェックします。これは直接の任務のみを承認する ファイルの全ての観察は許可しない
 - [test_string_ops_edge_cases.sv](../tests/ch6/test_string_ops_edge_cases.sv): 文字列に直接リテラルを割り当て、結果のフルテキストをチェックします。これは直接の任務のみを承認する ファイルの全ての観察は許可しない
+- [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。
 
 ### SV2023-6.16-EXTRACT-STRING-EQUALITY
 
@@ -11399,6 +11404,7 @@ len() は受信者の文字数を返します。
 規定の性質: `mandatory`。
 
 - [test_string_len_2.sv](../tests/ch6/test_string_len_2.sv): 空文字列、1文字列、5文字列、スペースを含む文字列は、長さ0 , 1 , 5 , 11と18を必要とします。
+- [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。
 
 ### SV2023-6.16.1-EXTRACT-SIGNATURE
 
@@ -20582,6 +20588,7 @@ new は関数でありブロックできないので、コンストラクタの�
 
 - [test_class_property_init_after_base_constructor.sv](../tests/ch8/test_class_property_init_after_base_constructor.sv): base_cのコンストラクタ本体の先頭で、宣言初期値10の b1、初期値なしの int b2・logic \[3:0\] b3、初期値"init"の b4 を記録して 10 / 0 / xxxx / init、本体で b1=11 とした後、derived_c の d1 = b1 + 1 が super.new() 完了後に初期化されて12、d2 の初期値7がコンストラクタ本体で読まれてから8になることを表示する。 区別: プロパティの初期化を本体の後に行う誤実装では b1 が10に戻り(b1=11 が崩れ)、派生クラスのプロパティを super.new() より前に初期化する誤実装では d1 が11になり、初期値なしの4-stateプロパティに0を与える誤実装では b3=xxxx が0000になる。
 - [test_class_property_initializers_of_containers_and_structures.sv](../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv): クラスのstaticプロパティとインスタンスプロパティに、キュー・動的配列・intとstringをキーにする連想配列のリテラル・名前付き代入パターンによるアンパック構造体・固定配列の初期化子を置き、staticプロパティはオブジェクトを作る前にクラス名から、作った後にハンドルから読み、インスタンスプロパティは一つ目のオブジェクトを変えた後に二つ目のオブジェクトで読んで、要素数・num()・要素の値を照合する。 区別: プロパティの初期化子を落とす実装では、要素数や num() が0になるか、メンバーが既定値のままになる。
+- [test_class_property_string_containers_hold_full_strings.sv](../tests/ch8/test_class_property_string_containers_hold_full_strings.sv): クラスのプロパティにした、初期化子付きとあとで詰めた文字列のキュー、初期化子付きのstaticな文字列のキューと文字列の動的配列について、要素のlen()とtoupper()、要素を代入した文字列変数の長さ、初期化子付きのキューにあとでpush_backした要素を照合する。 区別: 初期化子付きの文字列キューのプロパティの要素を文字列として扱わない実装では、表示はできてもlen()が0になり、toupper()が空になる。
 
 ### SV2023-8.7-EXTRACT-UNTYPED-TARGET-TYPE
 

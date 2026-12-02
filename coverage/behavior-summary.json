@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "dfdf3dd0664b4c83ed1091fcc4c349427f4da44500605ceec92b5e253a21db33",
+  "registry_sha256": "468d18ee55f0a84502d5290bec3dd8fcdd515e83a6dae136f59e332d27b5c5d3",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23063,
-    "linked_test_files": 7444,
+    "suite_test_files": 23064,
+    "linked_test_files": 7445,
     "unlinked_test_files": 15619
   },
   "collective_requirement_count": 880,
@@ -2635,6 +2635,90 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12331,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-string-containers-20261202-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 8c8387128de7",
+        "generated_at": "2026-12-02T05:25:45.039566+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 3,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-string-containers-20261202-kirimasim-78813921.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-02T05:25:36.624228+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 3,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-string-containers-20261202-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T05:25:40.800578+00:00",
+        "executed": [
+          "SV2023-6.16-EXTRACT-STRING-DIRECT-ASSIGNMENT",
+          "SV2023-6.16.1-EXTRACT-LENGTH",
+          "SV2023-8.7-EXTRACT-PROPERTY-INITIALIZATION"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-string-containers-20261202-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T05:25:44.932989+00:00",
+        "executed": [
+          "SV2023-6.16-EXTRACT-STRING-DIRECT-ASSIGNMENT",
+          "SV2023-6.16.1-EXTRACT-LENGTH",
+          "SV2023-8.7-EXTRACT-PROPERTY-INITIALIZATION"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
         }
