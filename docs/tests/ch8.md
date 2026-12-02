@@ -4,7 +4,7 @@
 
 [English](ch8.md) / [日本語](ch8.ja.md)
 
-[All chapters](README.md). 645 tests, 266 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 646 tests, 266 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -107,6 +107,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_illegal_shallow_copy_of_non_handle`](../../tests/ch8/test_illegal_shallow_copy_of_non_handle.sv) | the expression after new in a shallow copy has to be an object handle | 8.8 8.12 | Icarus Verilog 13.0 | illegal design |
 | [`test_illegal_typed_new_not_assignment_compatible`](../../tests/ch8/test_illegal_typed_new_not_assignment_compatible.sv) | the class of a typed constructor call has to be assignment compatible with the target | 8.8 8.16 | Icarus Verilog 13.0 | illegal design |
 | [`test_typed_constructor_into_base_handle`](../../tests/ch8/test_typed_constructor_into_base_handle.sv) | A typed constructor builds a derived object directly into a base handle | 8.8 | Verilator 5.052 ||
+| [`test_class_property_initializers_of_containers_and_structures`](../../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv) | Static class properties hold the values of their initializers before any initial procedure runs, and the instance properties of each new object hold theirs, when the properties are queues, dynamic arrays, associative arrays with integral and string keys, unpacked structures or fixed arrays | 8.9 8.7 6.8 7.5.1 7.8 7.9.1 7.10 10.9.1 10.9.2 | Verilator 5.054 ||
 | [`test_class_scope_access`](../../tests/ch8/test_class_scope_access.sv) | Static class properties test | 8.9 8.10 8.23 | Verilator 5.052 ||
 | [`test_class_singleton`](../../tests/ch8/test_class_singleton.sv) | Test: Singleton pattern | 8.9 8.10 8.7 | Verilator 5.052 ||
 | [`test_class_static`](../../tests/ch8/test_class_static.sv) | Static class property counting constructed objects, read through a static method | 8.9 8.10 | Verilator 5.052 ||

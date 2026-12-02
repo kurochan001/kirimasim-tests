@@ -4,7 +4,7 @@
 
 [English](ch8.md) / [日本語](ch8.ja.md)
 
-[すべての章](README.ja.md) .テストは645本で、そのうち266本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは646本で、そのうち266本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -107,6 +107,7 @@
 | [`test_illegal_shallow_copy_of_non_handle`](../../tests/ch8/test_illegal_shallow_copy_of_non_handle.sv) |浅いコピーの new の後の表現は オブジェクトハンドルでなければなりません| 8.8 8.12 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_typed_new_not_assignment_compatible`](../../tests/ch8/test_illegal_typed_new_not_assignment_compatible.sv) |タイプされたコンストラクタコールのクラスは ターゲットとの代入が互換性がある必要があります| 8.8 8.16 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_typed_constructor_into_base_handle`](../../tests/ch8/test_typed_constructor_into_base_handle.sv) |型付けされた構造子は、ベースハンドルに直接派生オブジェクトをビルドします。| 8.8 | Verilator 5.052 ||
+| [`test_class_property_initializers_of_containers_and_structures`](../../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv) |クラスのstaticプロパティはinitialが動く前から初期化子の値を持ち、新しいオブジェクトごとのインスタンスプロパティもそれぞれの初期化子の値を持つ。プロパティがキュー・動的配列・整数型や文字列をキーにする連想配列・unpackedの構造体・固定配列であっても同じである| 8.9 8.7 6.8 7.5.1 7.8 7.9.1 7.10 10.9.1 10.9.2 | Verilator 5.054 ||
 | [`test_class_scope_access`](../../tests/ch8/test_class_scope_access.sv) |静的クラス属性テスト| 8.9 8.10 8.23 | Verilator 5.052 ||
 | [`test_class_singleton`](../../tests/ch8/test_class_singleton.sv) |テスト: シングルトンパターン| 8.9 8.10 8.7 | Verilator 5.052 ||
 | [`test_class_static`](../../tests/ch8/test_class_static.sv) |構成されたオブジェクトを数える静的クラスプロパティ、静的メソッドを通して読み込む| 8.9 8.10 | Verilator 5.052 ||

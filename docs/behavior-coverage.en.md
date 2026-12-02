@@ -115,6 +115,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `checkpoint-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.598706+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.635198+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `class-collection-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T12:55:06.507526+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `class-property-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:36:07.135569+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `class-property-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:35:53.613626+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-stream-cycle-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T11:35:19.289928+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `config-expansion-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T13:14:43.443698+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-ghost-strict.json`: `private build 698058bc29ba` / `2026-11-23T12:19:55.008109+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -20550,6 +20554,7 @@ Acceptance criterion: Each class property receives its declared default or its t
 Normative role: `mandatory`。
 
 - [test_class_property_init_after_base_constructor.sv](../tests/ch8/test_class_property_init_after_base_constructor.sv): At the start of the constructor body of base_c, record b1 with declaration initializer 10, uninitialized int b2 and logic \[ 3:0 \] b3, and b4 initialized to "init", yielding 10/0/xxxx/init. After setting b1=11 in the body, print that d1=b1+1 of derived_c is initialized after super.new() completes, yielding 12, and that the initial value 7 of d2 is read in the constructor body before becoming 8. Distinguishing observation: In a incorrect implementation that initializes a property after the body, b1 returns to 10 (the b1 = 11 is broken), in a incorrect implementations that initializes a derivative class property before super.new (), d1 becomes 11, and in a mis-implimentation that gives 4-state property with no initial value 0 becomes b3=xxxx 0000.
+- [test_class_property_initializers_of_containers_and_structures.sv](../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv): Static and instance properties of a class get initializers of a queue, a dynamic array, associative array literals keyed by int and string, an unpacked structure from a named assignment pattern and a fixed array; the static properties are read through the class name before any object exists and through a handle afterwards, and the instance properties are read in a second object after the first object changed its own, comparing sizes, num() and element values. Distinguishing observation: In an implementation that drops property initializers, sizes or num() become 0, or members keep their default values.
 
 ### SV2023-8.7-EXTRACT-UNTYPED-TARGET-TYPE
 
@@ -20637,6 +20642,7 @@ Normative role: `mandatory`。
 - [test_class_static.sv](../tests/ch8/test_class_static.sv): keep the count increments for each new until cumulative 3, and observe separate storages for c1.id1 and c3.id3.
 - [test_class_static_2.sv](../tests/ch8/test_class_static_2.sv): Observes 0 before the entity generation, 1/3 at each generation, and id1 / 2/3 each, and distinguishes between static reinitialization at each new and instance property sharing.
 - [test_parameterized_class_static_per_specialization.sv](../tests/ch8/test_parameterized_class_static_per_specialization.sv): a/b/default d of the same specialization shares the count, and different specialization c has a separate count. self_id is maintained object-by-object in 1/2/1/3.
+- [test_class_property_initializers_of_containers_and_structures.sv](../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv): Static and instance properties of a class get initializers of a queue, a dynamic array, associative array literals keyed by int and string, an unpacked structure from a named assignment pattern and a fixed array; the static properties are read through the class name before any object exists and through a handle afterwards, and the instance properties are read in a second object after the first object changed its own, comparing sizes, num() and element values. Distinguishing observation: In an implementation that drops property initializers, sizes or num() become 0, or members keep their default values.
 
 ### SV2023-8.9-EXTRACT-STATIC-SHARED-PROPERTY
 
@@ -20666,6 +20672,7 @@ Normative role: `permission`。
 - [test_static_method_through_null_handle.sv](../tests/ch8/test_static_method_through_null_handle.sv): obj =null, call static method 2 times, and reference static calls2 without instance.
 - [test_class_static_corner.sv](../tests/ch8/test_class_static_corner.sv): Reads static const VERSION / NAME without ever renewing the config, and reads the initializer value 42 without renewing InitTest.
 - [test_class_static_2.sv](../tests/ch8/test_class_static_2.sv): Reads count0 via static method before new the first counter.
+- [test_class_property_initializers_of_containers_and_structures.sv](../tests/ch8/test_class_property_initializers_of_containers_and_structures.sv): Static and instance properties of a class get initializers of a queue, a dynamic array, associative array literals keyed by int and string, an unpacked structure from a named assignment pattern and a fixed array; the static properties are read through the class name before any object exists and through a handle afterwards, and the instance properties are read in a second object after the first object changed its own, comparing sizes, num() and element values. Distinguishing observation: In an implementation that drops property initializers, sizes or num() become 0, or members keep their default values.
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-INSTANCE-ACCESS
 

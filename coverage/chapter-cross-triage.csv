@@ -318,16 +318,16 @@ tests/ch38/test_vpi_unresolved_task_callback_supplies_called_name.sv",引用探�
 5,字句規則,39,アサーションAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 5,字句規則,40,コードカバレッジの制御とAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch40/test_coverage_fsm_pragmas.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 5,字句規則,41,データ読出しAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-6,データ型,7,集合データ型,M,モデル登録済み,登録済み,8,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,2490,"tests/ch11/test_memory_invalid_address_2state.sv
+6,データ型,7,集合データ型,M,モデル登録済み,登録済み,8,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,2491,"tests/ch11/test_memory_invalid_address_2state.sv
 tests/ch23/test_wire_array_ports_preserve_positions_with_different_bounds.sv
 tests/ch26/test_package_typedef.sv",既存モデルの計画・実行証跡を維持する,,
-6,データ型,8,クラス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,232,"tests/ch13/test_evaluation_context_extended.sv
+6,データ型,8,クラス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,233,"tests/ch13/test_evaluation_context_extended.sv
 tests/ch13/test_ref_static_accepted_actuals.sv
 tests/ch20/test_typename_alias_of_specialized_class.sv",既存モデルの計画・実行証跡を維持する,,
 6,データ型,9,プロセス,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,664,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",既存モデルの計画・実行証跡を維持する,,
-6,データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1763,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1764,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",既存モデルの計画・実行証跡を維持する,,
 6,データ型,11,演算子と式,M,モデル登録済み,登録済み,14,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,4204,"tests/ch11/test_A_extra_specparam_range.sv
@@ -404,13 +404,13 @@ tests/ch38/test_38_extra_scalar_val.sv",引用探索の候補とソースを確�
 6,データ型,39,アサーションAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 6,データ型,40,コードカバレッジの制御とAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 6,データ型,41,データ読出しAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-7,集合データ型,8,クラス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,53,"tests/ch10/test_assignment_deep.sv
+7,集合データ型,8,クラス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,54,"tests/ch10/test_assignment_deep.sv
 tests/ch37/test_vpi_typespec_kinds_more.sv
 tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",既存モデルの計画・実行証跡を維持する,,
 7,集合データ型,9,プロセス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,642,"tests/ch12/test_foreach_block_scope.sv
 tests/ch7/test_array_access.sv
 tests/ch7/test_assignment_forms.sv",既存モデルの計画・実行証跡を維持する,,
-7,集合データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1294,"tests/ch10/test_assign_lhs_forms.sv
+7,集合データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1295,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_assignment_deep.sv
 tests/ch10/test_contassign_pattern_to_net_array.sv",既存モデルの計画・実行証跡を維持する,,
 7,集合データ型,11,演算子と式,M,モデル登録済み,登録済み,10,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,2278,"tests/ch10/test_assign_lhs_forms.sv
@@ -483,7 +483,7 @@ tests/ch37/test_vpi_variable_parent_prefixes.sv",引用探索の候補とソー�
 8,クラス,9,プロセス,E2,既存検証あり・章対未登録,P2,0,weak referenceの解除とwaitの起床が同じテストの刺激と観測で確認できる。因子モデルの対象水準は未定義。,weak referenceの解除とwaitの起床,解除方法 / 別名の有無 / 待機開始/解除の順序,weak referenceの明示的clear後の起床時刻を確認する。GC実行時期には依存しない。,1,tests/ch8/test_weak_reference_wait_cleared.sv,8,"tests/ch13/test_scopes_task_function_class.sv
 tests/ch20/test_stacktrace_function_call_contexts.sv
 tests/ch3/test_module_contains_classes_subroutines_processes.sv",既存テストを再利用し、因子モデル化の要否と不足条件を確認する,2026-11-05,"Codex (GPT-6), AI review"
-8,クラス,10,代入文,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,39,"tests/ch10/test_assignment_deep.sv
+8,クラス,10,代入文,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,40,"tests/ch10/test_assignment_deep.sv
 tests/ch11/test_constant_primary_null_empty_arrays_and_operator_attributes.sv
 tests/ch13/test_ref_static_accepted_actuals.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 8,クラス,11,演算子と式,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,105,"tests/ch11/test_class_handle_equality_base_on_left.sv

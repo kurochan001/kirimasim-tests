@@ -79248,6 +79248,35 @@
               "contains": "after construction: b1=11 d1=12 seen_d2=7 d2=8"
             }
           ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+          "observation": "クラスのstaticプロパティとインスタンスプロパティに、キュー・動的配列・intとstringをキーにする連想配列のリテラル・名前付き代入パターンによるアンパック構造体・固定配列の初期化子を置き、staticプロパティはオブジェクトを作る前にクラス名から、作った後にハンドルから読み、インスタンスプロパティは一つ目のオブジェクトを変えた後に二つ目のオブジェクトで読んで、要素数・num()・要素の値を照合する。 区別: プロパティの初期化子を落とす実装では、要素数や num() が0になるか、メンバーが既定値のままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ebe4e91b3a72ecc02e29e3a2787f4581fdbccfd12c2519db55ca7557b868bad1",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "  static int saa [int] = '{5: 50, 6: 60};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "  int aa [int] = '{1: 10, 2: 20};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "    second = new;"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
+              "contains": "static: q=2 4 d=3 3 aa=2 60 1 name=1 1"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
+              "contains": "second: q=1 9 aa=2 20 s=4 44"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -79587,6 +79616,35 @@
               "contains": "ids: a=1 b=2 c=1 d=3"
             }
           ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+          "observation": "クラスのstaticプロパティとインスタンスプロパティに、キュー・動的配列・intとstringをキーにする連想配列のリテラル・名前付き代入パターンによるアンパック構造体・固定配列の初期化子を置き、staticプロパティはオブジェクトを作る前にクラス名から、作った後にハンドルから読み、インスタンスプロパティは一つ目のオブジェクトを変えた後に二つ目のオブジェクトで読んで、要素数・num()・要素の値を照合する。 区別: プロパティの初期化子を落とす実装では、要素数や num() が0になるか、メンバーが既定値のままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ebe4e91b3a72ecc02e29e3a2787f4581fdbccfd12c2519db55ca7557b868bad1",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "  static int saa [int] = '{5: 50, 6: 60};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "  int aa [int] = '{1: 10, 2: 20};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "    second = new;"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
+              "contains": "static: q=2 4 d=3 3 aa=2 60 1 name=1 1"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
+              "contains": "second: q=1 9 aa=2 20 s=4 44"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -79742,6 +79800,35 @@
             {
               "file": "tests/ch8/test_class_static_2.expected",
               "contains": "PASS: initial count == 0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+          "observation": "クラスのstaticプロパティとインスタンスプロパティに、キュー・動的配列・intとstringをキーにする連想配列のリテラル・名前付き代入パターンによるアンパック構造体・固定配列の初期化子を置き、staticプロパティはオブジェクトを作る前にクラス名から、作った後にハンドルから読み、インスタンスプロパティは一つ目のオブジェクトを変えた後に二つ目のオブジェクトで読んで、要素数・num()・要素の値を照合する。 区別: プロパティの初期化子を落とす実装では、要素数や num() が0になるか、メンバーが既定値のままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ebe4e91b3a72ecc02e29e3a2787f4581fdbccfd12c2519db55ca7557b868bad1",
+          "evidence": [
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "  static int saa [int] = '{5: 50, 6: 60};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "  int aa [int] = '{1: 10, 2: 20};"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.sv",
+              "contains": "    second = new;"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
+              "contains": "static: q=2 4 d=3 3 aa=2 60 1 name=1 1"
+            },
+            {
+              "file": "tests/ch8/test_class_property_initializers_of_containers_and_structures.expected",
+              "contains": "second: q=1 9 aa=2 20 s=4 44"
             }
           ]
         }

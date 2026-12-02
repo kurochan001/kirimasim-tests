@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "ef9f2a505b946ee9d9d285143b30e4eaa7d45d045714e27e370a20ec82d027e2",
+  "registry_sha256": "48ba71e4737e1c0f0a6e2f902a165f9a1374cc93f37fc350910e15d5a007accf",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23057,
-    "linked_test_files": 7438,
+    "suite_test_files": 23058,
+    "linked_test_files": 7439,
     "unlinked_test_files": 15619
   },
   "collective_requirement_count": 880,
@@ -2520,6 +2520,90 @@
           "SV2023-8.29-EXTRACT-GARBAGE-LIFECYCLE",
           "SV2023-8.29-EXTRACT-UNREACHABLE",
           "SV2023-8.4-EXTRACT-OBJECT-GARBAGE-COLLECTION"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-property-initializers-20261202-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 8c8387128de7",
+        "generated_at": "2026-12-02T03:36:07.135569+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 3,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-property-initializers-20261202-kirimasim-78813921.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-02T03:35:53.613626+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 3,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-property-initializers-20261202-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T03:36:00.371732+00:00",
+        "executed": [
+          "SV2023-8.7-EXTRACT-PROPERTY-INITIALIZATION",
+          "SV2023-8.9-EXTRACT-STATIC-ONE-INITIALIZATION",
+          "SV2023-8.9-EXTRACT-STATIC-WITHOUT-OBJECT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "class-property-initializers-20261202-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T03:36:06.985419+00:00",
+        "executed": [
+          "SV2023-8.7-EXTRACT-PROPERTY-INITIALIZATION",
+          "SV2023-8.9-EXTRACT-STATIC-ONE-INITIALIZATION",
+          "SV2023-8.9-EXTRACT-STATIC-WITHOUT-OBJECT"
         ],
         "stale_links": 0,
         "status_counts": {
