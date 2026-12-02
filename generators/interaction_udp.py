@@ -4,7 +4,7 @@ from common import Case
 from interaction_cover import Model, Row
 
 NAME = 'interaction_udp'
-VERSION = 1
+VERSION = 2
 CHAPTER = 29
 DRIVES = {'default': (6, 6), 'pull': (5, 5), 'strong_weak': (6, 3), 'weak_strong': (3, 6)}
 LEVELS = {'weak': 3, 'pull': 5, 'strong': 6}
@@ -107,18 +107,20 @@ def make_case(row: Row) -> Case:
              f'  cross_udp {strength} isolated{arange}(solo, a, b);',
              f'  cross_udp {strength} competing{arange}(net, a, b);',
              f'  cross_udp {strength} (sample, a[0], {bsample});',
-             f'  assign ({contender}0, {contender}1) net = {{{w}{{rival}}}};', '  initial begin']
+             f"  bufif1 ({contender}0, {contender}1) rival_driver{arange}(net, rival, rival !== 1'bz);",
+             '  initial begin']
     for label, a, b, rival in epochs(row):
         lines += [*assign_bits('a', a), *assign_bits('b', b), f"    rival = 1'b{rival};", '    #1;',
                   f'    $display("{label} a=%b b=%b rival=%b", a, b, rival);',
                   f'    $display("{label} solo=%b net=%b sample=%b", solo, net, sample);']
     lines += ['    $finish;', '  end', 'endmodule']
     return Case(name, 'UDP array terminal distribution and scalar broadcast retain drive strengths under contention',
-                '29.8 29.3.2 29.4 29.2 28.3.6 28.12.1 28.12.2',
+                '29.8 29.3.2 29.4 29.2 28.3.6 28.6 28.12.1 28.12.2',
                 'Two combinational UDP arrays receive the same vector A and scalar or vector B. '
                 'B vectors have an ascending packed range, while A descends; output packed '
                 'ranges and nonzero instance-array ranges vary independently. Only one array '
-                'has a contending driver. An unnamed scalar UDP independently observes the '
+                'has a contending bufif1 array, disabled when the rival input is Z. '
+                'An unnamed scalar UDP independently observes the '
                 'rightmost input bit. Ten known bit-identity frames include all-zero and '
                 'all-one controls, each with rival 0/1/Z. Both UDP functions act as identity '
                 'on these frames, exposing strengths for both values at every bit. Sixteen '

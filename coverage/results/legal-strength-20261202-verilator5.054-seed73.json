@@ -1,0 +1,182 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch28/test_net_types_pull_and_supply_strength_levels": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'free: St0  St1  St0  St1 ', expected 'free: Pu0 Pu1 Su0 Su1'",
+   "inputs_sha256": "aab0d795ed8a9814ed80e45003801212c161473fe97f5f852748550644c14500"
+  },
+  "ch28/test_pull_supply_net_strength": {
+   "status": "known",
+   "reason": "output differs: line 1 is 't0=St0  t1=St1 ', expected 't0=Pu0 t1=Pu1'",
+   "inputs_sha256": "622e8766fa9797572d19dd8661ad90535eabe7e9a2b06327f0552ff6c85685b0"
+  },
+  "ch4/test_primitive_terminal_direct_connections": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch4/test_primitive_terminal_direct_connections.sv:48:8: Unsupported: Verilog 1995 gate primitive: tran",
+   "inputs_sha256": "05edde185a13bd06c4b0ffb2b2d798d1559992471853d25306f13fc4f84ea7f8"
+  },
+  "ch6/test_net_declaration_drive_strength_pairs": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch6/test_net_declaration_drive_strength_pairs.sv:30:18: Unsupported: highz strength",
+   "inputs_sha256": "0e206fdcbc120b32e8a85f45aaa9a8c35449043cac877fedcc37d68971479fae"
+  },
+  "ch6/test_net_strength_and_scalared_select": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch6/test_net_strength_and_scalared_select.sv:19:24: Unsupported: Unable to resolve unequal strength specifier",
+   "inputs_sha256": "1645217cec33897f3b5f2bb6b14f78a6ac417186b44680d94848de25173f4599"
+  },
+  "ch6/test_vectored_strength_when_permitted": {
+   "status": "pass",
+   "inputs_sha256": "1cb383b51c945b0be75d2d5c7a9137d740a28fc638e25ae79dd334ea27a34cf4"
+  },
+  "gen/ch29/test_gen_cross_udp_129_andnot_pull_weak_down_down_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_129_andnot_pull_weak_down_down_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "b287c04949f911292348ac26b4efab4bae97019be03656c98f6324c39dd594ef"
+  },
+  "gen/ch29/test_gen_cross_udp_129_andnot_strong_weak_weak_down_down_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_129_andnot_strong_weak_weak_down_down_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "a0ac96bc3cb5f35a9bac4bad7f3ac09be11e81b2858bb38fae8e71ce3554ba3d"
+  },
+  "gen/ch29/test_gen_cross_udp_129_ornot_default_strong_down_up_scalar": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+   "inputs_sha256": "7a6ef11b30a38e28d578934d63b4cb5e2e59a56957c3ff5e05db260e6ab31402"
+  },
+  "gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "992d87d95556d368d2af395fe10048ae5cd4a3944afe891b882014638d8a0e11"
+  },
+  "gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'k0_0 solo=1 net=1 sample=1', expected 'k0_0 solo=1 net=x sample=1'",
+   "inputs_sha256": "69112535898f549b712003f4cb644b48fce1799882967380663462dbf040232b"
+  },
+  "gen/ch29/test_gen_cross_udp_1_andnot_weak_strong_weak_up_down_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_1_andnot_weak_strong_weak_up_down_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "f853c41b63a3181a3e145d2ac3dc31c371c9356a69a0b8f3d28d3a9573c5334e"
+  },
+  "gen/ch29/test_gen_cross_udp_1_ornot_pull_pull_down_up_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_1_ornot_pull_pull_down_up_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "7f33ab3c705ebf9e9d1562ae59d488d6f5a99bcec67906ee4d359213bd2714ce"
+  },
+  "gen/ch29/test_gen_cross_udp_1_ornot_strong_weak_weak_down_up_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_1_ornot_strong_weak_weak_down_up_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "388a8067f6addba95120cee763754f4ec36e84431cbc3baabb630a63f6621863"
+  },
+  "gen/ch29/test_gen_cross_udp_32_andnot_default_pull_down_up_vector": {
+   "status": "known",
+   "reason": "output differs: line 5 is 'k0_z a=01010101010101010101010101010101 b=101010101010101...', expected 'k0_z a=01010101010101010101010101010101 b=101010101010101...'",
+   "inputs_sha256": "f7e4b6c16d9cac1852c5210ff915e45dee71e6121216eb4105b80165a2227766"
+  },
+  "gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "2b3bffb8b32e386bf6dd78ac74eebd285b905e7ed2546ff7960c47c054f050da"
+  },
+  "gen/ch29/test_gen_cross_udp_32_ornot_strong_weak_strong_up_down_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_32_ornot_strong_weak_strong_up_down_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "72a50e87ff0de3def1e51b4359bbddd99da5b45397840994cf4fc04a47ccd812"
+  },
+  "gen/ch29/test_gen_cross_udp_32_ornot_weak_strong_strong_down_down_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_32_ornot_weak_strong_strong_down_down_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "a14abc3f3d7531b823d6403d3fa54f8a7ba7f8fa0504344693b4af9697f891fc"
+  },
+  "gen/ch29/test_gen_cross_udp_33_andnot_default_weak_down_up_vector": {
+   "status": "known",
+   "reason": "output differs: line 5 is 'k0_z a=101010101010101010101010101010101 b=01010101010101...', expected 'k0_z a=101010101010101010101010101010101 b=01010101010101...'",
+   "inputs_sha256": "e3ea4e723393765ef0bfcc6c50ee3528e9d7de5f2fc7a0c2f867d66771d30f3d"
+  },
+  "gen/ch29/test_gen_cross_udp_33_andnot_weak_strong_pull_down_up_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_33_andnot_weak_strong_pull_down_up_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "4be5770fca536014fb07ff489ce5a2bf1ec3e303efd5cefeee062f4faa339a54"
+  },
+  "gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "9df15ee3b9c84f23a32f96720718aa5383915bde897de04edc95e93fd799623b"
+  },
+  "gen/ch29/test_gen_cross_udp_33_ornot_strong_weak_pull_down_down_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_33_ornot_strong_weak_pull_down_down_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "5cb9438a2519c9f8cee14bf1f9f4cd7dfaa75ab9e980f43d77924059a420db37"
+  },
+  "gen/ch29/test_gen_cross_udp_64_andnot_pull_pull_up_up_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_64_andnot_pull_pull_up_up_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "6917ec29700243b783e4145c181f4497a1640130b4223bd0f818dd7f67baa4f0"
+  },
+  "gen/ch29/test_gen_cross_udp_64_andnot_strong_weak_strong_down_down_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_64_andnot_strong_weak_strong_down_down_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "acaac6f3e89b8789cda157fcc8815b4913094646f58a89cde8e744156c51b254"
+  },
+  "gen/ch29/test_gen_cross_udp_64_andnot_weak_strong_strong_down_up_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_64_andnot_weak_strong_strong_down_up_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "4e26c42d23f7a095ca213167d27724cc35367b07d5032693fb2174efdf2124c2"
+  },
+  "gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector": {
+   "status": "known",
+   "reason": "output differs: line 5 is 'k0_z a=01010101010101010101010101010101010101010101010101...', expected 'k0_z a=01010101010101010101010101010101010101010101010101...'",
+   "inputs_sha256": "9b7ba8ff6d32a90dfc7f7efca877e383da6c38e89fa34003b2b4d7ffa4fdfbe1"
+  },
+  "gen/ch29/test_gen_cross_udp_64_ornot_pull_weak_down_down_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_64_ornot_pull_weak_down_down_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "884c0f8e2b4415a811024bde5d5ed3a26e396d5ccdeaf9d44cb515be49165e02"
+  },
+  "gen/ch29/test_gen_cross_udp_65_andnot_pull_strong_down_up_scalar": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_65_andnot_pull_strong_down_up_scalar.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "a107acc92684e2abcc0180c4de2a4353722e943a6ca7c95c1a2f6f9ce33514d3"
+  },
+  "gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "4b1a40d4bbe30bea0cac7ecd3e383ed221814475ff7f028f56bca17b34d43c3c"
+  },
+  "gen/ch29/test_gen_cross_udp_65_ornot_default_pull_up_down_scalar": {
+   "status": "known",
+   "reason": "output differs: line 5 is 'k0_z a=10101010101010101010101010101010101010101010101010...', expected 'k0_z a=10101010101010101010101010101010101010101010101010...'",
+   "inputs_sha256": "043dfb2000188db1ac14384093c1bba0d516ecb915a8ae9d1d09a5be5d2bae3f"
+  },
+  "gen/ch29/test_gen_cross_udp_65_ornot_weak_strong_weak_down_down_vector": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/gen/ch29/test_gen_cross_udp_65_ornot_weak_strong_weak_down_down_vector.sv:48:13: syntax error, unexpected (-for-strength, expecting '('",
+   "inputs_sha256": "338fdfe978c547de0904aad0f843d03c34f2d3350b59da7ff1620d5e4f036a19"
+  },
+  "imported/ch10/test_net_highz_strengths": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/imported/ch10/test_net_highz_strengths.sv:19:20: Unsupported: highz strength",
+   "inputs_sha256": "28a1a01fa037149671ead71bfb1a399df67a2f90cd1ef1a846c394e5e8fb7382"
+  },
+  "imported/ch10/test_procedural_continuous_assign": {
+   "status": "known",
+   "reason": "output differs: line 19 is 'initial driven var released 57', expected 'initial driven var released a9'",
+   "inputs_sha256": "2273f29bfff49868bd566fad2cdde4ff122a8bebbbb918e0ba8897ef1131af45"
+  },
+  "imported/ch28/test_gate_containers": {
+   "status": "known",
+   "reason": "output differs: line 1 is '0110 1 0 body=1 gen=1 child=0 arr=0110 tri=10 bus=0110', expected '0110 1 0 body=1 gen=1 child=0 arr=0110 tri=zz bus=0110'",
+   "inputs_sha256": "f20a61938319df5086703b1a865c729cfc151e8e9bbc4fba7a327f95dabbd294"
+  }
+ },
+ "generated_at": "2026-12-02T13:32:17.916143+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

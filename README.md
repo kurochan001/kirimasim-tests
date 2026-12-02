@@ -199,16 +199,11 @@ run retains all existing tests. Models cover value/type conversion, scheduling,
 argument and reference binding, scope and hierarchy, state retention and I/O.
 The selection plan does not change the whole-standard requirement denominator.
 
-The [latest complete local cross run](coverage/interaction-results/full-20261202-kirimasim-78813921.json),
-on kirimasim **`7881392117fa`**, records
-**4,019 pass, 484 unsupported and 16 fail**.
-The snapshot has 113 models and 4,519 selected cases.
+The latest complete local run on kirimasim **`91df496c2005`** covers 113 models and 4,519 selected cases.
+It records **4,047 pass, 411 unsupported and 61 fail**. [Saved run](coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
 The Check and the Nightly run the generated cross tests with the rest of the fixed suite; the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) has the latest Nightly results.
-All inputs retain their original expectations; four failures are config parameter resets localized to pinned slang, four are [nested programs](docs/interaction-verification.en.md#program-hierarchy-instances) with parameters that kirimasim does not instantiate implicitly, and eight are interface subroutines called through a [virtual interface](docs/interaction-verification.en.md#program-interface-regions), which do not write the instance in kirimasim ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)). The
-[follow-up record](docs/cross-verification-followup.en.md) retains how the failure count changed,
-complete-output replays, the 19-mechanism unsupported inventory and reviewed chapter pairs.
+The 16 previous failures recur. Of the cases previously marked unsupported, 28 now match and 45 fail on unchanged inputs. Those 45 cover typed mailboxes (27) and associative-array queries (18). [Follow-up record](docs/cross-verification-followup.en.md)
 The chapter CSVs use this single complete local run; formal confirmation is recorded separately.
-The kirimasim counts of the models below come from this saved run (kirimasim `77c27531437c`).
 
 Named events and loop transfers (Chapters 12×15) select 36 of 2,016 legal representative combinations.
 Check same-slot registration, blocking/NBA triggers and break/continue through received words, retention and loop completion.

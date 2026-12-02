@@ -133,7 +133,8 @@ class UdpArrayStrength(unittest.TestCase):
             self.assertIn(' (sample, a[0],',case.body)
             self.assertIn('isolated[',case.body)
             self.assertNotIn('%v',case.body)
-            self.assertNotIn('assign (',case.body.split('isolated',1)[0])
+            self.assertNotIn('assign (',case.body)
+            self.assertIn("(net, rival, rival !== 1'bz);",case.body)
 
 
 if __name__ == '__main__':

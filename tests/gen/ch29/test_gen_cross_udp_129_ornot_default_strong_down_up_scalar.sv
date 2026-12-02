@@ -3,12 +3,12 @@
 :description: UDP array terminal distribution and scalar broadcast retain drive strengths under contention (IEEE 1800-2023 Section 29.8)
 :tags: ch29
 :type: simulation
-:lrm: 1800-2023 29.8 29.3.2 29.4 29.2 28.3.6 28.12.1 28.12.2
+:lrm: 1800-2023 29.8 29.3.2 29.4 29.2 28.3.6 28.6 28.12.1 28.12.2
 :oracle: spec
 :spec_check: ai
 :fourstate: yes
 :nondeterministic: no
-:generator: interaction_udp@1
+:generator: interaction_udp@2
 :interaction_model: udp_array_strength@1
 :interaction_values: width=129 udp=ornot drive=default contender=strong array_order=down port_order=up input_mode=scalar
 :expected_stdout: @test_gen_cross_udp_129_ornot_default_strong_down_up_scalar.expected
@@ -17,16 +17,17 @@
 // Two combinational UDP arrays receive the same vector A and scalar or vector
 // B. B vectors have an ascending packed range, while A descends; output packed
 // ranges and nonzero instance-array ranges vary independently. Only one array
-// has a contending driver. An unnamed scalar UDP independently observes the
-// rightmost input bit. Ten known bit-identity frames include all-zero and all-
-// one controls, each with rival 0/1/Z. Both UDP functions act as identity on
-// these frames, exposing strengths for both values at every bit. Sixteen
-// further frames exercise every 0/1/X/Z input pair at every terminal, with the
-// contender released to avoid mixing ambiguous-strength rules into this scope.
-// Z inputs act as X and unspecified table rows produce X. Array port ordering
-// is observed externally; individual named instance indices are not
-// hierarchically inspected. No sequential table, delay or strength formatting
-// is included. All cases require four-state observation.
+// has a contending bufif1 array, disabled when the rival input is Z. An unnamed
+// scalar UDP independently observes the rightmost input bit. Ten known bit-
+// identity frames include all-zero and all-one controls, each with rival 0/1/Z.
+// Both UDP functions act as identity on these frames, exposing strengths for
+// both values at every bit. Sixteen further frames exercise every 0/1/X/Z input
+// pair at every terminal, with the contender released to avoid mixing
+// ambiguous-strength rules into this scope. Z inputs act as X and unspecified
+// table rows produce X. Array port ordering is observed externally; individual
+// named instance indices are not hierarchically inspected. No sequential table,
+// delay or strength formatting is included. All cases require four-state
+// observation.
 
 `timescale 1ns/1ns
 primitive cross_udp(y, a, b);
@@ -47,7 +48,7 @@ module test_gen_cross_udp_129_ornot_default_strong_down_up_scalar;
   cross_udp  isolated[131:3](solo, a, b);
   cross_udp  competing[131:3](net, a, b);
   cross_udp  (sample, a[0], b);
-  assign (strong0, strong1) net = {129{rival}};
+  bufif1 (strong0, strong1) rival_driver[131:3](net, rival, rival !== 1'bz);
   initial begin
     a = {
       64'b1010101010101010101010101010101010101010101010101010101010101010,

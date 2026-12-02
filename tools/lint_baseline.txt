@@ -397,9 +397,9 @@ ch9/test_named_block_hier_write width 1
 ch9/test_process_suspend_resume_await width 2
 ch9/test_task_disable width 1
 imported/ch10/test_delay_matrix width 3
-imported/ch10/test_net_highz_strengths width 17
+imported/ch10/test_net_highz_strengths width 16
 imported/ch10/test_net_strengths_wire width 17
-imported/ch10/test_procedural_continuous_assign width 4
+imported/ch10/test_procedural_continuous_assign width 3
 imported/ch20/test_time_query_matrix width 11
 imported/ch21/test_display_finish verilator-comment 1
 imported/ch21/test_empty_argument_matrix width 1

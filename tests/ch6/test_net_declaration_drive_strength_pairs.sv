@@ -33,8 +33,8 @@ module test_net_declaration_drive_strength_pairs;
   wire (highz1, supply0) n_z0 = d;
   wire [3:0] vec;
 
-  assign (weak0, weak1) vec = 4'b1000;
-  assign (strong0, strong1) vec[1:0] = 2'bx1;
+  buf (weak0, weak1) vec_weak[3:0](vec, 4'b1000);
+  buf (strong0, strong1) vec_strong[1:0](vec[1:0], 2'bx1);
 
   task automatic show();
     $display("d=%b: %v %v %v %v | %v %v %v %v", d, n_su, n_st, n_pu, n_we, n_0z, n_z1, n_1z,

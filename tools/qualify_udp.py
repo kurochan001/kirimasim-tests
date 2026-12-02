@@ -30,14 +30,15 @@ def main():
         parser.error("binary version must match the verified latest upstream commit")
     before = hashlib.sha256(binary.read_bytes()).hexdigest()
     parents = dict(zip(("base", "wide", "asym", "override", "pull", "identity"), model.MODEL.anchors))
+    rival_driver = "  bufif1 (pull0, pull1) rival_driver[3:131](net, rival, rival !== 1'bz);"
+    solo_driver = rival_driver.replace("rival_driver", "solo_rival").replace("(net,", "(solo,")
     faults = [
         ("swap_zero_one_strengths", "wide", "(weak0, strong1)", "(strong0, weak1)"),
         ("ignore_udp_drive_strength", "wide", "(weak0, strong1)", ""),
-        ("weaken_contending_driver", "wide", "assign (pull0, pull1)", "assign (weak0, weak1)"),
-        ("lose_contending_driver", "wide", "  assign (pull0, pull1) net = {129{rival}};", ""),
-        ("contender_also_drives_isolated_control", "wide", "  assign (pull0, pull1) net = {129{rival}};",
-         "  assign (pull0, pull1) net = {129{rival}};\n  assign (pull0, pull1) solo = {129{rival}};"),
-        ("contender_never_releases", "wide", "{129{rival}}", "{129{1'b0}}"),
+        ("weaken_contending_driver", "wide", "bufif1 (pull0, pull1)", "bufif1 (weak0, weak1)"),
+        ("lose_contending_driver", "wide", rival_driver, ""),
+        ("contender_also_drives_isolated_control", "wide", rival_driver, rival_driver + "\n" + solo_driver),
+        ("contender_never_releases", "wide", "rival !== 1'bz", "1'b1"),
         ("vector_input_uses_wrong_terminal", "wide", "(net, a, b)", "(net, a, a)"),
         ("scalar_broadcast_uses_wrong_source", "override", "(net, a, b)", "(net, a, a[0])"),
         ("rotate_only_a_terminal", "wide", "(net, a, b)", "(net, {a[0], a[128:1]}, b)"),

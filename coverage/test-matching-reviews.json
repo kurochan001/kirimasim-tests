@@ -19923,9 +19923,9 @@
     },
     {
       "test": "tests/imported/ch10/test_procedural_continuous_assign.sv",
-      "inputs_sha256": "a4f30d4888e4b299886d5a938ca6f956171947b7c6d3033be446171532730c5e",
-      "reviewed_on": "2026-10-25",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "2273f29bfff49868bd566fad2cdde4ff122a8bebbbb918e0ba8897ef1131af45",
+      "reviewed_on": "2026-12-02",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -28362,9 +28362,9 @@
     },
     {
       "test": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
-      "inputs_sha256": "f0e3c0007b161e0178330094e160cbace738660829755ccb897c3ab1e4d9f1f1",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "0e206fdcbc120b32e8a85f45aaa9a8c35449043cac877fedcc37d68971479fae",
+      "reviewed_on": "2026-12-02",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {

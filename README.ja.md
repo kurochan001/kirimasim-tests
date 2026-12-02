@@ -176,16 +176,11 @@ CIは台帳と生成した要約を検査します。Nightlyは、率、残件�
 スコープ・階層、状態保持、I/Oなどの相互作用を扱います。通常の全件実行では既存テストを
 すべて保持し、規格要求の分母は変更しません。
 
-**kirimasim `7881392117fa`**による
-[最新の全クロス保存実行](coverage/interaction-results/full-20261202-kirimasim-78813921.json)は、
-**4,019 pass・484 unsupported・16 fail**です。
-この保存実行は113モデル・選択4,519件です。
+最新の全クロス実行は、**kirimasim `91df496c2005`** で113モデル・選択4,519件を実行しました。
+**4,047 pass・411 unsupported・61 fail**です。 [保存実行](coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
 CheckとNightlyは、生成したクロステストを固定スイートのほかのテストと一緒に実行します。Nightlyの最新の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
-入力と元の期待値を保持し、failのうち4件は固定版slangへ
-切り分けたconfigのパラメータリセット、4件はパラメータを持つ[入れ子のprogram](docs/interaction-verification.md#program-hierarchy-instances)をkirimasimが暗黙にインスタンス化しないもの、8件は[virtual interface](docs/interaction-verification.md#program-interface-regions)を通して呼んだinterfaceのサブルーチンがkirimasimではインスタンスに書かないものです（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。fail件数の経過、全出力の再現、未対応19機構の内訳、
-章対の精査は[不一致対応と次の優先順位](docs/cross-verification-followup.md)に記録しています。
+以前の不一致16件は再現しました。以前は未対応だったケースのうち、同じ入力で28件が一致し、45件が不一致になりました。45件の内訳は型付きmailboxの27件と連想配列の照会の18件です。 [不一致対応と次の優先順位](docs/cross-verification-followup.md)
 章間CSVの出典はこの単一の全クロスローカル実行とし、正式実行による確認は別に記録しています。
-以下のモデル別のkirimasimの件数は、この全クロス保存実行（kirimasim `77c27531437c`）のものです。
 
 名前付きイベントとループ制御（第12章×第15章）は、代表化後の合法2,016通りから36件を選びます。
 同じタイムスロットでの待機開始、blocking/NBA発火、break/continueによる受信・保持・終了を照合します。

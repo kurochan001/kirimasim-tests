@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-02T13:28:43.175309+00:00",
+  "scope": "One run of every legal row of udp_array_strength, outside the selected witnesses, to look for expectations that the model and its independent interpretation share in error. The rows are not fixed-suite tests and do not enter any count. Rows are compiled from the generator in a temporary directory; each run is judged by the suite runner.",
+  "kirimasim": {
+    "version": "kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401"
+  },
+  "icarus": {
+    "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)"
+  },
+  "model": {
+    "name": "udp_array_strength",
+    "version": 1,
+    "legal_rows": 1152,
+    "selected": 25,
+    "kirimasim": {
+      "statuses": {
+        "pass": 1152
+      },
+      "nonmatching_rows_by_factor": {},
+      "nonmatching_rows": []
+    },
+    "icarus": {
+      "statuses": {
+        "fail": 1104,
+        "pass": 48
+      },
+      "nonmatching_rows_by_factor": {
+        "width": {
+          "129": 192,
+          "1": 144,
+          "32": 192,
+          "33": 192,
+          "64": 192,
+          "65": 192
+        },
+        "udp": {
+          "andnot": 552,
+          "ornot": 552
+        },
+        "drive": {
+          "default": 240,
+          "pull": 288,
+          "strong_weak": 288,
+          "weak_strong": 288
+        },
+        "contender": {
+          "pull": 368,
+          "strong": 368,
+          "weak": 368
+        },
+        "array_order": {
+          "down": 552,
+          "up": 552
+        },
+        "port_order": {
+          "down": 552,
+          "up": 552
+        },
+        "input_mode": {
+          "scalar": 552,
+          "vector": 552
+        }
+      }
+    }
+  }
+}

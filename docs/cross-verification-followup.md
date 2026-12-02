@@ -5,7 +5,9 @@
 2026-12-02（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
 既知の不一致の修正、未対応の整理、要精査の章対の確認の順に進めています。
 
-現在の[全クロスのローカル選択](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は113モデル・4,519件で、kirimasim `7881392117fa`で実行しました。4,019 pass・484 unsupported・16 failで、failはconfigの4件、パラメータを持つ入れ子のprogramをkirimasimが暗黙にインスタンス化しない4件、virtual interfaceを通して呼んだinterfaceのサブルーチンの8件です（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。2026-12-02に`program_interface_regions`へvirtual interfaceの経路を加えました。[最後の節](#program-interface-virtual-route-20261202)を参照してください。
+現在の全クロス選択は113モデル・4,519件で、kirimasim `91df496c2005` で4,047 pass・411 unsupported・61 failです。駆動方法を修正したUDPの25件はすべて一致しました。同じ入力の28件が未対応から一致へ、型付きmailboxの27件と連想配列照会の18件が未対応から不一致へ変わりました。 [全クロスのローカル選択](../coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
+
+一つ前の4,519件はkirimasim `7881392117fa` で4,019 pass・484 unsupported・16 failです。内訳はconfigの4件、パラメータを持つ入れ子のprogramを暗黙にインスタンス化しない4件、virtual interfaceを通して呼んだinterfaceのサブルーチンの8件です。 [保存実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) · [virtual interfaceの経路](#program-interface-virtual-route-20261202) · [kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)
 
 その前の[全クロスのローカル選択](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は113モデル・4,509件で、kirimasim `77c27531437c`で実行しました。4,017 pass・484 unsupported・8 failです。2026-11-14にprogramのインスタンスを階層に置く方法のモデルを加えました。[その節](#program-hierarchy-instances-20261114)を参照してください。
 

@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.44%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 90.86%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.44% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 90.86% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -17,7 +17,7 @@ Requirement coverage (test design): 100.00%. Requirement execution-confirmation 
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11209/12332 ( 90.89% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11205/12332 ( 90.86% ).
 - Registered but not tested: 0.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -238,13 +238,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `fsm-transitions-and-selects-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:05:33.941425+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3092/12332 execution checked; 403 entries refer to older inputs.
-- `full-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T16:52:28.478656+00:00` / 2998/12332 execution checked; 403 entries refer to older inputs.
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3885/12332 execution checked; 403 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3084/12332 execution checked; 419 entries refer to older inputs.
+- `full-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T16:52:28.478656+00:00` / 2983/12332 execution checked; 419 entries refer to older inputs.
+- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3885/12332 execution checked; 419 entries refer to older inputs.
 - `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3596/12332 execution checked; 31 entries refer to older inputs.
 - `ghost-boundary-retest-20261128-after.json`: `private build ee56b8581ed6` / `2026-11-28T08:32:33.223112+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-boundary-retest-20261128-before.json`: `private build 2be50397902e` / `2026-11-28T08:32:33.233037+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-local-20261123-strict-timeout180.json`: `private build d2e03e4a44d3` / `2026-11-23T06:50:50.367123+00:00` / 9653/12332 execution checked; 47 entries refer to older inputs.
+- `ghost-local-20261123-strict-timeout180.json`: `private build d2e03e4a44d3` / `2026-11-23T06:50:50.367123+00:00` / 9637/12332 execution checked; 63 entries refer to older inputs.
 - `handle-equality-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:21:56.235297+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:21:56.191228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -870,6 +870,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-latitude-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:13:10.807964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:13:10.781609+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:13:20.283727+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `legal-strength-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T13:31:41.532481+00:00` / 13/12332 execution checked; 0 entries refer to older inputs.
+- `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `legal-strength-20261202-kirimasim-91df496c.json`: `kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401` / `2026-12-02T13:31:28.386656+00:00` / 13/12332 execution checked; 0 entries refer to older inputs.
+- `legal-strength-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.833032+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `legal-strength-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.916143+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `library-cell-categories-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:20:25.546259+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `library-cell-categories-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T22:20:19.025043+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `library-database-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:24:49.046221+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -1190,10 +1195,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.202629+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `vector-net-access-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:29:09.004836+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `vector-net-access-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:29:09.004836+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-02T02:55:24.077500+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T02:55:14.719988+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -4660,7 +4665,7 @@ Acceptance criterion: A primitive output/inout terminal connects directly to a o
 
 Normative role: `mandatory`。
 
-- [test_primitive_terminal_direct_connections.sv](../tests/ch4/test_primitive_terminal_direct_connections.sv): weak intensity bufif1 drives the scalar net o4 directly, giving We1 / We0 at %v, and pull intensity buf drives the vector net bit ov \[ 0 \] directly, giving the inverse value driven by pull, resolved by a sequence of assignments to x (strong wins the buf side). Distinguishing observation: In the incorrect implementation where there is a process between the primitive output and the net that changes the intensity (such as the continuous assignment of strong), o4 becomes St1 / St0, and in ov \[ 0 \] the buf side wins and becomes the same as d 1/0, and the expected row changes.
+- [test_primitive_terminal_direct_connections.sv](../tests/ch4/test_primitive_terminal_direct_connections.sv): The weak bufif1 drives scalar net o4 directly, producing We1 / We0 in %v. The pull-strength buf drives vector bit ov \[ 0 \] directly, resolving to x against the opposite pull drive connected through tran. A strong buf driver would win. Distinguishing observation: In the incorrect implementation where there is a process between the primitive output and the net that changes the intensity (such as the continuous assignment of strong), o4 becomes St1 / St0, and in ov \[ 0 \] the buf side wins and becomes the same as d 1/0, and the expected row changes.
 
 ### SV2023-4.9.6-EXTRACT-PRIMITIVE-OUTPUT-EVENT
 
@@ -8938,7 +8943,7 @@ Normative role: `definition`。
 
 ### SV2023-6.7-EXTRACT-BUILTIN-NET-DECLARATION-FORM
 
-`6.7` / `normal` / Execution confirmed
+`6.7` / `normal` / Test mapped; execution unconfirmed
 
 A built-in net declaration uses its net-type keyword, permitted strength/vector-access qualifiers, a data/implicit type, optional delay and a comma-separated net declaration list.
 
@@ -25972,7 +25977,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS
 
-`10.3.4` / `normal` / Execution confirmed
+`10.3.4` / `normal` / Test mapped; execution unconfirmed
 
 The one-value strengths are supply1/strong1/pull1/weak1/highz1.
 
@@ -26037,7 +26042,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS
 
-`10.3.4` / `normal` / Execution confirmed
+`10.3.4` / `normal` / Test mapped; execution unconfirmed
 
 The zero-value strengths are supply0/strong0/pull0/weak0/highz0.
 
@@ -77511,7 +77516,7 @@ Normative role: `mandatory`。
 
 ### SV2023-28.15-EXTRACT-NET-STRENGTH-CATEGORIES
 
-`28.15` / `normal` / Execution confirmed
+`28.15` / `normal` / Test mapped; execution unconfirmed
 
 Tri0/tri1/supply0/supply1 generate specific-strength signals; trireg supports its default or two alternative storage strengths.
 

@@ -10,14 +10,13 @@
 :nondeterministic: no
 :expected_stdout: @test_net_strength_and_scalared_select.expected
 */
-// IEEE 1800-2023 6.3.2.2 6.9.2: A stronger zero defeats a weaker one per bit;
-// undriven scalared bits and selected driven bits remain independently
-// accessible.
+// IEEE 1800-2023 6.3.2.2 6.9.2: A stronger zero defeats a weaker one per bit.
+// The scalared net permits both a part-select and individual bit-selects.
 // Oracle checks: The 5.052 release does not build this case.
 
 module test_net_strength_and_scalared_select;
   wire scalared [1:0] bus;
-  assign (strong0, weak1) bus = 2'b01;
-  assign (pull0, pull1) bus = 2'b10;
-  initial #1 $display("resolved=%b low=%b high=%b", bus, bus[0], bus[1]);
+  buf (strong0, weak1) first[1:0](bus, 2'b01);
+  buf (pull0, pull1) second[1:0](bus, 2'b10);
+  initial #1 $display("resolved=%b low=%b high=%b", bus[1:0], bus[0], bus[1]);
 endmodule

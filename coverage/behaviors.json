@@ -13042,9 +13042,9 @@
         {
           "test": "tests/ch4/test_primitive_terminal_direct_connections.sv",
           "observation": "nmos n2 の data 入力に式 wp & 1'b1 を与えると、暗黙の連続代入(strong)で暗黙ネットへ渡されるため、wp が pull 強度でも出力 o2 は St1/St0 となる。同じ wp を直接つないだ n1 の出力 o1 は Pu1/Pu0 となる。 区別: 式の入力にも元のネットの強度を通す誤実装(暗黙の連続代入を挟まない)では o2 が Pu1/Pu0 となり、o1 と同じ表示になって期待行が変わる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "206360a5c5abe2e69c66d767320f43a6d5849e1b1597945f676672e52dead9d4",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "05edde185a13bd06c4b0ffb2b2d798d1559992471853d25306f13fc4f84ea7f8",
           "evidence": [
             {
               "file": "tests/ch4/test_primitive_terminal_direct_connections.sv",
@@ -13082,9 +13082,9 @@
         {
           "test": "tests/ch4/test_primitive_terminal_direct_connections.sv",
           "observation": "pull 強度で駆動するスカラーネット wp と、ベクトルネットのビット wv[1] を nmos の data 入力に直接つなぎ、出力 o1 と o3 が %v で Pu1(d=0 では Pu0)となって入力ネットの強度がそのまま通ることを表示する。式 wp & 1'b1 を入力にした n2 は St1 となる対照がある。 区別: 1ビットのネットやネットのビット選択をつないだ入力にも強度を作り直す暗黙の連続代入を挟む誤実装では、o1 や o3 が St1 となる(Icarus 13.0 はビット選択の o3 でそうなる)。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "206360a5c5abe2e69c66d767320f43a6d5849e1b1597945f676672e52dead9d4",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "05edde185a13bd06c4b0ffb2b2d798d1559992471853d25306f13fc4f84ea7f8",
           "evidence": [
             {
               "file": "tests/ch4/test_primitive_terminal_direct_connections.sv",
@@ -13125,10 +13125,10 @@
       "checks": [
         {
           "test": "tests/ch4/test_primitive_terminal_direct_connections.sv",
-          "observation": "weak 強度の bufif1 がスカラーネット o4 を直接駆動して %v で We1/We0 となり、pull 強度の buf がベクトルネットのビット ov[0] を直接駆動して、逆の値を pull で駆動する連続代入と解決されて x となる(strong なら buf 側が勝つ)。 区別: プリミティブ出力とネットの間に強度を変える処理(strong の連続代入など)を挟む誤実装では o4 が St1/St0 となり、ov[0] では buf 側が勝って d と同じ 1/0 となり期待行が変わる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "206360a5c5abe2e69c66d767320f43a6d5849e1b1597945f676672e52dead9d4",
+          "observation": "weak 強度の bufif1 がスカラーネット o4 を直接駆動して %v で We1/We0 となり、pull 強度の buf がベクトルネットのビット ov[0] を直接駆動して、tran に接続したスカラーネットからの逆の pull 駆動と解決されて x となる(strong なら buf 側が勝つ)。 区別: プリミティブ出力とネットの間に強度を変える処理(strong の連続代入など)を挟む誤実装では o4 が St1/St0 となり、ov[0] では buf 側が勝って d と同じ 1/0 となり期待行が変わる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "05edde185a13bd06c4b0ffb2b2d798d1559992471853d25306f13fc4f84ea7f8",
           "evidence": [
             {
               "file": "tests/ch4/test_primitive_terminal_direct_connections.sv",
@@ -13140,7 +13140,7 @@
             },
             {
               "file": "tests/ch4/test_primitive_terminal_direct_connections.sv",
-              "contains": "assign (pull1, pull0) ov[0] = ~d;"
+              "contains": "tran link(ov[0], rival);"
             },
             {
               "file": "tests/ch4/test_primitive_terminal_direct_connections.expected",
@@ -13174,9 +13174,9 @@
         {
           "test": "tests/ch4/test_primitive_terminal_direct_connections.sv",
           "observation": "時刻1に d を 1 から 0 にした直後の #0(Inactive)で、連続代入→nmos、bufif1、buf の各プリミティブの評価と出力ネットの更新がすでに済み、o1=Pu0 o2=St0 o3=Pu0 o4=We0 を表示する。 区別: プリミティブの出力変化を Active の更新事象でなく NBA 以降や次のスロットに予定する誤実装では、#0 の後の表示が d=1 のときの値(Pu1、St1、We1 など)のままとなり2行目が変わる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "206360a5c5abe2e69c66d767320f43a6d5849e1b1597945f676672e52dead9d4",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "05edde185a13bd06c4b0ffb2b2d798d1559992471853d25306f13fc4f84ea7f8",
           "evidence": [
             {
               "file": "tests/ch4/test_primitive_terminal_direct_connections.sv",
@@ -29814,9 +29814,9 @@
         {
           "test": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
           "observation": "wire に (supply0, supply1) など8通りの駆動強さを付けた宣言代入が %v の強さに反映される。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "f0e3c0007b161e0178330094e160cbace738660829755ccb897c3ab1e4d9f1f1",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "0e206fdcbc120b32e8a85f45aaa9a8c35449043cac877fedcc37d68971479fae",
           "evidence": [
             {
               "file": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
@@ -29981,9 +29981,9 @@
         {
           "test": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
           "observation": "宣言代入の駆動強さに supply, strong, pull, weak を 0 側・1 側の両方で使い（順序も両方）、d=1 で 'Su1 St1 Pu1 We1'、d=0 で 'Su0 St0 Pu0 We0' となる。片側を highz にした4形式は、その値で HiZ、他方の値で指定強さ (St0, We1, Pu1, Su0) を示す。 区別: 強さの極性を取り違える（例えば (strong1, strong0) の順序を 0 側/1 側の順と決め打ちする）実装や、highz 側も駆動する実装では、該当する列が St0/St1 の入れ替わりや HiZ の代わりの値になる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "f0e3c0007b161e0178330094e160cbace738660829755ccb897c3ab1e4d9f1f1",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "0e206fdcbc120b32e8a85f45aaa9a8c35449043cac877fedcc37d68971479fae",
           "evidence": [
             {
               "file": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
@@ -30675,13 +30675,13 @@
         {
           "test": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
           "observation": "ベクタネット vec の全ビットに weak で 4'b1000、下位2ビットに strong で 2'bx1 を駆動し、ビットごとに値と強さが決まって 'vec=10x1 bits: We1 We0 StX St1'（bit1 は strong x が weak 0 を覆う）となる。 区別: ベクタ全体に1つの強さしか持たせない実装では各ビットの %v が同じ強さになり、x を保持しない（2値）実装では bit1 が 0/1 になる。強さの組み合わせ規則を誤ると bit1 が We0 や bit0 が WeX になる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "f0e3c0007b161e0178330094e160cbace738660829755ccb897c3ab1e4d9f1f1",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "0e206fdcbc120b32e8a85f45aaa9a8c35449043cac877fedcc37d68971479fae",
           "evidence": [
             {
               "file": "tests/ch6/test_net_declaration_drive_strength_pairs.sv",
-              "contains": "assign (strong0, strong1) vec[1:0] = 2'bx1;"
+              "contains": "buf (strong0, strong1) vec_strong[1:0](vec[1:0], 2'bx1);"
             },
             {
               "file": "tests/ch6/test_net_declaration_drive_strength_pairs.expected",
@@ -33176,9 +33176,9 @@
         {
           "test": "tests/ch6/test_vectored_strength_when_permitted.sv",
           "observation": "強度指定付きの駆動を許す処理系で、競合する弱い駆動より強い駆動が優先され、通常ネットと同じ解決値になることを確認する。",
-          "reviewed_on": "2026-11-25",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "a3954c326b5ff0c86dd1fe4c728e53c614090051b351f0e3f04923741b442265",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "1cb383b51c945b0be75d2d5c7a9137d740a28fc638e25ae79dd334ea27a34cf4",
           "evidence": [
             {
               "file": "tests/ch6/test_vectored_strength_when_permitted.sv",
@@ -33186,11 +33186,11 @@
             },
             {
               "file": "tests/ch6/test_vectored_strength_when_permitted.sv",
-              "contains": "assign (pull0, pull1) bus = stimulus;"
+              "contains": "buf (pull0, pull1) bus_pull[1:0](bus, stimulus);"
             },
             {
               "file": "tests/ch6/test_vectored_strength_when_permitted.sv",
-              "contains": "assign (weak0, weak1) bus = 2'b10;"
+              "contains": "buf (weak0, weak1) bus_weak[1:0](bus, 2'b10);"
             },
             {
               "file": "tests/ch6/test_vectored_strength_when_permitted.expected",
@@ -102255,9 +102255,9 @@
         {
           "test": "tests/imported/ch10/test_net_highz_strengths.sv",
           "observation": "highz1を一方の値に使ったh3〜h5をstrong/pull/weakの相手と競合させ、a=1,b=zの1zでhist.st=z、1xでhist.st=xとなる表示を比べる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "a95024c796a1463fe79a083b4f3b0f9c03b8d0a5bb62f2959ea7a38a29f501c2",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "28a1a01fa037149671ead71bfb1a399df67a2f90cd1ef1a846c394e5e8fb7382",
           "evidence": [
             {
               "file": "tests/imported/ch10/test_net_highz_strengths.sv",
@@ -102601,9 +102601,9 @@
         {
           "test": "tests/imported/ch10/test_net_highz_strengths.sv",
           "observation": "highz0を一方の値に使ったh0〜h2をstrong/pull/weakの相手と競合させ、a=0,b=zの0zでsthi.st=z、0xでsthi.st=xとなる表示を比べる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "a95024c796a1463fe79a083b4f3b0f9c03b8d0a5bb62f2959ea7a38a29f501c2",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "28a1a01fa037149671ead71bfb1a399df67a2f90cd1ef1a846c394e5e8fb7382",
           "evidence": [
             {
               "file": "tests/imported/ch10/test_net_highz_strengths.sv",
@@ -105158,9 +105158,9 @@
         {
           "test": "tests/imported/ch10/test_procedural_continuous_assign.sv",
           "observation": "`force v`・`force w`・`force u.n` の全体名、`force wp[5:2]` の定数パート選択、`force wb[7]` の定数ビット選択、`force {cv2, w2}` の連結へ異なる値をforceし、各対象だけが 3e/92/ed12 へ変わりrelease後に元のドライバ値へ戻る表示を比べる。 区別: パート選択や連結をforceできない実装ではコンパイルが止まるかnet全体がffとなり、`initial net part forced 3e`・`initial net bit forced 92`・`initial concat forced ed12` と食い違う。対象のビット位置や連結順を誤る実装でもこれらの値が変わる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "a4f30d4888e4b299886d5a938ca6f956171947b7c6d3033be446171532730c5e",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2273f29bfff49868bd566fad2cdde4ff122a8bebbbb918e0ba8897ef1131af45",
           "evidence": [
             {
               "file": "tests/imported/ch10/test_procedural_continuous_assign.sv",
@@ -105210,9 +105210,9 @@
         {
           "test": "tests/imported/ch10/test_procedural_continuous_assign.sv",
           "observation": "手続き代入だけの変数 v、連続代入で駆動される変数 cv、procedural assign 中の変数 av へ force し、v への手続き書込みと src の変化が無視されて ed→a9/aa が保たれ、release 後に cv が連続代入の 57 へ戻る表示を比べる。 区別: 連続代入をforceが上書きしない実装では `initial driven var forced` が13のままか `initial driven var settled` が57へ戻らず、procedural assignを上書きしない実装では `initial assign forced aa` と `follows` がaaにならず、手続き代入を止めない実装では `initial var written` が78になる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "a4f30d4888e4b299886d5a938ca6f956171947b7c6d3033be446171532730c5e",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2273f29bfff49868bd566fad2cdde4ff122a8bebbbb918e0ba8897ef1131af45",
           "evidence": [
             {
               "file": "tests/imported/ch10/test_procedural_continuous_assign.sv",
@@ -294184,9 +294184,9 @@
         {
           "test": "tests/imported/ch28/test_gate_containers.sv",
           "observation": "3:0のandゲート配列とbufif1/bufif0配列へ、単一インスタンスの端子と同じ1ビット幅のb/enを接続し、arr・tri・busの全ビットが各インスタンスに同じb/enが届いたときの値になることを見る 区別: 1ビット接続を先頭インスタンスにしか配線しない実装では、残りのインスタンスのb/enがzになり、1001行でarrが1xxx、triが0x、busが1010と異なる値になって期待行と区別できる",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "ae8b0a88d3d7b6384eda6c168cceb1298fcbb15f3c590e5e879a07987547e4a9",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "f20a61938319df5086703b1a865c729cfc151e8e9bbc4fba7a327f95dabbd294",
           "evidence": [
             {
               "file": "tests/imported/ch28/test_gate_containers.sv",
@@ -331783,13 +331783,13 @@
         {
           "test": "tests/ch28/test_net_types_pull_and_supply_strength_levels.sv",
           "observation": "tri0/tri1/supply0/supply1 の無駆動のネットと、assign (pull1, pull0) t0_drv = 1'b1 などの反対の値の駆動を持つネットを #1 で %v 表示する。期待値は free: Pu0 Pu1 Su0 Su1 と driven: PuX Pu1 Su0 Su1。Icarus 13.0 と一致。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "b972f85deec19bb7028e8d48ea7cc549c342d8c77157f011ef8bb06f9c61026a",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "aab0d795ed8a9814ed80e45003801212c161473fe97f5f852748550644c14500",
           "evidence": [
             {
               "file": "tests/ch28/test_net_types_pull_and_supply_strength_levels.sv",
-              "contains": "  assign (pull1, pull0) t0_drv = 1'b1;\n  assign (weak1, weak0) t1_drv = 1'b0;\n  assign (pull1, pull0) s0_drv = 1'b1;\n  assign (strong1, strong0) s1_drv = 1'b0;"
+              "contains": "  assign (pull1, pull0) t0_drv = 1'b1;\n  assign (weak1, weak0) t1_drv = 1'b0;\n  buf (pull1, pull0) drive_s0(s0_drv, 1'b1);\n  buf (strong1, strong0) drive_s1(s1_drv, 1'b0);"
             },
             {
               "file": "tests/ch28/test_net_types_pull_and_supply_strength_levels.expected",
@@ -331848,9 +331848,9 @@
         {
           "test": "tests/ch28/test_pull_supply_net_strength.sv",
           "observation": "無駆動tri0はPu0、weak1やZ driverもPu0のままとなる。",
-          "reviewed_on": "2026-10-23",
+          "reviewed_on": "2026-12-02",
           "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "b2713f396587389812314827bcad014d8a1fe99dee60eec0def8068c4d2482bb",
+          "inputs_sha256": "622e8766fa9797572d19dd8661ad90535eabe7e9a2b06327f0552ff6c85685b0",
           "evidence": [
             {
               "file": "tests/ch28/test_pull_supply_net_strength.sv",
@@ -331884,9 +331884,9 @@
         {
           "test": "tests/ch28/test_pull_supply_net_strength.sv",
           "observation": "無駆動tri1はPu1、strong0でoverrideしたtri1だけSt0となる。",
-          "reviewed_on": "2026-10-23",
+          "reviewed_on": "2026-12-02",
           "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "b2713f396587389812314827bcad014d8a1fe99dee60eec0def8068c4d2482bb",
+          "inputs_sha256": "622e8766fa9797572d19dd8661ad90535eabe7e9a2b06327f0552ff6c85685b0",
           "evidence": [
             {
               "file": "tests/ch28/test_pull_supply_net_strength.sv",
@@ -331956,9 +331956,9 @@
         {
           "test": "tests/ch28/test_pull_supply_net_strength.sv",
           "observation": "supply1はstrong0に勝ってSu1、supply0と明示supply1の競合はSuXとなり、両net typeのsupply strengthを比較する。",
-          "reviewed_on": "2026-10-23",
+          "reviewed_on": "2026-12-02",
           "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "b2713f396587389812314827bcad014d8a1fe99dee60eec0def8068c4d2482bb",
+          "inputs_sha256": "622e8766fa9797572d19dd8661ad90535eabe7e9a2b06327f0552ff6c85685b0",
           "evidence": [
             {
               "file": "tests/ch28/test_pull_supply_net_strength.sv",

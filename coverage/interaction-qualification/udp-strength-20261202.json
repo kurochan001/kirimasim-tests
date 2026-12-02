@@ -1,0 +1,640 @@
+{
+  "schema": 1,
+  "purpose": "udp_array_strength fault controls",
+  "simulator": "kirimasim",
+  "version": "kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401",
+  "commit": "91df496c20056f4b48375c7cda916220af280571",
+  "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+  "binary_sha256": "1376a4722c0c96d8670ab6e42b6a4b909ae97a8d5effc9f4a641a4980064d141",
+  "scope": "six mandatory controls: UDP truth rows, scalar/vector terminals, packed/instance ranges, drive pairs, contention and isolated controls",
+  "generator_sha256": "12a958b90e672e78a797fcf18a22da4fb7e80a0e063d4df1a7ec90a93eeeaf36",
+  "controls": [
+    {
+      "name": "control",
+      "case": "test_gen_cross_udp_1_andnot_default_strong_down_down_scalar",
+      "values": {
+        "width": "1",
+        "udp": "andnot",
+        "drive": "default",
+        "contender": "strong",
+        "array_order": "down",
+        "port_order": "down",
+        "input_mode": "scalar"
+      },
+      "source_sha256": "eecb88c9ad842a9790bec7306bce8570e6b27d5ca0ccf1f5e797728835425fd2",
+      "expected_sha256": "212971793a6786f24be3bc0d9748e70f32d43f750cf9c59a40dcbe9f3a99c5e9",
+      "status": "pass",
+      "reason": "",
+      "subprocess_returncodes": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "fea06f9e1f9c24f957f27ad31accf837f83716c1160ba8c24ea9208b8fb1a7c0",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "pass",
+      "reason": "",
+      "subprocess_returncodes": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "case": "test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector",
+      "values": {
+        "width": "65",
+        "udp": "andnot",
+        "drive": "strong_weak",
+        "contender": "pull",
+        "array_order": "down",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "e23a8007e0ae3ed39e576f816526a32d03b417355ee91d4cd00b4216c95b869d",
+      "expected_sha256": "218d004d81bf3221fce0b7a62ab48cbf469c81296b1c6acfd765dc78a5d5bac3",
+      "status": "pass",
+      "reason": "",
+      "subprocess_returncodes": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "case": "test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar",
+      "values": {
+        "width": "33",
+        "udp": "ornot",
+        "drive": "pull",
+        "contender": "strong",
+        "array_order": "up",
+        "port_order": "down",
+        "input_mode": "scalar"
+      },
+      "source_sha256": "5c02457faf1654d75d34679f0316ea4c54acaf8b4723d764dc9924ddbc21e4a4",
+      "expected_sha256": "619e0ee8195177109e50e38314b7b887b419bf6265cfcb5e6aa7dc2786bb0d9a",
+      "status": "pass",
+      "reason": "",
+      "subprocess_returncodes": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "case": "test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar",
+      "values": {
+        "width": "32",
+        "udp": "andnot",
+        "drive": "pull",
+        "contender": "weak",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "scalar"
+      },
+      "source_sha256": "841090c05e78766a668bd96473e398f42ddd440a0930ae343a7397e82c61d6e9",
+      "expected_sha256": "513f9209dd5e760aba47ce7063c70237d4e7cb17973cb56c460c2c9126b5a7b9",
+      "status": "pass",
+      "reason": "",
+      "subprocess_returncodes": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "case": "test_gen_cross_udp_64_ornot_default_weak_down_down_vector",
+      "values": {
+        "width": "64",
+        "udp": "ornot",
+        "drive": "default",
+        "contender": "weak",
+        "array_order": "down",
+        "port_order": "down",
+        "input_mode": "vector"
+      },
+      "source_sha256": "355909c2455bfc7a2460f3aac967871f181ad715c21c4168f5fc3c235a7ea07f",
+      "expected_sha256": "2340f0c1e01d5ca9eb3b18f79bda6d0eacb93418ed9453a872ab710ba9374f57",
+      "status": "pass",
+      "reason": "",
+      "subprocess_returncodes": [
+        0,
+        0
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "name": "swap_zero_one_strengths",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "66fca597803103b7951cc926f12035002c457d463d383967284061786c14fa6c",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(weak0, strong1)",
+        "after": "(strong0, weak1)",
+        "replacements": 3
+      }
+    },
+    {
+      "name": "ignore_udp_drive_strength",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "f3e29a2101752581acb39bdd43d0479770c021a631e952f7498c641ac3bfd293",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 4 is 'k0_1 solo=10101010101010101010101010101010101010101010101...', expected 'k0_1 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(weak0, strong1)",
+        "after": "",
+        "replacements": 3
+      }
+    },
+    {
+      "name": "weaken_contending_driver",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "f1625a32f5e588af614852cc21e362cf3c59d034def37a4b0a8316a709534fb3",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 4 is 'k0_1 solo=10101010101010101010101010101010101010101010101...', expected 'k0_1 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "bufif1 (pull0, pull1)",
+        "after": "bufif1 (weak0, weak1)",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "lose_contending_driver",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "61918451ecf38e94cbfbbf31050211420e27053ab8e2689cdd11130d84653764",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 4 is 'k0_1 solo=10101010101010101010101010101010101010101010101...', expected 'k0_1 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "  bufif1 (pull0, pull1) rival_driver[3:131](net, rival, rival !== 1'bz);",
+        "after": "",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "contender_also_drives_isolated_control",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "948ff3a96493e47679a011f6f40a07dbc60b8b8f32dd6dce925d9efbb517eedf",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 4 is 'k0_1 solo=11111111111111111111111111111111111111111111111...', expected 'k0_1 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "  bufif1 (pull0, pull1) rival_driver[3:131](net, rival, rival !== 1'bz);",
+        "after": "  bufif1 (pull0, pull1) rival_driver[3:131](net, rival, rival !== 1'bz);\n  bufif1 (pull0, pull1) solo_rival[3:131](solo, rival, rival !== 1'bz);",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "contender_never_releases",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "076c9609faa662703a5566ab868e2dff144d3e78d3b8fa794e81550a6f406655",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 6 is 'k0_z solo=10101010101010101010101010101010101010101010101...', expected 'k0_z solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "rival !== 1'bz",
+        "after": "1'b1",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "vector_input_uses_wrong_terminal",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "70c4dead0e9d4b26f28268bdc0c1f4c25472a4c3d2094a627636cf6800d76772",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(net, a, b)",
+        "after": "(net, a, a)",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "rotate_only_a_terminal",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "902a7ec48da20b466b929364199714d74593187e025071b8f19b0711eacddbd3",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(net, a, b)",
+        "after": "(net, {a[0], a[128:1]}, b)",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "rotate_only_b_terminal",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "0c35995fbe9cc50d28dcc16ef48107eb07f7b58be251a13d09812184b0d31444",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(net, a, b)",
+        "after": "(net, a, {b[128], b[0:127]})",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "truncate_a_above_64",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "28ad4c7cf29f6124d0440ac908872c03be0cb502317f49437ebef5a1a6f86d99",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 62 is 't0 solo=1xx1xxx1xxx101111xx1xxx1xxx101111xx1xxx1xxx101111...', expected 't0 solo=1xx1xxx1xxx101111xx1xxx1xxx101111xx1xxx1xxx101111...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(net, a, b)",
+        "after": "(net, 129'(a[63:0]), b)",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "unnamed_udp_samples_wrong_bit",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "5dd31e07816cf6b1f9841e2a68d254c2e300bc916e9996da772c4880e125f9b3",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 8 is 'k1_0 solo=00110011001100110011001100110011001100110011001...', expected 'k1_0 solo=00110011001100110011001100110011001100110011001...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(sample, a[0], b[128])",
+        "after": "(sample, a[1], b[128])",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "lose_unnamed_udp",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "bb439dfd4e47e87a33a7f71ccafdfee7f8134045615b24a852d1c1d0dc6b6e15",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "  cross_udp (weak0, strong1) (sample, a[0], b[128]);",
+        "after": "",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "unmatched_partial_unknown_row_becomes_zero",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "ed5b7896e7902df369f81850449aa256e08774b0665ea1b797a34b21bb4c8d48",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 62 is 't0 solo=1xx10xx10xx101111xx10xx10xx101111xx10xx10xx101111...', expected 't0 solo=1xx1xxx1xxx101111xx1xxx1xxx101111xx1xxx1xxx101111...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "  endtable",
+        "after": "    0 x : 0;\n  endtable",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "input_storage_loses_unknowns",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "f37c020b6cdd4b79aff6ca45fc9aa3feba543d6a167c2c3e5e1f73e576908083",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 61 is 't0 a=0001000100010001000100010001000100010001000100010001...', expected 't0 a=0zx10zx10zx10zx10zx10zx10zx10zx10zx10zx10zx10zx10zx1...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "logic [128:0] a;",
+        "after": "bit [128:0] a;",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "isolated_array_uses_wrong_terminal",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "7fa010d77b3bd9d616dcb52a478e0fc2928ad7e8546da0cb83d3a692635f59ab",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=11111111111111111111111111111111111111111111111...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(solo, a, b)",
+        "after": "(solo, b, b)",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "omit_last_array_element",
+      "case": "test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector",
+      "values": {
+        "width": "129",
+        "udp": "ornot",
+        "drive": "weak_strong",
+        "contender": "pull",
+        "array_order": "up",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "a8a58b33ef9f40432c8c9464b998d9cc66828b848669f9fc694fb108295092d6",
+      "expected_sha256": "ca59437d01a2f3346c201689876018b3446cc7da6c7efd1d44d825268ed4ad99",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=10101010101010101010101010101010101010101010101...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "competing[3:131](net, a, b)",
+        "after": "competing[3:130](net[0:127], a[127:0], b[0:127])",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "andnot_becomes_and",
+      "case": "test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector",
+      "values": {
+        "width": "65",
+        "udp": "andnot",
+        "drive": "strong_weak",
+        "contender": "pull",
+        "array_order": "down",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "c86d5f1a432525663286810dc0923ae9cf42549cdf91b264f81ac2053dace7b2",
+      "expected_sha256": "218d004d81bf3221fce0b7a62ab48cbf469c81296b1c6acfd765dc78a5d5bac3",
+      "status": "fail",
+      "reason": "output differs: line 2 is 'k0_0 solo=00000000000000000000000000000000000000000000000...', expected 'k0_0 solo=10101010101010101010101010101010101010101010101...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "    0 ? : 0;\n    ? 1 : 0;\n    1 0 : 1;",
+        "after": "    0 ? : 0;\n    ? 0 : 0;\n    1 1 : 1;",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "omit_known_table_row",
+      "case": "test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector",
+      "values": {
+        "width": "65",
+        "udp": "andnot",
+        "drive": "strong_weak",
+        "contender": "pull",
+        "array_order": "down",
+        "port_order": "up",
+        "input_mode": "vector"
+      },
+      "source_sha256": "da793bac0c1059cca4e4234159411df31fdb50361e4065eaa8005c0ebee40011",
+      "expected_sha256": "218d004d81bf3221fce0b7a62ab48cbf469c81296b1c6acfd765dc78a5d5bac3",
+      "status": "fail",
+      "reason": "output differs: line 62 is 't0 solo=0xxx0xxx0xxx0xx10xxx0xxx0xxx0xx10xxx0xxx0xxx0xx10...', expected 't0 solo=0xxx0xxx00000xx10xxx0xxx00000xx10xxx0xxx00000xx10...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "    ? 1 : 0;",
+        "after": "",
+        "replacements": 1
+      }
+    },
+    {
+      "name": "scalar_broadcast_uses_wrong_source",
+      "case": "test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar",
+      "values": {
+        "width": "33",
+        "udp": "ornot",
+        "drive": "pull",
+        "contender": "strong",
+        "array_order": "up",
+        "port_order": "down",
+        "input_mode": "scalar"
+      },
+      "source_sha256": "c2cfbcc049ce6e39164fd29606f6059864c10d1bcf0d4b18abd10631a3dbf19c",
+      "expected_sha256": "619e0ee8195177109e50e38314b7b887b419bf6265cfcb5e6aa7dc2786bb0d9a",
+      "status": "fail",
+      "reason": "output differs: line 12 is 'k1_z solo=001100110011001100110011001100110 net=111111111...', expected 'k1_z solo=001100110011001100110011001100110 net=001100110...'",
+      "subprocess_returncodes": [
+        0,
+        0
+      ],
+      "mutation": {
+        "before": "(net, a, b)",
+        "after": "(net, a, a[0])",
+        "replacements": 1
+      }
+    }
+  ],
+  "all_controls_pass": true,
+  "all_faults_detected": true,
+  "qualification_helper_sha256": "0b1ebaa188e14e00e12d4aa31792cbd8414ffe42faa3af84ecb721e84a87f5b4",
+  "qualification_sha256": "3b8258ed718c85c0ea4a7c357d923f2501823469be9ae7c0b56b780b208ea6ea",
+  "binary_unchanged": true
+}

@@ -491861,9 +491861,9 @@
           "case_statuses": {
             "pass": 0,
             "fail": 0,
-            "known": 25,
+            "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 25,
             "not_run": 0
           },
           "coverage": {
@@ -491879,12 +491879,12 @@
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "known"
+            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "stale"
           },
           "provenance_problem": "",
           "complete": false
@@ -495414,9 +495414,9 @@
           "case_statuses": {
             "pass": 0,
             "fail": 0,
-            "known": 25,
+            "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 25,
             "not_run": 0
           },
           "coverage": {
@@ -495432,12 +495432,12 @@
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "known",
-            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "known"
+            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "stale",
+            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "stale"
           },
           "provenance_problem": "",
           "complete": false

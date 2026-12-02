@@ -27,8 +27,8 @@ module test_net_types_pull_and_supply_strength_levels;
   supply1 s1_free, s1_drv;
   assign (pull1, pull0) t0_drv = 1'b1;
   assign (weak1, weak0) t1_drv = 1'b0;
-  assign (pull1, pull0) s0_drv = 1'b1;
-  assign (strong1, strong0) s1_drv = 1'b0;
+  buf (pull1, pull0) drive_s0(s0_drv, 1'b1);
+  buf (strong1, strong0) drive_s1(s1_drv, 1'b0);
   initial begin
     #1 $display("free: %v %v %v %v", t0_free, t1_free, s0_free, s1_free);
     $display("driven: %v %v %v %v", t0_drv, t1_drv, s0_drv, s1_drv);

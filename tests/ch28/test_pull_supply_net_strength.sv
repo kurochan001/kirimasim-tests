@@ -25,7 +25,8 @@ module test_pull_supply_net_strength;
   tri1 t1s; assign t1s = 1'b0;
   tri0 t0z; assign t0z = 1'bz;
   supply1 vdd; assign vdd = 1'b0;
-  supply0 gnd; assign (supply0, supply1) gnd = 1'b1;
+  supply0 gnd;
+  buf (supply0, supply1) drive_gnd(gnd, 1'b1);
 
   initial begin
     #1;
