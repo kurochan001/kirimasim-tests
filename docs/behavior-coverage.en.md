@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.40%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.41%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.40% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.41% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -916,6 +916,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `package-imports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 09db7853edac), built with AppleClang 21.0.0.21000334` / `2026-11-23T11:19:38.344117+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.668722+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.666298+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `package-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:16:32.173797+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `package-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:16:23.583786+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:09.791478+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:12.082997+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -2901,6 +2905,7 @@ Acceptance criterion: The compilation-unit scope may contain every kind of item 
 Normative role: `permission`。
 
 - [test_package_and_unit_sequences_and_enum_labels.sv](../tests/ch26/test_package_and_unit_sequences_and_enum_labels.sv): Declare sequences and enumeration labels in both scopes and observe both from the same module.
+- [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): Variables declared in a package and in the compilation-unit scope (a queue, dynamic arrays from a literal and from new \[ 2 \], an associative array, an unpacked structure from a named assignment pattern, and a fixed array that reads another package array) are checked by their sizes and element values to hold their initializer values before initial procedures run, and compared with the same declarations placed in a module as the control. Distinguishing observation: In an implementation that drops the initializers of package or compilation-unit variables, the sizes become 0 or the members keep their default values or x.
 
 ### SV2023-3.12.1-EXTRACT-UNIT-PREFIX-NO-FORWARD
 
@@ -9527,6 +9532,7 @@ Normative role: `mandatory`。
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): Initial from +3 / +5 to static class made = 10 /package total = 100 and compare whether the initializer completes before the procedure.
 - [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): The first display shows that the initializer -0.0 of static variables (a shortreal, an element of an unpacked array and the members of an unpacked structure) was applied as the negative zero before the initial procedure started. The initializer of an automatic variable is the control. Distinguishing observation: An implementation that drops the sign in static initialization gives 0 for the static values only, unlike the control local = 8000000000000000.
+- [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): Variables declared in a package and in the compilation-unit scope (a queue, dynamic arrays from a literal and from new \[ 2 \], an associative array, an unpacked structure from a named assignment pattern, and a fixed array that reads another package array) are checked by their sizes and element values to hold their initializer values before initial procedures run, and compared with the same declarations placed in a module as the control. Distinguishing observation: In an implementation that drops the initializers of package or compilation-unit variables, the sizes become 0 or the members keep their default values or x.
 
 ### SV2023-6.8-EXTRACT-TYPE-REFERENCE-PREFIX
 
@@ -72141,6 +72147,7 @@ Acceptance criterion: Package variable declaration assignments execute before in
 Normative role: `mandatory`。
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): Verify the declaration initialization of the package variable total 100 by 105 from time0 initial to +5. Initialization after initial overwrites the addition, so it does not match 105. The sequence can be distinguished from the test that simply reads 100 after a delay.
+- [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): Variables declared in a package and in the compilation-unit scope (a queue, dynamic arrays from a literal and from new \[ 2 \], an associative array, an unpacked structure from a named assignment pattern, and a fixed array that reads another package array) are checked by their sizes and element values to hold their initializer values before initial procedures run, and compared with the same declarations placed in a module as the control. Distinguishing observation: In an implementation that drops the initializers of package or compilation-unit variables, the sizes become 0 or the members keep their default values or x.
 
 ### SV2023-26.2-EXTRACT-PACKAGE-NO-EXTERNAL-HIERARCHY
 

@@ -5043,6 +5043,35 @@
               "contains": "labels=3,7 counts=1,1"
             }
           ]
+        },
+        {
+          "test": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+          "observation": "パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew[2]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3730da1b8eda655f31c08dfa2efe9869dcdd23d2efe9287e55745b749415da7c",
+          "evidence": [
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "  int q [$] = {3, 4};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "pkg_init_values::pair_t unit_s = '{a: 9, b: 8'h3c};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "  int derived [2] = '{base[1] + 1, base[0] + 2};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
+              "contains": "package queue size=2 [0]=3 [1]=4"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
+              "contains": "unit queue size=3 [2]=7 structure a=9 b=3c"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -32053,6 +32082,35 @@
             {
               "file": "tests/ch6/test_real_negative_zero_in_static_initializers.expected",
               "contains": "local=8000000000000000"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+          "observation": "パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew[2]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3730da1b8eda655f31c08dfa2efe9869dcdd23d2efe9287e55745b749415da7c",
+          "evidence": [
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "  int q [$] = {3, 4};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "pkg_init_values::pair_t unit_s = '{a: 9, b: 8'h3c};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "  int derived [2] = '{base[1] + 1, base[0] + 2};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
+              "contains": "package queue size=2 [0]=3 [1]=4"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
+              "contains": "unit queue size=3 [2]=7 structure a=9 b=3c"
             }
           ]
         }
@@ -306645,6 +306703,35 @@
             {
               "file": "tests/ch6/test_class_static_init_order.expected",
               "contains": "made = 13, total = 105"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+          "observation": "パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew[2]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "3730da1b8eda655f31c08dfa2efe9869dcdd23d2efe9287e55745b749415da7c",
+          "evidence": [
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "  int q [$] = {3, 4};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "pkg_init_values::pair_t unit_s = '{a: 9, b: 8'h3c};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",
+              "contains": "  int derived [2] = '{base[1] + 1, base[0] + 2};"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
+              "contains": "package queue size=2 [0]=3 [1]=4"
+            },
+            {
+              "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
+              "contains": "unit queue size=3 [2]=7 structure a=9 b=3c"
             }
           ]
         }

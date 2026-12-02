@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.40%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.41%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.40%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.41%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
@@ -916,6 +916,10 @@
 - `package-imports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 09db7853edac), built with AppleClang 21.0.0.21000334` / `2026-11-23T11:19:38.344117+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.668722+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.666298+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `package-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:16:32.173797+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `package-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:16:23.583786+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:09.791478+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:12.082997+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -2901,6 +2905,7 @@ PLIは，すべてのコンパイルユニットを横断し，それらのス�
 規定の性質: `permission`。
 
 - [test_package_and_unit_sequences_and_enum_labels.sv](../tests/ch26/test_package_and_unit_sequences_and_enum_labels.sv): パッケージ項目であるシーケンスと列挙ラベルをコンパイル単位にも宣言し、両方を使えることを確認する。
+- [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew\[2\]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。
 
 ### SV2023-3.12.1-EXTRACT-UNIT-PREFIX-NO-FORWARD
 
@@ -9527,6 +9532,7 @@ packed packed 次元をインライン構造／ユニオン型で使用するに
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): static class made=10/package total=100にinitialから+3/+5し、initializerが手続きより先に完了することを比較する。
 - [test_real_negative_zero_in_static_initializers.sv](../tests/ch6/test_real_negative_zero_in_static_initializers.sv): static な変数（shortreal、アンパック配列の要素、アンパック構造体のメンバー）の初期化子 -0.0 が、initial 手続きの始まる前に負のゼロのまま適用されていることを、最初の表示で照合する。automatic な変数の初期化子を対照に置く。 区別: static な初期化で符号を落とす実装では、static の値だけが 0 になり、対照の local=8000000000000000 とずれる。
+- [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew\[2\]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。
 
 ### SV2023-6.8-EXTRACT-TYPE-REFERENCE-PREFIX
 
@@ -72141,6 +72147,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 規定の性質: `mandatory`。
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): package variable totalの宣言初期化100を、time0 initialから+5した105で確認する。initial後に初期化すると加算が上書きされるため105に一致しない。単に遅延後に100を読むだけのテストより順序を区別できる。
+- [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew\[2\]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。
 
 ### SV2023-26.2-EXTRACT-PACKAGE-NO-EXTERNAL-HIERARCHY
 

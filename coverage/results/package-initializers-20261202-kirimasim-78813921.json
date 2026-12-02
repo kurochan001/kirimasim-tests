@@ -1,0 +1,16 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch26/test_package_variable_initializers_of_containers_and_structures": {
+   "status": "unsupported",
+   "reason": "variable of type 'int$[string]' (not implemented yet)",
+   "inputs_sha256": "3730da1b8eda655f31c08dfa2efe9869dcdd23d2efe9287e55745b749415da7c"
+  }
+ },
+ "generated_at": "2026-12-02T03:16:23.583786+00:00",
+ "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+ "runner_changed": false,
+ "configuration": {}
+}
