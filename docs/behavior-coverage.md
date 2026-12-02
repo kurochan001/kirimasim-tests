@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.43%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.44%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.43%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.44%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
@@ -267,6 +267,10 @@
 - `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `interface-array-string-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:03:07.802253+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `interface-array-string-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:02:59.646753+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `interface-array-string-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:03.689276+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `interface-array-string-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:07.696975+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:42:28.784852+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:42:20.372204+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -11545,6 +11549,7 @@ getc は int のインデックスを受け入れ byte を返す文字列メソ�
 
 - [test_string_toupper.sv](../tests/ch6/test_string_toupper.sv): 小文字と混合文字を大文字に変換します。大文字、数字、句読点、空の文字列は 完全に期待される結果を与えます受信機不変性は主張しない。
 - [test_string_toupper_2.sv](../tests/ch6/test_string_toupper_2.sv)：小文字、大文字、混合文字の入力の大文字変換をチェックします。5文字の変種は数字/句読点も保存し、空の入力を受け入れる。受信機保存は推定されない。
+- [test_interface_variable_array_and_string_methods.sv](../tests/ch25/test_interface_variable_array_and_string_methods.sv): interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。 区別: interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。
 
 ### SV2023-6.16.4-EXTRACT-RECEIVER-UNCHANGED
 
@@ -19513,6 +19518,7 @@ min() は複数の要素が結合しても、 with 表現が最小のソース�
 規定の性質: `mandatory`。
 
 - [test_array_locator_first_last_by_range_and_min_tie.sv](../tests/ch7/test_array_locator_first_last_by_range_and_min_tie.sv): 最小値2が2つある m={4,2,7,2} に m.min() を使うと size=1 value=2、with (item % 3) で式値1が要素4と7で同点のとき size=1 で、返る要素の式値が1であることを表示する(どちらの要素かは規格が決めないため式値だけを出力)。 区別: 同点の要素をすべて返す誤実装では 'min: size=1 value=2' が size=2 に、'min with (item % 3): size=1 expression=1' が size=2 になり、with式でなく要素値で比較する誤実装では式値が 2(要素2の 2%3)になる。
+- [test_interface_variable_array_and_string_methods.sv](../tests/ch25/test_interface_variable_array_and_string_methods.sv): interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。 区別: interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。
 
 ### SV2023-7.12.1-EXTRACT-NO-WILDCARD-LOCATOR
 
@@ -19787,6 +19793,7 @@ unpacked 整数配列値に対して，各要素またはそれらの投影値�
 - [test_array_reduction_with_clause.sv](../tests/ch7/test_array_reduction_with_clause.sv): with式の各要素での値をscalarへreduceする。元値をfilterして残すだけでは得られない平方和/積を確認する。
 - [test_comb_queue_with_clause.sv](../tests/ch7/test_comb_queue_with_clause.sv): with式の各要素での値をscalarへreduceする。元値をfilterして残すだけでは得られない平方和/積を確認する。
 - [test_comb_dynarray_locator.sv](../tests/ch7/test_comb_dynarray_locator.sv): with式の各要素での値をscalarへreduceする。元値をfilterして残すだけでは得られない平方和/積を確認する。
+- [test_interface_variable_array_and_string_methods.sv](../tests/ch25/test_interface_variable_array_and_string_methods.sv): interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。 区別: interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。
 
 ### SV2023-7.12.3-EXTRACT-REDUCTION-SIGNATURE
 

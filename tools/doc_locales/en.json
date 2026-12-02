@@ -25492,6 +25492,9 @@
     "動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが ZXQPH0QXZ や空のままになる。": "In an implementation that drops the initializer of a package structure with dynamic members, the members stay ZXQPH0QXZ or empty.",
     "ZXQPH0QXZ : interfaceのtaskとfunctionが、interface自身のキューに ZXQPH1QXZ ・insert・ ZXQPH2QXZ ・deleteを行い、size()を返す。": "ZXQPH0QXZ: Tasks and functions of an interface apply ZXQPH1QXZ, insert, ZXQPH2QXZ and delete to the interface's own queue and return size().",
     "moduleはインスタンス名から呼んで、各段階の後に返り値とキューの要素をインスタンス名から直接読み、両方が同じ状態を示すことを照合する。": "The module calls them through the instance name and, after each step, reads the results and the queue elements directly through the instance name, checking that both show the same state.",
-    "interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、 ZXQPH0QXZ の後も要素が残る。": "In an implementation that loses the results or the changes of queue methods inside an interface, size() gives x, or the element remains after ZXQPH0QXZ."
+    "interfaceの中のキューのメソッドの返り値や変更を失う実装では、size()がxになるか、 ZXQPH0QXZ の後も要素が残る。": "In an implementation that loses the results or the changes of queue methods inside an interface, size() gives x, or the element remains after ZXQPH0QXZ.",
+    "ZXQPH0QXZ : interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。": "ZXQPH0QXZ: sum, product, min, max, toupper, tolower, substr, name and next are applied to array, queue, string and enumeration variables of an interface, from a function of the interface and through the instance name, and the results are compared with the same variables placed in a module as the control.",
+    "列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。": "The enumeration methods are a second control that uses no array or string storage.",
+    "interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。": "In an implementation that does not resolve array or string methods on interface variables correctly, the results become x or an empty string."
   }
 }

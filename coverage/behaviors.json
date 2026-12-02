@@ -40003,6 +40003,31 @@
               "contains": "String toupper tests: 3/3 passed\nPASS: String toupper tests"
             }
           ]
+        },
+        {
+          "test": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+          "observation": "interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。 区別: interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "88354297ff06286016c50d1ade0b6b75a97d366501e346af1cf11fb6a79e656b",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+              "contains": "                     arr.sum(), arr.product(), arr.min()[0], arr.max()[0], q.sum(),"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+              "contains": "             u.arr.sum(), u.arr.max()[0], u.q.sum(), u.s.toupper(), u.s.substr(1, 3),"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.expected",
+              "contains": "instance name: sum=10 max=4 qsum=16 upper=MIXED part=ixE color=GREEN"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.expected",
+              "contains": "inside: sum=10 product=24 min=1 max=4 qsum=16 upper=MIXED lower=mixed part=ixE color=GREEN BLUE"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -73444,6 +73469,31 @@
               "contains": "min with (item % 3): size=1 expression=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+          "observation": "interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。 区別: interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "88354297ff06286016c50d1ade0b6b75a97d366501e346af1cf11fb6a79e656b",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+              "contains": "                     arr.sum(), arr.product(), arr.min()[0], arr.max()[0], q.sum(),"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+              "contains": "             u.arr.sum(), u.arr.max()[0], u.q.sum(), u.s.toupper(), u.s.substr(1, 3),"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.expected",
+              "contains": "instance name: sum=10 max=4 qsum=16 upper=MIXED part=ixE color=GREEN"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.expected",
+              "contains": "inside: sum=10 product=24 min=1 max=4 qsum=16 upper=MIXED lower=mixed part=ixE color=GREEN BLUE"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -75390,6 +75440,31 @@
             {
               "file": "tests/ch7/test_comb_dynarray_locator.expected",
               "contains": "T9: PASS - arr.sum() with (item*item) = 30"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+          "observation": "interfaceの配列・キュー・文字列・列挙の変数に、sum・product・min・max・toupper・tolower・substr・name・nextを、interface自身の関数からとインスタンス名から適用し、同じ変数をmoduleに置いた対照と同じ値になることを照合する。列挙のメソッドは配列や文字列の記憶を使わない第二の対照である。 区別: interfaceの変数への配列や文字列のメソッドを正しく解決しない実装では、結果がxや空文字列になる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "88354297ff06286016c50d1ade0b6b75a97d366501e346af1cf11fb6a79e656b",
+          "evidence": [
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+              "contains": "                     arr.sum(), arr.product(), arr.min()[0], arr.max()[0], q.sum(),"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.sv",
+              "contains": "             u.arr.sum(), u.arr.max()[0], u.q.sum(), u.s.toupper(), u.s.substr(1, 3),"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.expected",
+              "contains": "instance name: sum=10 max=4 qsum=16 upper=MIXED part=ixE color=GREEN"
+            },
+            {
+              "file": "tests/ch25/test_interface_variable_array_and_string_methods.expected",
+              "contains": "inside: sum=10 product=24 min=1 max=4 qsum=16 upper=MIXED lower=mixed part=ixE color=GREEN BLUE"
             }
           ]
         }

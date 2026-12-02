@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.43%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.44%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.43% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.44% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -267,6 +267,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `interface-array-string-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:03:07.802253+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `interface-array-string-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:02:59.646753+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `interface-array-string-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:03.689276+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `interface-array-string-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:07.696975+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:42:28.784852+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:42:20.372204+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -11545,6 +11549,7 @@ Normative role: `mandatory`。
 
 - [test_string_toupper.sv](../tests/ch6/test_string_toupper.sv): Lowercase and mixed case convert to uppercase; uppercase, numbers, punctuation and the empty string have exact expected results. Receiver immutability is not claimed.
 - [test_string_toupper_2.sv](../tests/ch6/test_string_toupper_2.sv): Checks case conversion of lower, upper and mixed-case inputs; the five-case variant also preserves digits/punctuation and accepts empty input. Receiver preservation is not inferred.
+- [test_interface_variable_array_and_string_methods.sv](../tests/ch25/test_interface_variable_array_and_string_methods.sv): sum, product, min, max, toupper, tolower, substr, name and next are applied to array, queue, string and enumeration variables of an interface, from a function of the interface and through the instance name, and the results are compared with the same variables placed in a module as the control. The enumeration methods are a second control that uses no array or string storage. Distinguishing observation: In an implementation that does not resolve array or string methods on interface variables correctly, the results become x or an empty string.
 
 ### SV2023-6.16.4-EXTRACT-RECEIVER-UNCHANGED
 
@@ -19513,6 +19518,7 @@ Acceptance criterion: min() returns one source element whose with expression is 
 Normative role: `mandatory`。
 
 - [test_array_locator_first_last_by_range_and_min_tie.sv](../tests/ch7/test_array_locator_first_last_by_range_and_min_tie.sv): Using m.min () in m ={ 4,2,7,2 } with the minimum value 2 and 2, size = 1 value = 2 shows that when the expression value 1 is equal to the elements 4 and 7 in size = 1 with (item % 3 ), the returned element has the expression value 1 (it is not specified which element to use, so only the expression value is output). Distinguishing observation: In the incorrect implementation that returns all the elements of the same point, 'min: size=1 value=2' is size = 2, 'min with (item % 3): size=1 expression=1' is size = 2, and in the incorrect implementations that compare by element values instead of with expressions, the expression value is 2 (2% 3 of element 2).
+- [test_interface_variable_array_and_string_methods.sv](../tests/ch25/test_interface_variable_array_and_string_methods.sv): sum, product, min, max, toupper, tolower, substr, name and next are applied to array, queue, string and enumeration variables of an interface, from a function of the interface and through the instance name, and the results are compared with the same variables placed in a module as the control. The enumeration methods are a second control that uses no array or string storage. Distinguishing observation: In an implementation that does not resolve array or string methods on interface variables correctly, the results become x or an empty string.
 
 ### SV2023-7.12.1-EXTRACT-NO-WILDCARD-LOCATOR
 
@@ -19787,6 +19793,7 @@ Normative role: `definition`。
 - [test_array_reduction_with_clause.sv](../tests/ch7/test_array_reduction_with_clause.sv): reduces the values in each element of the with expression to scalar. The sum/product of squares is verified, which cannot be obtained by simply filtering the original values.
 - [test_comb_queue_with_clause.sv](../tests/ch7/test_comb_queue_with_clause.sv): reduces the values in each element of the with expression to scalar. The sum/product of squares is verified, which cannot be obtained by simply filtering the original values.
 - [test_comb_dynarray_locator.sv](../tests/ch7/test_comb_dynarray_locator.sv): reduces the values in each element of the with expression to scalar. The sum/product of squares is verified, which cannot be obtained by simply filtering the original values.
+- [test_interface_variable_array_and_string_methods.sv](../tests/ch25/test_interface_variable_array_and_string_methods.sv): sum, product, min, max, toupper, tolower, substr, name and next are applied to array, queue, string and enumeration variables of an interface, from a function of the interface and through the instance name, and the results are compared with the same variables placed in a module as the control. The enumeration methods are a second control that uses no array or string storage. Distinguishing observation: In an implementation that does not resolve array or string methods on interface variables correctly, the results become x or an empty string.
 
 ### SV2023-7.12.3-EXTRACT-REDUCTION-SIGNATURE
 
