@@ -1102,3 +1102,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 
 - FST の残り2つの問題を修正した後の Ghost のビルドは、12本の[波形のテスト](wave-tests-20261201.ja.md#results-2026-12-01)すべてで両方の形式が一致しました。
 - 13本目の波形のテストで、ダンプを止めている間に階層名や階層名でのタスク呼び出しで書いた値を `$dumpon` がダンプすることを確かめます。kirimasim `4133d0df` と Icarus Verilog 13.0 が一致しました（[結果](wave-tests-20261201.ja.md#results-2026-12-02)）。
+- kirimasim `7881392117fa`がvirtual interfaceを実行できるようになったので、programとinterfaceの間の領域のクロスモデルにvirtual interfaceの経路を加えました（`program_interface_regions@2`、合法640行から40件）。[kirimasimの実装を待つ候補](cross-verification-followup.md#program-interface-virtual-route-20261202)の7件目でした。全4,519件の実行は4,019 pass・484 unsupported・16 failで、新しい8件のfailはvirtual interfaceを通してinterfaceのtaskやfunctionを呼ぶもので、[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)として報告しました。

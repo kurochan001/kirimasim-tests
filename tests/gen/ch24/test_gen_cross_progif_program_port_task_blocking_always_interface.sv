@@ -8,7 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
-:generator: interaction_progif@1
+:generator: interaction_progif@2
 :interaction_model: program_interface_regions@1
 :interaction_values: caller=program route=port action=task write=blocking reactor=always place=interface
 :expected_stdout: @test_gen_cross_progif_program_port_task_blocking_always_interface.expected
@@ -18,20 +18,21 @@
 // blocking or nonblocking assignment, directly, from an interface task (with or
 // without a #0 before the write), from an interface void function, or from its
 // own task that calls the interface task. It reaches the interface through a
-// port, a modport or a hierarchical name. A design process in the interface or
-// in a module that takes the interface as a port writes y = x + 1 with an
-// always procedure, always_comb, a continuous assignment or a nonblocking
-// always procedure, and a process that waits from time 1 counts the changes of
-// y and records the progress of the caller: 1 before the write and 2 after its
-// #0. Program code, and the subroutines it calls wherever they are declared,
-// runs in the reactive region set, and the design reaction waits until that set
-// is empty (4.5, 24.3.1, 24.3.2, 24.5): the program sees the old y right after
-// the write and after #0, and the design sees progress 2. A module blocking
-// write wakes a blocking reaction in the Active region before the Inactive
-// region of #0 (4.4.2.3), so the module then reads the new y and the design
-// sees progress 1. A nonblocking write, or a nonblocking reaction, updates in
-// the NBA or Re-NBA region after #0 resumes. The read of y right after a module
-// write is left out, because 4.7 lets the reaction interleave there.
+// port, a modport, a hierarchical name or a virtual interface that holds the
+// interface instance. A design process in the interface or in a module that
+// takes the interface as a port writes y = x + 1 with an always procedure,
+// always_comb, a continuous assignment or a nonblocking always procedure, and a
+// process that waits from time 1 counts the changes of y and records the
+// progress of the caller: 1 before the write and 2 after its #0. Program code,
+// and the subroutines it calls wherever they are declared, runs in the reactive
+// region set, and the design reaction waits until that set is empty (4.5,
+// 24.3.1, 24.3.2, 24.5): the program sees the old y right after the write and
+// after #0, and the design sees progress 2. A module blocking write wakes a
+// blocking reaction in the Active region before the Inactive region of #0
+// (4.4.2.3), so the module then reads the new y and the design sees progress 1.
+// A nonblocking write, or a nonblocking reaction, updates in the NBA or Re-NBA
+// region after #0 resumes. The read of y right after a module write is left
+// out, because 4.7 lets the reaction interleave there.
 
 `timescale 1ns/1ns
 interface bus_if;

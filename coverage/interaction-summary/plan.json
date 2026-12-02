@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "d77d56bcb75740b2bd28ebe3cc6bba8fb35b22b709c3bb8dcf93d7a431b95534",
+  "source_sha256": "6de92f48ab8ee2069750434efc7fa24d110326d2f0cc0b77671ef73e7f8b8d77",
   "models": [
     {
       "id": "scheduling_visibility",
@@ -63753,7 +63753,8 @@
         "route": [
           "port",
           "modport",
-          "hier"
+          "hier",
+          "virtual"
         ],
         "action": [
           "direct",
@@ -63778,7 +63779,7 @@
         ]
       },
       "constraints": [
-        "呼出し側はprogramかmoduleで、時刻5にinterfaceの変数xへ書く。書き方は直接の代入・interfaceのtask・#0の後に書くtask・void function・呼出し側のtaskを経由するinterfaceのtaskで、それぞれblockingかNBAで書く。interfaceへはポート・modport・階層名で届く。virtual interfaceはkirimasimが未実装なので、実装後に経路へ加える。xへ反応する設計側はalways・always_comb・連続代入・NBAのalwaysで、interfaceの中か、interfaceを受けるmoduleに置く。反応はyを書き、時刻1から待つ観測プロセスがyの変化を数え、その時点の進捗を記録する。進捗は書込みの前に1、#0の後に2とするので、moduleからblockingで書いた場合に限り、#0より先に動く反応が1を見る。moduleからの書込みの直後にyを読むと、4.7の割込みで値が定まらないので、その読取りはprogramの場合だけ置く。"
+        "呼出し側はprogramかmoduleで、時刻5にinterfaceの変数xへ書く。書き方は直接の代入・interfaceのtask・#0の後に書くtask・void function・呼出し側のtaskを経由するinterfaceのtaskで、それぞれblockingかNBAで書く。interfaceへはポート・modport・階層名・virtual interfaceで届く。virtual interfaceは時刻5の前にトップのinterfaceを代入する。xへ反応する設計側はalways・always_comb・連続代入・NBAのalwaysで、interfaceの中か、interfaceを受けるmoduleに置く。反応はyを書き、時刻1から待つ観測プロセスがyの変化を数え、その時点の進捗を記録する。進捗は書込みの前に1、#0の後に2とするので、moduleからblockingで書いた場合に限り、#0より先に動く反応が1を見る。moduleからの書込みの直後にyを読むと、4.7の割込みで値が定まらないので、その読取りはprogramの場合だけ置く。"
       ],
       "higher_strength_groups": [
         [
@@ -63803,12 +63804,12 @@
         ]
       ],
       "witness": "programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtask・void function・自身のtaskを経由して、ポート・modport・階層名からinterfaceの変数をblockingかNBAで書く。書いた直後・#0の後・1後の読取りと、interfaceか受け側のmoduleで反応するalways・always_comb・連続代入・NBAが見た進捗から、書込みと反応の領域群を確かめる。",
-      "legal_rows": 480,
-      "available_cases": 30,
-      "selected_cases": 30,
+      "legal_rows": 640,
+      "available_cases": 40,
+      "selected_cases": 40,
       "targets_by_strength": {
-        "2": 131,
-        "3": 82
+        "2": 146,
+        "3": 92
       },
       "mandatory_witnesses": [
         "tests/gen/ch24/test_gen_cross_progif_program_port_task_blocking_always_interface.sv",
@@ -63820,7 +63821,9 @@
         "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv",
         "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv",
         "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv",
-        "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv"
+        "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv",
+        "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv",
+        "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv"
       ],
       "selection": [
         {
@@ -63833,7 +63836,7 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "b75a410fee7207a9699e67b3869ee205042c98cd886133b2948c9784f9ea40e7"
+          "inputs_sha256": "da33554cdb0d670b811dbbf5fdb8391136b4ac175c3afdf5bb1025c532870e07"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_port_task_blocking_always_interface.sv",
@@ -63845,7 +63848,7 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "fd7f6d050a0b2d08b7263a0f870651e411ce3272829777951b787813ef24536a"
+          "inputs_sha256": "25dde33d6ba14834ca238b938107d86b0e00174807a2dcd0170542f035024432"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_delayed_nba_nba_module.sv",
@@ -63857,7 +63860,7 @@
             "reactor": "nba",
             "place": "module"
           },
-          "inputs_sha256": "b0fefff46c675b7ad1d9e1d15d3141b8bf8025c095912d620d905af2532b8b36"
+          "inputs_sha256": "1ec33baf2d21f3728ec8b4de3c49001fb67c4f5755441989d3925e12fd1c2afa"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_delayed_blocking_comb_module.sv",
@@ -63869,7 +63872,7 @@
             "reactor": "comb",
             "place": "module"
           },
-          "inputs_sha256": "4de2ce50770e2383edaa7b2c8ee54ca2c74258c57e85e828ad88510ea4d46283"
+          "inputs_sha256": "9501df2b065125ca6a63dcabbac36d834f5bf5ddd53f4c177718b1b98963c1ba"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_port_function_nba_assign_interface.sv",
@@ -63881,7 +63884,7 @@
             "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "ad95d6db8439ac71ae7365f9958a8efac8c4d6eeb44fa405f85905f8c0f3a6d6"
+          "inputs_sha256": "f98901ba3a7f83a6d6dc3697fdf44ac81d2712ccb3f9d795169615c08a778cca"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_function_blocking_nba_interface.sv",
@@ -63893,7 +63896,7 @@
             "reactor": "nba",
             "place": "interface"
           },
-          "inputs_sha256": "b9880b60d4bba5949fa04c878e871fea81a0b07ec23e18a0a650654d9af14bff"
+          "inputs_sha256": "bb2d24b59a07510d4822cf812b722fffdde2f95567f90c20354c98375f855aaa"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv",
@@ -63905,7 +63908,7 @@
             "reactor": "assign",
             "place": "module"
           },
-          "inputs_sha256": "db73e04bad76824636a8cf195d3ccd2645ea553bbadf53f63dd0bacb44970cf1"
+          "inputs_sha256": "0c8e1ef6e6ed9d52eb1140b9663cf93b10c14f31aeefcde8b1be66d1f1a6ee28"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv",
@@ -63917,7 +63920,7 @@
             "reactor": "always",
             "place": "module"
           },
-          "inputs_sha256": "21e4243f3d8d46aabe6fdbe5bf2de7228898c4a0c68af581251dcad25ab2937e"
+          "inputs_sha256": "f521fccb9103967375e95a47cf23f1631653f3c7696386ba9811f1caa7d22d57"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv",
@@ -63929,7 +63932,7 @@
             "reactor": "comb",
             "place": "interface"
           },
-          "inputs_sha256": "00b1e338308b83846030f66897f2b15c2be6845321b4158d1031614185576eb6"
+          "inputs_sha256": "40e528c6c19b612550934bdc5d56250a8a3ccd3d482093d0c81cb2f459d04d07"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv",
@@ -63941,7 +63944,31 @@
             "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "391ee613e8fca0708aaab0d5780dded9be72c6d36da36be58adb2e1ca5c5819d"
+          "inputs_sha256": "68c64ef0564f155e57add9b43beee615cd41874b2caf00f689580b6861b6f37c"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "virtual",
+            "action": "direct",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "f119ccfcd7098976519f67580d29a87a86581ae0ec6950b96f6df944400a5ab0"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "direct",
+            "write": "blocking",
+            "reactor": "comb",
+            "place": "module"
+          },
+          "inputs_sha256": "4be5c8a06be3dfe7e944f53e74d8ed51831b143ff0e1de60dc9f9e07dc1876c5"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_task_nba_comb_module.sv",
@@ -63953,7 +63980,7 @@
             "reactor": "comb",
             "place": "module"
           },
-          "inputs_sha256": "3f469b95e2d78e029e4d7bd5e63f5645b17559b212a87ae4ea45e624313e0105"
+          "inputs_sha256": "3d0ad65c31f1cb4aeb8ad47d4c66784b31354859d8e97d22a890dd17b4e3c2ce"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_port_wrapper_nba_nba_module.sv",
@@ -63965,7 +63992,19 @@
             "reactor": "nba",
             "place": "module"
           },
-          "inputs_sha256": "cce23865a21c6a8344d5b85db7a5004ca021abde483961cf2e4ba4383ca38b72"
+          "inputs_sha256": "beb6103ff8bc9b4975d4dc2afa5afc43235c7318d8c6e2f1761ce0b56eacaa50"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_task_nba_assign_module.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "task",
+            "write": "nba",
+            "reactor": "assign",
+            "place": "module"
+          },
+          "inputs_sha256": "d304bbd1ccd135fb72a06f44ad1cc9fe0703180a5991bba385efb235d1d6c2dc"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_function_blocking_always_module.sv",
@@ -63977,55 +64016,43 @@
             "reactor": "always",
             "place": "module"
           },
-          "inputs_sha256": "94a3df16a03296dbba79fb27973f04135b3fcbca3f1a7e458354c1be0f9de3de"
+          "inputs_sha256": "5c2980906f3203e27c7c716ab69dfcce01c83d37be226017a038d3522542df17"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_delayed_blocking_nba_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_delayed_blocking_nba_interface.sv",
           "values": {
             "caller": "program",
-            "route": "port",
+            "route": "virtual",
             "action": "delayed",
             "write": "blocking",
             "reactor": "nba",
             "place": "interface"
           },
-          "inputs_sha256": "c99fd4b2a11f4132b955b78ad1e91bd3087ad582ee36a7459e76a46b156da86c"
+          "inputs_sha256": "6eb04f3b609628ac412c534648f4fdb5118e40eacf7cfff88d9e1350b74c62c1"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_delayed_nba_assign_module.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_function_nba_comb_interface.sv",
           "values": {
             "caller": "module",
-            "route": "modport",
-            "action": "delayed",
-            "write": "nba",
-            "reactor": "assign",
-            "place": "module"
-          },
-          "inputs_sha256": "e58f51f8a3865d06db544771169f0de66fc70f5efdd598e1f54b3388767a56e0"
-        },
-        {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_function_nba_comb_interface.sv",
-          "values": {
-            "caller": "module",
-            "route": "port",
+            "route": "virtual",
             "action": "function",
             "write": "nba",
             "reactor": "comb",
             "place": "interface"
           },
-          "inputs_sha256": "f6ca677f7e8ef5953a5d395d5ad182c4448bc15b9a757955bc380354aab2e460"
+          "inputs_sha256": "0d1c5ea0acedc822d907afce39db3414c573d1919e0792a7a049175e2b5bbde2"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_wrapper_nba_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_wrapper_nba_always_interface.sv",
           "values": {
             "caller": "program",
-            "route": "port",
+            "route": "virtual",
             "action": "wrapper",
             "write": "nba",
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "c0a640d1b7a534a3651f0ea7e0d9085c06e0b49a0915209edc0317633a747f18"
+          "inputs_sha256": "8bd758fc4d4f87858e9082e52672938c5e7dbca335aa83c129eb6705ebece931"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_direct_nba_assign_interface.sv",
@@ -64037,43 +64064,31 @@
             "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "e3e018519ac17c3697d24b876828a334a3182232a5f6792a7247d70fde895a05"
+          "inputs_sha256": "604ca5612b4931a78884d02f5ac37d6c27ee511d6570cb69b53d52c02c3f4f6a"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_task_nba_assign_interface.sv",
-          "values": {
-            "caller": "module",
-            "route": "hier",
-            "action": "task",
-            "write": "nba",
-            "reactor": "assign",
-            "place": "interface"
-          },
-          "inputs_sha256": "660760cdef4bd5f0931ecab34beae24613050635bd50a6ede4a7887e2a948536"
-        },
-        {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_direct_blocking_nba_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_delayed_nba_always_interface.sv",
           "values": {
             "caller": "module",
             "route": "port",
-            "action": "direct",
-            "write": "blocking",
-            "reactor": "nba",
+            "action": "delayed",
+            "write": "nba",
+            "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "1d23a13bee85d9f82060ec7145ae5d769934d0c8dc693e7e6ca2a099475d2196"
+          "inputs_sha256": "5abc0dce484a8debf22fc2ff6664176030c83fa046b9028ba259f20aee23f75b"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_delayed_blocking_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_delayed_blocking_assign_interface.sv",
           "values": {
             "caller": "program",
             "route": "modport",
             "action": "delayed",
             "write": "blocking",
-            "reactor": "always",
+            "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "05365e3823d0cab92f8d6e8bd12e115ad329ca281e8a55370ec86c81703c5787"
+          "inputs_sha256": "b68f2509fe42cd04784edae66a5059537b9a269c87f789fa82214b437c7dd51e"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_task_blocking_nba_interface.sv",
@@ -64085,31 +64100,43 @@
             "reactor": "nba",
             "place": "interface"
           },
-          "inputs_sha256": "536801c1f78912cc3c296f2a590ecc0ebfbc032f22f2b4eba8ca6ba0661bdd6a"
+          "inputs_sha256": "fb7b6c268ddcee048e0eb371137f3905acaccafd2c948bd5950d31b3b1a9845e"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_wrapper_blocking_comb_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_wrapper_blocking_comb_interface.sv",
           "values": {
             "caller": "program",
-            "route": "hier",
+            "route": "port",
             "action": "wrapper",
             "write": "blocking",
             "reactor": "comb",
             "place": "interface"
           },
-          "inputs_sha256": "9d35e535b5d1eda64a40c6d1ca83b76dceaca2d61a8f3c121bc16dd013254165"
+          "inputs_sha256": "973ff96761b1e6cedaa02f49e7b24cac43b233e0ff14867f25243cfa9348f8b6"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_nba_interface.sv",
           "values": {
             "caller": "program",
             "route": "modport",
             "action": "direct",
             "write": "blocking",
+            "reactor": "nba",
+            "place": "interface"
+          },
+          "inputs_sha256": "01bce3575acf01d5a2bc37db7a9b06731eb36165d1801ac88dea8a38f55ef911"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_delayed_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "port",
+            "action": "delayed",
+            "write": "blocking",
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "503ae022551a4eddf821c424896050b52bb0defd729d980f1fff45bc4007b9ac"
+          "inputs_sha256": "72b2fa43b65d5fb5057acfde293217bb1ce84ef42f09f1a8a759410f143719a2"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_function_blocking_always_interface.sv",
@@ -64121,19 +64148,67 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "97f4b2d6b975295c22c6f239c181eac48c09f63e0485ac59119ebc0d346c536b"
+          "inputs_sha256": "7e94f2d89c2b65dfac20dc7fcf38a66d7442535d48ef98de5f5403da94abba5d"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_delayed_blocking_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_wrapper_blocking_always_interface.sv",
           "values": {
-            "caller": "module",
-            "route": "port",
-            "action": "delayed",
+            "caller": "program",
+            "route": "hier",
+            "action": "wrapper",
             "write": "blocking",
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "719f1a26fdc052f0b04893db3d879a989287d7d9b8a3a1a9f22b34f88d71377e"
+          "inputs_sha256": "8049ce9628b4dc390d1e23733b89dec84ad77b052bcbaf5835f46ff21cc90f53"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_task_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "virtual",
+            "action": "task",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "8e4b7b1b3bcf245c78010e7cf555d7d1df8018989e9ee7cbf2b5a3c899e9ea97"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_function_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "virtual",
+            "action": "function",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "61b5f4f1be573775e80155e29771c0b6da4c621da8068bbdf111631a89c93c93"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_direct_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "port",
+            "action": "direct",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "c80ef7f4d2ec0fb3b60222c93f6073ba164f4dbdaa1ec9e14725304987ed85fe"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_function_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "port",
+            "action": "function",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "c9df6aac0daf34a468685219b8e0cb265fa05baf600ac36ad1dd0442e1c21369"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_task_blocking_always_interface.sv",
@@ -64145,7 +64220,19 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "ecf553b3ddbfbbef0bf16a5d528202948121d624f1f416e9c44faf826e8b1ca8"
+          "inputs_sha256": "c06b9e86229d22c37c8ca646fe77d57c7c8c2335781a9889c1ff62c10a7ddde9"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_delayed_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "modport",
+            "action": "delayed",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "d903b58a0ebbeb0e2defc5897d7f967d708a2be082bb159137d86863471b05d6"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_wrapper_blocking_always_interface.sv",
@@ -64157,7 +64244,7 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "2c8b9efddd6e7e5571da5b82cbe938b7e076c0b788e86490a83c7879a8a5c98f"
+          "inputs_sha256": "35195d20af09942c80a79e3493d0ffa7d46e06979c03374b1519e7279f7a33a2"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_direct_blocking_always_interface.sv",
@@ -64169,7 +64256,19 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "130bdde1e58a9de7a4ed89984718b9e7e11eeb68829d95f0f926fcd4b7a98fcd"
+          "inputs_sha256": "75ca49fc9505a216acc662a155bed76e6a3770446dd2578bc965e47afa3abc2e"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_task_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "hier",
+            "action": "task",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "318de31c37f88f63a623a1ea6acc137d8685702e0d7fddc89df43958d26a45dc"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_function_blocking_always_interface.sv",
@@ -64181,7 +64280,31 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "839cc6561e77fdfe5ec6f89ed5f02ad0fd8fa239bf5177419fff04874456dd63"
+          "inputs_sha256": "61c8117312c20eef0bcd16ea611ea24ded4dd39792378346d13d59373aa36379"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_delayed_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "delayed",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "395524d9a6b95df96e676a666c8ddff4aa403ce0d0921c2c2582b9a5f6416e32"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_wrapper_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "wrapper",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "36a522bf8fe3a9644ed5f9e4aca6db6d5dc4a1f1cffd4428d1643183629fe528"
         }
       ]
     },

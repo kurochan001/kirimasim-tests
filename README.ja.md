@@ -66,13 +66,13 @@ Icarus Verilog、Verilator、kirimasim、
 以下は収録本数と確認元の内訳で、現在のシミュレータのPASS数ではありません。[`:lrm:`と`:oracle:`が記録すること](docs/faq.md#q4-are-expected-outputs-copied-from-a-simulator)を参照してください。
 
 <!-- suite-stats:begin -->
-スイートには38章にわたり**23045本のテスト**があります。 うち15215本は自動生成です。生成器ごとの本数と対象は[生成器カタログ](docs/generators.ja.md)で確認できます。
+スイートには38章にわたり**23055本のテスト**があります。 うち15225本は自動生成です。生成器ごとの本数と対象は[生成器カタログ](docs/generators.ja.md)で確認できます。
 
 | 期待結果の確認元 | テスト数 |
 | --- | ---: |
 | Icarus Verilog 13.0（`:oracle:`に`iverilog@13.0`） | 10574 |
-| Verilator 5.052か5.054（Icarus Verilog 13.0のoracle登録なし） | 3560 |
-| 規格のみ（固定リリースのシミュレータのoracle登録なし） | 8911 |
+| Verilator 5.052か5.054（Icarus Verilog 13.0のoracle登録なし） | 3566 |
+| 規格のみ（固定リリースのシミュレータのoracle登録なし） | 8915 |
 
 6166本はx/z値に依存します（`:fourstate: yes`）。1308本がCコードを含みます。DPIを使うのは493本（`:dpi_c:`）、VPIを使うのは819本（`:vpi_c:`）で、両方を使うテストもあります。3156本はシミュレータが拒否すべき不正な設計です（`:should_fail_because:`）。185本はシミュレーションの終了コードを確認します（`:expected_exit:`）。実行条件の指定は、追加ソース・インクルードファイル指定127本（`:files:`）、マクロ定義5本（`:defines:`）、インクルードディレクトリ指定9本（`:incdirs:`）、トップレベルのモジュールまたは構成指定250本（`:top_module:`）、実行時引数1317本（`:args:`）です。すべてのテストをAIモデルが規格と照合しました（`:spec_check: ai`）。人による照合はまだありません。
 
@@ -99,7 +99,7 @@ Icarus Verilog、Verilator、kirimasim、
 | 21 | 入出力用システムタスク・関数 | 1296 | 801 | 151 | 344 |
 | 22 | コンパイラ指令 | 1332 | 1245 | 42 | 45 |
 | 23 | モジュールと階層 | 624 | 370 | 59 | 195 |
-| 24 | プログラム | 225 | 38 | 38 | 149 |
+| 24 | プログラム | 235 | 38 | 44 | 153 |
 | 25 | インターフェース | 284 | 90 | 127 | 67 |
 | 26 | パッケージ | 271 | 98 | 70 | 103 |
 | 27 | generate構文 | 295 | 238 | 21 | 36 |
@@ -176,13 +176,13 @@ CIは台帳と生成した要約を検査します。Nightlyは、率、残件�
 スコープ・階層、状態保持、I/Oなどの相互作用を扱います。通常の全件実行では既存テストを
 すべて保持し、規格要求の分母は変更しません。
 
-**kirimasim `77c27531437c`**による
-[最新の全クロス保存実行](coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は、
-**4,017 pass・484 unsupported・8 fail**です。
-この保存実行は113モデル・選択4,509件です。
+**kirimasim `7881392117fa`**による
+[最新の全クロス保存実行](coverage/interaction-results/full-20261202-kirimasim-78813921.json)は、
+**4,019 pass・484 unsupported・16 fail**です。
+この保存実行は113モデル・選択4,519件です。
 CheckとNightlyは、生成したクロステストを固定スイートのほかのテストと一緒に実行します。Nightlyの最新の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
 入力と元の期待値を保持し、failのうち4件は固定版slangへ
-切り分けたconfigのパラメータリセット、4件はパラメータを持つ[入れ子のprogram](docs/interaction-verification.md#program-hierarchy-instances)をkirimasimが暗黙にインスタンス化しないものです。fail件数の経過、全出力の再現、未対応19機構の内訳、
+切り分けたconfigのパラメータリセット、4件はパラメータを持つ[入れ子のprogram](docs/interaction-verification.md#program-hierarchy-instances)をkirimasimが暗黙にインスタンス化しないもの、8件は[virtual interface](docs/interaction-verification.md#program-interface-regions)を通して呼んだinterfaceのサブルーチンがkirimasimではインスタンスに書かないものです（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。fail件数の経過、全出力の再現、未対応19機構の内訳、
 章対の精査は[不一致対応と次の優先順位](docs/cross-verification-followup.md)に記録しています。
 章間CSVの出典はこの単一の全クロスローカル実行とし、正式実行による確認は別に記録しています。
 以下のモデル別のkirimasimの件数は、この全クロス保存実行（kirimasim `77c27531437c`）のものです。

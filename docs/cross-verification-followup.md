@@ -2,12 +2,14 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-2026-11-14（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
+2026-12-02（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
 既知の不一致の修正、未対応の整理、要精査の章対の確認の順に進めています。
 
-現在の[全クロスのローカル選択](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は113モデル・4,509件で、kirimasim `77c27531437c`で実行しました。4,017 pass・484 unsupported・8 failで、failはconfigの4件と、パラメータを持つ入れ子のprogramをkirimasimが暗黙にインスタンス化しない4件です。2026-11-14にprogramのインスタンスを階層に置く方法のモデルを加えました。[最後の節](#program-hierarchy-instances-20261114)を参照してください。
+現在の[全クロスのローカル選択](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は113モデル・4,519件で、kirimasim `7881392117fa`で実行しました。4,019 pass・484 unsupported・16 failで、failはconfigの4件、パラメータを持つ入れ子のprogramをkirimasimが暗黙にインスタンス化しない4件、virtual interfaceを通して呼んだinterfaceのサブルーチンの8件です（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。2026-12-02に`program_interface_regions`へvirtual interfaceの経路を加えました。[最後の節](#program-interface-virtual-route-20261202)を参照してください。
 
-その前の[全クロスのローカル選択](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)は112モデル・4,485件で、3,997 pass・484 unsupported・4 failです。同じ日にprogramとinterfaceの間の領域のモデルを加えました。[その節](#program-interface-regions-20261114)を参照してください。
+その前の[全クロスのローカル選択](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は113モデル・4,509件で、kirimasim `77c27531437c`で実行しました。4,017 pass・484 unsupported・8 failです。2026-11-14にprogramのインスタンスを階層に置く方法のモデルを加えました。[その節](#program-hierarchy-instances-20261114)を参照してください。
+
+さらにその前の[全クロスのローカル選択](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)は112モデル・4,485件で、3,997 pass・484 unsupported・4 failです。同じ日にprogramとinterfaceの間の領域のモデルを加えました。[その節](#program-interface-regions-20261114)を参照してください。
 
 その前の[全クロスのローカル選択](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json)は111モデル・4,455件で、kirimasim `afc7733c8167`で実行しました。3,967 pass・484 unsupported・4 failで、failはconfigの4件だけです。同じ日に終了を呼ぶ場所のモデルを加えました。[その節](#simulation-end-sources-20261114)を参照してください。
 
@@ -170,10 +172,10 @@ Icarusは31入力に一致し、repeat回数1の5件は拒否を保持して、�
 
 ## kirimasimの実装を待つ候補
 
-次の8件は、kirimasimが未実装なので見送りました。テストがまだないので、実装されても結果は変わらず、確認しなければ気づけません。
+次の7件は、kirimasimが未実装なので見送りました。テストがまだないので、実装されても結果は変わらず、確認しなければ気づけません。
 kirimasimの新しいビルドで全クロスを実行するときに下のプログラムを試し、`not implemented yet`が出なくなったらモデルや観測を追加します。
 既存の未対応484件（2026-11-14の全実行）はテストがあり、実装されれば結果が変わるので、この一覧には入れません。
-同じ理由で見送るものが増えたらここへ足し、追加を終えた項目は消します。状態は2026-11-08のkirimasim `33cee3fa2f0d`のもので、6件とも`f029ddd0eee1`から変わっていません。2026-11-14の`afc7733c8167`と`77c27531437c`でも、6件ともまだ未実装です。7件目のvirtual interfaceと8件目のref ポートは、2026-11-14に`77c27531437c`で加えました。同じ日の`d1d8a1782d0a`でも、8件ともまだ未実装です。
+同じ理由で見送るものが増えたらここへ足し、追加を終えた項目は消します。状態は2026-11-08のkirimasim `33cee3fa2f0d`のもので、6件とも`f029ddd0eee1`から変わっていません。2026-11-14の`afc7733c8167`と`77c27531437c`でも、6件ともまだ未実装です。7件目のvirtual interfaceと8件目のref ポートは、2026-11-14に`77c27531437c`で加えました。同じ日の`d1d8a1782d0a`でも、8件ともまだ未実装です。2026-12-02に`7881392117fa`でvirtual interfaceが動いたので、その経路を加えました（[最後の節](#program-interface-virtual-route-20261202)）。残る7件は、そこでもまだ未実装です。
 
 期待値は規格から求め、[全合法行を一度実行](interaction-verification-method.md#run-every-legal-row-once)して確かめます。
 
@@ -273,22 +275,6 @@ module top;
     @(cb) $display("%h", cb.v);
     $finish;
   end
-endmodule
-```
-
-### virtual interfaceの経路（`program_interface_regions`への経路の追加）
-
-kirimasimは、virtual interfaceの変数の型を`unsupported: type '...'`として未実装とします。既存の`class_virtual_interface`の13件も未対応です。
-25.9では、virtual interfaceの要素は手続き文の中で読み書きでき、書込みは代入された実体の変数を変えます。
-実装されたら、[`interaction_progif.py`](../generators/interaction_progif.py)の経路にvirtual interfaceを戻し、`VERSION`を上げて証跡を更新します。選択ケースの入力が変わるので、全クロスの再実行も必要です。
-固定Icarus 13.0はvirtual interfaceの宣言を受け付けず、固定Verilator 5.052は下のプログラムで`5a`を出します。
-
-```systemverilog
-interface bus_if; logic [7:0] x = 8'h11; endinterface
-module top;
-  bus_if u();
-  virtual bus_if v;
-  initial begin v = u; v.x = 8'h5a; #1 $display("%h", u.x); $finish; end
 endmodule
 ```
 
@@ -417,3 +403,12 @@ endmodule
 - kirimasim `77c27531437c`の単一の全4,509件は4,017 pass・484 unsupported・8 failです。追加24件のうち20件がPASSで、従来4,485件の状態は変わりません。113モデル・193章対・全選択ケースPASSは87モデルです。
 - 残る4件は、パラメータを持ちポートのない入れ子のprogramです。24.3ではポートのない入れ子のprogramは暗黙に1回インスタンス化されますが、kirimasimはパラメータがあるとインスタンス化しません（パラメータを持つ入れ子のmoduleでも同じです）。期待値は変えていません。Issueにするかどうかは、利用者の判断を待ちます。
 - 合法な66行をすべて1回実行しました。kirimasimは58行が一致します。固定Icarus 13.0とVerilator（全行は5.052、選択した24件は5.054）はどの行も一致せず、入れ子のprogramに未対応で、全programの終了後も実行を続けます。[固定版の差異](simulator-differences.ja.md#program-hierarchy-differences)に記録しました。
+
+<a id="program-interface-virtual-route-20261202"></a>
+
+## programとinterfaceの領域へのvirtual interfaceの経路（2026-12-02）
+
+- kirimasim `7881392117fa`が[実装待ちの一覧](#models-waiting-for-kirimasim)のvirtual interfaceのプログラムを実行できたので、[`program_interface_regions@2`](interaction-verification.md#program-interface-regions)にその経路を加えました。呼出し側は`virtual bus_if v`を宣言し、時刻5の前にトップのmoduleのinterfaceのインスタンスを代入して、`v`を通してinterfaceへ届きます（25.9）。合法640行から40件を選び、そのうち10件が新しいvirtual interfaceのケースです。
+- 独立の確認はvirtual interfaceの変数を読み（25.9のとおり、ヌルのまま使うと実行を止めます）、640行すべてが一致します。対照と故障を2件ずつ加えました。故障は、virtual interfaceが同じinterfaceの別のインスタンスを持つものと、それを通して古い値を書くものです。
+- kirimasim `7881392117fa`の単一の全4,519件は4,019 pass・484 unsupported・16 failです。ほかの4,499件の状態は変わりません。変わったか新しい20件のうち12件がPASSで、残る8件は、virtual interfaceを通して呼んだinterfaceのtaskやfunctionで書くもので、kirimasimではインスタンスに届きません（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。113モデル・193章対・全選択ケースPASSは86モデルです。
+- 合法な640行をすべて1回実行しました。kirimasimは496行が一致します。残る144行はすべてvirtual interfaceの経路で、128行はinterfaceのサブルーチンを通すもの、16行は直接のノンブロッキング書込みで、kirimasimは未実装と報告します。固定Icarus 13.0はvirtual interfaceを受け付けず、57行が一致します。Verilator 5.054は502行が一致し、差異はほかの経路で記録済みのものと同じです。

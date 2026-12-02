@@ -14,10 +14,13 @@
 
 ## 保存実行の概要
 
-2026-11-14のprogramのインスタンスを階層に置く方法の追加で、**113モデル・4,509件・193章対**になりました。
-最新のmainをビルドしたkirimasim `77c27531437c`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は、
-**4,017 pass・484 unsupported・8 fail**です。failは既存configの4件と、追加のうち入れ子のprogramの4件です。
-追加24件のうち20件がPASSで、従来4,485件の入力と状態は不変です。全選択ケースPASSは87モデルです。
+2026-12-02に[programとinterfaceの間の領域](#program-interface-regions)へvirtual interfaceの経路を加え、**113モデル・4,519件・193章対**になりました。
+最新のmainをビルドしたkirimasim `7881392117fa`の[単一実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は、
+**4,019 pass・484 unsupported・16 fail**です。failはconfigの4件、入れ子のprogramの4件、virtual interfaceを通してinterfaceのtaskやfunctionを呼ぶ8件です（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
+変わったか新しい20件のうち12件がPASSで、ほかの4,499件の入力と状態は不変です。全選択ケースPASSは86モデルです。
+
+2026-11-14のprogramのインスタンスを階層に置く方法の追加で、113モデル・4,509件・193章対になりました。
+kirimasim `77c27531437c`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は4,017 pass・484 unsupported・8 failで、全選択ケースPASSは87モデルでした。
 [programのインスタンスを階層に置く方法](#program-hierarchy-instances)に独立検算と固定版比較を記録します。
 
 2026-11-15以降のNightlyは、113モデルをすべて含むsuiteで実行しています（例：4分割を初めて検証した[Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505)、suite `03b2e107`）。
@@ -4740,16 +4743,16 @@ kirimasim `afc7733c8167`の[単一の全4,455件](../coverage/interaction-result
 
 ## programとinterfaceの間の書込みと反応の領域（2026-11-14）
 
-[`interaction_progif.py`](../generators/interaction_progif.py)は`program_interface_regions@1`を定義します。
-第24章×第25章は全30件に対応します。第4章×第24章はprogramから書く件、第13章×第25章はinterfaceのtask・functionを通す件に対応し、第4章×第25章も補強します。
+[`interaction_progif.py`](../generators/interaction_progif.py)は`program_interface_regions@2`を定義します。2026-12-02にvirtual interfaceの経路を加え、`@1`から上げました。
+第24章×第25章は全40件に対応します。第4章×第24章はprogramから書く件、第13章×第25章はinterfaceのtask・functionを通す件に対応し、第4章×第25章も補強します。
 
 ### 因子・対象範囲
 
-呼出し側（program、module）、interfaceへの経路（ポート、modport、階層名）、書き方（直接の代入、interfaceのtask、`#0`の後に書くinterfaceのtask、interfaceのvoid function、呼出し側のtaskから呼ぶinterfaceのtask）、
+呼出し側（program、module）、interfaceへの経路（ポート、modport、階層名、virtual interface）、書き方（直接の代入、interfaceのtask、`#0`の後に書くinterfaceのtask、interfaceのvoid function、呼出し側のtaskから呼ぶinterfaceのtask）、
 代入（blocking、NBA）、xへの反応（always、always_comb、連続代入、NBAで書くalways）、反応を置く場所（interfaceの中、interfaceをポートで受けるmodule）を交差します。
-全480行が合法です。functionの中のNBAは13.4.4が、programからinterfaceのサブルーチンを呼ぶことは24.5が認めています。
-virtual interfaceの経路は、kirimasimが未実装なので外し、[実装待ちの一覧](cross-verification-followup.md#models-waiting-for-kirimasim)に載せました。
-合法480行から30件を選びます。呼出し側・代入・反応、呼出し側・書き方・代入、呼出し側・経路・書き方、呼出し側・反応・場所の3因子群を含む213目標と、必須10件を保持します。
+全640行が合法です。functionの中のNBAは13.4.4が、programからinterfaceのサブルーチンを呼ぶことは24.5が認めています。
+virtual interfaceの経路では、呼出し側が`virtual bus_if v`を宣言し、時刻5の前にトップのmoduleのinterfaceのインスタンスを代入します。`v`を通した名前はそのインスタンスの名前です（25.9）。この経路はkirimasimが未実装の間は外していましたが、`7881392117fa`で動いたので加えました（[追跡記録](cross-verification-followup.md#program-interface-virtual-route-20261202)）。
+合法640行から40件を選びます。呼出し側・代入・反応、呼出し側・書き方・代入、呼出し側・経路・書き方、呼出し側・反応・場所の3因子群を含む238目標と、必須12件を保持します。
 
 ### 何を区別するか
 
@@ -4764,18 +4767,21 @@ moduleが書いた直後のyの読取りは、4.7の割込みで反応が先に�
 ### 独立検算と実行結果
 
 [`qualify_progif.py`](../tools/qualify_progif.py)は実際のSVを構文として読み、4.5の領域（Active・Inactive・NBA・Reactive・Re-Inactive・Re-NBA）を持つイベントスケジューラで実行します。
-スレッドは開始した手続きの領域群を保ち、modportは列挙した名前だけを通します。同じ領域の事象を正順と逆順で処理し、書込みで起床したプロセスがその場で割り込むかどうかを変えた4通りで実行し、すべてが同じ出力になることを求めます。全480プログラムが期待値と一致しました。
+スレッドは開始した手続きの領域群を保ち、modportは列挙した名前だけを通し、virtual interfaceは代入されたインスタンスを指します（ヌルのまま使うと止めます）。同じ領域の事象を正順と逆順で処理し、書込みで起床したプロセスがその場で割り込むかどうかを変えた4通りで実行し、すべてが同じ出力になることを求めます。全640プログラムが期待値と一致しました。
 moduleの書込みの直後にyを読む版は4通りで出力が分かれ、競合として退けられることも、単体テストで確かめています。
-[補助証跡](../coverage/interaction-qualification/progif.json)には、kirimasim `77c27531437c`での正常対照6件と実行可能な誤り9件を保存しました。誤りはすべて正常終了後の出力差で検出しました。
+[補助証跡](../coverage/interaction-qualification/progif.json)には、kirimasim `77c27531437c`での正常対照6件と実行可能な誤り9件を保存しました。誤りはすべて正常終了後の出力差で検出しました。`@2`の[補助証跡](../coverage/interaction-qualification/progif-20261202.json)は、kirimasim `7881392117fa`での正常対照8件と誤り11件です。加えた誤りは、virtual interfaceが同じinterfaceの別のインスタンスを持つものと、それを通して古い値を書くものです。
 
-kirimasim `77c27531437c`の[単一の全4,485件](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)で、追加30件は全PASSです。
+kirimasim `77c27531437c`の[単一の全4,485件](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)で、`@1`の30件は全PASSでした。
 [全480行の1回実行](../coverage/interaction-qualification/progif-all-rows-20261114.json)でも、kirimasimは全行が一致しました。
+kirimasim `7881392117fa`の[単一の全4,519件](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)では、`@2`の40件のうち32件がPASSです。残る8件はvirtual interfaceを通してinterfaceのtaskやfunctionを呼ぶもので、kirimasimでは書込みがインスタンスに届きません（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
+[全640行の1回実行](../coverage/interaction-qualification/progif-all-rows-20261202.json)では、kirimasimは496行が一致し、残る144行はすべてvirtual interfaceの経路です（サブルーチンを通す128行と、kirimasimが未実装と報告する直接のNBAの16行）。
 
 ### 固定版の差異
 
 [固定Icarus 13.0](../coverage/interaction-results/progif-20261114-icarus13.json)は6件がPASSです。interfaceのポート、modportのimport、functionの中のNBAを受け付けず、programのblocking代入をReactive領域で実行しません。全480行では57行が一致します。
 [固定Verilator 5.052](../coverage/interaction-results/progif-20261114-verilator5052-seed1.json)（[seed 73](../coverage/interaction-results/progif-20261114-verilator5052-seed73.json)も）は20件がPASSです。
-programをmoduleと同じ領域で実行し、`#0`の直後のblocking書込みにalways・always_comb・連続代入が反応しないことがあります。全480行では372行が一致します。[固定版の差異一覧](simulator-differences.ja.md#program-interface-differences)も参照してください。
+programをmoduleと同じ領域で実行し、`#0`の直後のblocking書込みにalways・always_comb・連続代入が反応しないことがあります。全480行では372行が一致します。
+`@2`の40件では、[Icarus 13.0](../coverage/interaction-results/progif-20261202-icarus13.json)は6件がPASSで、virtual interfaceを受け付けません（全640行では57行）。[Verilator 5.054](../coverage/interaction-results/progif-20261202-verilator5054-seed1.json)（[seed 73](../coverage/interaction-results/progif-20261202-verilator5054-seed73.json)も）は26件がPASSで、全640行では502行が一致します。差異はほかの経路と同じ種類です。[固定版の差異一覧](simulator-differences.ja.md#program-interface-differences)も参照してください。
 
 <a id="program-hierarchy-instances"></a>
 

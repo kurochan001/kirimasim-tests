@@ -4,11 +4,11 @@ from common import Case
 from interaction_cover import Model, Row
 
 NAME = 'interaction_progif'
-VERSION = 1
+VERSION = 2
 CHAPTER = 24
 
 CALLERS = ('program', 'module')
-ROUTES = ('port', 'modport', 'hier')
+ROUTES = ('port', 'modport', 'hier', 'virtual')
 ACTIONS = ('direct', 'task', 'delayed', 'function', 'wrapper')
 WRITES = ('blocking', 'nba')
 REACTORS = ('always', 'comb', 'assign', 'nba')
@@ -43,11 +43,13 @@ MODEL = Model(
              ('program', 'modport', 'wrapper', 'blocking', 'assign', 'module'),
              ('module', 'modport', 'direct', 'nba', 'always', 'module'),
              ('program', 'port', 'direct', 'blocking', 'comb', 'interface'),
-             ('module', 'hier', 'wrapper', 'blocking', 'assign', 'interface')),
+             ('module', 'hier', 'wrapper', 'blocking', 'assign', 'interface'),
+             ('program', 'virtual', 'direct', 'blocking', 'always', 'interface'),
+             ('module', 'virtual', 'direct', 'blocking', 'comb', 'module')),
     constraints=('呼出し側はprogramかmoduleで、時刻5にinterfaceの変数xへ書く。書き方は直接の代入・'
                  'interfaceのtask・#0の後に書くtask・void function・呼出し側のtaskを経由する'
                  'interfaceのtaskで、それぞれblockingかNBAで書く。interfaceへはポート・modport・'
-                 '階層名で届く。virtual interfaceはkirimasimが未実装なので、実装後に経路へ加える。xへ反応する設計側はalways・always_comb・'
+                 '階層名・virtual interfaceで届く。virtual interfaceは時刻5の前にトップのinterfaceを代入する。xへ反応する設計側はalways・always_comb・'
                  '連続代入・NBAのalwaysで、interfaceの中か、interfaceを受けるmoduleに置く。'
                  '反応はyを書き、時刻1から待つ観測プロセスがyの変化を数え、その時点の進捗を記録する。'
                  '進捗は書込みの前に1、#0の後に2とするので、moduleからblockingで書いた場合に限り、'
@@ -127,15 +129,19 @@ def caller_lines(row: Row, name: str) -> list[str]:
     caller, route, action, write, _, _ = row
     keyword = 'program' if caller == 'program' else 'module'
     header = {'port': '(bus_if i)', 'modport': '(bus_if.tb i)'}.get(route, '')
-    p = {'port': 'i.', 'modport': 'i.', 'hier': f'{name}.u.'}[route]
+    p = {'port': 'i.', 'modport': 'i.', 'hier': f'{name}.u.', 'virtual': 'v.'}[route]
     op = '=' if write == 'blocking' else '<='
     value = f"8'h{hexbyte(NEW)}"
     act = {'direct': f'{p}x {op} {value};', 'task': f'{p}put({value});', 'delayed': f'{p}put({value});',
            'function': f'{p}set({value});', 'wrapper': f'drive({value});'}[action]
     lines = [f'{keyword} driver{header};', '  logic [7:0] a0, b0, a1, b1, a2, b2;']
+    if route == 'virtual':
+        lines += ['  virtual bus_if v;']
     if action == 'wrapper':
         lines += ['  task drive(input logic [7:0] d);', f'    {p}put(d);', '  endtask']
     lines += ['  initial begin']
+    if route == 'virtual':
+        lines += [f'    v = {name}.u;']
     lines += [f'    #{CALL_TIME};', f'    {p}phase = 1;', f'    {act}', f'    a0 = {p}x;']
     if caller == 'program':
         lines += [f'    b0 = {p}y;']
@@ -169,7 +175,7 @@ def source(row: Row) -> str:
     return '\n'.join(lines)
 
 
-ROUTE_CLAUSE = {'port': '25.3', 'modport': '25.5', 'hier': '25.10'}
+ROUTE_CLAUSE = {'port': '25.3', 'modport': '25.5', 'hier': '25.10', 'virtual': '25.9'}
 ACTION_CLAUSE = {'direct': '', 'task': '25.7', 'delayed': '25.7', 'function': '25.7 13.4', 'wrapper': '25.7 13.3'}
 REACTOR_CLAUSE = {'always': '9.2.2.1', 'comb': '9.2.2.2', 'assign': '4.9.1', 'nba': '9.2.2.1 4.9.4 4.4.2.4'}
 
@@ -201,7 +207,8 @@ def make_case(row: Row) -> Case:
                 'At time 5 a program or a module writes the interface variable x with a blocking or nonblocking '
                 'assignment, directly, from an interface task (with or without a #0 before the write), from an '
                 'interface void function, or from its own task that calls the interface task. It reaches the '
-                'interface through a port, a modport or a hierarchical name. A design '
+                'interface through a port, a modport, a hierarchical name or a virtual interface that holds the '
+                'interface instance. A design '
                 'process in the interface or in a module that takes the interface as a port writes y = x + 1 with '
                 'an always procedure, always_comb, a continuous assignment or a nonblocking always procedure, and '
                 'a process that waits from time 1 counts the changes of y and records the progress of the caller: '

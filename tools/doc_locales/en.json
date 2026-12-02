@@ -25475,6 +25475,8 @@
     "幅 ZXQPH0QXZ ・ ZXQPH1QXZ ・ ZXQPH2QXZ ビットでそれぞれ ZXQPH3QXZ 回呼び、失敗が ZXQPH4QXZ ・ ZXQPH5QXZ ・ ZXQPH6QXZ 回以上（正しい実装で下回る確率は ZXQPH7QXZ - ZXQPH8QXZ 未満）であること、成功した呼び出しは ZXQPH9QXZ == ZXQPH10QXZ であること、関数のない対照は一度も失敗しないことを確かめる。": "Widths of ZXQPH0QXZ, ZXQPH1QXZ and ZXQPH2QXZ bits are each called ZXQPH3QXZ times; the test checks that at least ZXQPH4QXZ, ZXQPH5QXZ and ZXQPH6QXZ calls fail (a correct implementation falls below with a probability under ZXQPH7QXZ-ZXQPH8QXZ), that every successful call has ZXQPH9QXZ == ZXQPH10QXZ, and that the control without a function never fails.",
     "下位の制約を見て引数を選ぶ実装は、狭い引数で失敗しない。": "An implementation that chooses the argument with the lower constraints in view does not fail with a narrow argument.",
     "ZXQPH0QXZ : 同型の二インスタンスの常に成功するアサーションと常に失敗するアサーションの動作ブロックを数え、一方のスコープを指定した pass action の無効化と再有効化、SysOff と SysOn、ヌルでの全スコープの pass action の無効化を順に行い、各クロックの後の成功と失敗の回数を照合する。": "ZXQPH0QXZ: The action blocks of an always-passing and an always-failing assertion are counted in two instances of the same module; pass actions are disabled and re-enabled with one instance's scope, then SysOff and SysOn are applied to that scope, then pass actions are disabled for all scopes with null, and the pass and failure counts after each clock are compared.",
-    "スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。": "In an implementation that ignores the scope and acts on all assertions, the counts of the control instance stop as well."
+    "スコープを無視して全アサーションに効かせる実装では、対照のインスタンスの回数も止まる。": "In an implementation that ignores the scope and acts on all assertions, the counts of the control instance stop as well.",
+    "interfaceへはポート・modport・階層名・virtual interfaceで届く。": "The interface is reached through a port, a modport, a hierarchical name or a virtual interface.",
+    "virtual interfaceは時刻 ZXQPH0QXZ の前にトップのinterfaceを代入する。": "The virtual interface is assigned the interface instance of the top module before time ZXQPH0QXZ."
   }
 }

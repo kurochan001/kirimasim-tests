@@ -19,11 +19,11 @@ class ProgramInterfaceRegions(unittest.TestCase):
             common.render(case, g.NAME, g.VERSION, g.CHAPTER, 'spec')
 
     def test_every_row_is_legal(self):
-        self.assertEqual(len(g.MODEL.rows()), 2 * 3 * 5 * 2 * 4 * 2)
+        self.assertEqual(len(g.MODEL.rows()), 2 * 4 * 5 * 2 * 4 * 2)
 
     def test_pair_group_anchor_selection_is_deterministic(self):
         selected = g.MODEL.select()
-        self.assertEqual(len(selected), 30)
+        self.assertEqual(len(selected), 40)
         self.assertEqual({t for row in selected for t in g.MODEL.targets(row)}, g.MODEL.universe())
         self.assertTrue(set(g.MODEL.anchors) <= set(selected))
         self.assertEqual(g.MODEL.select(), selected)
@@ -80,15 +80,23 @@ class ProgramInterfaceRegions(unittest.TestCase):
         with self.assertRaises(AssertionError):
             q.interpret(source.replace('output x, phase, input y', 'output x, input phase, y'))
 
+    def test_a_null_virtual_interface_is_rejected(self):
+        # 25.9: a virtual interface is null until an instance is assigned to it.
+        row = ('program', 'virtual', 'direct', 'blocking', 'always', 'interface')
+        source = g.source(row)
+        line = next(l for l in source.splitlines() if l.strip().startswith('v = '))
+        self.assertEqual(q.interpret(source), g.reference(row))
+        with self.assertRaises(AssertionError): q.interpret(source.replace(line + '\n', ''))
+
     def test_a_procedural_write_to_a_net_is_rejected(self):
         source = g.source(('program', 'port', 'direct', 'blocking', 'assign', 'interface'))
         with self.assertRaises(AssertionError):
             q.interpret(source.replace("assign y = x + 8'd1;", "always @(x) y = x + 8'd1;"))
 
-    def test_six_controls_and_nine_executable_source_faults(self):
+    def test_eight_controls_and_eleven_executable_source_faults(self):
         controls, programs = q.variants()
-        self.assertEqual(len(controls), 6)
-        self.assertEqual(len(programs), 15)
+        self.assertEqual(len(controls), 8)
+        self.assertEqual(len(programs), 19)
         for name, (parent, source, kind) in programs.items():
             with self.subTest(name=name):
                 if kind == 'control': self.assertEqual(q.interpret(source), controls[parent].expected)

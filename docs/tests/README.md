@@ -33,7 +33,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 21 | [Input/output system tasks and system functions](ch21.md) | 1296 | 1020 |
 | 22 | [Compiler directives](ch22.md) | 1332 | 1206 |
 | 23 | [Modules and hierarchy](ch23.md) | 624 | 337 |
-| 24 | [Programs](ch24.md) | 225 | 171 |
+| 24 | [Programs](ch24.md) | 235 | 181 |
 | 25 | [Interfaces](ch25.md) | 284 | 134 |
 | 26 | [Packages](ch26.md) | 271 | 179 |
 | 27 | [Generate constructs](ch27.md) | 295 | 180 |

@@ -1,0 +1,535 @@
+{
+  "generated_at": "2026-12-02T00:32:42.839835+00:00",
+  "scope": "One run of every legal row of program_interface_regions, outside the selected witnesses, to look for expectations that the model and its independent interpretation share in error. The rows are not fixed-suite tests and do not enter any count. Rows are compiled from the generator in a temporary directory; each run is judged by the suite runner.",
+  "kirimasim": {
+    "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401"
+  },
+  "icarus": {
+    "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)"
+  },
+  "verilator": {
+    "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+    "seed": 1
+  },
+  "model": {
+    "name": "program_interface_regions",
+    "version": 1,
+    "legal_rows": 640,
+    "selected": 40,
+    "kirimasim": {
+      "statuses": {
+        "pass": 496,
+        "fail": 128,
+        "unsupported": 16
+      },
+      "nonmatching_rows_by_factor": {
+        "caller": {
+          "module": 72,
+          "program": 72
+        },
+        "route": {
+          "virtual": 144
+        },
+        "action": {
+          "delayed": 32,
+          "direct": 16,
+          "function": 32,
+          "task": 32,
+          "wrapper": 32
+        },
+        "write": {
+          "blocking": 64,
+          "nba": 80
+        },
+        "reactor": {
+          "always": 36,
+          "assign": 36,
+          "comb": 36,
+          "nba": 36
+        },
+        "place": {
+          "interface": 72,
+          "module": 72
+        }
+      },
+      "nonmatching_rows": [
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "always",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "assign",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "assign",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "comb",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "comb",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "nba",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "blocking",
+          "nba",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "always",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "assign",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "assign",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "comb",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "comb",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "nba",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "delayed",
+          "nba",
+          "nba",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "always",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "assign",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "assign",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "comb",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "comb",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "nba",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "direct",
+          "nba",
+          "nba",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "always",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "assign",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "assign",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "comb",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "comb",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "nba",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "blocking",
+          "nba",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "always",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "assign",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "assign",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "comb",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "comb",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "nba",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "function",
+          "nba",
+          "nba",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "always",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "assign",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "assign",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "comb",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "comb",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "nba",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "blocking",
+          "nba",
+          "module"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "nba",
+          "always",
+          "interface"
+        ],
+        [
+          "module",
+          "virtual",
+          "task",
+          "nba",
+          "always",
+          "module"
+        ]
+      ]
+    },
+    "icarus": {
+      "statuses": {
+        "pass": 57,
+        "fail": 583
+      },
+      "nonmatching_rows_by_factor": {
+        "caller": {
+          "module": 284,
+          "program": 299
+        },
+        "route": {
+          "hier": 103,
+          "modport": 160,
+          "port": 160,
+          "virtual": 160
+        },
+        "action": {
+          "delayed": 115,
+          "direct": 115,
+          "function": 123,
+          "task": 115,
+          "wrapper": 115
+        },
+        "write": {
+          "blocking": 295,
+          "nba": 288
+        },
+        "reactor": {
+          "always": 147,
+          "assign": 147,
+          "comb": 147,
+          "nba": 142
+        },
+        "place": {
+          "module": 320,
+          "interface": 263
+        }
+      }
+    },
+    "verilator": {
+      "statuses": {
+        "known": 138,
+        "pass": 502
+      },
+      "nonmatching_rows_by_factor": {
+        "caller": {
+          "module": 18,
+          "program": 120
+        },
+        "route": {
+          "hier": 36,
+          "modport": 36,
+          "port": 36,
+          "virtual": 30
+        },
+        "action": {
+          "delayed": 42,
+          "direct": 24,
+          "function": 24,
+          "task": 24,
+          "wrapper": 24
+        },
+        "write": {
+          "blocking": 138
+        },
+        "reactor": {
+          "always": 46,
+          "assign": 46,
+          "comb": 46
+        },
+        "place": {
+          "interface": 69,
+          "module": 69
+        }
+      }
+    }
+  }
+}

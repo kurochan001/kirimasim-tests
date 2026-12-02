@@ -1,0 +1,187 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "gen/ch24/test_gen_cross_progif_module_hier_delayed_blocking_comb_module": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a a1=5a b1=12 a2=5a b2=12 ph=1 wt=5 nw=1', expected 'a0=5a a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1'",
+   "inputs_sha256": "9501df2b065125ca6a63dcabbac36d834f5bf5ddd53f4c177718b1b98963c1ba"
+  },
+  "gen/ch24/test_gen_cross_progif_module_hier_direct_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "75ca49fc9505a216acc662a155bed76e6a3770446dd2578bc965e47afa3abc2e"
+  },
+  "gen/ch24/test_gen_cross_progif_module_hier_function_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "61c8117312c20eef0bcd16ea611ea24ded4dd39792378346d13d59373aa36379"
+  },
+  "gen/ch24/test_gen_cross_progif_module_hier_task_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "318de31c37f88f63a623a1ea6acc137d8685702e0d7fddc89df43958d26a45dc"
+  },
+  "gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface": {
+   "status": "pass",
+   "inputs_sha256": "68c64ef0564f155e57add9b43beee615cd41874b2caf00f689580b6861b6f37c"
+  },
+  "gen/ch24/test_gen_cross_progif_module_modport_delayed_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a a1=5a b1=12 a2=5a b2=12 ph=0 wt=0 nw=0', expected 'a0=5a a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1'",
+   "inputs_sha256": "d903b58a0ebbeb0e2defc5897d7f967d708a2be082bb159137d86863471b05d6"
+  },
+  "gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module": {
+   "status": "pass",
+   "inputs_sha256": "f521fccb9103967375e95a47cf23f1631653f3c7696386ba9811f1caa7d22d57"
+  },
+  "gen/ch24/test_gen_cross_progif_module_modport_function_blocking_nba_interface": {
+   "status": "pass",
+   "inputs_sha256": "bb2d24b59a07510d4822cf812b722fffdde2f95567f90c20354c98375f855aaa"
+  },
+  "gen/ch24/test_gen_cross_progif_module_modport_task_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "c06b9e86229d22c37c8ca646fe77d57c7c8c2335781a9889c1ff62c10a7ddde9"
+  },
+  "gen/ch24/test_gen_cross_progif_module_modport_wrapper_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "35195d20af09942c80a79e3493d0ffa7d46e06979c03374b1519e7279f7a33a2"
+  },
+  "gen/ch24/test_gen_cross_progif_module_port_delayed_nba_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "5abc0dce484a8debf22fc2ff6664176030c83fa046b9028ba259f20aee23f75b"
+  },
+  "gen/ch24/test_gen_cross_progif_module_port_direct_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "c80ef7f4d2ec0fb3b60222c93f6073ba164f4dbdaa1ec9e14725304987ed85fe"
+  },
+  "gen/ch24/test_gen_cross_progif_module_port_function_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "c9df6aac0daf34a468685219b8e0cb265fa05baf600ac36ad1dd0442e1c21369"
+  },
+  "gen/ch24/test_gen_cross_progif_module_port_task_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "25dde33d6ba14834ca238b938107d86b0e00174807a2dcd0170542f035024432"
+  },
+  "gen/ch24/test_gen_cross_progif_module_port_wrapper_nba_nba_module": {
+   "status": "pass",
+   "inputs_sha256": "beb6103ff8bc9b4975d4dc2afa5afc43235c7318d8c6e2f1761ce0b56eacaa50"
+  },
+  "gen/ch24/test_gen_cross_progif_module_virtual_delayed_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "395524d9a6b95df96e676a666c8ddff4aa403ce0d0921c2c2582b9a5f6416e32"
+  },
+  "gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module": {
+   "status": "pass",
+   "inputs_sha256": "4be5c8a06be3dfe7e944f53e74d8ed51831b143ff0e1de60dc9f9e07dc1876c5"
+  },
+  "gen/ch24/test_gen_cross_progif_module_virtual_function_nba_comb_interface": {
+   "status": "pass",
+   "inputs_sha256": "0d1c5ea0acedc822d907afce39db3414c573d1919e0792a7a049175e2b5bbde2"
+  },
+  "gen/ch24/test_gen_cross_progif_module_virtual_task_nba_assign_module": {
+   "status": "pass",
+   "inputs_sha256": "d304bbd1ccd135fb72a06f44ad1cc9fe0703180a5991bba385efb235d1d6c2dc"
+  },
+  "gen/ch24/test_gen_cross_progif_module_virtual_wrapper_blocking_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "36a522bf8fe3a9644ed5f9e4aca6db6d5dc4a1f1cffd4428d1643183629fe528"
+  },
+  "gen/ch24/test_gen_cross_progif_program_hier_delayed_nba_nba_module": {
+   "status": "pass",
+   "inputs_sha256": "1ec33baf2d21f3728ec8b4de3c49001fb67c4f5755441989d3925e12fd1c2afa"
+  },
+  "gen/ch24/test_gen_cross_progif_program_hier_direct_nba_assign_interface": {
+   "status": "pass",
+   "inputs_sha256": "604ca5612b4931a78884d02f5ac37d6c27ee511d6570cb69b53d52c02c3f4f6a"
+  },
+  "gen/ch24/test_gen_cross_progif_program_hier_function_blocking_always_module": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "5c2980906f3203e27c7c716ab69dfcce01c83d37be226017a038d3522542df17"
+  },
+  "gen/ch24/test_gen_cross_progif_program_hier_task_blocking_nba_interface": {
+   "status": "pass",
+   "inputs_sha256": "fb7b6c268ddcee048e0eb371137f3905acaccafd2c948bd5950d31b3b1a9845e"
+  },
+  "gen/ch24/test_gen_cross_progif_program_hier_wrapper_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "8049ce9628b4dc390d1e23733b89dec84ad77b052bcbaf5835f46ff21cc90f53"
+  },
+  "gen/ch24/test_gen_cross_progif_program_modport_delayed_blocking_assign_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=12 ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "b68f2509fe42cd04784edae66a5059537b9a269c87f789fa82214b437c7dd51e"
+  },
+  "gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_nba_interface": {
+   "status": "pass",
+   "inputs_sha256": "01bce3575acf01d5a2bc37db7a9b06731eb36165d1801ac88dea8a38f55ef911"
+  },
+  "gen/ch24/test_gen_cross_progif_program_modport_function_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "7e94f2d89c2b65dfac20dc7fcf38a66d7442535d48ef98de5f5403da94abba5d"
+  },
+  "gen/ch24/test_gen_cross_progif_program_modport_task_nba_comb_module": {
+   "status": "pass",
+   "inputs_sha256": "3d0ad65c31f1cb4aeb8ad47d4c66784b31354859d8e97d22a890dd17b4e3c2ce"
+  },
+  "gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "0c8e1ef6e6ed9d52eb1140b9663cf93b10c14f31aeefcde8b1be66d1f1a6ee28"
+  },
+  "gen/ch24/test_gen_cross_progif_program_port_delayed_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=12 ph=0 wt=0 nw=0', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "72b2fa43b65d5fb5057acfde293217bb1ce84ef42f09f1a8a759410f143719a2"
+  },
+  "gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "40e528c6c19b612550934bdc5d56250a8a3ccd3d482093d0c81cb2f459d04d07"
+  },
+  "gen/ch24/test_gen_cross_progif_program_port_function_nba_assign_interface": {
+   "status": "pass",
+   "inputs_sha256": "f98901ba3a7f83a6d6dc3697fdf44ac81d2712ccb3f9d795169615c08a778cca"
+  },
+  "gen/ch24/test_gen_cross_progif_program_port_task_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "da33554cdb0d670b811dbbf5fdb8391136b4ac175c3afdf5bb1025c532870e07"
+  },
+  "gen/ch24/test_gen_cross_progif_program_port_wrapper_blocking_comb_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "973ff96761b1e6cedaa02f49e7b24cac43b233e0ff14867f25243cfa9348f8b6"
+  },
+  "gen/ch24/test_gen_cross_progif_program_virtual_delayed_blocking_nba_interface": {
+   "status": "pass",
+   "inputs_sha256": "6eb04f3b609628ac412c534648f4fdb5118e40eacf7cfff88d9e1350b74c62c1"
+  },
+  "gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "f119ccfcd7098976519f67580d29a87a86581ae0ec6950b96f6df944400a5ab0"
+  },
+  "gen/ch24/test_gen_cross_progif_program_virtual_function_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "61b5f4f1be573775e80155e29771c0b6da4c621da8068bbdf111631a89c93c93"
+  },
+  "gen/ch24/test_gen_cross_progif_program_virtual_task_blocking_always_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'",
+   "inputs_sha256": "8e4b7b1b3bcf245c78010e7cf555d7d1df8018989e9ee7cbf2b5a3c899e9ea97"
+  },
+  "gen/ch24/test_gen_cross_progif_program_virtual_wrapper_nba_always_interface": {
+   "status": "pass",
+   "inputs_sha256": "8bd758fc4d4f87858e9082e52672938c5e7dbca335aa83c129eb6705ebece931"
+  }
+ },
+ "generated_at": "2026-12-02T00:20:53.342093+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

@@ -52,7 +52,10 @@ The [Nightly record](../coverage/interaction-qualification/formal-ci-19cd790a-20
 
 ### Latest local addition
 
-The newest local addition is 24 cases for [the ways of placing program instances in the hierarchy](interaction-verification.en.md#program-hierarchy-instances), totaling 113 models / 4,509 cases.
+The newest local change, on 2026-12-02, adds a virtual interface route to [the regions of writes and reactions between a program and an interface](interaction-verification.en.md#program-interface-regions): its selection becomes 40 cases, totaling 113 models / 4,519 cases.
+The [single run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on `7881392117fa`, built from the latest main, records 4,019 pass / 484 unsupported / 16 fail. 12 of the 20 changed or new cases pass; the other eight call an interface task or function through the virtual interface, which in kirimasim does not reach the instance ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)). The other 4,499 inputs and statuses are unchanged. These cases had not run in Check or Nightly when this was recorded.
+
+The addition before it is 24 cases for [the ways of placing program instances in the hierarchy](interaction-verification.en.md#program-hierarchy-instances), totaling 113 models / 4,509 cases.
 The [single run](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json) on `77c27531437c`, built from the latest main, records 4,017 pass / 484 unsupported / 8 fail. 20 of the 24 additions pass; the other four are nested programs that kirimasim does not instantiate implicitly. The preceding 4,485 inputs and statuses are unchanged. These 24 cases ran in the successful [Check of `5871523d`](https://github.com/kurochan001/kirimasim-tests/actions/runs/43555973796) (they rest on the standard alone, so no case has to match a pinned release) and had not run in Nightly when this was recorded.
 The 30 and 42 cases below ran in the Nightly of 2026-11-14 (suite `aef04b93`).
 Each "have not run in Nightly" in this section is the state when that addition was recorded. In the Nightly of 2026-11-20 (suite `7e233e9`), all five simulators ran all 4,509 cases of the 113 models (`latest/<simulator>.json` of the `results` branch).

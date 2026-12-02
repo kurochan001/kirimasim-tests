@@ -2,13 +2,15 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-Updated on 2026-11-14 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
+Updated on 2026-12-02 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
 and selected models while addressing known failures, inventorying unsupported mechanisms
 and reviewing unexamined chapter pairs, in that order.
 
-The current [complete local selection](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json) has 113 models and 4,509 cases, run on kirimasim `77c27531437c`: 4,017 pass, 484 unsupported and 8 failures, the four config failures and four nested programs with parameters that kirimasim does not instantiate implicitly. A model for the ways of placing program instances in the hierarchy was added on 2026-11-14; see the [last section](#program-hierarchy-instances-20261114).
+The current [complete local selection](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) has 113 models and 4,519 cases, run on kirimasim `7881392117fa`: 4,019 pass, 484 unsupported and 16 failures, the four config failures, four nested programs with parameters that kirimasim does not instantiate implicitly, and eight interface subroutines called through a virtual interface ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)). The virtual interface route was added to `program_interface_regions` on 2026-12-02; see the [last section](#program-interface-virtual-route-20261202).
 
-The one before it has 112 models and 4,485 cases ([run](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)): 3,997 pass, 484 unsupported and 4 failures. A model for the regions between a program and an interface was added the same day; see [its section](#program-interface-regions-20261114).
+The one before it ([run](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)) has 113 models and 4,509 cases, run on kirimasim `77c27531437c`: 4,017 pass, 484 unsupported and 8 failures. A model for the ways of placing program instances in the hierarchy was added on 2026-11-14; see [its section](#program-hierarchy-instances-20261114).
+
+The one before that has 112 models and 4,485 cases ([run](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)): 3,997 pass, 484 unsupported and 4 failures. A model for the regions between a program and an interface was added the same day; see [its section](#program-interface-regions-20261114).
 
 The one before it has 111 models and 4,455 cases ([run](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json) on kirimasim `afc7733c8167`): 3,967 pass, 484 unsupported and only the four config failures. A model for where the run is ended was added the same day; see [its section](#simulation-end-sources-20261114).
 
@@ -175,10 +177,10 @@ Requirement bindings, thirteen random profiles, existing regressions and core so
 
 ## Candidates waiting for kirimasim
 
-The eight items below were left out because kirimasim has not implemented them. They have no tests yet, so no result changes when the feature arrives, and only a check reveals it.
+The seven items below were left out because kirimasim has not implemented them. They have no tests yet, so no result changes when the feature arrives, and only a check reveals it.
 When a full cross run uses a new kirimasim build, try the programs below. When one no longer reports `not implemented yet`, add the model or observation.
 The 484 existing unsupported cases (in the full run of 2026-11-14) are not listed: they have tests, and their results change once the feature is implemented.
-Add anything else left out for this reason here, and remove an item once it is added. The status is from kirimasim `33cee3fa2f0d` on 2026-11-08; all six are unchanged since `f029ddd0eee1`, and all six are still not implemented on `afc7733c8167` and `77c27531437c` of 2026-11-14. The seventh, the virtual interface, and the eighth, the ref port, were added on 2026-11-14 with `77c27531437c`. All eight are still not implemented on `d1d8a1782d0a` of the same day.
+Add anything else left out for this reason here, and remove an item once it is added. The status is from kirimasim `33cee3fa2f0d` on 2026-11-08; all six are unchanged since `f029ddd0eee1`, and all six are still not implemented on `afc7733c8167` and `77c27531437c` of 2026-11-14. The seventh, the virtual interface, and the eighth, the ref port, were added on 2026-11-14 with `77c27531437c`. All eight are still not implemented on `d1d8a1782d0a` of the same day. On 2026-12-02 the virtual interface worked on `7881392117fa` and its route was added (see the [last section](#program-interface-virtual-route-20261202)); the other seven are still not implemented there.
 
 Take expectations from the standard, and check them by [running every legal row once](interaction-verification-method.en.md#run-every-legal-row-once).
 
@@ -278,22 +280,6 @@ module top;
     @(cb) $display("%h", cb.v);
     $finish;
   end
-endmodule
-```
-
-### A virtual interface route (a route added to `program_interface_regions`)
-
-kirimasim reports the type of a virtual interface variable as `unsupported: type '...'`, not implemented yet. The 13 existing `class_virtual_interface` cases are unsupported too.
-In 25.9, the components of a virtual interface can be read and written in procedural statements, and a write changes the variable of the instance that was assigned.
-Once it is implemented, put the virtual interface back among the routes of [`interaction_progif.py`](../generators/interaction_progif.py), raise `VERSION` and refresh the evidence. The selected inputs change, so the full cross run is needed too.
-Pinned Icarus 13.0 does not accept a virtual interface declaration, and pinned Verilator 5.052 prints `5a` for the program below.
-
-```systemverilog
-interface bus_if; logic [7:0] x = 8'h11; endinterface
-module top;
-  bus_if u();
-  virtual bus_if v;
-  initial begin v = u; v.x = 8'h5a; #1 $display("%h", u.x); $finish; end
 endmodule
 ```
 
@@ -422,3 +408,12 @@ endmodule
 - One complete 4,509-case run on kirimasim `77c27531437c` records 4,017 pass, 484 unsupported and 8 failures. 20 of the 24 additions pass, and the statuses of the preceding 4,485 cases are unchanged. Totals: 113 models, 193 chapter pairs, 87 full-selection-pass models.
 - The other four use a nested program with parameters and without ports. 24.3 instantiates a nested program without ports once, implicitly, but kirimasim does not when it has parameters (a nested module with parameters shows the same). The expectations are unchanged. Whether to file an issue is left to the user.
 - Every one of the 66 legal rows ran once. kirimasim matches 58 rows. Pinned Icarus 13.0 and Verilator (5.052 for all rows, 5.054 for the 24 selected cases) match none: they do not support nested programs and go on running after every program has ended. See the [pinned-release differences](simulator-differences.md#program-hierarchy-differences).
+
+<a id="program-interface-virtual-route-20261202"></a>
+
+## A virtual interface route for the program and interface regions (2026-12-02)
+
+- kirimasim `7881392117fa` runs the probe of the [waiting list](#models-waiting-for-kirimasim) for a virtual interface, so the route was added to [`program_interface_regions@2`](interaction-verification.en.md#program-interface-regions): the caller declares `virtual bus_if v`, assigns the interface instance of the top module before time 5, and reaches the interface through `v` (25.9). 40 cases are selected from 640 legal rows, 10 of them new virtual-interface cases.
+- The independent check reads virtual interface variables (a null one stops the run, as 25.9 requires) and matches all 640 rows. It has two more controls and two more faults: the virtual interface holding another instance of the interface, and an old value written through it.
+- One complete 4,519-case run on kirimasim `7881392117fa` records 4,019 pass, 484 unsupported and 16 failures. The statuses of the other 4,499 cases do not change. 12 of the 20 changed or new cases pass; the other eight write through an interface task or function called through the virtual interface, which in kirimasim does not reach the instance ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)). Totals: 113 models, 193 chapter pairs, 86 full-selection-pass models.
+- Every one of the 640 legal rows ran once. kirimasim matches 496 rows: all 144 others take the virtual interface route, 128 of them through an interface subroutine and 16 a direct nonblocking write, which kirimasim reports as not implemented. Pinned Icarus 13.0 does not accept a virtual interface and matches 57 rows; Verilator 5.054 matches 502 rows, its differences being those already recorded for the other routes.

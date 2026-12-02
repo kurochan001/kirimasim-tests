@@ -14,10 +14,13 @@ Before reading model counts, see [a three-way condition missing from 100% pairwi
 
 ## Saved-run summary
 
-The 2026-11-14 addition for the ways of placing program instances in the hierarchy brings totals to **113 models / 4,509 cases / 193 chapter pairs**.
-The [single run](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json) on kirimasim `77c27531437c`, built from the latest main, records
-**4,017 pass / 484 unsupported / 8 fail**: the four existing config failures and four nested-program cases of the addition.
-20 of the 24 additions pass, and the preceding 4,485 inputs and statuses are unchanged. 87 models pass their entire selection.
+The 2026-12-02 virtual interface route for [the regions between a program and an interface](#program-interface-regions) brings totals to **113 models / 4,519 cases / 193 chapter pairs**.
+The [single run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on kirimasim `7881392117fa`, built from the latest main, records
+**4,019 pass / 484 unsupported / 16 fail**: the four config failures, the four nested-program cases, and eight cases that call an interface task or function through a virtual interface ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)).
+12 of the 20 changed or new cases pass, and the other 4,499 inputs and statuses are unchanged. 86 models pass their entire selection.
+
+The 2026-11-14 addition for the ways of placing program instances in the hierarchy brought totals to 113 models / 4,509 cases / 193 chapter pairs.
+Its [single run](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json) on kirimasim `77c27531437c` records 4,017 pass / 484 unsupported / 8 fail; 87 models passed their entire selection.
 See [the ways of placing program instances in the hierarchy](#program-hierarchy-instances) for the independent check and the pinned comparisons.
 
 Nightly runs since 2026-11-15 use suites that contain all 113 models (for example [Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505), the first verified four-part run, on suite `03b2e107`).
@@ -4764,16 +4767,16 @@ It rejects a nested program as unsupported, and does not run the final procedure
 
 ## Regions of writes and reactions between a program and an interface (2026-11-14)
 
-[`interaction_progif.py`](../generators/interaction_progif.py) defines `program_interface_regions@1`.
-Chapters 24×25 map all 30 cases. Chapters 4×24 map the writes from a program, chapters 13×25 the writes through an interface task or function, and chapters 4×25 are reinforced.
+[`interaction_progif.py`](../generators/interaction_progif.py) defines `program_interface_regions@2`; the virtual interface route raised it from `@1` on 2026-12-02.
+Chapters 24×25 map all 40 cases. Chapters 4×24 map the writes from a program, chapters 13×25 the writes through an interface task or function, and chapters 4×25 are reinforced.
 
 ### Factors and scope
 
-The model crosses the caller (a program, a module), the route to the interface (a port, a modport, a hierarchical name), the way of writing (a direct assignment, an interface task, an interface task that writes after `#0`, an interface void function, an interface task called from a task of the caller),
+The model crosses the caller (a program, a module), the route to the interface (a port, a modport, a hierarchical name, a virtual interface), the way of writing (a direct assignment, an interface task, an interface task that writes after `#0`, an interface void function, an interface task called from a task of the caller),
 the assignment (blocking, nonblocking), the reaction to x (always, always_comb, a continuous assignment, an always procedure that writes with a nonblocking assignment) and the place of the reaction (inside the interface, in a module that takes the interface as a port).
-All 480 rows are legal: 13.4.4 allows a nonblocking assignment in a function, and 24.5 allows a program to call interface subroutines.
-The virtual interface route is left out, because kirimasim has not implemented it, and is listed among the [models waiting for kirimasim](cross-verification-followup.en.md#models-waiting-for-kirimasim).
-30 cases are selected from 480 legal rows. They keep 213 targets, including the three-factor groups caller-assignment-reaction, caller-way-assignment, caller-route-way and caller-reaction-place, and 10 mandatory cases.
+All 640 rows are legal: 13.4.4 allows a nonblocking assignment in a function, and 24.5 allows a program to call interface subroutines.
+On the virtual interface route the caller declares `virtual bus_if v` and assigns the interface instance of the top module to it before time 5; a name through `v` is the name in that instance (25.9). The route was left out while kirimasim had not implemented it and was added when it worked on `7881392117fa` ([follow-up](cross-verification-followup.en.md#program-interface-virtual-route-20261202)).
+40 cases are selected from 640 legal rows. They keep 238 targets, including the three-factor groups caller-assignment-reaction, caller-way-assignment, caller-route-way and caller-reaction-place, and 12 mandatory cases.
 
 ### What it distinguishes
 
@@ -4788,18 +4791,21 @@ The read of y right after a write from a module is placed only for a program, be
 ### Independent check and runs
 
 [`qualify_progif.py`](../tools/qualify_progif.py) parses the actual SV and runs it on an event scheduler with the regions of 4.5 (Active, Inactive, NBA, Reactive, Re-Inactive, Re-NBA).
-A thread keeps the region set of the procedure it starts in, and a modport lets through only the names it lists. It runs every program four times, with the events of one region in forward and reverse order and with or without a woken process interrupting at once, and requires the same output each time. All 480 programs match their expectation.
+A thread keeps the region set of the procedure it starts in, a modport lets through only the names it lists, and a virtual interface stands for the instance assigned to it (using a null one stops the run). It runs every program four times, with the events of one region in forward and reverse order and with or without a woken process interrupting at once, and requires the same output each time. All 640 programs match their expectation.
 A unit test also checks that a version that reads y right after a write from a module gives different outputs in the four runs and is rejected as a race.
-The [auxiliary evidence](../coverage/interaction-qualification/progif.json) keeps six normal controls and nine executable faults on kirimasim `77c27531437c`. Every fault was detected by a difference in the output of a normal run.
+The [auxiliary evidence](../coverage/interaction-qualification/progif.json) keeps six normal controls and nine executable faults on kirimasim `77c27531437c`. Every fault was detected by a difference in the output of a normal run. The [auxiliary evidence of `@2`](../coverage/interaction-qualification/progif-20261202.json) keeps eight controls and eleven faults on kirimasim `7881392117fa`; the added faults are a virtual interface that holds another instance of the interface and an old value written through it.
 
 In the [single run of all 4,485 cases](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json) on kirimasim `77c27531437c`, all 30 additions pass.
 In the [one run of all 480 rows](../coverage/interaction-qualification/progif-all-rows-20261114.json), every row matches on kirimasim too.
+In the [single run of all 4,519 cases](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on kirimasim `7881392117fa`, 32 of the 40 cases of `@2` pass. The other eight call an interface task or function through the virtual interface, and in kirimasim the write does not reach the instance ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)).
+In the [one run of all 640 rows](../coverage/interaction-qualification/progif-all-rows-20261202.json), kirimasim matches 496 rows; the other 144 all take the virtual interface route (128 through a subroutine, and 16 direct nonblocking writes that kirimasim reports as not implemented).
 
 ### Pinned-release differences
 
 [Pinned Icarus 13.0](../coverage/interaction-results/progif-20261114-icarus13.json) passes 6 cases. It does not accept an interface port, a modport import or a nonblocking assignment in a function, and it does not run the blocking assignments of a program in the Reactive region. Over all 480 rows, 57 match.
 [Pinned Verilator 5.052](../coverage/interaction-results/progif-20261114-verilator5052-seed1.json) (also at [seed 73](../coverage/interaction-results/progif-20261114-verilator5052-seed73.json)) passes 20 cases.
 It runs a program in the same regions as a module, and an always procedure, always_comb or a continuous assignment sometimes does not react to a blocking write right after `#0`. Over all 480 rows, 372 match. See also the [pinned-release differences](simulator-differences.md#program-interface-differences).
+For the 40 cases of `@2`, [Icarus 13.0](../coverage/interaction-results/progif-20261202-icarus13.json) passes 6 and does not accept a virtual interface (57 of all 640 rows). [Verilator 5.054](../coverage/interaction-results/progif-20261202-verilator5054-seed1.json) (also at [seed 73](../coverage/interaction-results/progif-20261202-verilator5054-seed73.json)) passes 26 and matches 502 of all 640 rows, with the same kinds of differences as on the other routes.
 
 <a id="program-hierarchy-instances"></a>
 

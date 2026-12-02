@@ -424,7 +424,7 @@ mainを指定して新しく起動し、suite commitと各シミュレータの�
 
 ```sh
 python3 tools/interaction_coverage.py --model interface_header_import \
-  --results coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json --require-pass
+  --results coverage/interaction-results/full-20261202-kirimasim-78813921.json --require-pass
 ```
 
 `--require-pass`は指定した各記録・各モデルの`complete`を要求します。複数記録の部分成功は合成しません。

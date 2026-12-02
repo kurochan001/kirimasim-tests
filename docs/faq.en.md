@@ -369,7 +369,7 @@ From the repository root, specify the model and JSON. This example evaluates the
 
 ```sh
 python3 tools/interaction_coverage.py --model interface_header_import \
-  --results coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json --require-pass
+  --results coverage/interaction-results/full-20261202-kirimasim-78813921.json --require-pass
 ```
 
 `--require-pass` requires `complete` for every selected run/model, without merging partial successes. Use `--list-tests --model interface_header_import` for paths only. Check that a list is nonempty before passing it to a runner: no positional paths normally selects the full suite, so an empty expansion changes the intended scope.

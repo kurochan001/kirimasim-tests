@@ -77,13 +77,13 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23045 tests** in 38 chapters. 15215 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23055 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10574 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3560 |
-| The standard only, with no fixed-release simulator oracle recorded | 8911 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3566 |
+| The standard only, with no fixed-release simulator oracle recorded | 8915 |
 
 6166 tests depend on x or z values (`:fourstate: yes`). 1308 tests include C code. 493 use DPI (`:dpi_c:`) and 819 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
@@ -110,7 +110,7 @@ The suite has **23045 tests** in 38 chapters. 15215 of them are generated. The [
 | 21 | Input/output system tasks and system functions | 1296 | 801 | 151 | 344 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
-| 24 | Programs | 225 | 38 | 38 | 149 |
+| 24 | Programs | 235 | 38 | 44 | 153 |
 | 25 | Interfaces | 284 | 90 | 127 | 67 |
 | 26 | Packages | 271 | 98 | 70 | 103 |
 | 27 | Generate constructs | 295 | 238 | 21 | 36 |
@@ -199,12 +199,12 @@ run retains all existing tests. Models cover value/type conversion, scheduling,
 argument and reference binding, scope and hierarchy, state retention and I/O.
 The selection plan does not change the whole-standard requirement denominator.
 
-The [latest complete local cross run](coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json),
-on kirimasim **`77c27531437c`**, records
-**4,017 pass, 484 unsupported and 8 fail**.
-The snapshot has 113 models and 4,509 selected cases.
+The [latest complete local cross run](coverage/interaction-results/full-20261202-kirimasim-78813921.json),
+on kirimasim **`7881392117fa`**, records
+**4,019 pass, 484 unsupported and 16 fail**.
+The snapshot has 113 models and 4,519 selected cases.
 The Check and the Nightly run the generated cross tests with the rest of the fixed suite; the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) has the latest Nightly results.
-All inputs retain their original expectations; four failures are config parameter resets localized to pinned slang, and four are [nested programs](docs/interaction-verification.en.md#program-hierarchy-instances) with parameters that kirimasim does not instantiate implicitly. The
+All inputs retain their original expectations; four failures are config parameter resets localized to pinned slang, four are [nested programs](docs/interaction-verification.en.md#program-hierarchy-instances) with parameters that kirimasim does not instantiate implicitly, and eight are interface subroutines called through a [virtual interface](docs/interaction-verification.en.md#program-interface-regions), which do not write the instance in kirimasim ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)). The
 [follow-up record](docs/cross-verification-followup.en.md) retains how the failure count changed,
 complete-output replays, the 19-mechanism unsupported inventory and reviewed chapter pairs.
 The chapter CSVs use this single complete local run; formal confirmation is recorded separately.

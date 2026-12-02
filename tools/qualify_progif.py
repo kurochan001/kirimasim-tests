@@ -19,7 +19,9 @@ time, and a nonblocking assignment updates in the NBA or Re-NBA region
 region of its own set (24.3.2), a continuous assignment is evaluated in the
 Active region (4.9.1), and always_comb runs once at time zero and then on
 each change of what it reads (9.2.2.2). A modport port allows only what the
-modport lists (25.5). The run ends at $finish or when the last thread from a
+modport lists (25.5). A virtual interface variable is null until an interface
+instance is assigned to it, and a name read through it is the name in that
+instance (25.9). The run ends at $finish or when the last thread from a
 program initial procedure ends (24.3).
 
 The standard fixes neither the order of the events of one region nor whether
@@ -100,7 +102,7 @@ class Parser:
 
     def items(self, end):
         scope = {'vars': {}, 'nets': set(), 'procs': [], 'subs': {}, 'instances': {}, 'modports': {},
-                 'assigns': []}
+                 'assigns': [], 'vifs': {}}
         while self.peek() != end:
             word = self.take()
             if word in ('logic', 'wire', 'int'):
@@ -116,6 +118,9 @@ class Parser:
                         value = 0
                     scope['vars'][name] = value
                     if self.take() == ';': break
+            elif word == 'virtual':
+                type_name = self.take(); name = self.take(); self.take(';')
+                scope['vifs'][name] = type_name
             elif word in ('task', 'function'):
                 if word == 'function': self.take('void')
                 name = self.take(); self.take('('); self.take('input'); self.take('logic'); self.width()
@@ -239,7 +244,7 @@ class Simulation:
         unit = units[name]
         scope = {'name': name, 'kind': unit['kind'], 'vars': dict(unit['vars']), 'nets': set(unit['nets']),
                  'subs': unit['subs'], 'modports': unit['modports'], 'children': {}, 'port': None,
-                 'parent': parent}
+                 'parent': parent, 'vifs': {n: None for n in unit['vifs']}, 'vif_types': dict(unit['vifs'])}
         if unit['port'] is not None:
             type_name, modport, formal = unit['port']
             assert port is not None and port['name'] == type_name, (name, unit['port'])
@@ -295,6 +300,11 @@ class Simulation:
         else:
             home, rest = scope, path
             while len(rest) > 1:
+                if rest[0] in home['vifs']:
+                    bound = home['vifs'][rest[0]]
+                    assert bound is not None, ('a null virtual interface is used (25.9)', path)
+                    home, rest = bound, rest[1:]
+                    break
                 port = home['port']
                 if port is not None and port[0] == rest[0]:
                     _, bound, allowed = port
@@ -324,6 +334,25 @@ class Simulation:
             return None if left is None or right is None else (left + right) & 0xff
         store, name = self.resolve(scope, expression[1], frame, ('input', 'output'))
         return store[name]
+
+    def vif_target(self, scope, path):
+        """The scope that declares the virtual interface variable path, or None."""
+        if len(path) != 1: return None
+        home = scope
+        while home is not None:
+            if path[0] in home['vifs']: return home
+            if path[0] in home['vars']: return None
+            home = home['parent']
+        return None
+
+    def instance_of(self, scope, expression):
+        """The interface instance that an instance reference such as top.u names."""
+        assert expression[0] == 'ref', expression
+        path = expression[1]
+        home, rest = (self.root, path[1:]) if path[0] == self.top_name else (scope, path)
+        for part in rest: home = home['children'][part]
+        assert home['kind'] == 'interface', path
+        return home
 
     def store_of(self, store):
         for scope in self.all_scopes(self.root):
@@ -361,7 +390,8 @@ class Simulation:
         out, values = [], list(values)
         for piece in pieces:
             if piece == '%h':
-                out.append(f'{values.pop(0):02x}')
+                value = values.pop(0)     # an unwritten 8-bit logic is all x (21.2.1.3)
+                out.append('xx' if value is None else f'{value:02x}')
             elif piece == '%0d':
                 out.append(str(values.pop(0)))
             else:
@@ -411,6 +441,12 @@ class Simulation:
                 self.write(store, name, self.read(scope, frame, statement[2]))
                 self.watch.append((thread, None, None))    # woken by write() through self.combs
                 return
+            if kind == 'blocking' and self.vif_target(scope, item[1]) is not None:
+                holder = self.vif_target(scope, item[1])
+                instance = self.instance_of(scope, item[2])
+                assert instance['name'] == holder['vif_types'][item[1][0]], 'the virtual interface type differs'
+                holder['vifs'][item[1][0]] = instance
+                continue
             if kind in ('blocking', 'nba'):
                 store, name = self.resolve(scope, item[1], frame, ('output',))
                 assert store is frame or name not in self.store_of(store)['nets'], 'a net is not a variable'
@@ -505,7 +541,9 @@ def variants():
                 'program_delayed_nba': anchor(('program', 'hier', 'delayed', 'nba', 'nba', 'module')),
                 'module_delayed_comb': anchor(('module', 'hier', 'delayed', 'blocking', 'comb', 'module')),
                 'program_function_nba': anchor(('program', 'port', 'function', 'nba', 'assign', 'interface')),
-                'program_wrapper_assign': anchor(('program', 'modport', 'wrapper', 'blocking', 'assign', 'module'))}
+                'program_wrapper_assign': anchor(('program', 'modport', 'wrapper', 'blocking', 'assign', 'module')),
+                'program_virtual_direct': anchor(('program', 'virtual', 'direct', 'blocking', 'always', 'interface')),
+                'module_virtual_direct': anchor(('module', 'virtual', 'direct', 'blocking', 'comb', 'module'))}
     faults = (
         # The read of y right after the write would race in a module (4.7), so it becomes a constant.
         ('program_runs_as_module', 'program_task', [('program driver', 'module driver'),
@@ -519,6 +557,10 @@ def variants():
         ('observer_starts_late', 'program_function_nba', [('    #1;\n    forever', '    #6;\n    forever')]),
         ('observer_counts_twice', 'program_wrapper_assign', [('i.nw++;', 'begin i.nw++; i.nw++; end')]),
         ('reaction_adds_two', 'program_wrapper_assign', [("i.x + 8'd1;", "i.x + 8'd2;")]),
+        # The virtual interface holds another instance of the same interface, which no module observes.
+        ('virtual_holds_another_instance', 'module_virtual_direct',
+         [('.u;\n', '.spare;\n'), ('  bus_if u();\n', '  bus_if u();\n  bus_if spare();\n')]),
+        ('virtual_writes_the_old_value', 'program_virtual_direct', [("    v.x = 8'h5a;", "    v.x = 8'h11;")]),
     )
     return controls, apply_faults(controls, faults, interpret)
 

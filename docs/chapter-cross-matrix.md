@@ -72,6 +72,7 @@ CSVに使用した結果は[kirimasim f029ddd0eee1の全110モデルのローカ
 2026-11-14に、終了を呼ぶ場所とシミュレーションの終わり方のモデルを加えました。対応付けは111モデル・4,455選択ケース・191組の章対です。[kirimasim afc7733c8167の全モデルのローカル保存実行](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json)は3,967 pass・484 unsupported・4 failで、全選択ケースPASSは86モデルです。
 同じ日に、programとinterfaceの間の書込みと反応の領域のモデルを加えました。対応付けは112モデル・4,485選択ケース・192組の章対です。[kirimasim 77c27531437cの全モデルのローカル保存実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)は3,997 pass・484 unsupported・4 failで、全選択ケースPASSは87モデルです。
 同じ日に、programのインスタンスを階層に置く方法のモデルを加えました。対応付けは113モデル・4,509選択ケース・193組の章対です。[kirimasim 77c27531437cの全モデルのローカル保存実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は4,017 pass・484 unsupported・8 failで、全選択ケースPASSは87モデルです。
+2026-12-02に、programとinterfaceの間の領域のモデルへvirtual interfaceの経路を加えました。対応付けは113モデル・4,519選択ケースで、章対は同じ193組です。[kirimasim 7881392117faの全モデルのローカル保存実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は4,019 pass・484 unsupported・16 failで、全選択ケースPASSは86モデルです。新しい8件のfailは、virtual interfaceを通してinterfaceのtaskやfunctionを呼ぶものです（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
 
 [基点67321079のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42120289584)は成功し、追加前の88モデルを含む固定版比較・静的検査を確認しました。
 [同じ基点のNightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265)もworkflowと全ジョブが成功しましたが、個別artifactは未照合です。その後の追加は両実行の対象外です。
