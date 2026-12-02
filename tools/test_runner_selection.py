@@ -108,6 +108,20 @@ class OtherSimulatorExpectationTests(unittest.TestCase):
         self.assertIsNone(run_kirimasim.expectation_of_other_simulator(test))
 
 
+class GhostLibrarySetupTests(unittest.TestCase):
+    def test_source_only_invocation_cannot_grade_dedicated_library_fixtures(self):
+        for name, explanation in (
+            ("test_config_precompiled_cells", "requires separate library compilation and binding"),
+            ("test_illegal_library_map_same_priority_file_match", "requires ordered library maps"),
+        ):
+            test = run_ghost.ROOT / "tests" / "ch33" / f"{name}.sv"
+            with (self.subTest(test=name),
+                  mock.patch.object(run_ghost.subprocess, "run") as simulation):
+                self.assertEqual(run_ghost.run(test, "ghost", None, {}),
+                                 ("unsupported", explanation))
+                simulation.assert_not_called()
+
+
 class KirimasimClassificationTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()

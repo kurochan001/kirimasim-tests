@@ -955,6 +955,11 @@ The runner uses the common `:expected_stdout:`, checks exit codes and required
 diagnostics, and compiles DPI/VPI C sources into shared libraries. Every non-formal test
 counts; there are no known-difference exclusions. Tool banners and severity
 messages are removed as the profile specifies, while test output is kept.
+For the two `$stacktrace` fixtures, the runner compares the ordered frames
+and the fixture's other observations. Use the dedicated checkers for
+[library maps](tools/run_verilator_libmap.py) and
+[precompiled cells](tools/run_config_precompiled_cells.py).
+The generic Ghost run records these setup requirements as unsupported.
 Only generic failure reasons and a hash identifying the executable enter
 public results. The executable's version and private diagnostics stay private.
 If the executable or profile changes during a run, its results are discarded.

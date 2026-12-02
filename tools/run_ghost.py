@@ -12,9 +12,11 @@ Each test runs in a temporary directory. DPI/VPI C sources are compiled into
 a shared library and loaded with --lib; a missing sv_vpi_user.h is supplied
 as an include of vpi_user.h for implementations that combine those APIs.
 
-All tests count, including illegal designs, expected exits and diagnostics,
-except :type: formal tests, which belong to tools/run_sby.py as for the
-other simulation runners; they are left out even when named.
+All simulation tests count, including illegal designs, expected exits and
+diagnostics. Library maps and persistent compilation artifacts require
+dedicated setup and are reported as unsupported by this runner. The
+stacktrace checker compares stack frames in order. Formal tests belong to
+tools/run_sby.py and are left out even when named.
 Public results contain the alias, a hash of the executable and generic failure
 reasons. The private profile, tool version, paths and diagnostics are never
 copied to results. Keep the profile and the build outside public artifacts.
@@ -32,6 +34,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+import run_config_precompiled_cells
+import run_stacktrace
 import suite_results
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -66,6 +70,14 @@ def run(test: Path, simulator: str, include: Path | None,
         profile: dict) -> tuple[str, str]:
     """Return a verdict without exposing private compiler or simulator output."""
     fields = suite_results.header(test)
+    try:
+        case = suite_results.test_id(test)
+    except ValueError:
+        case = None
+    if case in run_config_precompiled_cells.CASES:
+        return "unsupported", "requires separate library compilation and binding"
+    if any(Path(name).suffix == ".map" for name in fields.get("files", "").split()):
+        return "unsupported", "requires ordered library maps"
     with tempfile.TemporaryDirectory() as tmp:
         lib = []
         source = fields.get("dpi_c") or fields.get("vpi_c")
@@ -115,6 +127,13 @@ def run(test: Path, simulator: str, include: Path | None,
     if want is None:
         return "fail", "no :expected_stdout:"
     got = normalize(result.stdout, profile)
+    if case in run_stacktrace.CASES:
+        if run_stacktrace.simulation_failed(result):
+            return "fail", "simulation emitted an error or exited unsuccessfully"
+        try:
+            got = "\n".join(run_stacktrace.observe(case, got)) + "\n"
+        except ValueError as error:
+            return "fail", str(error)
     if got != want:
         return "fail", "output differs" + (
             f" (exit {result.returncode})" if result.returncode else "")
@@ -162,15 +181,19 @@ def main() -> int:
     runner_hash = suite_results.runner_digest("ghost") if args.json else None
     binary_hash = hashlib.sha256(Path(exe).read_bytes()).hexdigest()
     profile_hash = hashlib.sha256(profile_bytes).hexdigest()
-    failed, statuses = 0, {}
+    failed, unsupported, statuses = 0, 0, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = pool.map(lambda t: run(t, exe, include, profile), tests)
         for test, (status, why) in zip(tests, results):
             if status == "fail":
                 failed += 1
                 print(f"FAIL {suite_results.test_id(test)}: {why}", flush=True)
+            if status == "unsupported":
+                unsupported += 1
+                print(f"UNSUPPORTED {suite_results.test_id(test)}: {why}", flush=True)
             statuses[suite_results.test_id(test)] = (status, why)
-    print(f"{len(tests) - failed}/{len(tests)} tests match", flush=True)
+    print(f"{len(tests) - failed - unsupported}/{len(tests)} tests match, "
+          f"{unsupported} unsupported", flush=True)
     if args.json:
         changed = (hashlib.sha256(Path(exe).read_bytes()).hexdigest() != binary_hash
                    or hashlib.sha256(args.profile.read_bytes()).hexdigest() != profile_hash)

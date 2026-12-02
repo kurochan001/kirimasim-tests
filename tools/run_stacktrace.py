@@ -86,6 +86,13 @@ def observe(case: str, output: str) -> list[str]:
     ]
 
 
+def simulation_failed(result: subprocess.CompletedProcess) -> bool:
+    return result.returncode != 0 or bool(re.search(
+        r"^\s*(?:\[(?:error|fatal)\]|(?:error|fatal):)", result.stderr,
+        re.MULTILINE | re.IGNORECASE,
+    ))
+
+
 def run(simulator: Path, fixture: Path, case: str) -> tuple[tuple[str, str], dict]:
     expected = suite_results.expected_output(fixture).splitlines()
     try:
@@ -97,8 +104,7 @@ def run(simulator: Path, fixture: Path, case: str) -> tuple[tuple[str, str], dic
     except (OSError, subprocess.TimeoutExpired):
         return ("fail", "simulation did not complete"), {"expected": expected}
     evidence = {"simulation_exit": result.returncode, "expected": expected}
-    if result.returncode != 0 or re.search(r"^\s*(?:\[(?:error|fatal)\]|(?:error|fatal):)",
-                                           result.stderr, re.MULTILINE | re.IGNORECASE):
+    if simulation_failed(result):
         return ("fail", "simulation emitted an error or exited unsuccessfully"), evidence
     try:
         actual = observe(case, result.stdout)
