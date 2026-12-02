@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: std::weak_reference has a required type parameter and no default
-:expected_stderr_regex: test_illegal_weak_reference_untyped_member_has_no_default\.sv:22:(?:\d+:)?[^\n]*(?i:NoDefaultSpecialization|no default[^\n]*(?:specialization|type)|missing[^\n]*type parameter)
+:expected_stderr_regex: test_illegal_weak_reference_untyped_member_has_no_default\.sv:22:(?:\d+:)?[^\n]*(?i:NoDefaultSpecialization|no default[^\n]*(?:specialization|type)|does not have a default specialization|missing[^\n]*type parameter)
 */
 module test_illegal_weak_reference_untyped_member_has_no_default;
   class entry;

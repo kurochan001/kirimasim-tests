@@ -4,6 +4,7 @@
 :tags: ch3
 :type: simulation
 :lrm: 1800-2023 3.12.1
+:compilation_unit: single
 :oracle: spec iverilog@13.0
 :spec_check: ai
 :fourstate: no

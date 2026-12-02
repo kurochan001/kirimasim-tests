@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the declaration supplies both mutually exclusive dynamic override specifiers
-:expected_stderr_regex: test_illegal_method_extends_followed_by_initial_in_single_declaration\.sv:25:(?:\d+:)?[^\n]*(?i:ClassSpecifierConflict|unexpected[^\n]*initial[^\n]*expecting[^\n]*final|(?:initial|extends)[^\n]*(?:mutually exclusive|conflicting specifier))
+:expected_stderr_regex: test_illegal_method_extends_followed_by_initial_in_single_declaration\.sv:25:(?:\d+:)?[^\n]*(?i:ClassSpecifierConflict|unexpected[^\n]*initial[^\n]*expecting[^\n]*final|(?:initial|extends)[^\n]*(?:mutually exclusive|conflicting specifier)|cannot specify both(?=[^\n]*\binitial\b)(?=[^\n]*\bextends\b))
 */
 module test_illegal_method_extends_followed_by_initial_in_single_declaration;
   class parent_type;

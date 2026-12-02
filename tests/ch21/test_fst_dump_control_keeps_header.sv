@@ -9,6 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_fst_dump_control_keeps_header.expected
+:fst_file: wave.fst
 */
 // IEEE 1800-2023 §21.7.1.3 gives $dumpoff, $dumpon and $dumpall control over
 // an open dump. FST is a tool format outside the standard, and §21.7.1.1 has

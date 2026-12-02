@@ -25,3 +25,8 @@ module test_illegal_interface_specify_uses_modport_output_for_source(
     (pins.src => pins.dst) = 3;
   endspecify
 endmodule
+
+module modport_specify_output_fixture;
+  restricted_terminals bus();
+  test_illegal_interface_specify_uses_modport_output_for_source dut(bus);
+endmodule

@@ -26135,7 +26135,7 @@
     "Pulse limits in ZXQPH0QXZ transition values take precedence over a path-specific ZXQPH1QXZ ZXQPH2QXZ": "ZXQPH0QXZ の遷移値に埋め込んだパルス制限はパス固有の ZXQPH1QXZ ZXQPH2QXZ に優先する",
     "Assertion-specific control takes effect only after the initialization callback returns": "アサーション固有の制御は初期化コールバックから復帰した後に有効になる",
     "Start callbacks follow each evaluation of a property or sequence in a verification statement and never occur for unused declarations": "開始コールバックは検証文内のプロパティとシーケンスの評価ごとに通知され、未使用の宣言では発生しない",
-    "Size callbacks report growth and shrinkage and precede value callbacks on the same string": "サイズ通知は拡大と縮小を報告し、同じ文字列の値変更通知より先に届く",
+    "Size callbacks report growth and shrinkage before a string update becomes visible": "サイズ通知は拡大と縮小を報告し、文字列を更新する前の値を参照できる",
     "Local net iterators include the owning module's primitives, assignments and ports across collapsed or separate connections": "ネットのローカル反復は、結合可能な接続でも個別の接続でも、そのモジュールのプリミティブ・代入・ポートを含む",
     "Combinational and sequential ZXQPH0QXZ table rows support text and ZXQPH1QXZ vectors and reject other value formats": "組合せと順序の ZXQPH0QXZ 表の行はテキストと ZXQPH1QXZ ベクタを受け付け、他の値形式を拒否する",
     "Repeated step enable calls before and during one attempt preserve its callbacks and leave other attempts off": "同じ試行の開始前と試行中にステップ通知を繰り返し有効化しても、その通知を保ち他の試行には適用しない",

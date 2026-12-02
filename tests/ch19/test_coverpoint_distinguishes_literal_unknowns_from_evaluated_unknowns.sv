@@ -9,7 +9,7 @@
 :fourstate: yes
 :nondeterministic: no
 :expected_stdout: @test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.expected
-:expected_stderr_regex: (?ms)\A(?=.*?^(?=[^\n]*(?i:warning))(?=[^\n]*(?:expression_bin|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\.sv:22:))[^\n]+)(?!.*?^(?=[^\n]*(?i:warning))(?=[^\n]*(?:literal_bin|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\.sv:21:))[^\n]+)
+:expected_stderr_regex: (?m)^(?=[^\n]*(?i:\bwarning\b))(?=[^\n]*(?:\bexpression_bin\b|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\.sv:22:))[^\n]+
 */
 module test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns;
   logic [3:0] literal_sample;

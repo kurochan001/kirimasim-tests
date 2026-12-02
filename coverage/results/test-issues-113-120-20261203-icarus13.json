@@ -1,0 +1,112 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch16/test_deferred_assertion_flush": {
+   "status": "known",
+   "reason": "compile failed: tests/ch16/test_deferred_assertion_flush.sv:47: sorry: Deferred assertions are not supported. Try -gno-assertions or -gsupported-assertions to turn this message off.",
+   "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840"
+  },
+  "ch21/test_fst_dump_control_keeps_header": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'bytes=9 tag=36 len=7233190453842629736', expected 'bytes=9 tag=0 len=329'",
+   "inputs_sha256": "bec01dec9ecb30239924487f28987910400f4c192584e6bc3883276e3520f67c"
+  },
+  "ch21/test_fst_header_and_dumpfile": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'bytes=74 tag=36 len=7233190453842629736 timescale=99', expected 'bytes=74 tag=0 len=329 timescale=-9'",
+   "inputs_sha256": "7542c5344f058c9a82cc316a0a8f1ddc5cd074184c7e5182cf6fd964f05a4a68"
+  },
+  "ch25/test_illegal_interface_specify_uses_modport_output_for_source": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_interface_specify_uses_modport_output_for_source\\\\.sv:25:(?:\\\\d+:)?[^\\\\n]*(?i:(?:path|specify|terminal|descriptor)[^\\\\n]*(?:direction|input|output|modport)|(?:input|output)[^\\\\n]*(?:path|specify|terminal|descriptor))'; the first is: tests/ch25/test_illegal_interface_specify_uses_modport_output_for_source.sv:20: syntax error",
+   "inputs_sha256": "4666c8089e27494ea98c8d8ad81d559d26c0a0a1ddffb3b02b2fc20a10a4d4f0"
+  },
+  "ch25/test_illegal_interface_specify_uses_ref_modport_terminal": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_interface_specify_uses_ref_modport_terminal\\\\.sv:25:(?:\\\\d+:)?[^\\\\n]*(?i:InvalidSpecifySource|(?:specify|terminal|descriptor|path)[^\\\\n]*(?:ref|input|inout)|ref[^\\\\n]*(?:specify|terminal|descriptor|path))'; the first is: tests/ch25/test_illegal_interface_specify_uses_ref_modport_terminal.sv:21: syntax error",
+   "inputs_sha256": "6cc704de199af2f35676f59fda35c76c4a452ef5d422bd733ef243f2cfa604d3"
+  },
+  "ch28/test_interconnect_vector_and_ordinary_scalar_connect_to_primitive_array": {
+   "status": "known",
+   "reason": "compile failed: tests/ch28/test_interconnect_vector_and_ordinary_scalar_connect_to_primitive_array.sv:13: syntax error",
+   "inputs_sha256": "4aa404ea612d6a1d6a4777288d266878f45c75c5d8cb510141ae69baf179acb7"
+  },
+  "ch3/test_compilation_unit_shared_across_files": {
+   "status": "pass",
+   "inputs_sha256": "de08a319c24b7e39cacdde7ea9e05a2abf1f129713805de40db825aa297c6eeb"
+  },
+  "ch3/test_declaration_across_file_boundary": {
+   "status": "pass",
+   "inputs_sha256": "78e3d23cece26998e09d17596ce7c24f05b789b860873b1c25d635b8c4381b50"
+  },
+  "ch3/test_illegal_per_file_unit_scope_cannot_name_previous_file_declaration": {
+   "status": "known",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "5d976c5eee92d7efe22a7552c89622ee8759aed507febda20bdd6bee596b6e73"
+  },
+  "ch3/test_per_file_compilation_does_not_share_macro_or_default_nettype": {
+   "status": "known",
+   "reason": "compile failed: tests/ch3/test_per_file_compilation_does_not_share_macro_or_default_nettype.sv:23: error: Net implicit_result is not defined in this context.",
+   "inputs_sha256": "a936dbacebbad94cd2149c36d5e680a89d51631d9bdd784472a134c77784e67f"
+  },
+  "ch3/test_per_file_compilation_keeps_unit_declarations_private": {
+   "status": "known",
+   "reason": "compile failed: tests/ch3/unit_mode_provider.sv:6: syntax error",
+   "inputs_sha256": "ae6647a78f8f6fc3d4506295b076a6646f6a3807a70bfae2ba8fd004a1650783"
+  },
+  "ch3/test_per_file_timescale_does_not_override_next_unit_timeunit": {
+   "status": "known",
+   "reason": "compile failed: tests/ch3/test_per_file_timescale_does_not_override_next_unit_timeunit.sv:15: error: Repeat timeunit found and the initial timeunit for this scope is missing.",
+   "inputs_sha256": "411bbd1cea0a959d7681f63e6f951b2d6ddf8706a2bdde4f84cc60a459aca6d5"
+  },
+  "ch3/test_single_compilation_unit_can_name_previous_file_declaration": {
+   "status": "pass",
+   "inputs_sha256": "a0194155d1c457be50fbf441da335157659a0dcb850faac1326895ea15badb85"
+  },
+  "ch5/test_directive_crosses_files_in_one_compilation_unit": {
+   "status": "pass",
+   "inputs_sha256": "52e27ea4240571e55e0f1328596666c3d66902869e594d10775b432219786854"
+  },
+  "ch8/test_illegal_method_extends_followed_by_initial_in_single_declaration": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_method_extends_followed_by_initial_in_single_declaration\\\\.sv:25:(?:\\\\d+:)?[^\\\\n]*(?i:ClassSpecifierConflict|unexpected[^\\\\n]*initial[^\\\\n]*expecting[^\\\\n]*final|(?:initial|extends)[^\\\\n]*(?:mutually exclusive|conflicting specifier)|cannot specify both(?=[^\\\\n]*\\\\binitial\\\\b)(?=[^\\\\n]*\\\\bextends\\\\b))'; the first is: tests/ch8/test_illegal_method_extends_followed_by_initial_in_single_declaration.sv:22: syntax error",
+   "inputs_sha256": "6f971e2f9ea86ca192599436b2718885ca88f63f7ccadc75de33c1cc2bd32cae"
+  },
+  "ch8/test_illegal_weak_reference_untyped_member_has_no_default": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_weak_reference_untyped_member_has_no_default\\\\.sv:22:(?:\\\\d+:)?[^\\\\n]*(?i:NoDefaultSpecialization|no default[^\\\\n]*(?:specialization|type)|does not have a default specialization|missing[^\\\\n]*type parameter)'; the first is: tests/ch8/test_illegal_weak_reference_untyped_member_has_no_default.sv:19: syntax error",
+   "inputs_sha256": "55400ff7c9f1f770df04202f47f78189ad79c11991eaeec12b1bc06e0b24e67d"
+  },
+  "ch8/test_illegal_weak_reference_without_required_type_parameter": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_weak_reference_without_required_type_parameter\\\\.sv:19:(?:\\\\d+:)?[^\\\\n]*(?i:NoDefaultSpecialization|no default[^\\\\n]*(?:specialization|type)|does not have a default specialization|missing[^\\\\n]*type parameter)'; the first is: tests/ch8/test_illegal_weak_reference_without_required_type_parameter.sv:18: syntax error",
+   "inputs_sha256": "e68d6a93c6af6a5ca29e631bbedbda8df42c48c5269fd11b901cd93dde5b4a6b"
+  },
+  "ch9/test_await_resumes_after_normal_and_forced_exit_then_rejects_self": {
+   "status": "known",
+   "reason": "compile failed: tests/ch9/test_await_resumes_after_normal_and_forced_exit_then_rejects_self.sv:16: syntax error",
+   "inputs_sha256": "f9bc149ef33691d6d621532b10a7dbe99c08848fc56fe2d88e19c9ed9f6f32ea"
+  },
+  "ch9/test_process_await_rejects_current_process": {
+   "status": "known",
+   "reason": "compile failed: tests/ch9/test_process_await_rejects_current_process.sv:17: syntax error",
+   "inputs_sha256": "761717d8da0d0a84ef04046637240b5b82a1b000f4e1992833953d0458756ec5"
+  },
+  "ch9/test_process_random_state": {
+   "status": "known",
+   "reason": "compile failed: tests/ch9/test_process_random_state.sv:32: syntax error",
+   "inputs_sha256": "415f8ed187d2c5e35d33b05ac62454ab9bcc4cbaee4c3c726780c3f7921dbdd1"
+  },
+  "ch9/test_process_self_status_kill": {
+   "status": "known",
+   "reason": "compile failed: tests/ch9/test_process_self_status_kill.sv:30: syntax error",
+   "inputs_sha256": "a887e591df9f3e00cce3b2df09c41045b48824da3b4f833347f87abdded0f4a2"
+  }
+ },
+ "generated_at": "2026-12-02T22:13:01.083136+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

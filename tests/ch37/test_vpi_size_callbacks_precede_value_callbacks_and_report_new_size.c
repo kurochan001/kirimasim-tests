@@ -20,8 +20,8 @@ static struct trace associative = {"associative", ""};
 static struct trace text = {"string", ""};
 static struct trace fixed = {"fixed", ""};
 static unsigned registrations;
-static s_vpi_time cb_times[7];
-static s_vpi_value cb_values[7];
+static s_vpi_time cb_times[5];
+static s_vpi_value cb_values[5];
 static unsigned next_callback;
 
 static PLI_INT32 collect(p_cb_data cb)
@@ -45,9 +45,6 @@ static PLI_INT32 collect(p_cb_data cb)
         } else {
             snprintf(out, room, " S%d/%d", incoming, (int)vpi_get(vpiSize, cb->obj));
         }
-    } else if (cb->reason == cbValueChange && trace == &text &&
-               value->format == vpiStringVal && value->value.str != NULL) {
-        snprintf(out, room, " V:\"%s\"", value->value.str);
     } else if (cb->reason == cbValueChange && value->format == vpiIntVal) {
         snprintf(out, room, " V%d", (int)value->value.integer);
     } else {
@@ -79,14 +76,28 @@ static unsigned watch(const char *name, PLI_INT32 reason, PLI_INT32 format,
 static PLI_INT32 watch_call(PLI_BYTE8 *unused)
 {
     (void)unused;
-    /* Register value before size to distinguish API ordering from insertion order. */
-    registrations += watch(TOP ".text", cbValueChange, vpiStringVal, &text);
+    /* String variables support cbSizeChange. Read the updated value separately
+       because IEEE 1800-2023 38.36.1 excludes them from cbValueChange. */
     registrations += watch(TOP ".text", cbSizeChange, vpiIntVal, &text);
     registrations += watch(TOP ".dynamic_values", cbSizeChange, vpiIntVal, &dynamic_values);
     registrations += watch(TOP ".queued", cbSizeChange, vpiIntVal, &queue);
     registrations += watch(TOP ".indexed", cbSizeChange, vpiIntVal, &associative);
     registrations += watch(TOP ".fixed_value", cbValueChange, vpiIntVal, &fixed);
-    watch(TOP ".fixed_value", cbSizeChange, vpiIntVal, &fixed);
+    return 0;
+}
+
+static PLI_INT32 read_resized_text(PLI_BYTE8 *unused)
+{
+    (void)unused;
+    s_vpi_value value = {0};
+    value.format = vpiStringVal;
+    vpiHandle object = vpi_handle_by_name((PLI_BYTE8 *)TOP ".text", NULL);
+    if (object != NULL)
+        vpi_get_value(object, &value);
+
+    size_t used = strlen(text.events);
+    snprintf(text.events + used, sizeof text.events - used, " R:\"%s\"",
+             value.value.str == NULL ? "(missing)" : value.value.str);
     return 0;
 }
 
@@ -113,6 +124,7 @@ static void add_task(const char *name, PLI_INT32 (*callback)(PLI_BYTE8 *))
 static void setup(void)
 {
     add_task("$vt_watch_resize", watch_call);
+    add_task("$vt_read_resized_text", read_resized_text);
     add_task("$vt_report_resize", report);
 }
 

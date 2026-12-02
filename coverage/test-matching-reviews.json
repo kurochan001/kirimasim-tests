@@ -27147,8 +27147,8 @@
     },
     {
       "test": "tests/ch3/test_declaration_across_file_boundary.sv",
-      "inputs_sha256": "4fca913a368f79d57f366053d1f01bb5aa60f7dd95ab49f3c6ffa77dac4d0161",
-      "reviewed_on": "2026-10-26",
+      "inputs_sha256": "78e3d23cece26998e09d17596ce7c24f05b789b860873b1c25d635b8c4381b50",
+      "reviewed_on": "2026-12-03",
       "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
@@ -37130,8 +37130,8 @@
     },
     {
       "test": "tests/ch16/test_deferred_assertion_flush.sv",
-      "inputs_sha256": "311cf3029164d21cfaa30b7031899841cb31f6323b645fdc42fc810a6f4b9bae",
-      "reviewed_on": "2026-10-26",
+      "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
+      "reviewed_on": "2026-12-03",
       "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
@@ -37180,7 +37180,7 @@
             },
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
-              "contains": "a_def: assert #0 (x == y) count(\"deferred pass\"); else count(\"deferred fail\");"
+              "contains": "a_def: assert #0 (x == y) count_comb(\"deferred pass\"); else count_comb(\"deferred fail\");"
             }
           ]
         }
@@ -56548,8 +56548,8 @@
     },
     {
       "test": "tests/ch9/test_process_await_rejects_current_process.sv",
-      "inputs_sha256": "2f96c2fd56a859028b4ad4d68e9f16923d9b2daaca2a4e283e09f27d44d71b18",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "761717d8da0d0a84ef04046637240b5b82a1b000f4e1992833953d0458756ec5",
+      "reviewed_on": "2026-12-03",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -56572,7 +56572,7 @@
             },
             {
               "file": "tests/ch9/test_process_await_rejects_current_process.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\bawait\\b)(?=[^\\n]*\\b(?:self|itself|current process)\\b)[^\\n]+"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\bawait\\b)(?=[^\\n]*\\b(?:self|itself|current process|process that runs)\\b)[^\\n]+"
             }
           ]
         }
@@ -56692,8 +56692,8 @@
     },
     {
       "test": "tests/ch28/test_interconnect_vector_and_ordinary_scalar_connect_to_primitive_array.sv",
-      "inputs_sha256": "6401e387ddb7dd15299370986d6725b0e0a59fc1b0747e1c2243e8954e69cfa0",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "4aa404ea612d6a1d6a4777288d266878f45c75c5d8cb510141ae69baf179acb7",
+      "reviewed_on": "2026-12-03",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -59275,8 +59275,8 @@
     },
     {
       "test": "tests/ch8/test_illegal_weak_reference_without_required_type_parameter.sv",
-      "inputs_sha256": "046cdde4a1e377afb89e3dcc9855d6e7475f7146725425bed78518f11fce51de",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "e68d6a93c6af6a5ca29e631bbedbda8df42c48c5269fd11b901cd93dde5b4a6b",
+      "reviewed_on": "2026-12-03",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -59299,7 +59299,7 @@
             },
             {
               "file": "tests/ch8/test_illegal_weak_reference_without_required_type_parameter.sv",
-              "contains": ":expected_stderr_regex: test_illegal_weak_reference_without_required_type_parameter\\.sv:19:(?:\\d+:)?[^\\n]*(?i:(?:NoDefaultSpecialization|no default[^\\n]*(?:specialization|type)|missing[^\\n]*type parameter))"
+              "contains": ":expected_stderr_regex: test_illegal_weak_reference_without_required_type_parameter\\.sv:19:(?:\\d+:)?[^\\n]*(?i:NoDefaultSpecialization|no default[^\\n]*(?:specialization|type)|does not have a default specialization|missing[^\\n]*type parameter)"
             }
           ]
         }

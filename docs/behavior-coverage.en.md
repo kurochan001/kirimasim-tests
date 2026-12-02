@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 90.86%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 90.86% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -17,7 +17,7 @@ Requirement coverage (test design): 100.00%. Requirement execution-confirmation 
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11205/12332 ( 90.86% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11209/12332 ( 90.89% ).
 - Registered but not tested: 0.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -43,46 +43,32 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `annex-sequence-method-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T07:34:16.388000+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `annex-triggered-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T07:37:32.224393+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `arithmetic-context-20261119e-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:40:23.690825+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:25.094367+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:26.453598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:27.799007+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:29.114615+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arithmetic-context-20261119e-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:45:48.677131+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arithmetic-context-20261119e-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:50:43.545843+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-boundaries-20261123-ghost-strict.json`: `private build bd4da07fb142` / `2026-11-23T10:09:35.292019+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `array-boundaries-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T10:09:35.250385+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-boundaries-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit f60e41d0ba78), built with AppleClang 21.0.0.21000334` / `2026-11-23T10:09:35.206726+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-boundaries-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.321749+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-boundaries-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.340048+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-shape-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T21:42:00.646435+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:02.346874+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:03.990893+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:05.571990+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:07.154047+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-shape-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:46:58.671082+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-shape-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:52:06.760512+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayfunc-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T05:50:28.045416+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arrayfunc-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T05:50:46.736634+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayfunc-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:40.662343+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayfunc-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:46.247835+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayrefs-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T11:47:32.730294+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arrayrefs-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T11:48:10.984505+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayrefs-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:47:57.157440+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayrefs-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:48:07.884883+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `artifact-gaps-20261124-ghost-strict.json`: `private build 3fe4000d6ab7` / `2026-11-24T13:37:26.708866+00:00` / 6/12332 execution checked; 4 entries refer to older inputs.
-- `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
-- `artifact-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T13:37:26.133789+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 3/12332 execution checked; 4 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 3/12332 execution checked; 4 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.585155+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
+- `artifact-gaps-20261124-ghost-strict.json`: `private build 3fe4000d6ab7` / `2026-11-24T13:37:26.708866+00:00` / 6/12332 execution checked; 5 entries refer to older inputs.
+- `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
+- `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
+- `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
+- `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
+- `artifact-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.585155+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
 - `assertion-port-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:41:20.290722+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `assertion-port-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:41:20.264804+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `assertion-port-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:41:20.256904+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `assertion-port-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:41:31.252138+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-ghost-strict.json`: `private build 2bd9b77abba9` / `2026-11-24T19:06:32.203818+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:06:31.980186+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `assignment-file-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T19:06:31.941138+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714079+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714058+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:06:32.714472+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
@@ -90,59 +76,45 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `automatic-bin-limit-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:45:59.376132+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `bin-with-effects-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:33:07.747234+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `bitquery-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T16:18:16.466764+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `bitquery-20261119-kirimasim-441dddbd0fcd.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T16:18:17.457959+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `bitquery-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:21:24.078961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `bitquery-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:23:50.600845+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 execution checked; 13 entries refer to older inputs.
-- `c2tests-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T23:59:09.029234+00:00` / 13/12332 execution checked; 13 entries refer to older inputs.
 - `c2tests-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:57:51.528183+00:00` / 23/12332 execution checked; 13 entries refer to older inputs.
 - `c2tests-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:59:08.170486+00:00` / 23/12332 execution checked; 13 entries refer to older inputs.
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ch19-tables-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T00:40:59.725559+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `ch19-tables-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:18.641708+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ch19-tables-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:59.498597+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:09:24.346480+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `checker-assume-20261125-kirimasim022.json`: `kirimasim 0.2.2 (commit a50ec73c37d8), built with AppleClang 21.0.0.21000401` / `2026-11-25T02:09:24.315031+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-seed73-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:09:24.351774+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-initialization-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:09:24.314855+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-ghost-strict.json`: `private build e484e16d0a5c` / `2026-11-24T18:42:38.685398+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `checkpoint-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T18:42:37.706724+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.598706+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.635198+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `class-collection-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T12:55:06.507526+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-property-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:36:07.135569+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `class-property-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:35:53.613626+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-stream-cycle-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T11:35:19.289928+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `class-string-containers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:25:45.039566+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `class-string-containers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:25:36.624228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-typed-queues-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T06:06:45.802538+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `class-typed-queues-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T06:06:36.969275+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `class-typed-queues-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:41.412316+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `class-typed-queues-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:45.678054+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `config-expansion-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T13:14:43.443698+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-ghost-strict.json`: `private build 698058bc29ba` / `2026-11-23T12:19:55.008109+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-function-ports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 3fcc3ee078b3), built with AppleClang 21.0.0.21000334` / `2026-11-23T12:19:54.924264+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463921+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463585+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:42.654456+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:42.949106+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:43.275173+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:43.557806+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:20.257356+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:53.991039+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constcall-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T07:46:53.963163+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:45.505234+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:53.247659+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constraint-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T06:47:34.612911+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -150,18 +122,14 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `coverage-database-and-scope-controls-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:24:49.301118+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `coverage-database-load-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:24:49.070989+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `coverage-database-set-name-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:24:48.967216+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `coverpoint-warnings-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-02T20:51:23.547035+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `default-times-20261125-ghost-strict.json`: `private build 2bd9b77abba9` / `2026-11-24T18:56:52.686738+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
-- `default-times-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T18:56:52.446481+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.664843+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.538304+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.585599+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:56.026640+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:56.768990+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:57.507237+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:58.242286+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:45:30.445544+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:47:58.657268+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:45:58.942936+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -198,29 +166,22 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `dpi-vpi-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:29:37.837927+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-vpi-boundaries-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:29:38.642229+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-vpi-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:29:43.566068+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `early-fixed-a622-recheck-20261119ab-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:57:54.833200+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `early-fixed-a622-recheck-20261119ab-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:58:01.693697+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `early-fixed-a622-recheck-20261119ab-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:58:08.612448+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `early-fixed-a622-recheck-20261119ab-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:58:15.548142+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `evcd-finalization-20261125-ghost.json`: `private build 4879f101c2b6` / `2026-11-24T20:01:16.835332+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:48:52.563455+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `expression-roles-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:48:52.533675+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:48:58.021017+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-ghost-strict.json`: `private build 111ed40aaaf2` / `2026-11-24T13:11:49.636733+00:00` / 3/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `extended-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T13:11:48.923956+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.585768+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.591017+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.644459+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.646775+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `focused-gaps-20261124-ghost-strict.json`: `private build 431141102150` / `2026-11-24T12:49:11.317734+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `focused-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T12:49:11.080209+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.497694+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.535071+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `focused-gaps-20261124-ghost-strict.json`: `private build 431141102150` / `2026-11-24T12:49:11.317734+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
+- `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
+- `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
+- `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
+- `focused-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.497694+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
+- `focused-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.535071+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `focused-gaps-include-20261124-ghost-strict.json`: `private build 431141102150` / `2026-11-24T12:53:14.276400+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `focused-gaps-include-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:53:14.554597+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -228,38 +189,30 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 execution checked; 0 entries refer to older inputs.
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:25.819476+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:26.412445+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:27.012478+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:27.618699+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:26:22.013552+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:28:09.101257+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:10:41.503838+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:05:33.941425+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3084/12332 execution checked; 419 entries refer to older inputs.
-- `full-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T16:52:28.478656+00:00` / 2983/12332 execution checked; 419 entries refer to older inputs.
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3885/12332 execution checked; 419 entries refer to older inputs.
-- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3596/12332 execution checked; 31 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 execution checked; 431 entries refer to older inputs.
+- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 execution checked; 431 entries refer to older inputs.
+- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 execution checked; 37 entries refer to older inputs.
 - `ghost-boundary-retest-20261128-after.json`: `private build ee56b8581ed6` / `2026-11-28T08:32:33.223112+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-boundary-retest-20261128-before.json`: `private build 2be50397902e` / `2026-11-28T08:32:33.233037+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-local-20261123-strict-timeout180.json`: `private build d2e03e4a44d3` / `2026-11-23T06:50:50.367123+00:00` / 9637/12332 execution checked; 63 entries refer to older inputs.
+- `ghost-local-20261123-strict-timeout180.json`: `private build d2e03e4a44d3` / `2026-11-23T06:50:50.367123+00:00` / 9625/12332 execution checked; 75 entries refer to older inputs.
 - `handle-equality-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:21:56.235297+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `handle-equality-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:21:56.191228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-ghost-strict.json`: `private build e484e16d0a5c` / `2026-11-24T17:37:40.607540+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `header-scope-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T17:37:40.017416+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838760+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838917+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.838931+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.839010+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-isolated-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T10:05:27.706413+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `identifier-1024-isolated-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T10:05:27.676762+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-isolated-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:05:31.747686+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-requalification-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:46:15.440347+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -267,30 +220,25 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-ghost-strict.json`: `private build 27d21bee0884` / `2026-11-23T12:53:34.138189+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `instance-array-ports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 3fcc3ee078b3), built with AppleClang 21.0.0.21000334` / `2026-11-23T12:53:34.067910+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538526+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538546+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `intcompat-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T10:26:46.168015+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `interface-array-string-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:03:07.802253+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `interface-array-string-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:02:59.646753+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `interface-array-string-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:03.689276+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `interface-array-string-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:07.696975+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:42:28.784852+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `interface-queue-subroutines-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:42:20.372204+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `keywords-inherited-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T02:46:56.224616+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim-runner-revalidation-20261203.json`: `kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401` / `2026-12-02T22:16:22.421304+00:00` / 3159/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:58:36.153355+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-boundaries-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:58:36.126922+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-defaults-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:57:06.415296+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -305,574 +253,465 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-extension-directive-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:25:45.864661+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:38:50.463379+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-a-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:38:50.467436+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.076599+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.119215+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:20:38.745020+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:38.736945+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aa-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:20:38.676561+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.829524+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.859042+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ab-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:27:29.024691+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ab-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:28.862356+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ab-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:27:28.334906+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ab-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.585115+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ab-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.577696+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:27:29.256791+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.038257+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ac-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:27:28.557107+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.923225+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.918941+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:27:29.500760+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ad-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:27:28.757041+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ae-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:41:26.238800+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ae-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:41:26.178509+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-af-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:41:27.418031+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-af-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:41:27.353351+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-af-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:41:27.418031+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-ag-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:48:25.100973+00:00` / 26/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ag-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:48:24.077403+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ag-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:48:23.765196+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ag-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.295800+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ag-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.333879+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ah-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:05:55.653669+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ah-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:05:55.482952+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ah-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:05:55.374363+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ah-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.823376+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ah-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.763496+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ai-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:12:34.161044+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ai-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:34.155672+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ai-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:12:34.126104+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ai-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.355240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ai-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.356687+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:09:15.297939+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:09:15.264283+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ak-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:09:15.267298+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ak-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:09:15.237557+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-al-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:12:47.645899+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-al-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:12:47.608136+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-al-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.754843+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-al-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.755368+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-am-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:25:36.542222+00:00` / 39/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-am-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:25:35.776303+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-am-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:25:35.710579+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-am-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.740394+00:00` / 20/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-am-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.703262+00:00` / 20/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-an-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:21:15.091883+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-an-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:21:14.819131+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-an-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:21:14.798899+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-an-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.169572+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-an-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.168574+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ao-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:36:07.402097+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ao-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:36:06.388715+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ao-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.729798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ao-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.724031+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aq-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:44:20.568542+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:44:20.723530+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aq-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:44:19.283228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.828169+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.848783+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:51:04.066697+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:51:03.989081+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-as-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:51:04.016642+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-sby.json`: `SBY v0.68` / `2026-11-24T01:01:30.480072+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429090+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429106+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-at-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:01:29.610274+00:00` / 8/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-at-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:01:28.858133+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-at-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:01:28.810388+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-at-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.327193+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-at-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.296503+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-aw-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:14:42.249576+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:14:41.268484+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:14:40.978799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.232145+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.237603+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ax-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:17:55.113927+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ax-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:17:54.678306+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ax-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:17:54.552907+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ax-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.690999+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ax-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.691353+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ay-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:28:02.107752+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ay-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:28:00.896220+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ay-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:28:00.710071+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ay-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586014+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ay-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586018+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-b-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:41:26.299973+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-b-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:41:26.263575+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-b-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:41:26.235684+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-b-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.858847+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-b-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.835840+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ba-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:34:46.643002+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ba-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:34:46.674327+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ba-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:34:46.615211+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ba-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376436+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ba-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376448+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bb-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:39:04.375719+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:39:04.330235+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bb-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:39:04.341327+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438253+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438264+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bd-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:52:04.708948+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:52:04.647113+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bd-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:52:04.667393+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bd-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714818+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bd-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714906+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-be-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:05:01.033941+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-be-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:05:01.010136+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-be-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:05:00.945705+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-be-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140465+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-be-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140472+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bf-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:13:33.113756+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bf-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:13:32.347887+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bf-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:13:32.084968+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bf-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285400+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bf-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285406+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bg-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:27:04.817572+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bg-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:27:02.778106+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bg-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090044+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bg-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090046+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-bg-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:27:04.817572+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bg-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090044+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bg-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090046+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bh-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:35:23.499731+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:35:08.667883+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bh-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:35:08.687197+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.801465+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.842939+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bi-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:47:03.035976+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:47:02.737965+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bi-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:47:02.720503+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388435+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388378+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:59:07.736116+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:59:05.828318+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146802+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146771+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-bj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:59:07.736116+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146802+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146771+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bk-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:12:43.345285+00:00` / 19/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bk-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:12:42.447458+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bk-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:12:42.249927+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bk-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837282+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bk-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837277+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:18:31.866816+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:18:31.359282+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bl-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:18:31.285472+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:33.012885+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:32.963591+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:32.960506+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:33.187624+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bm-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:31:01.961195+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:31:01.930588+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bm-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:31:01.929919+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bm-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317553+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bm-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317558+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:47:58.683799+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:47:58.649357+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bn-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:47:58.638201+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122164+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122054+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760331+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760304+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bo-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:55:22.871648+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bo-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:55:22.880799+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bo-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:55:22.845559+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bo-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.288255+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bo-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.235007+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bo-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357405+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bo-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357379+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bp-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:06:02.943435+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:06:01.919333+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bp-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:06:01.770068+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bp-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960876+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bp-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960877+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bq-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:10:04.175615+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:10:04.077450+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bq-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:10:04.132217+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.574282+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.531922+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-br-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:26:23.829430+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-br-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:26:23.135735+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-br-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:26:23.067774+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-br-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232936+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-br-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232932+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-br-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812415+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-br-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812440+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bs-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:38:59.403348+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:38:59.333441+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bs-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:38:59.366515+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.079460+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.039793+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bs-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.977055+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bs-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.984333+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bt-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:46:35.896259+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-bt-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:46:35.523714+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-bt-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:46:34.827502+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-bt-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068672+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-bt-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068496+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-bu-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:58:59.645729+00:00` / 5/12332 execution checked; 5 entries refer to older inputs.
 - `language-gaps-bu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:58:58.886269+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `language-gaps-bu-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:58:58.118901+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `language-gaps-bu-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.614141+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `language-gaps-bu-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.649027+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `language-gaps-bv-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:00:31.499094+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:00:31.500075+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bv-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:00:31.469456+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.842863+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.806993+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bv-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.818250+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bv-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.869133+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:04:55.732429+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:04:55.719072+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:04:55.701118+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.043549+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.063287+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bx-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:15:41.480196+00:00` / 2/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bx-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:15:40.553212+00:00` / 2/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287319+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287320+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bx-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.309812+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bx-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.287575+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-by-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:32:04.485961+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:32:04.525644+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-by-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:32:04.138072+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.972506+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.968940+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.714027+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-by-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.718381+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:42:46.136580+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:42:45.950491+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bz-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:42:45.909784+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.461372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.466274+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240799+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240797+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-c-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:44:34.929953+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-c-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:44:34.320018+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-c-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:44:33.877174+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-c-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.315550+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-c-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.343676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:53:01.284361+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:53:00.976874+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cb-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:53:00.947319+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.646404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.660998+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:04:06.173381+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:04:05.904418+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cc-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:04:05.899713+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.789576+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.750448+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:08.911556+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:09.000688+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:19:52.742831+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:19:52.569800+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ce-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:19:51.661852+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.372009+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.382070+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334477+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334325+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:32:42.315175+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:32:42.327226+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ch-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:32:42.281786+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.803744+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.832239+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.305441+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.278631+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:39:12.367127+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:39:12.112457+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ci-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:39:11.806673+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.401645+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.359249+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:42:58.419272+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:42:58.366304+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:42:58.343214+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.533338+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.514806+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ck-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:52:59.756498+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ck-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:52:59.722933+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ck-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:52:59.730309+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935324+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cl-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:00:10.914348+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:00:10.913126+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cl-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:00:10.881839+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.137650+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.121354+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cm-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:11:42.090606+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:11:42.107088+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cm-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:11:42.053776+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.744490+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.727681+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:15:37.115191+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:15:37.119001+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cn-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:15:37.084685+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.391233+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.383586+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-includes-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:17:49.880795+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-cn-includes-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:17:49.869811+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-cn-includes-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:17:49.849842+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-cn-includes-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-cn-includes-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-co-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:21:05.405302+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-co-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:21:05.363676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-co-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:21:05.374080+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-co-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303845+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-co-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303929+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cp-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:23:56.487941+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:23:56.477655+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cp-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:23:56.456547+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804178+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cr-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:36:21.674168+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cr-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:36:21.147511+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cr-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:36:20.823382+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cr-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cr-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981668+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cs-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:43:25.700491+00:00` / 2/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-cs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:43:25.661782+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-cs-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:43:25.670321+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-cs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789900+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-cs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789901+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-ct-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:48:13.769262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ct-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:48:13.759399+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ct-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:48:13.734337+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ct-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894396+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ct-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894429+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cu-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:01:08.326503+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:01:08.312742+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cu-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:01:08.289842+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cu-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.513233+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cu-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.420229+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cv-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:06:11.642652+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:06:11.607492+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cv-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:06:11.587823+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032445+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032787+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cw-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:03:16.296081+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:03:16.266493+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:03:16.258864+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cw-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407776+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cw-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407782+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cx-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:08:41.302609+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:08:41.306227+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cx-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:08:41.271099+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.749162+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.692691+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cy-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:09:35.075855+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cy-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:09:35.028042+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cy-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:09:35.044947+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cy-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.028296+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cy-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.027945+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cz-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:14:05.462489+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cz-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:14:05.429113+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.492397+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.453211+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-cz-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:14:05.462489+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-cz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.492397+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-cz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.453211+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-d-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:47:11.574876+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-d-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:47:11.502933+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-d-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:47:11.503641+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-d-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.356598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-d-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.398977+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-da-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:27:08.166182+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-da-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.116927+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-da-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:27:08.134383+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-da-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761021+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-da-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761045+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-db-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:27:08.281479+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-db-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.225304+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-db-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:27:08.218091+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-db-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.934123+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-db-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.964513+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-dc-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:36:48.692113+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-dc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:36:48.693198+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-dc-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:36:48.670595+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-dc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152477+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-dc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152458+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-dd-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:29:45.487754+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:29:45.452645+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dd-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:29:45.455590+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dd-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dd-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502408+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-de-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:33:36.598891+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-de-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:33:36.660816+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-de-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:33:35.774104+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-de-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.428571+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-de-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.398589+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-df-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:38:56.514358+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-df-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.260298+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-df-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:38:56.206099+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-df-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282781+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-df-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282752+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dg-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:38:57.114687+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.624244+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dg-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:38:56.267817+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dg-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444572+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dg-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444518+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-di-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:50:58.249953+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-di-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.233192+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-di-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:50:58.212951+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-di-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384363+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-di-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384346+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:50:58.419731+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.377929+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:50:58.352335+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.111663+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.110437+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dl-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:58:02.193270+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:58:02.214146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dl-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:58:02.163136+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.181627+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.204640+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dm-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:00:58.433360+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:00:58.404302+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dm-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:00:58.395741+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524836+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dn-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:05:59.038896+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:05:58.994577+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dn-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:05:58.999814+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244664+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244645+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:07:53.138875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:07:53.125271+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-do-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:07:53.104943+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224215+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224224+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dp-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:15:15.777109+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:15:15.768074+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dp-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:15:15.734526+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373392+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373411+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:51:48.883160+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:51:48.684487+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-e-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:51:48.624413+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.377574+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.372608+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-f-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:53:38.915661+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-f-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:53:38.810927+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-f-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:53:38.861885+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-f-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.448552+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-f-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.533956+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-g-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:56:46.585235+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-g-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:46.299275+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-g-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:56:46.235306+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-g-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828463+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-g-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828516+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-h-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:02:40.866142+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-h-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:02:40.963518+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-h-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:02:40.234209+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-h-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.118410+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-h-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.116477+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-j-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:05:30.897000+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-j-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:05:30.661315+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-j-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:05:30.695979+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-j-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.721045+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-j-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.753201+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-k-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:10:48.973191+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-k-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:10:48.926775+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-k-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:10:48.943160+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-k-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035644+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-k-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035781+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-l-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:09:41.730709+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-l-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:09:41.694926+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-l-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:09:41.696505+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-l-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.118688+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-l-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.134250+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-m-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:43:38.469210+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-m-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.448212+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-m-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:43:38.407529+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-m-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.387719+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-m-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.296149+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:19:24.762270+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:19:20.190093+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-n-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:19:19.802897+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.601608+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.566563+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-o-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:34:55.356739+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-o-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:34:55.297816+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:36:30.837290+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-p-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:36:30.477562+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-q-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:41:26.519552+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-q-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:39:55.692170+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-r-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:34:55.618672+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-r-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:34:55.513892+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-r-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035169+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-r-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035612+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-s-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:39:56.102419+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-s-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:55.476612+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-s-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:39:55.374432+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-s-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:02.034227+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-s-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:01.906251+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-t-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:43:38.094856+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-t-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.091262+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-t-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:43:38.082469+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-t-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.653266+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-t-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.742841+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-u-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:20:39.201410+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-u-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.135565+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-u-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:20:39.013142+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-u-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.606673+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-u-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.705207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-v-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:20:40.252683+00:00` / 3/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-v-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.837294+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-v-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:20:39.275113+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-v-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.280483+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-v-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.283724+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-w-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:06:33.431267+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-w-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.432500+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-w-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:06:33.392015+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-w-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.639410+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-w-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.878015+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-x-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:06:33.976689+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-x-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.790897+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-x-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:06:33.787972+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-x-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.039420+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-x-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.361096+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-y-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:13:38.438152+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-y-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:13:38.250676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-y-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:13:37.799519+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-y-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.473857+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-y-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.481110+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-z-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:18:02.177429+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-z-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:18:02.210902+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-z-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:18:02.143495+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-z-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.310544+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-z-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.415951+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:58:37.687285+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:13:10.805796+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:13:10.807964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-latitude-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:13:10.781609+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:13:20.283727+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `legal-strength-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T13:31:41.532481+00:00` / 13/12332 execution checked; 0 entries refer to older inputs.
 - `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `legal-strength-20261202-kirimasim-91df496c.json`: `kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401` / `2026-12-02T13:31:28.386656+00:00` / 13/12332 execution checked; 0 entries refer to older inputs.
 - `legal-strength-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.833032+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `legal-strength-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.916143+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `library-cell-categories-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:20:25.546259+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -887,38 +726,23 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `mailbox-bound-domain-20261126-ghost-verilator.json`: `private build 4437eecbf426` / `2026-11-26T13:24:03.425620+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `managed-storage-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T13:03:49.698771+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `memory-file-boundaries-20261119k-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T02:39:43.830642+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:45.516267+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:47.250370+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:48.976818+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:50.878398+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `memory-file-boundaries-20261119k-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:43:12.104689+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `memory-file-boundaries-20261119k-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:46:26.386745+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `namespace-vpi-20261124-ghost-strict.json`: `private build e7d663777d2f` / `2026-11-24T14:27:12.816285+00:00` / 4/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
-- `namespace-vpi-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T14:27:12.168260+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.374369+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.330268+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.353417+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `namespace-vpi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.369678+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `narrow-priority-scoped-controls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-01T21:33:11.029906+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json`: `kirimasim 0.4.0 (commit 4133d0dffc11), built with AppleClang 21.0.0.21000334` / `2026-12-01T21:32:31.923749+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:40.043357+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:41.969708+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:43.909627+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:45.882463+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `nba-boundaries-20261119h-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:54:49.097034+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `nba-boundaries-20261119h-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:03:25.500540+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:52.842153+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:53.066297+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:53.302353+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:53.539075+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:06:28.618019+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:07:00.773137+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:47:54.685484+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-timing-oracles-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T00:47:54.574412+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `null-instance-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:57:34.104691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `null-instance-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:57:36.024992+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -926,59 +750,36 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:43:04.819492+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-2-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T22:25:00.894678+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:01.564353+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:02.208022+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 execution checked; 14 entries refer to older inputs.
-- `oracle-tokens-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T19:14:36.020025+00:00` / 0/12332 execution checked; 14 entries refer to older inputs.
 - `oracle-tokens-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:04.286693+00:00` / 0/12332 execution checked; 14 entries refer to older inputs.
 - `oracle-tokens-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:22.924843+00:00` / 0/12332 execution checked; 14 entries refer to older inputs.
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-3-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T23:13:04.014714+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-3-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:01.978891+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-3-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:03.804411+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-ghost-strict.json`: `private build 683a1617f33d` / `2026-11-23T11:19:38.372737+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T11:19:38.381360+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `package-imports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 09db7853edac), built with AppleClang 21.0.0.21000334` / `2026-11-23T11:19:38.344117+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.668722+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.666298+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:16:32.173797+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `package-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:16:23.583786+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `package-structure-dynamic-members-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:18:05.852268+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `package-structure-dynamic-members-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:17:56.591288+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `package-structure-dynamic-members-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:01.301628+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `package-structure-dynamic-members-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:05.596702+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:09.791478+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:12.082997+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:14.379637+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:16.713955+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:32:13.976957+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:38:58.439443+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-a622-recheck-20261119w-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:48.376240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-a622-recheck-20261119w-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:50.520349+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-a622-recheck-20261119w-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:52.695049+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-a622-recheck-20261119w-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:54.862373+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:00.811236+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:01.857170+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:02.894197+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:03.938723+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-read-controls-20261119w-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:30:24.144918+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-read-controls-20261119w-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:33:32.423404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pattern-subroutine-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:24:39.238781+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `pattern-subroutine-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:24:39.206193+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `pattern-subroutine-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:24:44.663674+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3603/12332 execution checked; 9 entries refer to older inputs.
-- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3603/12332 execution checked; 9 entries refer to older inputs.
+- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3597/12332 execution checked; 15 entries refer to older inputs.
+- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3597/12332 execution checked; 15 entries refer to older inputs.
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:48.765507+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:49.677617+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:50.568809+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:51.483978+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `power-boundaries-20261119f-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:09:59.513731+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `power-boundaries-20261119f-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:13:51.962818+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pragma-reset-controls-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:48:24.247093+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -990,16 +791,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `preprocessor-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:31.905991+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `preprocessor-refresh-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:56:44.298114+00:00` / 66/12332 execution checked; 11 entries refer to older inputs.
 - `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 execution checked; 11 entries refer to older inputs.
-- `preprocessor-refresh-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:56:44.166634+00:00` / 65/12332 execution checked; 11 entries refer to older inputs.
 - `preprocessor-refresh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.833556+00:00` / 57/12332 execution checked; 11 entries refer to older inputs.
 - `preprocessor-refresh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.867445+00:00` / 57/12332 execution checked; 11 entries refer to older inputs.
 - `primitives-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T03:51:52.714029+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `primitives-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T03:52:07.416509+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `primitives-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:51:59.846146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `primitives-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:52:06.790486+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `product-constraints-20261123-ghost-strict.json`: `private build e6870e43e28e` / `2026-11-23T09:01:38.681987+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `product-constraints-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T09:01:32.204965+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `product-constraints-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit f60e41d0ba78), built with AppleClang 21.0.0.21000334` / `2026-11-23T09:02:12.068000+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `product-constraints-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.013573+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `product-constraints-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.012041+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `protect-author-digests-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:21:24.998317+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -1042,107 +840,81 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T23:30:34.522496+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `real-negative-zero-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T23:30:26.842021+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `real-zero-static-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-12-01T00:20:24.496155+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `real-zero-static-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-12-01T00:20:16.238840+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap-20261114-kirimasim-77c27531.json`: `kirimasim 0.0.0 (commit 77c27531437c), built with AppleClang 21.0.0.21000401` / `2026-11-14T02:15:42.861980+00:00` / 14/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:04.150898+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:42.524351+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap2-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T05:45:47.127832+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap2-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:18.982868+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap2-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:46.782913+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap3-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T08:10:25.089652+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap3-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:09:50.844161+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap3-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:10:24.715784+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap5-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T14:45:27.599657+00:00` / 26/12332 execution checked; 13 entries refer to older inputs.
-- `reqgap5-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T14:47:44.027905+00:00` / 18/12332 execution checked; 13 entries refer to older inputs.
 - `reqgap5-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:46:35.374894+00:00` / 12/12332 execution checked; 13 entries refer to older inputs.
 - `reqgap5-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:47:43.190246+00:00` / 12/12332 execution checked; 13 entries refer to older inputs.
 - `reqgap6-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T15:46:16.026728+00:00` / 10/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap6-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T15:46:16.196256+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap6-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.221209+00:00` / 5/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap6-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.959332+00:00` / 5/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap7-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T23:33:37.497509+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap7-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T23:33:37.526094+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap7-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371412+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap7-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371408+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap7-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:11:46.826734+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap7-20261121-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-20T21:11:47.173114+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap7-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:12:40.545470+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap7-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:13:19.508385+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap8-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T00:44:12.999452+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap8-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-20T00:44:12.606501+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap8-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746413+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap8-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746335+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `resolver-history-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:34:23.597422+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `resolver-history-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:34:23.229917+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `resolver-history-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T00:34:23.057591+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `resolver-history-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:34:23.176221+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `rng-scheduling-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:31:01.279621+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `rng-scheduling-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:31:01.249014+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `rng-scheduling-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:31:13.249894+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `runtime-errors-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-12T01:03:42.439195+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `runtime-errors-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:46.712402+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `runtime-errors-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:50.809958+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `side-effects-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:08:23.917781+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `side-effects-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:08:23.889241+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `side-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:08:31.956301+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T06:11:57.576884+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `single-pass-library-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T06:11:57.543664+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:12:02.911598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `soft-distribution-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T06:40:31.860746+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `source-default-refresh-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:01:59.872880+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
-- `source-default-refresh-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T00:01:59.585048+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `stacktrace-coverage-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:35:08.068911+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `static-locals-interface-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:57:37.235614+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `static-locals-interface-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:57:18.063948+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:25.317816+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:26.285358+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:27.241770+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:28.199451+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:49:28.164924+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:52:43.831093+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `strength-events-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T01:33:42.310174+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:41.184186+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:42.187059+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `string-element-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:44:49.393240+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `string-element-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:44:49.288869+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:56:47.861496+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `sv-policy-boundaries-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T04:56:47.816145+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:55:41.705198+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:56:55.797490+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:24:39.791096+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `sv2023-thin-20261121-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-20T21:24:40.094672+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:04.136848+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:22.711190+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `target-gaps-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T12:27:10.931832+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
 - `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T12:27:10.274935+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `target-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.850471+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `target-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.923260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `target-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.426871+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -1150,34 +922,33 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `target-gaps-udp-targets-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T12:29:23.672247+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-ghost-strict.json`: `private build 77dad69755fc` / `2026-11-24T19:54:30.261407+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `task-dpi-linkage-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T19:54:28.995502+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.582144+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.545932+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.535383+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.524941+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-fix-20261113-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-12T21:43:29.567975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261113-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:25.251767+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261113-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:29.466399+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `test-fixes-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T23:50:40.334300+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `test-fixes-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:41.819877+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `test-fixes-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:43.072508+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `test-side-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T22:20:18.896804+00:00` / 35/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T22:19:56.134784+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:07.338032+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:18.283279+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-02T22:11:51.002634+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-20261203-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.166383+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-20261203-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.149343+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `test-side-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T22:20:18.896804+00:00` / 34/12332 execution checked; 1 entries refer to older inputs.
+- `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `test-side-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:07.338032+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `test-side-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:18.283279+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-fixes-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:34.006223+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:35.189349+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T12:49:43.156859+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-fixes-20261202-kirimasim-91df496c.json`: `kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401` / `2026-12-02T12:49:43.337411+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:12.520503+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:36.956299+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-ghost-strict.json`: `private build 2bd9b77abba9` / `2026-11-24T18:58:33.788737+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:58:33.750729+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `triggered-typed-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T18:58:33.750992+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.866027+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.898672+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:58:33.862694+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -1185,12 +956,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `unpacked-union-c-layout-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:53:45.210833+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-standalone-20261123-ghost-strict.json`: `private build e95a514c6d02` / `2026-11-23T14:14:24.310807+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-standalone-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T14:14:24.163875+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-standalone-20261123-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T14:14:24.285520+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-standalone-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.293139+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-standalone-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.432996+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-ghost-strict.json`: `private build 4f2b6a3144a8` / `2026-11-24T13:47:17.802215+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-sv-repro-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T13:47:17.773981+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.413902+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
@@ -1200,23 +969,19 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-02T02:55:24.077500+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `vif-subroutine-calls-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T02:55:14.719988+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:38.589718+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vifsense-20261114-kirimasim-77c27531.json`: `kirimasim 0.0.0 (commit 77c27531437c), built with AppleClang 21.0.0.21000401` / `2026-11-14T02:58:21.742365+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vifsense-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:11.624866+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vifsense-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:21.644402+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `virtual-sensitivity-20261126-ghost-strict.json`: `private build 4437eecbf426` / `2026-11-26T14:26:04.637880+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `virtual-sensitivity-20261126-kirimasim.json`: `kirimasim 0.2.2 (commit 7fa2a9758cab), built with AppleClang 21.0.0.21000334` / `2026-11-26T14:26:04.608993+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `virtual-sensitivity-20261126-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T14:26:15.300330+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-action-feature-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T09:28:07.256761+00:00` / 13/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-callback-relationships-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:59:05.984735+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-checkpoint-counts-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:06:02.986071+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-ghost-strict.json`: `private build 6aec6c3b0747` / `2026-11-24T19:40:15.156240+00:00` / 3/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-checkpoint-phases-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T19:40:13.717098+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.356346+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.314830+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:40:14.227134+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
@@ -1241,7 +1006,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-frame-validity-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T14:06:21.406984+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-interactive-scope-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:43:36.942567+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T20:48:30.248426+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-io-decl-refinement-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.380302+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-io-decl-refinement-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.513143+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
@@ -1272,6 +1036,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-side-effects-callbacks-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:45:16.654028+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-side-effects-callbacks-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:45:16.648345+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `vpi-size-callback-20261203-ghost.json`: `private build ac633d857acc` / `2026-12-02T20:40:35.994917+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-start-callbacks-20261125-frame-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:50:57.999628+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-start-callbacks-20261125-thread-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:50:57.998977+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-subtypes-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T22:44:11.471932+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -1283,7 +1048,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-vlog-options-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:55:22.425038+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpidpi-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T13:06:19.523413+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpidpi-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:05:38.888744+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `vpidpi-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:06:19.394846+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `waveform-sections-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:13:22.821797+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -1292,93 +1056,59 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `waveform-sections-ordinary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.958372+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `waveform-sections-ordinary-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:13:34.547726+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-array-shapes-20261119ab-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T08:03:33.006792+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:33.573506+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:34.143657+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:34.714462+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:35.284804+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-array-shapes-20261119ab-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:05:11.316819+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-array-shapes-20261119ab-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:06:42.986548+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-bitvector-queries-20261119z-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:22:17.840650+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:18.345242+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:18.854769+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:19.357406+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:19.873962+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-bitvector-queries-20261119z-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:24:00.224839+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-bitvector-queries-20261119z-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:25:36.875457+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-boundaries-20261116-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-16T14:45:49.004880+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run1.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:49.650424+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run2.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:50.266367+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run3.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:50.880873+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run4.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:51.492227+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-boundaries-20261116-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:48:32.216656+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-boundaries-20261116-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:45:30.994335+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-casts-20261119q-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:51:47.031795+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:48.765935+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:50.502871+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:52.235915+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:53.984176+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-casts-20261119q-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:58:05.410719+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-casts-20261119q-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:04:07.348920+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-constant-calls-20261119s-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:20:35.477542+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:36.098428+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:36.723459+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:37.344390+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:37.952667+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-constant-calls-20261119s-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:22:39.770875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-constant-calls-20261119s-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:23:59.183594+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-forces-20261119r-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:09:41.265216+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:42.408924+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:43.564585+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:44.714239+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:45.870040+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-forces-20261119r-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:14:18.769051+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-forces-20261119r-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:17:59.731551+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-fields-20261119y-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:14:00.470772+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:01.207377+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:01.948811+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:02.686562+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:03.437642+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-fields-20261119y-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:16:34.110160+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-fields-20261119y-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:18:54.574001+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-roundtrips-20261119v-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:13:35.306058+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:35.940807+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:36.561807+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:37.179766+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:37.795037+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-roundtrips-20261119v-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:14:58.122742+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-roundtrips-20261119v-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:16:11.426473+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-runtime-aliases-20261119u-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:56:04.807629+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:05.334558+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:05.858654+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:06.398925+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:06.931953+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-runtime-aliases-20261119u-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:57:43.758970+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-runtime-aliases-20261119u-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:59:05.521617+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-scan-20261119g-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:27:22.963056+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:24.973823+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:27.017736+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:29.091620+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:31.225314+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-scan-20261119g-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:34:05.091232+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-scan-20261119g-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:40:31.496871+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-shifts-20261119p-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:22:06.868964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:08.955044+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:11.066499+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:13.228061+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:15.326597+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-shifts-20261119p-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:29:41.580746+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-shifts-20261119p-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:36:16.959708+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-values-20261119m-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:15:07.588812+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:10.657769+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:13.670831+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:16.826123+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:20.118073+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-values-20261119m-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:26:23.848418+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-values-20261119m-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:36:16.019749+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - Not used: additions2023-20261109-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-kirimasim-33cee3fa.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: array-boundaries-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: arrayfunc-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: arrayrefs-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: artifact-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: assertion-port-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: assignment-file-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: associative-count-refinement-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: associative-count-refinement-20261023-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: associative-count-refinement-20261023-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1394,10 +1124,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: audit-oracle-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: audit-spec-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: audit-spec-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: bitquery-20261119-kirimasim-441dddbd0fcd.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-kirimasim-1e840ea3.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: c2tests-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
 - Not used: ch16-edge-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: ch16-edge-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch16-sim-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -1409,6 +1141,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ch19-extra-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch19-rest-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch19-rest-reuse-20261028-verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: ch19-tables-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
 - Not used: ch21-extra-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: ch21-extra-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch22-extra-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -1451,13 +1184,25 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: chA-extra-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: chA-extra-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: chH-extra-20261028-verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: checker-assume-20261125-kirimasim022.json : legacy, unknown, or stale runner provenance.
+- Not used: checkpoint-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: citation-refinement-icarus.json : legacy, unknown, or stale runner provenance.
 - Not used: citation-refinement-verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: class-property-initializers-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: class-string-containers-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: class-typed-queues-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-function-ports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: constcall-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
 - Not used: coverage-tests-20261029-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: coverage-tests-20261029-verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: default-times-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1473,11 +1218,27 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: depthfix5-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix5-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix5-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
 - Ignored dpi-optional-packed-20261125-feature-ghost.json because its evidence profile is unknown or stale.
 - Ignored dpi-optional-packed-20261125-header-ghost.json because its evidence profile is unknown or stale.
+- Not used: early-fixed-a622-recheck-20261119ab-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: early-fixed-a622-recheck-20261119ab-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: early-fixed-a622-recheck-20261119ab-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: early-fixed-a622-recheck-20261119ab-run4.json : legacy, unknown, or stale runner provenance.
 - Not used: expression-gaps-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: expression-gaps-20261023-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: expression-gaps-20261023-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: expression-roles-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: extended-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: focused-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: full-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
 - Not used: gap-refinement-20261024-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: gap-refinement-20261024-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: gap-refinement-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1510,10 +1271,17 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-local-20261031-strict2.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-local-20261031.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-local-20261123-strict.json : legacy, unknown, or stale runner provenance.
+- Not used: handle-equality-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: header-scope-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: header-vpi-tests-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: header-vpi-tests-20261023-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: header-vpi-tests-20261023-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: icarus.json : legacy, unknown, or stale runner provenance.
+- Not used: identifier-1024-isolated-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: instance-array-ports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: intcompat-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: interface-array-string-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: interface-queue-subroutines-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
 - Not used: issues-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: issues-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: issues-20261031-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -1540,6 +1308,132 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: keyword-tests-20261024-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: keyword-tests-20261024-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: keyword-tests-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: keywords-inherited-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: language-boundaries-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-a-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aa-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ab-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ac-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ad-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ae-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-af-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ag-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ah-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ai-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ak-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-al-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-am-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-an-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ao-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aq-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-as-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-at-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aw-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ax-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ay-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-b-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ba-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bb-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bd-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-be-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bf-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bg-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bh-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bi-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bk-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bl-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bm-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bn-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bo-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bp-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bq-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-br-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bs-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bt-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bu-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bv-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bw-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bx-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-by-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bz-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-c-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cb-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cc-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ce-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ch-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ci-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ck-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cl-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cm-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cn-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cn-includes-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-co-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cp-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cr-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cs-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ct-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cu-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cv-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cw-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cx-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cy-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cz-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-d-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-da-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-db-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dc-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dd-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-de-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-df-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dg-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-di-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dl-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dm-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dn-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-do-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dp-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-e-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-f-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-g-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-h-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-j-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-k-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-l-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-m-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-n-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-o-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-p-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-q-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-r-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-s-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-t-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-u-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-v-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-w-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-x-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-y-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-z-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-latitude-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: legal-strength-20261202-kirimasim-91df496c.json : legacy, unknown, or stale runner provenance.
+- Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: namespace-vpi-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json : legacy, unknown, or stale runner provenance.
+- Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-timing-oracles-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
@@ -1547,9 +1441,35 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: oracle-refinement-20261025-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-refinement-20261025-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-refinement-20261025-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-2-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-3-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
 - Not used: p10-refinement-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: p10-refinement-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: p10-refinement-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: package-imports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: package-initializers-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: package-structure-dynamic-members-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-a622-recheck-20261119w-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-a622-recheck-20261119w-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-a622-recheck-20261119w-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-a622-recheck-20261119w-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: pattern-subroutine-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: preprocessor-refresh-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: primitives-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: product-constraints-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-persim-20261027-icarus14.json : legacy, unknown, or stale runner provenance.
@@ -1557,27 +1477,67 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: quality-persim-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-vpi-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-vpi-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: real-negative-zero-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
+- Not used: real-zero-static-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
 - Not used: refresh-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: refresh-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: regex-refinement-20261025-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: regex-refinement-20261025-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: regex-refinement-20261025-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap-20261114-kirimasim-77c27531.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap2-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap3-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap5-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap6-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap7-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap7-20261121-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap8-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: resolver-history-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: rng-scheduling-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: runtime-errors-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: side-effects-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: single-pass-library-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: source-default-refresh-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: static-locals-interface-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: strength-events-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: string-element-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
 - Not used: subroutine-citation-refinement-20261023-icarus.json : legacy, unknown, or stale runner provenance.
 - Not used: subroutine-citation-refinement-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: subroutine-citation-refinement-20261023-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: subroutine-initialization-group-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
+- Not used: sv-policy-boundaries-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: sv2023-thin-20261121-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
 - Not used: sva-m3-corrections-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: sva-m3-corrections-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: sva-m3-corrections-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: target-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: task-dpi-linkage-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fix-20261113-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-icarus-include.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-verilator-include.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fixes-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-fixes-20261120-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-fixes-20261120b-ghost-strict.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261202-kirimasim-91df496c.json : legacy, unknown, or stale runner provenance.
+- Not used: triggered-typed-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-standalone-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-sv-repro-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: vif-subroutine-calls-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: vifsense-20261114-kirimasim-77c27531.json : legacy, unknown, or stale runner provenance.
+- Not used: virtual-sensitivity-20261126-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-checkpoint-phases-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: vpidpi-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
 - Not used: wave2-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: wave2-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: wave2-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1606,6 +1566,54 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: weak-chapters-20261109-kirimasim-33cee3fa.json : legacy, unknown, or stale runner provenance.
 - Not used: weak-chapters-20261109-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: weak-chapters-20261109-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
 
 <a id="章附属書別の調査状態"></a>
 
@@ -2889,7 +2897,7 @@ Normative role: `mandatory`。
 
 ### SV2023-3.12.1-EXTRACT-SEPARATE-FILE-MODE
 
-`3.12.1` / `normal` / Test mapped; execution unconfirmed
+`3.12.1` / `normal` / Execution confirmed
 
 A compliant implementation also provides a use model in which each file is a separate compilation unit.
 
@@ -8943,7 +8951,7 @@ Normative role: `definition`。
 
 ### SV2023-6.7-EXTRACT-BUILTIN-NET-DECLARATION-FORM
 
-`6.7` / `normal` / Test mapped; execution unconfirmed
+`6.7` / `normal` / Execution confirmed
 
 A built-in net declaration uses its net-type keyword, permitted strength/vector-access qualifiers, a data/implicit type, optional delay and a comma-separated net declaration list.
 
@@ -21608,7 +21616,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.20-EXTRACT-INITIAL-EXTENDS-EXCLUSIVE
 
-`8.20` / `error` / Execution confirmed
+`8.20` / `error` / Test mapped; execution unconfirmed
 
 initial and extends are mutually exclusive, so a method declaration that specifies both is an error.
 
@@ -25195,7 +25203,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.7-EXTRACT-AWAIT-END
 
-`9.7` / `error` / Test mapped; execution unconfirmed
+`9.7` / `error` / Execution confirmed
 
 await() waits for the target normal or forced termination; awaiting the current process itself is an error.
 
@@ -25977,7 +25985,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS
 
-`10.3.4` / `normal` / Test mapped; execution unconfirmed
+`10.3.4` / `normal` / Execution confirmed
 
 The one-value strengths are supply1/strong1/pull1/weak1/highz1.
 
@@ -26042,7 +26050,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS
 
-`10.3.4` / `normal` / Test mapped; execution unconfirmed
+`10.3.4` / `normal` / Execution confirmed
 
 The zero-value strengths are supply0/strong0/pull0/weak0/highz0.
 
@@ -98851,7 +98859,7 @@ Acceptance criterion: cbSizeChange applies only to dynamic/associative arrays, q
 
 Normative role: `mandatory`。
 
-- [test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv](../tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv): Exercise growth, shrinkage and same-size updates on each resizable kind. Verify each announced array size, string size-before-value order despite reverse registration, and no size events on a fixed-width value.
+- [test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv](../tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv): Exercise growth, shrinkage and same-size updates on each resizable kind. Check the announced sizes, the old string value inside the size callback, and the new value after assignment.
 
 ### SV2023-37.17-EXTRACT-STRING-SIZE
 

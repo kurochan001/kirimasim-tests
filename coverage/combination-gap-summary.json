@@ -246,13 +246,13 @@
       "simulator": "kirimasim",
       "version": "kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401",
       "generated_at": "2026-11-11T16:54:09.343030+00:00",
-      "provenance_problem": "",
+      "provenance_problem": "runner fingerprint differs",
       "statuses": {
-        "pass": 68,
-        "fail": 1,
+        "pass": 0,
+        "fail": 0,
         "known": 0,
-        "unsupported": 19,
-        "stale": 0,
+        "unsupported": 0,
+        "stale": 88,
         "not_run": 0
       },
       "groups": {
@@ -261,8 +261,8 @@
             "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 2,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 2,
             "not_run": 0
           },
           "complete": false
@@ -272,30 +272,30 @@
             "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 2,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 2,
             "not_run": 0
           },
           "complete": false
         },
         "E03": {
           "statuses": {
-            "pass": 1,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 1,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "E04": {
           "statuses": {
             "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 2,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 2,
             "not_run": 0
           },
           "complete": false
@@ -305,129 +305,129 @@
             "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 2,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 2,
             "not_run": 0
           },
           "complete": false
         },
         "E06": {
           "statuses": {
-            "pass": 2,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 2,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "N01": {
           "statuses": {
-            "pass": 2,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 2,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "N02": {
           "statuses": {
-            "pass": 4,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 4,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "N03": {
           "statuses": {
-            "pass": 4,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 4,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "N04": {
           "statuses": {
-            "pass": 2,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 2,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "A01": {
           "statuses": {
-            "pass": 1,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 1,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "A02": {
           "statuses": {
-            "pass": 3,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 3,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "A03": {
           "statuses": {
-            "pass": 1,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 1,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "A04": {
           "statuses": {
-            "pass": 4,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 4,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "S01": {
           "statuses": {
-            "pass": 8,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 8,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "S02": {
           "statuses": {
-            "pass": 4,
+            "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 3,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 7,
             "not_run": 0
           },
           "complete": false
@@ -437,44 +437,44 @@
             "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 3,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 3,
             "not_run": 0
           },
           "complete": false
         },
         "F02": {
           "statuses": {
-            "pass": 2,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 2,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         },
         "H01": {
           "statuses": {
-            "pass": 4,
+            "pass": 0,
             "fail": 0,
             "known": 0,
-            "unsupported": 4,
-            "stale": 0,
+            "unsupported": 0,
+            "stale": 8,
             "not_run": 0
           },
           "complete": false
         },
         "U01": {
           "statuses": {
-            "pass": 18,
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 0,
+            "stale": 18,
             "not_run": 0
           },
-          "complete": true
+          "complete": false
         }
       },
       "source": "coverage/combination-results/issue21-20261112-kirimasim-7de185f7.json"

@@ -1106,3 +1106,10 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - 今日、監査対象のシミュレータかkirimasimが誤った境界を確かめる回帰テストを13本加えました。狭い関数引数の優先度（18.5.11）、スコープを与えたアサーションのpass actionとoff/onの制御（39.5.1）、virtual interfaceを通したinterfaceのサブルーチンの呼出し（25.9）、パッケージ・コンパイル単位・クラスのコンテナと構造体の初期化子（26.2、8.7、8.9）、automaticなサブルーチンのstaticなコンテナ（6.21）、interfaceの変数への組込みメソッド（25.7）、クラスのプロパティの文字列コンテナとキューの要素の型、配列の要素への文字列メソッドです。Verilator 5.054は10本、Icarus Verilog 13.0は1本を再現します。監査対象のシミュレータの不一致は非公開で報告し、virtual interfaceを通した呼出しは[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)として報告しました。
 - 既存テスト4本を修正しました。負のサイクル遅延の診断では、同じエラー行に違反理由とソース位置があることを確かめます。正常系の `$isunbounded` からリテラル引数を除きました。DPI の2本では、エクスポートした task をインポートした context task から呼び出し、C 側の task の戻り値を `int` にそろえました。
 - §10.3.4に合わせ、強度付き連続代入をベクタや `supply0`・`supply1` に使っていた34本の駆動方法を修正しました。生成器 `interaction_udp@2` は競合側を三状態バッファ配列で駆動します。選択25本を含む34本すべてが kirimasim `91df496c` と監査対象のシミュレータで一致しました。 [UDPモデルと検証結果](interaction-verification.md#array-connections-and-drive-strength-resolution-in-udp)
+
+## 2026-12-03
+
+- Nightly は全ジョブ成功しました。監査対象のシミュレータで `$finish(2)` の診断テストが一致し、Verilator ジョブは約185分で完了しました。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)・[テスト側の Issue #106](https://github.com/kurochan001/kirimasim-tests/issues/106)
+- §38.36.1 に合わせてVPIサイズ通知テストを修正しました。文字列はサイズ通知中に更新前の値を、代入後に更新後の値をVPIで読みます。動的配列、キュー、連想配列は、拡大と縮小で通知されたサイズを確認します。[VPIテスト](../tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv)
+- カバーポイントのテストでは、式で生じた X/Z への警告を引き続き必須とし、明示的な X/Z リテラルがビンに残ることはサンプリング結果で確認します。式の除外とリテラルの保持を、監査対象のシミュレータの最新ローカルビルドで確認しました。[カバーポイントのテスト](../tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv)
+- コンパイル単位と FST の起動条件を kirimasim ランナーで指定し、アサーション、モッドポート、interconnect、プロセス、診断のフィクスチャを修正しました。対象21本は kirimasim `27b94932bf48` で19本一致・2本未対応、監査対象のシミュレータで21本一致でした。固定シミュレーションテスト全22,797本のうち、この21本の判定が変わりました。[#113](https://github.com/kurochan001/kirimasim-tests/issues/113)〜[#120](https://github.com/kurochan001/kirimasim-tests/issues/120)

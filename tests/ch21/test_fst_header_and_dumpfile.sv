@@ -9,6 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_fst_header_and_dumpfile.expected
+:fst_file: wave.fst
 */
 // IEEE 1800-2023 §21.7.1.1 makes $dumpfile name the VCD file, so the standard
 // itself asks for a VCD file here. FST is the GTKWave/libfst format, not a

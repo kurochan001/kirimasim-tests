@@ -17,13 +17,15 @@ module selected_buffer(input interconnect [1:0] data, input wire scalar,
 endmodule
 
 module test_interconnect_vector_and_ordinary_scalar_connect_to_primitive_array;
-  reg [1:0] stimulus = 2'b10;
+  reg [1:0] stimulus_value = 2'b10;
   reg control = 1'b1;
+  wire [1:0] stimulus;
   wire [1:0] selected, repeated;
+  assign stimulus = stimulus_value;
   selected_buffer instance_under_test(stimulus, control, selected, repeated);
   initial begin
     #1 $display("first selected=%b repeated=%b", selected, repeated);
-    stimulus = 2'b01;
+    stimulus_value = 2'b01;
     control = 1'b0;
     #1 $display("second selected=%b repeated=%b", selected, repeated);
   end

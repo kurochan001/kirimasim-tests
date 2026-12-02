@@ -21,24 +21,30 @@
 // disabling the outermost scope of a procedure flushes its queue. At 20 the
 // module sets w and a program (§24.3) then sets z in the Reactive region: the
 // observed deferred assertion reports the failure and then the pass, the
-// final one only the pass. The action blocks are single calls of count; the
-// counts of time 0 are cleared at 1, and only nonzero counts are printed.
+// final one only the pass. The always_comb actions have their own counts
+// and ignore time 0. The other counts are cleared at 1. The report lists
+// the nonzero counts from both sets in the order of their keys.
 
 `timescale 1ns/1ns
 
 module test_deferred_assertion_flush;
   logic x = 0, y = 0, go = 0, cancel = 0, w = 0, z = 0;
-  int n[string];
+  int n[string], n_comb[string];
 
   function automatic void count(string what);
     n[what]++;
   endfunction
 
+  function automatic void count_comb(string what);
+    if ($time != 0)
+      n_comb[what]++;
+  endfunction
+
   always @(x) y <= x;
 
   always_comb begin
-    a_imm: assert (x == y) else count("immediate fail");
-    a_def: assert #0 (x == y) count("deferred pass"); else count("deferred fail");
+    a_imm: assert (x == y) else count_comb("immediate fail");
+    a_def: assert #0 (x == y) count_comb("deferred pass"); else count_comb("deferred fail");
   end
 
   a_static: assert #0 (x == y) else count("static fail");
@@ -52,6 +58,7 @@ module test_deferred_assertion_flush;
   a_fin: assert final (!(w && !z)) count("final pass"); else count("final fail");
 
   initial begin
+    int report_counts[string];
     #1 n.delete();
     #4 x = 1;
     #5 go = 1;          // 10: reported
@@ -59,7 +66,9 @@ module test_deferred_assertion_flush;
     go = 0;             // 12: flushed by the disable
     #8 w = 1;           // 20
     #10;
-    foreach (n[what]) $display("%s: %0d", what, n[what]);
+    foreach (n[what]) report_counts[what] = n[what];
+    foreach (n_comb[what]) report_counts[what] = n_comb[what];
+    foreach (report_counts[what]) $display("%s: %0d", what, report_counts[what]);
   end
 endmodule
 

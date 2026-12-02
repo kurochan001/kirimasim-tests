@@ -1,0 +1,18 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns": {
+   "status": "pass",
+   "inputs_sha256": "7f006cabe20486caad1c37b7f4466ab96384721c08b1bc19245e273857cdf1cc"
+  }
+ },
+ "generated_at": "2026-12-02T20:51:23.547035+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

@@ -1,6 +1,6 @@
 /*
 :name: test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size
-:description: Size callbacks report growth and shrinkage and precede value callbacks on the same string
+:description: Size callbacks report growth and shrinkage before a string update becomes visible
 :tags: ch37
 :type: simulation
 :lrm: 1800-2023 37.17 38.36.1
@@ -27,6 +27,7 @@ module test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size;
     queued.push_back(4);
     indexed[5] = 6;
     text = "abc";
+    $vt_read_resized_text;
     fixed_value = 3;
 
     #5;
@@ -34,6 +35,7 @@ module test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size;
     queued[0] = 8;
     indexed[5] = 9;
     text = "dog";
+    $vt_read_resized_text;
     fixed_value = 5;
 
     #5;
@@ -41,6 +43,7 @@ module test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size;
     queued.delete();
     indexed.delete(5);
     text = "z";
+    $vt_read_resized_text;
     fixed_value = 0;
 
     #5 $vt_report_resize;

@@ -25,3 +25,8 @@ module test_illegal_interface_specify_uses_ref_modport_terminal(
     (pins.source => pins.sink) = 2;
   endspecify
 endmodule
+
+module modport_specify_ref_fixture;
+  reference_terminal_bus bus();
+  test_illegal_interface_specify_uses_ref_modport_terminal dut(bus);
+endmodule

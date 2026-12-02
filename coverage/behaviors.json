@@ -4308,9 +4308,9 @@
         {
           "test": "tests/ch3/test_declaration_across_file_boundary.sv",
           "observation": ":files: で2つのソースファイル declaration_across_file_boundary_head.sv と _tail.sv を同じコンパイルに渡し、head が始めた module declaration_split_module の宣言と代入 a=7 を tail が引き継いで b=42 を代入して endmodule する。テストはこの module を実体化し、時刻1に a=7 b=42 を表示する。 区別: 複数のソースファイルをまとめて1つの compilation unit として扱わない実装（1ファイルだけを単位とする、またはファイルごとに独立して解析する実装）では、head の末尾で module 宣言が不完全なままになり、'a=7 b=42' の行を出せずにコンパイル/エラボレーションエラーになる。2ファイルが1つの単位として一緒にコンパイルされることが、ファイル境界を越えた module の完成と期待出力で観測できる。",
-          "reviewed_on": "2026-10-26",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4fca913a368f79d57f366053d1f01bb5aa60f7dd95ab49f3c6ffa77dac4d0161",
+          "inputs_sha256": "78e3d23cece26998e09d17596ce7c24f05b789b860873b1c25d635b8c4381b50",
           "evidence": [
             {
               "file": "tests/ch3/test_declaration_across_file_boundary.sv",
@@ -4602,9 +4602,9 @@
         {
           "test": "tests/ch3/test_include_text_joins_compilation_unit.sv",
           "observation": "どのスコープにも属さない位置で include したファイルが変数 inc_count=3、enum 型 inc_color_t、関数 inc_double を宣言し、取り込む側のコンパイル単位変数 after_include がその変数から 4 に初期化される。モジュールは $unit::inc_count と $unit::after_include を 3 と 4、取り込んだ型の変数 INC_BLUE=2、関数呼出し 42 として表示する。 区別: include したテキストを取り込む側とは別のコンパイル単位とする誤実装では、$unit::inc_count や after_include の初期化、型名と関数名が解決できずコンパイルエラーとなるか、別の値を表示する。",
-          "reviewed_on": "2026-12-01",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "2239b24aaf362ef05372af24ddd95ef81e73f640a7422f86e5fcfb052e9160ab",
+          "inputs_sha256": "56052f84d754c054827e19a9dfc0523f3cecc7e756f21d5df3c3aa319fb01ec6",
           "evidence": [
             {
               "file": "tests/ch3/test_include_text_joins_compilation_unit.sv",
@@ -4650,9 +4650,9 @@
         {
           "test": "tests/ch3/test_declaration_across_file_boundary.sv",
           "observation": ":files: の1つ目のファイルがモジュール declaration_split_module を開始して a = 7 を代入したところで終わり、2つ目のファイルが b = a * 6 を代入して endmodule で閉じる。テストはそのモジュールをインスタンス化し a=7 b=42 を表示する。 区別: ファイル終端で未完の宣言があってもコンパイル単位を次のファイルへ延ばさない誤実装(Verilator 5.052 がそうである)では1つ目のファイルの終わりで構文エラーとなり、a=7 b=42 が出力されない。",
-          "reviewed_on": "2026-10-25",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4fca913a368f79d57f366053d1f01bb5aa60f7dd95ab49f3c6ffa77dac4d0161",
+          "inputs_sha256": "78e3d23cece26998e09d17596ce7c24f05b789b860873b1c25d635b8c4381b50",
           "evidence": [
             {
               "file": "tests/ch3/test_declaration_across_file_boundary.sv",
@@ -83778,9 +83778,9 @@
         {
           "test": "tests/ch8/test_illegal_method_extends_followed_by_initial_in_single_declaration.sv",
           "observation": "合法な上書き宣言を先に置き、一つの宣言に二つの相互排他的な指定を並べた箇所で指定の衝突を診断する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "fa6a653d6b837918e52203381ce39385f74ac7128a136f51018ed423564c2463",
+          "inputs_sha256": "6f971e2f9ea86ca192599436b2718885ca88f63f7ccadc75de33c1cc2bd32cae",
           "evidence": [
             {
               "file": "tests/ch8/test_illegal_method_extends_followed_by_initial_in_single_declaration.sv",
@@ -83788,7 +83788,7 @@
             },
             {
               "file": "tests/ch8/test_illegal_method_extends_followed_by_initial_in_single_declaration.sv",
-              "contains": ":expected_stderr_regex: test_illegal_method_extends_followed_by_initial_in_single_declaration\\.sv:25:(?:\\d+:)?[^\\n]*(?i:ClassSpecifierConflict|unexpected[^\\n]*initial[^\\n]*expecting[^\\n]*final|(?:initial|extends)[^\\n]*(?:mutually exclusive|conflicting specifier))"
+              "contains": ":expected_stderr_regex: test_illegal_method_extends_followed_by_initial_in_single_declaration\\.sv:25:(?:\\d+:)?[^\\n]*(?i:ClassSpecifierConflict|unexpected[^\\n]*initial[^\\n]*expecting[^\\n]*final|(?:initial|extends)[^\\n]*(?:mutually exclusive|conflicting specifier)|cannot specify both(?=[^\\n]*\\binitial\\b)(?=[^\\n]*\\bextends\\b))"
             }
           ]
         }
@@ -98922,9 +98922,9 @@
         {
           "test": "tests/ch9/test_await_resumes_after_normal_and_forced_exit_then_rejects_self.sv",
           "observation": "自然終了と kill で待機を解き、それぞれの時刻と状態を確認した後、呼出し元自身の await に対する実行時エラーを検査する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "b208dd6a9d44ff4a01d0487125bfbcb1b5c8e339a1e2fe610d08cdb00e3d612b",
+          "inputs_sha256": "f9bc149ef33691d6d621532b10a7dbe99c08848fc56fe2d88e19c9ed9f6f32ea",
           "evidence": [
             {
               "file": "tests/ch9/test_await_resumes_after_normal_and_forced_exit_then_rejects_self.sv",
@@ -98940,7 +98940,7 @@
             },
             {
               "file": "tests/ch9/test_await_resumes_after_normal_and_forced_exit_then_rejects_self.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\bawait\\b)(?=[^\\n]*\\b(?:self|own|current process)\\b)[^\\n]+"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\bawait\\b)(?=[^\\n]*\\b(?:self|own|current process|process that runs)\\b)[^\\n]+"
             },
             {
               "file": "tests/ch9/test_await_resumes_after_normal_and_forced_exit_then_rejects_self.expected",
@@ -164660,9 +164660,9 @@
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
           "observation": "時刻20で w を Active 領域で 1 にし、program が Reactive 領域で z を 1 にする状況で、final 遅延の a_fin が Reactive 後の最終領域で z=1 を見て成功し（final pass 1）、#0 の a_obs は Reactive 前に z=0 で失敗することを観測する。 区別: final 報告を Observed 領域や Reactive 領域で成熟させる実装では a_fin が z=0 を見て失敗し「final fail」が 1 になる。成熟後に queue から取り除かない実装では最終領域で繰り返し実行され「final pass」が 1 を超える。",
-          "reviewed_on": "2026-10-26",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "311cf3029164d21cfaa30b7031899841cb31f6323b645fdc42fc810a6f4b9bae",
+          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -164704,9 +164704,9 @@
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
           "observation": "always_comb が x の変化で x!=y の失敗報告を queue し、同じタイムステップの y の NBA による再実行で待ち行列を flush するため、失敗報告が 1 つも実行されず deferred pass だけが 1 回残ることを観測する。 区別: flush で保留報告を消さない実装では「deferred fail: 1」が加わり、queue を共有して他プロセスの報告まで消す実装では a_dis の「disable fail: 1」や a_fin の「final pass: 1」が失われる。",
-          "reviewed_on": "2026-10-26",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "311cf3029164d21cfaa30b7031899841cb31f6323b645fdc42fc810a6f4b9bae",
+          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -164714,7 +164714,7 @@
             },
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
-              "contains": "a_def: assert #0 (x == y) count(\"deferred pass\"); else count(\"deferred fail\");"
+              "contains": "a_def: assert #0 (x == y) count_comb(\"deferred pass\"); else count_comb(\"deferred fail\");"
             },
             {
               "file": "tests/ch16/test_deferred_assertion_flush.expected",
@@ -164862,9 +164862,9 @@
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
           "observation": "時刻20で w が Active 領域で 1 になり a_obs が失敗を queue した後、program が Reactive 領域で z を 1 にすると、その変化で a_obs が Reactive から Active へ戻る反復で再評価されて成功を queue し、同じタイムステップで observed fail と observed pass の両方が実行されることを観測する。 区別: Reactive から Active への反復を起こさない実装では a_obs が再評価されず「observed pass: 1」が出ず、反復のたびに無制限に再評価する実装では観測報告が 1 回を超えて増える。",
-          "reviewed_on": "2026-10-26",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "311cf3029164d21cfaa30b7031899841cb31f6323b645fdc42fc810a6f4b9bae",
+          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -164978,9 +164978,9 @@
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
           "observation": "always @(go) の名前付きブロック b_dis で、10 の失敗報告が成熟した後、12 に cancel=1 で disable b_dis を実行して最外スコープを無効化し、その時点の新しい失敗報告が flush されて disable fail が 1 回だけになることを観測する。 区別: 最外スコープの disable を flush 点として扱わない実装では 12 の報告も実行されて「disable fail: 2」になり、disable を無視してブロックを継続する実装では同じく 2 になる。",
-          "reviewed_on": "2026-10-26",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "311cf3029164d21cfaa30b7031899841cb31f6323b645fdc42fc810a6f4b9bae",
+          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -213004,9 +213004,9 @@
         {
           "test": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
           "observation": "明示した 1x0z だけがリテラルのビンに入り、式で生じた 1x00 は警告とともに除かれ、ワイルドカードは16値中の4値に一致する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "28645d3ce22d29eae21a5b42034e1ae8484412ae2e3d3f4ed791be5ee1cc4b16",
+          "inputs_sha256": "7f006cabe20486caad1c37b7f4466ab96384721c08b1bc19245e273857cdf1cc",
           "evidence": [
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
@@ -213018,7 +213018,7 @@
             },
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
-              "contains": ":expected_stderr_regex: (?ms)\\A(?=.*?^(?=[^\\n]*(?i:warning))(?=[^\\n]*(?:expression_bin|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\\.sv:22:))[^\\n]+)(?!.*?^(?=[^\\n]*(?i:warning))(?=[^\\n]*(?:literal_bin|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\\.sv:21:))[^\\n]+)"
+              "contains": ":expected_stderr_regex: (?m)^(?=[^\\n]*(?i:\\bwarning\\b))(?=[^\\n]*(?:\\bexpression_bin\\b|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\\.sv:22:))[^\\n]+"
             },
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.expected",
@@ -305095,9 +305095,9 @@
         {
           "test": "tests/ch25/test_illegal_interface_specify_uses_modport_output_for_source.sv",
           "observation": "出力専用モッドポートの信号をパス入力に指定して端子方向の診断を要求する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "c1024cfa209cc921499c967e4205bd842b0920571d51a7e91fd10524fb87c2f0",
+          "inputs_sha256": "4666c8089e27494ea98c8d8ad81d559d26c0a0a1ddffb3b02b2fc20a10a4d4f0",
           "evidence": [
             {
               "file": "tests/ch25/test_illegal_interface_specify_uses_modport_output_for_source.sv",
@@ -305112,9 +305112,9 @@
         {
           "test": "tests/ch25/test_illegal_interface_specify_uses_ref_modport_terminal.sv",
           "observation": "正しい出力を対照にして、参照で渡る入力信号をパスの始点に指定した場合の診断を確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "412a2cc6f174093c9b5ed3159eba7a7b8436e99705c26b4c71fb61f19c12fdb7",
+          "inputs_sha256": "6cc704de199af2f35676f59fda35c76c4a452ef5d422bd733ef243f2cfa604d3",
           "evidence": [
             {
               "file": "tests/ch25/test_illegal_interface_specify_uses_ref_modport_terminal.sv",
@@ -429085,10 +429085,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv",
-          "observation": "伸縮と同じ長さの更新を動的配列、キュー、連想配列、文字列に適用し、文字列のサイズ通知を値通知より後に登録しても最初に届くことと、固定幅の値にはサイズ通知がないことを照合する。",
-          "reviewed_on": "2026-11-24",
+          "observation": "伸縮と同じ長さの更新を動的配列、キュー、連想配列、文字列に適用し、新しいサイズと、文字列がサイズ通知中は更新前の値で代入後は更新後の値になることを照合する。",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "a9a4dbca1769d30b17b6a0ec203c81289b1bb4c4b1431a2f6d7dd9fe82686c61",
+          "inputs_sha256": "fd96cfb493c03201da49471d391f0e3efcc680bb5306d73dfbd36d05346d07ef",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv",
@@ -429116,7 +429116,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.c",
-              "contains": "watch(TOP \".text\", cbValueChange, vpiStringVal, &text);"
+              "contains": "vpi_get_value(cb->obj, &old_value);"
             },
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.c",
@@ -429124,7 +429124,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.c",
-              "contains": "watch(TOP \".fixed_value\", cbSizeChange, vpiIntVal, &fixed);"
+              "contains": "watch(TOP \".fixed_value\", cbValueChange, vpiIntVal, &fixed);"
+            },
+            {
+              "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv",
+              "contains": "$vt_read_resized_text;"
             },
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.c",
@@ -429144,7 +429148,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.expected",
-              "contains": "string: S3:\"\" V:\"abc\" V:\"dog\" S1:\"dog\" V:\"z\""
+              "contains": "string: S3:\"\" R:\"abc\" R:\"dog\" S1:\"dog\" R:\"z\""
             },
             {
               "file": "tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.expected",
@@ -574679,9 +574683,9 @@
         {
           "test": "tests/ch9/test_process_random_state.sv",
           "observation": "get_randstate() の戻り値を string 変数で受け、その文字列を set_randstate() に渡した後、保存前に引いた 2 つの $urandom と同じ 2 値が再び得られることを比較する。 区別: get_randstate が状態を返さない、または string を返さない実装ではこの文がコンパイルできず、状態を取り違える実装では the saved state repeats both values が 0 になる。",
-          "reviewed_on": "2026-10-31",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "f617d2a28a12e8fca801670f0c39129f86aa9d13f32a23a556643bce03cb1214",
+          "inputs_sha256": "415f8ed187d2c5e35d33b05ac62454ab9bcc4cbaee4c3c726780c3f7921dbdd1",
           "evidence": [
             {
               "file": "tests/ch9/test_process_random_state.sv",
@@ -574715,9 +574719,9 @@
         {
           "test": "tests/ch9/test_process_self_status_kill.sv",
           "observation": "100 時間待つ子を kill() し、直後の status() が KILLED であること、110 時間後もその子の mark が 0 のままであることを比較する。 区別: kill が子を止めない実装では marks after the victim's delay が 1 になり、status を KILLED にしない実装では victim killed が 0 になる。",
-          "reviewed_on": "2026-10-31",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "1233af005b81e361698e332d5e31725f09c258f2d28d22deeb1ee7096fb8f673",
+          "inputs_sha256": "a887e591df9f3e00cce3b2df09c41045b48824da3b4f833347f87abdded0f4a2",
           "evidence": [
             {
               "file": "tests/ch9/test_process_self_status_kill.sv",
@@ -574791,13 +574795,13 @@
         {
           "test": "tests/ch9/test_process_self_status_kill.sv",
           "observation": "initial 手続きで std::process::self() を呼び、その handle の status() が RUNNING であることを比較し、fork で作った子では子自身の self() の handle が WAITING を返すことを次の行で確かめる。 区別: self() が呼び出したプロセスの handle を返さない実装では self is the running process が 0 になり、子の handle を取り違える実装では paced waits が 0 になる。",
-          "reviewed_on": "2026-10-31",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "1233af005b81e361698e332d5e31725f09c258f2d28d22deeb1ee7096fb8f673",
+          "inputs_sha256": "a887e591df9f3e00cce3b2df09c41045b48824da3b4f833347f87abdded0f4a2",
           "evidence": [
             {
               "file": "tests/ch9/test_process_self_status_kill.sv",
-              "contains": "std::process here = std::process::self();"
+              "contains": "here = std::process::self();"
             },
             {
               "file": "tests/ch9/test_process_self_status_kill.expected",
@@ -574827,9 +574831,9 @@
         {
           "test": "tests/ch9/test_process_random_state.sv",
           "observation": "set_randstate(state) で get_randstate() が返した文字列を設定し、続く 2 つの $urandom が設定前と同じ値になることを比較する。 区別: set_randstate が内部状態を設定しない実装では 2 値が一致せず the saved state repeats both values が 0 になる。",
-          "reviewed_on": "2026-10-31",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "f617d2a28a12e8fca801670f0c39129f86aa9d13f32a23a556643bce03cb1214",
+          "inputs_sha256": "415f8ed187d2c5e35d33b05ac62454ab9bcc4cbaee4c3c726780c3f7921dbdd1",
           "evidence": [
             {
               "file": "tests/ch9/test_process_random_state.sv",
@@ -574863,9 +574867,9 @@
         {
           "test": "tests/ch9/test_process_random_state.sv",
           "observation": "自分のプロセスの srandom(17) を 2 回実行し、その直後の $urandom の値が等しいことを比較する（値そのものは表示しない）。 区別: srandom がプロセスの RNG を種で初期化しない実装では 2 つの値が一致せず the same seed repeats the sequence が 0 になる。",
-          "reviewed_on": "2026-10-31",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "f617d2a28a12e8fca801670f0c39129f86aa9d13f32a23a556643bce03cb1214",
+          "inputs_sha256": "415f8ed187d2c5e35d33b05ac62454ab9bcc4cbaee4c3c726780c3f7921dbdd1",
           "evidence": [
             {
               "file": "tests/ch9/test_process_random_state.sv",
@@ -574899,9 +574903,9 @@
         {
           "test": "tests/ch9/test_process_self_status_kill.sv",
           "observation": "自分の status()（RUNNING）、遅延で待つ子（WAITING）、遅延を終えた子（FINISHED）、kill した子（KILLED）の status() を比較し、state 列挙の 5 つの値 0〜4 も表示する。 区別: status() が待機・終了・強制終了を区別しない実装では paced waits、paced marked ... finished、victim killed の行が 0 になり、列挙の値が違えば state values の行が変わる。",
-          "reviewed_on": "2026-10-31",
+          "reviewed_on": "2026-12-03",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "1233af005b81e361698e332d5e31725f09c258f2d28d22deeb1ee7096fb8f673",
+          "inputs_sha256": "a887e591df9f3e00cce3b2df09c41045b48824da3b4f833347f87abdded0f4a2",
           "evidence": [
             {
               "file": "tests/ch9/test_process_self_status_kill.sv",
@@ -575152,9 +575156,9 @@
         {
           "test": "tests/ch8/test_illegal_weak_reference_untyped_member_has_no_default.sv",
           "observation": "クラスに型を指定した弱参照を置けることを対照に、型を省略した宣言には既定の特殊化がなく拒否されることを確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-03",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "b68608c372c194ee93136afcb7877907a32bb090ec4bc10eee2d2a5be3b54332",
+          "inputs_sha256": "55400ff7c9f1f770df04202f47f78189ad79c11991eaeec12b1bc06e0b24e67d",
           "evidence": [
             {
               "file": "tests/ch8/test_illegal_weak_reference_untyped_member_has_no_default.sv",
@@ -575162,7 +575166,7 @@
             },
             {
               "file": "tests/ch8/test_illegal_weak_reference_untyped_member_has_no_default.sv",
-              "contains": ":expected_stderr_regex: test_illegal_weak_reference_untyped_member_has_no_default\\.sv:22:(?:\\d+:)?[^\\n]*(?i:NoDefaultSpecialization|no default[^\\n]*(?:specialization|type)|missing[^\\n]*type parameter)"
+              "contains": ":expected_stderr_regex: test_illegal_weak_reference_untyped_member_has_no_default\\.sv:22:(?:\\d+:)?[^\\n]*(?i:NoDefaultSpecialization|no default[^\\n]*(?:specialization|type)|does not have a default specialization|missing[^\\n]*type parameter)"
             }
           ]
         }

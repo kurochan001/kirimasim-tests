@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_process_await_rejects_current_process.expected
-:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\bawait\b)(?=[^\n]*\b(?:self|itself|current process)\b)[^\n]+
+:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\bawait\b)(?=[^\n]*\b(?:self|itself|current process|process that runs)\b)[^\n]+
 */
 `timescale 1ns/1ns
 module test_process_await_rejects_current_process;

@@ -27,8 +27,11 @@ kirimasim rejects it (exit code 2) with an error at the place
 kirimasim does not support yet, the test is unsupported. The sources of
 `:files:` are passed before the test, the directories of its include files
 and of `:incdirs:` as +incdir+, the macros of `:defines:` as +define+, the
-module of `:top_module:` as --top=, the arguments of `:args:` after the test,
-and the exit code and
+module of `:top_module:` as --top=, and the arguments of `:args:` after the test.
+A single compilation unit is selected with --single-unit. The runner translates
+the explicit --compilation-unit choices in `:args:`, using kirimasim's default
+for per-file mode. A `:fst_file:` selects the FST output with --wave=.
+The exit code and
 standard error are checked against `:expected_exit:` and
 `:expected_stderr_regex:` (see tools/suite_results.py).
 
@@ -153,12 +156,25 @@ def judge(test: Path, kirimasim: str, tmp: str,
         return "unsupported", "kirimasim cannot load C code yet"
     sources, include_dirs = suite_results.files(test)
     top = suite_results.top_module(test)
+    fields = suite_results.header(test)
+    args = suite_results.run_args(test)
+    compilation_unit = fields.get("compilation_unit")
+    if "--compilation-unit=single" in args:
+        compilation_unit = "single"
+        args.remove("--compilation-unit=single")
+    if "--compilation-unit=per-file" in args:
+        compilation_unit = "per-file"
+        args.remove("--compilation-unit=per-file")
+    options = ["--single-unit"] if compilation_unit == "single" else []
+    if fst_file := fields.get("fst_file"):
+        options.append(f"--wave={fst_file}")
     try:
         r = subprocess.run([kirimasim, *[f"+incdir+{d}" for d in include_dirs],
                             *[f"+define+{d}" for d in suite_results.defines(test)],
+                            *options,
                             *([f"--top={top}"] if top else []),
                             *map(str, sources), str(test.resolve()),
-                            *suite_results.run_args(test)],
+                            *args],
                            capture_output=True, text=True, errors="replace", cwd=tmp,
                            timeout=RUN_TIMEOUT)
     except subprocess.TimeoutExpired:

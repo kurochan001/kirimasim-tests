@@ -4,18 +4,21 @@
 
 ## 作業の再開
 
-このリポジトリのルートを Codex で開き、「`CODEX-HANDOFF.ja.md` を読んで、テストの追加と Ghost の修正確認を続けてください」と伝えます。
+このリポジトリのルートを Codex で開き、`CODEX-HANDOFF.ja.md` の「次に行うこと」から再開します。
 
-- 2026-12-02 JST の引き継ぎ時点で、`main` は `origin/main` と一致し、直近のコミットは `c87530f5f` です。この push の [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46830936636) は全ジョブ成功でした。作業前に `git status --short --branch` と `git log -1 --oneline` で再確認してください。未追跡の `coverage.dat` はコミットしません。
+- 12月3日のテスト修正前の基点 `240091193` は、Check の全4ジョブが成功しました。再開時は `git status --short --branch` と `git log -1 --oneline` で現在のコミットを確認します。未追跡の `coverage.dat` はコミット対象から外します。[Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46902287244)
 - 継続方針は、仕様の境界や組み合わせを狙った回帰テストを、通常系の対照と一緒に追加することです。再現したシミュレータの不具合はシミュレータ側へ、テスト・期待値・ランナーの問題は kirimasim-tests へ報告します。 [前回の引き継ぎ](CLAUDE-HANDOFF.ja.md)
 
 ## 現在の状態
 
-- テストは 23,000 件余りで、IEEE 1800-2023 の要件 12,332 件すべてにテストが対応しています。最新の数値は [README](README.ja.md) と [要求カバレッジ](docs/behavior-coverage-summary.md) にあります。
-- Ghost は、2026-12-02 朝のビルドで全テストを流し、失敗した 104 件を 1 件ずつ仕分けました。シミュレータの不具合 7 件（非公開 Issue #4093〜#4098）は、Ghost 側が同日中に直しました。後のビルドで、関係するテスト 10 件がすべて一致しています。残る 97 件は、テスト側の問題、実行設定の問題、規格の読みが分かれるもののどれかです（[未決の判断](#未決の判断)）。
-- 同日午後に、さらに非公開 Issue #4099〜#4104 を起票しました。どれも未修正です。
-- kirimasim の未解決は [#149](https://github.com/kurochan001/kirimasim/issues/149)（仮想インターフェース経由のサブルーチン呼出しがインスタンスに書かない）と [#147](https://github.com/kurochan001/kirimasim/issues/147)（FST のエスケープ名に空白が残る）です。kirimasim の main（`7881392117fa`）で全テストを流すと、2026-12-02 の Nightly（`5ae30099`）から状態の変わったテストはありませんでした。
-- 次の Nightly（2026-12-03 04:23 JST）は、2026-12-01 に更新した Ghost の実行プロファイルを使う最初の回です。Ghost の出力から Location 行と Statistics 行を除くので、#106 の残りの不一致が消えるはずです。
+- スイート全体は 23,066 本です。IEEE 1800-2023 の 12,332 要求すべてにテストが対応し、保存済みの実行で確認できた要求は 11,209 件（90.89%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
+- 12月3日のテスト修正前に kirimasim の `main`（`27b94932bf48`）で固定シミュレーションテスト 22,797 本を再実行しました。18,026 一致、4,507 未対応、264 Fail で、12月2日のローカル実行（`d40251c0b3d3`）および Nightly（`5ff8a0ed5f29`）と判定が一致しました。選択クロステスト 4,519 本はこの内数で、4,047 一致、411 未対応、61 Fail です。[ローカルの資料](#ローカルの資料)
+- 新規の kirimasim Bug Issue は2件とも Open です。型付き mailbox をタスクから呼ぶと内部エラーになる問題は、関連するクロステスト 27 本で失敗しました。整数型キーの連想配列で `$right`、`$low`、`$high` が誤った境界値を返す問題は、クロステスト 18 本と単独テスト 1 本で再現しました。両 Issue に最小再現コードがあります。[mailbox #150](https://github.com/kurochan001/kirimasim/issues/150)・[連想配列 #151](https://github.com/kurochan001/kirimasim/issues/151)
+- 仮想インターフェース経由の書き込みの不具合は、同じビルドでクロステスト 8 本と単独テスト 1 本に再現しました。暗黙にインスタンス化される program のクロステスト 4 本と、config のクロステスト 4 本では slang 側の問題を確認済みです。FST のエスケープ名の Issue も Open です。[仮想インターフェース #149](https://github.com/kurochan001/kirimasim/issues/149)・[program #132](https://github.com/kurochan001/kirimasim/issues/132)・[config の切り分け](docs/cross-verification-followup.md#triage-of-the-eleven-failures)・[FST #147](https://github.com/kurochan001/kirimasim/issues/147)
+- 監査対象のシミュレータは、12月2日朝の全件実行で失敗 104 件を仕分けました。非公開 Issue #4093〜#4098 の修正後に関連テスト 10 本が一致しました。後続の非公開 Issue #4099〜#4109 はクローズ済みです。12月3日の最新ローカルビルドで対応する12本を再検証し、すべて一致しました。#4105 は専用チェッカー、#4106 はこちらの警告判定を修正したテストで確認しました。[再実行するテスト](#次に行うこと)
+- 12月3日 JST の Nightly は suite の `240091193` で全ジョブ成功しました。監査対象のシミュレータで #106 の `$finish(2)` テストが一致し、Verilator ジョブは約185分で完了しました。Nightly で Fail だった VPI とカバーポイントのテストを修正し、ローカルで一致を確認しました。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)・[変更履歴](docs/history.ja.md#2026-12-03)
+- 264本の Fail を切り分け、kirimasim に本体と固定版 slang の不具合26件を起票しました。テスト・実行条件の49本は、既存の9件と新規の #113〜#120 に対応付けました。個別の根拠はローカルの `out/kirimasim-triage-20261203/` にあります。[kirimasim #152](https://github.com/kurochan001/kirimasim/issues/152)〜[#177](https://github.com/kurochan001/kirimasim/issues/177)
+- テスト側の #113〜#120 を修正しました。kirimasim `27b94932bf48` の全件再実行は18,045一致、4,509未対応、243 Fail でした。対象21本のうち19本が一致、2本が未対応に変わり、監査対象のシミュレータでは21本とも一致しました。実行結果は `out/test-issue-fixes-20261203/` にあります。[#113](https://github.com/kurochan001/kirimasim-tests/issues/113)〜[#120](https://github.com/kurochan001/kirimasim-tests/issues/120)
 
 ## 2026-12-01〜02 に行ったこと
 
@@ -29,30 +32,31 @@
   - ch8 クラスのプロパティの初期化子、文字列コンテナ、キューの要素の型
   - ch6 automatic サブルーチンの static コンテナ、配列要素への文字列メソッド
 - **ほかに記録したこと:** Verilator 5.054 と Icarus 13.0 の差異を [simulator-differences](docs/simulator-differences.ja.md) に記録しました。
+- `750f6ef49` で4本のテストを修正しました。対象は負のクロッキングサイクル遅延の診断、`$isunbounded` の引数、DPI タスクを呼び出す2本です。`240091193` で強度付きの駆動を使う34本を合法な形に直し、UDP クロスモデルの選択25本も再生成・再検証しました。[変更履歴](docs/history.ja.md#2026-12-02)
 
 ## 次に行うこと
 
-1. **2026-12-03 の Nightly を確かめる。** Ghost の #106 が一致に変わったか、今日足したテストの各シミュレータの結果、Verilator のジョブが 360 分の制限に収まったかを見ます。
-2. **Ghost の修正を確かめる。** 非公開 Issue #4099〜#4104 が閉じたら、最新ビルドで関係するテストを流します。
+1. **次回の Nightly を確かめる。** VPI、カバーポイント、#113〜#120 の修正が入った suite で、ローカル再実行と同じ判定になるか確認します。
+2. **監査対象を更新したら関連テストを再実行する。** 非公開 Issue #4099〜#4109 に対応する次のテストは、12月3日のローカル再実行で一致しました。
    - #4099: `ch26/test_package_variable_initializers_of_containers_and_structures`
    - #4100: `ch8/test_class_property_initializers_of_containers_and_structures`
    - #4101: `ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls`
    - #4102: `ch25/test_interface_variable_methods_through_instance_names_and_ports`、`ch25/test_interface_subroutines_change_and_query_interface_queues`、`ch25/test_interface_variable_array_and_string_methods`
    - #4103: `ch26/test_package_structures_with_dynamic_members_take_their_initializers`
    - #4104: `ch8/test_class_property_string_containers_hold_full_strings`、`ch8/test_class_property_queue_initializers_keep_element_types`
-3. **kirimasim の新しいビルドを確かめる。** ビルドが出るたびに、[実装待ちの一覧](docs/cross-verification-followup.md#models-waiting-for-kirimasim)のプローブを流します。`not implemented yet` が出なくなったら、モデルか観測を加えます。#149 が直ったら、`program_interface_regions` の 8 件が一致に変わるはずです。
-4. **テストを足し続ける。** 今日実りが多かったのは、次の 2 つの軸を変えて境界を探す方法です。
+   - #4105: `ch20/test_stacktrace_resumed_task_context` を `tools/run_stacktrace.py` で再検証します。
+   - #4106: `ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns`
+   - #4107: `gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module`
+   - #4108: `ch25/test_interface_subroutines_change_and_query_interface_queues`
+   - #4109: `ch25/test_interface_variable_array_and_string_methods`
+3. **kirimasim の修正を確認する。** #150 と #151 は Issue の最小再現から始め、`tests/gen/ch15/test_gen_cross_mailbox_*.sv`、`tests/gen/ch20/test_gen_cross_assocquery_*.sv`、`tests/ch20/test_associative_array_query_functions.sv` で回帰を確認します。#149 は `program_interface_regions` の 8 本と `ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance`、#147 は波形ランナーで確認します。新しいビルドでは実装待ちのプローブも再実行できます。[実装待ちの一覧](docs/cross-verification-followup.md#models-waiting-for-kirimasim)
+4. **テスト側の残件を切り分ける。** 回帰テストを追加する場合は、確認が足りない境界と正常対照を選びます。12月2日は次の 2 つの軸で境界を探しました。
    - **宣言の場所:** パッケージ、$unit、クラス（static とインスタンス）、インターフェース、program
    - **値の種類:** キュー、動的配列、連想配列、構造体、文字列、real
 
 ## 未決の判断
 
-- **テスト側の誤り（まだ Issue なし）:** 直すと既存の証拠を取り直す必要があるので、手を付けていません。
-  - 強度テスト 34 件: ベクタや supply のネットに駆動強度を付けていて、§10.3.4 に反します。
-  - `ch20/test_system_isunbounded`: `$isunbounded(100)` は §20.6.2 の構文で違法です。
-  - `ch35/test_dpi_export_task_result` と `ch35/test_dpi_export_task_and_result`: インポートした関数からエクスポートしたタスクを呼んでいます（§35.8 で違法）。
-  - `ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size`: string は §38.36.1 で cbValueChange の対象外です。
-  - `ch14/test_illegal_clocking_cycle_delay_negative_integer`: 正規表現が位置とメッセージの順番を決めつけています（#112 と同じ種類）。
+- `$stacktrace` の2本は専用チェッカーでは一致し、汎用ランナーでは整形前の出力と期待値の比較で Fail になります。Nightly で専用判定を扱う方法が残件です。[テスト側の Issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
 - **既存のテスト側 Issue:** #93〜#105（#92 を除く）は判断待ちです。#98・#99・#102 は、規格違反テストの規則（必須の診断）と衝突します。
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
@@ -83,15 +87,17 @@
 
 次はリポジトリの外か、Git の管理外にあります。
 
-- `out/ghost-full-20261202/`: Ghost の全体実行の結果と、そのビルドの写し
-- `out/kirimasim-full-20261202/`: kirimasim の main での全体実行の結果
+- `out/nightly-followup-20261203/` に 12月3日分の Nightly アーティファクト、kirimasim `27b94932bf48` の全件実行、FST の再確認、ローカルの再検証があります。
+- `out/kirimasim-failures-d40251c0-20261202/` に 12月2日分の `full.json`、`full.log`、#150 の `mailbox_task.sv`、#151 の `assoc_right.sv` があります。
+- `../kirimasim-tests-work/kirimasim-main-27b94932-20261203/build/release/src/driver/kirimasim` が12月3日の全件実行に使ったバイナリです。新しい版で再確認するときは `kirimasim --version` を記録し、別の出力先に保存します。
+- `out/ghost-full-20261202/` と `out/ghost-bug-triage-20261202/` に、監査対象の全件実行と再現資料があります（非公開）。
+- `out/kirimasim-full-20261202/` は旧版 `7881392117fa` の実行結果で、`../kirimasim-tests-work/kirimasim-main-20261202/` が対応するビルドです。
 - `../kirimasim-tests-work/ghost-triage-20261202/TRIAGE.md`: 104 件の判定と再現例（非公開）
 - `../kirimasim-tests-work/tools-20261202/`: 補助スクリプト
   - `missing_translations.py`: 足りない訳を一覧にする
   - `add_translation.py`: 訳を辞書に足す
   - `all_rows.py`: クロスモデルの全合法行を流す
 - `../kirimasim-tests-work/new-tests-20261202/`: 今日のテストの下書き
-- `../kirimasim-tests-work/kirimasim-main-20261202/`: kirimasim の main のビルド
 - `../kirimasim-tests-work/slang-issue-subnormal-20261201/`: slang の Issue の下書きとパッチ
 
 Ghost で一部のテストを流し直すコマンドの例です。パスは手元のものに置き換えてください。

@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_await_resumes_after_normal_and_forced_exit_then_rejects_self.expected
-:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\bawait\b)(?=[^\n]*\b(?:self|own|current process)\b)[^\n]+
+:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\bawait\b)(?=[^\n]*\b(?:self|own|current process|process that runs)\b)[^\n]+
 */
 `timescale 1ns/1ns
 module test_await_resumes_after_normal_and_forced_exit_then_rejects_self;

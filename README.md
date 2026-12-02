@@ -312,9 +312,9 @@ records how the denominator changed. The reviewer was an AI, not an independent 
 Design coverage is **100% (12,332/12,332)**.
 Execution coverage from the saved `coverage/results/` evidence of the tools
 anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
-**52.40% (6,462/12,332)**.
-Of these rows, 6,170 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
-With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 90.85% (11,204/12,332).
+**52.42% (6,464/12,332)**.
+Of these rows, 6,172 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
+With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 90.89% (11,209/12,332).
 Clauses 1 to 40 have 100% (9,499/9,499) design coverage.
 See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
 measurement inputs and denominator.
@@ -589,6 +589,7 @@ it does not know.
 | `:combination_gap:` | The candidate of Issue #21 that a generated test was written for: its identifier in `coverage/combination-gaps.json`, such as `U01`. `tools/combination_gaps.py --check` fails when the identifier or the test is not registered there |
 | `:files:` | Other files next to the test, separated by spaces: sources (`.sv`, `.v`), compiled before the test in the order written, and files that the design includes with `` `include ``, whose directory becomes an include directory. Their names do not start with `test_`. Whether the files form one compilation unit or several is left to the tool (3.12.1), and the tests do not depend on it, except the tests with `:compilation_unit:` |
 | `:compilation_unit:` | `single`: the test needs use model a) of 3.12.1, in which all files of one command line form one compilation unit. A tool has to provide this use model and use model b), in which each file is its own unit, and it may take either by default. No other value is allowed. A test without the field does not depend on the choice |
+| `:fst_file:` | Name of the FST output file. The kirimasim runner selects FST at that path with `--wave=`. |
 | `:defines:` | Macros that the simulator defines before the first source file, separated by spaces: `NAME` or `NAME=VALUE` (the `-D` or `+define+` option of a tool). The standard leaves such options to the tool; the tests use them only to set macros that `` `ifdef `` and macro uses then see as if `` `define `` had set them (22.5.1) |
 | `:incdirs:` | Include directories, relative to the directory of the test, separated by spaces, where `` `include "<file>" `` looks after the current working directory (22.4); a runner gives them to the simulator after the directories of the include files in `:files:` |
 | `:top_module:` | The top-level module or configuration to elaborate. Without it, every module that nothing instantiates is a top-level module (23.3.1). A module selects it and its hierarchy; a configuration selects the design and binding rules it declares (33.4, 33.5.3) |
@@ -807,12 +808,13 @@ The four runners below pass setup metadata using these options. The [Ghost runne
 | `:files:` (include files) and `:incdirs:` | `-I` | `-I` | `+incdir+` | `-I` |
 | `:defines:` | `-D` | `-D` | `+define+` | `-D` |
 | `:top_module:` | `-s` | `--top-module` | `--top=` | `--top` |
-| `:compilation_unit: single` | the default | the default | not selected | not selected |
+| `:compilation_unit: single` | the default | the default | `--single-unit` | not selected |
 | `:args:` | to `vvp` | to the model | after the test | after `--` |
 
 Icarus Verilog and Verilator take use model a) of 3.12.1 by default, so their
-runners honour `:compilation_unit: single` without an option. The runners of
-kirimasim, Lyra and Ghost pass no option for it yet.
+runners honour `:compilation_unit: single` without an option. The kirimasim runner
+also maps `--compilation-unit=single` and `--compilation-unit=per-file` in
+`:args:` to its single-unit option and its per-file default, respectively.
 
 A runner prints one line for each test that does not match (`FAIL`, or
 `KNOWN` for a known difference, `UNSUPPORTED` for kirimasim and Lyra), and

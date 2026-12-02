@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.42%、Ghostとkirimasimを含む実行 90.86%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.42%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.42%、Ghostとkirimasimを含めて 90.86%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.42%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
@@ -17,7 +17,7 @@
 - 解釈保留: 0 論点、0 節、0 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1703/1703 見出し (100.00%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12332/12332 (100.00%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11205/12332 (90.86%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11209/12332 (90.89%)。
 - 登録済みだがテスト未対応: 0 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -43,46 +43,32 @@
 - `annex-sequence-method-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T07:34:16.388000+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `annex-triggered-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T07:37:32.224393+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `arithmetic-context-20261119e-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:40:23.690825+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:25.094367+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:26.453598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:27.799007+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:40:29.114615+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arithmetic-context-20261119e-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:45:48.677131+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arithmetic-context-20261119e-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:50:43.545843+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-boundaries-20261123-ghost-strict.json`: `private build bd4da07fb142` / `2026-11-23T10:09:35.292019+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `array-boundaries-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T10:09:35.250385+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-boundaries-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit f60e41d0ba78), built with AppleClang 21.0.0.21000334` / `2026-11-23T10:09:35.206726+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-boundaries-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.321749+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-boundaries-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.340048+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-shape-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T21:42:00.646435+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:02.346874+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:03.990893+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:05.571990+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-shape-20261119-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T21:42:07.154047+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-shape-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:46:58.671082+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-shape-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:52:06.760512+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayfunc-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T05:50:28.045416+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arrayfunc-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T05:50:46.736634+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayfunc-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:40.662343+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayfunc-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:46.247835+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayrefs-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T11:47:32.730294+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arrayrefs-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T11:48:10.984505+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayrefs-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:47:57.157440+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayrefs-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:48:07.884883+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `artifact-gaps-20261124-ghost-strict.json`: `private build 3fe4000d6ab7` / `2026-11-24T13:37:26.708866+00:00` / 6/12332 動作確認、古い入力との対応 4 件。
-- `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
-- `artifact-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T13:37:26.133789+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
-- `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 3/12332 動作確認、古い入力との対応 4 件。
-- `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 3/12332 動作確認、古い入力との対応 4 件。
-- `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
-- `artifact-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.585155+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
+- `artifact-gaps-20261124-ghost-strict.json`: `private build 3fe4000d6ab7` / `2026-11-24T13:37:26.708866+00:00` / 6/12332 動作確認、古い入力との対応 5 件。
+- `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
+- `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
+- `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
+- `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
+- `artifact-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.585155+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
 - `assertion-port-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:41:20.290722+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `assertion-port-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:41:20.264804+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `assertion-port-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:41:20.256904+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `assertion-port-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:41:31.252138+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `assignment-file-20261125-ghost-strict.json`: `private build 2bd9b77abba9` / `2026-11-24T19:06:32.203818+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `assignment-file-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:06:31.980186+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `assignment-file-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T19:06:31.941138+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `assignment-file-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714079+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `assignment-file-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714058+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `assignment-file-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:06:32.714472+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
@@ -90,59 +76,45 @@
 - `automatic-bin-limit-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:45:59.376132+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `bin-with-effects-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:33:07.747234+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `bitquery-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T16:18:16.466764+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `bitquery-20261119-kirimasim-441dddbd0fcd.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T16:18:17.457959+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `bitquery-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:21:24.078961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `bitquery-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:23:50.600845+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 動作確認、古い入力との対応 13 件。
-- `c2tests-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T23:59:09.029234+00:00` / 13/12332 動作確認、古い入力との対応 13 件。
 - `c2tests-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:57:51.528183+00:00` / 23/12332 動作確認、古い入力との対応 13 件。
 - `c2tests-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:59:08.170486+00:00` / 23/12332 動作確認、古い入力との対応 13 件。
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `ch19-tables-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T00:40:59.725559+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `ch19-tables-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:18.641708+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ch19-tables-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:59.498597+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:09:24.346480+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `checker-assume-20261125-kirimasim022.json`: `kirimasim 0.2.2 (commit a50ec73c37d8), built with AppleClang 21.0.0.21000401` / `2026-11-25T02:09:24.315031+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-seed73-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:09:24.351774+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-initialization-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:09:24.314855+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-ghost-strict.json`: `private build e484e16d0a5c` / `2026-11-24T18:42:38.685398+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `checkpoint-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T18:42:37.706724+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.598706+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.635198+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `class-collection-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T12:55:06.507526+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-property-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:36:07.135569+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `class-property-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:35:53.613626+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-stream-cycle-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T11:35:19.289928+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `class-string-containers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:25:45.039566+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `class-string-containers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:25:36.624228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-typed-queues-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T06:06:45.802538+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `class-typed-queues-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T06:06:36.969275+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `class-typed-queues-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:41.412316+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `class-typed-queues-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:45.678054+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `config-expansion-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T13:14:43.443698+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-ghost-strict.json`: `private build 698058bc29ba` / `2026-11-23T12:19:55.008109+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-function-ports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 3fcc3ee078b3), built with AppleClang 21.0.0.21000334` / `2026-11-23T12:19:54.924264+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463921+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463585+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:42.654456+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:42.949106+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:43.275173+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-power-20261119n-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:40:43.557806+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-power-20261119n-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:20.257356+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-power-20261119n-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:53.991039+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constcall-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T07:46:53.963163+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:45.505234+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:53.247659+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constraint-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T06:47:34.612911+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -150,18 +122,14 @@
 - `coverage-database-and-scope-controls-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:24:49.301118+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `coverage-database-load-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:24:49.070989+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `coverage-database-set-name-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:24:48.967216+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `coverpoint-warnings-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-02T20:51:23.547035+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `default-times-20261125-ghost-strict.json`: `private build 2bd9b77abba9` / `2026-11-24T18:56:52.686738+00:00` / 2/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 動作確認、古い入力との対応 12 件。
-- `default-times-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T18:56:52.446481+00:00` / 2/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.664843+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.538304+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.585599+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:56.026640+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:56.768990+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:57.507237+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:42:58.242286+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:45:30.445544+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:47:58.657268+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `domain-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:45:58.942936+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -198,29 +166,22 @@
 - `dpi-vpi-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:29:37.837927+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `dpi-vpi-boundaries-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:29:38.642229+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `dpi-vpi-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:29:43.566068+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `early-fixed-a622-recheck-20261119ab-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:57:54.833200+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `early-fixed-a622-recheck-20261119ab-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:58:01.693697+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `early-fixed-a622-recheck-20261119ab-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:58:08.612448+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `early-fixed-a622-recheck-20261119ab-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:58:15.548142+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `evcd-finalization-20261125-ghost.json`: `private build 4879f101c2b6` / `2026-11-24T20:01:16.835332+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `expression-roles-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:48:52.563455+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `expression-roles-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:48:52.533675+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `expression-roles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:48:58.021017+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `extended-gaps-20261124-ghost-strict.json`: `private build 111ed40aaaf2` / `2026-11-24T13:11:49.636733+00:00` / 3/12332 動作確認、古い入力との対応 1 件。
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `extended-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T13:11:48.923956+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `extended-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.585768+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `extended-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.591017+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `extended-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.644459+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `extended-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.646775+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `focused-gaps-20261124-ghost-strict.json`: `private build 431141102150` / `2026-11-24T12:49:11.317734+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `focused-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T12:49:11.080209+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `focused-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.497694+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `focused-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.535071+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `focused-gaps-20261124-ghost-strict.json`: `private build 431141102150` / `2026-11-24T12:49:11.317734+00:00` / 2/12332 動作確認、古い入力との対応 3 件。
+- `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 動作確認、古い入力との対応 3 件。
+- `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
+- `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
+- `focused-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.497694+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
+- `focused-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.535071+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `focused-gaps-include-20261124-ghost-strict.json`: `private build 431141102150` / `2026-11-24T12:53:14.276400+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `focused-gaps-include-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:53:14.554597+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -228,38 +189,30 @@
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 動作確認、古い入力との対応 0 件。
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:25.819476+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:26.412445+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:27.012478+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T00:24:27.618699+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:26:22.013552+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:28:09.101257+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:10:41.503838+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:05:33.941425+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3084/12332 動作確認、古い入力との対応 419 件。
-- `full-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T16:52:28.478656+00:00` / 2983/12332 動作確認、古い入力との対応 419 件。
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3885/12332 動作確認、古い入力との対応 419 件。
-- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3596/12332 動作確認、古い入力との対応 31 件。
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 動作確認、古い入力との対応 431 件。
+- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 動作確認、古い入力との対応 431 件。
+- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 動作確認、古い入力との対応 37 件。
 - `ghost-boundary-retest-20261128-after.json`: `private build ee56b8581ed6` / `2026-11-28T08:32:33.223112+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `ghost-boundary-retest-20261128-before.json`: `private build 2be50397902e` / `2026-11-28T08:32:33.233037+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `ghost-local-20261123-strict-timeout180.json`: `private build d2e03e4a44d3` / `2026-11-23T06:50:50.367123+00:00` / 9637/12332 動作確認、古い入力との対応 63 件。
+- `ghost-local-20261123-strict-timeout180.json`: `private build d2e03e4a44d3` / `2026-11-23T06:50:50.367123+00:00` / 9625/12332 動作確認、古い入力との対応 75 件。
 - `handle-equality-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:21:56.235297+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `handle-equality-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:21:56.191228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-ghost-strict.json`: `private build e484e16d0a5c` / `2026-11-24T17:37:40.607540+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `header-scope-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T17:37:40.017416+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838760+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838917+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.838931+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.839010+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-isolated-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T10:05:27.706413+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `identifier-1024-isolated-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T10:05:27.676762+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-isolated-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:05:31.747686+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-requalification-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:46:15.440347+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -267,30 +220,25 @@
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-ghost-strict.json`: `private build 27d21bee0884` / `2026-11-23T12:53:34.138189+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `instance-array-ports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 3fcc3ee078b3), built with AppleClang 21.0.0.21000334` / `2026-11-23T12:53:34.067910+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538526+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538546+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `intcompat-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T10:26:46.168015+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `interface-array-string-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:03:07.802253+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `interface-array-string-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:02:59.646753+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `interface-array-string-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:03.689276+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `interface-array-string-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:07.696975+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:42:28.784852+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `interface-queue-subroutines-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:42:20.372204+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
-- `keywords-inherited-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T02:46:56.224616+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim-runner-revalidation-20261203.json`: `kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401` / `2026-12-02T22:16:22.421304+00:00` / 3159/12332 動作確認、古い入力との対応 0 件。
 - `language-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:58:36.153355+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-boundaries-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:58:36.126922+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-defaults-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:57:06.415296+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -305,574 +253,465 @@
 - `language-extension-directive-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:25:45.864661+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:38:50.463379+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-a-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:38:50.467436+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.076599+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.119215+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aa-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:20:38.745020+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aa-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:38.736945+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aa-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:20:38.676561+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aa-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.829524+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aa-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.859042+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ab-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:27:29.024691+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ab-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:28.862356+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ab-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:27:28.334906+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ab-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.585115+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ab-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.577696+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ac-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:27:29.256791+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ac-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.038257+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ac-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:27:28.557107+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ac-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.923225+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ac-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.918941+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ad-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:27:29.500760+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ad-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:27:28.757041+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ae-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:41:26.238800+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ae-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:41:26.178509+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-af-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:41:27.418031+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-af-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:41:27.353351+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-af-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:41:27.418031+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-ag-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:48:25.100973+00:00` / 26/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ag-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:48:24.077403+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ag-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:48:23.765196+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ag-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.295800+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ag-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.333879+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ah-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:05:55.653669+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ah-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:05:55.482952+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ah-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:05:55.374363+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ah-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.823376+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ah-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.763496+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ai-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:12:34.161044+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ai-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:34.155672+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ai-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:12:34.126104+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ai-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.355240+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ai-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.356687+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:09:15.297939+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:09:15.264283+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ak-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:09:15.267298+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ak-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:09:15.237557+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-al-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:12:47.645899+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-al-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:12:47.608136+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-al-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.754843+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-al-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.755368+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-am-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:25:36.542222+00:00` / 39/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-am-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:25:35.776303+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-am-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:25:35.710579+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-am-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.740394+00:00` / 20/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-am-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.703262+00:00` / 20/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-an-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:21:15.091883+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-an-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:21:14.819131+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-an-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:21:14.798899+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-an-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.169572+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-an-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.168574+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ao-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:36:07.402097+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ao-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:36:06.388715+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ao-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.729798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ao-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.724031+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aq-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:44:20.568542+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:44:20.723530+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aq-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:44:19.283228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.828169+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.848783+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T00:51:04.066697+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:51:03.989081+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-as-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T00:51:04.016642+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-sby.json`: `SBY v0.68` / `2026-11-24T01:01:30.480072+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429090+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429106+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-at-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:01:29.610274+00:00` / 8/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-at-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:01:28.858133+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-at-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:01:28.810388+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-at-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.327193+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-at-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.296503+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-aw-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:14:42.249576+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:14:41.268484+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:14:40.978799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.232145+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.237603+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ax-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:17:55.113927+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ax-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:17:54.678306+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ax-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:17:54.552907+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ax-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.690999+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ax-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.691353+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ay-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:28:02.107752+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ay-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:28:00.896220+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ay-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:28:00.710071+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ay-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586014+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ay-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586018+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-b-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:41:26.299973+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-b-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:41:26.263575+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-b-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:41:26.235684+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-b-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.858847+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-b-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.835840+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ba-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:34:46.643002+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ba-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:34:46.674327+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ba-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:34:46.615211+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ba-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376436+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ba-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376448+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bb-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:39:04.375719+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:39:04.330235+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bb-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:39:04.341327+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438253+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438264+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bd-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T01:52:04.708948+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:52:04.647113+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bd-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T01:52:04.667393+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bd-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714818+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bd-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714906+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-be-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:05:01.033941+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-be-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:05:01.010136+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-be-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:05:00.945705+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-be-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140465+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-be-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140472+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bf-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:13:33.113756+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bf-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:13:32.347887+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bf-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:13:32.084968+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bf-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285400+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bf-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285406+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bg-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:27:04.817572+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bg-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:27:02.778106+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bg-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090044+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bg-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090046+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-bg-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:27:04.817572+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-bg-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090044+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-bg-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090046+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bh-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:35:23.499731+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:35:08.667883+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bh-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:35:08.687197+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.801465+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.842939+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bi-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:47:03.035976+00:00` / 11/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:47:02.737965+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bi-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:47:02.720503+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388435+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388378+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:59:07.736116+00:00` / 18/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T02:59:05.828318+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146802+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146771+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-bj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T02:59:07.736116+00:00` / 17/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-bj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146802+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-bj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146771+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bk-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:12:43.345285+00:00` / 19/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bk-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:12:42.447458+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bk-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:12:42.249927+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bk-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837282+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bk-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837277+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:18:31.866816+00:00` / 18/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:18:31.359282+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bl-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:18:31.285472+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:33.012885+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:32.963591+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:32.960506+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:33.187624+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bm-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:31:01.961195+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:31:01.930588+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bm-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:31:01.929919+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bm-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317553+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bm-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317558+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:47:58.683799+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:47:58.649357+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bn-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:47:58.638201+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122164+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122054+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760331+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760304+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bo-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T03:55:22.871648+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bo-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:55:22.880799+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bo-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T03:55:22.845559+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bo-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.288255+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bo-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.235007+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bo-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357405+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bo-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357379+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bp-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:06:02.943435+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:06:01.919333+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bp-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:06:01.770068+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bp-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960876+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bp-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960877+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bq-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:10:04.175615+00:00` / 11/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:10:04.077450+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bq-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:10:04.132217+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.574282+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.531922+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-br-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:26:23.829430+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-br-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:26:23.135735+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-br-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:26:23.067774+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-br-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232936+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-br-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232932+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-br-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812415+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-br-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812440+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bs-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:38:59.403348+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:38:59.333441+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bs-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:38:59.366515+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.079460+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.039793+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bs-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.977055+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bs-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.984333+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bt-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:46:35.896259+00:00` / 2/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-bt-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:46:35.523714+00:00` / 3/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-bt-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:46:34.827502+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-bt-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068672+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-bt-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068496+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-bu-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T04:58:59.645729+00:00` / 5/12332 動作確認、古い入力との対応 5 件。
 - `language-gaps-bu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:58:58.886269+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
-- `language-gaps-bu-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T04:58:58.118901+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
 - `language-gaps-bu-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.614141+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
 - `language-gaps-bu-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.649027+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
 - `language-gaps-bv-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:00:31.499094+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:00:31.500075+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bv-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:00:31.469456+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.842863+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.806993+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bv-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.818250+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bv-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.869133+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bw-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:04:55.732429+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:04:55.719072+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:04:55.701118+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.043549+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.063287+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bx-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:15:41.480196+00:00` / 2/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bx-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:15:40.553212+00:00` / 2/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287319+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287320+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bx-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.309812+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bx-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.287575+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-by-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:32:04.485961+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-by-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:32:04.525644+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-by-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:32:04.138072+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-by-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.972506+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-by-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.968940+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-by-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.714027+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-by-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.718381+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:42:46.136580+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:42:45.950491+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bz-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:42:45.909784+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.461372+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.466274+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240799+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240797+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-c-20261124-ghost-strict.json`: `private build d1a33b327c73` / `2026-11-23T21:44:34.929953+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-c-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:44:34.320018+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-c-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:44:33.877174+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-c-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.315550+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-c-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.343676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T05:53:01.284361+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:53:00.976874+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cb-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T05:53:00.947319+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.646404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.660998+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:04:06.173381+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:04:05.904418+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cc-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:04:05.899713+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.789576+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.750448+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:08.911556+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:09.000688+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:19:52.742831+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:19:52.569800+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ce-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:19:51.661852+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.372009+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.382070+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334477+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334325+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:32:42.315175+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:32:42.327226+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ch-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:32:42.281786+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.803744+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.832239+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.305441+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.278631+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ci-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:39:12.367127+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ci-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:39:12.112457+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ci-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:39:11.806673+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ci-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.401645+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ci-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.359249+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:42:58.419272+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:42:58.366304+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:42:58.343214+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.533338+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.514806+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ck-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T06:52:59.756498+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ck-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:52:59.722933+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ck-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T06:52:59.730309+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935324+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935313+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cl-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:00:10.914348+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:00:10.913126+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cl-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:00:10.881839+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.137650+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.121354+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cm-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:11:42.090606+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:11:42.107088+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cm-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:11:42.053776+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.744490+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.727681+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:15:37.115191+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:15:37.119001+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cn-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:15:37.084685+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.391233+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.383586+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-includes-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:17:49.880795+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-cn-includes-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:17:49.869811+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-cn-includes-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:17:49.849842+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-cn-includes-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-cn-includes-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-co-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:21:05.405302+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-co-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:21:05.363676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-co-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:21:05.374080+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-co-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303845+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-co-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303929+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cp-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:23:56.487941+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:23:56.477655+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cp-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:23:56.456547+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804178+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cr-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:36:21.674168+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cr-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:36:21.147511+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cr-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:36:20.823382+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cr-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cr-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981668+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cs-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:43:25.700491+00:00` / 2/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-cs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:43:25.661782+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-cs-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:43:25.670321+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-cs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789900+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-cs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789901+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-ct-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T07:48:13.769262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ct-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:48:13.759399+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ct-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T07:48:13.734337+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ct-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894396+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ct-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894429+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cu-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:01:08.326503+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:01:08.312742+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cu-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:01:08.289842+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cu-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.513233+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cu-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.420229+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cv-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:06:11.642652+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:06:11.607492+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cv-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:06:11.587823+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032445+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032787+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cw-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:03:16.296081+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:03:16.266493+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cw-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:03:16.258864+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cw-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407776+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cw-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407782+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cx-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:08:41.302609+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:08:41.306227+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cx-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:08:41.271099+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.749162+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.692691+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cy-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:09:35.075855+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cy-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:09:35.028042+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cy-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:09:35.044947+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cy-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.028296+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cy-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.027945+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cz-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:14:05.462489+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cz-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:14:05.429113+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.492397+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.453211+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-cz-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:14:05.462489+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-cz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.492397+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-cz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.453211+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-d-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:47:11.574876+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-d-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:47:11.502933+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-d-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:47:11.503641+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-d-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.356598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-d-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.398977+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-da-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:27:08.166182+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-da-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.116927+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-da-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:27:08.134383+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-da-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761021+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-da-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761045+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-db-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:27:08.281479+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-db-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.225304+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-db-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:27:08.218091+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-db-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.934123+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-db-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.964513+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-dc-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:36:48.692113+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-dc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:36:48.693198+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-dc-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:36:48.670595+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-dc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152477+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-dc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152458+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-dd-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:29:45.487754+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:29:45.452645+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dd-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:29:45.455590+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dd-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dd-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502408+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-de-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:33:36.598891+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-de-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:33:36.660816+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-de-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:33:35.774104+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-de-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.428571+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-de-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.398589+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-df-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:38:56.514358+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-df-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.260298+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-df-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:38:56.206099+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-df-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282781+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-df-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282752+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dg-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:38:57.114687+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.624244+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dg-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:38:56.267817+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dg-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444572+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dg-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444518+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-di-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:50:58.249953+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-di-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.233192+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-di-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:50:58.212951+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-di-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384363+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-di-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384346+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dj-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:50:58.419731+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.377929+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dj-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:50:58.352335+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.111663+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.110437+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dl-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T08:58:02.193270+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:58:02.214146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dl-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T08:58:02.163136+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.181627+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.204640+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dm-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:00:58.433360+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:00:58.404302+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dm-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:00:58.395741+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524836+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dn-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:05:59.038896+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:05:58.994577+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dn-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:05:58.999814+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244664+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244645+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-do-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:07:53.138875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-do-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:07:53.125271+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-do-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:07:53.104943+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-do-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224215+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-do-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224224+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dp-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T09:15:15.777109+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:15:15.768074+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dp-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T09:15:15.734526+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373392+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373411+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-e-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:51:48.883160+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-e-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:51:48.684487+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-e-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:51:48.624413+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-e-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.377574+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-e-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.372608+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-f-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:53:38.915661+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-f-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:53:38.810927+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-f-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:53:38.861885+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-f-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.448552+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-f-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.533956+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-g-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:56:46.585235+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-g-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:46.299275+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-g-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:56:46.235306+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-g-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828463+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-g-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828516+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-h-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:02:40.866142+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-h-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:02:40.963518+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-h-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:02:40.234209+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-h-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.118410+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-h-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.116477+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-j-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:05:30.897000+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-j-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:05:30.661315+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-j-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:05:30.695979+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-j-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.721045+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-j-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.753201+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-k-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:10:48.973191+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-k-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:10:48.926775+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-k-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:10:48.943160+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-k-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035644+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-k-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035781+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-l-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:09:41.730709+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-l-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:09:41.694926+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-l-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:09:41.696505+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-l-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.118688+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-l-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.134250+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-m-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:43:38.469210+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-m-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.448212+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-m-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:43:38.407529+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-m-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.387719+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-m-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.296149+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-n-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:19:24.762270+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-n-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:19:20.190093+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-n-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:19:19.802897+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-n-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.601608+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-n-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.566563+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-o-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:34:55.356739+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-o-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:34:55.297816+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-p-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T22:36:30.837290+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-p-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:36:30.477562+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-q-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:41:26.519552+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-q-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:39:55.692170+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-r-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-23T23:34:55.618672+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-r-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:34:55.513892+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-r-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035169+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-r-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035612+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-s-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:39:56.102419+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-s-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:55.476612+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-s-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:39:55.374432+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-s-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:02.034227+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-s-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:01.906251+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-t-20261124-ghost-strict.json`: `private build 38ca497df395` / `2026-11-23T22:43:38.094856+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-t-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.091262+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-t-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T22:43:38.082469+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-t-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.653266+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-t-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.742841+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-u-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:20:39.201410+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-u-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.135565+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-u-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:20:39.013142+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-u-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.606673+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-u-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.705207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-v-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:20:40.252683+00:00` / 3/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-v-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.837294+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-v-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:20:39.275113+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-v-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.280483+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-v-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.283724+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-w-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:06:33.431267+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-w-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.432500+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-w-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:06:33.392015+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-w-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.639410+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-w-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.878015+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-x-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:06:33.976689+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-x-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.790897+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-x-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:06:33.787972+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-x-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.039420+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-x-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.361096+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-y-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:13:38.438152+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-y-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:13:38.250676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-y-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:13:37.799519+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-y-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.473857+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-y-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.481110+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-z-20261124-ghost-strict.json`: `private build e1e4ff9291d5` / `2026-11-23T23:18:02.177429+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-z-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:18:02.210902+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-z-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T23:18:02.143495+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-z-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.310544+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-z-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.415951+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-latitude-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:58:37.687285+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
 - `language-latitude-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:13:10.805796+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-latitude-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:13:10.807964+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-latitude-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:13:10.781609+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-latitude-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:13:20.283727+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `legal-strength-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T13:31:41.532481+00:00` / 13/12332 動作確認、古い入力との対応 0 件。
 - `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `legal-strength-20261202-kirimasim-91df496c.json`: `kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401` / `2026-12-02T13:31:28.386656+00:00` / 13/12332 動作確認、古い入力との対応 0 件。
 - `legal-strength-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.833032+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `legal-strength-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.916143+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `library-cell-categories-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:20:25.546259+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -887,38 +726,23 @@
 - `mailbox-bound-domain-20261126-ghost-verilator.json`: `private build 4437eecbf426` / `2026-11-26T13:24:03.425620+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `managed-storage-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T13:03:49.698771+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `memory-file-boundaries-20261119k-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T02:39:43.830642+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:45.516267+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:47.250370+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:48.976818+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T02:39:50.878398+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `memory-file-boundaries-20261119k-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:43:12.104689+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `memory-file-boundaries-20261119k-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:46:26.386745+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `namespace-vpi-20261124-ghost-strict.json`: `private build e7d663777d2f` / `2026-11-24T14:27:12.816285+00:00` / 4/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 動作確認、古い入力との対応 3 件。
-- `namespace-vpi-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T14:27:12.168260+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.374369+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.330268+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.353417+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `namespace-vpi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.369678+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `narrow-priority-scoped-controls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-01T21:33:11.029906+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json`: `kirimasim 0.4.0 (commit 4133d0dffc11), built with AppleClang 21.0.0.21000334` / `2026-12-01T21:32:31.923749+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:40.043357+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:41.969708+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:43.909627+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:44:45.882463+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `nba-boundaries-20261119h-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:54:49.097034+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `nba-boundaries-20261119h-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:03:25.500540+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:52.842153+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:53.066297+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:53.302353+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:05:53.539075+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-power-controls-20261119l-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:06:28.618019+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-power-controls-20261119l-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:07:00.773137+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-oracles-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:47:54.685484+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-timing-oracles-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T00:47:54.574412+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `null-instance-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:57:34.104691+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `null-instance-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:57:36.024992+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -926,59 +750,36 @@
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `optional-lexical-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:43:04.819492+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-2-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T22:25:00.894678+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:01.564353+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:02.208022+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 動作確認、古い入力との対応 14 件。
-- `oracle-tokens-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T19:14:36.020025+00:00` / 0/12332 動作確認、古い入力との対応 14 件。
 - `oracle-tokens-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:04.286693+00:00` / 0/12332 動作確認、古い入力との対応 14 件。
 - `oracle-tokens-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:22.924843+00:00` / 0/12332 動作確認、古い入力との対応 14 件。
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-3-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T23:13:04.014714+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-3-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:01.978891+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-3-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:03.804411+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-ghost-strict.json`: `private build 683a1617f33d` / `2026-11-23T11:19:38.372737+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T11:19:38.381360+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `package-imports-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit 09db7853edac), built with AppleClang 21.0.0.21000334` / `2026-11-23T11:19:38.344117+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.668722+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.666298+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-initializers-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:16:32.173797+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `package-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:16:23.583786+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `package-structure-dynamic-members-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:18:05.852268+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `package-structure-dynamic-members-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:17:56.591288+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `package-structure-dynamic-members-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:01.301628+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `package-structure-dynamic-members-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:05.596702+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:09.791478+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:12.082997+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:14.379637+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:16.713955+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:32:13.976957+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:38:58.439443+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-a622-recheck-20261119w-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:48.376240+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-a622-recheck-20261119w-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:50.520349+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-a622-recheck-20261119w-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:52.695049+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-a622-recheck-20261119w-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:40:54.862373+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:00.811236+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:01.857170+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:02.894197+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:27:03.938723+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-read-controls-20261119w-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:30:24.144918+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-read-controls-20261119w-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:33:32.423404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:24:39.238781+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `pattern-subroutine-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:24:39.206193+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:24:44.663674+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3603/12332 動作確認、古い入力との対応 9 件。
-- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3603/12332 動作確認、古い入力との対応 9 件。
+- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3597/12332 動作確認、古い入力との対応 15 件。
+- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3597/12332 動作確認、古い入力との対応 15 件。
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:48.765507+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:49.677617+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:50.568809+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:05:51.483978+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `power-boundaries-20261119f-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:09:59.513731+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `power-boundaries-20261119f-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:13:51.962818+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pragma-reset-controls-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:48:24.247093+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -990,16 +791,13 @@
 - `preprocessor-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:31.905991+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `preprocessor-refresh-20261124-ghost-strict.json`: `private build 2865c5a259b8` / `2026-11-23T21:56:44.298114+00:00` / 66/12332 動作確認、古い入力との対応 11 件。
 - `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 動作確認、古い入力との対応 11 件。
-- `preprocessor-refresh-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T21:56:44.166634+00:00` / 65/12332 動作確認、古い入力との対応 11 件。
 - `preprocessor-refresh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.833556+00:00` / 57/12332 動作確認、古い入力との対応 11 件。
 - `preprocessor-refresh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.867445+00:00` / 57/12332 動作確認、古い入力との対応 11 件。
 - `primitives-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T03:51:52.714029+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `primitives-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T03:52:07.416509+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `primitives-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:51:59.846146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `primitives-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:52:06.790486+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `product-constraints-20261123-ghost-strict.json`: `private build e6870e43e28e` / `2026-11-23T09:01:38.681987+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `product-constraints-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T09:01:32.204965+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `product-constraints-20261123-kirimasim.json`: `kirimasim 0.2.0 (commit f60e41d0ba78), built with AppleClang 21.0.0.21000334` / `2026-11-23T09:02:12.068000+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `product-constraints-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.013573+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `product-constraints-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.012041+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `protect-author-digests-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T02:21:24.998317+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -1042,107 +840,81 @@
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T23:30:34.522496+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `real-negative-zero-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T23:30:26.842021+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-12-01T00:20:24.496155+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `real-zero-static-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-12-01T00:20:16.238840+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T13:13:24.816091+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
-- `reqgap-20261114-kirimasim-77c27531.json`: `kirimasim 0.0.0 (commit 77c27531437c), built with AppleClang 21.0.0.21000401` / `2026-11-14T02:15:42.861980+00:00` / 14/12332 動作確認、古い入力との対応 1 件。
 - `reqgap-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:04.150898+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
 - `reqgap-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:42.524351+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
 - `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `reqgap2-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T05:45:47.127832+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `reqgap2-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:18.982868+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `reqgap2-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:46.782913+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `reqgap3-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T08:10:25.089652+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `reqgap3-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:09:50.844161+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `reqgap3-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:10:24.715784+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `reqgap5-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T14:45:27.599657+00:00` / 26/12332 動作確認、古い入力との対応 13 件。
-- `reqgap5-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T14:47:44.027905+00:00` / 18/12332 動作確認、古い入力との対応 13 件。
 - `reqgap5-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:46:35.374894+00:00` / 12/12332 動作確認、古い入力との対応 13 件。
 - `reqgap5-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:47:43.190246+00:00` / 12/12332 動作確認、古い入力との対応 13 件。
 - `reqgap6-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T15:46:16.026728+00:00` / 10/12332 動作確認、古い入力との対応 1 件。
-- `reqgap6-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T15:46:16.196256+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
 - `reqgap6-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.221209+00:00` / 5/12332 動作確認、古い入力との対応 1 件。
 - `reqgap6-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.959332+00:00` / 5/12332 動作確認、古い入力との対応 1 件。
 - `reqgap7-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T23:33:37.497509+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `reqgap7-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T23:33:37.526094+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `reqgap7-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371412+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `reqgap7-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371408+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `reqgap7-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:11:46.826734+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `reqgap7-20261121-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-20T21:11:47.173114+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `reqgap7-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:12:40.545470+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap7-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:13:19.508385+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap8-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T00:44:12.999452+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `reqgap8-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-20T00:44:12.606501+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `reqgap8-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746413+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `reqgap8-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746335+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `resolver-history-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:34:23.597422+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `resolver-history-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:34:23.229917+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `resolver-history-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T00:34:23.057591+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `resolver-history-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:34:23.176221+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `rng-scheduling-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:31:01.279621+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `rng-scheduling-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:31:01.249014+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `rng-scheduling-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:31:13.249894+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `runtime-errors-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-12T01:03:42.439195+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `runtime-errors-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:46.712402+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `runtime-errors-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:50.809958+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `side-effects-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T05:08:23.917781+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `side-effects-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T05:08:23.889241+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `side-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:08:31.956301+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T06:11:57.576884+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `single-pass-library-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T06:11:57.543664+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:12:02.911598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `soft-distribution-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T06:40:31.860746+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `source-default-refresh-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:01:59.872880+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
-- `source-default-refresh-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T00:01:59.585048+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `stacktrace-coverage-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:35:08.068911+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T03:57:37.235614+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `static-locals-interface-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:57:18.063948+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:25.317816+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:26.285358+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:27.241770+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T22:45:28.199451+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:49:28.164924+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:52:43.831093+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `strength-events-20261115-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-15T01:33:42.310174+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `strength-events-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:41.184186+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `strength-events-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:42.187059+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `string-element-methods-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T05:44:49.393240+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `string-element-methods-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T05:44:49.288869+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T04:56:47.861496+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `sv-policy-boundaries-20261125-kirimasim0.2.1.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-25T04:56:47.816145+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:55:41.705198+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:56:55.797490+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv2023-thin-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:24:39.791096+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `sv2023-thin-20261121-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-20T21:24:40.094672+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `sv2023-thin-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:04.136848+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `sv2023-thin-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:22.711190+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `target-gaps-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T12:27:10.931832+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
 - `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `target-gaps-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T12:27:10.274935+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `target-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.850471+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `target-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.923260+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `target-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.426871+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -1150,34 +922,33 @@
 - `target-gaps-udp-targets-20261124-ghost-strict.json`: `private build 84e9883c2828` / `2026-11-24T12:29:23.672247+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `task-dpi-linkage-20261125-ghost-strict.json`: `private build 77dad69755fc` / `2026-11-24T19:54:30.261407+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `task-dpi-linkage-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T19:54:28.995502+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `task-dpi-linkage-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.582144+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `task-dpi-linkage-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.545932+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `task-dpi-linkage-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.535383+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `task-dpi-linkage-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.524941+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261113-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-12T21:43:29.567975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fix-20261113-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:25.251767+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `test-fix-20261113-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:29.466399+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `test-fixes-20261112-kirimasim-7de185f7.json`: `kirimasim 0.0.0 (commit 7de185f776a1), built with AppleClang 21.0.0.21000401` / `2026-11-11T23:50:40.334300+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `test-fixes-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:41.819877+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `test-fixes-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:43.072508+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `test-side-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T22:20:18.896804+00:00` / 35/12332 動作確認、古い入力との対応 0 件。
-- `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-side-20261201-kirimasim-9d87e712.json`: `kirimasim 0.3.0 (commit 9d87e7125c45), built with AppleClang 21.0.0.21000334` / `2026-11-30T22:19:56.134784+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `test-side-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:07.338032+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-side-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:18.283279+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `test-issues-113-120-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-02T22:11:51.002634+00:00` / 17/12332 動作確認、古い入力との対応 0 件。
+- `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `test-issues-113-120-20261203-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.166383+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
+- `test-issues-113-120-20261203-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.149343+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
+- `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `test-side-20261201-ghost.json`: `private build 3d86caa7d4c5` / `2026-11-30T22:20:18.896804+00:00` / 34/12332 動作確認、古い入力との対応 1 件。
+- `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `test-side-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:07.338032+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `test-side-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:18.283279+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `test-side-fixes-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:34.006223+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:35.189349+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T12:49:43.156859+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `test-side-fixes-20261202-kirimasim-91df496c.json`: `kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401` / `2026-12-02T12:49:43.337411+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:12.520503+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:36.956299+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-ghost-strict.json`: `private build 2bd9b77abba9` / `2026-11-24T18:58:33.788737+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:58:33.750729+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `triggered-typed-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T18:58:33.750992+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.866027+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.898672+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:58:33.862694+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -1185,12 +956,10 @@
 - `unpacked-union-c-layout-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:53:45.210833+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `uvm-standalone-20261123-ghost-strict.json`: `private build e95a514c6d02` / `2026-11-23T14:14:24.310807+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-standalone-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T14:14:24.163875+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `uvm-standalone-20261123-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-23T14:14:24.285520+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `uvm-standalone-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.293139+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-standalone-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.432996+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-ghost-strict.json`: `private build 4f2b6a3144a8` / `2026-11-24T13:47:17.802215+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `uvm-sv-repro-20261124-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T13:47:17.773981+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.413902+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
@@ -1200,23 +969,19 @@
 - `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `vif-subroutine-calls-20261202-ghost.json`: `private build a6bccd89d849` / `2026-12-02T02:55:24.077500+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `vif-subroutine-calls-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T02:55:14.719988+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `vif-subroutine-calls-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:38.589718+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vifsense-20261114-kirimasim-77c27531.json`: `kirimasim 0.0.0 (commit 77c27531437c), built with AppleClang 21.0.0.21000401` / `2026-11-14T02:58:21.742365+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:11.624866+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:21.644402+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `virtual-sensitivity-20261126-ghost-strict.json`: `private build 4437eecbf426` / `2026-11-26T14:26:04.637880+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `virtual-sensitivity-20261126-kirimasim.json`: `kirimasim 0.2.2 (commit 7fa2a9758cab), built with AppleClang 21.0.0.21000334` / `2026-11-26T14:26:04.608993+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `virtual-sensitivity-20261126-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T14:26:15.300330+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-action-feature-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T09:28:07.256761+00:00` / 13/12332 動作確認、古い入力との対応 0 件。
 - `vpi-callback-relationships-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:59:05.984735+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-checkpoint-counts-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T23:06:02.986071+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-checkpoint-phases-20261125-ghost-strict.json`: `private build 6aec6c3b0747` / `2026-11-24T19:40:15.156240+00:00` / 3/12332 動作確認、古い入力との対応 2 件。
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-checkpoint-phases-20261125-kirimasim.json`: `kirimasim 0.2.1 (commit e93839fdcbea), built with AppleClang 21.0.0.21000334` / `2026-11-24T19:40:13.717098+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `vpi-checkpoint-phases-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.356346+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `vpi-checkpoint-phases-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.314830+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `vpi-checkpoint-phases-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:40:14.227134+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
@@ -1241,7 +1006,6 @@
 - `vpi-frame-validity-20261126-ghost.json`: `private build 4437eecbf426` / `2026-11-26T14:06:21.406984+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-interactive-scope-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:43:36.942567+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T20:48:30.248426+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-io-decl-refinement-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.380302+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-io-decl-refinement-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.513143+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
@@ -1272,6 +1036,7 @@
 - `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
 - `vpi-side-effects-callbacks-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:45:16.654028+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `vpi-side-effects-callbacks-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:45:16.648345+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
+- `vpi-size-callback-20261203-ghost.json`: `private build ac633d857acc` / `2026-12-02T20:40:35.994917+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-start-callbacks-20261125-frame-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:50:57.999628+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-start-callbacks-20261125-thread-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T08:50:57.998977+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-subtypes-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-24T22:44:11.471932+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -1283,7 +1048,6 @@
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-vlog-options-20261125-ghost-qualified.json`: `private build 6fa9a05abb0c` / `2026-11-25T03:55:22.425038+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpidpi-20261114-kirimasim-d1d8a178.json`: `kirimasim 0.0.0 (commit d1d8a1782d0a), built with AppleClang 21.0.0.21000401` / `2026-11-14T13:06:19.523413+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpidpi-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:05:38.888744+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `vpidpi-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:06:19.394846+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `waveform-sections-20261125-ghost.json`: `private build 6fa9a05abb0c` / `2026-11-25T00:13:22.821797+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -1292,93 +1056,59 @@
 - `waveform-sections-ordinary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.958372+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `waveform-sections-ordinary-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:13:34.547726+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-array-shapes-20261119ab-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T08:03:33.006792+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:33.573506+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:34.143657+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:34.714462+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T08:03:35.284804+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-array-shapes-20261119ab-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:05:11.316819+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-array-shapes-20261119ab-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:06:42.986548+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-bitvector-queries-20261119z-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:22:17.840650+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:18.345242+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:18.854769+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:19.357406+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:22:19.873962+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-bitvector-queries-20261119z-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:24:00.224839+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-bitvector-queries-20261119z-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:25:36.875457+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-boundaries-20261116-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-16T14:45:49.004880+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run1.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:49.650424+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run2.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:50.266367+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run3.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:50.880873+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-boundaries-20261116-kirimasim-cfa2ccd7-run4.json`: `kirimasim 0.1.0 (commit cfa2ccd75989), built with AppleClang 21.0.0.21000401` / `2026-11-16T14:45:51.492227+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-boundaries-20261116-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:48:32.216656+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-boundaries-20261116-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:45:30.994335+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-casts-20261119q-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:51:47.031795+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:48.765935+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:50.502871+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:52.235915+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-casts-20261119q-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:51:53.984176+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-casts-20261119q-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:58:05.410719+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-casts-20261119q-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:04:07.348920+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-constant-calls-20261119s-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:20:35.477542+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:36.098428+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:36.723459+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:37.344390+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:20:37.952667+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-constant-calls-20261119s-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:22:39.770875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-constant-calls-20261119s-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:23:59.183594+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-forces-20261119r-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:09:41.265216+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:42.408924+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:43.564585+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:44.714239+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-forces-20261119r-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:09:45.870040+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-forces-20261119r-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:14:18.769051+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-forces-20261119r-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:17:59.731551+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-fields-20261119y-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:14:00.470772+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:01.207377+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:01.948811+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:02.686562+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-fields-20261119y-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T07:14:03.437642+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-fields-20261119y-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:16:34.110160+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-fields-20261119y-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:18:54.574001+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-roundtrips-20261119v-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:13:35.306058+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:35.940807+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:36.561807+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:37.179766+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T06:13:37.795037+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-roundtrips-20261119v-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:14:58.122742+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-roundtrips-20261119v-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:16:11.426473+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-runtime-aliases-20261119u-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:56:04.807629+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:05.334558+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:05.858654+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:06.398925+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T05:56:06.931953+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-runtime-aliases-20261119u-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:57:43.758970+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-runtime-aliases-20261119u-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:59:05.521617+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-scan-20261119g-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:27:22.963056+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:24.973823+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:27.017736+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run3.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:29.091620+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-scan-20261119g-kirimasim-441dddbd0fcd-run4.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-19T01:27:31.225314+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-scan-20261119g-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:34:05.091232+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-scan-20261119g-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:40:31.496871+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-shifts-20261119p-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:22:06.868964+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:08.955044+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:11.066499+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:13.228061+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-shifts-20261119p-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T04:22:15.326597+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-shifts-20261119p-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:29:41.580746+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-shifts-20261119p-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:36:16.959708+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-values-20261119m-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:15:07.588812+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run1.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:10.657769+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run2.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:13.670831+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run3.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:16.826123+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-values-20261119m-kirimasim-a6222f0656d4-run4.json`: `kirimasim 0.1.1 (commit a6222f0656d4), built with AppleClang 21.0.0.21000401` / `2026-11-19T03:15:20.118073+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-values-20261119m-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:26:23.848418+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-values-20261119m-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:36:16.019749+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - 採用しません: additions2023-20261109-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-kirimasim-33cee3fa.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-boundaries-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arrayfunc-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arrayrefs-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: artifact-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assertion-port-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assignment-file-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: associative-count-refinement-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: associative-count-refinement-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: associative-count-refinement-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1394,10 +1124,12 @@
 - 採用しません: audit-oracle-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: audit-spec-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: audit-spec-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: bitquery-20261119-kirimasim-441dddbd0fcd.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-kirimasim-1e840ea3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: c2tests-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch16-edge-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch16-edge-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch16-sim-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -1409,6 +1141,7 @@
 - 採用しません: ch19-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch19-rest-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch19-rest-reuse-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ch19-tables-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch21-extra-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch21-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch22-extra-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -1451,13 +1184,25 @@
 - 採用しません: chA-extra-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: chA-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: chH-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checker-assume-20261125-kirimasim022.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checkpoint-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: citation-refinement-icarus.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: citation-refinement-verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-property-initializers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-string-containers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-typed-queues-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: compilation-unit-20261111-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: compilation-unit-20261111-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: compilation-unit-20261111-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-function-ports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constcall-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-tests-20261029-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-tests-20261029-verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: default-times-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1473,11 +1218,27 @@
 - 採用しません: depthfix5-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix5-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix5-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-optional-packed-20261125-feature-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-optional-packed-20261125-header-ghost.json を集計から除外しました。
+- 採用しません: early-fixed-a622-recheck-20261119ab-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: early-fixed-a622-recheck-20261119ab-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: early-fixed-a622-recheck-20261119ab-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: early-fixed-a622-recheck-20261119ab-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-gaps-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-gaps-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-gaps-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: expression-roles-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: extended-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: focused-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: full-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap-refinement-20261024-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap-refinement-20261024-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap-refinement-20261024-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1510,10 +1271,17 @@
 - 採用しません: ghost-local-20261031-strict2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-local-20261031.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-local-20261123-strict.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: handle-equality-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: header-scope-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: icarus.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: identifier-1024-isolated-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: instance-array-ports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: intcompat-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: interface-array-string-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: interface-queue-subroutines-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-20261031-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -1540,6 +1308,132 @@
 - 採用しません: keyword-tests-20261024-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keyword-tests-20261024-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keyword-tests-20261024-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: keywords-inherited-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-a-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aa-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ab-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ac-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ad-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ae-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-af-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ag-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ah-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ai-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ak-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-al-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-am-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-an-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ao-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aq-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-as-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-at-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ax-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ay-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-b-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ba-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bb-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bd-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-be-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bf-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bg-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bh-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bi-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bk-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bo-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bq-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-br-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bs-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bt-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bu-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bv-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bx-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-by-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bz-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-c-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cb-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cc-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ce-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ch-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ci-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ck-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cn-includes-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-co-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cr-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cs-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ct-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cu-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cv-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cx-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cy-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cz-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-d-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-da-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-db-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dc-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dd-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-de-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-df-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dg-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-di-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-do-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-e-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-f-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-g-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-h-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-j-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-k-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-l-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-m-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-n-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-o-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-p-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-q-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-r-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-s-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-t-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-u-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-v-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-w-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-x-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-y-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-z-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-latitude-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: legal-strength-20261202-kirimasim-91df496c.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: namespace-vpi-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-timing-oracles-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -1547,9 +1441,35 @@
 - 採用しません: oracle-refinement-20261025-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-2-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-3-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-imports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-initializers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-structure-dynamic-members-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-a622-recheck-20261119w-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-a622-recheck-20261119w-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-a622-recheck-20261119w-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-a622-recheck-20261119w-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: pattern-subroutine-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: preprocessor-refresh-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: primitives-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: product-constraints-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-persim-20261027-icarus14.json: 古い、未知の、または古いランナーの出身。
@@ -1557,27 +1477,67 @@
 - 採用しません: quality-persim-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-vpi-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-vpi-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: real-negative-zero-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: real-zero-static-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: refresh-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: refresh-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap-20261114-kirimasim-77c27531.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap2-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap3-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap5-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap6-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap7-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap7-20261121-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap8-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: resolver-history-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: rng-scheduling-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: runtime-errors-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: side-effects-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: single-pass-library-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: source-default-refresh-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: static-locals-interface-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: strength-events-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: string-element-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-icarus.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-initialization-group-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: sv-policy-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: sv2023-thin-20261121-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: target-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: task-dpi-linkage-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-fix-20261113-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-icarus-include.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-verilator-include.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-fixes-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261120-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261120b-ghost-strict.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261202-kirimasim-91df496c.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: triggered-typed-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-standalone-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-sv-repro-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vif-subroutine-calls-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vifsense-20261114-kirimasim-77c27531.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: virtual-sensitivity-20261126-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-checkpoint-phases-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpidpi-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave2-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave2-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave2-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1606,6 +1566,54 @@
 - 採用しません: weak-chapters-20261109-kirimasim-33cee3fa.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
 
 <a id="status-of-research-by-chapter-and-appendix"></a>
 
@@ -2889,7 +2897,7 @@ PLIは，すべてのコンパイルユニットを横断し，それらのス�
 
 ### SV2023-3.12.1-EXTRACT-SEPARATE-FILE-MODE
 
-`3.12.1` / `normal` / テスト対応あり・実行未確認
+`3.12.1` / `normal` / 実行確認あり
 
 コンパイラは，コンパイラの実装を行うために，コンパイラを構成するファイルを，それぞれ別々のコンパイルユニットとして扱う。
 
@@ -8943,7 +8951,7 @@ net_alias 文は，接続／エイリアスルールの下で相互接続のネ�
 
 ### SV2023-6.7-EXTRACT-BUILTIN-NET-DECLARATION-FORM
 
-`6.7` / `normal` / テスト対応あり・実行未確認
+`6.7` / `normal` / 実行確認あり
 
 内蔵ネット宣言は，ネットタイプキーワード，許容強度／ベクトルアクセス限定子，データ／暗黙型，オプション遅延，およびコンマで区切られたネット宣言リストを使用する。
 
@@ -21608,7 +21616,7 @@ protected のプロパティやメソッドは派生クラスに継承され、�
 
 ### SV2023-8.20-EXTRACT-INITIAL-EXTENDS-EXCLUSIVE
 
-`8.20` / `error` / 実行確認あり
+`8.20` / `error` / テスト対応あり・実行未確認
 
 initial と extends は互いに排他的なので、両方を指定するメソッド宣言はエラーである。
 
@@ -25195,7 +25203,7 @@ disable forkは、呼出し元プロセスの動的な子孫関係を使用す�
 
 ### SV2023-9.7-EXTRACT-AWAIT-END
 
-`9.7` / `error` / テスト対応あり・実行未確認
+`9.7` / `error` / 実行確認あり
 
 ターゲットの正常または強制終了を待ちます。現状を待つのは間違いだ
 
@@ -25977,7 +25985,7 @@ highz1 highz0 のどちらの順序においても，駆動強度は特定でき
 
 ### SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS
 
-`10.3.4` / `normal` / テスト対応あり・実行未確認
+`10.3.4` / `normal` / 実行確認あり
 
 supply1 / strong1 / pull1 / weak1 / highz1 は1値強度である。
 
@@ -26042,7 +26050,7 @@ supply0 / supply1以外のスカラーネットに対して，ユーザ指定の
 
 ### SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS
 
-`10.3.4` / `normal` / テスト対応あり・実行未確認
+`10.3.4` / `normal` / 実行確認あり
 
 supply0 / strong0 / pull0 / weak0 / highz0 はゼロ値強度である。
 
@@ -98851,7 +98859,7 @@ cbSizeChange は動的/連想配列、キュー、文字列にのみ適用され
 
 規定の性質: `mandatory`。
 
-- [test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv](../tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv): 伸縮と同じ長さの更新を動的配列、キュー、連想配列、文字列に適用し、文字列のサイズ通知を値通知より後に登録しても最初に届くことと、固定幅の値にはサイズ通知がないことを照合する。
+- [test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv](../tests/ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size.sv): 伸縮と同じ長さの更新を動的配列、キュー、連想配列、文字列に適用し、新しいサイズと、文字列がサイズ通知中は更新前の値で代入後は更新後の値になることを照合する。
 
 ### SV2023-37.17-EXTRACT-STRING-SIZE
 

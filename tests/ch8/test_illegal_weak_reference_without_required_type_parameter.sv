@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the standard weak reference class has no default referent type
-:expected_stderr_regex: test_illegal_weak_reference_without_required_type_parameter\.sv:19:(?:\d+:)?[^\n]*(?i:(?:NoDefaultSpecialization|no default[^\n]*(?:specialization|type)|missing[^\n]*type parameter))
+:expected_stderr_regex: test_illegal_weak_reference_without_required_type_parameter\.sv:19:(?:\d+:)?[^\n]*(?i:NoDefaultSpecialization|no default[^\n]*(?:specialization|type)|does not have a default specialization|missing[^\n]*type parameter)
 */
 module test_illegal_weak_reference_without_required_type_parameter;
   class referent_type;

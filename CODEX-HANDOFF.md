@@ -4,18 +4,21 @@
 
 ## Resume work
 
-Open the repository root in Codex and ask it to read `CODEX-HANDOFF.md` and continue adding tests and verifying Ghost fixes.
+Open the repository root in Codex and resume from “Next steps” in `CODEX-HANDOFF.md`.
 
-- At this handoff (2026-12-02 JST), `main` matches `origin/main` at `c87530f5f`, and the [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46830936636) of that push succeeded in every job. Recheck with `git status --short --branch` and `git log -1 --oneline` before starting. Do not commit the untracked `coverage.dat`.
+- All four Check jobs passed at `240091193`, the starting point for the December 3 test fixes. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits. [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46902287244)
 - The standing plan is to keep adding regression tests that aim at specification boundaries and combinations, each with a normal control. Report reproducible simulator defects to the simulator's tracker, and test, expectation or runner problems to kirimasim-tests. [Previous handoff](CLAUDE-HANDOFF.md)
 
 ## Current state
 
-- The suite has a little over 23,000 tests, and every one of the 12,332 IEEE 1800-2023 requirements has a test. The latest figures are in the [README](README.md) and the [requirement coverage](docs/behavior-coverage-summary.en.md).
-- The full suite ran on the Ghost build of 2026-12-02 morning, and each of its 104 failures was triaged. The seven simulator defects (private issues #4093 to #4098) were fixed by Ghost the same day; a later build matches all ten related tests. The other 97 failures are test-side problems, run-setup problems or contested readings of the standard (see [Open decisions](#open-decisions)).
-- Private issues #4099 to #4104 were filed that afternoon and are all still open.
-- Open in kirimasim: [#149](https://github.com/kurochan001/kirimasim/issues/149) (subroutine calls through a virtual interface do not write the instance) and [#147](https://github.com/kurochan001/kirimasim/issues/147) (escaped names in FST keep the ending white space). A full suite run on kirimasim main (`7881392117fa`) changes no status against the Nightly of 2026-12-02 (`5ae30099`).
-- The next Nightly (2026-12-03, 04:23 JST) is the first to use the Ghost runtime profile updated on 2026-12-01. It removes the Location and Statistics lines from Ghost's output, so the remaining mismatch of #106 should go away.
+- The suite contains 23,066 tests. Tests cover all 12,332 IEEE 1800-2023 requirements by design, and recorded runs confirm 11,209 requirements (90.89%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
+- Before the December 3 test fixes, kirimasim `main` (`27b94932bf48`) ran all 22,797 fixed simulation tests, with 18,026 pass, 4,507 unsupported, and 264 fail. Every test kept its verdict from the December 2 local run (`d40251c0b3d3`) and Nightly (`5ff8a0ed5f29`). The total includes 4,519 selected cross tests, with 4,047 pass, 411 unsupported, and 61 fail. See [Local materials](#local-materials) for the run records.
+- Two new kirimasim bug issues are open. Calling blocking typed mailbox methods from a task triggers an internal error, and 27 related cross tests fail. For associative arrays with integer keys, `$right`, `$low`, and `$high` return incorrect bounds in 18 cross tests and one standalone test. Both issues contain minimal reproducers. [Mailbox #150](https://github.com/kurochan001/kirimasim/issues/150) and [associative arrays #151](https://github.com/kurochan001/kirimasim/issues/151)
+- The virtual interface write bug also reproduces in eight cross tests and one standalone test on that build. Four implicit program instantiation cases and four config cases in the cross tests trace to slang. The FST issue for escaped names remains open. [Virtual interface #149](https://github.com/kurochan001/kirimasim/issues/149), [program #132](https://github.com/kurochan001/kirimasim/issues/132), [config triage](docs/cross-verification-followup.en.md#triage-of-the-eleven-failures), and [FST #147](https://github.com/kurochan001/kirimasim/issues/147)
+- The December 2 morning run on the audited simulator had 104 failures that were individually triaged. A later build passed all ten tests related to private issues #4093 to #4098. Follow-up issues #4099 to #4109 are all closed. The latest December 3 local build passed the twelve corresponding tests, using the dedicated checker for #4105 and the corrected warning check for #4106. [Tests to rerun](#next-steps)
+- Every job in the December 3 JST Nightly passed on suite `240091193`. The `$finish(2)` test for #106 matched on the audited simulator, and the Verilator job took about 185 minutes. The VPI and coverpoint tests failed in that Nightly. Both match locally with the December 3 test corrections. [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636) and [history](docs/history.md#2026-12-03)
+- Triage of the 264 failures produced 26 kirimasim reports for simulator defects and pinned slang behavior. All 49 test or invocation issues map to nine existing suite issues and the eight new suite issues #113 through #120. The local directory `out/kirimasim-triage-20261203/` contains the per-test evidence. [kirimasim #152](https://github.com/kurochan001/kirimasim/issues/152) through [#177](https://github.com/kurochan001/kirimasim/issues/177)
+- The fixes for suite issues #113 through #120 bring the full kirimasim `27b94932bf48` rerun to 18,045 pass, 4,509 unsupported, and 243 fail. Of the 21 affected tests, 19 pass and two now report unsupported features. All 21 match on the audited simulator. Run records are in `out/test-issue-fixes-20261203/`. [#113](https://github.com/kurochan001/kirimasim-tests/issues/113) through [#120](https://github.com/kurochan001/kirimasim-tests/issues/120)
 
 ## Work done on 2026-12-01 and 2026-12-02
 
@@ -29,30 +32,31 @@ Open the repository root in Codex and ask it to read `CODEX-HANDOFF.md` and cont
   - ch8: initializers of class properties; string containers; element types of queues
   - ch6: static containers in automatic subroutines; string methods on array elements
 - **Also recorded:** the differences of Verilator 5.054 and Icarus 13.0 are in [simulator-differences](docs/simulator-differences.md).
+- Commit `750f6ef49` corrected four tests covering a negative clocking cycle delay, the argument to `$isunbounded`, and two DPI task calls. Commit `240091193` corrected the drive-strength setup in 34 tests and regenerated and verified the 25 selected UDP cross tests. [History](docs/history.md#2026-12-02)
 
 ## Next steps
 
-1. **Check the Nightly of 2026-12-03.** See whether Ghost now matches #106, how each simulator does on today's tests, and whether the Verilator job stays within its 360-minute limit.
-2. **Verify Ghost fixes.** When private issues #4099 to #4104 close, run the related tests on the latest build:
+1. **Check the next Nightly.** Once the suite includes the VPI and coverpoint corrections and the fixes for #113 through #120, compare their results with the local rerun.
+2. **Rerun the related tests when the audited simulator changes.** The December 3 local run passed the following tests for private issues #4099 to #4109.
    - #4099: `ch26/test_package_variable_initializers_of_containers_and_structures`
    - #4100: `ch8/test_class_property_initializers_of_containers_and_structures`
    - #4101: `ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls`
    - #4102: `ch25/test_interface_variable_methods_through_instance_names_and_ports`, `ch25/test_interface_subroutines_change_and_query_interface_queues`, `ch25/test_interface_variable_array_and_string_methods`
    - #4103: `ch26/test_package_structures_with_dynamic_members_take_their_initializers`
    - #4104: `ch8/test_class_property_string_containers_hold_full_strings`, `ch8/test_class_property_queue_initializers_keep_element_types`
-3. **Check each new kirimasim build.** Run the probes of the [waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim). When one no longer says `not implemented yet`, add its model or observation. When #149 is fixed, eight cases of `program_interface_regions` should turn to pass.
-4. **Keep adding tests.** The most productive method on 2026-12-02 was to look for boundaries by varying two axes:
+   - #4105: run `ch20/test_stacktrace_resumed_task_context` with `tools/run_stacktrace.py`.
+   - #4106: `ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns`
+   - #4107: `gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module`
+   - #4108: `ch25/test_interface_subroutines_change_and_query_interface_queues`
+   - #4109: `ch25/test_interface_variable_array_and_string_methods`
+3. **Verify kirimasim fixes.** Start with the minimal reproducers for #150 and #151, then run `tests/gen/ch15/test_gen_cross_mailbox_*.sv`, `tests/gen/ch20/test_gen_cross_assocquery_*.sv`, and `tests/ch20/test_associative_array_query_functions.sv`. Verify #149 with the eight `program_interface_regions` cases and `ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance`. Use the waveform runner for #147. New builds can also rerun the probes. [Waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim)
+4. **Triage the remaining test-side work.** When adding regressions, choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
    - **Where the variable is declared:** package, $unit, class (static and instance), interface, program
    - **What kind of value it holds:** queue, dynamic array, associative array, structure, string, real
 
 ## Open decisions
 
-- **Test-side errors (no issue yet):** fixing them would mean saving the existing evidence again, so they are untouched.
-  - 34 strength tests: they put drive strength on vector or supply nets, against §10.3.4.
-  - `ch20/test_system_isunbounded`: `$isunbounded(100)` is illegal by the syntax of §20.6.2.
-  - `ch35/test_dpi_export_task_result` and `ch35/test_dpi_export_task_and_result`: they call an exported task from an imported function (illegal by §35.8).
-  - `ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size`: §38.36.1 excludes strings from cbValueChange.
-  - `ch14/test_illegal_clocking_cycle_delay_negative_integer`: its regular expression assumes the order of location and message (the same kind as #112).
+- The two `$stacktrace` tests pass through the dedicated checker. The generic runner reports a failure when it compares the unprocessed trace to the expected observations. Nightly still needs to use the dedicated verdict. [Test-side issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
 - **Existing test-side issues:** #93 to #105, except #92, wait for a decision. #98, #99 and #102 conflict with the rule for illegal tests (required diagnostics).
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
@@ -83,15 +87,17 @@ Open the repository root in Codex and ask it to read `CODEX-HANDOFF.md` and cont
 
 These are outside the repository or ignored by Git.
 
-- `out/ghost-full-20261202/`: Ghost's full run and a copy of its build
-- `out/kirimasim-full-20261202/`: the full run on kirimasim main
+- `out/nightly-followup-20261203/` contains the December 3 Nightly artifacts, the full kirimasim `27b94932bf48` run, the FST rerun, and local verification.
+- `out/kirimasim-failures-d40251c0-20261202/` contains the December 2 `full.json` and `full.log`, plus `mailbox_task.sv` for #150 and `assoc_right.sv` for #151.
+- `../kirimasim-tests-work/kirimasim-main-27b94932-20261203/build/release/src/driver/kirimasim` is the binary used for the December 3 full run. For a rerun on a new build, record `kirimasim --version` and save the results separately.
+- `out/ghost-full-20261202/` and `out/ghost-bug-triage-20261202/` contain the audited simulator's full runs and reproductions (private).
+- `out/kirimasim-full-20261202/` holds the earlier run from `7881392117fa`, and `../kirimasim-tests-work/kirimasim-main-20261202/` is the corresponding build.
 - `../kirimasim-tests-work/ghost-triage-20261202/TRIAGE.md`: the verdict and reproduction of each of the 104 failures (private)
 - `../kirimasim-tests-work/tools-20261202/`: helper scripts
   - `missing_translations.py`: lists missing translations
   - `add_translation.py`: adds translations to a dictionary
   - `all_rows.py`: runs every legal row of a cross model
 - `../kirimasim-tests-work/new-tests-20261202/`: drafts of today's tests
-- `../kirimasim-tests-work/kirimasim-main-20261202/`: a build of kirimasim main
 - `../kirimasim-tests-work/slang-issue-subnormal-20261201/`: the draft slang issue and its patch
 
 An example command that reruns a few tests on Ghost. Replace the paths with local ones.

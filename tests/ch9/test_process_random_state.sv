@@ -29,10 +29,11 @@
 
 module test_process_random_state;
   initial begin
-    static std::process here = std::process::self();
+    std::process here;
     string state;
     int first_a, first_b, second_a, second_b;
 
+    here = std::process::self();
     here.srandom (17);
     first_a = $urandom;
     here.srandom (17);
