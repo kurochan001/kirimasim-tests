@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "d77d56bcb75740b2bd28ebe3cc6bba8fb35b22b709c3bb8dcf93d7a431b95534",
+  "source_sha256": "2ee87151f1e2a961680e8a057bc06f89ab78a8f6ea663083afeb40c093f5fbbe",
   "models": [
     {
       "id": "scheduling_visibility",
@@ -32292,7 +32292,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "aaabde6b4d22ebd3a996fbb0b5ec8817a67ae9bd052a8511d887d289671399ec"
+          "inputs_sha256": "69112535898f549b712003f4cb644b48fce1799882967380663462dbf040232b"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv",
@@ -32305,7 +32305,7 @@
             "port_order": "up",
             "input_mode": "vector"
           },
-          "inputs_sha256": "9e0804ebd97f62f3c863b92c4a63a4911cceb40a03a64e2fd7fc334e2ec416e2"
+          "inputs_sha256": "992d87d95556d368d2af395fe10048ae5cd4a3944afe891b882014638d8a0e11"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv",
@@ -32318,7 +32318,7 @@
             "port_order": "up",
             "input_mode": "vector"
           },
-          "inputs_sha256": "2a07f2d0c53289bfd8015d74bf2197a85d7ab2df91c8f584c2dce0d860f87771"
+          "inputs_sha256": "4b1a40d4bbe30bea0cac7ecd3e383ed221814475ff7f028f56bca17b34d43c3c"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv",
@@ -32331,7 +32331,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "6b89ddd7f05f495c46fcd2c95cffd5b146c0b14df0bbfe2e723d18f191241471"
+          "inputs_sha256": "9df15ee3b9c84f23a32f96720718aa5383915bde897de04edc95e93fd799623b"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv",
@@ -32344,7 +32344,7 @@
             "port_order": "up",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "f232421bf603235aea10ab07ce8c9fbc405100b23fa789d270dce25c22741e06"
+          "inputs_sha256": "2b3bffb8b32e386bf6dd78ac74eebd285b905e7ed2546ff7960c47c054f050da"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv",
@@ -32357,7 +32357,7 @@
             "port_order": "down",
             "input_mode": "vector"
           },
-          "inputs_sha256": "d3a0152c7f6b1846ce26ebc86f8e2a4f2f35b124cfdda7607973b843a25b1fb9"
+          "inputs_sha256": "9b7ba8ff6d32a90dfc7f7efca877e383da6c38e89fa34003b2b4d7ffa4fdfbe1"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_32_ornot_strong_weak_strong_up_down_vector.sv",
@@ -32370,7 +32370,7 @@
             "port_order": "down",
             "input_mode": "vector"
           },
-          "inputs_sha256": "ed273e084afecb097fbff1e99ae85645981ab13ab673a3c71f3001525987fba1"
+          "inputs_sha256": "72a50e87ff0de3def1e51b4359bbddd99da5b45397840994cf4fc04a47ccd812"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_64_andnot_weak_strong_strong_down_up_scalar.sv",
@@ -32383,7 +32383,7 @@
             "port_order": "up",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "e3a296c15bf5eb48ca3ad51720c5ea32a65fc3dbc30affbbdf6bf44fe21a937f"
+          "inputs_sha256": "4e26c42d23f7a095ca213167d27724cc35367b07d5032693fb2174efdf2124c2"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_65_ornot_default_pull_up_down_scalar.sv",
@@ -32396,7 +32396,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "d15b994869ebf30d9591f9d582486e2878f2ec58f617629cb85328d43dfef6a2"
+          "inputs_sha256": "043dfb2000188db1ac14384093c1bba0d516ecb915a8ae9d1d09a5be5d2bae3f"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_1_ornot_pull_pull_down_up_vector.sv",
@@ -32409,7 +32409,7 @@
             "port_order": "up",
             "input_mode": "vector"
           },
-          "inputs_sha256": "3022086be82dee605aca0dc27435357c4a23b9ccf16dde964903dcaefffa4eb8"
+          "inputs_sha256": "7f33ab3c705ebf9e9d1562ae59d488d6f5a99bcec67906ee4d359213bd2714ce"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_129_andnot_strong_weak_weak_down_down_scalar.sv",
@@ -32422,7 +32422,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "44dde827d2c97ef20431b6313884190f654b3f4d36e6211821f79baac6c6199b"
+          "inputs_sha256": "a0ac96bc3cb5f35a9bac4bad7f3ac09be11e81b2858bb38fae8e71ce3554ba3d"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_33_andnot_default_weak_down_up_vector.sv",
@@ -32435,7 +32435,7 @@
             "port_order": "up",
             "input_mode": "vector"
           },
-          "inputs_sha256": "769300af2c65585fa8c95657ecd0498d183879c7a0b7c36d77b6efe2ff483840"
+          "inputs_sha256": "e3ea4e723393765ef0bfcc6c50ee3528e9d7de5f2fc7a0c2f867d66771d30f3d"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_1_andnot_weak_strong_weak_up_down_vector.sv",
@@ -32448,7 +32448,7 @@
             "port_order": "down",
             "input_mode": "vector"
           },
-          "inputs_sha256": "6d2d287c271d5ba45e7db7700547e5554c16f92d24fbc0c2f21ab33ad74470df"
+          "inputs_sha256": "f853c41b63a3181a3e145d2ac3dc31c371c9356a69a0b8f3d28d3a9573c5334e"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_32_andnot_default_pull_down_up_vector.sv",
@@ -32461,7 +32461,7 @@
             "port_order": "up",
             "input_mode": "vector"
           },
-          "inputs_sha256": "2012219f27c398b0efdebfdf81eede0ffd5a147b621f462a5801a62201bab859"
+          "inputs_sha256": "f7e4b6c16d9cac1852c5210ff915e45dee71e6121216eb4105b80165a2227766"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_64_andnot_pull_pull_up_up_vector.sv",
@@ -32474,7 +32474,7 @@
             "port_order": "up",
             "input_mode": "vector"
           },
-          "inputs_sha256": "4281777e0a98c4c63b66afcff3146efaa5fb553f3756ead81354242e95622939"
+          "inputs_sha256": "6917ec29700243b783e4145c181f4497a1640130b4223bd0f818dd7f67baa4f0"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_33_andnot_weak_strong_pull_down_up_scalar.sv",
@@ -32487,7 +32487,7 @@
             "port_order": "up",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "b4b74d827e1db8cbd70b5cccc4e9060a9aa36309dba153e0e1ab7a4a1c379ed5"
+          "inputs_sha256": "4be5770fca536014fb07ff489ce5a2bf1ec3e303efd5cefeee062f4faa339a54"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_65_andnot_pull_strong_down_up_scalar.sv",
@@ -32500,7 +32500,7 @@
             "port_order": "up",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "d31479141786d200b470c7b6fa500de4d38ed155dbee4e6084cc43c35809015a"
+          "inputs_sha256": "a107acc92684e2abcc0180c4de2a4353722e943a6ca7c95c1a2f6f9ce33514d3"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_65_ornot_weak_strong_weak_down_down_vector.sv",
@@ -32513,7 +32513,7 @@
             "port_order": "down",
             "input_mode": "vector"
           },
-          "inputs_sha256": "e36d8767759f76b44d493529ab3ea673846121a9bdfeed7173838d3d951a18b2"
+          "inputs_sha256": "338fdfe978c547de0904aad0f843d03c34f2d3350b59da7ff1620d5e4f036a19"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_129_ornot_default_strong_down_up_scalar.sv",
@@ -32526,7 +32526,7 @@
             "port_order": "up",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "a89d03634d5b5e6ef2d69fc107ee24558aca6ef397f3ca4510e4712e0fcb9bc4"
+          "inputs_sha256": "7a6ef11b30a38e28d578934d63b4cb5e2e59a56957c3ff5e05db260e6ab31402"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_1_ornot_strong_weak_weak_down_up_scalar.sv",
@@ -32539,7 +32539,7 @@
             "port_order": "up",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "83045e53273c4d072ded11614aa82ff5f90693dd0beb0dd6563114502032749d"
+          "inputs_sha256": "388a8067f6addba95120cee763754f4ec36e84431cbc3baabb630a63f6621863"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_32_ornot_weak_strong_strong_down_down_scalar.sv",
@@ -32552,7 +32552,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "758f2a4db0dce1a1c36a48a56f8ac2c140c833827b411ab7d72fac6fa68fc5b0"
+          "inputs_sha256": "a14abc3f3d7531b823d6403d3fa54f8a7ba7f8fa0504344693b4af9697f891fc"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_33_ornot_strong_weak_pull_down_down_vector.sv",
@@ -32565,7 +32565,7 @@
             "port_order": "down",
             "input_mode": "vector"
           },
-          "inputs_sha256": "0ad5d78505bfd3f034918106fd13505fc10e14e82942f81dc45ce85fb8dd3098"
+          "inputs_sha256": "5cb9438a2519c9f8cee14bf1f9f4cd7dfaa75ab9e980f43d77924059a420db37"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_64_andnot_strong_weak_strong_down_down_scalar.sv",
@@ -32578,7 +32578,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "ab081145088699bdbe1b64eb98c945cab82fb9e9c43a2ae093d7c1e8b132ea23"
+          "inputs_sha256": "acaac6f3e89b8789cda157fcc8815b4913094646f58a89cde8e744156c51b254"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_129_andnot_pull_weak_down_down_vector.sv",
@@ -32591,7 +32591,7 @@
             "port_order": "down",
             "input_mode": "vector"
           },
-          "inputs_sha256": "45b3b4ee0e6f29310ee076ffe2300b59bf318ee6ed839fc0b1fa8a03cb96a811"
+          "inputs_sha256": "b287c04949f911292348ac26b4efab4bae97019be03656c98f6324c39dd594ef"
         },
         {
           "test": "tests/gen/ch29/test_gen_cross_udp_64_ornot_pull_weak_down_down_scalar.sv",
@@ -32604,7 +32604,7 @@
             "port_order": "down",
             "input_mode": "scalar"
           },
-          "inputs_sha256": "8e7a081f3a7422963cfb81b90969d32ea2123443cd8bb6843316517c1399a7f2"
+          "inputs_sha256": "884c0f8e2b4415a811024bde5d5ed3a26e396d5ccdeaf9d44cb515be49165e02"
         }
       ]
     },
@@ -63753,7 +63753,8 @@
         "route": [
           "port",
           "modport",
-          "hier"
+          "hier",
+          "virtual"
         ],
         "action": [
           "direct",
@@ -63778,7 +63779,7 @@
         ]
       },
       "constraints": [
-        "呼出し側はprogramかmoduleで、時刻5にinterfaceの変数xへ書く。書き方は直接の代入・interfaceのtask・#0の後に書くtask・void function・呼出し側のtaskを経由するinterfaceのtaskで、それぞれblockingかNBAで書く。interfaceへはポート・modport・階層名で届く。virtual interfaceはkirimasimが未実装なので、実装後に経路へ加える。xへ反応する設計側はalways・always_comb・連続代入・NBAのalwaysで、interfaceの中か、interfaceを受けるmoduleに置く。反応はyを書き、時刻1から待つ観測プロセスがyの変化を数え、その時点の進捗を記録する。進捗は書込みの前に1、#0の後に2とするので、moduleからblockingで書いた場合に限り、#0より先に動く反応が1を見る。moduleからの書込みの直後にyを読むと、4.7の割込みで値が定まらないので、その読取りはprogramの場合だけ置く。"
+        "呼出し側はprogramかmoduleで、時刻5にinterfaceの変数xへ書く。書き方は直接の代入・interfaceのtask・#0の後に書くtask・void function・呼出し側のtaskを経由するinterfaceのtaskで、それぞれblockingかNBAで書く。interfaceへはポート・modport・階層名・virtual interfaceで届く。virtual interfaceは時刻5の前にトップのinterfaceを代入する。xへ反応する設計側はalways・always_comb・連続代入・NBAのalwaysで、interfaceの中か、interfaceを受けるmoduleに置く。反応はyを書き、時刻1から待つ観測プロセスがyの変化を数え、その時点の進捗を記録する。進捗は書込みの前に1、#0の後に2とするので、moduleからblockingで書いた場合に限り、#0より先に動く反応が1を見る。moduleからの書込みの直後にyを読むと、4.7の割込みで値が定まらないので、その読取りはprogramの場合だけ置く。"
       ],
       "higher_strength_groups": [
         [
@@ -63803,12 +63804,12 @@
         ]
       ],
       "witness": "programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtask・void function・自身のtaskを経由して、ポート・modport・階層名からinterfaceの変数をblockingかNBAで書く。書いた直後・#0の後・1後の読取りと、interfaceか受け側のmoduleで反応するalways・always_comb・連続代入・NBAが見た進捗から、書込みと反応の領域群を確かめる。",
-      "legal_rows": 480,
-      "available_cases": 30,
-      "selected_cases": 30,
+      "legal_rows": 640,
+      "available_cases": 40,
+      "selected_cases": 40,
       "targets_by_strength": {
-        "2": 131,
-        "3": 82
+        "2": 146,
+        "3": 92
       },
       "mandatory_witnesses": [
         "tests/gen/ch24/test_gen_cross_progif_program_port_task_blocking_always_interface.sv",
@@ -63820,7 +63821,9 @@
         "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv",
         "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv",
         "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv",
-        "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv"
+        "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv",
+        "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv",
+        "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv"
       ],
       "selection": [
         {
@@ -63833,7 +63836,7 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "b75a410fee7207a9699e67b3869ee205042c98cd886133b2948c9784f9ea40e7"
+          "inputs_sha256": "da33554cdb0d670b811dbbf5fdb8391136b4ac175c3afdf5bb1025c532870e07"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_port_task_blocking_always_interface.sv",
@@ -63845,7 +63848,7 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "fd7f6d050a0b2d08b7263a0f870651e411ce3272829777951b787813ef24536a"
+          "inputs_sha256": "25dde33d6ba14834ca238b938107d86b0e00174807a2dcd0170542f035024432"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_delayed_nba_nba_module.sv",
@@ -63857,7 +63860,7 @@
             "reactor": "nba",
             "place": "module"
           },
-          "inputs_sha256": "b0fefff46c675b7ad1d9e1d15d3141b8bf8025c095912d620d905af2532b8b36"
+          "inputs_sha256": "1ec33baf2d21f3728ec8b4de3c49001fb67c4f5755441989d3925e12fd1c2afa"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_delayed_blocking_comb_module.sv",
@@ -63869,7 +63872,7 @@
             "reactor": "comb",
             "place": "module"
           },
-          "inputs_sha256": "4de2ce50770e2383edaa7b2c8ee54ca2c74258c57e85e828ad88510ea4d46283"
+          "inputs_sha256": "9501df2b065125ca6a63dcabbac36d834f5bf5ddd53f4c177718b1b98963c1ba"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_port_function_nba_assign_interface.sv",
@@ -63881,7 +63884,7 @@
             "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "ad95d6db8439ac71ae7365f9958a8efac8c4d6eeb44fa405f85905f8c0f3a6d6"
+          "inputs_sha256": "f98901ba3a7f83a6d6dc3697fdf44ac81d2712ccb3f9d795169615c08a778cca"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_function_blocking_nba_interface.sv",
@@ -63893,7 +63896,7 @@
             "reactor": "nba",
             "place": "interface"
           },
-          "inputs_sha256": "b9880b60d4bba5949fa04c878e871fea81a0b07ec23e18a0a650654d9af14bff"
+          "inputs_sha256": "bb2d24b59a07510d4822cf812b722fffdde2f95567f90c20354c98375f855aaa"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv",
@@ -63905,7 +63908,7 @@
             "reactor": "assign",
             "place": "module"
           },
-          "inputs_sha256": "db73e04bad76824636a8cf195d3ccd2645ea553bbadf53f63dd0bacb44970cf1"
+          "inputs_sha256": "0c8e1ef6e6ed9d52eb1140b9663cf93b10c14f31aeefcde8b1be66d1f1a6ee28"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv",
@@ -63917,7 +63920,7 @@
             "reactor": "always",
             "place": "module"
           },
-          "inputs_sha256": "21e4243f3d8d46aabe6fdbe5bf2de7228898c4a0c68af581251dcad25ab2937e"
+          "inputs_sha256": "f521fccb9103967375e95a47cf23f1631653f3c7696386ba9811f1caa7d22d57"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv",
@@ -63929,7 +63932,7 @@
             "reactor": "comb",
             "place": "interface"
           },
-          "inputs_sha256": "00b1e338308b83846030f66897f2b15c2be6845321b4158d1031614185576eb6"
+          "inputs_sha256": "40e528c6c19b612550934bdc5d56250a8a3ccd3d482093d0c81cb2f459d04d07"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv",
@@ -63941,7 +63944,31 @@
             "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "391ee613e8fca0708aaab0d5780dded9be72c6d36da36be58adb2e1ca5c5819d"
+          "inputs_sha256": "68c64ef0564f155e57add9b43beee615cd41874b2caf00f689580b6861b6f37c"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "virtual",
+            "action": "direct",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "f119ccfcd7098976519f67580d29a87a86581ae0ec6950b96f6df944400a5ab0"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "direct",
+            "write": "blocking",
+            "reactor": "comb",
+            "place": "module"
+          },
+          "inputs_sha256": "4be5c8a06be3dfe7e944f53e74d8ed51831b143ff0e1de60dc9f9e07dc1876c5"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_task_nba_comb_module.sv",
@@ -63953,7 +63980,7 @@
             "reactor": "comb",
             "place": "module"
           },
-          "inputs_sha256": "3f469b95e2d78e029e4d7bd5e63f5645b17559b212a87ae4ea45e624313e0105"
+          "inputs_sha256": "3d0ad65c31f1cb4aeb8ad47d4c66784b31354859d8e97d22a890dd17b4e3c2ce"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_port_wrapper_nba_nba_module.sv",
@@ -63965,7 +63992,19 @@
             "reactor": "nba",
             "place": "module"
           },
-          "inputs_sha256": "cce23865a21c6a8344d5b85db7a5004ca021abde483961cf2e4ba4383ca38b72"
+          "inputs_sha256": "beb6103ff8bc9b4975d4dc2afa5afc43235c7318d8c6e2f1761ce0b56eacaa50"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_task_nba_assign_module.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "task",
+            "write": "nba",
+            "reactor": "assign",
+            "place": "module"
+          },
+          "inputs_sha256": "d304bbd1ccd135fb72a06f44ad1cc9fe0703180a5991bba385efb235d1d6c2dc"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_function_blocking_always_module.sv",
@@ -63977,55 +64016,43 @@
             "reactor": "always",
             "place": "module"
           },
-          "inputs_sha256": "94a3df16a03296dbba79fb27973f04135b3fcbca3f1a7e458354c1be0f9de3de"
+          "inputs_sha256": "5c2980906f3203e27c7c716ab69dfcce01c83d37be226017a038d3522542df17"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_delayed_blocking_nba_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_delayed_blocking_nba_interface.sv",
           "values": {
             "caller": "program",
-            "route": "port",
+            "route": "virtual",
             "action": "delayed",
             "write": "blocking",
             "reactor": "nba",
             "place": "interface"
           },
-          "inputs_sha256": "c99fd4b2a11f4132b955b78ad1e91bd3087ad582ee36a7459e76a46b156da86c"
+          "inputs_sha256": "6eb04f3b609628ac412c534648f4fdb5118e40eacf7cfff88d9e1350b74c62c1"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_delayed_nba_assign_module.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_function_nba_comb_interface.sv",
           "values": {
             "caller": "module",
-            "route": "modport",
-            "action": "delayed",
-            "write": "nba",
-            "reactor": "assign",
-            "place": "module"
-          },
-          "inputs_sha256": "e58f51f8a3865d06db544771169f0de66fc70f5efdd598e1f54b3388767a56e0"
-        },
-        {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_function_nba_comb_interface.sv",
-          "values": {
-            "caller": "module",
-            "route": "port",
+            "route": "virtual",
             "action": "function",
             "write": "nba",
             "reactor": "comb",
             "place": "interface"
           },
-          "inputs_sha256": "f6ca677f7e8ef5953a5d395d5ad182c4448bc15b9a757955bc380354aab2e460"
+          "inputs_sha256": "0d1c5ea0acedc822d907afce39db3414c573d1919e0792a7a049175e2b5bbde2"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_wrapper_nba_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_wrapper_nba_always_interface.sv",
           "values": {
             "caller": "program",
-            "route": "port",
+            "route": "virtual",
             "action": "wrapper",
             "write": "nba",
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "c0a640d1b7a534a3651f0ea7e0d9085c06e0b49a0915209edc0317633a747f18"
+          "inputs_sha256": "8bd758fc4d4f87858e9082e52672938c5e7dbca335aa83c129eb6705ebece931"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_direct_nba_assign_interface.sv",
@@ -64037,43 +64064,31 @@
             "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "e3e018519ac17c3697d24b876828a334a3182232a5f6792a7247d70fde895a05"
+          "inputs_sha256": "604ca5612b4931a78884d02f5ac37d6c27ee511d6570cb69b53d52c02c3f4f6a"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_task_nba_assign_interface.sv",
-          "values": {
-            "caller": "module",
-            "route": "hier",
-            "action": "task",
-            "write": "nba",
-            "reactor": "assign",
-            "place": "interface"
-          },
-          "inputs_sha256": "660760cdef4bd5f0931ecab34beae24613050635bd50a6ede4a7887e2a948536"
-        },
-        {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_direct_blocking_nba_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_delayed_nba_always_interface.sv",
           "values": {
             "caller": "module",
             "route": "port",
-            "action": "direct",
-            "write": "blocking",
-            "reactor": "nba",
+            "action": "delayed",
+            "write": "nba",
+            "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "1d23a13bee85d9f82060ec7145ae5d769934d0c8dc693e7e6ca2a099475d2196"
+          "inputs_sha256": "5abc0dce484a8debf22fc2ff6664176030c83fa046b9028ba259f20aee23f75b"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_delayed_blocking_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_delayed_blocking_assign_interface.sv",
           "values": {
             "caller": "program",
             "route": "modport",
             "action": "delayed",
             "write": "blocking",
-            "reactor": "always",
+            "reactor": "assign",
             "place": "interface"
           },
-          "inputs_sha256": "05365e3823d0cab92f8d6e8bd12e115ad329ca281e8a55370ec86c81703c5787"
+          "inputs_sha256": "b68f2509fe42cd04784edae66a5059537b9a269c87f789fa82214b437c7dd51e"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_task_blocking_nba_interface.sv",
@@ -64085,31 +64100,43 @@
             "reactor": "nba",
             "place": "interface"
           },
-          "inputs_sha256": "536801c1f78912cc3c296f2a590ecc0ebfbc032f22f2b4eba8ca6ba0661bdd6a"
+          "inputs_sha256": "fb7b6c268ddcee048e0eb371137f3905acaccafd2c948bd5950d31b3b1a9845e"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_wrapper_blocking_comb_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_wrapper_blocking_comb_interface.sv",
           "values": {
             "caller": "program",
-            "route": "hier",
+            "route": "port",
             "action": "wrapper",
             "write": "blocking",
             "reactor": "comb",
             "place": "interface"
           },
-          "inputs_sha256": "9d35e535b5d1eda64a40c6d1ca83b76dceaca2d61a8f3c121bc16dd013254165"
+          "inputs_sha256": "973ff96761b1e6cedaa02f49e7b24cac43b233e0ff14867f25243cfa9348f8b6"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_nba_interface.sv",
           "values": {
             "caller": "program",
             "route": "modport",
             "action": "direct",
             "write": "blocking",
+            "reactor": "nba",
+            "place": "interface"
+          },
+          "inputs_sha256": "01bce3575acf01d5a2bc37db7a9b06731eb36165d1801ac88dea8a38f55ef911"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_port_delayed_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "port",
+            "action": "delayed",
+            "write": "blocking",
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "503ae022551a4eddf821c424896050b52bb0defd729d980f1fff45bc4007b9ac"
+          "inputs_sha256": "72b2fa43b65d5fb5057acfde293217bb1ce84ef42f09f1a8a759410f143719a2"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_program_modport_function_blocking_always_interface.sv",
@@ -64121,19 +64148,67 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "97f4b2d6b975295c22c6f239c181eac48c09f63e0485ac59119ebc0d346c536b"
+          "inputs_sha256": "7e94f2d89c2b65dfac20dc7fcf38a66d7442535d48ef98de5f5403da94abba5d"
         },
         {
-          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_delayed_blocking_always_interface.sv",
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_hier_wrapper_blocking_always_interface.sv",
           "values": {
-            "caller": "module",
-            "route": "port",
-            "action": "delayed",
+            "caller": "program",
+            "route": "hier",
+            "action": "wrapper",
             "write": "blocking",
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "719f1a26fdc052f0b04893db3d879a989287d7d9b8a3a1a9f22b34f88d71377e"
+          "inputs_sha256": "8049ce9628b4dc390d1e23733b89dec84ad77b052bcbaf5835f46ff21cc90f53"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_task_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "virtual",
+            "action": "task",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "8e4b7b1b3bcf245c78010e7cf555d7d1df8018989e9ee7cbf2b5a3c899e9ea97"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_program_virtual_function_blocking_always_interface.sv",
+          "values": {
+            "caller": "program",
+            "route": "virtual",
+            "action": "function",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "61b5f4f1be573775e80155e29771c0b6da4c621da8068bbdf111631a89c93c93"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_direct_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "port",
+            "action": "direct",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "c80ef7f4d2ec0fb3b60222c93f6073ba164f4dbdaa1ec9e14725304987ed85fe"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_port_function_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "port",
+            "action": "function",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "c9df6aac0daf34a468685219b8e0cb265fa05baf600ac36ad1dd0442e1c21369"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_task_blocking_always_interface.sv",
@@ -64145,7 +64220,19 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "ecf553b3ddbfbbef0bf16a5d528202948121d624f1f416e9c44faf826e8b1ca8"
+          "inputs_sha256": "c06b9e86229d22c37c8ca646fe77d57c7c8c2335781a9889c1ff62c10a7ddde9"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_delayed_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "modport",
+            "action": "delayed",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "d903b58a0ebbeb0e2defc5897d7f967d708a2be082bb159137d86863471b05d6"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_modport_wrapper_blocking_always_interface.sv",
@@ -64157,7 +64244,7 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "2c8b9efddd6e7e5571da5b82cbe938b7e076c0b788e86490a83c7879a8a5c98f"
+          "inputs_sha256": "35195d20af09942c80a79e3493d0ffa7d46e06979c03374b1519e7279f7a33a2"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_direct_blocking_always_interface.sv",
@@ -64169,7 +64256,19 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "130bdde1e58a9de7a4ed89984718b9e7e11eeb68829d95f0f926fcd4b7a98fcd"
+          "inputs_sha256": "75ca49fc9505a216acc662a155bed76e6a3770446dd2578bc965e47afa3abc2e"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_task_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "hier",
+            "action": "task",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "318de31c37f88f63a623a1ea6acc137d8685702e0d7fddc89df43958d26a45dc"
         },
         {
           "test": "tests/gen/ch24/test_gen_cross_progif_module_hier_function_blocking_always_interface.sv",
@@ -64181,7 +64280,31 @@
             "reactor": "always",
             "place": "interface"
           },
-          "inputs_sha256": "839cc6561e77fdfe5ec6f89ed5f02ad0fd8fa239bf5177419fff04874456dd63"
+          "inputs_sha256": "61c8117312c20eef0bcd16ea611ea24ded4dd39792378346d13d59373aa36379"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_delayed_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "delayed",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "395524d9a6b95df96e676a666c8ddff4aa403ce0d0921c2c2582b9a5f6416e32"
+        },
+        {
+          "test": "tests/gen/ch24/test_gen_cross_progif_module_virtual_wrapper_blocking_always_interface.sv",
+          "values": {
+            "caller": "module",
+            "route": "virtual",
+            "action": "wrapper",
+            "write": "blocking",
+            "reactor": "always",
+            "place": "interface"
+          },
+          "inputs_sha256": "36a522bf8fe3a9644ed5f9e4aca6db6d5dc4a1f1cffd4428d1643183629fe528"
         }
       ]
     },
@@ -65211,8 +65334,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build 76eee0624130",
-      "generated_at": "2026-12-01T09:58:09.753704+00:00",
+      "version": "private build 6fb5a810a85b",
+      "generated_at": "2026-12-02T16:29:36.425068+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -66752,8 +66875,8 @@
         },
         "udp_array_strength": {
           "case_statuses": {
-            "pass": 0,
-            "fail": 25,
+            "pass": 25,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -66761,26 +66884,26 @@
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 182,
               "total": 182,
-              "missing": 182
+              "missing": 0
             },
             "3": {
-              "passed": 0,
+              "passed": 80,
               "total": 80,
-              "missing": 80
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "fail"
+            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "pass",
+            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "pass",
+            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "pass",
+            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "pass",
+            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "pass",
+            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "generated_udp_state": {
           "case_statuses": {
@@ -68659,7 +68782,7 @@
         },
         "program_interface_regions": {
           "case_statuses": {
-            "pass": 30,
+            "pass": 40,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
@@ -68668,13 +68791,13 @@
           },
           "coverage": {
             "2": {
-              "passed": 131,
-              "total": 131,
+              "passed": 146,
+              "total": 146,
               "missing": 0
             },
             "3": {
-              "passed": 82,
-              "total": 82,
+              "passed": 92,
+              "total": 92,
               "missing": 0
             }
           },
@@ -68688,7 +68811,9 @@
             "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv": "pass",
-            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass"
+            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv": "pass"
           },
           "provenance_problem": "",
           "complete": true
@@ -68762,8 +68887,8 @@
     {
       "source": "results/icarus.json",
       "simulator": "icarus",
-      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e)",
-      "generated_at": "2026-12-01T09:39:17.458030+00:00",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1368-gf8b324c8)",
+      "generated_at": "2026-12-02T16:02:09.438715+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -69116,28 +69241,28 @@
         },
         "unpacked_array_copy": {
           "case_statuses": {
-            "pass": 26,
+            "pass": 30,
             "fail": 0,
-            "known": 10,
+            "known": 6,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 107,
+              "passed": 122,
               "total": 148,
-              "missing": 41
+              "missing": 26
             },
             "3": {
-              "passed": 30,
+              "passed": 38,
               "total": 52,
-              "missing": 22
+              "missing": 14
             }
           },
           "mandatory_witnesses": {
             "tests/gen/ch7/test_gen_cross_array_w129_s_l_da_z_s.sv": "known",
-            "tests/gen/ch7/test_gen_cross_array_w65_u_b_ad_x_w.sv": "known",
+            "tests/gen/ch7/test_gen_cross_array_w65_u_b_ad_x_w.sv": "pass",
             "tests/gen/ch7/test_gen_cross_array_w33_s_b_dd_k_w.sv": "pass"
           },
           "provenance_problem": "",
@@ -70863,23 +70988,23 @@
         },
         "sdf_conditional_paths": {
           "case_statuses": {
-            "pass": 6,
+            "pass": 9,
             "fail": 0,
-            "known": 12,
+            "known": 9,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 73,
+              "passed": 90,
               "total": 109,
-              "missing": 36
+              "missing": 19
             },
             "3": {
-              "passed": 19,
+              "passed": 27,
               "total": 46,
-              "missing": 27
+              "missing": 19
             }
           },
           "mandatory_witnesses": {
@@ -70888,7 +71013,7 @@
             "tests/gen/ch32/test_gen_cross_sdfpath_plain_absolute_fall_cell_g_high_opposite.sv": "pass",
             "tests/gen/ch32/test_gen_cross_sdfpath_cond_absolute_rise_cell_v_low_same.sv": "pass",
             "tests/gen/ch32/test_gen_cross_sdfpath_cond_increment_balanced_parent_g_high_opposite.sv": "known",
-            "tests/gen/ch32/test_gen_cross_sdfpath_else_absolute_balanced_parent_v_low_opposite.sv": "known",
+            "tests/gen/ch32/test_gen_cross_sdfpath_else_absolute_balanced_parent_v_low_opposite.sv": "pass",
             "tests/gen/ch32/test_gen_cross_sdfpath_else_increment_fall_cell_g_high_same.sv": "known"
           },
           "provenance_problem": "",
@@ -72212,21 +72337,21 @@
           "case_statuses": {
             "pass": 15,
             "fail": 0,
-            "known": 15,
+            "known": 25,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 103,
-              "total": 131,
-              "missing": 28
+              "passed": 102,
+              "total": 146,
+              "missing": 44
             },
             "3": {
-              "passed": 49,
-              "total": 82,
-              "missing": 33
+              "passed": 43,
+              "total": 92,
+              "missing": 49
             }
           },
           "mandatory_witnesses": {
@@ -72239,7 +72364,9 @@
             "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv": "known",
             "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv": "known",
-            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass"
+            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv": "known",
+            "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv": "known"
           },
           "provenance_problem": "",
           "complete": false
@@ -72313,8 +72440,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0",
-      "generated_at": "2026-12-01T09:34:15.695556+00:00",
+      "version": "kirimasim 0.4.0 (commit 5ff8a0ed5f29), built with GNU 13.3.0",
+      "generated_at": "2026-12-02T16:29:16.391652+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -73375,31 +73502,31 @@
         },
         "class_method_reference": {
           "case_statuses": {
-            "pass": 18,
+            "pass": 34,
             "fail": 0,
             "known": 0,
-            "unsupported": 18,
+            "unsupported": 2,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 135,
+              "passed": 197,
               "total": 202,
-              "missing": 67
+              "missing": 5
             },
             "3": {
-              "passed": 39,
+              "passed": 91,
               "total": 99,
-              "missing": 60
+              "missing": 8
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch8/test_gen_cross_class_method_1_bit_known_direct_function_ref_3.sv": "unsupported",
+            "tests/gen/ch8/test_gen_cross_class_method_1_bit_known_direct_function_ref_3.sv": "pass",
             "tests/gen/ch8/test_gen_cross_class_method_129_logic_z_base_virtual_task_const_ref_3.sv": "unsupported",
             "tests/gen/ch8/test_gen_cross_class_method_65_logic_x_base_nonvirtual_function_input_1.sv": "pass",
-            "tests/gen/ch8/test_gen_cross_class_method_33_bit_x_base_virtual_function_ref_0.sv": "unsupported",
-            "tests/gen/ch8/test_gen_cross_class_method_32_logic_known_base_nonvirtual_task_ref_3.sv": "unsupported",
+            "tests/gen/ch8/test_gen_cross_class_method_33_bit_x_base_virtual_function_ref_0.sv": "pass",
+            "tests/gen/ch8/test_gen_cross_class_method_32_logic_known_base_nonvirtual_task_ref_3.sv": "pass",
             "tests/gen/ch8/test_gen_cross_class_method_64_logic_known_direct_task_input_1.sv": "pass"
           },
           "provenance_problem": "",
@@ -73951,9 +74078,9 @@
         "mailbox_class_alias": {
           "case_statuses": {
             "pass": 0,
-            "fail": 0,
+            "fail": 27,
             "known": 0,
-            "unsupported": 36,
+            "unsupported": 9,
             "stale": 0,
             "not_run": 0
           },
@@ -73970,14 +74097,14 @@
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch15/test_gen_cross_mailbox_1_bit_known_typed_get_before_bounded_object.sv": "unsupported",
-            "tests/gen/ch15/test_gen_cross_mailbox_129_logic_known_typed_peek_both_unbounded_null.sv": "unsupported",
-            "tests/gen/ch15/test_gen_cross_mailbox_65_logic_known_typed_try_get_after_bounded_null.sv": "unsupported",
-            "tests/gen/ch15/test_gen_cross_mailbox_33_bit_known_typed_try_peek_both_bounded_object.sv": "unsupported",
-            "tests/gen/ch15/test_gen_cross_mailbox_32_logic_known_typed_get_after_unbounded_object.sv": "unsupported",
-            "tests/gen/ch15/test_gen_cross_mailbox_64_bit_known_typed_peek_before_bounded_null.sv": "unsupported",
+            "tests/gen/ch15/test_gen_cross_mailbox_1_bit_known_typed_get_before_bounded_object.sv": "fail",
+            "tests/gen/ch15/test_gen_cross_mailbox_129_logic_known_typed_peek_both_unbounded_null.sv": "fail",
+            "tests/gen/ch15/test_gen_cross_mailbox_65_logic_known_typed_try_get_after_bounded_null.sv": "fail",
+            "tests/gen/ch15/test_gen_cross_mailbox_33_bit_known_typed_try_peek_both_bounded_object.sv": "fail",
+            "tests/gen/ch15/test_gen_cross_mailbox_32_logic_known_typed_get_after_unbounded_object.sv": "fail",
+            "tests/gen/ch15/test_gen_cross_mailbox_64_bit_known_typed_peek_before_bounded_null.sv": "fail",
             "tests/gen/ch15/test_gen_cross_mailbox_129_logic_z_typeless_try_peek_both_unbounded_null.sv": "unsupported",
-            "tests/gen/ch15/test_gen_cross_mailbox_65_bit_x_typed_try_get_before_bounded_object.sv": "unsupported",
+            "tests/gen/ch15/test_gen_cross_mailbox_65_bit_x_typed_try_get_before_bounded_object.sv": "fail",
             "tests/gen/ch15/test_gen_cross_mailbox_33_logic_x_typeless_try_get_after_bounded_null.sv": "unsupported"
           },
           "provenance_problem": "",
@@ -74080,9 +74207,9 @@
         "associative_array_queries": {
           "case_statuses": {
             "pass": 0,
-            "fail": 0,
+            "fail": 18,
             "known": 0,
-            "unsupported": 18,
+            "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
@@ -74099,10 +74226,10 @@
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch20/test_gen_cross_assocquery_4_unsigned_compact_ascending_low_implicit.sv": "unsupported",
-            "tests/gen/ch20/test_gen_cross_assocquery_33_unsigned_extreme_descending_high_explicit.sv": "unsupported",
-            "tests/gen/ch20/test_gen_cross_assocquery_8_signed_extreme_zigzag_middle_implicit.sv": "unsupported",
-            "tests/gen/ch20/test_gen_cross_assocquery_33_signed_compact_descending_low_explicit.sv": "unsupported"
+            "tests/gen/ch20/test_gen_cross_assocquery_4_unsigned_compact_ascending_low_implicit.sv": "fail",
+            "tests/gen/ch20/test_gen_cross_assocquery_33_unsigned_extreme_descending_high_explicit.sv": "fail",
+            "tests/gen/ch20/test_gen_cross_assocquery_8_signed_extreme_zigzag_middle_implicit.sv": "fail",
+            "tests/gen/ch20/test_gen_cross_assocquery_33_signed_compact_descending_low_explicit.sv": "fail"
           },
           "provenance_problem": "",
           "complete": false
@@ -74199,33 +74326,33 @@
         },
         "class_array_shallow_copy": {
           "case_statuses": {
-            "pass": 6,
+            "pass": 18,
             "fail": 0,
             "known": 0,
-            "unsupported": 12,
+            "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 67,
+              "passed": 108,
               "total": 108,
-              "missing": 41
+              "missing": 0
             },
             "3": {
-              "passed": 21,
+              "passed": 60,
               "total": 60,
-              "missing": 39
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
             "tests/gen/ch8/test_gen_cross_class_array_fixed_33_3_last_shallow_copy_element.sv": "pass",
-            "tests/gen/ch8/test_gen_cross_class_array_dynamic_8_3_last_shallow_copy_resize.sv": "unsupported",
-            "tests/gen/ch8/test_gen_cross_class_array_queue_1_1_first_alias_source_resize.sv": "unsupported",
-            "tests/gen/ch8/test_gen_cross_class_array_dynamic_33_1_last_shallow_source_element.sv": "unsupported"
+            "tests/gen/ch8/test_gen_cross_class_array_dynamic_8_3_last_shallow_copy_resize.sv": "pass",
+            "tests/gen/ch8/test_gen_cross_class_array_queue_1_1_first_alias_source_resize.sv": "pass",
+            "tests/gen/ch8/test_gen_cross_class_array_dynamic_33_1_last_shallow_source_element.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "dpi_openarray_shape": {
           "case_statuses": {
@@ -75761,8 +75888,8 @@
         },
         "program_interface_regions": {
           "case_statuses": {
-            "pass": 30,
-            "fail": 0,
+            "pass": 32,
+            "fail": 8,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -75770,14 +75897,14 @@
           },
           "coverage": {
             "2": {
-              "passed": 131,
-              "total": 131,
-              "missing": 0
+              "passed": 137,
+              "total": 146,
+              "missing": 9
             },
             "3": {
-              "passed": 82,
-              "total": 82,
-              "missing": 0
+              "passed": 76,
+              "total": 92,
+              "missing": 16
             }
           },
           "mandatory_witnesses": {
@@ -75790,10 +75917,12 @@
             "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv": "pass",
-            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass"
+            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": true
+          "complete": false
         },
         "simulation_end_sources": {
           "case_statuses": {
@@ -75864,8 +75993,8 @@
     {
       "source": "results/lyra.json",
       "simulator": "lyra",
-      "version": "Lyra (commit c5472293f928)",
-      "generated_at": "2026-12-01T11:57:00.793512+00:00",
+      "version": "Lyra (commit 58d74fe4ea72)",
+      "generated_at": "2026-12-02T17:38:51.517653+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -79312,8 +79441,8 @@
         },
         "program_interface_regions": {
           "case_statuses": {
-            "pass": 30,
-            "fail": 0,
+            "pass": 37,
+            "fail": 3,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -79321,30 +79450,32 @@
           },
           "coverage": {
             "2": {
-              "passed": 131,
-              "total": 131,
-              "missing": 0
+              "passed": 144,
+              "total": 146,
+              "missing": 2
             },
             "3": {
-              "passed": 82,
-              "total": 82,
-              "missing": 0
+              "passed": 88,
+              "total": 92,
+              "missing": 4
             }
           },
           "mandatory_witnesses": {
             "tests/gen/ch24/test_gen_cross_progif_program_port_task_blocking_always_interface.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_module_port_task_blocking_always_interface.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_hier_delayed_nba_nba_module.sv": "pass",
-            "tests/gen/ch24/test_gen_cross_progif_module_hier_delayed_blocking_comb_module.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_module_hier_delayed_blocking_comb_module.sv": "fail",
             "tests/gen/ch24/test_gen_cross_progif_program_port_function_nba_assign_interface.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_module_modport_function_blocking_nba_interface.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv": "pass",
-            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass"
+            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": true
+          "complete": false
         },
         "simulation_end_sources": {
           "case_statuses": {
@@ -79415,14 +79546,14 @@
     {
       "source": "results/verilator.json",
       "simulator": "verilator",
-      "version": "Verilator 5.055 devel rev v5.054-470-ge1f0587c",
-      "generated_at": "2026-12-01T09:52:02.930055+00:00",
+      "version": "Verilator 5.055 devel rev v5.054-496-g7d52d0d6",
+      "generated_at": "2026-12-02T18:54:31.052642+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
-            "pass": 318,
+            "pass": 325,
             "fail": 0,
-            "known": 7,
+            "known": 0,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
@@ -82322,23 +82453,23 @@
         },
         "force_release_visibility": {
           "case_statuses": {
-            "pass": 47,
+            "pass": 48,
             "fail": 0,
-            "known": 25,
+            "known": 24,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 184,
+              "passed": 188,
               "total": 228,
-              "missing": 44
+              "missing": 40
             },
             "3": {
-              "passed": 47,
+              "passed": 48,
               "total": 72,
-              "missing": 25
+              "missing": 24
             }
           },
           "mandatory_witnesses": {
@@ -82863,22 +82994,22 @@
         },
         "program_interface_regions": {
           "case_statuses": {
-            "pass": 20,
+            "pass": 26,
             "fail": 0,
-            "known": 10,
+            "known": 14,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 123,
-              "total": 131,
+              "passed": 138,
+              "total": 146,
               "missing": 8
             },
             "3": {
-              "passed": 60,
-              "total": 82,
+              "passed": 70,
+              "total": 92,
               "missing": 22
             }
           },
@@ -82892,7 +83023,9 @@
             "tests/gen/ch24/test_gen_cross_progif_program_modport_wrapper_blocking_assign_module.sv": "known",
             "tests/gen/ch24/test_gen_cross_progif_module_modport_direct_nba_always_module.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progif_program_port_direct_blocking_comb_interface.sv": "known",
-            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass"
+            "tests/gen/ch24/test_gen_cross_progif_module_hier_wrapper_blocking_assign_interface.sv": "pass",
+            "tests/gen/ch24/test_gen_cross_progif_program_virtual_direct_blocking_always_interface.sv": "known",
+            "tests/gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module.sv": "pass"
           },
           "provenance_problem": "",
           "complete": false

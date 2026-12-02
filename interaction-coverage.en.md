@@ -6,9 +6,9 @@
 
 This report is only for registered finite models. The coverage of the requirements and the combination of all languages is not the same. The coverage on the plan and the confirmation of the pass based on the execution result are divided. The existing test is not reduced. A reduction in selected case count is not a measured reduction in runtime.
 
-For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/docs/interaction-verification.en.md).
+For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/240091193208c0bbe5d44ea88bb5fd129d061d12/docs/interaction-verification.en.md).
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/974102c4aa2ee6ab28802d19aea24a26913f2c3b/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/240091193208c0bbe5d44ea88bb5fd129d061d12/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/240091193208c0bbe5d44ea88bb5fd129d061d12/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2276,23 +2276,23 @@ Constraints: A program instance is one of an implicit instance of a program nest
 
 ## program_interface_regions / model 1
 
-- The number of combinations satisfying the constraint is 480.
-- Existing and new tests available: 30.
-- Selected cases for focused execution: 30.
-- Mandatory cases retained individually: 10.
-- Planned 2-factor coverage: 131/131.
-- Planned 3-factor coverage: 82/82.
+- The number of combinations satisfying the constraint is 640.
+- Existing and new tests available: 40.
+- Selected cases for focused execution: 40.
+- Mandatory cases retained individually: 12.
+- Planned 2-factor coverage: 146/146.
+- Planned 3-factor coverage: 92/92.
 
 At time 5 a program or a module writes a variable of an interface with a blocking or NBA assignment, directly, from an interface task, from a task that writes after # 0, from a void function or through its own task, reaching it through a port, a modport or a hierarchical name. The reads right after the write, after # 0 and 1 later, and the progress seen by an always, always_comb, continuous assignment or NBA reaction in the interface or in a module that takes it, show the region sets of the write and of the reaction.
 
 - caller: program, module。
-- route: port, modport, hier。
+- route: port, modport, hier, virtual。
 - action: direct, task, delayed, function, wrapper。
 - write: blocking, nba。
 - reactor: always, comb, assign, nba。
 - place: interface, module。
 
-Constraints: The caller is a program or a module, and it writes the interface variable x at time 5. It writes directly, from an interface task, from an interface task that writes after # 0, from a void function, or from an interface task called through a task of the caller, each with a blocking or NBA assignment. The interface is reached through a port, a modport or a hierarchical name. A virtual interface is left out of the routes because kirimasim has not implemented it, and is added once it is implemented. The design side that reacts to x is an always, always_comb, continuous assignment or NBA always procedure, in the interface or in a module that takes the interface. The reaction writes y, and an observer that waits from time 1 counts the changes of y and records the progress at that moment. The progress is 1 before the write and 2 after # 0, so only for a blocking write from a module does the reaction, which runs before # 0, see 1. Reading y right after a write from a module would give an undetermined value because of the interruption of 4.7, so that read is placed only for a program.
+Constraints: The caller is a program or a module, and it writes the interface variable x at time 5. It writes directly, from an interface task, from an interface task that writes after # 0, from a void function, or from an interface task called through a task of the caller, each with a blocking or NBA assignment. The interface is reached through a port, a modport, a hierarchical name or a virtual interface. The virtual interface is assigned the interface instance of the top module before time 5. The design side that reacts to x is an always, always_comb, continuous assignment or NBA always procedure, in the interface or in a module that takes the interface. The reaction writes y, and an observer that waits from time 1 counts the changes of y and records the progress at that moment. The progress is 1 before the write and 2 after # 0, so only for a blocking write from a module does the reaction, which runs before # 0, see 1. Reading y right after a write from a module would give an undetermined value because of the interruption of 4.7, so that read is placed only for a program.
 
 ## simulation_end_sources / model 1
 
@@ -2337,8 +2337,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build 76eee0624130.
-- Execution timestamp: 2026-12-01T09:58:09.753704+00:00.
+- Environment: private build 6fb5a810a85b.
+- Execution timestamp: 2026-12-02T16:29:36.425068+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2590,10 +2590,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 6/6.
   - Case statuses: pass=41, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - udp_array_strength:
-  - The confirmed combination of the 2 factor: 0/182.
-  - The confirmed combination of the 3 factor: 0/80.
-  - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=25, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 182/182.
+  - The confirmed combination of the 3 factor: 80/80.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=25, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 165/165.
   - The confirmed combination of the 3 factor: 68/68.
@@ -2881,10 +2881,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 6/6.
   - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 131/131.
-  - The confirmed combination of the 3 factor: 82/82.
-  - Mandatory case: 10/10.
-  - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 146/146.
+  - The confirmed combination of the 3 factor: 92/92.
+  - Mandatory case: 12/12.
+  - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 110/110.
   - The confirmed combination of the 3 factor: 95/95.
@@ -2897,8 +2897,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1307-g837b0c0e).
-- Execution timestamp: 2026-12-01T09:39:17.458030+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1368-gf8b324c8).
+- Execution timestamp: 2026-12-02T16:02:09.438715+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2961,10 +2961,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 3/5.
   - Case statuses: pass=34, fail=0, known=2, unsupported=0, stale=0, not_run=0.
 - unpacked_array_copy:
-  - The confirmed combination of the 2 factor: 107/148.
-  - The confirmed combination of the 3 factor: 30/52.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=26, fail=0, known=10, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 122/148.
+  - The confirmed combination of the 3 factor: 38/52.
+  - Mandatory case: 2/3.
+  - Case statuses: pass=30, fail=0, known=6, unsupported=0, stale=0, not_run=0.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 285/285.
   - The confirmed combination of the 3 factor: 108/108.
@@ -3240,10 +3240,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=16, unsupported=0, stale=0, not_run=0.
 - sdf_conditional_paths:
-  - The confirmed combination of the 2 factor: 73/109.
-  - The confirmed combination of the 3 factor: 19/46.
-  - Mandatory case: 4/7.
-  - Case statuses: pass=6, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 90/109.
+  - The confirmed combination of the 3 factor: 27/46.
+  - Mandatory case: 5/7.
+  - Case statuses: pass=9, fail=0, known=9, unsupported=0, stale=0, not_run=0.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
@@ -3441,10 +3441,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 103/131.
-  - The confirmed combination of the 3 factor: 49/82.
-  - Mandatory case: 5/10.
-  - Case statuses: pass=15, fail=0, known=15, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 102/146.
+  - The confirmed combination of the 3 factor: 43/92.
+  - Mandatory case: 5/12.
+  - Case statuses: pass=15, fail=0, known=25, unsupported=0, stale=0, not_run=0.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 98/110.
   - The confirmed combination of the 3 factor: 84/95.
@@ -3457,8 +3457,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.3.0 (commit 5ae30099481d), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-01T09:34:15.695556+00:00.
+- Environment: kirimasim 0.4.0 (commit 5ff8a0ed5f29), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-02T16:29:16.391652+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3635,10 +3635,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 6/6.
   - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - class_method_reference:
-  - The confirmed combination of the 2 factor: 135/202.
-  - The confirmed combination of the 3 factor: 39/99.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=18, fail=0, known=0, unsupported=18, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 197/202.
+  - The confirmed combination of the 3 factor: 91/99.
+  - Mandatory case: 5/6.
+  - Case statuses: pass=34, fail=0, known=0, unsupported=2, stale=0, not_run=0.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 161/161.
   - The confirmed combination of the 3 factor: 120/120.
@@ -3728,7 +3728,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=36, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=27, known=0, unsupported=9, stale=0, not_run=0.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
@@ -3748,7 +3748,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=18, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
@@ -3765,10 +3765,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 4/4.
   - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - class_array_shallow_copy:
-  - The confirmed combination of the 2 factor: 67/108.
-  - The confirmed combination of the 3 factor: 21/60.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=6, fail=0, known=0, unsupported=12, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 108/108.
+  - The confirmed combination of the 3 factor: 60/60.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
@@ -4001,10 +4001,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 5/6.
   - Case statuses: pass=20, fail=4, known=0, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 131/131.
-  - The confirmed combination of the 3 factor: 82/82.
-  - Mandatory case: 10/10.
-  - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 137/146.
+  - The confirmed combination of the 3 factor: 76/92.
+  - Mandatory case: 12/12.
+  - Case statuses: pass=32, fail=8, known=0, unsupported=0, stale=0, not_run=0.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 110/110.
   - The confirmed combination of the 3 factor: 95/95.
@@ -4017,8 +4017,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit c5472293f928).
-- Execution timestamp: 2026-12-01T11:57:00.793512+00:00.
+- Environment: Lyra (commit 58d74fe4ea72).
+- Execution timestamp: 2026-12-02T17:38:51.517653+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4561,10 +4561,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 5/6.
   - Case statuses: pass=20, fail=4, known=0, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 131/131.
-  - The confirmed combination of the 3 factor: 82/82.
-  - Mandatory case: 10/10.
-  - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 144/146.
+  - The confirmed combination of the 3 factor: 88/92.
+  - Mandatory case: 11/12.
+  - Case statuses: pass=37, fail=3, known=0, unsupported=0, stale=0, not_run=0.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 110/110.
   - The confirmed combination of the 3 factor: 95/95.
@@ -4577,14 +4577,14 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-470-ge1f0587c.
-- Execution timestamp: 2026-12-01T09:52:02.930055+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-496-g7d52d0d6.
+- Execution timestamp: 2026-12-02T18:54:31.052642+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
   - The confirmed combination of the 3 factor: 51/51.
   - Individual mandatory cases: No objects.
-  - Case statuses: pass=318, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=325, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - nba_capture:
   - The confirmed combination of the 2 factor: 104/162.
   - The confirmed combination of the 3 factor: 18/44.
@@ -5044,10 +5044,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 9/9.
   - Case statuses: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - force_release_visibility:
-  - The confirmed combination of the 2 factor: 184/228.
-  - The confirmed combination of the 3 factor: 47/72.
+  - The confirmed combination of the 2 factor: 188/228.
+  - The confirmed combination of the 3 factor: 48/72.
   - Mandatory case: 6/8.
-  - Case statuses: pass=47, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=48, fail=0, known=24, unsupported=0, stale=0, not_run=0.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 71/177.
   - Mandatory case: 1/25.
@@ -5121,10 +5121,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 123/131.
-  - The confirmed combination of the 3 factor: 60/82.
-  - Mandatory case: 6/10.
-  - Case statuses: pass=20, fail=0, known=10, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 138/146.
+  - The confirmed combination of the 3 factor: 70/92.
+  - Mandatory case: 7/12.
+  - Case statuses: pass=26, fail=0, known=14, unsupported=0, stale=0, not_run=0.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 62/110.
   - The confirmed combination of the 3 factor: 36/95.
