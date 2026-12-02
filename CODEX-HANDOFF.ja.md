@@ -11,7 +11,7 @@
 
 ## 現在の状態
 
-- スイート全体は 23,066 本です。IEEE 1800-2023 の 12,332 要求すべてにテストが対応し、保存済みの実行で確認できた要求は 11,209 件（90.89%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
+- スイート全体は 23,066 本です。IEEE 1800-2023 の 12,332 要求すべてにテストが対応し、保存済みの実行で確認できた要求は 11,284 件（91.50%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
 - 12月3日のテスト修正前に kirimasim の `main`（`27b94932bf48`）で固定シミュレーションテスト 22,797 本を再実行しました。18,026 一致、4,507 未対応、264 Fail で、12月2日のローカル実行（`d40251c0b3d3`）および Nightly（`5ff8a0ed5f29`）と判定が一致しました。選択クロステスト 4,519 本はこの内数で、4,047 一致、411 未対応、61 Fail です。[ローカルの資料](#ローカルの資料)
 - 新規の kirimasim Bug Issue は2件とも Open です。型付き mailbox をタスクから呼ぶと内部エラーになる問題は、関連するクロステスト 27 本で失敗しました。整数型キーの連想配列で `$right`、`$low`、`$high` が誤った境界値を返す問題は、クロステスト 18 本と単独テスト 1 本で再現しました。両 Issue に最小再現コードがあります。[mailbox #150](https://github.com/kurochan001/kirimasim/issues/150)・[連想配列 #151](https://github.com/kurochan001/kirimasim/issues/151)
 - 仮想インターフェース経由の書き込みの不具合は、同じビルドでクロステスト 8 本と単独テスト 1 本に再現しました。暗黙にインスタンス化される program のクロステスト 4 本と、config のクロステスト 4 本では slang 側の問題を確認済みです。FST のエスケープ名の Issue も Open です。[仮想インターフェース #149](https://github.com/kurochan001/kirimasim/issues/149)・[program #132](https://github.com/kurochan001/kirimasim/issues/132)・[config の切り分け](docs/cross-verification-followup.md#triage-of-the-eleven-failures)・[FST #147](https://github.com/kurochan001/kirimasim/issues/147)
@@ -19,6 +19,7 @@
 - 12月3日 JST の Nightly は suite の `240091193` で全ジョブ成功しました。監査対象のシミュレータで #106 の `$finish(2)` テストが一致し、Verilator ジョブは約185分で完了しました。Nightly で Fail だった VPI とカバーポイントのテストを修正し、ローカルで一致を確認しました。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)・[変更履歴](docs/history.ja.md#2026-12-03)
 - 264本の Fail を切り分け、kirimasim に本体と固定版 slang の不具合26件を起票しました。テスト・実行条件の49本は、既存の9件と新規の #113〜#120 に対応付けました。個別の根拠はローカルの `out/kirimasim-triage-20261203/` にあります。[kirimasim #152](https://github.com/kurochan001/kirimasim/issues/152)〜[#177](https://github.com/kurochan001/kirimasim/issues/177)
 - テスト側の #113〜#120 を修正しました。kirimasim `27b94932bf48` の全件再実行は18,045一致、4,509未対応、243 Fail でした。対象21本のうち19本が一致、2本が未対応に変わり、監査対象のシミュレータでは21本とも一致しました。実行結果は `out/test-issue-fixes-20261203/` にあります。[#113](https://github.com/kurochan001/kirimasim-tests/issues/113)〜[#120](https://github.com/kurochan001/kirimasim-tests/issues/120)
+- Ghost ランナー修正後の全件実行と、先行コミットで変更した入力17本の再実行を合わせると、22,727一致、20未対応、50 Fail です。`$stacktrace` の2本が一致し、ライブラリ系20本では不足している実行条件を記録しました。[全件実行から保存した証跡](coverage/results/ghost-runner-revalidation-20261203.json)・[変更入力17本の再実行](coverage/results/ghost-runner-rebased-inputs-20261203.json)
 
 ## 2026-12-01〜02 に行ったこと
 
@@ -36,7 +37,7 @@
 
 ## 次に行うこと
 
-1. **次回の Nightly を確かめる。** VPI、カバーポイント、#113〜#120 の修正が入った suite で、ローカル再実行と同じ判定になるか確認します。
+1. **次回の Nightly を確かめる。** VPI、カバーポイント、#113〜#120 のテストをローカル再実行と比較します。Ghost ランナーの修正が入ったら、`$stacktrace` の2本とライブラリ系20本の判定も確認します。
 2. **監査対象を更新したら関連テストを再実行する。** 非公開 Issue #4099〜#4109 に対応する次のテストは、12月3日のローカル再実行で一致しました。
    - #4099: `ch26/test_package_variable_initializers_of_containers_and_structures`
    - #4100: `ch8/test_class_property_initializers_of_containers_and_structures`
@@ -56,8 +57,8 @@
 
 ## 未決の判断
 
-- `$stacktrace` の2本は専用チェッカーでは一致し、汎用ランナーでは整形前の出力と期待値の比較で Fail になります。Nightly で専用判定を扱う方法が残件です。[テスト側の Issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
-- **既存のテスト側 Issue:** #93〜#105（#92 を除く）は判断待ちです。#98・#99・#102 は、規格違反テストの規則（必須の診断）と衝突します。
+- `$stacktrace` の2本は Ghost ランナーでフレームの順序を照合します。kirimasim ランナーには、整形前の出力と期待値の比較が残っています。[テスト側の Issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
+- **既存のテスト側 Issue:** #93・#94・#97〜#104 が残っています。#98・#99・#102 は、規格違反テストの規則（必須の診断）と衝突します。Ghost ランナーで #95 と #105 は未対応と記録し、必要な準備を含む検証は専用チェッカーで実行します。
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
 ## 作業の手順と注意

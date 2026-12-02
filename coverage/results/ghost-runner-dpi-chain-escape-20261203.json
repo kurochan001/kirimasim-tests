@@ -1,0 +1,28 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch35/test_dpi_context_chain_escape_observation": {
+   "status": "pass",
+   "inputs_sha256": "fcce4abc2aa6ec9af1ff4d97d9ae467b81470efba653f81138d4e2cb5d1d0445"
+  }
+ },
+ "generated_at": "2026-12-02T22:37:28.647913+00:00",
+ "runner_sha256": "ed4db56f4864ba9bcb4cbf21629ed9a21e7193230528cd4cc59822b9fa422804",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "dpi-chain-escape",
+  "checker_sha256": "b14bcc1fad3e509a793b61d9b38383d6c37bb7f466b670ad239f4c03fa483ec0",
+  "artifact_sha256": {
+   "ghost": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+   "cc": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "verilator_backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5",
+   "profile": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+   "svdpi": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506"
+  },
+  "cc_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "verilator_version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101"
+ }
+}

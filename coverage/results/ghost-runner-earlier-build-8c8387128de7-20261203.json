@@ -1,0 +1,68 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 8c8387128de7",
+ "tests": {
+  "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "5fbecf541b987bf62654fa5771e01f969f9deede272c310a22eaa57831fe2477"
+  },
+  "ch36/test_vpi_simulation_action_callbacks": {
+   "status": "pass",
+   "inputs_sha256": "b6756fa453a9af7c008b7c6061fe190bdaeb3af5f54512b1a75a0dd9ef04868b"
+  },
+  "ch37/test_vpi_assertion_objects": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8"
+  },
+  "ch38/test_vpi_end_of_simulation_no_events": {
+   "status": "pass",
+   "inputs_sha256": "8091dd66433dacc2c19065ed47f304674c90fa32c8b3da84cf1df3f83a6a09c7"
+  },
+  "ch38/test_vpi_end_save_data_is_available_at_start_of_restart": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "0a3fff6be3f279dcdc0b071fb34ca3b95a9811367299e16687b25187442ba3fa"
+  },
+  "ch38/test_vpi_error_callback_runtime_errors": {
+   "status": "pass",
+   "inputs_sha256": "201a0d5562af2b7bda6d2725d2b087b4c01f7c015bd64a7038c5cd87490758f6"
+  },
+  "ch38/test_vpi_feature_callbacks_bracket_state_restore": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "2b0ffe257f585fe189a3c48030625f35688fd083c453d8e0e7fc2f9fad2899f4"
+  },
+  "ch38/test_vpi_pli_error_callback_counts_failed_calls": {
+   "status": "pass",
+   "inputs_sha256": "c7d3f359793bc957b4429d73d260e8666f837b4758cc642cf492b8193b9ef523"
+  },
+  "ch38/test_vpi_put_data_counts_at_end_of_save": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "86c99fa8964b833e4bafa5437ba1b771723fcc62bbd0eb0888a31171c0f6f24e"
+  },
+  "ch38/test_vpi_put_data_counts_at_start_of_save": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "1db600843df56647a7616c4a06d69c54b3521b9582003ba223c3d39cda09bda6"
+  },
+  "ch38/test_vpi_signal_callback": {
+   "status": "pass",
+   "inputs_sha256": "bb745c6052baea64efcfda7f7c47e990b78d6e1f5611c4543f4452aac3b0f7ed"
+  },
+  "ch38/test_vpi_tchk_violation_callback": {
+   "status": "pass",
+   "inputs_sha256": "479188d0eeeefb14bd8f13584a2444ecad60b488362e8d59af18710cfba75c48"
+  }
+ },
+ "generated_at": "2026-12-02T22:50:47.851023+00:00",
+ "runner_sha256": "ed4db56f4864ba9bcb4cbf21629ed9a21e7193230528cd4cc59822b9fa422804",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "8c8387128de7e4954922b18002a89e0585402d4ef0cb3ec2d5bc6310f33045d0",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch38/test_vpi_callbacks_at_thread_and_frame_start": {
+   "status": "pass",
+   "inputs_sha256": "2069f2e015b884b17cfd62c8d61b71a1278d2022d8ed74345c3ae9ac96bc52f6"
+  }
+ },
+ "generated_at": "2026-12-02T22:37:47.509318+00:00",
+ "runner_sha256": "ed4db56f4864ba9bcb4cbf21629ed9a21e7193230528cd4cc59822b9fa422804",
+ "runner_changed": false,
+ "configuration": {
+  "checker_sha256": "3a3612e04b56a363419b0d9264a037785a09e3294a7c7c75314cfd37ec653626",
+  "artifact_sha256": {
+   "simulator": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+   "lldb": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "compiler": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "sv_vpi_user.h": "1e30275f8b62d983934d9bbc3f457e2020f62f142d2ebbff7c5ea40251059970",
+   "vpi_user.h": "7e646cba30f8f960d3154fc2a84de1478db97361a737a408ea83090ee3ca8983"
+  },
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+  "debugger_version": "lldb-2103.0.34.407",
+  "evidence_profile": "ghost-vpi-thread-start"
+ }
+}

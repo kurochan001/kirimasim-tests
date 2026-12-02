@@ -11,7 +11,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 ## Current state
 
-- The suite contains 23,066 tests. Tests cover all 12,332 IEEE 1800-2023 requirements by design, and recorded runs confirm 11,209 requirements (90.89%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
+- The suite contains 23,066 tests. Tests cover all 12,332 IEEE 1800-2023 requirements by design, and recorded runs confirm 11,284 requirements (91.50%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
 - Before the December 3 test fixes, kirimasim `main` (`27b94932bf48`) ran all 22,797 fixed simulation tests, with 18,026 pass, 4,507 unsupported, and 264 fail. Every test kept its verdict from the December 2 local run (`d40251c0b3d3`) and Nightly (`5ff8a0ed5f29`). The total includes 4,519 selected cross tests, with 4,047 pass, 411 unsupported, and 61 fail. See [Local materials](#local-materials) for the run records.
 - Two new kirimasim bug issues are open. Calling blocking typed mailbox methods from a task triggers an internal error, and 27 related cross tests fail. For associative arrays with integer keys, `$right`, `$low`, and `$high` return incorrect bounds in 18 cross tests and one standalone test. Both issues contain minimal reproducers. [Mailbox #150](https://github.com/kurochan001/kirimasim/issues/150) and [associative arrays #151](https://github.com/kurochan001/kirimasim/issues/151)
 - The virtual interface write bug also reproduces in eight cross tests and one standalone test on that build. Four implicit program instantiation cases and four config cases in the cross tests trace to slang. The FST issue for escaped names remains open. [Virtual interface #149](https://github.com/kurochan001/kirimasim/issues/149), [program #132](https://github.com/kurochan001/kirimasim/issues/132), [config triage](docs/cross-verification-followup.en.md#triage-of-the-eleven-failures), and [FST #147](https://github.com/kurochan001/kirimasim/issues/147)
@@ -19,6 +19,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 - Every job in the December 3 JST Nightly passed on suite `240091193`. The `$finish(2)` test for #106 matched on the audited simulator, and the Verilator job took about 185 minutes. The VPI and coverpoint tests failed in that Nightly. Both match locally with the December 3 test corrections. [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636) and [history](docs/history.md#2026-12-03)
 - Triage of the 264 failures produced 26 kirimasim reports for simulator defects and pinned slang behavior. All 49 test or invocation issues map to nine existing suite issues and the eight new suite issues #113 through #120. The local directory `out/kirimasim-triage-20261203/` contains the per-test evidence. [kirimasim #152](https://github.com/kurochan001/kirimasim/issues/152) through [#177](https://github.com/kurochan001/kirimasim/issues/177)
 - The fixes for suite issues #113 through #120 bring the full kirimasim `27b94932bf48` rerun to 18,045 pass, 4,509 unsupported, and 243 fail. Of the 21 affected tests, 19 pass and two now report unsupported features. All 21 match on the audited simulator. Run records are in `out/test-issue-fixes-20261203/`. [#113](https://github.com/kurochan001/kirimasim-tests/issues/113) through [#120](https://github.com/kurochan001/kirimasim-tests/issues/120)
+- With the Ghost runner fixes, the full run plus a rerun of the 17 inputs changed by the preceding checkpoint gives 22,727 pass, 20 unsupported, and 50 fail. The two stacktrace cases pass, and the 20 library cases report their setup requirements. [Run evidence](coverage/results/ghost-runner-revalidation-20261203.json) and [rerun of the 17 changed inputs](coverage/results/ghost-runner-rebased-inputs-20261203.json)
 
 ## Work done on 2026-12-01 and 2026-12-02
 
@@ -36,7 +37,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 ## Next steps
 
-1. **Check the next Nightly.** Once the suite includes the VPI and coverpoint corrections and the fixes for #113 through #120, compare their results with the local rerun.
+1. **Check the next Nightly.** Compare the VPI, coverpoint and #113 through #120 results with the local rerun. When the Ghost runner changes reach Nightly, check the verdicts for the two stacktrace cases and the 20 library cases.
 2. **Rerun the related tests when the audited simulator changes.** The December 3 local run passed the following tests for private issues #4099 to #4109.
    - #4099: `ch26/test_package_variable_initializers_of_containers_and_structures`
    - #4100: `ch8/test_class_property_initializers_of_containers_and_structures`
@@ -56,8 +57,8 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 ## Open decisions
 
-- The two `$stacktrace` tests pass through the dedicated checker. The generic runner reports a failure when it compares the unprocessed trace to the expected observations. Nightly still needs to use the dedicated verdict. [Test-side issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
-- **Existing test-side issues:** #93 to #105, except #92, wait for a decision. #98, #99 and #102 conflict with the rule for illegal tests (required diagnostics).
+- The Ghost runner now checks the ordered `$stacktrace` frames. The kirimasim runner still compares the rendered trace to the expected observations in these two tests. [Test-side issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
+- **Existing test-side issues:** #93, #94 and #97 through #104 remain open. #98, #99 and #102 conflict with the rule for illegal tests (required diagnostics). The Ghost runner records #95 and #105 as unsupported. Dedicated checkers run the library cases with the required setup.
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
 ## Procedure and cautions

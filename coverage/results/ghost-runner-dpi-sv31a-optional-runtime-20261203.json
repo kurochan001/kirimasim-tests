@@ -1,0 +1,29 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch35/test_dpi_c_without_deprecated_packed_declarations": {
+   "status": "pass",
+   "inputs_sha256": "a5c88660a30dc6a207678431e4e68ffaf1fbdde168c60c274f04cdcd7d190f57"
+  }
+ },
+ "generated_at": "2026-12-02T22:37:53.860112+00:00",
+ "runner_sha256": "ed4db56f4864ba9bcb4cbf21629ed9a21e7193230528cd4cc59822b9fa422804",
+ "runner_changed": false,
+ "configuration": {
+  "checker_sha256": "239eb1d7c37d1292e47663232c16b130ac183db9236ec2362f3cdc80fc63dfca",
+  "artifact_sha256": {
+   "ghost": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+   "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "cc": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "cxx": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "verilator_header": "478f1b254420b06f3827df55490a729ec76e106de626d8d0135c35dc37732ff6",
+   "verilator_backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5",
+   "ghost_header": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506"
+  },
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+  "verilator_version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+  "evidence_profile": "dpi-sv31a-optional-runtime"
+ }
+}

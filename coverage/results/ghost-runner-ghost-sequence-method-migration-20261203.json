@@ -1,0 +1,20 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch16/test_sequence_triggered_replaces_ended": {
+   "status": "pass",
+   "inputs_sha256": "671316ca026108efec236566d90093df95ced3ba5bc58ed6514fb39bdd3d4fd7"
+  }
+ },
+ "generated_at": "2026-12-02T22:37:43.281276+00:00",
+ "runner_sha256": "ed4db56f4864ba9bcb4cbf21629ed9a21e7193230528cd4cc59822b9fa422804",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-sequence-method-migration",
+  "checker_sha256": "f7145a2760c699ab4353a09644791f04d4addd4be74ce7be7c944fa28ff06461",
+  "binary_sha256": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f"
+ }
+}
