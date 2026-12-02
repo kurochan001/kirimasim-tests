@@ -36,6 +36,17 @@
       }
     },
     {
+      "en": "CODEX-HANDOFF.md",
+      "ja": "CODEX-HANDOFF.ja.md",
+      "source": "CODEX-HANDOFF.ja.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "753637947bcf02733944fb4c875a3da612b5cdd1d6f8997e459d461a320a7b4f",
+        "ja": "80fffcec93992f466187e8984fd04c416d5d702cbf9e69fc1d143d2483b8a98f"
+      }
+    },
+    {
       "en": "coverage/README.en.md",
       "ja": "coverage/README.md",
       "source": "coverage/README.md",

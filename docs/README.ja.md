@@ -27,6 +27,7 @@
 | kirimasim-tests | [日本語](../README.ja.md) | [English](../README.md) |
 | OpenCode への引き継ぎ | [日本語](../HANDOFF.ja.md) | [English](../HANDOFF.md) |
 | Claude Code への引き継ぎ | [日本語](../CLAUDE-HANDOFF.ja.md) | [English](../CLAUDE-HANDOFF.md) |
+| Codex への引き継ぎ | [日本語](../CODEX-HANDOFF.ja.md) | [English](../CODEX-HANDOFF.md) |
 | 規格要求のカバレッジを管理する | [日本語](../coverage/README.md) | [English](../coverage/README.en.md) |
 | 機能間クロス検証の補助証跡 | [日本語](../coverage/interaction-qualification/README.md) | [English](../coverage/interaction-qualification/README.en.md) |
 | 章間クロス検証マトリクス | [日本語](chapter-cross-matrix.md) | [English](chapter-cross-matrix.en.md) |
