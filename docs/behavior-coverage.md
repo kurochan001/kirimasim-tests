@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.41%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.42%、Ghostとkirimasimを含む実行 90.89%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.41%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.42%、Ghostとkirimasimを含めて 90.89%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
@@ -924,6 +924,10 @@
 - `package-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:16:23.583786+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `package-structure-dynamic-members-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:18:05.852268+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `package-structure-dynamic-members-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:17:56.591288+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `package-structure-dynamic-members-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:01.301628+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `package-structure-dynamic-members-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:05.596702+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:09.791478+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:12.082997+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -15581,6 +15585,7 @@ unpacked 構造は特定のメンバ／デフォルトルールの下で任意�
 規定の性質: `permission`。
 
 - [test_unpacked_struct_defaults_and_net_initializer.sv](../tests/ch7/test_unpacked_struct_defaults_and_net_initializer.sv): 同じ unpacked struct に int、logic\[3:0\]、string の異なる型のメンバを入れ、c1 a=3 b_unknown=1 s=hi を表示する。 区別: string や 4 状態 logic をメンバにできない実装は宣言を拒否し、b_unknown=1 s=hi が欠ける。
+- [test_package_structures_with_dynamic_members_take_their_initializers.sv](../tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv): パッケージで、キューのメンバー・動的配列のメンバー・文字列と入れ子の構造体のメンバーを持つアンパック構造体の変数に名前付き代入パターンの初期化子を置き、initialで各メンバーと要素数を読んで、同じ型の変数をmoduleに置いた対照と照合する。 区別: 動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが0や空のままになる。
 
 ### SV2023-7.2-EXTRACT-VOID-ONLY-TAGGED
 
@@ -27118,6 +27123,7 @@ unpacked配列要素を含む構造要素を再帰的なマッチング規則に
 規定の性質: `permission`。
 
 - [test_struct_pattern_member_type_default_keys.sv](../tests/ch10/test_struct_pattern_member_type_default_keys.sv): 非パック構造体 st に、メンバ名キー（i2:、sh:）と型キー（int:、byte:）と default を組み合わせた3つのパターンを代入し、全9メンバを表示する。例えば '{i2: 5, int: 8'd200 + 8'd100, default: 3} は 'member+int+default: i1=300 i2=5 m=300 w=300 b=3 bs=3 l8=03 bu=03 sh=3'。 区別: メンバ名キーや型キーを受け付けない実装はコンパイルに失敗する。名前キーを無視すれば i2 や sh の値が、型キーを無視すれば int/byte 系メンバの値が default の値になり、3行の期待出力が変わる。
+- [test_package_structures_with_dynamic_members_take_their_initializers.sv](../tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv): パッケージで、キューのメンバー・動的配列のメンバー・文字列と入れ子の構造体のメンバーを持つアンパック構造体の変数に名前付き代入パターンの初期化子を置き、initialで各メンバーと要素数を読んで、同じ型の変数をmoduleに置いた対照と照合する。 区別: 動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが0や空のままになる。
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-NESTED-PROCESSING
 
@@ -72163,6 +72169,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): package variable totalの宣言初期化100を、time0 initialから+5した105で確認する。initial後に初期化すると加算が上書きされるため105に一致しない。単に遅延後に100を読むだけのテストより順序を区別できる。
 - [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): パッケージとコンパイル単位のスコープで宣言したキュー・リテラルとnew\[2\]による動的配列・連想配列・名前付き代入パターンによるアンパック構造体・別のパッケージ配列を読む固定配列の変数が、initialが動く前に初期化子の値を持つことを、要素数と要素の値で照合し、同じ宣言をmoduleに置いた対照と比べる。 区別: パッケージやコンパイル単位の変数の初期化子を落とす実装では、要素数が0になるかメンバーが既定値やxのままになる。
+- [test_package_structures_with_dynamic_members_take_their_initializers.sv](../tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv): パッケージで、キューのメンバー・動的配列のメンバー・文字列と入れ子の構造体のメンバーを持つアンパック構造体の変数に名前付き代入パターンの初期化子を置き、initialで各メンバーと要素数を読んで、同じ型の変数をmoduleに置いた対照と照合する。 区別: 動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが0や空のままになる。
 
 ### SV2023-26.2-EXTRACT-PACKAGE-NO-EXTERNAL-HIERARCHY
 

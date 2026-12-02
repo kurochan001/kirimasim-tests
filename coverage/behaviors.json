@@ -55212,6 +55212,31 @@
               "contains": "c1 a=3 b_unknown=1 s=hi"
             }
           ]
+        },
+        {
+          "test": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+          "observation": "パッケージで、キューのメンバー・動的配列のメンバー・文字列と入れ子の構造体のメンバーを持つアンパック構造体の変数に名前付き代入パターンの初期化子を置き、initialで各メンバーと要素数を読んで、同じ型の変数をmoduleに置いた対照と照合する。 区別: 動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが0や空のままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "10bea014947b622a388eec39aba64c071856f51bef32228a390d887c364766fb",
+          "evidence": [
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+              "contains": "  queue_bag_t qbag = '{id: 1, items: '{4, 5}};"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+              "contains": "  nested_t nest = '{id: 3, name: \"abc\", inner: '{id: 4, items: '{9}}};"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.expected",
+              "contains": "package queue member: id=1 size=2 [1]=5"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.expected",
+              "contains": "package nested: id=3 name=abc inner=4 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -108021,6 +108046,31 @@
             {
               "file": "tests/ch10/test_struct_pattern_member_type_default_keys.expected",
               "contains": "default+member+byte: i1=4 i2=4 m=4 w=4 b=2 bs=2 l8=04 bu=04 sh=6"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+          "observation": "パッケージで、キューのメンバー・動的配列のメンバー・文字列と入れ子の構造体のメンバーを持つアンパック構造体の変数に名前付き代入パターンの初期化子を置き、initialで各メンバーと要素数を読んで、同じ型の変数をmoduleに置いた対照と照合する。 区別: 動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが0や空のままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "10bea014947b622a388eec39aba64c071856f51bef32228a390d887c364766fb",
+          "evidence": [
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+              "contains": "  queue_bag_t qbag = '{id: 1, items: '{4, 5}};"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+              "contains": "  nested_t nest = '{id: 3, name: \"abc\", inner: '{id: 4, items: '{9}}};"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.expected",
+              "contains": "package queue member: id=1 size=2 [1]=5"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.expected",
+              "contains": "package nested: id=3 name=abc inner=4 1"
             }
           ]
         }
@@ -306919,6 +306969,31 @@
             {
               "file": "tests/ch26/test_package_variable_initializers_of_containers_and_structures.expected",
               "contains": "unit queue size=3 [2]=7 structure a=9 b=3c"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+          "observation": "パッケージで、キューのメンバー・動的配列のメンバー・文字列と入れ子の構造体のメンバーを持つアンパック構造体の変数に名前付き代入パターンの初期化子を置き、initialで各メンバーと要素数を読んで、同じ型の変数をmoduleに置いた対照と照合する。 区別: 動的なメンバーを持つパッケージの構造体の初期化子を落とす実装では、メンバーが0や空のままになる。",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "10bea014947b622a388eec39aba64c071856f51bef32228a390d887c364766fb",
+          "evidence": [
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+              "contains": "  queue_bag_t qbag = '{id: 1, items: '{4, 5}};"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",
+              "contains": "  nested_t nest = '{id: 3, name: \"abc\", inner: '{id: 4, items: '{9}}};"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.expected",
+              "contains": "package queue member: id=1 size=2 [1]=5"
+            },
+            {
+              "file": "tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.expected",
+              "contains": "package nested: id=3 name=abc inner=4 1"
             }
           ]
         }

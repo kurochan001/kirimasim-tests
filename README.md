@@ -77,12 +77,12 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23060 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23061 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10574 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3571 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3572 |
 | The standard only, with no fixed-release simulator oracle recorded | 8915 |
 
 6166 tests depend on x or z values (`:fourstate: yes`). 1308 tests include C code. 493 use DPI (`:dpi_c:`) and 819 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
@@ -112,7 +112,7 @@ The suite has **23060 tests** in 38 chapters. 15225 of them are generated. The [
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
 | 24 | Programs | 235 | 38 | 44 | 153 |
 | 25 | Interfaces | 286 | 90 | 129 | 67 |
-| 26 | Packages | 272 | 98 | 71 | 103 |
+| 26 | Packages | 273 | 98 | 72 | 103 |
 | 27 | Generate constructs | 295 | 238 | 21 | 36 |
 | 28 | Gate-level and switch-level modeling | 423 | 329 | 3 | 91 |
 | 29 | User-defined primitives | 148 | 97 | 14 | 37 |

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "a974b080e665e265ffc36fa3ac78638232acbba2a1cebee67f30de2878c3679a",
+  "registry_sha256": "0c7a7b6fafeae109027e491ee58331eced3b7f86370da5e6749aa48b3b66590b",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -26,9 +26,9 @@
   "extraction_progress_percent": 100.0,
   "unmapped": 0,
   "executed": 11209,
-  "executed_reproducible": 6463,
+  "executed_reproducible": 6465,
   "executed_simulated": 10917,
-  "executed_reproducible_simulated": 6171,
+  "executed_reproducible_simulated": 6173,
   "whole_standard_percent": 100.0,
   "whole_standard_executed_percent": 90.89361012001298,
   "registered_percent": 100.0,
@@ -41,7 +41,7 @@
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 52.40836847226727,
+  "provisional_execution_reproducible_percent": 52.42458644177749,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23060,
-    "linked_test_files": 7441,
+    "suite_test_files": 23061,
+    "linked_test_files": 7442,
     "unlinked_test_files": 15619
   },
   "collective_requirement_count": 880,
@@ -141,10 +141,10 @@
       "registered": 347,
       "mapped": 347,
       "executed": 304,
-      "executed_reproducible": 184,
+      "executed_reproducible": 185,
       "design_percent": 100.0,
       "execution_percent": 87.60806916426513,
-      "execution_reproducible_percent": 53.02593659942363,
+      "execution_reproducible_percent": 53.31412103746398,
       "interpretation_pending": 0
     },
     {
@@ -177,10 +177,10 @@
       "registered": 156,
       "mapped": 156,
       "executed": 132,
-      "executed_reproducible": 87,
+      "executed_reproducible": 88,
       "design_percent": 100.0,
       "execution_percent": 84.61538461538461,
-      "execution_reproducible_percent": 55.76923076923077,
+      "execution_reproducible_percent": 56.41025641025641,
       "interpretation_pending": 0
     },
     {
@@ -43198,6 +43198,94 @@
           "SV2023-26.2-EXTRACT-PACKAGE-INITIALIZATION",
           "SV2023-3.12.1-EXTRACT-UNIT-PACKAGE-ITEMS",
           "SV2023-6.8-EXTRACT-STATIC-PREINITIALIZATION"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "package-structure-dynamic-members-20261202-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 8c8387128de7",
+        "generated_at": "2026-12-02T04:18:05.852268+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 3,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "package-structure-dynamic-members-20261202-kirimasim-78813921.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-02T04:17:56.591288+00:00",
+        "executed": [
+          "SV2023-10.9.2-EXTRACT-STRUCT-NAMED-TYPED",
+          "SV2023-26.2-EXTRACT-PACKAGE-INITIALIZATION",
+          "SV2023-7.2-EXTRACT-UNPACKED-MEMBER-TYPES"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "package-structure-dynamic-members-20261202-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T04:18:01.301628+00:00",
+        "executed": [
+          "SV2023-10.9.2-EXTRACT-STRUCT-NAMED-TYPED",
+          "SV2023-26.2-EXTRACT-PACKAGE-INITIALIZATION",
+          "SV2023-7.2-EXTRACT-UNPACKED-MEMBER-TYPES"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "package-structure-dynamic-members-20261202-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-02T04:18:05.596702+00:00",
+        "executed": [
+          "SV2023-10.9.2-EXTRACT-STRUCT-NAMED-TYPED",
+          "SV2023-26.2-EXTRACT-PACKAGE-INITIALIZATION",
+          "SV2023-7.2-EXTRACT-UNPACKED-MEMBER-TYPES"
         ],
         "stale_links": 0,
         "status_counts": {

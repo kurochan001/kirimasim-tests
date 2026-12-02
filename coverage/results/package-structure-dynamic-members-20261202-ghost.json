@@ -1,0 +1,19 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 8c8387128de7",
+ "tests": {
+  "ch26/test_package_structures_with_dynamic_members_take_their_initializers": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "10bea014947b622a388eec39aba64c071856f51bef32228a390d887c364766fb"
+  }
+ },
+ "generated_at": "2026-12-02T04:18:05.852268+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "8c8387128de7e4954922b18002a89e0585402d4ef0cb3ec2d5bc6310f33045d0",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

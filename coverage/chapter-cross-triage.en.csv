@@ -318,7 +318,7 @@ tests/ch38/test_vpi_unresolved_task_callback_supplies_called_name.sv","The candi
 5,Lexical conventions,39,Assertion API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 5,Lexical conventions,40,Code coverage control and API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch40/test_coverage_fsm_pragmas.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 5,Lexical conventions,41,Data read API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-6,Data types,7,Aggregate data types,M,Modeling licensed,登録済み,8,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,2493,"tests/ch11/test_memory_invalid_address_2state.sv
+6,Data types,7,Aggregate data types,M,Modeling licensed,登録済み,8,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,2494,"tests/ch11/test_memory_invalid_address_2state.sv
 tests/ch23/test_wire_array_ports_preserve_positions_with_different_bounds.sv
 tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,8,Classes,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,233,"tests/ch13/test_evaluation_context_extended.sv
@@ -327,7 +327,7 @@ tests/ch20/test_typename_alias_of_specialized_class.sv",Maintaining the planning
 6,Data types,9,Processes,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,664,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1764,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,Data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1765,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,11,Operators and expressions,M,Modeling licensed,登録済み,14,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,4204,"tests/ch11/test_A_extra_specparam_range.sv
@@ -371,7 +371,7 @@ tests/ch24/test_program_declaration_all_header_elements.sv",Maintaining the plan
 6,Data types,25,Interfaces,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,291,"tests/ch14/test_clocking_output_uses_shadowing_task_local_handle.sv
 tests/ch25/test_interface_declaration_all_header_elements.sv
 tests/ch25/test_interface_port_and_modport_names.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,26,Packages,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,316,"tests/ch23/test_module_declaration_all_header_elements.sv
+6,Data types,26,Packages,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,317,"tests/ch23/test_module_declaration_all_header_elements.sv
 tests/ch24/test_program_declaration_all_header_elements.sv
 tests/ch25/test_interface_declaration_all_header_elements.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,27,Generate constructs,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,256,"tests/ch11/test_constant_primary_type_cast_pattern_and_generated_index.sv
@@ -410,7 +410,7 @@ tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",Maintaining the planning and 
 7,Aggregate data types,9,Processes,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,642,"tests/ch12/test_foreach_block_scope.sv
 tests/ch7/test_array_access.sv
 tests/ch7/test_assignment_forms.sv",Maintaining the planning and execution evidence of existing models.,,
-7,Aggregate data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1295,"tests/ch10/test_assign_lhs_forms.sv
+7,Aggregate data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1296,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_assignment_deep.sv
 tests/ch10/test_contassign_pattern_to_net_array.sv",Maintaining the planning and execution evidence of existing models.,,
 7,Aggregate data types,11,Operators and expressions,M,Modeling licensed,登録済み,10,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,2278,"tests/ch10/test_assign_lhs_forms.sv
@@ -452,9 +452,9 @@ tests/gen/ch24/test_gen_cross_progframe_129_bit_z_s_output_scalar_before_end_ab.
 7,Aggregate data types,25,Interfaces,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,74,"tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv
 tests/ch37/test_vpi_variable_kinds_flags_sizes.sv
 tests/gen/ch10/test_gen_cross_loop_nba_129_bit_known_for_2_same_blocking_module.sv",Maintaining the planning and execution evidence of existing models.,,
-7,Aggregate data types,26,Packages,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,111,"tests/ch26/test_package_typedef.sv
-tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
-tests/ch6/test_type_matching_rules_by_type_compare.sv",Maintaining the planning and execution evidence of existing models.,,
+7,Aggregate data types,26,Packages,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,112,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
+tests/ch26/test_package_typedef.sv
+tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",Maintaining the planning and execution evidence of existing models.,,
 7,Aggregate data types,27,Generate constructs,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,74,"tests/ch10/test_force_deep_generate_scope.sv
 tests/ch7/test_multidim_packed_vector.sv
 tests/gen/ch27/test_gen_cross_genloop_129_bit_known_while_break_tail_if_up_3.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -657,9 +657,9 @@ tests/gen/ch24/test_gen_cross_progassert_1_next_edge_nba_posedge_wildcard_3.sv",
 10,Assignment statements,25,Interfaces,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,138,"tests/ch10/test_nba_interface_array_element.sv
 tests/ch10/test_nba_then_event_control_same_step.sv
 tests/ch10/test_nba_verification.sv",Maintaining the planning and execution evidence of existing models.,,
-10,Assignment statements,26,Packages,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,128,"tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
-tests/ch26/test_package_variable_nba.sv
-tests/ch26/test_package_variable_wakes_processes.sv",Maintaining the planning and execution evidence of existing models.,,
+10,Assignment statements,26,Packages,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,129,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
+tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
+tests/ch26/test_package_variable_nba.sv",Maintaining the planning and execution evidence of existing models.,,
 10,Assignment statements,27,Generate constructs,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,103,"tests/ch10/test_force_deep_generate_scope.sv
 tests/ch23/test_module_common_item_kinds.sv
 tests/ch27/test_gen_assign_complex.sv",Maintaining the planning and execution evidence of existing models.,,

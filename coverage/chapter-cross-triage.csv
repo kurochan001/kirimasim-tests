@@ -318,7 +318,7 @@ tests/ch38/test_vpi_unresolved_task_callback_supplies_called_name.sv",引用探�
 5,字句規則,39,アサーションAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 5,字句規則,40,コードカバレッジの制御とAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch40/test_coverage_fsm_pragmas.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 5,字句規則,41,データ読出しAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-6,データ型,7,集合データ型,M,モデル登録済み,登録済み,8,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,2493,"tests/ch11/test_memory_invalid_address_2state.sv
+6,データ型,7,集合データ型,M,モデル登録済み,登録済み,8,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,2494,"tests/ch11/test_memory_invalid_address_2state.sv
 tests/ch23/test_wire_array_ports_preserve_positions_with_different_bounds.sv
 tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv",既存モデルの計画・実行証跡を維持する,,
 6,データ型,8,クラス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,233,"tests/ch13/test_evaluation_context_extended.sv
@@ -327,7 +327,7 @@ tests/ch20/test_typename_alias_of_specialized_class.sv",既存モデルの計画
 6,データ型,9,プロセス,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,664,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",既存モデルの計画・実行証跡を維持する,,
-6,データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1764,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1765,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",既存モデルの計画・実行証跡を維持する,,
 6,データ型,11,演算子と式,M,モデル登録済み,登録済み,14,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,4204,"tests/ch11/test_A_extra_specparam_range.sv
@@ -371,7 +371,7 @@ tests/ch24/test_program_declaration_all_header_elements.sv",既存モデルの�
 6,データ型,25,インターフェース,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,291,"tests/ch14/test_clocking_output_uses_shadowing_task_local_handle.sv
 tests/ch25/test_interface_declaration_all_header_elements.sv
 tests/ch25/test_interface_port_and_modport_names.sv",既存モデルの計画・実行証跡を維持する,,
-6,データ型,26,パッケージ,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,316,"tests/ch23/test_module_declaration_all_header_elements.sv
+6,データ型,26,パッケージ,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,317,"tests/ch23/test_module_declaration_all_header_elements.sv
 tests/ch24/test_program_declaration_all_header_elements.sv
 tests/ch25/test_interface_declaration_all_header_elements.sv",既存モデルの計画・実行証跡を維持する,,
 6,データ型,27,generate構文,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,256,"tests/ch11/test_constant_primary_type_cast_pattern_and_generated_index.sv
@@ -410,7 +410,7 @@ tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",既存モデルの計画・�
 7,集合データ型,9,プロセス,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,642,"tests/ch12/test_foreach_block_scope.sv
 tests/ch7/test_array_access.sv
 tests/ch7/test_assignment_forms.sv",既存モデルの計画・実行証跡を維持する,,
-7,集合データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1295,"tests/ch10/test_assign_lhs_forms.sv
+7,集合データ型,10,代入文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,1296,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_assignment_deep.sv
 tests/ch10/test_contassign_pattern_to_net_array.sv",既存モデルの計画・実行証跡を維持する,,
 7,集合データ型,11,演算子と式,M,モデル登録済み,登録済み,10,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,2278,"tests/ch10/test_assign_lhs_forms.sv
@@ -452,9 +452,9 @@ tests/gen/ch24/test_gen_cross_progframe_129_bit_z_s_output_scalar_before_end_ab.
 7,集合データ型,25,インターフェース,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,74,"tests/ch25/test_interface_variable_methods_through_instance_names_and_ports.sv
 tests/ch37/test_vpi_variable_kinds_flags_sizes.sv
 tests/gen/ch10/test_gen_cross_loop_nba_129_bit_known_for_2_same_blocking_module.sv",既存モデルの計画・実行証跡を維持する,,
-7,集合データ型,26,パッケージ,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,111,"tests/ch26/test_package_typedef.sv
-tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
-tests/ch6/test_type_matching_rules_by_type_compare.sv",既存モデルの計画・実行証跡を維持する,,
+7,集合データ型,26,パッケージ,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,112,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
+tests/ch26/test_package_typedef.sv
+tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",既存モデルの計画・実行証跡を維持する,,
 7,集合データ型,27,generate構文,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,74,"tests/ch10/test_force_deep_generate_scope.sv
 tests/ch7/test_multidim_packed_vector.sv
 tests/gen/ch27/test_gen_cross_genloop_129_bit_known_while_break_tail_if_up_3.sv",既存モデルの計画・実行証跡を維持する,,
@@ -657,9 +657,9 @@ tests/gen/ch24/test_gen_cross_progassert_1_next_edge_nba_posedge_wildcard_3.sv",
 10,代入文,25,インターフェース,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,138,"tests/ch10/test_nba_interface_array_element.sv
 tests/ch10/test_nba_then_event_control_same_step.sv
 tests/ch10/test_nba_verification.sv",既存モデルの計画・実行証跡を維持する,,
-10,代入文,26,パッケージ,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,128,"tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
-tests/ch26/test_package_variable_nba.sv
-tests/ch26/test_package_variable_wakes_processes.sv",既存モデルの計画・実行証跡を維持する,,
+10,代入文,26,パッケージ,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,129,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
+tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
+tests/ch26/test_package_variable_nba.sv",既存モデルの計画・実行証跡を維持する,,
 10,代入文,27,generate構文,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,103,"tests/ch10/test_force_deep_generate_scope.sv
 tests/ch23/test_module_common_item_kinds.sv
 tests/ch27/test_gen_assign_complex.sv",既存モデルの計画・実行証跡を維持する,,

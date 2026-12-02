@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.41%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 90.89%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.41% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 90.89% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -924,6 +924,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `package-initializers-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T03:16:23.583786+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `package-structure-dynamic-members-20261202-ghost.json`: `private build 8c8387128de7` / `2026-12-02T04:18:05.852268+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `package-structure-dynamic-members-20261202-kirimasim-78813921.json`: `kirimasim 0.4.0 (commit 7881392117fa), built with AppleClang 21.0.0.21000401` / `2026-12-02T04:17:56.591288+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `package-structure-dynamic-members-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:01.301628+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `package-structure-dynamic-members-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:05.596702+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:09.791478+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json`: `kirimasim 0.1.1 (commit 441dddbd0fcd), built with AppleClang 21.0.0.21000401` / `2026-11-18T23:25:12.082997+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -15581,6 +15585,7 @@ Acceptance criterion: An unpacked structure can contain any data type under the 
 Normative role: `permission`。
 
 - [test_unpacked_struct_defaults_and_net_initializer.sv](../tests/ch7/test_unpacked_struct_defaults_and_net_initializer.sv): place members of different types—int, logic \[ 3:0 \], and string—in the same unpacked struct, and print c1 a = 3 b_unknown = 1 s = hi. Distinguishing observation: Implementations that cannot have strings or 4 states logic as members reject the declaration and b_unknown = 1 s =hi is missing.
+- [test_package_structures_with_dynamic_members_take_their_initializers.sv](../tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv): Package variables of unpacked structure types with a queue member, a dynamic array member, and string and nested structure members get named assignment pattern initializers; an initial procedure reads every member and size and compares them with variables of the same types placed in a module as the control. Distinguishing observation: In an implementation that drops the initializer of a package structure with dynamic members, the members stay 0 or empty.
 
 ### SV2023-7.2-EXTRACT-VOID-ONLY-TAGGED
 
@@ -27118,6 +27123,7 @@ Acceptance criterion: Structure patterns may use member names or data types as k
 Normative role: `permission`。
 
 - [test_struct_pattern_member_type_default_keys.sv](../tests/ch10/test_struct_pattern_member_type_default_keys.sv): Substitutes the non-package structure st with 3 patterns, which combine the membername key (i2 :, sh:) and the type key (int :, byte :) with default, and displays all 9 members. For example, ' {i2: 5, int: 8'd200 + 8'd100, default: 3} gives 'member+int+default: i1=300 i2=5 m=300 w=300 b=3 bs=3 l8=03 bu=03 sh=3'. Distinguishing observation: Implementations that do not accept membername keys or type keys fail to compile. Ignore the name key to set the values of i2 and sh, or ignore the type key to set the value of the int / byte member as default, and change the expected output of the 3 row.
+- [test_package_structures_with_dynamic_members_take_their_initializers.sv](../tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv): Package variables of unpacked structure types with a queue member, a dynamic array member, and string and nested structure members get named assignment pattern initializers; an initial procedure reads every member and size and compares them with variables of the same types placed in a module as the control. Distinguishing observation: In an implementation that drops the initializer of a package structure with dynamic members, the members stay 0 or empty.
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-NESTED-PROCESSING
 
@@ -72163,6 +72169,7 @@ Normative role: `mandatory`。
 
 - [test_class_static_init_order.sv](../tests/ch6/test_class_static_init_order.sv): Verify the declaration initialization of the package variable total 100 by 105 from time0 initial to +5. Initialization after initial overwrites the addition, so it does not match 105. The sequence can be distinguished from the test that simply reads 100 after a delay.
 - [test_package_variable_initializers_of_containers_and_structures.sv](../tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv): Variables declared in a package and in the compilation-unit scope (a queue, dynamic arrays from a literal and from new \[ 2 \], an associative array, an unpacked structure from a named assignment pattern, and a fixed array that reads another package array) are checked by their sizes and element values to hold their initializer values before initial procedures run, and compared with the same declarations placed in a module as the control. Distinguishing observation: In an implementation that drops the initializers of package or compilation-unit variables, the sizes become 0 or the members keep their default values or x.
+- [test_package_structures_with_dynamic_members_take_their_initializers.sv](../tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv): Package variables of unpacked structure types with a queue member, a dynamic array member, and string and nested structure members get named assignment pattern initializers; an initial procedure reads every member and size and compares them with variables of the same types placed in a module as the control. Distinguishing observation: In an implementation that drops the initializer of a package structure with dynamic members, the members stay 0 or empty.
 
 ### SV2023-26.2-EXTRACT-PACKAGE-NO-EXTERNAL-HIERARCHY
 

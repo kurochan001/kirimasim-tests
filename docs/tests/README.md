@@ -35,7 +35,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 23 | [Modules and hierarchy](ch23.md) | 624 | 337 |
 | 24 | [Programs](ch24.md) | 235 | 181 |
 | 25 | [Interfaces](ch25.md) | 286 | 134 |
-| 26 | [Packages](ch26.md) | 272 | 179 |
+| 26 | [Packages](ch26.md) | 273 | 179 |
 | 27 | [Generate constructs](ch27.md) | 295 | 180 |
 | 28 | [Gate-level and switch-level modeling](ch28.md) | 423 | 287 |
 | 29 | [User-defined primitives](ch29.md) | 148 | 61 |

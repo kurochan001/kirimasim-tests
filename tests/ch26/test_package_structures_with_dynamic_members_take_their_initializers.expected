@@ -1,0 +1,4 @@
+package queue member: id=1 size=2 [1]=5
+package dynamic member: id=2 size=3 [2]=8
+package nested: id=3 name=abc inner=4 1
+module control: queue=1 2 nested=3 abc 9
