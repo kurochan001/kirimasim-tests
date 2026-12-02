@@ -32,8 +32,8 @@
 
 - `citation_refinement`: 191 件。
 - `compound_requirement`: 176 件。
-- `oracle_issue`: 242 件。
-- `partial_observation`: 2293 件。
+- `oracle_issue`: 241 件。
+- `partial_observation`: 2294 件。
 
 <a id="registration-status-by-chapter"></a>
 

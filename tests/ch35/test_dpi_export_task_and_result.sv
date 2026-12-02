@@ -14,10 +14,9 @@
 // IEEE 1800-2023 §35.7: an export declaration without a c_identifier gives
 // the function the linkage name of the SystemVerilog function, the declaration
 // may come before or after the definition, and each function has one export.
-// §35.8: an exported task follows the same rules. §35.5.5: a function result
-// crosses the boundary when its type is one of the supported small types, here
-// int and shortint. §35.5.1.3: the import that calls the exports is declared
-// context, which the call chain needs.
+// §35.8: an exported task follows the same rules and must be called from an
+// imported context task. §35.5.5: a function result crosses the boundary when
+// its type is one of the supported small types, here int and shortint.
 //
 // The C function calls the task, which prints twice its argument, and then the
 // two functions and prints their results: 105 and 6.
@@ -26,7 +25,7 @@ module test_dpi_export_task_and_result;
   export "DPI-C" task sv_task;
   export "DPI-C" function sv_alias;
   export "DPI-C" function sv_short;
-  import "DPI-C" context function void call_exports(input int a);
+  import "DPI-C" context task call_exports(input int a);
 
   task sv_task(input int a);
     $display("task=%0d", a * 2);

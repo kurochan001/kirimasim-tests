@@ -44,14 +44,7 @@ module test_system_isunbounded;
         else
             $display("FAIL: $isunbounded(REAL_PARAM) = %0d, expected 0", result);
 
-        // Test 4: Literal value
-        result = $isunbounded(100);
-        if (result == 0)
-            $display("PASS: $isunbounded(100) = %0d (literal is bounded)", result);
-        else
-            $display("FAIL: $isunbounded(100) = %0d, expected 0", result);
-
-        // Test 5: String parameter (bounded)
+        // Test 4: String parameter (bounded)
         result = $isunbounded(STRING_PARAM);
         if (result == 0)
             $display("PASS: $isunbounded(STRING_PARAM) = %0d (bounded)", result);

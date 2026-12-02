@@ -136,8 +136,8 @@
     },
     {
       "test": "tests/ch20/test_system_isunbounded.sv",
-      "inputs_sha256": "41cc19bbb9e8caa8f23e87fae7e9af8280ca7956955b8ffcb64882849801e7cb",
-      "reviewed_on": "2026-10-22",
+      "inputs_sha256": "1d37c1b545ed3f8d8912e52ba8d696f4f726ffb46e41ffae93d6903aae499df0",
+      "reviewed_on": "2026-12-02",
       "reviewer": "Codex (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
@@ -145,16 +145,16 @@
           "requirement_ids": [
             "SV2023-20.6.3-EXTRACT-ISUNBOUNDED"
           ],
-          "disposition": "oracle_issue",
-          "explanation": "M01: 正常系で数値リテラルを渡しているが、規格はパラメータ名を要求する。正しい拒否を不合格にするため、ファイルの承認を保留。",
+          "disposition": "partial_observation",
+          "explanation": "M01で指摘されたリテラル引数を削除した。このテストはパラメータ名を渡したときの戻り値を確認する。パラメータ名以外を拒む要件は別の違法系テストで確認する。",
           "evidence": [
             {
               "file": "tests/ch20/test_system_isunbounded.sv",
-              "contains": "result = $isunbounded(100);"
+              "contains": "result = $isunbounded(UNBOUNDED_PARAM);"
             },
             {
               "file": "tests/ch20/test_system_isunbounded.expected",
-              "contains": "PASS: $isunbounded(100) = 0 (literal is bounded)"
+              "contains": "PASS: $isunbounded(UNBOUNDED_PARAM) = 1 (unbounded)"
             }
           ]
         }
@@ -54123,9 +54123,9 @@
     },
     {
       "test": "tests/ch35/test_dpi_export_task_result.sv",
-      "inputs_sha256": "73bb3d6a8afe16877f9856ed2998a573ef1265ee5e5f8b470693cc7b47160835",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "10eff663c258c35a99caa9c983fd7deefa984974b64be7a6d569209982046537",
+      "reviewed_on": "2026-12-02",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {

@@ -1,0 +1,30 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 8c8387128de7",
+ "tests": {
+  "ch14/test_illegal_clocking_cycle_delay_negative_integer": {
+   "status": "pass",
+   "inputs_sha256": "55542d22e25631a0b19d06c269c76e1c72a37768f08fca0f6d7f27dd770a7557"
+  },
+  "ch20/test_system_isunbounded": {
+   "status": "pass",
+   "inputs_sha256": "1d37c1b545ed3f8d8912e52ba8d696f4f726ffb46e41ffae93d6903aae499df0"
+  },
+  "ch35/test_dpi_export_task_and_result": {
+   "status": "pass",
+   "inputs_sha256": "53bca9d49ffe2c1cf37556a454cd6127e686f1ad7746a9581c80997761f8e5a6"
+  },
+  "ch35/test_dpi_export_task_result": {
+   "status": "pass",
+   "inputs_sha256": "10eff663c258c35a99caa9c983fd7deefa984974b64be7a6d569209982046537"
+  }
+ },
+ "generated_at": "2026-12-02T12:49:43.156859+00:00",
+ "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "8c8387128de7e4954922b18002a89e0585402d4ef0cb3ec2d5bc6310f33045d0",
+  "profile_sha256": "0ae50a9844104ab14be8e1ed2e47f66c85b942101038a8dad69941286a4b1d07"
+ }
+}

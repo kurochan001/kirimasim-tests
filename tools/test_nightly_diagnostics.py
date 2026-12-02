@@ -44,6 +44,23 @@ class NightlyDiagnosticsTests(unittest.TestCase):
                     self.assertFalse(suite_results.judge_illegal(
                         suite_results.ROOT / row["test"], False, failure["message"])[0])
 
+    def test_negative_cycle_delay_requires_reason_and_location_on_the_error_line(self):
+        path = (suite_results.ROOT / "tests/ch14" /
+                "test_illegal_clocking_cycle_delay_negative_integer.sv")
+        location = f"{path.name}:23:5"
+        reason = "cycle delay must be non-negative"
+        self.assertTrue(suite_results.judge_illegal(path, False, f"{location}: error: {reason}")[0])
+        self.assertTrue(suite_results.judge_illegal(path, False, f"error: {reason} ({location})")[0])
+        for diagnostic in (
+            f"error: {reason} ({path.name}:24:5)",
+            f"error: unrelated declaration ({location})",
+            f"error: negative cycle delay is not implemented ({location})",
+            f"error: {reason}\n{location}",
+            f"warning: {reason} ({location})",
+        ):
+            with self.subTest(diagnostic=diagnostic):
+                self.assertFalse(suite_results.judge_illegal(path, False, diagnostic)[0])
+
     def test_declared_configuration_can_be_selected_as_top(self):
         for name in ("test_illegal_config_design_is_config",
                      "test_illegal_config_instance_inside_other_config"):

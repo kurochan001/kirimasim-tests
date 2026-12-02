@@ -1,0 +1,30 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.0 (commit 91df496c2005), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch14/test_illegal_clocking_cycle_delay_negative_integer": {
+   "status": "unsupported",
+   "reason": "timing control (not implemented yet)",
+   "inputs_sha256": "55542d22e25631a0b19d06c269c76e1c72a37768f08fca0f6d7f27dd770a7557"
+  },
+  "ch20/test_system_isunbounded": {
+   "status": "pass",
+   "inputs_sha256": "1d37c1b545ed3f8d8912e52ba8d696f4f726ffb46e41ffae93d6903aae499df0"
+  },
+  "ch35/test_dpi_export_task_and_result": {
+   "status": "unsupported",
+   "reason": "kirimasim cannot load C code yet",
+   "inputs_sha256": "53bca9d49ffe2c1cf37556a454cd6127e686f1ad7746a9581c80997761f8e5a6"
+  },
+  "ch35/test_dpi_export_task_result": {
+   "status": "unsupported",
+   "reason": "kirimasim cannot load C code yet",
+   "inputs_sha256": "10eff663c258c35a99caa9c983fd7deefa984974b64be7a6d569209982046537"
+  }
+ },
+ "generated_at": "2026-12-02T12:49:43.337411+00:00",
+ "runner_sha256": "08f54bf54ce179ed3629fb9794d5ec4da5398f64dc51bc3f133fcf95593fd834",
+ "runner_changed": false,
+ "configuration": {}
+}

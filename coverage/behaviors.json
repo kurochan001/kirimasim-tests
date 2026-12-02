@@ -156715,9 +156715,9 @@
         {
           "test": "tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv",
           "observation": "既定のクロッキングを定義し、負の定数をサイクル遅延として使う箇所で診断を求める。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-02",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "46100f07092d953a84fd8c067e3c1eb79924726041b607289bac24bddc3d4349",
+          "inputs_sha256": "55542d22e25631a0b19d06c269c76e1c72a37768f08fca0f6d7f27dd770a7557",
           "evidence": [
             {
               "file": "tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv",
@@ -156733,7 +156733,7 @@
             },
             {
               "file": "tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv",
-              "contains": ":expected_stderr_regex: test_illegal_clocking_cycle_delay_negative_integer\\.sv:23:(?:\\d+:)?[^\\n]*(?i:(?:negative|greater than or equal|cycle delay|nonnegative)[^\\n]*)"
+              "contains": ":expected_stderr_regex: ^(?=[^\\n]*test_illegal_clocking_cycle_delay_negative_integer\\.sv:23:)(?![^\\n]*(?i:\\b(?:unsupported|not implemented)\\b))[^\\n]*(?i:\\b(?:negative|non[- ]?negative|greater than or equal)\\b)"
             }
           ]
         }
@@ -385808,9 +385808,9 @@
         {
           "test": "tests/ch35/test_dpi_export_task_and_result.sv",
           "observation": "Exports an int and a shortint function and has the C code call both and print their results. 区別: A tool that truncated or zero-extended the shortint result would print another value than 6.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "867c75daa3898559ed7cc708aca15c5109a9356fbe94c88dd99c45498b04e09a",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "53bca9d49ffe2c1cf37556a454cd6127e686f1ad7746a9581c80997761f8e5a6",
           "evidence": [
             {
               "file": "tests/ch35/test_dpi_export_task_and_result.sv",
@@ -388057,9 +388057,9 @@
         {
           "test": "tests/ch35/test_dpi_export_task_and_result.sv",
           "observation": "実行で35.7-EXTRACT-EXPORT-NAME-ORDERを観測する。Exports omit the c_identifier, so C calls sv_task, sv_alias and sv_short by their SystemVerilog names, the export declarations precede the definitions, and one export per function is used. test_illegal_dpi_export_duplicate.sv shows that a second export in one 区別: 既存テストの再利用で要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "867c75daa3898559ed7cc708aca15c5109a9356fbe94c88dd99c45498b04e09a",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "53bca9d49ffe2c1cf37556a454cd6127e686f1ad7746a9581c80997761f8e5a6",
           "evidence": [
             {
               "file": "tests/ch35/test_dpi_export_task_and_result.sv",
@@ -388559,10 +388559,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_dpi_export_task_and_result.sv",
-          "observation": "Exports the task sv_task without a c_identifier and calls it from the C function call_exports. 区別: A tool that did not give the task its SV name as the linkage name would fail to link, and one that did not run the task would not print task=10.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "867c75daa3898559ed7cc708aca15c5109a9356fbe94c88dd99c45498b04e09a",
+          "observation": "Exports the task sv_task without a c_identifier and calls it from the imported context task call_exports. 区別: A tool that did not give the task its SV name as the linkage name would fail to link, and one that did not run the task would not print task=10.",
+          "reviewed_on": "2026-12-02",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "53bca9d49ffe2c1cf37556a454cd6127e686f1ad7746a9581c80997761f8e5a6",
           "evidence": [
             {
               "file": "tests/ch35/test_dpi_export_task_and_result.sv",

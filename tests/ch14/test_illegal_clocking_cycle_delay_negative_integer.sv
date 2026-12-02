@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the procedural cycle-delay expression evaluates to minus one
-:expected_stderr_regex: test_illegal_clocking_cycle_delay_negative_integer\.sv:23:(?:\d+:)?[^\n]*(?i:(?:negative|greater than or equal|cycle delay|nonnegative)[^\n]*)
+:expected_stderr_regex: ^(?=[^\n]*test_illegal_clocking_cycle_delay_negative_integer\.sv:23:)(?![^\n]*(?i:\b(?:unsupported|not implemented)\b))[^\n]*(?i:\b(?:negative|non[- ]?negative|greater than or equal)\b)
 */
 `timescale 1ns/1ns
 module test_illegal_clocking_cycle_delay_negative_integer;

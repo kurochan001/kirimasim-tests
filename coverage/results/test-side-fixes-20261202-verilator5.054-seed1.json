@@ -1,0 +1,31 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch14/test_illegal_clocking_cycle_delay_negative_integer": {
+   "status": "known",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "55542d22e25631a0b19d06c269c76e1c72a37768f08fca0f6d7f27dd770a7557"
+  },
+  "ch20/test_system_isunbounded": {
+   "status": "pass",
+   "inputs_sha256": "1d37c1b545ed3f8d8912e52ba8d696f4f726ffb46e41ffae93d6903aae499df0"
+  },
+  "ch35/test_dpi_export_task_and_result": {
+   "status": "pass",
+   "inputs_sha256": "53bca9d49ffe2c1cf37556a454cd6127e686f1ad7746a9581c80997761f8e5a6"
+  },
+  "ch35/test_dpi_export_task_result": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'the exported task returned 1967128576', expected 'the exported task returned 0'",
+   "inputs_sha256": "10eff663c258c35a99caa9c983fd7deefa984974b64be7a6d569209982046537"
+  }
+ },
+ "generated_at": "2026-12-02T12:50:12.520503+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

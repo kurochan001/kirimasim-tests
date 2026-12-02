@@ -8,13 +8,14 @@ extern "C" {
 extern int sv_record(int x);
 extern int sv_recorded(void);
 
-void c_call_task(void)
+int c_call_task(void)
 {
     int result = sv_record(77);
 
     printf("the exported task returned %d\n", result);
     printf("the task stored %d\n", sv_recorded());
     fflush(stdout);
+    return 0;
 }
 
 #ifdef __cplusplus
