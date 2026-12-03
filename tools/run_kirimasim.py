@@ -20,6 +20,8 @@ kirimasim does not support yet, which it reports with exit code 2 and an
 "error: unsupported:" message, is reported as unsupported. kirimasim cannot
 load C code yet, so the tests with `:dpi_c:` or `:vpi_c:` are reported as
 unsupported without running them.
+A legal simulation that requires a solver absent from the build is also
+unsupported when kirimasim reports `kirima-randomize-no-solver`.
 
 A test with `:should_fail_because:` is an illegal design, which matches when
 kirimasim rejects it (exit code 2) with an error at the place
@@ -63,6 +65,10 @@ import suite_results
 ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
 UNSUPPORTED = re.compile(r"error: unsupported: (.*)")
+MISSING_SOLVER = re.compile(
+    r"^(?:[^\n]*: )?error: ([^\n]*) \[kirima-randomize-no-solver\](?:[ \t]|$)",
+    re.MULTILINE,
+)
 STACKTRACE_TESTS = {ROOT / "tests" / (case + ".sv"): case for case in run_stacktrace.CASES}
 STACKTRACE_FRAME = re.compile(r"([\w$]+(?:\.[\w$]+)*) \((?:.+:\d+|\?)\)")
 # The seconds that kirimasim may take for one test.
@@ -203,7 +209,10 @@ def judge(test: Path, kirimasim: str, tmp: str,
     if r.returncode < 0:
         return "fail", f"crashed (signal {-r.returncode})"
     unsupported = UNSUPPORTED.search(r.stderr)
+    missing_solver = MISSING_SOLVER.search(r.stderr)
     if header_field(test, "should_fail_because") is not None:
+        if r.returncode == 2 and missing_solver:
+            return "fail", "illegal design reached a randomization call that requires the solver"
         if r.returncode == 2 and unsupported:
             return "unsupported", unsupported.group(1).strip()
         # kirimasim rejects a design with exit code 2.
@@ -213,8 +222,9 @@ def judge(test: Path, kirimasim: str, tmp: str,
         return ("pass" if ok else "fail"), why
     norm = subprocess.run([sys.executable, str(NORMALIZE)], input=r.stdout,
                           capture_output=True, text=True).stdout
-    if r.returncode == 2 and unsupported:
-        return "unsupported", unsupported.group(1).strip()
+    unavailable = unsupported or missing_solver
+    if r.returncode == 2 and unavailable:
+        return "unsupported", unavailable.group(1).strip()
     want = expected_output(test)
     if want is None:
         other = expectation_of_other_simulator(test)

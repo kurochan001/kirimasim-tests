@@ -156,6 +156,22 @@ class KirimasimClassificationTests(unittest.TestCase):
                                        stderr="error: unsupported: later\n", code=2),
                          ("unsupported", "later"))
 
+    def test_legal_run_reports_a_missing_randomization_solver(self):
+        test = self.make_test("test_wide_randomize", ":expected_stdout: value")
+        marker = "[kirima-randomize-no-solver]"
+        self.assertEqual(self.run_test(
+            test, stderr="{test}:4: error: randomization needs the solver " + marker + "\n", code=2),
+            ("unsupported", "randomization needs the solver"))
+        status, _ = self.run_test(test, stderr="warning: " + marker + "\n", code=2)
+        self.assertEqual(status, "fail")
+
+    def test_missing_solver_cannot_satisfy_an_illegal_design_check(self):
+        test = self.make_test("test_bad_constraint", ":should_fail_because: invalid constraint\n"
+                                                   ":expected_stderr_regex: test_bad_constraint\\.sv:4:")
+        self.assertEqual(self.run_test(
+            test, stderr="{test}:4: error: solver missing [kirima-randomize-no-solver]\n", code=2),
+            ("fail", "illegal design reached a randomization call that requires the solver"))
+
     def test_expectation_of_another_simulator_is_a_known_difference(self):
         test = self.make_test("test_other", ":expected_stdout_verilator: value")
         self.assertEqual(self.run_test(test),
