@@ -15,7 +15,7 @@
 | [dist の default 項目](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 3 | 5 | 3/3 | DVConの18項目 |
 | [real 型の coverpoint・real の bins と type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 0 | 7 | 17 | 26/26 | 追加の3項目 |
 | [$stacktrace](#stacktrace) | 20.17.2, 11.2.1 | 6 | 3 | 3 | 6 | 0 | 2 | 6 | 0 | 0 | 2/2 | DVConの18項目 |
-| [システム関数 $timeunit と $timeprecision](#timeunit-timeprecision-functions) | 20.4, 20.4.1, 11.2.1 | 8 | 8 | 0 | 1 | 7 | 0 | 1 | 4 | 5 | 25/25 | DVConの18項目 |
+| [システム関数 $timeunit と $timeprecision](#timeunit-timeprecision-functions) | 20.4, 20.4.1, 11.2.1 | 8 | 8 | 0 | 1 | 7 | 0 | 1 | 5 | 5 | 25/25 | DVConの18項目 |
 | [制限付き型パラメータ（type enum / struct / union / class / interface class）](#type-parameter-restriction) | 6.20.3 | 10 | 5 | 5 | 8 | 2 | 4 | 8 | 3 | 3 | 2/2 | 追加の3項目 |
 | [コンストラクタの default 引数（function new(default…)、super.new(default)、extends Base(default)）](#constructor-default-arguments) | 8.17, 8.3, 8.15 | 15 | 6 | 9 | 0 | 15 | 7 | 8 | 9 | 10 | 14/14 | DVConの18項目 |
 | [配列メソッド map](#array-map-method) | 7.12.5, 7.12 | 8 | 5 | 3 | 2 | 6 | 2 | 2 | 1 | 3 | 3/3 | DVConの18項目 |
@@ -25,7 +25,7 @@
 | [constraint の :initial / :extends / :final](#constraint-dynamic-override) | 18.5.2, 18.5, 18.5.10, 8.3 | 15 | 4 | 11 | 5 | 10 | 11 | 7 | 10 | 11 | 11/11 | DVConの18項目 |
 | [weak_reference クラス](#weak-reference) | 8.29, 8.30, 8.30.1, 8.30.2, 8.30.3, 8.30.4, 8.30.5, G.7, G.1 | 13 | 12 | 1 | 0 | 13 | 1 | 1 | 1 | 10 | 27/27 | DVConの18項目 |
 | [covergroup extends（派生クラスの埋め込み covergroup）](#covergroup-inheritance) | 19.3, 19.4, 19.4.1, A.2.11 | 13 | 6 | 7 | 0 | 13 | 7 | 6 | 3 | 7 | 12/12 | DVConの18項目 |
-| [ref static 引数](#ref-static) | 13.5.2, 13.3, 13.4, A.2.7 | 22 | 18 | 4 | 0 | 22 | 0 | 0 | 8 | 10 | 8/8 | 追加の3項目 |
+| [ref static 引数](#ref-static) | 13.5.2, 13.3, 13.4, A.2.7 | 22 | 18 | 4 | 0 | 22 | 0 | 0 | 9 | 10 | 8/8 | 追加の3項目 |
 | [許容誤差範囲 [A +/- B] と [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 2 | 3 | 7 | 10/10 | DVConの18項目 |
 | [function / task の :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 19 | 22 | 25 | 24/24 | DVConの18項目 |
 
@@ -178,7 +178,7 @@
 
 | テスト | 種類 | `:oracle:` | 保存済みの結果 |
 | --- | --- | --- | --- |
-| [`ch11/test_expr_timescale_constants`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch11/test_expr_timescale_constants.sv) | 正常系 | `spec` | `I- V- K- Gp` |
+| [`ch11/test_expr_timescale_constants`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch11/test_expr_timescale_constants.sv) | 正常系 | `spec` | `I- V- Kp Gp` |
 | [`ch20/test_timeprecision_exponent_table`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_timeprecision_exponent_table.sv) | 正常系 | `spec` | `I- V- K- G-` |
 | [`ch20/test_timeunit_exponent_table`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_timeunit_exponent_table.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch20/test_timeunit_package_interface_program_nested`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_timeunit_package_interface_program_nested.sv) | 正常系 | `spec` | `I- V- K- G-` |
@@ -398,7 +398,7 @@
 | テスト | 種類 | `:oracle:` | 保存済みの結果 |
 | --- | --- | --- | --- |
 | [`ch13/test_function_formal_ref_static_direction_inherited`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_function_formal_ref_static_direction_inherited.sv) | 正常系 | `spec` | `I- V- Kp Gp` |
-| [`ch13/test_ref_static_accepted_actuals`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_ref_static_accepted_actuals.sv) | 正常系 | `spec` | `I- V- K- Gp` |
+| [`ch13/test_ref_static_accepted_actuals`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_ref_static_accepted_actuals.sv) | 正常系 | `spec` | `I- V- Kp Gp` |
 | [`ch13/test_ref_static_const_waits_after_return`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_ref_static_const_waits_after_return.sv) | 正常系 | `spec` | `I- V- K- G-` |
 | [`ch13/test_ref_static_force_release`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_ref_static_force_release.sv) | 正常系 | `spec` | `I- V- K- Gp` |
 | [`ch13/test_task_direction_and_port_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_task_direction_and_port_forms.sv) | 正常系 | `spec` | `I- V- Kp Gp` |

@@ -1,0 +1,15 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch5/test_tool_system_function_raw_simulation_time": {
+   "status": "pass",
+   "inputs_sha256": "6dc087dabcc8239019fe74f4193044d4fb02760ae2da4a20324ba661458ec549"
+  }
+ },
+ "generated_at": "2026-12-03T11:50:59.100398+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

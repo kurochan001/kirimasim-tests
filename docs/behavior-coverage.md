@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.42%、Ghostとkirimasimを含む実行 91.50%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.42%、Ghostとkirimasimを含む実行 91.51%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.42%、Ghostとkirimasimを含めて 91.50%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.42%、Ghostとkirimasimを含めて 91.51%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
@@ -17,7 +17,7 @@
 - 解釈保留: 0 論点、0 節、0 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1703/1703 見出し (100.00%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12332/12332 (100.00%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11284/12332 (91.50%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11285/12332 (91.51%)。
 - 登録済みだがテスト未対応: 0 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -146,44 +146,45 @@
 - `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 動作確認、古い入力との対応 431 件。
 - `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 動作確認、古い入力との対応 431 件。
 - `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 動作確認、古い入力との対応 37 件。
-- `ghost-runner-dpi-chain-escape-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:28.647913+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-dpi-native-struct-layout-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:06.520692+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-dpi-packed-storage-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:33.230443+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-dpi-shared-binary-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:05.123414+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-dpi-sv31a-optional-header-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:53.862729+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-dpi-sv31a-optional-runtime-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:53.860112+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-earlier-build-8c8387128de7-20261203.json`: `private build 8c8387128de7` / `2026-12-02T22:50:47.851023+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-annex-n-helper-signatures-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:29.851225+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-annex-n-uniform-ranges-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:29.861264+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-annex-set-expression-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:05.681260+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-class-stream-cycle-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:34.147191+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-config-expansion-grammar-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:29.438519+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-dpi-object-loading-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:41.460613+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-dpi-pure-calls-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:40.452302+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-dpi-versioned-dependencies-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:42.410296+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-evcd-close-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:41.788992+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-fsm-transition-coverage-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:33.635895+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-language-latitude-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:45.382475+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-library-cells-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:42.823296+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-optional-lexical-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:47.864108+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-sequence-method-migration-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:43.281276+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:02.934028+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-vpi-frame-scope-editions-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:19.734942+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-vpi-thread-start-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:47.509318+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-waveform-sections-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:48.624026+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-public-defparam-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-02T22:50:26.111552+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-public-diagnostics-icarus-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-02T22:50:26.155823+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-public-diagnostics-verilator-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:50:43.586088+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-public-dpi-output-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:50:38.410036+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-rebased-inputs-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:45:10.140909+00:00` / 15/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-revalidation-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:44:26.472437+00:00` / 9925/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-compatibility-scope-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:11.112180+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-legacy-applicability-1364v1995-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.958820+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-legacy-applicability-1364v2001-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.961262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-legacy-applicability-1364v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.963502+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-legacy-applicability-1800v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.964889+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-legacy-applicability-1800v2009-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.966105+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-vpi-legacy-applicability-1800v2023-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.968481+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-dpi-chain-escape-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:21.808499+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-dpi-native-struct-layout-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:57.876295+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-dpi-packed-storage-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:26.275087+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-dpi-shared-binary-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.396770+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-dpi-sv31a-optional-header-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:51.551780+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-dpi-sv31a-optional-runtime-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:51.549449+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-earlier-build-20261203.json`: `private build 8c8387128de7` / `2026-12-03T11:56:21.474457+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-annex-n-helper-signatures-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.615924+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-annex-n-uniform-ranges-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.622386+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-annex-set-expression-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.497781+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-class-stream-cycle-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:27.232945+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-config-expansion-grammar-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.567790+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-dpi-object-loading-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:31.693169+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-dpi-pure-calls-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:30.982428+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-dpi-versioned-dependencies-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:32.882396+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-evcd-close-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:31.995061+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-fsm-transition-coverage-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:26.637693+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-language-latitude-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:35.492903+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-library-cells-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:33.363148+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-optional-lexical-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:38.165800+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-sequence-method-migration-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:33.856840+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-stacktrace-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T12:02:13.339765+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:56.766900+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-vpi-frame-scope-editions-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.247440+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-vpi-thread-start-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:37.823569+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-ghost-waveform-sections-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.540047+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-icarus-defparam-source-order-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:53:57.343426+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-icarus-language-diagnostics-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:54:05.823685+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-verilator-dpi-output-initial-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-03T11:54:16.672753+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-verilator-language-diagnostics-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-03T11:54:45.603992+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-compatibility-scope-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:52.873520+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-legacy-applicability-1364v1995-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.158783+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-legacy-applicability-1364v2001-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.161242+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-legacy-applicability-1364v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.162382+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-legacy-applicability-1800v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.164059+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-legacy-applicability-1800v2009-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.165547+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `ghost-setup-vpi-legacy-applicability-1800v2023-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.166782+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `ghost-specialized-setup-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:57:18.268213+00:00` / 9942/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -212,13 +213,13 @@
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-stacktrace-revalidation-20261203.json`: `kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401` / `2026-12-03T11:50:37.158395+00:00` / 3159/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim-solver-setup-e8812898-20261203.json`: `kirimasim 0.4.0 (commit e8812898f6c5), built with AppleClang 21.0.0.21000401` / `2026-12-03T12:04:31.798980+00:00` / 3473/12332 動作確認、古い入力との対応 0 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-defaults-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:57:12.684498+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 2/12332 動作確認、古い入力との対応 1 件。
-- `language-extension-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:26:58.006320+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
+- `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
+- `language-extension-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:26:58.006320+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
 - `language-extension-directive-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:25:45.864661+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.076599+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -715,7 +716,6 @@
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
-- `stacktrace-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-03T11:45:57.849317+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -1096,7 +1096,45 @@
 - 採用しません: ghost-local-20261031.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-local-20261123-strict-timeout180.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-local-20261123-strict.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-dpi-chain-escape-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-dpi-native-struct-layout-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-dpi-packed-storage-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-dpi-shared-binary-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-dpi-sv31a-optional-header-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-dpi-sv31a-optional-runtime-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-earlier-build-8c8387128de7-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-annex-n-helper-signatures-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-annex-n-uniform-ranges-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-annex-set-expression-20261203.json を集計から除外しました。
+- 採用しません: ghost-runner-ghost-class-stream-cycle-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-config-expansion-grammar-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-dpi-object-loading-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-dpi-pure-calls-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-dpi-versioned-dependencies-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-evcd-close-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-fsm-transition-coverage-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-language-latitude-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-library-cells-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-optional-lexical-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-sequence-method-migration-20261203.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-stacktrace-20261203.json を集計から除外しました。
+- 採用しません: ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-vpi-frame-scope-editions-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-vpi-thread-start-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-ghost-waveform-sections-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-defparam-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-diagnostics-icarus-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-diagnostics-verilator-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-dpi-output-20261203.json を集計から除外しました。
+- 採用しません: ghost-runner-rebased-inputs-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-revalidation-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ghost-runner-vpi-compatibility-scope-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1364v1995-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1364v2001-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1364v2005-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1800v2005-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1800v2009-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1800v2023-20261203.json を集計から除外しました。
 - 採用しません: handle-equality-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
@@ -1143,6 +1181,7 @@
 - 採用しません: keyword-tests-20261024-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keywords-inherited-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-runner-revalidation-20261203.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: kirimasim-stacktrace-revalidation-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-defaults-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
@@ -1487,6 +1526,7 @@
 - 検証プロファイルを確認できないか現行版と一致しないため、soft-distribution-20261125-ghost-qualified.json を集計から除外しました。
 - 採用しません: source-default-refresh-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: source-default-refresh-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stacktrace-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、stacktrace-coverage-20261125-ghost.json を集計から除外しました。
 - 採用しません: static-locals-interface-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: static-locals-interface-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
@@ -51815,7 +51855,7 @@ normal == の下でビン値が変化すると，点効果型への代入変換�
 
 ### SV2023-19.5.7-EXTRACT-WARN-UNKNOWN-TEXT
 
-`19.5.7` / `normal` / テスト対応あり・実行未確認
+`19.5.7` / `normal` / 実行確認あり
 
 値の解決では、値に x または z ビットを含む非 wildcard の bins 要素について警告を出し、その要素は bin 値に加わらない。ただし、4 状態の値を意図的に指定する整数値または遷移 bin 定義は例外である。その bin は 19.5.4 に従って作成され、サンプリング値の同じ bit 位置に x または z があるときだけカウントが増える（比較は with ===）。ワイルドカードビンは、比較前にx, z,?を0/1として扱う。1 2 の警告規則は変わらず適用される。
 

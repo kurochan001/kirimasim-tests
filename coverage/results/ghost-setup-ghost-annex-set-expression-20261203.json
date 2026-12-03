@@ -1,0 +1,20 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch19/test_annex_set_expression_construction": {
+   "status": "pass",
+   "inputs_sha256": "2b555bd1a153efa16be61207353d5fbf6a3c85960818d239cc7f3c904916903a"
+  }
+ },
+ "generated_at": "2026-12-03T11:52:56.497781+00:00",
+ "runner_sha256": "16b2bfe81f55d716082011f852371742bb8dfd83155c9f07b14fcc5e847c306e",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-annex-set-expression",
+  "checker_sha256": "dfa4f21e18b3b5a38fca5d8bafa9629ee2008dff60cf7a92a914bd9233de144d",
+  "binary_sha256": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f"
+ }
+}

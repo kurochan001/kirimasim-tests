@@ -1,0 +1,20 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch3/test_library_contains_all_seven_cell_categories": {
+   "status": "pass",
+   "inputs_sha256": "0c7c2cca792e8245f72d725c59abb7c27aa664f5a7bffdba116ee9893ad7f77b"
+  }
+ },
+ "generated_at": "2026-12-03T11:53:33.363148+00:00",
+ "runner_sha256": "16b2bfe81f55d716082011f852371742bb8dfd83155c9f07b14fcc5e847c306e",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-library-cells",
+  "checker_sha256": "51eab56b6e9a079471169fe1f4c32f5cf9fc54fc2b80dd952c39924b473952e2",
+  "binary_sha256": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f"
+ }
+}

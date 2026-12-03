@@ -6,10 +6,10 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 91.50%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 91.51%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 91.50% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 91.51% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
@@ -17,7 +17,7 @@ Requirement coverage (test design): 100.00%. Requirement execution-confirmation 
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11284/12332 ( 91.50% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11285/12332 ( 91.51% ).
 - Registered but not tested: 0.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -146,44 +146,45 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 execution checked; 431 entries refer to older inputs.
 - `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 execution checked; 431 entries refer to older inputs.
 - `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 execution checked; 37 entries refer to older inputs.
-- `ghost-runner-dpi-chain-escape-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:28.647913+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-dpi-native-struct-layout-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:06.520692+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-dpi-packed-storage-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:33.230443+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-dpi-shared-binary-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:05.123414+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-dpi-sv31a-optional-header-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:53.862729+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-dpi-sv31a-optional-runtime-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:53.860112+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-earlier-build-8c8387128de7-20261203.json`: `private build 8c8387128de7` / `2026-12-02T22:50:47.851023+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-annex-n-helper-signatures-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:29.851225+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-annex-n-uniform-ranges-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:29.861264+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-annex-set-expression-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:05.681260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-class-stream-cycle-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:34.147191+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-config-expansion-grammar-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:29.438519+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-dpi-object-loading-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:41.460613+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-dpi-pure-calls-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:40.452302+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-dpi-versioned-dependencies-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:42.410296+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-evcd-close-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:41.788992+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-fsm-transition-coverage-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:33.635895+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-language-latitude-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:45.382475+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-library-cells-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:42.823296+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-optional-lexical-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:47.864108+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-sequence-method-migration-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:43.281276+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:02.934028+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-vpi-frame-scope-editions-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:19.734942+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-vpi-thread-start-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:47.509318+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-ghost-waveform-sections-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:48.624026+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-public-defparam-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-02T22:50:26.111552+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-public-diagnostics-icarus-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-02T22:50:26.155823+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-public-diagnostics-verilator-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:50:43.586088+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-public-dpi-output-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:50:38.410036+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-rebased-inputs-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:45:10.140909+00:00` / 15/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-revalidation-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:44:26.472437+00:00` / 9925/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-compatibility-scope-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:11.112180+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-legacy-applicability-1364v1995-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.958820+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-legacy-applicability-1364v2001-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.961262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-legacy-applicability-1364v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.963502+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-legacy-applicability-1800v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.964889+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-legacy-applicability-1800v2009-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.966105+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-runner-vpi-legacy-applicability-1800v2023-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:13.968481+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-dpi-chain-escape-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:21.808499+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-dpi-native-struct-layout-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:57.876295+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-dpi-packed-storage-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:26.275087+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-dpi-shared-binary-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.396770+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-dpi-sv31a-optional-header-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:51.551780+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-dpi-sv31a-optional-runtime-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:51.549449+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-earlier-build-20261203.json`: `private build 8c8387128de7` / `2026-12-03T11:56:21.474457+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-annex-n-helper-signatures-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.615924+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-annex-n-uniform-ranges-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.622386+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-annex-set-expression-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.497781+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-class-stream-cycle-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:27.232945+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-config-expansion-grammar-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.567790+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-dpi-object-loading-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:31.693169+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-dpi-pure-calls-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:30.982428+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-dpi-versioned-dependencies-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:32.882396+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-evcd-close-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:31.995061+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-fsm-transition-coverage-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:26.637693+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-language-latitude-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:35.492903+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-library-cells-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:33.363148+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-optional-lexical-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:38.165800+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-sequence-method-migration-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:33.856840+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-stacktrace-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T12:02:13.339765+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:56.766900+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-vpi-frame-scope-editions-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.247440+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-vpi-thread-start-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:37.823569+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-ghost-waveform-sections-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.540047+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-icarus-defparam-source-order-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:53:57.343426+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-icarus-language-diagnostics-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:54:05.823685+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-verilator-dpi-output-initial-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-03T11:54:16.672753+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-verilator-language-diagnostics-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-03T11:54:45.603992+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-compatibility-scope-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:52.873520+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-legacy-applicability-1364v1995-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.158783+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-legacy-applicability-1364v2001-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.161242+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-legacy-applicability-1364v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.162382+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-legacy-applicability-1800v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.164059+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-legacy-applicability-1800v2009-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.165547+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-setup-vpi-legacy-applicability-1800v2023-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.166782+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-specialized-setup-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:57:18.268213+00:00` / 9942/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -212,13 +213,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-stacktrace-revalidation-20261203.json`: `kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401` / `2026-12-03T11:50:37.158395+00:00` / 3159/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim-solver-setup-e8812898-20261203.json`: `kirimasim 0.4.0 (commit e8812898f6c5), built with AppleClang 21.0.0.21000401` / `2026-12-03T12:04:31.798980+00:00` / 3473/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-defaults-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:57:12.684498+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 2/12332 execution checked; 1 entries refer to older inputs.
-- `language-extension-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:26:58.006320+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
+- `language-extension-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:26:58.006320+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-extension-directive-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:25:45.864661+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.076599+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -715,7 +716,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
-- `stacktrace-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-03T11:45:57.849317+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -1096,7 +1096,45 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-local-20261031.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-local-20261123-strict-timeout180.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-local-20261123-strict.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-dpi-chain-escape-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-dpi-native-struct-layout-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-dpi-packed-storage-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-dpi-shared-binary-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-dpi-sv31a-optional-header-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-dpi-sv31a-optional-runtime-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-earlier-build-8c8387128de7-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-annex-n-helper-signatures-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-annex-n-uniform-ranges-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-runner-ghost-annex-set-expression-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-runner-ghost-class-stream-cycle-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-config-expansion-grammar-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-dpi-object-loading-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-dpi-pure-calls-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-dpi-versioned-dependencies-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-evcd-close-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-fsm-transition-coverage-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-language-latitude-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-library-cells-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-optional-lexical-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-sequence-method-migration-20261203.json : legacy, unknown, or stale runner provenance.
 - Ignored ghost-runner-ghost-stacktrace-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-vpi-frame-scope-editions-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-vpi-thread-start-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-ghost-waveform-sections-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-runner-public-defparam-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-public-diagnostics-icarus-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-public-diagnostics-verilator-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-public-dpi-output-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-runner-rebased-inputs-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-revalidation-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-runner-vpi-compatibility-scope-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-runner-vpi-legacy-applicability-1364v1995-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-vpi-legacy-applicability-1364v2001-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-vpi-legacy-applicability-1364v2005-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-vpi-legacy-applicability-1800v2005-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-vpi-legacy-applicability-1800v2009-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-vpi-legacy-applicability-1800v2023-20261203.json because its evidence profile is unknown or stale.
 - Not used: handle-equality-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: handle-equality-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: header-scope-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
@@ -1143,6 +1181,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: keyword-tests-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: keywords-inherited-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-runner-revalidation-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: kirimasim-stacktrace-revalidation-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: language-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: language-boundaries-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
 - Not used: language-defaults-20261125-ghost.json : legacy, unknown, or stale runner provenance.
@@ -1487,6 +1526,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Ignored soft-distribution-20261125-ghost-qualified.json because its evidence profile is unknown or stale.
 - Not used: source-default-refresh-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: source-default-refresh-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: stacktrace-20261203-ghost.json : legacy, unknown, or stale runner provenance.
 - Ignored stacktrace-coverage-20261125-ghost.json because its evidence profile is unknown or stale.
 - Not used: static-locals-interface-methods-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: static-locals-interface-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
@@ -51815,7 +51855,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.5.7-EXTRACT-WARN-UNKNOWN-TEXT
 
-`19.5.7` / `normal` / Test mapped; execution unconfirmed
+`19.5.7` / `normal` / Execution confirmed
 
 Value resolution issues a warning for a non-wildcard bins element whose value has x or z bits, and that element then does not participate in the bin values, except for an integral value or transition bin definition that intentionally specifies 4-state values: such a bin is created per 19.5.4 and its count is incremented only when the sampled value has x or z in the same bit positions (comparison with ===). Wildcard bins treat x, z, and ? as 0/1 before comparison. Warning rules b)1) (unsigned effective type with negative b) and b)2) (b not equal to its assigned value) apply unchanged.
 

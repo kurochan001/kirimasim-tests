@@ -314,7 +314,7 @@ Execution coverage from the saved `coverage/results/` evidence of the tools
 anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
 **52.42% (6,464/12,332)**.
 Of these rows, 6,172 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
-With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.50% (11,284/12,332).
+With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.51% (11,285/12,332).
 Clauses 1 to 40 have 100% (9,499/9,499) design coverage.
 See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
 measurement inputs and denominator.
@@ -901,6 +901,8 @@ needs to be removed. A test that uses a construct kirimasim does not support
 yet (exit code 2 with an `error: unsupported:` message) is reported as
 unsupported, and so are the tests with C code, which kirimasim cannot load
 yet. No kirimasim oracle is recorded; non-formal tests are selected.
+A legal test that reaches a randomization error tagged
+`kirima-randomize-no-solver` is unsupported on that build.
 When a test has only another simulator's expectation and neither a common
 nor a kirimasim-specific expectation, it is `known` and excluded from the
 terminal match-rate denominator. Its status is still recorded in JSON.

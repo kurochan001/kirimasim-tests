@@ -1,0 +1,24 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch20/test_annex_n_reference_helpers": {
+   "status": "pass",
+   "inputs_sha256": "ec29dfd8d9ff053381f5d2eaf5fc26b537f1012a71fa66faf5d8018b8463e310"
+  }
+ },
+ "generated_at": "2026-12-03T11:52:56.615924+00:00",
+ "runner_sha256": "16b2bfe81f55d716082011f852371742bb8dfd83155c9f07b14fcc5e847c306e",
+ "runner_changed": false,
+ "configuration": {
+  "checker_sha256": "0d1fde35f20bd4cfc7bca77dfda4ff8b8ff184ee2145f7d83bff29e61d2f58a2",
+  "artifact_sha256": {
+   "compiler": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "simulator": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859"
+  },
+  "reference_sha256": "637cc19f1ebc2c00624aad40126d524fed8b6a4505158fbeadbf8e38173f936b",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+  "evidence_profile": "ghost-annex-n-helper-signatures"
+ }
+}

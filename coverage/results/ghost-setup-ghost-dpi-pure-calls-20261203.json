@@ -1,0 +1,25 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 594a45f7f13c",
+ "tests": {
+  "ch35/test_dpi_pure_call_optimization": {
+   "status": "pass",
+   "inputs_sha256": "0b3116d80eec800e94213af8b55636b30baf5171db387d1079fbfc8b27dd0d38"
+  }
+ },
+ "generated_at": "2026-12-03T11:53:30.982428+00:00",
+ "runner_sha256": "16b2bfe81f55d716082011f852371742bb8dfd83155c9f07b14fcc5e847c306e",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-dpi-pure-calls",
+  "checker_sha256": "0e9b2ea76809eaa518b6c7e42b1d70927d1ace59ef427ac302d92fc38ecfee44",
+  "binary_sha256": {
+   "simulator": "594a45f7f13c2bfc89780d71eb10305ae5f1da96d5ebd14062e59ca01ce1f859",
+   "lldb": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "cc": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd"
+  },
+  "debugger_version": "lldb-2103.0.34.407",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f"
+ }
+}
