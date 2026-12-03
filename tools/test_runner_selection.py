@@ -108,14 +108,18 @@ class OtherSimulatorExpectationTests(unittest.TestCase):
         self.assertIsNone(run_kirimasim.expectation_of_other_simulator(test))
 
 
-class GhostLibrarySetupTests(unittest.TestCase):
-    def test_source_only_invocation_cannot_grade_dedicated_library_fixtures(self):
-        for name, explanation in (
-            ("test_config_precompiled_cells", "requires separate library compilation and binding"),
-            ("test_illegal_library_map_same_priority_file_match", "requires ordered library maps"),
+class GhostSetupTests(unittest.TestCase):
+    def test_generic_runner_reports_missing_prerequisites_without_invoking_ghost(self):
+        for case, explanation in (
+            ("ch33/test_config_precompiled_cells", "requires separate library compilation and binding"),
+            ("ch33/test_illegal_library_map_same_priority_file_match", "requires ordered library maps"),
+            ("ch20/test_stop_suspends_each_call_and_resumes_same_tick", "requires interactive resume"),
+            ("ch22/test_angle_include_search_uses_only_standard_files", "requires staged standard include paths"),
+            ("ch22/test_selected_default_keyword_set_controls_bit", "requires a selected default keyword set"),
+            ("ch5/test_tool_system_function_raw_simulation_time", "has an expected output specific to another simulator"),
         ):
-            test = run_ghost.ROOT / "tests" / "ch33" / f"{name}.sv"
-            with (self.subTest(test=name),
+            test = run_ghost.ROOT / "tests" / (case + ".sv")
+            with (self.subTest(test=case),
                   mock.patch.object(run_ghost.subprocess, "run") as simulation):
                 self.assertEqual(run_ghost.run(test, "ghost", None, {}),
                                  ("unsupported", explanation))

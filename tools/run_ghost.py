@@ -13,10 +13,10 @@ a shared library and loaded with --lib; a missing sv_vpi_user.h is supplied
 as an include of vpi_user.h for implementations that combine those APIs.
 
 All simulation tests count, including illegal designs, expected exits and
-diagnostics. Library maps and persistent compilation artifacts require
-dedicated setup and are reported as unsupported by this runner. The
-stacktrace checker compares stack frames in order. Formal tests belong to
-tools/run_sby.py and are left out even when named.
+diagnostics. Fixtures that need dedicated setup or an expectation specific
+to another simulator are reported as unsupported. The stacktrace checker
+compares stack frames in order. Formal tests belong to tools/run_sby.py and
+are left out even when named.
 Public results contain the alias, a hash of the executable and generic failure
 reasons. The private profile, tool version, paths and diagnostics are never
 copied to results. Keep the profile and the build outside public artifacts.
@@ -46,6 +46,12 @@ ANSI = re.compile(r"\x1b\[[0-9;]*m")
 SIMULATION_TIMEOUT_OVERRIDES = {
     ROOT / "tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv": 180,
 }
+DEDICATED_SETUP = {
+    "ch20/test_control_diagnostic_argument_defaults_to_one": "requires interactive resume",
+    "ch20/test_stop_suspends_each_call_and_resumes_same_tick": "requires interactive resume",
+    "ch22/test_angle_include_search_uses_only_standard_files": "requires staged standard include paths",
+    "ch22/test_selected_default_keyword_set_controls_bit": "requires a selected default keyword set",
+}
 
 
 def expected_output(test: Path) -> str | None:
@@ -74,10 +80,15 @@ def run(test: Path, simulator: str, include: Path | None,
         case = suite_results.test_id(test)
     except ValueError:
         case = None
+    if case in DEDICATED_SETUP:
+        return "unsupported", DEDICATED_SETUP[case]
     if case in run_config_precompiled_cells.CASES:
         return "unsupported", "requires separate library compilation and binding"
     if any(Path(name).suffix == ".map" for name in fields.get("files", "").split()):
         return "unsupported", "requires ordered library maps"
+    if ("should_fail_because" not in fields and suite_results.EXPECTED not in fields
+            and any(field in fields for field in suite_results.EXPECTED_FIELDS[1:])):
+        return "unsupported", "has an expected output specific to another simulator"
     with tempfile.TemporaryDirectory() as tmp:
         lib = []
         source = fields.get("dpi_c") or fields.get("vpi_c")

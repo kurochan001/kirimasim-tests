@@ -962,6 +962,12 @@ and the fixture's other observations. Use the dedicated checkers for
 [library maps](tools/run_verilator_libmap.py) and
 [precompiled cells](tools/run_config_precompiled_cells.py).
 The generic Ghost run records these setup requirements as unsupported.
+It also records unsupported setup for tests requiring an interactive resume,
+a selected keyword set, or staged standard include paths. The dedicated
+[Icarus control](tools/run_icarus_control.py),
+[language defaults](tools/run_language_defaults.py), and
+[Slang source](tools/run_slang_source_checks.py) checkers exercise those cases.
+Tests with expectations specific to another simulator are reported as unsupported.
 Only generic failure reasons and a hash identifying the executable enter
 public results. The executable's version and private diagnostics stay private.
 If the executable or profile changes during a run, its results are discarded.

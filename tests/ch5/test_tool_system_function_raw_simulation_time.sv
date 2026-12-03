@@ -8,7 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
-:expected_stdout: @test_tool_system_function_raw_simulation_time.expected
+:expected_stdout_icarus: @test_tool_system_function_raw_simulation_time.expected
 */
 // The standard $time is the local-unit control. Icarus's $simtime()
 // is a tool extension that reports ticks in the design precision.

@@ -15176,7 +15176,7 @@
           "observation": "Icarusの拡張システム関数を異なる時間単位のスコープで実行し、標準の時刻値が変わる場合も同一時刻の生tick値が一致することを確認する。",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
-          "inputs_sha256": "e6c51c116bb10d9f03a88fdf82165770677e724d8170cdd89e575453d68de96d",
+          "inputs_sha256": "6dc087dabcc8239019fe74f4193044d4fb02760ae2da4a20324ba661458ec549",
           "evidence": [
             {
               "file": "tests/ch5/test_tool_system_function_raw_simulation_time.sv",
