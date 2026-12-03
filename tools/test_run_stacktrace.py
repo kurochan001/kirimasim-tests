@@ -5,6 +5,7 @@ import unittest
 from unittest.mock import patch
 
 import run_ghost
+import run_kirimasim
 import run_stacktrace as stacktrace
 import suite_results
 
@@ -77,4 +78,35 @@ class StacktraceCheckerTests(unittest.TestCase):
                       patch.object(run_ghost, "normalize", return_value=output)):
                     status, _ = run_ghost.run(fixture, "ghost", None,
                                               {"arguments": [], "environment": {}})
+                self.assertEqual(status, expected)
+
+    def test_kirimasim_runner_checks_frames_and_simulation_exit(self):
+        fixture = suite_results.ROOT / "tests" / (stacktrace.CONTEXT + ".sv")
+        module = fixture.stem
+        path = "directory with (spaces)/fixture.sv"
+
+        def rendered(*callers):
+            scopes = [f"{module}.{caller}" for caller in callers]
+            return "\n".join(f"{scope} ({path}:{line})"
+                             for line, scope in enumerate([*scopes, module], 20))
+
+        resumed = rendered("capture_context", "inner_task", "outer_task")
+        for frames, code, stderr, expected in (
+            (resumed, 0, "", "pass"),
+            (rendered("capture_context", "outer_task", "inner_task"), 0, "", "fail"),
+            (resumed.rsplit("\n", 1)[0], 0, "", "fail"),
+            (resumed, 3, "", "fail"),
+            (resumed, 0, "kirimasim: error: failed\n", "fail"),
+        ):
+            with self.subTest(frames=frames, code=code, stderr=stderr):
+                output = "\n".join([
+                    fence("INITIAL", rendered("inner_task", "outer_task")),
+                    fence("RESUME", frames),
+                    fence("AFTER", rendered()),
+                ])
+                simulator = subprocess.CompletedProcess([], code, output, stderr)
+                normalized = subprocess.CompletedProcess([], 0, output, "")
+                with patch.object(run_kirimasim.subprocess, "run",
+                                  side_effect=[simulator, normalized]):
+                    status, _ = run_kirimasim.run(fixture, "kirimasim")
                 self.assertEqual(status, expected)

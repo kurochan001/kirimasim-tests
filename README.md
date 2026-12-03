@@ -904,6 +904,8 @@ yet. No kirimasim oracle is recorded; non-formal tests are selected.
 When a test has only another simulator's expectation and neither a common
 nor a kirimasim-specific expectation, it is `known` and excluded from the
 terminal match-rate denominator. Its status is still recorded in JSON.
+The two stacktrace fixtures compare the ordered frame names. Source paths
+and line numbers in the rendered trace can vary between runs.
 
 ### Lyra
 

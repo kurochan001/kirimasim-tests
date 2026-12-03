@@ -167,7 +167,6 @@
 - `ghost-runner-ghost-library-cells-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:42.823296+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-runner-ghost-optional-lexical-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:47.864108+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `ghost-runner-ghost-sequence-method-migration-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:43.281276+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-runner-ghost-stacktrace-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:48.135495+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:38:02.934028+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-runner-ghost-vpi-frame-scope-editions-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:39:19.734942+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-runner-ghost-vpi-thread-start-20261203.json`: `private build 594a45f7f13c` / `2026-12-02T22:37:47.509318+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -213,7 +212,7 @@
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-runner-revalidation-20261203.json`: `kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401` / `2026-12-02T22:16:22.421304+00:00` / 3159/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim-stacktrace-revalidation-20261203.json`: `kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401` / `2026-12-03T11:50:37.158395+00:00` / 3159/12332 動作確認、古い入力との対応 0 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -716,6 +715,7 @@
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
+- `stacktrace-20261203-ghost.json`: `private build 594a45f7f13c` / `2026-12-03T11:45:57.849317+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -1096,6 +1096,7 @@
 - 採用しません: ghost-local-20261031.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-local-20261123-strict-timeout180.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-local-20261123-strict.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-stacktrace-20261203.json を集計から除外しました。
 - 採用しません: handle-equality-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
@@ -1141,6 +1142,7 @@
 - 採用しません: keyword-tests-20261024-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keyword-tests-20261024-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keywords-inherited-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: kirimasim-runner-revalidation-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-defaults-20261125-ghost.json: 古い、未知の、または古いランナーの出身。

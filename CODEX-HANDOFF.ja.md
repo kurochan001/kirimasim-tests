@@ -20,6 +20,7 @@
 - 264本の Fail を切り分け、kirimasim に本体と固定版 slang の不具合26件を起票しました。テスト・実行条件の49本は、既存の9件と新規の #113〜#120 に対応付けました。個別の根拠はローカルの `out/kirimasim-triage-20261203/` にあります。[kirimasim #152](https://github.com/kurochan001/kirimasim/issues/152)〜[#177](https://github.com/kurochan001/kirimasim/issues/177)
 - テスト側の #113〜#120 を修正しました。kirimasim `27b94932bf48` の全件再実行は18,045一致、4,509未対応、243 Fail でした。対象21本のうち19本が一致、2本が未対応に変わり、監査対象のシミュレータでは21本とも一致しました。実行結果は `out/test-issue-fixes-20261203/` にあります。[#113](https://github.com/kurochan001/kirimasim-tests/issues/113)〜[#120](https://github.com/kurochan001/kirimasim-tests/issues/120)
 - Ghost ランナー修正後の全件実行と、先行コミットで変更した入力17本の再実行を合わせると、22,727一致、20未対応、50 Fail です。`$stacktrace` の2本が一致し、ライブラリ系20本では不足している実行条件を記録しました。[全件実行から保存した証跡](coverage/results/ghost-runner-revalidation-20261203.json)・[変更入力17本の再実行](coverage/results/ghost-runner-rebased-inputs-20261203.json)
+- kirimasim ランナーも同じ `$stacktrace` の観測項目とフレームの順序を照合します。`27b94932bf48` で22,797本を再実行し、判定が変わったのは対象の2本でした。18,047一致、4,509未対応、241 Fail です。[#96](https://github.com/kurochan001/kirimasim-tests/issues/96)・[実行証跡](coverage/results/kirimasim-stacktrace-revalidation-20261203.json)
 
 ## 2026-12-01〜02 に行ったこと
 
@@ -37,7 +38,7 @@
 
 ## 次に行うこと
 
-1. **次回の Nightly を確かめる。** VPI、カバーポイント、#113〜#120 のテストをローカル再実行と比較します。Ghost ランナーの修正が入ったら、`$stacktrace` の2本とライブラリ系20本の判定も確認します。
+1. **次回の Nightly を確かめる。** VPI、カバーポイント、#113〜#120 をローカル実行と比較します。Ghost と kirimasim で `$stacktrace` の2本、Ghost でライブラリ系20本の判定も確認します。
 2. **監査対象を更新したら関連テストを再実行する。** 非公開 Issue #4099〜#4109 に対応する次のテストは、12月3日のローカル再実行で一致しました。
    - #4099: `ch26/test_package_variable_initializers_of_containers_and_structures`
    - #4100: `ch8/test_class_property_initializers_of_containers_and_structures`
@@ -57,8 +58,7 @@
 
 ## 未決の判断
 
-- `$stacktrace` の2本は Ghost ランナーでフレームの順序を照合します。kirimasim ランナーには、整形前の出力と期待値の比較が残っています。[テスト側の Issue #96](https://github.com/kurochan001/kirimasim-tests/issues/96)
-- **既存のテスト側 Issue:** #93・#94・#97〜#104 が残っています。#98・#99・#102 は、規格違反テストの規則（必須の診断）と衝突します。Ghost ランナーで #95 と #105 は未対応と記録し、必要な準備を含む検証は専用チェッカーで実行します。
+- **既存のテスト側 Issue:** #93・#94・#97〜#104 が残っています。#98・#99・#102 は、規格違反テストの規則（必須の診断）と衝突します。#95 と #105 はクローズ済みです。Ghost の汎用ランナーは不足している実行条件を記録し、専用チェッカーで準備を含む検証を実行します。
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
 ## 作業の手順と注意

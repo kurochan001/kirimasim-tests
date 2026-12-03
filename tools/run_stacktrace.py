@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Check stacktrace delivery and frame identities on Ghost."""
+"""Interpret stacktrace observations and run the dedicated checks on Ghost."""
 
 import argparse
+from collections.abc import Callable
 import hashlib
 import json
 from pathlib import Path
@@ -66,7 +67,8 @@ def blocks(output: str, markers: tuple[str, ...]) -> tuple[dict[str, list[str]],
     return result, detail
 
 
-def observe(case: str, output: str) -> list[str]:
+def observe(case: str, output: str, *,
+            decode_frames: Callable[[list[str]], str] = frames) -> list[str]:
     trace, detail = blocks(output, CASES[case])
     if case == RESULT:
         if len(detail) != 1 or not re.fullmatch(r"type=\w+ nonempty=[01]", detail[0]):
@@ -74,15 +76,15 @@ def observe(case: str, output: str) -> list[str]:
         return [
             f"capture emitted={int(bool(trace['CAPTURE']))}",
             detail[0],
-            f"returned={frames(trace['RETURN'])}",
-            f"displayed={frames(trace['TASK'])}",
+            f"returned={decode_frames(trace['RETURN'])}",
+            f"displayed={decode_frames(trace['TASK'])}",
         ]
     if detail:
         raise ValueError("unexpected output outside context observations")
     return [
-        f"initial={frames(trace['INITIAL'])}",
-        f"resumed={frames(trace['RESUME'])}",
-        f"after={frames(trace['AFTER'])}",
+        f"initial={decode_frames(trace['INITIAL'])}",
+        f"resumed={decode_frames(trace['RESUME'])}",
+        f"after={decode_frames(trace['AFTER'])}",
     ]
 
 

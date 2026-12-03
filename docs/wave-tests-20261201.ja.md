@@ -235,6 +235,13 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   書きます。ダンプを止めている間に階層名で書いた値が VCD の書き手に届かず、シミュレーションの値は新しいままです。
   階層名の書き込みの Issue を直した時に入ったもので、非公開 Issue #4093 として報告しました。
 
+<a id="results-2026-12-03"></a>
+
+## 結果（2026-12-03）
+
+- kirimasim `e8812898f6c5` は13本中12本が一致しました。FST のエスケープされたスコープ名に末尾の空白が残る問題は再現しました。[実行証跡](../coverage/wave/wave-20261203-kirimasim-e8812898.json)・[kirimasim #147](https://github.com/kurochan001/kirimasim/issues/147)
+- Ghost は13本すべて、Icarus Verilog 13.0 は13本中8本が一致しました。リーダーとランナーの単体テストは、libfst との突き合わせを含む17件すべてが成功しました。[Ghost の結果](../coverage/wave/wave-20261203-ghost.json)・[Icarus の結果](../coverage/wave/wave-20261203-icarus.json)
+
 <a id="not-covered"></a>
 
 ## まだ扱っていないこと

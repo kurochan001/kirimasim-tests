@@ -235496,11 +235496,11 @@
             },
             {
               "file": "tools/run_stacktrace.py",
-              "contains": "f\"resumed={frames(trace['RESUME'])}\""
+              "contains": "f\"resumed={decode_frames(trace['RESUME'])}\""
             },
             {
               "file": "tools/run_stacktrace.py",
-              "contains": "f\"after={frames(trace['AFTER'])}\""
+              "contains": "f\"after={decode_frames(trace['AFTER'])}\""
             },
             {
               "file": "tests/ch20/test_stacktrace_resumed_task_context.expected",
@@ -235570,11 +235570,11 @@
             },
             {
               "file": "tools/run_stacktrace.py",
-              "contains": "f\"returned={frames(trace['RETURN'])}\""
+              "contains": "f\"returned={decode_frames(trace['RETURN'])}\""
             },
             {
               "file": "tools/run_stacktrace.py",
-              "contains": "f\"displayed={frames(trace['TASK'])}\""
+              "contains": "f\"displayed={decode_frames(trace['TASK'])}\""
             },
             {
               "file": "tests/ch20/test_stacktrace_task_and_function_results.expected",

@@ -262,6 +262,13 @@ Records: [kirimasim](../coverage/wave/wave-20261202-kirimasim-4133d0df.json),
   although the simulation has the new value. This came with the fix of the
   hierarchical-write issue and was reported as private issue #4093.
 
+<a id="results-2026-12-03"></a>
+
+## Results (2026-12-03)
+
+- kirimasim `e8812898f6c5` matched 12 of 13 cases. A terminating space in an escaped FST scope name still reproduces. [Run evidence](../coverage/wave/wave-20261203-kirimasim-e8812898.json) · [kirimasim #147](https://github.com/kurochan001/kirimasim/issues/147)
+- Ghost matched all 13 cases. Icarus Verilog 13.0 matched 8 of 13. The reader and runner unit tests passed all 17 checks, including the comparison with libfst. [Ghost results](../coverage/wave/wave-20261203-ghost.json) · [Icarus results](../coverage/wave/wave-20261203-icarus.json)
+
 <a id="not-covered"></a>
 
 ## Not covered yet

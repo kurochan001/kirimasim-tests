@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "b0c664f888d8224f28c5eaaafba62f31afec0c242483c1d18a0588c33d40c19f",
+  "registry_sha256": "5902bdb0eaa9964123d6c5d697530b90e133f53efe7e12ee5f9fadae93f4bb2a",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -14760,28 +14760,6 @@
         }
       },
       {
-        "file": "ghost-runner-ghost-stacktrace-20261203.json",
-        "simulator": "ghost",
-        "version": "private build 594a45f7f13c",
-        "generated_at": "2026-12-02T22:37:48.135495+00:00",
-        "executed": [
-          "SV2023-20.17.2-EXTRACT-STACKTRACE-CONTEXT",
-          "SV2023-20.17.2-EXTRACT-STACKTRACE-RESULT"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 2,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 0,
-          "unreviewed_oracle": 0,
-          "stale": 0,
-          "not_run": 12330,
-          "unmapped": 0,
-          "interpretation_pending": 0
-        }
-      },
-      {
         "file": "ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json",
         "simulator": "ghost",
         "version": "private build 594a45f7f13c",
@@ -25850,10 +25828,10 @@
         }
       },
       {
-        "file": "kirimasim-runner-revalidation-20261203.json",
+        "file": "kirimasim-stacktrace-revalidation-20261203.json",
         "simulator": "kirimasim",
         "version": "kirimasim 0.4.0 (commit 27b94932bf48), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-02T22:16:22.421304+00:00",
+        "generated_at": "2026-12-03T11:50:37.158395+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10.3-EXTRACT-TYPED-PATTERN-AS-CONCAT-ITEM",
@@ -46635,6 +46613,28 @@
         }
       },
       {
+        "file": "stacktrace-20261203-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 594a45f7f13c",
+        "generated_at": "2026-12-03T11:45:57.849317+00:00",
+        "executed": [
+          "SV2023-20.17.2-EXTRACT-STACKTRACE-CONTEXT",
+          "SV2023-20.17.2-EXTRACT-STACKTRACE-RESULT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12330,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
         "file": "stacktrace-coverage-20261125-icarus13.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
@@ -49798,6 +49798,7 @@
     "ghost-local-20261031.json: legacy, unknown, or stale runner provenance",
     "ghost-local-20261123-strict-timeout180.json: legacy, unknown, or stale runner provenance",
     "ghost-local-20261123-strict.json: legacy, unknown, or stale runner provenance",
+    "ghost-runner-ghost-stacktrace-20261203.json: unknown or stale evidence profile",
     "handle-equality-20261124-ghost-strict.json: legacy, unknown, or stale runner provenance",
     "handle-equality-20261124-kirimasim.json: legacy, unknown, or stale runner provenance",
     "header-scope-20261125-ghost-strict.json: legacy, unknown, or stale runner provenance",
@@ -49843,6 +49844,7 @@
     "keyword-tests-20261024-verilator-seed1.json: legacy, unknown, or stale runner provenance",
     "keyword-tests-20261024-verilator-seed73.json: legacy, unknown, or stale runner provenance",
     "keywords-inherited-20261115-kirimasim-d1d8a178.json: legacy, unknown, or stale runner provenance",
+    "kirimasim-runner-revalidation-20261203.json: legacy, unknown, or stale runner provenance",
     "language-boundaries-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "language-boundaries-20261125-kirimasim0.2.1.json: legacy, unknown, or stale runner provenance",
     "language-defaults-20261125-ghost.json: legacy, unknown, or stale runner provenance",

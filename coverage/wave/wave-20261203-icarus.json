@@ -1,0 +1,90 @@
+{
+ "simulator": "wave",
+ "name": "Waveforms read with wellen (icarus)",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch21/test_wave_alias_nets_share_values": {
+   "status": "fail",
+   "reason": "VCD: compile failed: tests/ch21/test_wave_alias_nets_share_values.sv:29: syntax error; FST: compile failed: tests/ch21/test_wave_alias_nets_share_values.sv:29: syntax error",
+   "inputs_sha256": "02ad57c51d64ce2585cb35b2f2d586523bc0407843c79063f6a6e4387e50ed82",
+   "wave_expected_sha256": "177a47c14a7d21898fd6d59bb8bdf652a6f1a296b1ece1a0c7e0e522f3ddebeb"
+  },
+  "ch21/test_wave_automatic_block_variables_are_not_dumped": {
+   "status": "fail",
+   "reason": "VCD: compile failed: tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv:37: sorry: Overriding the default variable lifetime is not yet supported.; FST: compile failed: tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv:37: sorry: Overriding the default variable lifetime is not yet supported.",
+   "inputs_sha256": "5b1f69be8c474a2534b674e5d339c80e1af2751144f04dbba09c956826387b33",
+   "wave_expected_sha256": "a54161e8106e9a261651d74aa994a702e823ea186d991fd154af47636387f444"
+  },
+  "ch21/test_wave_dump_limit_stops_changes": {
+   "status": "pass",
+   "inputs_sha256": "ae9a76b8e413a5b2195e57e279c60a40ccdc6fa1ed68d97d281857d514ef68d4",
+   "wave_expected_sha256": "30326c9bc32bdb28604b494e375dd618587925c1e0899ea79ebb0adb087df996"
+  },
+  "ch21/test_wave_dump_off_on_all_flush_timing": {
+   "status": "pass",
+   "inputs_sha256": "eca2a31382e060e20d5f9ff4c4d8b844eb17d7b9bad2fea63f81746a1b3cce26",
+   "wave_expected_sha256": "028af4066612b6f79d192ed0f12de83fd9651920864f616b23855433279fdb50"
+  },
+  "ch21/test_wave_dumpon_dumps_values_written_through_hierarchical_names": {
+   "status": "pass",
+   "inputs_sha256": "06a61f992378e146ac573236bc10274590a061b6053c47e57ead5721750a18a4",
+   "wave_expected_sha256": "ccab60c4e985c4db4e910719aef409ce0aaf057ae0767faf5e16d99f24dc365b"
+  },
+  "ch21/test_wave_dumpvars_level_two_and_added_variable": {
+   "status": "pass",
+   "inputs_sha256": "55b47a9f14b9e85c6ae891b63ba52b7465e33a089880622560df6d904281d367",
+   "wave_expected_sha256": "f08e6252c895a4e2694c12b8da41e4a0fb39527938a7dbfcbe26a78c0c7e0cb6"
+  },
+  "ch21/test_wave_hierarchical_write_changes_one_instance": {
+   "status": "pass",
+   "inputs_sha256": "0130f34533770acaad9839a6999f8fa4cbdd7a5eb9ff24ee381e617cb3a7e63d",
+   "wave_expected_sha256": "ca5bb9afa35dca5efd027fc5648ed740434c94fba0e28db57ef651844883f5e8"
+  },
+  "ch21/test_wave_hierarchy_and_variable_count": {
+   "status": "pass",
+   "inputs_sha256": "08b2422d240585cfb1258ecc1b02b3bcdf36a2e48919f3258ee504442385ce68",
+   "wave_expected_sha256": "863b61a68a48e4540e4e02c3e448840aee2dd3fd862f6fcf37b1b0487f76e547"
+  },
+  "ch21/test_wave_interface_port_is_not_a_dumped_variable": {
+   "status": "fail",
+   "reason": "VCD: compile failed: tests/ch21/test_wave_interface_port_is_not_a_dumped_variable.sv:32: syntax error; FST: compile failed: tests/ch21/test_wave_interface_port_is_not_a_dumped_variable.sv:32: syntax error",
+   "inputs_sha256": "0f78f7fabd3df6c51536294410f38f17f7acf6a024848d98a89e2230026f1978",
+   "wave_expected_sha256": "643ee1ba1891b4ac49d5f32aa90c3a85ef8b57275afd3cedd8ac997a5753e7b6"
+  },
+  "ch21/test_wave_values_four_state_and_real": {
+   "status": "pass",
+   "inputs_sha256": "fbc8f7113f15d8cbc3f42c78c158d7a01ac0842d276066762d1fbf00e7d2366e",
+   "wave_expected_sha256": "30efd2e83dd0c52431bab836dbcdeb9b08168fb65d3d912a2dc4d365b7b5b669"
+  },
+  "ch21/test_wave_vcd_var_type_of_time_variable": {
+   "status": "fail",
+   "reason": "VCD: differs: line 5 is 'var reg 64 test_wave_vcd_var_type_of_time_variable.stamp', expected 'var time 64 test_wave_vcd_var_type_of_time_variable.stamp'; FST: differs: line 5 is 'var reg 64 test_wave_vcd_var_type_of_time_variable.stamp', expected 'var time 64 test_wave_vcd_var_type_of_time_variable.stamp'",
+   "inputs_sha256": "083405fffdf33c0bd69508f17f7e48739bf5631b42d707cbd40d98a545573e33",
+   "wave_expected_sha256": "a89e04f41a3105180dab38fc7ff1ff6f936be3a52a3e6a7e202e78dcf44dd2e9"
+  },
+  "ch21/test_wave_vcd_var_types_of_net_kinds": {
+   "status": "fail",
+   "reason": "VCD: differs: line 5 is 'var wire 1 test_wave_vcd_var_types_of_net_kinds.s0', expected 'var supply0 1 test_wave_vcd_var_types_of_net_kinds.s0'; FST: differs: line 5 is 'var wire 1 test_wave_vcd_var_types_of_net_kinds.s0', expected 'var supply0 1 test_wave_vcd_var_types_of_net_kinds.s0'",
+   "inputs_sha256": "f74bf3125471f982f41c6eb0a9dcbecada84c88828a8a4ebf0dd732529deaa42",
+   "wave_expected_sha256": "05aa2b7a042c03c799bb6ecb53327e449cd89cf0f946e32d347a617dcf6a40b8"
+  },
+  "ch21/test_wave_viewer_sensitive_names": {
+   "status": "pass",
+   "inputs_sha256": "0b57dd73a59bfed4aa9f5f6ec6d72b9320e79116e437a9ea55002355fbb0b1e4",
+   "wave_expected_sha256": "44c1816d100199e9cb163fb05474b63bd8e4a9474ff460d76dfdc18a18ea46cc"
+  }
+ },
+ "generated_at": "2026-12-03T11:46:01.864928+00:00",
+ "runner_sha256": "f98c652db62600265331431116fd0fbf266c032c031b276360ea52ad12759e1e",
+ "runner_changed": false,
+ "configuration": {
+  "simulator": "icarus",
+  "formats": [
+   "vcd",
+   "fst"
+  ],
+  "pywellen": "0.25.7",
+  "wave_reader_sha256": "d245b97321daf63ca86d6bdc41025b8e20429cbe7a3b071ebb71a33fdc5cdb1a",
+  "wave_reader_changed": false
+ }
+}

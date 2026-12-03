@@ -31,6 +31,7 @@ module of `:top_module:` as --top=, and the arguments of `:args:` after the test
 A single compilation unit is selected with --single-unit. The runner translates
 the explicit --compilation-unit choices in `:args:`, using kirimasim's default
 for per-file mode. A `:fst_file:` selects the FST output with --wave=.
+The two stacktrace fixtures compare ordered frame identities.
 The exit code and
 standard error are checked against `:expected_exit:` and
 `:expected_stderr_regex:` (see tools/suite_results.py).
@@ -56,11 +57,14 @@ import sys
 import tempfile
 from pathlib import Path
 
+import run_stacktrace
 import suite_results
 
 ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
 UNSUPPORTED = re.compile(r"error: unsupported: (.*)")
+STACKTRACE_TESTS = {ROOT / "tests" / (case + ".sv"): case for case in run_stacktrace.CASES}
+STACKTRACE_FRAME = re.compile(r"([\w$]+(?:\.[\w$]+)*) \((?:.+:\d+|\?)\)")
 # The seconds that kirimasim may take for one test.
 RUN_TIMEOUT = 120
 # The shortest beginning of a directory that neutral() takes for a cut path.
@@ -138,6 +142,20 @@ def install_prefix(kirimasim: str) -> Path | None:
     return Path(exe).resolve().parent.parent if exe else None
 
 
+def stacktrace_frames(module: str, lines: list[str]) -> str:
+    """Read the innermost-first frames ending with the fixture's module."""
+    scopes = []
+    for line in lines:
+        match = STACKTRACE_FRAME.fullmatch(line)
+        if match is None:
+            raise ValueError("could not decode a kirimasim stack frame")
+        scopes.append(match[1])
+    if (not scopes or scopes[-1] != module
+            or any(not scope.startswith(module + ".") for scope in scopes[:-1])):
+        raise ValueError("stack trace does not end at the fixture's module")
+    return ",".join(scope.rsplit(".", 1)[-1] for scope in scopes[:-1]) or "top level"
+
+
 def run(test: Path, kirimasim: str, prefix: Path | None = None) -> tuple[str, str]:
     """The status of the test (pass, fail, known or unsupported) and the
     reason. Whatever goes wrong with one test, such as an error of this
@@ -168,12 +186,13 @@ def judge(test: Path, kirimasim: str, tmp: str,
     options = ["--single-unit"] if compilation_unit == "single" else []
     if fst_file := fields.get("fst_file"):
         options.append(f"--wave={fst_file}")
+    path = test.resolve()
     try:
         r = subprocess.run([kirimasim, *[f"+incdir+{d}" for d in include_dirs],
                             *[f"+define+{d}" for d in suite_results.defines(test)],
                             *options,
                             *([f"--top={top}"] if top else []),
-                            *map(str, sources), str(test.resolve()),
+                            *map(str, sources), str(path),
                             *args],
                            capture_output=True, text=True, errors="replace", cwd=tmp,
                            timeout=RUN_TIMEOUT)
@@ -202,6 +221,15 @@ def judge(test: Path, kirimasim: str, tmp: str,
         if other is not None:
             return "known", f"the expected output is recorded with {other}"
         return "fail", "no :expected_stdout:"
+    if case := STACKTRACE_TESTS.get(path):
+        if r.returncode != 0 or re.search(r": (?:error|fatal): ", r.stderr):
+            return "fail", "stacktrace simulation emitted an error or exited unsuccessfully"
+        try:
+            observations = run_stacktrace.observe(
+                case, norm, decode_frames=functools.partial(stacktrace_frames, test.stem))
+        except ValueError as error:
+            return "fail", str(error)
+        norm = "\n".join(observations) + "\n"
     if norm == want:
         why = suite_results.judge_run(test, r.returncode, r.stderr)
         return ("fail" if why else "pass"), why
