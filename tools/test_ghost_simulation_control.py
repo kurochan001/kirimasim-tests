@@ -7,6 +7,8 @@ import subprocess
 import tempfile
 import unittest
 
+import run_ghost_finish_diagnostics
+
 
 CONTROL_SOURCE = """\
 `timescale 1ns/1ns
@@ -80,3 +82,24 @@ class GhostSimulationControl(unittest.TestCase):
         self.assertNotIn("resumed same tick=", output[:running.start()])
         self.assertIn("resumed same tick=13", output[running.end():])
         self.assertIn("resumed later=16", output[running.end():])
+
+
+class FinishDiagnosticOracle(unittest.TestCase):
+    def test_resource_statistics_must_come_from_level_two(self):
+        fixture = run_ghost_finish_diagnostics.CASES[run_ghost_finish_diagnostics.CASE]
+        ordinary = "finish request at 37\n$finish called at simulation time 37\nLocation: top\n"
+        footer = "Simulator exit summary: CPU 0.01 s, allocated 17 MB\n"
+        resources = "Peak resident memory: 8 MiB\nCPU time used: 0.01 s\n"
+
+        def run(output, code=0):
+            return subprocess.CompletedProcess([], code, output, "")
+
+        for reference, level_two, verdict in (
+            (run(ordinary + footer), run(ordinary + footer), "fail"),
+            (run(ordinary), run(ordinary), "fail"),
+            (run(ordinary, 2), run(ordinary + resources), "fail"),
+            (run(ordinary), run(ordinary + resources), "pass"),
+        ):
+            with self.subTest(reference=reference, level_two=level_two):
+                self.assertEqual(run_ghost_finish_diagnostics.judge(fixture, reference, level_two)[0],
+                                 verdict)

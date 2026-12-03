@@ -320,7 +320,7 @@ Execution coverage from the saved `coverage/results/` evidence of the tools
 anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
 **52.42% (6,464/12,332)**.
 Of these rows, 6,172 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
-With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.51% (11,285/12,332).
+With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.52% (11,286/12,332).
 Clauses 1 to 40 have 100% (9,499/9,499) design coverage.
 See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
 measurement inputs and denominator.
@@ -623,6 +623,8 @@ or an unwanted warning, even when the normalized standard output matches.
 They recognize warning severity markers without fixing the complete message
 wording or a source location; see the
 [test addition report](docs/associative-gap-tests-20261023.en.md).
+
+The [dedicated finish diagnostic checker](tools/run_ghost_finish_diagnostics.py) compares levels 1 and 2 with generic exit statistics suppressed. The resource statistics requirement takes its execution evidence from this check.
 
 An illegal design (`:should_fail_because:`) passes when the simulator rejects
 it with an error at the place that `:expected_stderr_regex:` names, and fails

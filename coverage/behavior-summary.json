@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "cd06f49c197810d9c0e90251b13b07253e204aea5e697ed0d13faf5aceda70ff",
+  "registry_sha256": "9384e36fdf28f8770575a825d4fd995384b89ebec562b1cbd872119787bf47f3",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -25,17 +25,17 @@
   "denominator_reviewed": true,
   "extraction_progress_percent": 100.0,
   "unmapped": 0,
-  "executed": 11285,
+  "executed": 11286,
   "executed_reproducible": 6464,
-  "executed_simulated": 10993,
+  "executed_simulated": 10994,
   "executed_reproducible_simulated": 6172,
   "whole_standard_percent": 100.0,
-  "whole_standard_executed_percent": 91.50989296140123,
+  "whole_standard_executed_percent": 91.51800194615635,
   "registered_percent": 100.0,
   "metric_policy_version": 3,
   "whole_standard_status": "confirmed",
   "provisional_design_percent": 100.0,
-  "provisional_execution_percent": 91.50989296140123,
+  "provisional_execution_percent": 91.51800194615635,
   "reproducible_simulators": [
     "icarus",
     "verilator",
@@ -57,8 +57,8 @@
   },
   "collective_requirement_count": 880,
   "requirement_status_counts": {
-    "pass": 11285,
-    "mapped_without_pass": 1047,
+    "pass": 11286,
+    "mapped_without_pass": 1046,
     "unmapped": 0,
     "interpretation_pending": 0
   },
@@ -296,10 +296,10 @@
       "title": "Utility system tasks and system functions",
       "registered": 320,
       "mapped": 320,
-      "executed": 304,
+      "executed": 305,
       "executed_reproducible": 138,
       "design_percent": 100.0,
-      "execution_percent": 95.0,
+      "execution_percent": 95.3125,
       "execution_reproducible_percent": 43.125,
       "interpretation_pending": 0
     },
@@ -2779,6 +2779,27 @@
           "unreviewed_oracle": 0,
           "stale": 1,
           "not_run": 12316,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "finish-diagnostic-control-20261204-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 7b57255fcbd6",
+        "generated_at": "2026-12-03T21:03:10.738877+00:00",
+        "executed": [
+          "SV2023-20.2-EXTRACT-DIAGNOSTICS-TWO"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12331,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -14428,12 +14449,12 @@
         "stale_links": 0,
         "status_counts": {
           "pass": 12,
-          "fail": 27,
+          "fail": 26,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
           "stale": 0,
-          "not_run": 12293,
+          "not_run": 12294,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -25072,12 +25093,12 @@
         "stale_links": 0,
         "status_counts": {
           "pass": 9942,
-          "fail": 61,
+          "fail": 60,
           "known": 0,
           "unsupported": 1,
           "unreviewed_oracle": 1559,
           "stale": 0,
-          "not_run": 769,
+          "not_run": 770,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -29335,12 +29356,12 @@
         "stale_links": 0,
         "status_counts": {
           "pass": 3473,
-          "fail": 187,
+          "fail": 186,
           "known": 1,
           "unsupported": 6471,
           "unreviewed_oracle": 1433,
           "stale": 0,
-          "not_run": 767,
+          "not_run": 768,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -34486,15 +34507,15 @@
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-24T08:27:08.225304+00:00",
         "executed": [],
-        "stale_links": 1,
+        "stale_links": 0,
         "status_counts": {
           "pass": 0,
           "fail": 0,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
-          "not_run": 12331,
+          "stale": 0,
+          "not_run": 12332,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -34505,15 +34526,15 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T08:27:10.934123+00:00",
         "executed": [],
-        "stale_links": 1,
+        "stale_links": 0,
         "status_counts": {
           "pass": 0,
           "fail": 0,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
-          "not_run": 12331,
+          "stale": 0,
+          "not_run": 12332,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -34524,15 +34545,15 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T08:27:10.964513+00:00",
         "executed": [],
-        "stale_links": 1,
+        "stale_links": 0,
         "status_counts": {
           "pass": 0,
           "fail": 0,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
-          "not_run": 12331,
+          "stale": 0,
+          "not_run": 12332,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -47693,11 +47714,11 @@
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 34,
+          "known": 33,
           "unsupported": 0,
           "unreviewed_oracle": 0,
           "stale": 1,
-          "not_run": 12297,
+          "not_run": 12298,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -47712,11 +47733,11 @@
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 34,
+          "known": 33,
           "unsupported": 0,
           "unreviewed_oracle": 0,
           "stale": 1,
-          "not_run": 12297,
+          "not_run": 12298,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -47731,11 +47752,11 @@
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 34,
+          "known": 33,
           "unsupported": 0,
           "unreviewed_oracle": 0,
           "stale": 1,
-          "not_run": 12297,
+          "not_run": 12298,
           "unmapped": 0,
           "interpretation_pending": 0
         }
