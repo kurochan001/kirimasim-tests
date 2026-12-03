@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception -->
+<!-- Requirement counts: coverage/behavior-summary.json. Nightly: 46917455636 on suite 240091193. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="545" viewBox="0 0 880 545"
+     role="img" aria-labelledby="title desc" xml:lang="ja">
+  <title id="title">SystemVerilog 適合性テストの進捗</title>
+  <desc id="desc">スイート全体は 23,066 本です。12,332 件すべての要求にテストが対応し、実行の記録で 11,285 件を確認済みです。各積み上げ棒は同じ 22,797 本の比較です。 Icarus Verilog · 12,337 一致 / 21 不一致 / 10,439 既知の差異 / 0 未対応. Verilator · 11,696 一致 / 28 不一致 / 11,073 既知の差異 / 0 未対応. kirimasim · 18,026 一致 / 264 不一致 / 0 既知の差異 / 4,507 未対応. Lyra · 19,381 一致 / 1,281 不一致 / 0 既知の差異 / 2,135 未対応. Ghost · 22,738 一致 / 59 不一致 / 0 既知の差異 / 0 未対応.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
+    .title { font-size: 27px; font-weight: 700; }
+    .section { font-size: 21px; font-weight: 700; }
+    .value { font-size: 31px; font-weight: 700; font-variant-numeric: tabular-nums; fill: #156a60; }
+    .label, .row { font-size: 16px; font-weight: 650; }
+    .summary { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .sub, .note { font-size: 14px; fill: #405871; }
+    .card { fill: #fff; stroke: #cad8e8; }
+    .pass { fill: #18796b; }
+    .fail { fill: #ae442d; }
+    .known { fill: #c7832e; }
+    .unsupported { fill: #5869a5; }
+  </style>
+  <rect x="1" y="1" width="878" height="543" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>
+  <text x="28" y="44" class="title">SystemVerilog 適合性テストの進捗</text>
+  <text x="28" y="67" class="sub">kirimasim-tests · IEEE 1800-2023</text>
+  <rect x="28" y="87" width="264" height="104" rx="11" class="card"/>
+  <text x="44" y="113" class="label">収録テスト</text>
+  <text x="44" y="151" class="value">23,066</text>
+  <text x="44" y="175" class="sub">38章</text>
+  <rect x="308" y="87" width="264" height="104" rx="11" class="card"/>
+  <text x="324" y="113" class="label">テストを対応付けた要求</text>
+  <text x="324" y="151" class="value">100%</text>
+  <text x="324" y="175" class="sub">12,332 件中 12,332 件</text>
+  <rect x="588" y="87" width="264" height="104" rx="11" class="card"/>
+  <text x="604" y="113" class="label">実行証跡で確認した要求</text>
+  <text x="604" y="151" class="value">91.51%</text>
+  <text x="604" y="175" class="sub">12,332 件中 11,285 件</text>
+  <rect x="28" y="209" width="824" height="312" rx="11" class="card"/>
+  <text x="47" y="240" class="section">Nightly のシミュレーション結果</text>
+  <text x="47" y="263" class="sub">各 22,797 本 · 2026-12-03 JST · スイート 240091193</text>
+  <defs>
+    <clipPath id="bar0"><rect x="47" y="293" width="786" height="9" rx="4"/></clipPath>
+    <clipPath id="bar1"><rect x="47" y="330" width="786" height="9" rx="4"/></clipPath>
+    <clipPath id="bar2"><rect x="47" y="367" width="786" height="9" rx="4"/></clipPath>
+    <clipPath id="bar3"><rect x="47" y="404" width="786" height="9" rx="4"/></clipPath>
+    <clipPath id="bar4"><rect x="47" y="441" width="786" height="9" rx="4"/></clipPath>
+  </defs>
+  <text x="47" y="287" class="row">Icarus Verilog</text>
+  <text x="833" y="287" class="summary" text-anchor="end">12,337 一致  ·  21 不一致  ·  10,439 既知の差異</text>
+  <g clip-path="url(#bar0)">
+    <rect class="pass" x="47.0000" y="293" width="425.3578" height="9"/>
+    <rect class="fail" x="472.3578" y="293" width="0.7240" height="9"/>
+    <rect class="known" x="473.0819" y="293" width="359.9181" height="9"/>
+  </g>
+  <text x="47" y="324" class="row">Verilator</text>
+  <text x="833" y="324" class="summary" text-anchor="end">11,696 一致  ·  28 不一致  ·  11,073 既知の差異</text>
+  <g clip-path="url(#bar1)">
+    <rect class="pass" x="47.0000" y="330" width="403.2573" height="9"/>
+    <rect class="fail" x="450.2573" y="330" width="0.9654" height="9"/>
+    <rect class="known" x="451.2227" y="330" width="381.7773" height="9"/>
+  </g>
+  <text x="47" y="361" class="row">kirimasim</text>
+  <text x="833" y="361" class="summary" text-anchor="end">18,026 一致  ·  264 不一致  ·  4,507 未対応</text>
+  <g clip-path="url(#bar2)">
+    <rect class="pass" x="47.0000" y="367" width="621.5044" height="9"/>
+    <rect class="fail" x="668.5044" y="367" width="9.1023" height="9"/>
+    <rect class="unsupported" x="677.6067" y="367" width="155.3933" height="9"/>
+  </g>
+  <text x="47" y="398" class="row">Lyra</text>
+  <text x="833" y="398" class="summary" text-anchor="end">19,381 一致  ·  1,281 不一致  ·  2,135 未対応</text>
+  <g clip-path="url(#bar3)">
+    <rect class="pass" x="47.0000" y="404" width="668.2224" height="9"/>
+    <rect class="fail" x="715.2224" y="404" width="44.1666" height="9"/>
+    <rect class="unsupported" x="759.3890" y="404" width="73.6110" height="9"/>
+  </g>
+  <text x="47" y="435" class="row">Ghost</text>
+  <text x="833" y="435" class="summary" text-anchor="end">22,738 一致  ·  59 不一致</text>
+  <g clip-path="url(#bar4)">
+    <rect class="pass" x="47.0000" y="441" width="783.9658" height="9"/>
+    <rect class="fail" x="830.9658" y="441" width="2.0342" height="9"/>
+  </g>
+  <rect x="47" y="471" width="12" height="12" rx="3" class="pass"/>
+  <text x="66" y="482" class="sub">一致</text>
+  <rect x="206" y="471" width="12" height="12" rx="3" class="fail"/>
+  <text x="225" y="482" class="sub">不一致</text>
+  <rect x="365" y="471" width="12" height="12" rx="3" class="known"/>
+  <text x="384" y="482" class="sub">既知の差異</text>
+  <rect x="567" y="471" width="12" height="12" rx="3" class="unsupported"/>
+  <text x="586" y="482" class="sub">未対応</text>
+  <text x="47" y="503" class="note">一致には、期待どおりコンパイル時に拒否されたテストも含みます。</text>
+</svg>

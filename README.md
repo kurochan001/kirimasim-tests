@@ -14,6 +14,12 @@ statuses, Nightly, coverage and the SVA/formal checks used by this suite.
 A conformance test suite for the simulation semantics of IEEE 1800-2023
 SystemVerilog.
 
+## Test progress
+
+![Requirements with tests and confirmed execution evidence, plus Nightly verdicts for five simulators](docs/diagrams/suite-progress.en.svg)
+
+The top cards use the requirement ledger and saved execution evidence. The bars show the same 22,797 simulation tests from the December 3 JST Nightly. [Requirement coverage](docs/behavior-coverage-summary.en.md) · [Nightly snapshot](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)
+
 This README describes the suite as it is now; records of earlier work and
 measurements are in the [history](docs/history.md).
 The [document index](docs/README.md) links every guide, generated report and historical record in both languages.

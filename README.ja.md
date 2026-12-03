@@ -12,6 +12,12 @@
 
 IEEE 1800-2023 SystemVerilogのシミュレーションの意味論を確認する適合性テストスイートです。
 
+## テストの進捗
+
+![テストを対応付けた要求と実行で確認した要求、5つのシミュレータのNightly結果](docs/diagrams/suite-progress.ja.svg)
+
+上段は要求台帳と保存済みの実行証跡に基づきます。下段は12月3日（JST）のNightlyで、各シミュレータが実行した同じ22,797本の結果です。[要求カバレッジ](docs/behavior-coverage-summary.md) · [Nightlyの測定結果](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)
+
 このREADMEには現時点の情報だけを載せます。以前の作業の記録や測定は[履歴](docs/history.ja.md)にあります。
 [資料一覧](docs/README.ja.md)から、ガイド・生成レポート・過去の記録の日英両版を辿れます。
 Nightlyは毎晩`main`でシミュレータ・ビルド・公開の全ジョブを実行します。最新の結果は
