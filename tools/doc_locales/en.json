@@ -24523,7 +24523,7 @@
     "ZXQPH0QXZ : 二種類の分布重みの右辺に条件式と算術式を使い、正の重みを持つ唯一の値が条件によって切り替わることを検査する。": "ZXQPH0QXZ: Use conditional and arithmetic weight expressions with both operators and switch the only nonzero choice across modes.",
     "ZXQPH0QXZ : 括弧を使う複合代入を対照とし、右辺の内側の代入に括弧がない行だけで拒否されることを確認する。": "ZXQPH0QXZ: Use a parenthesized compound assignment as the control and require rejection of the nested assignment that omits its parentheses.",
     "ZXQPH0QXZ : 表で結合方向による値の差が出る各演算子群を区別し、条件、含意、等価の三種類を右結合として検査する。": "ZXQPH0QXZ: Distinguish the grouping of the operator families whose outcomes change, including right grouping for conditional, implication and equivalence.",
-    "ZXQPH0QXZ : 時刻三十七で終了し、時刻と場所に加えて、メモリとプロセッサの統計値を診断に含めることを検査する。": "ZXQPH0QXZ: Finish at time 37 and require the time, location and numeric memory and processor statistics in the diagnostic.",
+    "ZXQPH0QXZ : 終了診断のレベル ZXQPH1QXZ と ZXQPH2QXZ を比較し、時刻と場所は両方、メモリと ZXQPH3QXZ 時間の統計はレベル ZXQPH4QXZ で報告されることを確認する。": "ZXQPH0QXZ: Compare finish levels ZXQPH1QXZ and ZXQPH2QXZ. Both report time and location. Memory and ZXQPH3QXZ time statistics appear at level ZXQPH4QXZ.",
     "ZXQPH0QXZ : 二段のインクルードから戻った後もマクロと暗黙ネット型の指定が同じコンパイル単位に残り、次の指定によって更新されることを検査する。": "ZXQPH0QXZ: Keep the macro and implicit-net default in effect after returning from two nested includes, then replace them in the same compilation unit.",
     "演算子の結合方向、代入式の括弧、連結と複製の中括弧を検査する。": "Check operator associativity, parentheses for assignment expressions, and braces for concatenation and replication.",
     "通常の代入演算子、ノンブロッキング代入、二種類の分布重み指定を検査する。": "Exercise the ordinary assignments, nonblocking assignment, and both distribution weight forms.",

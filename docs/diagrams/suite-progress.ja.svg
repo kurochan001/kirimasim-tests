@@ -4,7 +4,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="545" viewBox="0 0 880 545"
      role="img" aria-labelledby="title desc" xml:lang="ja">
   <title id="title">SystemVerilog 適合性テストの進捗</title>
-  <desc id="desc">スイート全体は 23,067 本です。12,332 件中 12,331 件の要求にテストが対応し、実行の記録で 11,285 件を確認済みです。各積み上げ棒は同じ 22,797 本の比較です。 Icarus Verilog · 12,337 一致 / 21 不一致 / 10,439 既知の差異 / 0 未対応. Verilator · 11,696 一致 / 28 不一致 / 11,073 既知の差異 / 0 未対応. kirimasim · 18,026 一致 / 264 不一致 / 0 既知の差異 / 4,507 未対応. Lyra · 19,381 一致 / 1,281 不一致 / 0 既知の差異 / 2,135 未対応. Ghost · 22,738 一致 / 59 不一致 / 0 既知の差異 / 0 未対応.</desc>
+  <desc id="desc">スイート全体は 23,067 本です。12,332 件中 12,331 件の要求にテストが対応し、実行の記録で 11,286 件を確認済みです。各積み上げ棒は同じ 22,797 本の比較です。 Icarus Verilog · 12,337 一致 / 21 不一致 / 10,439 既知の差異 / 0 未対応. Verilator · 11,696 一致 / 28 不一致 / 11,073 既知の差異 / 0 未対応. kirimasim · 18,026 一致 / 264 不一致 / 0 既知の差異 / 4,507 未対応. Lyra · 19,381 一致 / 1,281 不一致 / 0 既知の差異 / 2,135 未対応. Ghost · 22,738 一致 / 59 不一致 / 0 既知の差異 / 0 未対応.</desc>
   <style>
     text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
     .title { font-size: 27px; font-weight: 700; }
@@ -32,8 +32,8 @@
   <text x="324" y="175" class="sub">12,332 件中 12,331 件</text>
   <rect x="588" y="87" width="264" height="104" rx="11" class="card"/>
   <text x="604" y="113" class="label">実行証跡で確認した要求</text>
-  <text x="604" y="151" class="value">91.51%</text>
-  <text x="604" y="175" class="sub">12,332 件中 11,285 件</text>
+  <text x="604" y="151" class="value">91.52%</text>
+  <text x="604" y="175" class="sub">12,332 件中 11,286 件</text>
   <rect x="28" y="209" width="824" height="312" rx="11" class="card"/>
   <text x="47" y="240" class="section">Nightly のシミュレーション結果</text>
   <text x="47" y="263" class="sub">各 22,797 本 · 2026-12-03 JST · スイート 240091193</text>

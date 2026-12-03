@@ -220684,24 +220684,33 @@
       "checks": [
         {
           "test": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
-          "observation": "時刻三十七で終了し、時刻と場所に加えて、メモリとプロセッサの統計値を診断に含めることを検査する。",
-          "reviewed_on": "2026-12-01",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "5fbecf541b987bf62654fa5771e01f969f9deede272c310a22eaa57831fe2477",
+          "observation": "終了診断のレベル1と2を比較し、時刻と場所は両方、メモリとCPU時間の統計はレベル2で報告されることを確認する。",
+          "reviewed_on": "2026-12-04",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "448ba660da071f27f12e7ac9103d373a946d18b8c41cc252cf718619d0ab9af3",
           "evidence": [
+            {
+              "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
+              "contains": "$finish(1);"
+            },
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
               "contains": "$finish(2);"
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
-              "contains": ":expected_stderr_regex: \\A(?=[\\s\\S]*(?im:^[^\\n]*(?:\\$finish\\b|simulation time)[^\\n]*\\b37\\b))(?=[\\s\\S]*(?im:^[^\\n]*(?:\\.sv:20\\b|\\blocation\\b)))(?=[\\s\\S]*(?im:^(?=[^\\n]*\\d)[^\\n]*(?:\\b(?:memory|RSS|heap)\\b|\\b\\d+(?:\\.\\d+)?\\s*(?:[KMGT]i?B|bytes)\\b)))(?=[\\s\\S]*(?im:^(?=[^\\n]*\\d)[^\\n]*\\b(?:CPU|processor)\\b))"
+              "contains": ":expected_stderr_regex: \\A(?=[\\s\\S]*(?im:^[^\\n]*(?:\\$finish\\b|simulation time)[^\\n]*\\b37\\b))(?=[\\s\\S]*(?im:^[^\\n]*(?:\\.sv[:(]\\d+\\b|\\blocation\\b)))"
             },
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.expected",
               "contains": "finish request at 37"
+            },
+            {
+              "file": "tools/run_ghost_finish_diagnostics.py",
+              "contains": "for statistic, pattern in STATISTICS.items():"
             }
-          ]
+          ],
+          "evidence_profile": "ghost-finish-diagnostic-control"
         }
       ],
       "source_spans": [

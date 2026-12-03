@@ -48,6 +48,7 @@ import run_domain_boundaries
 import run_fsm_transition_coverage
 import run_ghost_checker_initialization
 import run_ghost_coverage_database
+import run_ghost_finish_diagnostics
 import run_ghost_dpi_load
 import run_ghost_class_stream_cycle
 import run_ghost_config_expansion
@@ -160,6 +161,8 @@ EVIDENCE_PROFILES = {
        for profile in run_annex_n_reference.PROFILES.values()},
     **{profile: ("ghost", run_ghost_coverage_database, run_ghost_coverage_database.CASES)
        for profile, _, _ in run_ghost_coverage_database.SCENARIOS.values()},
+    run_ghost_finish_diagnostics.PROFILE: (
+        "ghost", run_ghost_finish_diagnostics, run_ghost_finish_diagnostics.CASES),
     **{profile: (tool, run_language_diagnostics, run_language_diagnostics.CASES)
        for tool, profile in run_language_diagnostics.PROFILES.items()},
     **{profile: (tool, run_optional_lexical, dict.fromkeys(run_optional_lexical.CASES[tool]))
