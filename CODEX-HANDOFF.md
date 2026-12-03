@@ -6,7 +6,7 @@
 
 Open the repository root in Codex and resume from “Next steps” in `CODEX-HANDOFF.md`.
 
-- All four Check jobs passed at `240091193`, the starting point for the December 3 test fixes. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits. [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46902287244)
+- The last verified code and test commit on December 3 was `0612af826`. All four Check jobs passed. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits. [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/47109774398)
 - The standing plan is to keep adding regression tests that aim at specification boundaries and combinations, each with a normal control. Report reproducible simulator defects to the simulator's tracker, and test, expectation or runner problems to kirimasim-tests. [Previous handoff](CLAUDE-HANDOFF.md)
 
 ## Current state
@@ -24,6 +24,15 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 - The Ghost runner records four fixtures' dedicated setup and the Icarus-specific `$simtime` fixture as unsupported. The interactive Icarus cases, the keyword checker, and all four Slang include controls matched. The Icarus extension fixture also matched. [#93](https://github.com/kurochan001/kirimasim-tests/issues/93), [#94](https://github.com/kurochan001/kirimasim-tests/issues/94), [#100](https://github.com/kurochan001/kirimasim-tests/issues/100) · [Ghost run evidence](coverage/results/ghost-specialized-setup-20261203.json)
 - On kirimasim `e8812898f6c5` without Z3, 44 legal runs that require the solver now report unsupported. The illegal solve-parentheses fixture still fails. The full run gave 18,097 pass, 4,438 unsupported, 261 fail and one known difference. Seven reproducible simulator defects in this build were filed separately. [Suite #121](https://github.com/kurochan001/kirimasim-tests/issues/121) · [Run evidence](coverage/results/kirimasim-solver-setup-e8812898-20261203.json) · [kirimasim #178](https://github.com/kurochan001/kirimasim/issues/178) through [#184](https://github.com/kurochan001/kirimasim/issues/184)
 
+## Work done on the evening of 2026-12-03
+
+- Of 91 skipped unit tests, 89 required optional tools or other local dependencies. The other two lost their test input when the requirement ledger became fully mapped. Those two checks now create an unmapped requirement in the test. Commit `0612af826` also regenerates the matching index whose update was missed after a rebase. The commit is on `main`. [kirimasim-tests #122](https://github.com/kurochan001/kirimasim-tests/issues/122)
+- With external tools enabled, 1,891 of 1,908 unit tests passed, 16 failed, and one skipped. These results precede the audited simulator fixes. The skip was `test_load_cumulative_values_of_both_covergroup_types` because the first run did not write the selected database.
+- The end-of-run save fix for private issue #4112 is on the audited simulator's `main`. Both the filename selection and cumulative load checks in kirimasim-tests passed on that fix. #4123, which restores cross and multi-instance coverage, subsequently landed on `main`.
+- At the final check on December 3, all 14 private issues #4110 through #4123 were closed. The simulator's S495 record reports that 14 dedicated regressions and 29 relevant kirimasim-tests checks passed. On macOS arm64, 1,475 C++ unit tests passed. The broad CTest run had the same one failure and six skips before and after the fixes. The full 1,908-test rerun with the integrated build remains pending.
+- The generic `$finish(2)` oracle can pass when the tool's generic exit trailer contains CPU and memory figures and the task diagnostic omits them. The test-side issue is open. [kirimasim-tests #123](https://github.com/kurochan001/kirimasim-tests/issues/123)
+- kirimasim's `main` was at `9a7a8f6d` at the final check. #181, which concerns inherited randomization callbacks, is closed. The full-run counts above remain measurements of their stated earlier revisions. [kirimasim #181](https://github.com/kurochan001/kirimasim/issues/181)
+
 ## Work done on 2026-12-01 and 2026-12-02
 
 - **Waveform read-back (#110):** `tools/run_wave.py` reads VCD and FST back with wellen. There are 13 waveform tests; the [waveform test note](docs/wave-tests-20261201.md) has a section for the results of 2026-12-02.
@@ -40,8 +49,10 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 ## Next steps
 
-1. **Check the next Nightly.** Compare the VPI, coverpoint and #113 through #120 results with the local rerun. Check the two stacktrace verdicts on Ghost and kirimasim and the 20 library setup verdicts on Ghost.
-2. **Rerun the related tests when the audited simulator changes.** The December 3 local run passed the following tests for private issues #4099 to #4109.
+1. **Rerun unit tests with the updated audited simulator.** Build the current private `main` and record the commit and binary. In `tools/`, set `GHOST_SIMULATOR` and run `python3 -m unittest -v test_ghost_covergroup_report` first. Then run the 1,908 tests in the eight shards listed under [Local materials](#local-materials) and compare each of the 16 earlier failures and one skip. Use a Python environment with pywellen and set `GHOST_INCLUDE`, `SVDPI_INCLUDE`, `VPI_INCLUDE`, `SLANG_EXECUTABLE`, `IVERILOG_BIN`, `KIRIMASIM_EXECUTABLE`, and `LIBFST_SRC` for the local setup.
+2. **Address suite issue #123.** Compare `$finish(1)` and `$finish(2)` or isolate the task's diagnostic so a generic exit trailer cannot satisfy the resource-statistics check. The issue contains a transcript that changes the verdict by adding only a generic exit summary. [kirimasim-tests #123](https://github.com/kurochan001/kirimasim-tests/issues/123)
+3. **Check the next Nightly.** Compare the VPI, coverpoint and #113 through #120 results with the local rerun. Check the two stacktrace verdicts on Ghost and kirimasim and the 20 library setup verdicts on Ghost.
+4. **Recheck the earlier audited simulator regressions.** The December 3 local run passed the following tests for private issues #4099 to #4109.
    - #4099: `ch26/test_package_variable_initializers_of_containers_and_structures`
    - #4100: `ch8/test_class_property_initializers_of_containers_and_structures`
    - #4101: `ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls`
@@ -53,14 +64,14 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
    - #4107: `gen/ch24/test_gen_cross_progif_module_virtual_direct_blocking_comb_module`
    - #4108: `ch25/test_interface_subroutines_change_and_query_interface_queues`
    - #4109: `ch25/test_interface_variable_array_and_string_methods`
-3. **Verify kirimasim fixes.** Start with the minimal reproducers for #150 and #151, then run `tests/gen/ch15/test_gen_cross_mailbox_*.sv`, `tests/gen/ch20/test_gen_cross_assocquery_*.sv`, and `tests/ch20/test_associative_array_query_functions.sv`. Verify #149 with the eight `program_interface_regions` cases and `ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance`. Use the waveform runner for #147. New builds can also rerun the probes. [Waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim)
-4. **Triage the remaining test-side work.** When adding regressions, choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
+5. **Verify kirimasim fixes.** Start with the minimal reproducer and related tests for #181 on the current `main`. For #150 and #151, run their minimal reproducers and then `tests/gen/ch15/test_gen_cross_mailbox_*.sv`, `tests/gen/ch20/test_gen_cross_assocquery_*.sv`, and `tests/ch20/test_associative_array_query_functions.sv`. Verify #149 with the eight `program_interface_regions` cases and `ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance`. Use the waveform runner for #147. New builds can also rerun the probes. [Waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim)
+6. **Triage the remaining test-side work.** When adding regressions, choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
    - **Where the variable is declared:** package, $unit, class (static and instance), interface, program
    - **What kind of value it holds:** queue, dynamic array, associative array, structure, string, real
 
 ## Open decisions
 
-- **Existing test-side issues:** Review #97–#99 and #101–#104 next. #98, #99 and #102 concern required diagnostics for illegal tests. #110 tracks the follow-up waveform work for P13 M2 and M4. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-03)
+- Open suite issues are #97–#99, #101–#104, #110, and #123. #98, #99 and #102 concern required diagnostics for illegal tests. #110 tracks the follow-up waveform work for P13 M2 and M4. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-03)
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
 ## Procedure and cautions
@@ -90,6 +101,8 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 These are outside the repository or ignored by Git.
 
+- `out/skip-followup-20261203/configured-summary.json` records the 1,908 unit test outcomes before the simulator fixes. The `configured-shard-*.log` files beside it are private. Use `out/codex-suite-continuation-20261202/unit-shards.json` for the eight module lists.
+- The private repository's `docs/bug_sessions/S494.md` and `S495.md` record the database repair and the verification of all 14 related fixes.
 - `out/nightly-followup-20261203/` contains the December 3 Nightly artifacts, the full kirimasim `27b94932bf48` run, the FST rerun, and local verification.
 - `out/kirimasim-failures-d40251c0-20261202/` contains the December 2 `full.json` and `full.log`, plus `mailbox_task.sv` for #150 and `assoc_right.sv` for #151.
 - `../kirimasim-tests-work/kirimasim-main-27b94932-20261203/build/release/src/driver/kirimasim` is the binary used for the December 3 full run. For a rerun on a new build, record `kirimasim --version` and save the results separately.
