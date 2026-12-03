@@ -5,6 +5,7 @@ keep each section in one file."""
 import json
 import sys
 import unittest
+from copy import copy
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "matching_kit"))
@@ -13,19 +14,16 @@ import propose  # noqa: E402
 
 
 class ProposeChecks(unittest.TestCase):
+    UNMAPPED = "test-unmapped-string-length"
+
     @classmethod
     def setUpClass(cls):
         cls.state = propose.State()
 
-    def open_row(self, kind: str):
-        """An open requirement of this kind and a test that cites its clause."""
-        for r in self.state.rows.values():
-            if r["checks"] or r.get("interpretation_issue") or r["kind"] != kind:
-                continue
-            candidates = self.state.candidates(r)
-            if candidates:
-                return r, candidates[0]
-        self.skipTest(f"no open {kind} requirement with a candidate test")
+    def unmapped_state(self):
+        state = copy(self.state)
+        state.rows = {self.UNMAPPED: {"clause": "6.16", "kind": "normal", "checks": []}}
+        return state
 
     def proposal(self, rid: str, test: str, evidence: list) -> dict:
         return {"requirement_id": rid, "test": test, "evidence": evidence,
@@ -39,22 +37,20 @@ class ProposeChecks(unittest.TestCase):
             propose.check_record(self.state, p)
 
     def test_missing_anchor_is_refused(self):
-        row, test = self.open_row("normal")
-        fields = propose.suite_results.header(propose.ROOT / test)
-        expected = fields.get("expected_stdout", "")
-        out = (str(Path(test).parent / expected[1:]) if expected.startswith("@") else test)
-        p = self.proposal(row["id"], test, [{"file": test, "contains": "no such text in the test"},
-                                            {"file": out, "contains": "no such text either"}])
+        test = "tests/ch6/test_string_len.sv"
+        state = self.unmapped_state()
+        anchors = [{"file": test, "contains": "if (s1.len() == 5)"},
+                   {"file": str(Path(test).with_suffix(".expected")), "contains": "Test 1 PASS"}]
+        proposal = self.proposal(self.UNMAPPED, test, anchors)
+        self.assertEqual(propose.check_record(state, proposal)["test"], test)
+        anchors[0]["contains"] = "no such text in the test"
         with self.assertRaisesRegex(propose.Rejected, "not found verbatim"):
-            propose.check_record(self.state, p)
+            propose.check_record(state, proposal)
 
-    def test_test_that_does_not_cite_the_clause_is_refused(self):
-        row, _ = self.open_row("normal")
-        other = next(name for name, t in self.state.tests.items()
-                     if row["clause"] not in t["cited_clauses"] and not t["negative_test"])
-        p = self.proposal(row["id"], other, [{"file": other, "contains": "module"}])
+    def test_missing_clause_citation_is_refused(self):
+        proposal = self.proposal(self.UNMAPPED, "tests/ch3/test_timescale_replaced_by_next.sv", [])
         with self.assertRaisesRegex(propose.Rejected, "does not cite clause"):
-            propose.check_record(self.state, p)
+            propose.check_record(self.unmapped_state(), proposal)
 
     def test_hold_needs_a_known_disposition(self):
         test = next(iter(self.state.tests))
