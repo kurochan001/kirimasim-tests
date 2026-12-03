@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_inconsistent_negative_timing_recalculates_after_each_relaxation.expected
 :expected_stderr_regex: (?im)^(?=[^\n]*warning)(?=[^\n]*(?:negative|timing|limit))(?=[^\n]*(?:inconsisten|no[^\n]*solution|unsatisfiable|contradic))[^\n]+
 */

@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions.expected
 */
 // The expected results require negative timing checks to be enabled.

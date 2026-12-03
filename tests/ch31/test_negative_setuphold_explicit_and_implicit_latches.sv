@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_setuphold_explicit_and_implicit_latches.expected
 */
 // Enable negative timing checks as specified in §31.9.4.

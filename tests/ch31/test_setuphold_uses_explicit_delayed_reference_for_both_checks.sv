@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_setuphold_uses_explicit_delayed_reference_for_both_checks.expected
 */
 `timescale 1ns/1ns

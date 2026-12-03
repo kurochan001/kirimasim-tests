@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_setup_shift_clamps_adjusted_hold_and_warns.expected
 :expected_stderr_regex: (?im)^(?=[^\n]*warning)(?=[^\n]*(?:hold|timing|limit))(?=[^\n]*(?:clamp|set to zero|adjusted[^\n]*non.?positive|adjusted[^\n]*less[^\n]*zero))[^\n]+
 */

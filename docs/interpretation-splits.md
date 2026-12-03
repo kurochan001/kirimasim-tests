@@ -8,9 +8,9 @@
 
 | 区分 | 未解決 | 解決済み | 本数 |
 | --- | ---: | ---: | ---: |
-| 読み方が割れる | 77 | 1 | 78 |
+| 読み方が割れる | 75 | 1 | 76 |
 | 規格の不備に依存 | 4 | 0 | 4 |
-| | 81 | 1 | 82 |
+| | 79 | 1 | 80 |
 
 ## 読み方が割れる：未解決
 
@@ -52,8 +52,6 @@
 | [`ch37/test_vpi_class_relations_scope_typespec`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_class_relations_scope_typespec.sv) | 37.31, 8.17 | extendsオブジェクトの`vpiArgument`は、`super.new(v)`の引数を返します。 | extendsオブジェクトはextends節を表し、そこに書いた引数だけを返します。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | どちらの読み方でも返る、extends節に書いた引数を使います。 |
 | [`ch37/test_vpi_cont_assign_bits_delays`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_cont_assign_bits_delays.sv) | 37.3.4, 37.16 | ネットは`vpiDelay`を持ち、ソースに書いた遅延を返します(37.3.4の文)。 | 37.16の図のネットには`vpiDelay`の関係がありません。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
 | [`ch37/test_vpi_interconnect_array_ranges`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_interconnect_array_ranges.sv) | 23.3.3.7.1, 6.6.8 | どこにも接続しないinterconnectの配列は合法です。 | 23.3.3.7.1の最後の規則により、接続しないinterconnectの配列は違法、という読み方もあります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
-| [`ch37/test_vpi_interface_and_module_specify_paths_distinguish_legacy_owner`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_interface_and_module_specify_paths_distinguish_legacy_owner.sv) | 37.6, 37.39, A.1.6 | 37.39の本文はインターフェース内のspecifyを認め、互換用のモジュール関係はNULLを返します。 | Annex A.1.6の構文に従うとインターフェース内のspecifyは構文エラーになります。 | aに従う | [vpi-interface-specify-interpretation](vpi-interface-specify-interpretation.md#interface-specify-path-ownership) | 37.39本文とAnnex Aの関係が明確になるまで、関連する3要件は対応済みに数えません。 |
-| [`ch37/test_vpi_interface_specify_paths_keep_interface_owner`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_interface_specify_paths_keep_interface_owner.sv) | 37.6, 37.39, A.1.6 | 37.39の本文はインターフェース内のspecifyを認め、互換用のモジュール関係はNULLを返します。 | Annex A.1.6の構文に従うとインターフェース内のspecifyは構文エラーになります。 | aに従う | [vpi-interface-specify-interpretation](vpi-interface-specify-interpretation.md#interface-specify-path-ownership) | 37.39本文とAnnex Aの関係が明確になるまで、関連する3要件は対応済みに数えません。 |
 | [`ch37/test_vpi_iterator_objects`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_iterator_objects.sv) | 37.2.2, 38.38, 38.40 | 最後のオブジェクトを返したあとも、反復子はまだ有効で、`vpi_release_handle`は成功します。解放されるのは`vpi_scan`が`NULL`を返したときです。 | 最後のオブジェクトを返した時点で反復子が無効になる、という読み方もあり、解放の結果が変わります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
 | [`ch37/test_vpi_module_paths`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_module_paths.sv) | 37.39, K | `vpiModPathHasIfNone`は、ifnoneで宣言したパスで真になります。 | ifnoneの既定を持つ条件付きパスで真になる、という読み方もあり、規格は決めていません。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
 | [`ch37/test_vpi_named_event_relations`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_named_event_relations.sv) | 37.27 | named eventの配列要素のフルネームに添字が入ります(ネットと変数の規定と同様)。 | 37.27はこれを述べておらず、添字が入らない読み方もあります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |

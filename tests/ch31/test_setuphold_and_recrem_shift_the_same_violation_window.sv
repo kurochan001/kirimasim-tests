@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_setuphold_and_recrem_shift_the_same_violation_window.expected
 */
 // Run with negative timing checks enabled (31.9.4).
@@ -16,7 +17,8 @@ module shift_check #(parameter int LEFT = 6, RIGHT = 6)
                     (input wire reference, probe, output reg sh = 0, rr = 0);
   specify
     $setuphold(posedge reference, posedge probe, LEFT, RIGHT, sh);
-    $recrem(posedge reference, posedge probe, LEFT, RIGHT, rr);
+    // Recovery and removal take the asynchronous control before the clock.
+    $recrem(posedge probe, posedge reference, LEFT, RIGHT, rr);
   endspecify
 endmodule
 

@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_setuphold_notifier_tracks_repeated_delayed_edges.expected
 */
 `timescale 1ns/1ns

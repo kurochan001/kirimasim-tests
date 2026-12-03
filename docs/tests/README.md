@@ -29,8 +29,8 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 17 | [Checkers](ch17.md) | 142 | 27 |
 | 18 | [Constrained random value generation](ch18.md) | 303 | 57 |
 | 19 | [Functional coverage](ch19.md) | 260 | 50 |
-| 20 | [Utility system tasks and system functions](ch20.md) | 1061 | 730 |
-| 21 | [Input/output system tasks and system functions](ch21.md) | 1296 | 1020 |
+| 20 | [Utility system tasks and system functions](ch20.md) | 1060 | 730 |
+| 21 | [Input/output system tasks and system functions](ch21.md) | 1293 | 1020 |
 | 22 | [Compiler directives](ch22.md) | 1332 | 1206 |
 | 23 | [Modules and hierarchy](ch23.md) | 624 | 337 |
 | 24 | [Programs](ch24.md) | 235 | 181 |
@@ -41,12 +41,12 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 29 | [User-defined primitives](ch29.md) | 148 | 61 |
 | 30 | [Specify blocks](ch30.md) | 74 ||
 | 31 | [Timing checks](ch31.md) | 92 ||
-| 32 | [Backannotation using the standard delay format](ch32.md) | 80 | 18 |
+| 32 | [Backannotation using the standard delay format](ch32.md) | 79 | 18 |
 | 33 | [Configuring the contents of a design](ch33.md) | 112 | 41 |
 | 34 | [Protected envelopes](ch34.md) | 59 ||
 | 35 | [Direct programming interface](ch35.md) | 488 | 288 |
 | 36 | [Programming language interface (PLI/VPI) overview](ch36.md) | 105 ||
-| 37 | [VPI object model diagrams](ch37.md) | 306 ||
+| 37 | [VPI object model diagrams](ch37.md) | 304 ||
 | 38 | [VPI routine definitions](ch38.md) | 278 | 84 |
 | 39 | [Assertion API](ch39.md) | 51 ||
 | 40 | [Code coverage control and API](ch40.md) | 46 ||

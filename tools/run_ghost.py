@@ -42,6 +42,29 @@ ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
 NAME = "Ghost"
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
+COMPILER_ERROR = re.compile(r"(?im)^.*:\s*error\b.*$")
+NEGATIVE_TIMING_PROBE = """`timescale 1ns/1ns
+module negative_timing_mode;
+  reg setup_clk = 0, setup_data = 0, recovery_clk = 0, recovery_reset = 0;
+  wire delayed_setup_clk, delayed_setup_data;
+  wire delayed_recovery_clk, delayed_recovery_reset;
+  time setup_edge, recovery_edge;
+  specify
+    $setuphold(posedge setup_clk, posedge setup_data, -2, 6, , , ,
+               delayed_setup_clk, delayed_setup_data);
+    $recrem(posedge recovery_reset, posedge recovery_clk, -3, 7, , , ,
+            delayed_recovery_reset, delayed_recovery_clk);
+  endspecify
+  always @(posedge delayed_setup_clk) setup_edge = $time;
+  always @(posedge delayed_recovery_clk) recovery_edge = $time;
+  initial begin
+    #10;
+    setup_clk = 1;
+    recovery_clk = 1;
+    #10 $display("setup=%0d recovery=%0d", setup_edge, recovery_edge);
+  end
+endmodule
+"""
 # This wide array-product constraint can take over 90 seconds in a parallel run.
 SIMULATION_TIMEOUT_OVERRIDES = {
     ROOT / "tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv": 180,
@@ -72,8 +95,27 @@ def normalize(stdout: str, profile: dict) -> str:
                           capture_output=True, text=True, check=True).stdout
 
 
+def qualify_negative_timing(simulator: str, profile: dict, options: tuple[str, ...]) -> bool:
+    """Require both the default copy behavior and the shifted edges."""
+    controls = (((), "setup=10 recovery=10\n"), (options, "setup=12 recovery=13\n"))
+    with tempfile.TemporaryDirectory() as tmp:
+        source = Path(tmp) / "negative_timing_mode.sv"
+        source.write_text(NEGATIVE_TIMING_PROBE, encoding="utf-8")
+        for arguments, expected in controls:
+            try:
+                result = subprocess.run(
+                    [simulator, *profile["arguments"], *arguments, source.name],
+                    cwd=tmp, env={**os.environ, **profile["environment"]},
+                    capture_output=True, text=True, errors="replace", timeout=25)
+            except (OSError, subprocess.TimeoutExpired):
+                return False
+            if result.returncode or normalize(result.stdout, profile) != expected:
+                return False
+    return True
+
+
 def run(test: Path, simulator: str, include: Path | None,
-        profile: dict) -> tuple[str, str]:
+        profile: dict, negative_timing: tuple[str, ...] = ()) -> tuple[str, str]:
     """Return a verdict without exposing private compiler or simulator output."""
     fields = suite_results.header(test)
     try:
@@ -89,6 +131,11 @@ def run(test: Path, simulator: str, include: Path | None,
     if ("should_fail_because" not in fields and suite_results.EXPECTED not in fields
             and any(field in fields for field in suite_results.EXPECTED_FIELDS[1:])):
         return "unsupported", "has an expected output specific to another simulator"
+    options = ()
+    if fields.get("negative_timing") == "enabled":
+        if not negative_timing:
+            return "unsupported", "requires a qualified negative timing option"
+        options = negative_timing
     with tempfile.TemporaryDirectory() as tmp:
         lib = []
         source = fields.get("dpi_c") or fields.get("vpi_c")
@@ -114,7 +161,7 @@ def run(test: Path, simulator: str, include: Path | None,
         timeout = SIMULATION_TIMEOUT_OVERRIDES.get(test.resolve(), 90)
         try:
             result = subprocess.run(
-                [simulator, *profile["arguments"], *lib,
+                [simulator, *profile["arguments"], *options, *lib,
                  *[f"+incdir+{d}" for d in include_dirs],
                  *[f"+define+{d}" for d in suite_results.defines(test)],
                  *(["-top", top] if top else []), *map(str, sources),
@@ -129,6 +176,10 @@ def run(test: Path, simulator: str, include: Path | None,
     if result.returncode < 0:
         return "fail", f"crashed (signal {-result.returncode})"
     messages = ANSI.sub("", result.stdout + result.stderr)
+    if result.returncode and fields.get("requires_vectored_select") == "yes":
+        errors = COMPILER_ERROR.findall(messages)
+        if errors and all("SelectOfVectoredNet" in error and test.name in error for error in errors):
+            return "unsupported", "simulator restricts selection on vectored nets"
     if "should_fail_because" in fields:
         ok, why = suite_results.judge_illegal(test, result.returncode == 0, messages)
         # judge_illegal appends the first actual diagnostic for other runners.
@@ -184,6 +235,9 @@ def main() -> int:
         re.compile(profile["severity_pattern"])
         if not profile["trailer"]:
             raise ValueError("empty trailer")
+        options = profile.get("negative_timing_arguments", [])
+        if not isinstance(options, list) or any(not isinstance(option, str) or not option for option in options):
+            raise ValueError("invalid negative timing arguments")
     except (OSError, ValueError, KeyError, TypeError):
         ap.error("cannot read a valid private runtime profile")
     include = args.include.resolve() if args.include else None
@@ -192,9 +246,14 @@ def main() -> int:
     runner_hash = suite_results.runner_digest("ghost") if args.json else None
     binary_hash = hashlib.sha256(Path(exe).read_bytes()).hexdigest()
     profile_hash = hashlib.sha256(profile_bytes).hexdigest()
+    negative_timing = ()
+    if options and any(suite_results.header(t).get("negative_timing") == "enabled" for t in tests):
+        candidate = tuple(options)
+        if qualify_negative_timing(exe, profile, candidate):
+            negative_timing = candidate
     failed, unsupported, statuses = 0, 0, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        results = pool.map(lambda t: run(t, exe, include, profile), tests)
+        results = pool.map(lambda t: run(t, exe, include, profile, negative_timing), tests)
         for test, (status, why) in zip(tests, results):
             if status == "fail":
                 failed += 1
@@ -215,7 +274,8 @@ def main() -> int:
         suite_results.write(
             args.json, "ghost", NAME, f"private build {binary_hash[:12]}", statuses,
             inputs=inputs, runner_sha256=runner_hash,
-            configuration={"binary_sha256": binary_hash, "profile_sha256": profile_hash})
+            configuration={"binary_sha256": binary_hash, "profile_sha256": profile_hash,
+                           "negative_timing_qualified": bool(negative_timing)})
     return 1 if failed else 0
 
 

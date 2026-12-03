@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_timing_condition_can_use_explicit_delayed_reference_value.expected
 */
 // The expected results require negative timing checks to be enabled.

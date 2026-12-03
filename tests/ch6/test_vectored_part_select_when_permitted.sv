@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:requires_vectored_select: yes
 :expected_stdout: @test_vectored_part_select_when_permitted.expected
 */
 module test_vectored_part_select_when_permitted;

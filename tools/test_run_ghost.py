@@ -33,7 +33,7 @@ class GhostRunnerTests(unittest.TestCase):
     def write(self, fields):
         self.test.write_text("/*\n" + fields + "\n*/\nmodule m; endmodule\n", encoding="utf-8")
 
-    def run_result(self, stdout="TEST PASSED\n", stderr="", code=0):
+    def run_result(self, stdout="TEST PASSED\n", stderr="", code=0, *, negative_timing=()):
         result = subprocess.CompletedProcess([], code, stdout, stderr)
         real_run = subprocess.run
 
@@ -43,7 +43,31 @@ class GhostRunnerTests(unittest.TestCase):
             return real_run(command, **kwargs)
 
         with mock.patch.object(run_ghost.subprocess, "run", side_effect=execute):
-            return run_ghost.run(self.test, "/private/simulator", None, PROFILE)
+            return run_ghost.run(self.test, "/private/simulator", None, PROFILE, negative_timing)
+
+    def test_vectored_selection_only_skips_the_documented_restriction(self):
+        self.write(":expected_stdout: TEST PASSED\n:requires_vectored_select: yes")
+        restriction = f"{self.test.name}:7:9: error [E999]: SelectOfVectoredNet"
+        self.assertEqual(self.run_result("", restriction, 1)[0], "unsupported")
+        self.assertEqual(self.run_result("", restriction + "\nother.sv:2: error: Syntax", 1)[0], "fail")
+        self.assertEqual(self.run_result()[0], "pass")
+
+    def test_enabled_timing_cases_require_qualification_and_fail_on_mismatch(self):
+        self.write(":expected_stdout: TEST PASSED\n:negative_timing: enabled")
+        self.assertEqual(self.run_result()[0], "unsupported")
+        self.assertEqual(self.run_result(negative_timing=("--mode",))[0], "pass")
+        self.assertEqual(self.run_result("WRONG\n", negative_timing=("--mode",))[0], "fail")
+
+    def test_negative_timing_option_requires_both_copy_and_shifted_edges(self):
+        off = subprocess.CompletedProcess([], 0, "setup=10 recovery=10\n", "")
+        on = subprocess.CompletedProcess([], 0, "setup=12 recovery=13\n", "")
+        with mock.patch.object(run_ghost, "normalize", side_effect=lambda stdout, profile: stdout):
+            with mock.patch.object(run_ghost.subprocess, "run", side_effect=[off, on]) as execute:
+                self.assertTrue(run_ghost.qualify_negative_timing("/private/simulator", PROFILE, ("--mode",)))
+                self.assertNotIn("--mode", execute.call_args_list[0].args[0])
+                self.assertIn("--mode", execute.call_args_list[1].args[0])
+            with mock.patch.object(run_ghost.subprocess, "run", side_effect=[off, off]):
+                self.assertFalse(run_ghost.qualify_negative_timing("/private/simulator", PROFILE, ("--mode",)))
 
     def test_test_output_survives_framework_trailer(self):
         raw = ("[private] loading\nTEST PASSED\nError: report at time 0\n"

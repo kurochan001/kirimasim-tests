@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_setuphold_negative_limits_event_roles_and_conditions.expected
 */
 // The expected results require the negative timing-check mode from 31.9.4.

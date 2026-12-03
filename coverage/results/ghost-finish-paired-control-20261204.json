@@ -1,0 +1,19 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build d6a13b60e2a3",
+ "tests": {
+  "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu": {
+   "status": "pass",
+   "inputs_sha256": "b4f7cf6dcfaf26aec7dd855048926fc28d3c9b44a3a486c99aa3352ee24a8047"
+  }
+ },
+ "generated_at": "2026-12-03T23:03:40.285211+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-finish-diagnostic-control",
+  "checker_sha256": "8af074f8cfe555ee70684c6291b50c9da30173e7247c2ca9f3af7d3319114f2a",
+  "binary_sha256": "d6a13b60e2a37d72e3a5e5e34d5cf3930ff5ba1fe9b54dc250d22674741074bd"
+ }
+}

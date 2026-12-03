@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :files: negative_timing_fixtures/condition_edges.svh
 :expected_stdout: @test_negative_recrem_delayed_condition_roles.expected
 */

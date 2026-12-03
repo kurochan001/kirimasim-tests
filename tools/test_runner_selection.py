@@ -76,6 +76,17 @@ class SimulationSelectionTests(unittest.TestCase):
             with self.subTest(runner=runner.__name__):
                 self.assertEqual(runner.simulation_tests([second, first]), [second, first])
 
+    def test_kirimasim_vectored_selection_restriction_is_scoped(self):
+        fields = ":type: simulation\n:expected_stdout: matches"
+        optional = self.make_test("test_optional", fields + "\n:requires_vectored_select: yes")
+        required = self.make_test("test_required", fields)
+        diagnostic = "{test}:3:1: error: bit-selects and part-selects of vectored nets are disallowed\n"
+        restricted = fake_tool(self.root / "restricted", stderr=diagnostic, code=2)
+        mixed_errors = fake_tool(self.root / "mixed", stderr=diagnostic + "error: syntax\n", code=2)
+        self.assertEqual(run_kirimasim.run(optional, restricted)[0], "unsupported")
+        self.assertEqual(run_kirimasim.run(required, restricted)[0], "fail")
+        self.assertEqual(run_kirimasim.run(optional, mixed_errors)[0], "fail")
+
 
 class OtherSimulatorExpectationTests(unittest.TestCase):
     def setUp(self):

@@ -2083,66 +2083,6 @@
       "resolution": null
     },
     {
-      "test": "ch37/test_vpi_interface_specify_paths_keep_interface_owner",
-      "kind": "contested",
-      "clauses": [
-        "37.6",
-        "37.39",
-        "A.1.6"
-      ],
-      "readings": {
-        "ja": {
-          "a": "37.39の本文はインターフェース内のspecifyを認め、互換用のモジュール関係はNULLを返します。",
-          "b": "Annex A.1.6の構文に従うとインターフェース内のspecifyは構文エラーになります。"
-        },
-        "en": {
-          "a": "Clause 37.39 permits specify inside interfaces and defines a null legacy module relation.",
-          "b": "Under the productions of Annex A.1.6, specify inside an interface is a syntax error."
-        }
-      },
-      "expectation_follows": "a",
-      "source": {
-        "document": "docs/vpi-interface-specify-interpretation.md",
-        "anchor": "interface-specify-path-ownership"
-      },
-      "proposal": {
-        "ja": "37.39本文とAnnex Aの関係が明確になるまで、関連する3要件は対応済みに数えません。",
-        "en": "Keep the three related requirements unmapped pending clarification of clause 37.39 and Annex A."
-      },
-      "status": "unresolved",
-      "resolution": null
-    },
-    {
-      "test": "ch37/test_vpi_interface_and_module_specify_paths_distinguish_legacy_owner",
-      "kind": "contested",
-      "clauses": [
-        "37.6",
-        "37.39",
-        "A.1.6"
-      ],
-      "readings": {
-        "ja": {
-          "a": "37.39の本文はインターフェース内のspecifyを認め、互換用のモジュール関係はNULLを返します。",
-          "b": "Annex A.1.6の構文に従うとインターフェース内のspecifyは構文エラーになります。"
-        },
-        "en": {
-          "a": "Clause 37.39 permits specify inside interfaces and defines a null legacy module relation.",
-          "b": "Under the productions of Annex A.1.6, specify inside an interface is a syntax error."
-        }
-      },
-      "expectation_follows": "a",
-      "source": {
-        "document": "docs/vpi-interface-specify-interpretation.md",
-        "anchor": "interface-specify-path-ownership"
-      },
-      "proposal": {
-        "ja": "37.39本文とAnnex Aの関係が明確になるまで、関連する3要件は対応済みに数えません。",
-        "en": "Keep the three related requirements unmapped pending clarification of clause 37.39 and Annex A."
-      },
-      "status": "unresolved",
-      "resolution": null
-    },
-    {
       "test": "ch37/test_vpi_program_scalar_interface_port_relation",
       "kind": "contested",
       "clauses": [

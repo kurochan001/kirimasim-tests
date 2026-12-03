@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_setuphold_has_exclusive_window_endpoints.expected
 */
 `timescale 1ns/1ns

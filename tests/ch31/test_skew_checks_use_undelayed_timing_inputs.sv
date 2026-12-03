@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_skew_checks_use_undelayed_timing_inputs.expected
 */
 // Enable negative timing checks as specified in §31.9.4.

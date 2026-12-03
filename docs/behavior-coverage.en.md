@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 99.99%, execution without Ghost 52.42%, execution with Ghost and kirimasim 91.52%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 99.97%, execution without Ghost 52.37%, execution with Ghost and kirimasim 91.36%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 99.99%. Requirement execution-confirmation rate: 52.42% without Ghost, 91.52% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 99.97%. Requirement execution-confirmation rate: 52.37% without Ghost, 91.36% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
 - The references for the regulations are: Section 1703/1703 ( 100.00% ).
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
-- The requirement coverage (test design) for registered behaviors is 12331/12332 ( 99.99% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11286/12332 ( 91.52% ).
-- Registered but not tested: 1.
+- The requirement coverage (test design) for registered behaviors is 12328/12332 ( 99.97% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11266/12332 ( 91.36% ).
+- Registered but not tested: 4.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
 
@@ -49,7 +49,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `arrayrefs-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T11:47:32.730294+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayrefs-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:47:57.157440+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayrefs-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:48:07.884883+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
+- `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 1/12332 execution checked; 5 entries refer to older inputs.
 - `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
 - `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
 - `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
@@ -128,7 +128,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `extended-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.591017+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.644459+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `extended-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.646775+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `finish-diagnostic-control-20261204-ghost.json`: `private build 7b57255fcbd6` / `2026-12-03T21:03:10.738877+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
 - `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
@@ -147,45 +146,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 execution checked; 431 entries refer to older inputs.
 - `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 execution checked; 431 entries refer to older inputs.
 - `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 execution checked; 37 entries refer to older inputs.
-- `ghost-setup-dpi-chain-escape-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:21.808499+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-dpi-native-struct-layout-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:57.876295+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-dpi-packed-storage-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:26.275087+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-dpi-shared-binary-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.396770+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-dpi-sv31a-optional-header-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:51.551780+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-dpi-sv31a-optional-runtime-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:51.549449+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-earlier-build-20261203.json`: `private build 8c8387128de7` / `2026-12-03T11:56:21.474457+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-annex-n-helper-signatures-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.615924+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-annex-n-uniform-ranges-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.622386+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-annex-set-expression-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:52:56.497781+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-class-stream-cycle-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:27.232945+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-config-expansion-grammar-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.567790+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-dpi-object-loading-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:31.693169+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-dpi-pure-calls-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:30.982428+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-dpi-versioned-dependencies-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:32.882396+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-evcd-close-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:31.995061+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-fsm-transition-coverage-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:26.637693+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-language-latitude-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:35.492903+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-library-cells-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:33.363148+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-optional-lexical-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:38.165800+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-sequence-method-migration-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:33.856840+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-stacktrace-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T12:02:13.339765+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:56.766900+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-vpi-frame-scope-editions-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:54:05.247440+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-vpi-thread-start-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:37.823569+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-ghost-waveform-sections-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.540047+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-icarus-defparam-source-order-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:53:57.343426+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-icarus-language-diagnostics-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:54:05.823685+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-finish-default-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:39.433585+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9996/12332 execution checked; 3 entries refer to older inputs.
+- `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-verilator-dpi-output-initial-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-03T11:54:16.672753+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-verilator-language-diagnostics-20261203.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-03T11:54:45.603992+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-compatibility-scope-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:52.873520+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-legacy-applicability-1364v1995-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.158783+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-legacy-applicability-1364v2001-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.161242+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-legacy-applicability-1364v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.162382+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-legacy-applicability-1800v2005-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.164059+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-legacy-applicability-1800v2009-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.165547+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-setup-vpi-legacy-applicability-1800v2023-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:53:42.166782+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-specialized-setup-20261203.json`: `private build 594a45f7f13c` / `2026-12-03T11:57:18.268213+00:00` / 9942/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -214,7 +179,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-solver-setup-e8812898-20261203.json`: `kirimasim 0.4.0 (commit e8812898f6c5), built with AppleClang 21.0.0.21000401` / `2026-12-03T12:04:31.798980+00:00` / 3473/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim-vectored-qualification-20261204.json`: `kirimasim 0.4.0 (commit e8812898f6c5), built with AppleClang 21.0.0.21000401` / `2026-12-03T22:58:40.824716+00:00` / 3474/12332 execution checked; 3 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -237,9 +202,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
+- `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
+- `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
@@ -252,9 +217,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-ai-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:34.155672+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ai-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.355240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ai-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.356687+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 execution checked; 2 entries refer to older inputs.
+- `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -411,9 +376,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-ci-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:39:12.112457+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.401645+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.359249+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:42:58.366304+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.533338+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.514806+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-cj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:42:58.366304+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `language-gaps-cj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.533338+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `language-gaps-cj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.514806+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-ck-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:52:59.722933+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935324+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -504,9 +469,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-do-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:07:53.125271+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224215+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224224+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:15:15.768074+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373392+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373411+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-dp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:15:15.768074+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-dp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373392+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-dp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373411+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-e-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:51:48.684487+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.377574+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.372608+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -534,18 +499,18 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-n-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:19:20.190093+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.601608+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.566563+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
+- `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
+- `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-r-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035169+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-r-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035612+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `language-gaps-r-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035169+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `language-gaps-r-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035612+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-s-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:55.476612+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-s-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:02.034227+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-s-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:01.906251+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -597,8 +562,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:06:28.618019+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:07:00.773137+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
+- `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `null-instance-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:57:34.104691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `null-instance-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:57:36.024992+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -774,9 +739,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.202629+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vif-subroutine-calls-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:38.589718+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -1052,6 +1017,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: expression-roles-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: finish-diagnostic-control-20261204-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-include-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
@@ -1136,6 +1102,44 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Ignored ghost-runner-vpi-legacy-applicability-1800v2005-20261203.json because its evidence profile is unknown or stale.
 - Ignored ghost-runner-vpi-legacy-applicability-1800v2009-20261203.json because its evidence profile is unknown or stale.
 - Ignored ghost-runner-vpi-legacy-applicability-1800v2023-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-setup-dpi-chain-escape-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-dpi-native-struct-layout-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-dpi-packed-storage-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-dpi-shared-binary-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-dpi-sv31a-optional-header-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-dpi-sv31a-optional-runtime-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-earlier-build-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-annex-n-helper-signatures-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-annex-n-uniform-ranges-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-setup-ghost-annex-set-expression-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-setup-ghost-class-stream-cycle-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-config-expansion-grammar-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-dpi-object-loading-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-dpi-pure-calls-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-dpi-versioned-dependencies-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-evcd-close-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-fsm-transition-coverage-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-language-latitude-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-library-cells-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-optional-lexical-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-sequence-method-migration-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-stacktrace-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-vpi-frame-scope-editions-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-vpi-thread-start-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: ghost-setup-ghost-waveform-sections-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-setup-icarus-defparam-source-order-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-icarus-language-diagnostics-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-verilator-dpi-output-initial-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-verilator-language-diagnostics-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-setup-vpi-compatibility-scope-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-setup-vpi-legacy-applicability-1364v1995-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-vpi-legacy-applicability-1364v2001-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-vpi-legacy-applicability-1364v2005-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-vpi-legacy-applicability-1800v2005-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-vpi-legacy-applicability-1800v2009-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-vpi-legacy-applicability-1800v2023-20261203.json because its evidence profile is unknown or stale.
+- Not used: ghost-specialized-setup-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: handle-equality-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: handle-equality-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: header-scope-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
@@ -1182,6 +1186,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: keyword-tests-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: keywords-inherited-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-runner-revalidation-20261203.json : legacy, unknown, or stale runner provenance.
+- Not used: kirimasim-solver-setup-e8812898-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-stacktrace-revalidation-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: language-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: language-boundaries-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
@@ -1734,7 +1739,7 @@ The number of items is the investigation status of the article by heading. This 
 - 29 User-defined primitives: no interpretation reservation 17/17, registration 52, test support 52.
 - 30 Specify blocks: no interpretation restrictions 31/31, registration 157, test support 157.
 - 31 Timing checks: no interpretation reservation 26/26, registration 180, test support 180.
-- 32 Backannotation using the standard delay format: no interpretation reservation 14/14, registration 131, test support 131.
+- 32 Backannotation using the standard delay format: no interpretation reservation 14/14, registration 131, test support 128.
 - 33 Configuring the contents of a design: No interpretation reservation 36/36, registration 63, test support 63.
 - 34 Protected envelopes: No interpretation reservation 104/104, registration 214, test support 214.
 - 35 Direct programming interface: No interpretation reservation 31/31, registration 143, test support 143.
@@ -2603,7 +2608,7 @@ Normative role: `definition`。
 
 ### SV2023-3.10-EXTRACT-LIBRARY-CELL-CATEGORIES
 
-`3.10` / `normal` / Execution confirmed
+`3.10` / `normal` / Test mapped; execution unconfirmed
 
 A library may collect modules, interfaces, programs, checkers, primitives, packages and configurations.
 
@@ -2735,7 +2740,7 @@ Normative role: `mandatory`。
 
 ### SV2023-3.12-EXTRACT-COMBINED-PHASES
 
-`3.12` / `normal` / Execution confirmed
+`3.12` / `normal` / Test mapped; execution unconfirmed
 
 An implementation may combine compilation and elaboration phases while preserving their prescribed results.
 
@@ -4387,7 +4392,7 @@ Normative role: `permission`。
 
 ### SV2023-4.7-EXTRACT-PROCEDURAL-INTERLEAVING
 
-`4.7` / `normal` / Execution confirmed
+`4.7` / `normal` / Test mapped; execution unconfirmed
 
 A simulator may suspend a partially evaluated procedural event and interleave another process even without an explicit time-control statement.
 
@@ -5972,7 +5977,7 @@ Normative role: `mandatory`。
 
 ### SV2023-5.9-EXTRACT-RAW-NONPRINTABLE-LATITUDE
 
-`5.9` / `normal` / Execution confirmed
+`5.9` / `normal` / Test mapped; execution unconfirmed
 
 Support for raw, unescaped nonprintable ASCII in a string literal is implementation-dependent.
 
@@ -6296,7 +6301,7 @@ Normative role: `mandatory`。
 
 ### SV2023-5.9.1-EXTRACT-OCTAL-ESCAPE-RANGE-LATITUDE
 
-`5.9.1` / `normal` / Execution confirmed
+`5.9.1` / `normal` / Test mapped; execution unconfirmed
 
 An implementation may report an error for an octal string escape whose character value exceeds octal 377.
 
@@ -7348,7 +7353,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.5-EXTRACT-VARIABLE-STRENGTH-WARNING
 
-`6.5` / `normal` / Execution confirmed
+`6.5` / `normal` / Test mapped; execution unconfirmed
 
 A compiler may warn when a variable's continuous driver could supply strengths other than strong 0/1/x or high impedance.
 
@@ -16297,7 +16302,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.3.2-EXTRACT-TAGGED-UNDEFINED-GAP
 
-`7.3.2` / `normal` / Execution confirmed
+`7.3.2` / `normal` / Test mapped; execution unconfirmed
 
 Packed bits between tag and selected member are undefined; selecting a void member leaves only the tag significant.
 
@@ -19382,7 +19387,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12-EXTRACT-SIDE-EFFECT-LATITUDE
 
-`7.12` / `normal` / Execution confirmed
+`7.12` / `normal` / Test mapped; execution unconfirmed
 
 A with expression containing side effects has potentially unpredictable results; tests cannot require one traversal-dependent effect order.
 
@@ -20676,7 +20681,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.7-EXTRACT-PREINITIALIZATION-UNDEFINED
 
-`8.7` / `normal` / Execution confirmed
+`8.7` / `normal` / Test mapped; execution unconfirmed
 
 A class property value before its required initialization is undefined.
 
@@ -23426,7 +23431,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.2.2.2-EXTRACT-COMBINATIONAL-CHECK
 
-`9.2.2.2` / `normal` / Execution confirmed
+`9.2.2.2` / `normal` / Test mapped; execution unconfirmed
 
 Tools should check and warn when always_comb describes noncombinational behavior; this is a recommended diagnostic rather than a mandatory shall error.
 
@@ -23672,7 +23677,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.2.2.3-EXTRACT-LATCH-CHECK
 
-`9.2.2.3` / `normal` / Execution confirmed
+`9.2.2.3` / `normal` / Test mapped; execution unconfirmed
 
 Tools should warn when always_latch does not describe latched behavior, a recommendation rather than a mandatory compilation rejection.
 
@@ -23750,7 +23755,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.2.2.4-EXTRACT-SEQUENTIAL-CHECK
 
-`9.2.2.4` / `normal` / Execution confirmed
+`9.2.2.4` / `normal` / Test mapped; execution unconfirmed
 
 Tools should warn when always_ff does not describe sequential logic; this is a recommended diagnostic.
 
@@ -24623,7 +24628,7 @@ Normative role: `definition`。
 
 ### SV2023-9.4.2-EXTRACT-EXTRA-REEVALUATION-LATITUDE
 
-`9.4.2` / `normal` / Execution confirmed
+`9.4.2` / `normal` / Test mapped; execution unconfirmed
 
 A tool may also reevaluate the event expression on changes to members/sizes not referenced by that method/function.
 
@@ -25212,7 +25217,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.6.2-EXTRACT-FUNCTION-DISABLE-CALLER-UNDEFINED
 
-`9.6.2` / `normal` / Execution confirmed
+`9.6.2` / `normal` / Test mapped; execution unconfirmed
 
 A function disabling a caller block/task has undefined behavior, unsuitable for a deterministic oracle.
 
@@ -27127,7 +27132,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.1-EXTRACT-PATTERN-SIDE-EFFECT-COUNT
 
-`10.9.1` / `normal` / Execution confirmed
+`10.9.1` / `normal` / Test mapped; execution unconfirmed
 
 Evaluation counts for side-effecting expressions used by a type key, default key or replication are undefined.
 
@@ -27309,7 +27314,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-SIDE-EFFECT-COUNT
 
-`10.9.2` / `normal` / Execution confirmed
+`10.9.2` / `normal` / Test mapped; execution unconfirmed
 
 Side-effecting type-key/default/replication expression evaluation count is undefined.
 
@@ -32085,7 +32090,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.4.14.1-EXTRACT-OBJECT-CYCLE-UNDEFINED
 
-`11.4.14.1` / `normal` / Execution confirmed
+`11.4.14.1` / `normal` / Test mapped; execution unconfirmed
 
 Streaming an object graph with cycles has undefined results and may issue an error.
 
@@ -33372,7 +33377,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.9-EXTRACT-TAGGED-DEFAULT-UNDEFINED
 
-`11.9` / `normal` / Execution confirmed
+`11.9` / `normal` / Test mapped; execution unconfirmed
 
 An uninitialized tagged union value is undefined, including its tag bits.
 
@@ -33888,7 +33893,7 @@ Normative role: `mandatory`。
 
 ### SV2023-12.4.2-EXTRACT-AFTER-VIOLATION-LATITUDE
 
-`12.4.2` / `normal` / Execution confirmed
+`12.4.2` / `normal` / Test mapped; execution unconfirmed
 
 After detecting overlap, evaluation may stop; one evaluation order suffices and side effects can make results nondeterministic.
 
@@ -33973,7 +33978,7 @@ Normative role: `mandatory`。
 
 ### SV2023-12.4.2-EXTRACT-UNIQUENESS-CONTRACT
 
-`12.4.2` / `normal` / Execution confirmed
+`12.4.2` / `normal` / Test mapped; execution unconfirmed
 
 unique/unique0 specify mutually exclusive conditions, permitting parallel condition evaluation.
 
@@ -34313,7 +34318,7 @@ Normative role: `mandatory`。
 
 ### SV2023-12.5.3-EXTRACT-CASE-OVERLAP-STOP
 
-`12.5.3` / `normal` / Execution confirmed
+`12.5.3` / `normal` / Test mapped; execution unconfirmed
 
 After overlap is found, further evaluation is optional, one ordering suffices and item-expression side effects may be nondeterministic.
 
@@ -36062,7 +36067,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.4.3-EXTRACT-DEFPARAM-UNDEFINED
 
-`13.4.3` / `normal` / Execution confirmed
+`13.4.3` / `normal` / Test mapped; execution unconfirmed
 
 A constant call depending directly/indirectly on a defparam-affected value has undefined results, possibly an error or indeterminate return.
 
@@ -38075,7 +38080,7 @@ Normative role: `definition`。
 
 ### SV2023-15.4.1-EXTRACT-NEGATIVE-BOUND-ILLEGAL
 
-`15.4.1` / `error` / Execution confirmed
+`15.4.1` / `error` / Test mapped; execution unconfirmed
 
 A negative mailbox bound is illegal with potentially indeterminate behavior; a warning is optional, so tests cannot require one defined negative-capacity queue.
 
@@ -38855,7 +38860,7 @@ Normative role: `mandatory`。
 
 ### SV2023-15.5.5.2-EXTRACT-NULL-WAIT-UNDEFINED
 
-`15.5.5.2` / `normal` / Execution confirmed
+`15.5.5.2` / `normal` / Test mapped; execution unconfirmed
 
 Waiting on null has undefined outcome and may issue a runtime warning; tests cannot require it to block or return in a fixed way.
 
@@ -39487,7 +39492,7 @@ Normative role: `recommendation`。
 
 ### SV2023-16.5-EXTRACT-MULTIPLE-TRANSITIONS
 
-`16.5` / `normal` / Execution confirmed
+`16.5` / `normal` / Test mapped; execution unconfirmed
 
 Behavior is undefined if a concurrent assertion clocking event transitions more than once in one time step.
 
@@ -49904,7 +49909,7 @@ Normative role: `definition`。
 
 ### SV2023-18.13.4-EXTRACT-STATE-IMPLEMENTATION
 
-`18.13.4` / `normal` / Execution confirmed
+`18.13.4` / `normal` / Test mapped; execution unconfirmed
 
 RNG-state strings have implementation-dependent length and format; no portable representation is specified.
 
@@ -49929,7 +49934,7 @@ Normative role: `definition`。
 
 ### SV2023-18.13.5-EXTRACT-STATE-FORMAT
 
-`18.13.5` / `normal` / Execution confirmed
+`18.13.5` / `normal` / Test mapped; execution unconfirmed
 
 State length/content/format is implementation dependent; passing a string not obtained from get_randstate or obtained from another implementation has undefined behavior.
 
@@ -50593,7 +50598,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.17.7-EXTRACT-UNGENERATED-RESULT
 
-`18.17.7` / `normal` / Execution confirmed
+`18.17.7` / `normal` / Test mapped; execution unconfirmed
 
 Only already-generated productions to the left of the reading code block have retrievable return values; reading an ungenerated production result yields an undefined value.
 
@@ -57044,7 +57049,7 @@ Normative role: `definition`。
 
 ### SV2023-20.14.2-EXTRACT-POSITIVE-PARAMETERS
 
-`20.14.2` / `error` / Test mapped; execution unconfirmed
+`20.14.2` / `error` / Execution confirmed
 
 Exponential/poisson/chi-square/t/erlang mean, degree_of_freedom and k_stage arguments where applicable shall be greater than zero.
 
@@ -57057,7 +57062,6 @@ Normative role: `mandatory`。
 - [test_distribution_diagnoses_invalid_poisson_mean.sv](../tests/ch20/test_distribution_diagnoses_invalid_poisson_mean.sv): Pass a negative mean to the Poisson distribution and check its invalid-argument diagnostic.
 - [test_distribution_diagnoses_invalid_chi_square_degrees.sv](../tests/ch20/test_distribution_diagnoses_invalid_chi_square_degrees.sv): Pass zero degrees of freedom to the chi-square distribution and check its invalid-argument diagnostic.
 - [test_distribution_diagnoses_invalid_t_degrees.sv](../tests/ch20/test_distribution_diagnoses_invalid_t_degrees.sv): Pass zero degrees of freedom to Student’s t distribution and check its invalid-argument diagnostic.
-- [test_distribution_diagnoses_invalid_erlang_mean.sv](../tests/ch20/test_distribution_diagnoses_invalid_erlang_mean.sv): Keep the Erlang stage count positive and require the diagnostic for the zero mean.
 - [test_distribution_diagnoses_invalid_erlang_stages.sv](../tests/ch20/test_distribution_diagnoses_invalid_erlang_stages.sv): Keep the Erlang mean positive and require the diagnostic for the negative stage count.
 
 ### SV2023-20.14.2-EXTRACT-UNIFORM-BOUNDS
@@ -57799,7 +57803,7 @@ Normative role: `mandatory`。
 
 ### SV2023-20.17.2-EXTRACT-STACKTRACE-CONTEXT
 
-`20.17.2` / `normal` / Execution confirmed
+`20.17.2` / `normal` / Test mapped; execution unconfirmed
 
 $stacktrace retrieves frames from the calling context to its top-level process and permits task/function use.
 
@@ -57811,7 +57815,7 @@ Normative role: `definition`。
 
 ### SV2023-20.17.2-EXTRACT-STACKTRACE-RESULT
 
-`20.17.2` / `normal` / Execution confirmed
+`20.17.2` / `normal` / Test mapped; execution unconfirmed
 
 As a task stacktrace prints call information; as a function it returns a string; the content is implementation dependent.
 
@@ -60146,7 +60150,7 @@ Normative role: `mandatory`。
 
 ### SV2023-21.4-EXTRACT-MEMORY-TEXT-LEXICAL
 
-`21.4` / `error` / Execution confirmed
+`21.4` / `normal` / Execution confirmed
 
 Load text permits whitespace/comments and binary or hexadecimal numbers without size/base prefixes, with x/X/z/Z and underscores; numbers are separated by whitespace/comments.
 
@@ -60155,8 +60159,6 @@ Acceptance criterion: Load text permits whitespace/comments and binary or hexade
 Normative role: `mandatory`。
 
 - [test_readmem_text_accepts_comments_as_the_only_word_separator.sv](../tests/ch21/test_readmem_text_accepts_comments_as_the_only_word_separator.sv): Read binary and hexadecimal files with comments and whitespace as token separators, and check underscores and both cases of the unknown and high-impedance symbols.
-- [test_readmemb_rejects_based_literal_in_text.sv](../tests/ch21/test_readmemb_rejects_based_literal_in_text.sv): Require a binary-memory lexical diagnostic on a binary numeral with a SystemVerilog size and base prefix.
-- [test_readmemh_rejects_based_literal_in_text.sv](../tests/ch21/test_readmemh_rejects_based_literal_in_text.sv): Require a hexadecimal-memory lexical diagnostic on a hexadecimal numeral with a SystemVerilog size and base prefix.
 
 ### SV2023-21.4-EXTRACT-MEMORY-WORD-COUNT
 
@@ -61307,7 +61309,7 @@ Normative role: `mandatory`。
 
 ### SV2023-21.7.3-EXTRACT-EXTENDED-INHERITANCE
 
-`21.7.3` / `normal` / Execution confirmed
+`21.7.3` / `normal` / Test mapped; execution unconfirmed
 
 Four-state VCD rules and syntax apply to extended VCD unless this subclause explicitly changes them.
 
@@ -61569,7 +61571,7 @@ Normative role: `mandatory`。
 
 ### SV2023-21.7.3.6-EXTRACT-PORT-KEYWORDS
 
-`21.7.3.6` / `normal` / Execution confirmed
+`21.7.3.6` / `normal` / Test mapped; execution unconfirmed
 
 Extended VCD general information uses keyword-delimited sections, insertable manually or by the dumper, with one additional command beyond four-state VCD.
 
@@ -61582,7 +61584,7 @@ Normative role: `definition`。
 
 ### SV2023-21.7.3.6.1-EXTRACT-VCDCLOSE
 
-`21.7.3.6.1` / `normal` / Execution confirmed
+`21.7.3.6.1` / `normal` / Test mapped; execution unconfirmed
 
 The extended VCD vcdclose keyword records final simulation time on file closure, regardless of whether signals changed, followed by $end.
 
@@ -68922,7 +68924,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.3.1-EXTRACT-PORT-COERCION
 
-`23.3.3.1` / `normal` / Execution confirmed
+`23.3.3.1` / `normal` / Test mapped; execution unconfirmed
 
 An input/output used in another direction may be coerced to inout; absent coercion the implementation shall issue a warning.
 
@@ -69046,7 +69048,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.3.3-EXTRACT-PORT-TYPE-TIMEZERO
 
-`23.3.3.3` / `normal` / Execution confirmed
+`23.3.3.3` / `normal` / Test mapped; execution unconfirmed
 
 A port/connection data type difference may cause an initial time-zero value-change event.
 
@@ -71296,7 +71298,7 @@ Normative role: `mandatory`。
 
 ### SV2023-24.3.1-EXTRACT-PROGRAM-ASSERTION-CLOCK-RECOMMENDATION
 
-`24.3.1` / `normal` / Execution confirmed
+`24.3.1` / `normal` / Test mapped; execution unconfirmed
 
 Clocking a concurrent assertion on a program object is not recommended.
 
@@ -71393,7 +71395,7 @@ Acceptance criterion: The output observer sees the completed module NBA state 1 
 
 ### SV2023-24.4-EXTRACT-DESIGN-NONDETERMINISM
 
-`24.4` / `normal` / Execution confirmed
+`24.4` / `normal` / Test mapped; execution unconfirmed
 
 Active events may execute in arbitrary order and statements without timing controls are not guaranteed to form one atomic event.
 
@@ -71467,7 +71469,7 @@ Normative role: `mandatory`。
 
 ### SV2023-24.7-EXTRACT-PROGRAM-EXIT-WARNING
 
-`24.7` / `normal` / Execution confirmed
+`24.7` / `normal` / Test mapped; execution unconfirmed
 
 An ignored non-program-origin exit call may issue a warning.
 
@@ -80982,7 +80984,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.3.3-EXTRACT-DATA-ROLE
 
-`31.3.3` / `normal` / Test mapped; execution unconfirmed
+`31.3.3` / `normal` / Execution confirmed
 
 In setuphold, data can timecheck or timestamp for positive hold limit and timestamps when that limit is negative.
 
@@ -81104,7 +81106,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.3.3-EXTRACT-REFERENCE-ROLE
 
-`31.3.3` / `normal` / Test mapped; execution unconfirmed
+`31.3.3` / `normal` / Execution confirmed
 
 In setuphold, reference can timecheck or timestamp for positive setup limit and timestamps when that limit is negative.
 
@@ -81129,7 +81131,7 @@ Normative role: `definition`。
 
 ### SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION
 
-`31.3.3` / `normal` / Test mapped; execution unconfirmed
+`31.3.3` / `normal` / Execution confirmed
 
 For setuphold, the optional timecheck condition applies to negative checks.
 
@@ -81141,7 +81143,7 @@ Normative role: `definition`。
 
 ### SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION
 
-`31.3.3` / `normal` / Test mapped; execution unconfirmed
+`31.3.3` / `normal` / Execution confirmed
 
 For setuphold, the optional timestamp condition applies to negative checks.
 
@@ -81505,7 +81507,7 @@ Normative role: `definition`。
 
 ### SV2023-31.3.6-EXTRACT-TIMECHECK-CONDITION
 
-`31.3.6` / `normal` / Test mapped; execution unconfirmed
+`31.3.6` / `normal` / Execution confirmed
 
 For recrem, the optional timecheck condition applies to negative checks.
 
@@ -81517,7 +81519,7 @@ Normative role: `definition`。
 
 ### SV2023-31.3.6-EXTRACT-TIMESTAMP-CONDITION
 
-`31.3.6` / `normal` / Test mapped; execution unconfirmed
+`31.3.6` / `normal` / Execution confirmed
 
 For recrem, the optional timestamp condition applies to negative checks.
 
@@ -82632,7 +82634,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9-EXTRACT-NEGATIVE-WINDOW-SHIFT
 
-`31.9` / `normal` / Test mapped; execution unconfirmed
+`31.9` / `normal` / Execution confirmed
 
 Setup/hold values define a reference-relative interval requiring stable data; two positive limits straddle the reference, negative hold shifts the interval before it and negative setup shifts it after it.
 
@@ -82644,7 +82646,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 Setup/hold/setuphold/recovery/removal/recrem/width/period/nochange use delayed signals with adjusted limits so notifiers occur at the proper internal time.
 
@@ -82656,7 +82658,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP
 
-`31.9.1` / `boundary` / Test mapped; execution unconfirmed
+`31.9.1` / `boundary` / Execution confirmed
 
 An adjusted timing limit at or below zero is set to zero and requires a warning.
 
@@ -82668,7 +82670,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-DELAYED-PROPAGATION-FLOOR
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 Timing signals are actually delayed only with negative limits; if that delay exceeds output propagation delay, the output waits until the delayed signal changes.
 
@@ -82680,7 +82682,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS
 
-`31.9.1` / `boundary` / Test mapped; execution unconfirmed
+`31.9.1` / `boundary` / Execution confirmed
 
 If negative limits have no consistent delayed-signal solution, issue a warning, set the numerically smallest negative limit to zero and recalculate, repeating until a solution exists.
 
@@ -82693,7 +82695,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 Negative checks use delayed data/reference copies and adjusted internal setup/hold limits to align the interval with the internal reference.
 
@@ -82705,7 +82707,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW
 
-`31.9.1` / `boundary` / Test mapped; execution unconfirmed
+`31.9.1` / `boundary` / Execution confirmed
 
 Negative timing violations occur for changes strictly inside the window, excluding endpoints; a window shorter than two simulation precision units cannot yield a violation.
 
@@ -82718,7 +82720,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-NEGATIVE-IMPLICIT-COPIES
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 Explicit delayed signals may be used in functional models; negative limits without explicit declarations create inaccessible implicit delayed signals, preserving check evaluation without guaranteeing correct undelayed functional behavior.
 
@@ -82730,7 +82732,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-NEGATIVE-LATCHED-DATA
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 Functional latched data must equal the value stable within the violation window, excluding endpoints.
 
@@ -82742,7 +82744,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-NEGATIVE-SHARED-COPY
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 A given original signal has one delayed copy shared across relevant checks; an explicitly declared copy is reused by checks that omit it rather than creating a second implicit copy.
 
@@ -82754,7 +82756,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.1-EXTRACT-SKEW-NOT-DELAYED
 
-`31.9.1` / `normal` / Test mapped; execution unconfirmed
+`31.9.1` / `normal` / Execution confirmed
 
 Skew/fullskew/timeskew shall not use internally delayed timing signals; their notifier/functional interaction must be handled in the model.
 
@@ -82778,7 +82780,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.2-EXTRACT-NEGATIVE-CONDITION-MODELING
 
-`31.9.2` / `normal` / Test mapped; execution unconfirmed
+`31.9.2` / `normal` / Execution confirmed
 
 Deriving timestamp/timecheck condition signals from delayed signals is optional but is generally closer to device behavior.
 
@@ -82816,7 +82818,7 @@ Normative role: `mandatory`。
 
 ### SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME
 
-`31.9.3` / `normal` / Test mapped; execution unconfirmed
+`31.9.3` / `normal` / Execution confirmed
 
 Negative-check notifiers update when delayed signals violate adjusted limits, rather than when original input signals violate original limits.
 
@@ -84339,7 +84341,7 @@ Normative role: `definition`。
 
 ### SV2023-32.9-EXTRACT-SDF-CONFIG-FILE
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / No mapped test
 
 Optional config-file character string selects detailed annotation configuration.
 
@@ -84347,7 +84349,6 @@ Acceptance criterion: Optional config-file character string selects detailed ann
 
 Normative role: `mandatory`。
 
-- [test_sdf_task_arguments_override_configuration_scaling.sv](../tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv): The same timing data yields different delays under the two selected configuration files and with the configuration omitted.
 
 ### SV2023-32.9-EXTRACT-SDF-FILENAME-TYPE
 
@@ -84399,7 +84400,7 @@ Normative role: `mandatory`。
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-FACTORS
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / No mapped test
 
 The scale-factor character string supplies minimum/typical/maximum multipliers, defaults to 1.0:1.0:1.0 and overrides configuration SCALE_FACTORS.
 
@@ -84407,13 +84408,10 @@ Acceptance criterion: The scale-factor character string supplies minimum/typical
 
 Normative role: `mandatory`。
 
-- [test_sdf_task_arguments_override_configuration_scaling.sv](../tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv): The explicit factor argument takes precedence over the configured factor while the configured base member is retained.
-- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): Three distinct multipliers are applied independently to the minimum, typical, and maximum members.
-- [test_sdf_mtm_spec.sv](../tests/ch32/test_sdf_mtm_spec.sv): Minimum and maximum retain the original delays when the factors are omitted, complementing the new typical-member control.
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-TYPE
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / No mapped test
 
 The optional scale-type string chooses the base triple members for scaling and overrides configuration SCALE_TYPE.
 
@@ -84421,8 +84419,6 @@ Acceptance criterion: The optional scale-type string chooses the base triple mem
 
 Normative role: `mandatory`。
 
-- [test_sdf_task_arguments_override_configuration_scaling.sv](../tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv): The explicit scale type replaces the configured minimum base with the maximum while retaining the configured factor.
-- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): The test compares the four base-member modes across minimum, typical, and maximum selection.
 
 ### SV2023-33.2-EXTRACT-CONFIG-BINDING
 
@@ -88014,7 +88010,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.2.2.1-EXTRACT-REPRESENTATION
 
-`35.2.2.1` / `normal` / Execution confirmed
+`35.2.2.1` / `normal` / Test mapped; execution unconfirmed
 
 DPI imposes no additional internal SV representation constraints; packed two/four-state array and structure layout is implementation/platform dependent.
 
@@ -88246,7 +88242,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.1.2-EXTRACT-OUTPUT-INITIAL
 
-`35.5.1.2` / `normal` / Execution confirmed
+`35.5.1.2` / `normal` / Test mapped; execution unconfirmed
 
 Imported-function output formals have undetermined implementation-dependent initial values; foreign code must not depend on an initial value.
 
@@ -88381,7 +88377,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-PERSISTENT
 
-`35.5.2` / `normal` / Execution confirmed
+`35.5.2` / `normal` / Test mapped; execution unconfirmed
 
 A pure function must not access persistent global/static data.
 
@@ -88467,7 +88463,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.3-EXTRACT-CHAIN-UNWIND
 
-`35.5.3` / `normal` / Execution confirmed
+`35.5.3` / `normal` / Test mapped; execution unconfirmed
 
 Circumventing ordinary return/unwinding across an export call, such as by setjmp/longjmp, has undefined results.
 
@@ -89131,7 +89127,7 @@ Normative role: `implementation_defined`。
 
 ### SV2023-35.5.6-EXTRACT-UNPACKED-STRUCT-LAYOUT
 
-`35.5.6` / `normal` / Execution confirmed
+`35.5.6` / `normal` / Test mapped; execution unconfirmed
 
 Unpacked struct packing is implementation-dependent, normally C-compatible; SV does not fix packed struct/array memory representations.
 
@@ -90397,7 +90393,7 @@ Normative role: `definition`。
 
 ### SV2023-36.11-EXTRACT-ROUTINE-52
 
-`36.11` / `normal` / Test mapped; execution unconfirmed
+`36.11` / `normal` / Execution confirmed
 
 Tables 36-1 through 36-9 assign vpi_put_data to save application-allocated data; exact arguments, return values and restrictions follow Clause 38.
 
@@ -90409,7 +90405,7 @@ Normative role: `definition`。
 
 ### SV2023-36.11-EXTRACT-ROUTINE-53
 
-`36.11` / `normal` / Test mapped; execution unconfirmed
+`36.11` / `normal` / Execution confirmed
 
 Tables 36-1 through 36-9 assign vpi_get_data to retrieve application-allocated saved data; exact arguments, return values and restrictions follow Clause 38.
 
@@ -90723,7 +90719,7 @@ Normative role: `definition`。
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-1995
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1364-1995 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is not applicable or absent, per Table 36-10.
 
@@ -90735,7 +90731,7 @@ Normative role: `definition`。
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-2001
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1364-2001 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is not applicable or absent, per Table 36-10.
 
@@ -90747,7 +90743,7 @@ Normative role: `definition`。
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1364-2005 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is not applicable or absent, per Table 36-10.
 
@@ -90795,7 +90791,7 @@ Normative role: `definition`。
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-1995
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1364-1995 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is not applicable or absent, per Table 36-10.
 
@@ -90807,7 +90803,7 @@ Normative role: `definition`。
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-2001
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1364-2001 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is not applicable or absent, per Table 36-10.
 
@@ -90819,7 +90815,7 @@ Normative role: `definition`。
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1364-2005 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is not applicable or absent, per Table 36-10.
 
@@ -91558,7 +91554,7 @@ Normative role: `mandatory`。
 
 ### SV2023-36.12.3-EXTRACT-UNSUPPORTED-CONSTRUCTS
 
-`36.12.3` / `normal` / Execution confirmed
+`36.12.3` / `normal` / Test mapped; execution unconfirmed
 
 Compatibility-mode behavior on unsupported design constructs is undefined; consistency checking extent is implementation discretion.
 
@@ -91570,7 +91566,7 @@ Normative role: `implementation_defined`。
 
 ### SV2023-36.12.3-EXTRACT-UPGRADE-RECOMMENDED
 
-`36.12.3` / `normal` / Execution confirmed
+`36.12.3` / `normal` / Test mapped; execution unconfirmed
 
 Use compatibility modes as a temporary measure and update applications to the latest VPI version; older modes may be phased out.
 
@@ -91582,7 +91578,7 @@ Normative role: `recommendation`。
 
 ### SV2023-36.12.3-EXTRACT-VERIFY-MODE-SCOPE
 
-`36.12.3` / `normal` / Execution confirmed
+`36.12.3` / `normal` / Test mapped; execution unconfirmed
 
 Users/providers should verify the target design/partition has no constructs unsupported by the selected VPI compatibility mode.
 
@@ -105859,7 +105855,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.43-EXTRACT-FRAME-VERSION
 
-`37.43` / `normal` / Execution confirmed
+`37.43` / `normal` / Test mapped; execution unconfirmed
 
 This frame model differs incompatibly from 1800-2017 and earlier versions.
 
@@ -106821,7 +106817,7 @@ Normative role: `definition`。
 
 ### SV2023-37.49-EXTRACT-DIAGRAM-002
 
-`37.49` / `normal` / Test mapped; execution unconfirmed
+`37.49` / `normal` / Execution confirmed
 
 The 37.49 VPI model includes assert in the assertion group; group properties and relationships apply to this member.
 
@@ -106833,7 +106829,7 @@ Normative role: `definition`。
 
 ### SV2023-37.49-EXTRACT-DIAGRAM-003
 
-`37.49` / `normal` / Test mapped; execution unconfirmed
+`37.49` / `normal` / Execution confirmed
 
 The 37.49 VPI model includes assume in the assertion group; group properties and relationships apply to this member.
 
@@ -106845,7 +106841,7 @@ Normative role: `definition`。
 
 ### SV2023-37.49-EXTRACT-DIAGRAM-004
 
-`37.49` / `normal` / Test mapped; execution unconfirmed
+`37.49` / `normal` / Execution confirmed
 
 The 37.49 VPI model includes cover in the assertion group; group properties and relationships apply to this member.
 
@@ -106857,7 +106853,7 @@ Normative role: `definition`。
 
 ### SV2023-37.49-EXTRACT-DIAGRAM-005
 
-`37.49` / `normal` / Test mapped; execution unconfirmed
+`37.49` / `normal` / Execution confirmed
 
 The 37.49 VPI model includes restrict in the assertion group; group properties and relationships apply to this member.
 
@@ -106929,7 +106925,7 @@ Normative role: `definition`。
 
 ### SV2023-37.49-EXTRACT-DIAGRAM-011
 
-`37.49` / `normal` / Test mapped; execution unconfirmed
+`37.49` / `normal` / Execution confirmed
 
 37.49 defines a one-to-one relation from assertion to instance, using the untagged instance access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -106989,7 +106985,7 @@ Normative role: `definition`。
 
 ### SV2023-37.49-EXTRACT-DIAGRAM-016
 
-`37.49` / `normal` / Test mapped; execution unconfirmed
+`37.49` / `normal` / Execution confirmed
 
 assertion exposes vpiEndLine as integer, representing ending source line; access it with the appropriate property routine under 37.3.1.
 
@@ -107025,7 +107021,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-ACTUAL-ASSERTION-CLOCK
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 vpiClockingEvent returns the actual evaluation clock whether explicit or inferred.
 
@@ -107037,7 +107033,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-001
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 The 37.50 VPI model includes cover in the concurrent assertion group; group properties and relationships apply to this member.
 
@@ -107049,7 +107045,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-002
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 The 37.50 VPI model includes assert in the concurrent assertion group; group properties and relationships apply to this member.
 
@@ -107061,7 +107057,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-003
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 The 37.50 VPI model includes assume in the concurrent assertion group; group properties and relationships apply to this member.
 
@@ -107073,7 +107069,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-004
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 The 37.50 VPI model includes restrict in the concurrent assertion group; group properties and relationships apply to this member.
 
@@ -107085,7 +107081,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-005
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 37.50 defines a one-to-one relation from concurrent assertion to expression, using tag vpiClockingEvent; traverse with vpi_handle and the stated special-case constraints.
 
@@ -107133,7 +107129,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-009
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 37.50 defines a one-to-one relation from concurrent assertion to property instance/property specification, using tag vpiProperty; traverse with vpi_handle and the stated special-case constraints.
 
@@ -107145,7 +107141,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-010
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 37.50 defines a one-to-one relation from property instance/property specification to expression/distribution, using tag vpiDisableCondition; traverse with vpi_handle and the stated special-case constraints.
 
@@ -107157,7 +107153,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-011
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 cover exposes vpiIsCoverSequence as Boolean, representing cover sequence status; access it with the appropriate property routine under 37.3.1.
 
@@ -107169,7 +107165,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-012
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 concurrent assertion exposes vpiName as string, representing local name; access it with the appropriate property routine under 37.3.1.
 
@@ -107181,7 +107177,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-013
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 concurrent assertion exposes vpiFullName as string, representing full name; access it with the appropriate property routine under 37.3.1.
 
@@ -107193,7 +107189,7 @@ Normative role: `definition`。
 
 ### SV2023-37.50-EXTRACT-DIAGRAM-014
 
-`37.50` / `normal` / Test mapped; execution unconfirmed
+`37.50` / `normal` / Execution confirmed
 
 concurrent assertion exposes vpiIsClockInferred as Boolean, representing inferred-clock status; access it with the appropriate property routine under 37.3.1.
 
@@ -113051,7 +113047,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-CALLBACK-SCOPE
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 Call get_data only in cbStartOfRestart/cbEndOfRestart routines; those routines may query vpiSaveRestartLocation through vpi_get_str for the save path.
 
@@ -113065,7 +113061,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-FAILURE
 
-`38.9` / `boundary` / Test mapped; execution unconfirmed
+`38.9` / `boundary` / Execution confirmed
 
 Return 0 on failure. Reading beyond saved data emits a warning, copies remaining bytes, fills the rest with zero bytes and returns only the actual saved-byte count. Reading fewer bytes than stored is allowed.
 
@@ -113077,7 +113073,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-ID-TRANSPORT
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 Passing the save/restart ID in restart-callback user_data when registering during save callbacks is recommended.
 
@@ -113089,7 +113085,7 @@ Normative role: `recommendation`。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SEQUENTIAL
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 Read numOfBytes from the saved stream for that ID; the first read starts at its first put_data write and subsequent reads resume where the previous read ended. The application must allocate enough destination storage.
 
@@ -113101,7 +113097,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SIGNATURE
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 vpi_get_data(PLI_INT32 id,PLI_BYTE8* dataLoc,PLI_INT32 numOfBytes) retrieves save/restart data into application-allocated storage and returns actual bytes retrieved; id comes from vpi_get(vpiSaveRestartID,NULL).
 
@@ -113416,7 +113412,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.14-EXTRACT-USERDATA-RESTART
 
-`38.14` / `normal` / Test mapped; execution unconfirmed
+`38.14` / `normal` / Execution confirmed
 
 After reset/restart get_userdata returns NULL; the application saves/restores underlying data through put_data/get_data and may reestablish associations during/after cbEndOfRestart/cbEndOfReset.
 
@@ -114563,7 +114559,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-COUNT
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 numOfBytes must be greater than zero; store those bytes from application dataLoc and return zero if an error is detected.
 
@@ -114576,7 +114572,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-ORDER
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 Do not restrict the number of writes per save ID or interleaving order of writes across distinct IDs.
 
@@ -114588,7 +114584,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-PHASE
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 put_data may run only in cbStartOfSave/cbEndOfSave callbacks; those callbacks may query vpiSaveRestartLocation using get_str.
 
@@ -114602,7 +114598,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-SIGNATURE
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 vpi_put_data(PLI_INT32 id,PLI_BYTE8* dataLoc,PLI_INT32 numOfBytes) returns actual written byte count; id comes from vpi_get(vpiSaveRestartID,NULL).
 
@@ -114614,7 +114610,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-STREAM
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 Store successive same-ID writes so get_data can retrieve the byte stream in different chunk sizes.
 
@@ -114795,7 +114791,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.33-EXTRACT-PUT-USERDATA-RESET
 
-`38.33` / `normal` / Test mapped; execution unconfirmed
+`38.33` / `normal` / Execution confirmed
 
 Reset/restart clears userdata associations to NULL; application data must be saved/restored using put_data/get_data and may be reassociated during/after end-of-reset/restart callbacks.
 
@@ -115864,7 +115860,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.1-EXTRACT-EVENT-CBSTARTOFTHREAD
 
-`38.36.1` / `normal` / Execution confirmed
+`38.36.1` / `normal` / Test mapped; execution unconfirmed
 
 cbStartOfThread invokes the registered callback when a thread is created.
 
@@ -116612,7 +116608,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.3-EXTRACT-ACTIONS-VERSUS-FEATURES
 
-`38.36.3` / `normal` / Test mapped; execution unconfirmed
+`38.36.3` / `normal` / Execution confirmed
 
 Action callbacks are required in all VPI-compliant tools; optional tool features need not exist everywhere.
 
@@ -116643,7 +116639,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.3-EXTRACT-RESTART-CALLBACK-SURVIVAL
 
-`38.36.3` / `normal` / Test mapped; execution unconfirmed
+`38.36.3` / `normal` / Execution confirmed
 
 Restart removes all callbacks except cbStartOfRestart/cbEndOfRestart; only those existing registrations survive.
 
@@ -117079,7 +117075,7 @@ Normative role: `definition`。
 
 ### SV2023-39.3.2-EXTRACT-STATIC-CLOCKING-BLOCK-EXPRESSION
 
-`39.3.2` / `normal` / Test mapped; execution unconfirmed
+`39.3.2` / `normal` / Execution confirmed
 
 Assertion static information includes clocking block/expression.
 
@@ -118160,7 +118156,7 @@ Normative role: `mandatory`。
 
 ### SV2023-40.2.1-EXTRACT-REQUIRED-FSM-TRANSITION
 
-`40.2.1` / `normal` / Execution confirmed
+`40.2.1` / `normal` / Test mapped; execution unconfirmed
 
 The coverage API must support FSM transition coverage at minimum.
 
@@ -120869,7 +120865,7 @@ Normative role: `definition`。
 
 ### SV2023-A.1.5-EXTRACT-CONFIG-EXPANSION-GRAMMAR
 
-`A.1.5` / `normal` / Execution confirmed
+`A.1.5` / `normal` / Test mapped; execution unconfirmed
 
 Cell selectors permit library qualification; liblists may be empty; use permits cell binding, one or more named parameter assignments, or both, and optional config suffix. This formal grammar contains no hash-parenthesized assignment-list alternative.
 
@@ -129062,7 +129058,7 @@ Normative role: `mandatory`。
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-32
 
-`A.10` / `normal` / Execution confirmed
+`A.10` / `normal` / Test mapped; execution unconfirmed
 
 The set_covergroup_expression at footnote 32 must satisfy the restrictions of 19.5.1.2.
 
@@ -132424,7 +132420,7 @@ Normative role: `definition`。
 
 ### SV2023-C.2.3-EXTRACT-TRIGGERED
 
-`C.2.3` / `normal` / Execution confirmed
+`C.2.3` / `normal` / Test mapped; execution unconfirmed
 
 triggered is permitted in sequence expressions; the former ended method is removed from current standard syntax.
 
@@ -132484,7 +132480,7 @@ Normative role: `recommendation`。
 
 ### SV2023-C.4.1-EXTRACT-MULTIPLE-UNDEFINED
 
-`C.4.1` / `normal` / Execution confirmed
+`C.4.1` / `normal` / Test mapped; execution unconfirmed
 
 Two defparams may target the same parameter with undefined results; do not assert a fixed winner.
 
@@ -136087,7 +136083,7 @@ Normative role: `definition`。
 
 ### SV2023-H.2-EXTRACT-BINARY
 
-`H.2` / `normal` / Execution confirmed
+`H.2` / `normal` / Test mapped; execution unconfirmed
 
 DPI object code compiled for a platform works without recompilation in any compliant SV implementation on that platform.
 
@@ -136208,7 +136204,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.4-EXTRACT-PORTABLE
 
-`H.4` / `normal` / Execution confirmed
+`H.4` / `normal` / Test mapped; execution unconfirmed
 
 DPI application object code compiled on a platform must work with every SV simulator on that platform.
 
@@ -136329,7 +136325,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.6.3-EXTRACT-INITIAL
 
-`H.6.3` / `normal` / Execution confirmed
+`H.6.3` / `normal` / Test mapped; execution unconfirmed
 
 Output formals have undetermined implementation-dependent initial values.
 
@@ -137190,7 +137186,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.9.2-EXTRACT-UNWIND
 
-`H.9.2` / `normal` / Execution confirmed
+`H.9.2` / `normal` / Test mapped; execution unconfirmed
 
 Context may be set/reset at SV/context-chain boundaries; bypassing normal export return with setjmp/longjmp yields undefined behavior.
 
@@ -137251,7 +137247,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.9.3-EXTRACT-KEY-ADVICE
 
-`H.9.3` / `normal` / Execution confirmed
+`H.9.3` / `normal` / Test mapped; execution unconfirmed
 
 Static symbol addresses are recommended as keys; arbitrary integer keys are unsafe.
 
@@ -137325,7 +137321,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.9.3-EXTRACT-UNIQUE-KEY
 
-`H.9.3` / `normal` / Execution confirmed
+`H.9.3` / `normal` / Test mapped; execution unconfirmed
 
 Users requiring unique storage must ensure key uniqueness across all C code including unrelated libraries.
 
@@ -138515,7 +138511,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.14-EXTRACT-OPTIONAL
 
-`H.14` / `normal` / Execution confirmed
+`H.14` / `normal` / Test mapped; execution unconfirmed
 
 SV3.1a packed-data compatibility is deprecated and need not be implemented.
 
@@ -138527,7 +138523,7 @@ Normative role: `permission`。
 
 ### SV2023-H.14.1-EXTRACT-OPTIONAL-HEADER
 
-`H.14.1` / `normal` / Execution confirmed
+`H.14.1` / `normal` / Test mapped; execution unconfirmed
 
 IEEE implementation need not include deprecated prototypes/definitions; unsupported legacy application may fail to bind.
 
@@ -139715,7 +139711,7 @@ Normative role: `definition`。
 
 ### SV2023-I.3-EXTRACT-DEPRECATED
 
-`I.3` / `normal` / Execution confirmed
+`I.3` / `normal` / Test mapped; execution unconfirmed
 
 Delimited deprecated header portion is optional for IEEE implementations.
 
@@ -140559,7 +140555,7 @@ Normative role: `mandatory`。
 
 ### SV2023-J.2-EXTRACT-OBJECT-SUPPORT
 
-`J.2` / `normal` / Execution confirmed
+`J.2` / `normal` / Test mapped; execution unconfirmed
 
 All simulators must support foreign object-code inclusion as specified.
 
@@ -140572,7 +140568,7 @@ Normative role: `mandatory`。
 
 ### SV2023-J.2-EXTRACT-SCOPE
 
-`J.2` / `normal` / Execution confirmed
+`J.2` / `normal` / Test mapped; execution unconfirmed
 
 Annex J inclusion rules apply to DPI-included code independent of source language, not VPI inclusion.
 
@@ -140624,7 +140620,7 @@ Normative role: `mandatory`。
 
 ### SV2023-J.4-EXTRACT-INTERFERENCE
 
-`J.4` / `normal` / Execution confirmed
+`J.4` / `normal` / Test mapped; execution unconfirmed
 
 Code provider avoids interference and ensures compatible dependencies/runtime,including conflicting versions/static initializers; application need load only objects referenced by SV or registration functions.
 
@@ -140636,7 +140632,7 @@ Normative role: `mandatory`。
 
 ### SV2023-J.4-EXTRACT-LIBRARY
 
-`J.4` / `normal` / Execution confirmed
+`J.4` / `normal` / Test mapped; execution unconfirmed
 
 Compiled code must be in appropriately suffixed platform shared library; provider supplies resolved external dependencies.
 
@@ -140702,7 +140698,7 @@ Normative role: `mandatory`。
 
 ### SV2023-J.4-EXTRACT-STAGES
 
-`J.4` / `normal` / Execution confirmed
+`J.4` / `normal` / Test mapped; execution unconfirmed
 
 Object-code inclusion leaves source compile/link to user and loads resulting object into SV application.
 
@@ -153454,7 +153450,7 @@ Normative role: `mandatory`。
 
 ### SV2023-N.2-EXTRACT-HELPERS
 
-`N.2` / `normal` / Execution confirmed
+`N.2` / `normal` / Test mapped; execution unconfirmed
 
 Reference helpers accept mutable long* seed and long parameters: uniform(start,end),normal(mean,deviation),exponential(mean),chi_square(df),t(df),erlangian(k,mean) return double; poisson(mean) returns long.
 
@@ -153635,7 +153631,7 @@ Normative role: `mandatory`。
 
 ### SV2023-N.2-EXTRACT-UNIFORM-RANGE
 
-`N.2` / `normal` / Execution confirmed
+`N.2` / `normal` / Test mapped; execution unconfirmed
 
 Internal uniform falls back to floating range 0..2147483647 for start\>=end,otherwise converts endpoints to double.
 

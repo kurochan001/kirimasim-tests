@@ -1,0 +1,95 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build d6a13b60e2a3",
+ "tests": {
+  "ch31/test_31_extra_negative_option_disabled": {
+   "status": "pass",
+   "inputs_sha256": "3be522b69a9cf5b23f2cf6fdad48cdfa16f2879357937c3a0f56ac68d53deac3"
+  },
+  "ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit": {
+   "status": "pass",
+   "inputs_sha256": "3e2f5a32b158efc942599808319625dcfd9eafbc6da7cf501a483c78d07018c9"
+  },
+  "ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation": {
+   "status": "pass",
+   "inputs_sha256": "d8c0fa45f5aa60e38a7990088ac0ff80ead342952061678a0ee369da77dfb63c"
+  },
+  "ch31/test_negative_recrem_delayed_condition_roles": {
+   "status": "pass",
+   "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333"
+  },
+  "ch31/test_negative_setup_shift_clamps_adjusted_hold_and_warns": {
+   "status": "pass",
+   "inputs_sha256": "2a0fd8df58499406bbb20c8ef0c45871d6a5ce9c2463b74bf36c6407a9ca75f3"
+  },
+  "ch31/test_negative_setuphold_delayed_condition_roles": {
+   "status": "pass",
+   "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0"
+  },
+  "ch31/test_negative_setuphold_explicit_and_implicit_latches": {
+   "status": "pass",
+   "inputs_sha256": "5fada6711b9a494b407250c39c4ed74b4f82d902a0f7e36b355ea50618ea25c4"
+  },
+  "ch31/test_negative_setuphold_has_exclusive_window_endpoints": {
+   "status": "pass",
+   "inputs_sha256": "ef8b85ac9b61e12f23ee8a18b66ff08acce8e03e9d9236526891561ed1e08cdb"
+  },
+  "ch31/test_negative_setuphold_notifier_tracks_repeated_delayed_edges": {
+   "status": "pass",
+   "inputs_sha256": "e04ab1776d9166157fb219f79d794ef51bb5d0ae7ccc880e8c61e3451acd9c55"
+  },
+  "ch31/test_negative_timing_adjusts_all_check_categories": {
+   "status": "pass",
+   "inputs_sha256": "e120399ad0f1b695bd3316f422a5ace91dfe841bf2f85b2f89114e7f7af66b9f"
+  },
+  "ch31/test_negative_timing_condition_compares_undelayed_input_at_delayed_edge": {
+   "status": "pass",
+   "inputs_sha256": "539463f3bd7fdf75f6025d05c7ada3ff501a04c34a9b348861d8ce9b7d176b43"
+  },
+  "ch31/test_negative_timing_copies_align_setup_and_hold": {
+   "status": "pass",
+   "inputs_sha256": "3ce5df3ce8b2428badf2f87afcaf46b890e132ddd348d4083aa053d5e788d8a5"
+  },
+  "ch31/test_negative_timing_notifiers_follow_delayed_violating_edges": {
+   "status": "pass",
+   "inputs_sha256": "2af3398f6b9f8eeabf92339f471f023c87463dfaeca979ebac56f97c2e502e93"
+  },
+  "ch31/test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions": {
+   "status": "pass",
+   "inputs_sha256": "c0913e7b4e7e7c58e56fbf162d25c3487b14fa3d65bd64abaee7d3fce6a67038"
+  },
+  "ch31/test_setuphold_and_recrem_shift_the_same_violation_window": {
+   "status": "pass",
+   "inputs_sha256": "7886f108199a1528c8be69e8ca55561cd81713602f055f510e5d300734a4b7fd"
+  },
+  "ch31/test_setuphold_negative_limits_event_roles_and_conditions": {
+   "status": "pass",
+   "inputs_sha256": "83e6b0d253ee3503aec5be52fddd0de16e0a71238c3a123fc14dc218e17b7840"
+  },
+  "ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks": {
+   "status": "pass",
+   "inputs_sha256": "d3eb4621d39a1df1837c059203675fd2d3fc412cddbc7d270b20158bc66f38fd"
+  },
+  "ch31/test_skew_checks_use_undelayed_timing_inputs": {
+   "status": "pass",
+   "inputs_sha256": "0dfc58e2ef153ec147b2186bcb75bab27d74d77c3217946ad961ea0f152e0245"
+  },
+  "ch31/test_specify_output_waits_for_longer_negative_timing_delay": {
+   "status": "pass",
+   "inputs_sha256": "0b045672dda64d540b108eada682d44c284b1b349c78b47c710e1dbcb704a9ab"
+  },
+  "ch31/test_timing_condition_can_use_explicit_delayed_reference_value": {
+   "status": "pass",
+   "inputs_sha256": "c7c8841c83b630a44ad88c276cde40148ff17176388a821d4fb13918c7853d8d"
+  }
+ },
+ "generated_at": "2026-12-03T23:05:32.554567+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "d6a13b60e2a37d72e3a5e5e34d5cf3930ff5ba1fe9b54dc250d22674741074bd",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": true
+ }
+}

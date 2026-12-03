@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_timing_notifiers_follow_delayed_violating_edges.expected
 */
 // A second check with an inactive reference imposes a delay on the main
@@ -31,8 +32,9 @@ module shifted_notifier_probe #(parameter bit BEFORE = 0)
   specify
     $setuphold(posedge reference, posedge sample, LEFT, RIGHT, sh, , ,
                delayed_reference, delayed_sample);
-    $recrem(posedge reference, posedge sample, LEFT, RIGHT, rr, , ,
-            delayed_reference, delayed_sample);
+    // Recovery and removal take the asynchronous control before the clock.
+    $recrem(posedge sample, posedge reference, LEFT, RIGHT, rr, , ,
+            delayed_sample, delayed_reference);
     $setuphold(posedge guard, posedge reference, 10, REF_GUARD_HOLD, , , ,
                delayed_guard, delayed_reference);
     $setuphold(posedge guard, posedge sample, 10, DATA_GUARD_HOLD, , , ,

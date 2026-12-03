@@ -12,6 +12,8 @@
 */
 // Uses the SCALE_FACTORS and SCALE_TYPE directives in VCS configuration
 // files.
+// Qualify this reference input by checking config=6 and other=10 first.
+// The portable task-argument checks are in tests/ch32/test_sdf_scale_type_members.sv.
 `timescale 1ns/1ns
 module sdf_scaling_leaf(input wire a, output wire y);
   assign y = a;

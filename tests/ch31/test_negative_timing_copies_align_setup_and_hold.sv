@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_timing_copies_align_setup_and_hold.expected
 */
 // Enable negative timing checks as specified in §31.9.4.

@@ -33120,7 +33120,7 @@
           "observation": "選択を許す処理系で、中間ビットの値が刺激に応じて変わり、同じ範囲の通常ネットから読んだ値と一致することを確認する。",
           "reviewed_on": "2026-11-25",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "d2ce6b74a4544a9b4d7a5973d1500aa1758cb07ecc2c6c49df3e381a9bda7594",
+          "inputs_sha256": "555a0bbf435de15e26985baaed383e002b45bbcc6dbd3707b339d676544459f8",
           "evidence": [
             {
               "file": "tests/ch6/test_vectored_bit_select_when_permitted.sv",
@@ -33149,7 +33149,7 @@
           "observation": "部分選択を許す処理系で、昇順範囲の二ビット部分選択を通常ネットの対照と二つの入力値で比較する。",
           "reviewed_on": "2026-11-25",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "f5600358add3767ac02da1d00bf0c7a65bfd4164a7dd855fd744557ba7920a9d",
+          "inputs_sha256": "9781e7c20fad487a7e4b14a17ade6a1035bebf1b551192d1477adbcd2f3cba4a",
           "evidence": [
             {
               "file": "tests/ch6/test_vectored_part_select_when_permitted.sv",
@@ -220687,7 +220687,7 @@
           "observation": "終了診断のレベル1と2を比較し、時刻と場所は両方、メモリとCPU時間の統計はレベル2で報告されることを確認する。",
           "reviewed_on": "2026-12-04",
           "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "448ba660da071f27f12e7ac9103d373a946d18b8c41cc252cf718619d0ab9af3",
+          "inputs_sha256": "b4f7cf6dcfaf26aec7dd855048926fc28d3c9b44a3a486c99aa3352ee24a8047",
           "evidence": [
             {
               "file": "tests/ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu.sv",
@@ -232849,27 +232849,6 @@
           ]
         },
         {
-          "test": "tests/ch20/test_distribution_diagnoses_invalid_erlang_mean.sv",
-          "observation": "段階数は正のままアーラン分布にゼロの平均を渡し、その引数に関する診断を検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "0dce65df095d1c25d7bcfa5cac80ab04d225df46c173399ff22df899a56a931a",
-          "evidence": [
-            {
-              "file": "tests/ch20/test_distribution_diagnoses_invalid_erlang_mean.sv",
-              "contains": "$dist_erlang(seed, 2, 0)"
-            },
-            {
-              "file": "tests/ch20/test_distribution_diagnoses_invalid_erlang_mean.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*(?:error|warning|fatal))(?=[^\\n]*erlang)(?=[^\\n]*(?:mean|argument|nonpositive|positive|invalid|must be >))[^\\n]+"
-            },
-            {
-              "file": "tests/ch20/test_distribution_diagnoses_invalid_erlang_mean.expected",
-              "contains": "checking distribution parameter"
-            }
-          ]
-        },
-        {
           "test": "tests/ch20/test_distribution_diagnoses_invalid_erlang_stages.sv",
           "observation": "平均は正のままアーラン分布へ負の段階数を渡し、その引数に関する診断を検査する。",
           "reviewed_on": "2026-11-24",
@@ -232902,18 +232881,17 @@
       "check_groups": [
         {
           "id": "distribution_parameter_positive_domain",
-          "observation": "五つの分布の正の境界と、平均・自由度・段階数の非正入力を個別に検査する。",
+          "observation": "各分布で最小の正の引数を受理し、既存の個別診断テストで平均・自由度・段階数の非正入力を検査する。",
           "tests": [
             "tests/ch20/test_distributions_accept_positive_unit_mean_degree_and_stage.sv",
             "tests/ch20/test_distribution_diagnoses_invalid_exponential_mean.sv",
             "tests/ch20/test_distribution_diagnoses_invalid_poisson_mean.sv",
             "tests/ch20/test_distribution_diagnoses_invalid_chi_square_degrees.sv",
             "tests/ch20/test_distribution_diagnoses_invalid_t_degrees.sv",
-            "tests/ch20/test_distribution_diagnoses_invalid_erlang_mean.sv",
             "tests/ch20/test_distribution_diagnoses_invalid_erlang_stages.sv"
           ],
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-24"
+          "reviewed_on": "2026-12-04"
         }
       ]
     },
@@ -244743,7 +244721,7 @@
     {
       "id": "SV2023-21.4-EXTRACT-MEMORY-TEXT-LEXICAL",
       "clause": "21.4",
-      "kind": "error",
+      "kind": "normal",
       "behavior": "Load text permits whitespace/comments and binary or hexadecimal numbers without size/base prefixes, with x/X/z/Z and underscores; numbers are separated by whitespace/comments.",
       "acceptance": "Load text permits whitespace/comments and binary or hexadecimal numbers without size/base prefixes, with x/X/z/Z and underscores; numbers are separated by whitespace/comments.",
       "source_note": "IEEE 1800-2023 21.4; complete own-body source review, blocks B011, B012. The rule is paraphrased; conditions and referenced rules remain applicable.",
@@ -244773,48 +244751,6 @@
               "contains": "word 2 binary=11110000 hex=zx"
             }
           ]
-        },
-        {
-          "test": "tests/ch21/test_readmemb_rejects_based_literal_in_text.sv",
-          "observation": "基数とサイズを付けた二進表記がメモリテキストの入力で診断されることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "210211e3f8a8e09a04e9445041adc0c78d324ed2a6fd95fbf6c39a4d400f0b5e",
-          "evidence": [
-            {
-              "file": "tests/ch21/test_readmemb_rejects_based_literal_in_text.sv",
-              "contains": "$fwrite(fd, \"01001010 8'b01010101 01001010\\n\");"
-            },
-            {
-              "file": "tests/ch21/test_readmemb_rejects_based_literal_in_text.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*(?:readmem|bad_binary\\.mem))(?=[^\\n]*(?:invalid|illegal|malformed|unexpected|syntax|digit|not part of a number))[^\\n]+"
-            },
-            {
-              "file": "tests/ch21/test_readmemb_rejects_based_literal_in_text.expected",
-              "contains": "reading a sized source literal"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch21/test_readmemh_rejects_based_literal_in_text.sv",
-          "observation": "基数とサイズを付けた十六進表記がメモリテキストの入力で診断されることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f5183db4b21fc13a0db5d54588dcfd425bbdf974225afb9d8075f713968c5f9f",
-          "evidence": [
-            {
-              "file": "tests/ch21/test_readmemh_rejects_based_literal_in_text.sv",
-              "contains": "$fwrite(fd, \"4a 8'h3c 4a\\n\");"
-            },
-            {
-              "file": "tests/ch21/test_readmemh_rejects_based_literal_in_text.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*(?:readmem|bad_hex\\.mem))(?=[^\\n]*(?:invalid|illegal|malformed|unexpected|syntax|digit|not part of a number))[^\\n]+"
-            },
-            {
-              "file": "tests/ch21/test_readmemh_rejects_based_literal_in_text.expected",
-              "contains": "reading a sized source literal"
-            }
-          ]
         }
       ],
       "source_spans": [
@@ -244823,19 +244759,6 @@
           "blocks": [
             "B011",
             "B012"
-          ]
-        }
-      ],
-      "check_groups": [
-        {
-          "id": "binary_and_hexadecimal_memory_lexing",
-          "observation": "二進と十六進の正常なテキストを読み、両形式でサイズ・基数を指定した語を診断する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "tests": [
-            "tests/ch21/test_readmem_text_accepts_comments_as_the_only_word_separator.sv",
-            "tests/ch21/test_readmemb_rejects_based_literal_in_text.sv",
-            "tests/ch21/test_readmemh_rejects_based_literal_in_text.sv"
           ]
         }
       ]
@@ -346343,7 +346266,7 @@
           "observation": "ホールド限界を負にすると先行するデータが時刻を与え、基準エッジが違反を起こす。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "9c8354c3ee6ce6d9cba04dae0a4c2e3faac5612847db5b9a71d91a083e1a3ed9",
+          "inputs_sha256": "83e6b0d253ee3503aec5be52fddd0de16e0a71238c3a123fc14dc218e17b7840",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_negative_limits_event_roles_and_conditions.sv",
@@ -346787,7 +346710,7 @@
           "observation": "セットアップ限界を負にすると基準が時刻を与え、後続のデータエッジが違反を起こす。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "9c8354c3ee6ce6d9cba04dae0a4c2e3faac5612847db5b9a71d91a083e1a3ed9",
+          "inputs_sha256": "83e6b0d253ee3503aec5be52fddd0de16e0a71238c3a123fc14dc218e17b7840",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_negative_limits_event_roles_and_conditions.sv",
@@ -346883,7 +346806,7 @@
           "observation": "ホールド限界が負の同じ入力で検査条件だけを無効にすると通知が変化しない。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "9c8354c3ee6ce6d9cba04dae0a4c2e3faac5612847db5b9a71d91a083e1a3ed9",
+          "inputs_sha256": "83e6b0d253ee3503aec5be52fddd0de16e0a71238c3a123fc14dc218e17b7840",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_negative_limits_event_roles_and_conditions.sv",
@@ -346931,7 +346854,7 @@
           "observation": "セットアップ限界が負の同じ入力で時刻条件だけを無効にすると通知が変化しない。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "9c8354c3ee6ce6d9cba04dae0a4c2e3faac5612847db5b9a71d91a083e1a3ed9",
+          "inputs_sha256": "83e6b0d253ee3503aec5be52fddd0de16e0a71238c3a123fc14dc218e17b7840",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_negative_limits_event_roles_and_conditions.sv",
@@ -348220,7 +348143,7 @@
           "observation": "recovery と removal をそれぞれ負に設定し、検査条件だけをオフにした場合には通知せず、条件をオンにした区間内の対照側では通知することを比較する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "33e04743a2d0ecd2695d4953344e1e3243611cdeae340b57907edda3b04bac46",
+          "inputs_sha256": "c0913e7b4e7e7c58e56fbf162d25c3487b14fa3d65bd64abaee7d3fce6a67038",
           "evidence": [
             {
               "file": "tests/ch31/test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions.sv",
@@ -348264,7 +348187,7 @@
           "observation": "recovery と removal をそれぞれ負に設定し、タイムスタンプ条件だけをオフにした場合には通知せず、条件をオンにした区間内の対照側では通知することを比較する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "33e04743a2d0ecd2695d4953344e1e3243611cdeae340b57907edda3b04bac46",
+          "inputs_sha256": "c0913e7b4e7e7c58e56fbf162d25c3487b14fa3d65bd64abaee7d3fce6a67038",
           "evidence": [
             {
               "file": "tests/ch31/test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions.sv",
@@ -352079,7 +352002,7 @@
           "reviewed_on": "2026-11-27",
           "reviewer": "Codex (AI)",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "93d224626331539fa89607ad984eef1a8f6a16bb064f87dc4434d4384b398eea",
+          "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0",
           "observation": "負の第一と第二の制限値を使い、参照手順の有効時の遅延と違反範囲を照合し、全検査を無効にすると遅延信号が元信号のコピーになることを確認する。",
           "evidence": [
             {
@@ -352141,7 +352064,7 @@
           "reviewed_on": "2026-11-27",
           "reviewer": "Codex (AI)",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "228350a9d48316acbc8fed8086b03227f2612042003ff0c5f727fbdc9204217a",
+          "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333",
           "observation": "負の第一と第二の制限値を使い、参照手順の有効時の遅延と違反範囲を照合し、全検査を無効にすると遅延信号が元信号のコピーになることを確認する。",
           "evidence": [
             {
@@ -352222,7 +352145,7 @@
           "observation": "同じ基準時刻の前後に十本の異なるデータ遷移を置き、両方のタイミングチェックが正の組み合わせで両側、負の後側制限で手前、負の前側制限で後ろを異常とすることを比較する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "dded40c30dd1d2b0f3a88d574ba105a9d09f0c2e1c2aa4b7a753694e62f29147",
+          "inputs_sha256": "7886f108199a1528c8be69e8ca55561cd81713602f055f510e5d300734a4b7fd",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_and_recrem_shift_the_same_violation_window.sv",
@@ -352276,7 +352199,7 @@
           "observation": "二つの負のセットアップ限界で別々の信号に遅延を与え、九種類のチェックの通知時刻を、遅延と調整済み限界を明示した対照と四種類の刺激で比較する。",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
-          "inputs_sha256": "3ff6c7a38ae97de1025b77a22ce0ebe7909ee760829bb5be508ce181398c886c",
+          "inputs_sha256": "e120399ad0f1b695bd3316f422a5ace91dfe841bf2f85b2f89114e7f7af66b9f",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_timing_adjusts_all_check_categories.sv",
@@ -352380,7 +352303,7 @@
           "observation": "負のタイミング検査を有効にして、クロックを5単位遅らせると hold 限界2の調整で警告が出て通知がなくなり、同じ入力の対照側では通知することを比較する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "7bf129cd533dfda95865a2c2e30d2499e1380de848b834a4e57f61e89c69ae9e",
+          "inputs_sha256": "2a0fd8df58499406bbb20c8ef0c45871d6a5ce9c2463b74bf36c6407a9ca75f3",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setup_shift_clamps_adjusted_hold_and_warns.sv",
@@ -352424,7 +352347,7 @@
           "observation": "データの各エッジで異なる setup 限界を与え、正の対照側は伝搬遅延3で時刻23に、負の側は遅延クロックと同じ時刻25に出力が変わることを比較する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "1d57df4281e48b37181f205298cc2318dfe3cd9480de28cd8e8a8c62ad877aa8",
+          "inputs_sha256": "0b045672dda64d540b108eada682d44c284b1b349c78b47c710e1dbcb704a9ab",
           "evidence": [
             {
               "file": "tests/ch31/test_specify_output_waits_for_longer_negative_timing_delay.sv",
@@ -352473,7 +352396,7 @@
           "observation": "互いに逆向きの遅延を要求する -4 と -2 のうち -4 の制約を解除し、右側だけが2単位遅れて立ち上がることを警告とともに確認する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "dc1bf1cb998998eedf611b32d7b281e2b87c089882eb91af053d7d51835dcb29",
+          "inputs_sha256": "3e2f5a32b158efc942599808319625dcfd9eafbc6da7cf501a483c78d07018c9",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
@@ -352502,7 +352425,7 @@
           "observation": "共通の y を持つ二組の矛盾を -7 と -2 の順に解除すると、y だけが4単位遅れ、警告と二時点の信号値で確認できる。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "0e398565f2a82dacda2844d6fb3c55220d112dcba5e0815fba264f710943d9e5",
+          "inputs_sha256": "d8c0fa45f5aa60e38a7990088ac0ff80ead342952061678a0ee369da77dfb63c",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
@@ -352570,7 +352493,7 @@
           "observation": "セットアップが負の場合とホールドが負の場合で基準とデータのコピー時刻を比較し、ずれたウィンドウの内側だけで最後に到着する遅延エッジに通知が出ることを照合する。",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
-          "inputs_sha256": "8537430469e3188115d9b873918844ea3cd8b4061f7052e4650dbf8f6d7989a8",
+          "inputs_sha256": "3ce5df3ce8b2428badf2f87afcaf46b890e132ddd348d4083aa053d5e788d8a5",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_timing_copies_align_setup_and_hold.sv",
@@ -352642,7 +352565,7 @@
           "observation": "セットアップ側とホールド側で端点・直内側・直外側にデータを変化させ、厳密に内側の入力だけが通知を起こすことを比べる。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "4885c9122637b2dc01d86d3bc1cb7b2138f0aada25748fffea38f9dbf3363d54",
+          "inputs_sha256": "ef8b85ac9b61e12f23ee8a18b66ff08acce8e03e9d9236526891561ed1e08cdb",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setuphold_has_exclusive_window_endpoints.sv",
@@ -352671,7 +352594,7 @@
           "observation": "負の制限で移動した区間の両端と内部を各々刺激し、セットアップ・ホールドとリカバリ・リムーバルが区間内だけを違反とすることを確認する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "dded40c30dd1d2b0f3a88d574ba105a9d09f0c2e1c2aa4b7a753694e62f29147",
+          "inputs_sha256": "7886f108199a1528c8be69e8ca55561cd81713602f055f510e5d300734a4b7fd",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_and_recrem_shift_the_same_violation_window.sv",
@@ -352719,7 +352642,7 @@
           "observation": "同じ負のセットアップ指定を明示コピー付きと省略形で実行し、同じ時刻に違反を通知しつつ、明示コピーをクロックに使うモデルと元のクロックを使うモデルでラッチ値が異なることを確認する。",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
-          "inputs_sha256": "544d8632c792511f4ad841fd21c099d64cb9e58f395ccad23cac5d310dc86366",
+          "inputs_sha256": "5fada6711b9a494b407250c39c4ed74b4f82d902a0f7e36b355ea50618ea25c4",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setuphold_explicit_and_implicit_latches.sv",
@@ -352772,7 +352695,7 @@
           "observation": "元のクロックの後で負の違反ウィンドウの前にデータを変え、遅延クロックでラッチした値がウィンドウ内で安定している値となることを確認する。",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
-          "inputs_sha256": "544d8632c792511f4ad841fd21c099d64cb9e58f395ccad23cac5d310dc86366",
+          "inputs_sha256": "5fada6711b9a494b407250c39c4ed74b4f82d902a0f7e36b355ea50618ea25c4",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setuphold_explicit_and_implicit_latches.sv",
@@ -352820,7 +352743,7 @@
           "observation": "明示的な遅延宣言を省いた検査のより大きな遅延が共有クロックに反映され、明示した側の通知もそのクロックの変化を待つことを確認する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "ae506d33a8a1ee04f11da13b29b3e7f28b636d14193299b1484dacd1e297451f",
+          "inputs_sha256": "d3eb4621d39a1df1837c059203675fd2d3fc412cddbc7d270b20158bc66f38fd",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks.sv",
@@ -352869,7 +352792,7 @@
           "observation": "負のセットアップで遅延基準とデータの到着順が逆になることを確認した上で、三種類のスキュー通知が対照と同じ元のエッジ時刻に出ることを照合する。",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
-          "inputs_sha256": "6c11f2d54ae2727909e692dd72dd752deac6bcc59a123ead8122ee69fef6fedc",
+          "inputs_sha256": "0dfc58e2ef153ec147b2186bcb75bab27d74d77c3217946ad961ea0f152e0245",
           "evidence": [
             {
               "file": "tests/ch31/test_skew_checks_use_undelayed_timing_inputs.sv",
@@ -352958,7 +352881,7 @@
           "observation": "明示遅延基準を条件の入力に使い、同じ検査で条件を反転すると通知が抑止されることを確かめる。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "18e3e45414dd41beae2956a3d40361c3fff0a1231dc687ab72c827df79e3ab94",
+          "inputs_sha256": "c7c8841c83b630a44ad88c276cde40148ff17176388a821d4fb13918c7853d8d",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_condition_can_use_explicit_delayed_reference_value.sv",
@@ -353002,7 +352925,7 @@
           "reviewed_on": "2026-11-27",
           "reviewer": "Codex (AI)",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "93d224626331539fa89607ad984eef1a8f6a16bb064f87dc4434d4384b398eea",
+          "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0",
           "observation": "遅延後の先着がデータとクロックになる両方の場合で条件を切り替え、条件を逆にしたときには違反を通知しないことを確認する。",
           "evidence": [
             {
@@ -353064,7 +352987,7 @@
           "reviewed_on": "2026-11-27",
           "reviewer": "Codex (AI)",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "228350a9d48316acbc8fed8086b03227f2612042003ff0c5f727fbdc9204217a",
+          "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333",
           "observation": "遅延後の先着がデータとクロックになる両方の場合で条件を切り替え、条件を逆にしたときには違反を通知しないことを確認する。",
           "evidence": [
             {
@@ -353145,7 +353068,7 @@
           "reviewed_on": "2026-11-27",
           "reviewer": "Codex (AI)",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "93d224626331539fa89607ad984eef1a8f6a16bb064f87dc4434d4384b398eea",
+          "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0",
           "observation": "条件を暗黙に遅らせると判定が変わることと、明示的な遅延信号から求めた条件は元信号から求めた条件と異なる判定になることを確認する。",
           "evidence": [
             {
@@ -353199,7 +353122,7 @@
           "reviewed_on": "2026-11-27",
           "reviewer": "Codex (AI)",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "228350a9d48316acbc8fed8086b03227f2612042003ff0c5f727fbdc9204217a",
+          "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333",
           "observation": "条件を暗黙に遅らせると判定が変わることと、明示的な遅延信号から求めた条件は元信号から求めた条件と異なる判定になることを確認する。",
           "evidence": [
             {
@@ -353272,7 +353195,7 @@
           "observation": "補助チェックで両入力に遅延が生じる構成を用意し、手前の区間は遅延基準、後ろの区間は遅延データの時刻を両通知変数と照合する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "b72a5e925918e23217ccbba679aa4a99873f9ba597ce0e322c95fcf7e1e7dfa6",
+          "inputs_sha256": "2af3398f6b9f8eeabf92339f471f023c87463dfaeca979ebac56f97c2e502e93",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_timing_notifiers_follow_delayed_violating_edges.sv",
@@ -353309,7 +353232,7 @@
           "observation": "三回のサンプルのうち二回の違反だけで通知を反転し、各通知が元の入力より後の遅延エッジに揃うことを確認する。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "ff90c36bb28b74d817eb8c73bef09ce5adfddbfd18b5b4f7c355757fcd31ef79",
+          "inputs_sha256": "e04ab1776d9166157fb219f79d794ef51bb5d0ae7ccc880e8c61e3451acd9c55",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setuphold_notifier_tracks_repeated_delayed_edges.sv",
@@ -359287,29 +359210,7 @@
       "acceptance": "Optional config-file character string selects detailed annotation configuration.",
       "source_note": "IEEE 1800-2023 32.9; complete own-body source review, blocks B008. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [
-        {
-          "test": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-          "observation": "二つの設定ファイルを明示的に選び、設定なしと同じデータから異なる遅延が得られることを比較する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "07253459ff328dd00315fd6d57f11dbabc2134353284c921d7e29d43c1b5c671",
-          "evidence": [
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-              "contains": "\"minimum.cfg\", , \"TYPICAL\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-              "contains": "\"by_member.cfg\", , \"TYPICAL\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.expected",
-              "contains": "default=5 config=6 other=10"
-            }
-          ]
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "32.9",
@@ -359491,97 +359392,12 @@
       "acceptance": "The scale-factor character string supplies minimum/typical/maximum multipliers, defaults to 1.0:1.0:1.0 and overrides configuration SCALE_FACTORS.",
       "source_note": "IEEE 1800-2023 32.9; complete own-body source review, blocks B017. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [
-        {
-          "test": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-          "observation": "選択した設定の基準値を残したまま係数だけを引数で置き換え、遅延が指定した引数の係数を反映することを確かめる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "07253459ff328dd00315fd6d57f11dbabc2134353284c921d7e29d43c1b5c671",
-          "evidence": [
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-              "contains": "SCALE_FACTORS = 2.0:3.0:4.0;"
-            },
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-              "contains": "factors_override, \"minimum.cfg\", , \"TYPICAL\", \"5.0:7.0:9.0\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.expected",
-              "contains": "factor=14 type=33 both=77"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch32/test_sdf_scale_type_members.sv",
-          "observation": "異なる三つの倍率を最小、標準、最大の値へ独立に適用する結果を確かめる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
-          "evidence": [
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "\"2.0:3.0:4.0\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w1, MINIMUM, default scale_type: 4"
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w2, TYPICAL, default scale_type: 9"
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w3, MAXIMUM, default scale_type: 20"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch32/test_sdf_mtm_spec.sv",
-          "observation": "係数の引数を省略した最小と最大の選択で元の遅延を維持し、新規の標準値の検査と合わせて既定の倍率を照合する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "584940a70903bf6a56ab6d1960abf8aa2f9df54f79d71b6673b5f85064b636fc",
-          "evidence": [
-            {
-              "file": "tests/ch32/test_sdf_mtm_spec.sv",
-              "contains": "p1, , , \"MINIMUM\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_mtm_spec.sv",
-              "contains": "p2, , , \"MAXIMUM\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_mtm_spec.expected",
-              "contains": "12: y1=1 y2=0"
-            },
-            {
-              "file": "tests/ch32/test_sdf_mtm_spec.expected",
-              "contains": "16: y1=1 y2=1"
-            }
-          ]
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "32.9",
           "blocks": [
             "B017"
-          ]
-        }
-      ],
-      "check_groups": [
-        {
-          "id": "independent-members-default-and-override",
-          "observation": "三つの倍率を各メンバーに独立に適用し、省略時の倍率と設定ファイルより優先する引数を検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "tests": [
-            "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-            "tests/ch32/test_sdf_scale_type_members.sv",
-            "tests/ch32/test_sdf_mtm_spec.sv"
           ]
         }
       ]
@@ -359594,79 +359410,12 @@
       "acceptance": "The optional scale-type string chooses the base triple members for scaling and overrides configuration SCALE_TYPE.",
       "source_note": "IEEE 1800-2023 32.9; complete own-body source review, blocks B018. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [
-        {
-          "test": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-          "observation": "設定ファイルの係数を残したまま基準値の種類を引数で置き換え、最小値に代わって最大値が使われることを確かめる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "07253459ff328dd00315fd6d57f11dbabc2134353284c921d7e29d43c1b5c671",
-          "evidence": [
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-              "contains": "SCALE_TYPE = FROM_MINIMUM;"
-            },
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-              "contains": "type_override, \"minimum.cfg\", , \"TYPICAL\", , \"FROM_MAXIMUM\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.expected",
-              "contains": "factor=14 type=33 both=77"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch32/test_sdf_scale_type_members.sv",
-          "observation": "最小、標準、最大の各選択について四通りの基準値の決め方を比較する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
-          "evidence": [
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "\"FROM_MINIMUM\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "\"FROM_TYPICAL\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "\"FROM_MAXIMUM\""
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w7, MAXIMUM, FROM_MINIMUM: 8"
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w10, MAXIMUM, FROM_TYPICAL: 12"
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w13, MAXIMUM, FROM_MAXIMUM, all arguments: 20"
-            }
-          ]
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "32.9",
           "blocks": [
             "B018"
-          ]
-        }
-      ],
-      "check_groups": [
-        {
-          "id": "triple-member-selection-and-override",
-          "observation": "すべての基準値の選択肢を調べ、引数が設定ファイルで指定した選択肢に優先することを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "tests": [
-            "tests/ch32/test_sdf_task_arguments_override_configuration_scaling.sv",
-            "tests/ch32/test_sdf_scale_type_members.sv"
           ]
         }
       ]

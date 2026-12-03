@@ -56748,7 +56748,7 @@
     },
     {
       "test": "tests/ch31/test_negative_timing_condition_compares_undelayed_input_at_delayed_edge.sv",
-      "inputs_sha256": "27271d1c1633a14ff7985380fdc5858550a3430128cbc5f25b7bfe0b1839e11b",
+      "inputs_sha256": "539463f3bd7fdf75f6025d05c7ada3ff501a04c34a9b348861d8ce9b7d176b43",
       "reviewed_on": "2026-11-24",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
@@ -57711,34 +57711,6 @@
             {
               "file": "tests/ch16/test_illegal_triggered_sequence_reads_preassigned_actual_before_its_own_assignment.sv",
               "contains": ":expected_stderr_regex: test_illegal_triggered_sequence_reads_preassigned_actual_before_its_own_assignment\\.sv:(?:19|25):(?:\\d+:)?[^\\n]*(?i:(?:local|formal|triggered)[^\\n]*(?:unassigned|before[^\\n]*assign|read[^\\n]*before)|(?:before[^\\n]*assign|unassigned)[^\\n]*(?:local|formal|triggered))"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "test": "tests/ch21/test_scan_reports_destination_for_suppressed_conversion.sv",
-      "inputs_sha256": "6cc121693e9ad6718957af75abd5c6563c92af6527305db8dc2b9086e72e6e7e",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
-      "scope": "Review of the listed requirement observations.",
-      "decisions": [
-        {
-          "requirement_ids": [
-            "SV2023-21.3.4.3-EXTRACT-SCAN-SUPPRESSION"
-          ],
-          "disposition": "partial_observation",
-          "explanation": "代入抑止の変換に代入先を追加した入力に対し、実行段階で引数の診断を要求する。コンパイル時に診断する実装と抑止フィールドを正常に読み飛ばす実行は別扱いとする。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "evidence": [
-            {
-              "file": "tests/ch21/test_scan_reports_destination_for_suppressed_conversion.sv",
-              "contains": "$sscanf(\"73\", \"%*d\", unused_destination)"
-            },
-            {
-              "file": "tests/ch21/test_scan_reports_destination_for_suppressed_conversion.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\$?sscanf\\b)(?=[^\\n]*(?:\\bargument|\\bdestination|\\bsuppress))[^\\n]+"
             }
           ]
         }

@@ -225,6 +225,11 @@ def judge(test: Path, kirimasim: str, tmp: str,
     unavailable = unsupported or missing_solver
     if r.returncode == 2 and unavailable:
         return "unsupported", unavailable.group(1).strip()
+    if r.returncode == 2 and fields.get("requires_vectored_select") == "yes":
+        errors = re.findall(r"(?im)(?:^|:\s*)error:\s*([^\n]+)", r.stderr)
+        if errors and all(error.strip() == "bit-selects and part-selects of vectored nets are disallowed"
+                          for error in errors):
+            return "unsupported", "simulator restricts selection on vectored nets"
     want = expected_output(test)
     if want is None:
         other = expectation_of_other_simulator(test)

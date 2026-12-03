@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_negative_timing_condition_compares_undelayed_input_at_delayed_edge.expected
 */
 `timescale 1ns/1ns

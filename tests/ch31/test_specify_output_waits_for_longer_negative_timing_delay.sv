@@ -8,6 +8,7 @@
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
+:negative_timing: enabled
 :expected_stdout: @test_specify_output_waits_for_longer_negative_timing_delay.expected
 */
 // The expected results require negative timing checks to be enabled.
