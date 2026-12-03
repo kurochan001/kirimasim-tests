@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.42%, execution with Ghost and kirimasim 91.51%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 99.99%, execution without Ghost 52.42%, execution with Ghost and kirimasim 91.51%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.42% without Ghost, 91.51% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 99.99%. Requirement execution-confirmation rate: 52.42% without Ghost, 91.51% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
 - The references for the regulations are: Section 1703/1703 ( 100.00% ).
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
-- The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
+- The requirement coverage (test design) for registered behaviors is 12331/12332 ( 99.99% ).
 - Among the registered behaviors, the one with a record of path results corresponding to the current input: 11285/12332 ( 91.51% ).
-- Registered but not tested: 0.
+- Registered but not tested: 1.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
 
@@ -1722,7 +1722,7 @@ The number of items is the investigation status of the article by heading. This 
 - 18 Constrained random value generation: 58/58 without pending interpretation issues, 323 registered, 323 mapped to tests.
 - 19 Functional coverage: no interpretation reservation 34/34, registration 276, test support 276.
 - 20 Utility system tasks and system functions: No interpretation reservation 45/45, registration 320, test support 320.
-- 21 Input/output system tasks and system functions: no interpretation reservation 65/65, registration 383, test support 383.
+- 21 Input/output system tasks and system functions: no interpretation reservation 65/65, registration 383, test support 382.
 - 22 Compiler directives: 28/28 without pending interpretation issues, 363 registered, 363 mapped to tests.
 - 23 Modules and hierarchy: No interpretation reservation 47/47, registration 260, test support 260.
 - 24 Programs: No interpretation restrictions 10/10, registration 29, test support 29.
@@ -61151,7 +61151,7 @@ Normative role: `mandatory`。
 
 ### SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS
 
-`21.7.2.3` / `normal` / Test mapped; execution unconfirmed
+`21.7.2.3` / `normal` / No mapped test
 
 Individual vector net bits may be dumped individually.
 
@@ -61159,7 +61159,6 @@ Acceptance criterion: Individual vector net bits may be dumped individually.
 
 Normative role: `permission`。
 
-- [test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv](../tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv): Select one vector-net bit and require a single scalar declaration and changes for that selected bit only.
 
 ### SV2023-21.7.2.3-EXTRACT-KEYWORD-CLASSES-6
 

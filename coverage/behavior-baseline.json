@@ -31863,7 +31863,6 @@
     "SV2023-21.7.2.3-EXTRACT-DUMPON-COMMAND",
     "SV2023-21.7.2.3-EXTRACT-DUMPVARS-COMMAND",
     "SV2023-21.7.2.3-EXTRACT-ENDDEFINITIONS-COMMAND",
-    "SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS",
     "SV2023-21.7.2.3-EXTRACT-KEYWORD-CLASSES-6",
     "SV2023-21.7.2.3-EXTRACT-KEYWORD-CLASSES-7",
     "SV2023-21.7.2.3-EXTRACT-KEYWORD-CLASSES-8",
@@ -44817,5 +44816,5 @@
     "P",
     "Q"
   ],
-  "reason": "Review the corrected setup and diagnostic witnesses for test-suite issues #113 through #120. Preserve the IEEE requirement contracts."
+  "reason": "Issue #125 uses a portable scalar identifier for $dumpvars. The vector-bit VCD permission needs a direct witness."
 }

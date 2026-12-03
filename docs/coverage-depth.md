@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23066 |
+| Tests | 23067 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -27,7 +27,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | Oracle | Tests |
 | --- | ---: |
 | both releases | 1829 |
-| Icarus Verilog 13.0 only | 8746 |
+| Icarus Verilog 13.0 only | 8747 |
 | Verilator 5.052 or 5.054 only | 3575 |
 | standard only | 8916 |
 
@@ -55,11 +55,11 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 18 | Constrained random value generation | 303 | 44 | 6.9 | 0 | 160 |
 | 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
 | 20 | Utility system tasks and system functions | 1061 | 32 | 33.2 | 0 | 373 |
-| 21 | Input/output system tasks and system functions | 1296 | 48 | 27.0 | 0 | 344 |
+| 21 | Input/output system tasks and system functions | 1296 | 48 | 27.0 | 0 | 343 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
 | 23 | Modules and hierarchy | 624 | 34 | 18.4 | 0 | 195 |
 | 24 | Programs | 235 | 7 | 33.6 | 0 | 153 |
-| 25 | Interfaces | 288 | 12 | 24.0 | 0 | 67 |
+| 25 | Interfaces | 289 | 12 | 24.1 | 0 | 68 |
 | 26 | Packages | 273 | 6 | 45.5 | 0 | 103 |
 | 27 | Generate constructs | 295 | 5 | 59.0 | 0 | 36 |
 | 28 | Gate-level and switch-level modeling | 423 | 26 | 16.3 | 0 | 91 |

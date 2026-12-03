@@ -83,15 +83,15 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23066 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23067 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10575 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10576 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3575 |
 | The standard only, with no fixed-release simulator oracle recorded | 8916 |
 
-6166 tests depend on x or z values (`:fourstate: yes`). 1308 tests include C code. 493 use DPI (`:dpi_c:`) and 819 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6165 tests depend on x or z values (`:fourstate: yes`). 1308 tests include C code. 493 use DPI (`:dpi_c:`) and 819 use VPI (`:vpi_c:`). A test can use both. 3157 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 250 name the top-level module or configuration (`:top_module:`), and 1317 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -113,11 +113,11 @@ The suite has **23066 tests** in 38 chapters. 15225 of them are generated. The [
 | 18 | Constrained random value generation | 303 | 4 | 139 | 160 |
 | 19 | Functional coverage | 260 |  | 72 | 188 |
 | 20 | Utility system tasks and system functions | 1061 | 553 | 135 | 373 |
-| 21 | Input/output system tasks and system functions | 1296 | 801 | 151 | 344 |
+| 21 | Input/output system tasks and system functions | 1296 | 802 | 151 | 343 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
 | 24 | Programs | 235 | 38 | 44 | 153 |
-| 25 | Interfaces | 288 | 91 | 130 | 67 |
+| 25 | Interfaces | 289 | 91 | 130 | 68 |
 | 26 | Packages | 273 | 98 | 72 | 103 |
 | 27 | Generate constructs | 295 | 238 | 21 | 36 |
 | 28 | Gate-level and switch-level modeling | 423 | 329 | 3 | 91 |
@@ -315,13 +315,13 @@ The requirement denominator is **12,332 requirements**: those that the
 merging duplicate rows, with 34 rows that mixed an accepted and a rejected form
 each split in two with the owner's approval. The [history](docs/history.md)
 records how the denominator changed. The reviewer was an AI, not an independent human.
-Design coverage is **100% (12,332/12,332)**.
+Design coverage is **99.99% (12,331/12,332)**.
 Execution coverage from the saved `coverage/results/` evidence of the tools
 anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
 **52.42% (6,464/12,332)**.
 Of these rows, 6,172 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
 With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.51% (11,285/12,332).
-Clauses 1 to 40 have 100% (9,499/9,499) design coverage.
+Clauses 1 to 40 have 99.99% (9,498/9,499) design coverage.
 See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
 measurement inputs and denominator.
 The full existing-test semantic review is still incomplete.

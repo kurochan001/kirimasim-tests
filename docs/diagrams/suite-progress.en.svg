@@ -4,7 +4,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="545" viewBox="0 0 880 545"
      role="img" aria-labelledby="title desc" xml:lang="en">
   <title id="title">SystemVerilog conformance progress</title>
-  <desc id="desc">The suite contains 23,066 tests. All 12,332 requirements have tests and 11,285 have recorded execution evidence. Each bar covers the same 22,797 simulation inputs. Icarus Verilog · 12,337 Match / 21 Differ / 10,439 Known difference / 0 Unsupported. Verilator · 11,696 Match / 28 Differ / 11,073 Known difference / 0 Unsupported. kirimasim · 18,026 Match / 264 Differ / 0 Known difference / 4,507 Unsupported. Lyra · 19,381 Match / 1,281 Differ / 0 Known difference / 2,135 Unsupported. Ghost · 22,738 Match / 59 Differ / 0 Known difference / 0 Unsupported.</desc>
+  <desc id="desc">The suite contains 23,067 tests. Of 12,332 requirements, 12,331 have tests and 11,285 have recorded execution evidence. Each bar covers the same 22,797 simulation inputs. Icarus Verilog · 12,337 Match / 21 Differ / 10,439 Known difference / 0 Unsupported. Verilator · 11,696 Match / 28 Differ / 11,073 Known difference / 0 Unsupported. kirimasim · 18,026 Match / 264 Differ / 0 Known difference / 4,507 Unsupported. Lyra · 19,381 Match / 1,281 Differ / 0 Known difference / 2,135 Unsupported. Ghost · 22,738 Match / 59 Differ / 0 Known difference / 0 Unsupported.</desc>
   <style>
     text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
     .title { font-size: 27px; font-weight: 700; }
@@ -24,12 +24,12 @@
   <text x="28" y="67" class="sub">kirimasim-tests · IEEE 1800-2023</text>
   <rect x="28" y="87" width="264" height="104" rx="11" class="card"/>
   <text x="44" y="113" class="label">Suite inventory</text>
-  <text x="44" y="151" class="value">23,066</text>
+  <text x="44" y="151" class="value">23,067</text>
   <text x="44" y="175" class="sub">38 chapters</text>
   <rect x="308" y="87" width="264" height="104" rx="11" class="card"/>
   <text x="324" y="113" class="label">Requirements with tests</text>
-  <text x="324" y="151" class="value">100%</text>
-  <text x="324" y="175" class="sub">12,332 of 12,332 mapped</text>
+  <text x="324" y="151" class="value">99.99%</text>
+  <text x="324" y="175" class="sub">12,331 of 12,332 mapped</text>
   <rect x="588" y="87" width="264" height="104" rx="11" class="card"/>
   <text x="604" y="113" class="label">Requirements confirmed</text>
   <text x="604" y="151" class="value">91.51%</text>

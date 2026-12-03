@@ -58325,8 +58325,8 @@
     },
     {
       "test": "tests/ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies.sv",
-      "inputs_sha256": "3fbaec8f92862ad3f1e554cb287c7a74b85b31809ad6e57320754ac4a0b04fee",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "0d4fc976400ae9c17d219ae45aa5239d6128689b0b35621937a4fed0ecd58a71",
+      "reviewed_on": "2026-12-04",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -58335,14 +58335,10 @@
             "SV2023-25.9-EXTRACT-VIRTUAL-SENSITIVITY-TEXT"
           ],
           "disposition": "partial_observation",
-          "explanation": "仮想インターフェースの読み取りを複数の手続きの本体で使い、ハンドルの再束縛で参照先が変わることを検査する。感度リストには実クロックを用いる。",
-          "reviewed_on": "2026-11-24",
+          "explanation": "実クロックの立ち上がりだけで、再束縛した仮想インターフェースの値をサンプリングする。暗黙の感度リストでの拒否は別のテストで検査する。",
+          "reviewed_on": "2026-12-04",
           "reviewer": "Codex (AI)",
           "evidence": [
-            {
-              "file": "tests/ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies.sv",
-              "contains": "always_comb combined = selected.data"
-            },
             {
               "file": "tests/ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies.sv",
               "contains": "always_ff @(posedge sample_clock) sampled <= selected.data"
@@ -58350,6 +58346,10 @@
             {
               "file": "tests/ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies.sv",
               "contains": "selected = second;"
+            },
+            {
+              "file": "tests/ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies.expected",
+              "contains": "after rebind=1\nsecond edge=7"
             }
           ]
         }
@@ -60641,6 +60641,34 @@
             {
               "file": "tests/ch22/test_22_extra_include_syntax.sv",
               "contains": "`include \"test_22_extra_include_syntax_angle.svh\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "test": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
+      "inputs_sha256": "66da252beee6f053be3ad85d18bdc76a30a723f857f3305e6ef4209667483158",
+      "reviewed_on": "2026-12-04",
+      "reviewer": "Codex (AI)",
+      "scope": "The named scalar workaround and the distinct VCD vector-bit permission.",
+      "decisions": [
+        {
+          "requirement_ids": [
+            "SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS"
+          ],
+          "disposition": "partial_observation",
+          "explanation": "A scalar driven by the selected bit produces one VCD trace. Direct dumping of a selected vector net bit is outside this test.",
+          "reviewed_on": "2026-12-04",
+          "reviewer": "Codex (AI)",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
+              "contains": "assign selected_bit = bus[4];"
+            },
+            {
+              "file": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
+              "contains": "$dumpvars(0, selected_bit);"
             }
           ]
         }

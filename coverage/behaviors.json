@@ -248380,33 +248380,7 @@
       "acceptance": "Individual vector net bits may be dumped individually.",
       "source_note": "IEEE 1800-2023 21.7.2.3; complete own-body source review, blocks B022. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "permission",
-      "checks": [
-        {
-          "test": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
-          "observation": "ベクターネットから一ビットを指定し、単ビットの宣言とそのビットの変化のみが波形に記録されることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "142841da4e8b144f5487b198a15206cd272ddd0012e355d1ed335877224e9c43",
-          "evidence": [
-            {
-              "file": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
-              "contains": "$dumpvars(0, bus[4]);"
-            },
-            {
-              "file": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
-              "contains": "value[5] = 1;"
-            },
-            {
-              "file": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.sv",
-              "contains": "value[4] = 1;"
-            },
-            {
-              "file": "tests/ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices.expected",
-              "contains": "declarations=1 scalar=1 high=1 low=2"
-            }
-          ]
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "21.7.2.3",
