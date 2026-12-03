@@ -1,0 +1,41 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build d6a13b60e2a3",
+ "tests": {
+  "ch35/test_dpi_disabled_import_task_cannot_call_another_export": {
+   "status": "pass",
+   "inputs_sha256": "7159a85aa02ac08ba7ec5115f11eb88a38332a8ba69524db59ae9b888ac66057"
+  },
+  "ch35/test_dpi_import_function_acknowledges_disable": {
+   "status": "pass",
+   "inputs_sha256": "50bff2d4af070814e4c828374a4af12ebb7067cbaf252a9acc65e8efdbd08547"
+  },
+  "ch35/test_dpi_import_function_rejects_omitted_acknowledgement": {
+   "status": "pass",
+   "inputs_sha256": "cb61bee4db6670cd6b21d1e1dfcfb9a138a9bd54f75b17b41c292ec796d6ddf0"
+  },
+  "ch35/test_dpi_import_task_rejects_disable_status_after_normal_return": {
+   "status": "pass",
+   "inputs_sha256": "2175711cbc7ef50b477c45a2468a098695870e804d1ea687368b26bd6721a343"
+  },
+  "ch35/test_dpi_import_task_rejects_wrong_status_after_disable": {
+   "status": "pass",
+   "inputs_sha256": "1ea6e1335b6f5667ea45da4eeb4bda7c64f3f3c1f65937b8e73ea93ba0adae5a"
+  }
+ },
+ "generated_at": "2026-12-03T23:11:26.761502+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-dpi-function-ack",
+  "checker_sha256": "8ae1db3bc84df2413e3d79e8b7cb3a9c7f4bd300af0025ebdc6912327ddc479f",
+  "artifact_sha256": {
+   "ghost": "d6a13b60e2a37d72e3a5e5e34d5cf3930ff5ba1fe9b54dc250d22674741074bd",
+   "compiler": "ed6f5284033aa2aae6a58427c25ba3ab119947b40365627b24e5d51a4b70a1cd",
+   "svdpi.h": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506",
+   "dpi_disable_state.h": "563ea0160a05ea6a2be708961ca1f4b7c3dd549f788b4d4382269c00073ff121"
+  },
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}

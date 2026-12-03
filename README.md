@@ -320,7 +320,7 @@ Execution coverage from the saved `coverage/results/` evidence of the tools
 anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
 **52.37% (6,458/12,332)**.
 Of these rows, 6,166 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
-With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.36% (11,266/12,332).
+With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.70% (11,308/12,332).
 Clauses 1 to 40 have 99.96% (9,495/9,499) design coverage.
 See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
 measurement inputs and denominator.

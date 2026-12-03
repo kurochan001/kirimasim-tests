@@ -25,17 +25,17 @@
   "denominator_reviewed": true,
   "extraction_progress_percent": 100.0,
   "unmapped": 4,
-  "executed": 11266,
+  "executed": 11308,
   "executed_reproducible": 6458,
-  "executed_simulated": 10974,
+  "executed_simulated": 11016,
   "executed_reproducible_simulated": 6166,
   "whole_standard_percent": 99.96756406097957,
-  "whole_standard_executed_percent": 91.35582225105416,
+  "whole_standard_executed_percent": 91.69639961076874,
   "registered_percent": 99.96756406097957,
   "metric_policy_version": 3,
   "whole_standard_status": "confirmed",
   "provisional_design_percent": 99.96756406097957,
-  "provisional_execution_percent": 91.35582225105416,
+  "provisional_execution_percent": 91.69639961076874,
   "reproducible_simulators": [
     "icarus",
     "verilator",
@@ -57,8 +57,8 @@
   },
   "collective_requirement_count": 877,
   "requirement_status_counts": {
-    "pass": 11266,
-    "mapped_without_pass": 1062,
+    "pass": 11308,
+    "mapped_without_pass": 1020,
     "unmapped": 4,
     "interpretation_pending": 0
   },
@@ -92,10 +92,10 @@
       "title": "Design and verification building blocks",
       "registered": 146,
       "mapped": 146,
-      "executed": 138,
+      "executed": 140,
       "executed_reproducible": 126,
       "design_percent": 100.0,
-      "execution_percent": 94.52054794520548,
+      "execution_percent": 95.89041095890411,
       "execution_reproducible_percent": 86.3013698630137,
       "interpretation_pending": 0
     },
@@ -104,10 +104,10 @@
       "title": "Scheduling semantics",
       "registered": 107,
       "mapped": 107,
-      "executed": 92,
+      "executed": 93,
       "executed_reproducible": 61,
       "design_percent": 100.0,
-      "execution_percent": 85.98130841121495,
+      "execution_percent": 86.91588785046729,
       "execution_reproducible_percent": 57.00934579439252,
       "interpretation_pending": 0
     },
@@ -128,10 +128,10 @@
       "title": "Data types",
       "registered": 720,
       "mapped": 720,
-      "executed": 659,
+      "executed": 660,
       "executed_reproducible": 520,
       "design_percent": 100.0,
-      "execution_percent": 91.52777777777777,
+      "execution_percent": 91.66666666666667,
       "execution_reproducible_percent": 72.22222222222223,
       "interpretation_pending": 0
     },
@@ -140,10 +140,10 @@
       "title": "Aggregate data types",
       "registered": 347,
       "mapped": 347,
-      "executed": 304,
+      "executed": 306,
       "executed_reproducible": 186,
       "design_percent": 100.0,
-      "execution_percent": 87.60806916426513,
+      "execution_percent": 88.18443804034582,
       "execution_reproducible_percent": 53.60230547550432,
       "interpretation_pending": 0
     },
@@ -152,10 +152,10 @@
       "title": "Classes",
       "registered": 255,
       "mapped": 255,
-      "executed": 193,
+      "executed": 194,
       "executed_reproducible": 152,
       "design_percent": 100.0,
-      "execution_percent": 75.68627450980392,
+      "execution_percent": 76.07843137254902,
       "execution_reproducible_percent": 59.6078431372549,
       "interpretation_pending": 0
     },
@@ -164,10 +164,10 @@
       "title": "Processes",
       "registered": 192,
       "mapped": 192,
-      "executed": 176,
+      "executed": 178,
       "executed_reproducible": 120,
       "design_percent": 100.0,
-      "execution_percent": 91.66666666666667,
+      "execution_percent": 92.70833333333333,
       "execution_reproducible_percent": 62.5,
       "interpretation_pending": 0
     },
@@ -176,10 +176,10 @@
       "title": "Assignment statements",
       "registered": 156,
       "mapped": 156,
-      "executed": 132,
+      "executed": 134,
       "executed_reproducible": 86,
       "design_percent": 100.0,
-      "execution_percent": 84.61538461538461,
+      "execution_percent": 85.8974358974359,
       "execution_reproducible_percent": 55.12820512820513,
       "interpretation_pending": 0
     },
@@ -188,10 +188,10 @@
       "title": "Operators and expressions",
       "registered": 459,
       "mapped": 459,
-      "executed": 436,
+      "executed": 438,
       "executed_reproducible": 362,
       "design_percent": 100.0,
-      "execution_percent": 94.98910675381264,
+      "execution_percent": 95.42483660130719,
       "execution_reproducible_percent": 78.86710239651416,
       "interpretation_pending": 0
     },
@@ -200,10 +200,10 @@
       "title": "Procedural programming statements",
       "registered": 115,
       "mapped": 115,
-      "executed": 103,
+      "executed": 106,
       "executed_reproducible": 58,
       "design_percent": 100.0,
-      "execution_percent": 89.56521739130434,
+      "execution_percent": 92.17391304347827,
       "execution_reproducible_percent": 50.43478260869565,
       "interpretation_pending": 0
     },
@@ -212,10 +212,10 @@
       "title": "Tasks and functions (subroutines)",
       "registered": 124,
       "mapped": 124,
-      "executed": 102,
+      "executed": 103,
       "executed_reproducible": 85,
       "design_percent": 100.0,
-      "execution_percent": 82.25806451612904,
+      "execution_percent": 83.06451612903226,
       "execution_reproducible_percent": 68.54838709677419,
       "interpretation_pending": 0
     },
@@ -236,10 +236,10 @@
       "title": "Interprocess synchronization and communication",
       "registered": 88,
       "mapped": 88,
-      "executed": 78,
+      "executed": 79,
       "executed_reproducible": 47,
       "design_percent": 100.0,
-      "execution_percent": 88.63636363636364,
+      "execution_percent": 89.77272727272727,
       "execution_reproducible_percent": 53.40909090909091,
       "interpretation_pending": 0
     },
@@ -248,10 +248,10 @@
       "title": "Assertions",
       "registered": 557,
       "mapped": 557,
-      "executed": 453,
+      "executed": 454,
       "executed_reproducible": 110,
       "design_percent": 100.0,
-      "execution_percent": 81.32854578096948,
+      "execution_percent": 81.50807899461401,
       "execution_reproducible_percent": 19.748653500897667,
       "interpretation_pending": 0
     },
@@ -272,10 +272,10 @@
       "title": "Constrained random value generation",
       "registered": 323,
       "mapped": 323,
-      "executed": 276,
+      "executed": 279,
       "executed_reproducible": 142,
       "design_percent": 100.0,
-      "execution_percent": 85.44891640866874,
+      "execution_percent": 86.37770897832817,
       "execution_reproducible_percent": 43.962848297213625,
       "interpretation_pending": 0
     },
@@ -296,10 +296,10 @@
       "title": "Utility system tasks and system functions",
       "registered": 320,
       "mapped": 320,
-      "executed": 304,
+      "executed": 306,
       "executed_reproducible": 139,
       "design_percent": 100.0,
-      "execution_percent": 95.0,
+      "execution_percent": 95.625,
       "execution_reproducible_percent": 43.4375,
       "interpretation_pending": 0
     },
@@ -308,10 +308,10 @@
       "title": "Input/output system tasks and system functions",
       "registered": 383,
       "mapped": 382,
-      "executed": 364,
+      "executed": 367,
       "executed_reproducible": 228,
       "design_percent": 99.73890339425587,
-      "execution_percent": 95.03916449086162,
+      "execution_percent": 95.822454308094,
       "execution_reproducible_percent": 59.530026109660575,
       "interpretation_pending": 0
     },
@@ -332,10 +332,10 @@
       "title": "Modules and hierarchy",
       "registered": 260,
       "mapped": 260,
-      "executed": 229,
+      "executed": 230,
       "executed_reproducible": 127,
       "design_percent": 100.0,
-      "execution_percent": 88.07692307692308,
+      "execution_percent": 88.46153846153847,
       "execution_reproducible_percent": 48.84615384615385,
       "interpretation_pending": 0
     },
@@ -344,10 +344,10 @@
       "title": "Programs",
       "registered": 29,
       "mapped": 29,
-      "executed": 22,
+      "executed": 25,
       "executed_reproducible": 6,
       "design_percent": 100.0,
-      "execution_percent": 75.86206896551724,
+      "execution_percent": 86.20689655172414,
       "execution_reproducible_percent": 20.689655172413794,
       "interpretation_pending": 0
     },
@@ -476,10 +476,10 @@
       "title": "Direct programming interface",
       "registered": 143,
       "mapped": 143,
-      "executed": 124,
+      "executed": 126,
       "executed_reproducible": 85,
       "design_percent": 100.0,
-      "execution_percent": 86.7132867132867,
+      "execution_percent": 88.1118881118881,
       "execution_reproducible_percent": 59.44055944055944,
       "interpretation_pending": 0
     },
@@ -644,10 +644,10 @@
       "title": "DPI C layer",
       "registered": 223,
       "mapped": 223,
-      "executed": 211,
+      "executed": 215,
       "executed_reproducible": 131,
       "design_percent": 100.0,
-      "execution_percent": 94.61883408071749,
+      "execution_percent": 96.41255605381166,
       "execution_reproducible_percent": 58.74439461883408,
       "interpretation_pending": 0
     },
@@ -656,10 +656,10 @@
       "title": "svdpi.h",
       "registered": 147,
       "mapped": 147,
-      "executed": 145,
+      "executed": 146,
       "executed_reproducible": 116,
       "design_percent": 100.0,
-      "execution_percent": 98.63945578231292,
+      "execution_percent": 99.31972789115646,
       "execution_reproducible_percent": 78.91156462585035,
       "interpretation_pending": 0
     },
@@ -668,10 +668,10 @@
       "title": "Inclusion of foreign language code",
       "registered": 16,
       "mapped": 16,
-      "executed": 1,
+      "executed": 5,
       "executed_reproducible": 1,
       "design_percent": 100.0,
-      "execution_percent": 6.25,
+      "execution_percent": 31.25,
       "execution_reproducible_percent": 6.25,
       "interpretation_pending": 0
     },
@@ -2587,6 +2587,31 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12326,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "dpi-shared-binary-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:13:23.978748+00:00",
+        "executed": [
+          "SV2023-H.2-EXTRACT-BINARY",
+          "SV2023-H.4-EXTRACT-PORTABLE",
+          "SV2023-H.9.3-EXTRACT-KEY-ADVICE",
+          "SV2023-H.9.3-EXTRACT-UNIQUE-KEY",
+          "SV2023-J.2-EXTRACT-SCOPE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 5,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
           "unmapped": 4,
           "interpretation_pending": 0
         }
@@ -14277,6 +14302,95 @@
         }
       },
       {
+        "file": "ghost-class-stream-cycle-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:12:25.931178+00:00",
+        "executed": [
+          "SV2023-11.4.14.1-EXTRACT-OBJECT-CYCLE-UNDEFINED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12327,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-dpi-function-ack-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:11:26.761502+00:00",
+        "executed": [
+          "SV2023-35.9-EXTRACT-DISABLE-PROTOCOL-FATAL",
+          "SV2023-35.9-EXTRACT-FUNCTION-DISABLE-ACK",
+          "SV2023-I.3-EXTRACT-ACK"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-dpi-object-loading-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:11:28.776138+00:00",
+        "executed": [
+          "SV2023-J.2-EXTRACT-OBJECT-SUPPORT",
+          "SV2023-J.4-EXTRACT-LIBRARY",
+          "SV2023-J.4-EXTRACT-LOAD",
+          "SV2023-J.4-EXTRACT-STAGES"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 10,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12314,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-evcd-close-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:12:25.370174+00:00",
+        "executed": [
+          "SV2023-21.7.3.6.1-EXTRACT-VCDCLOSE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12327,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
         "file": "ghost-finish-default-control-20261204.json",
         "simulator": "ghost",
         "version": "private build d6a13b60e2a3",
@@ -14302,6 +14416,71 @@
         "generated_at": "2026-12-03T23:03:40.285211+00:00",
         "executed": [
           "SV2023-20.2-EXTRACT-DIAGNOSTICS-TWO"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12327,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-language-latitude-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:11:27.876504+00:00",
+        "executed": [
+          "SV2023-10.9.1-EXTRACT-PATTERN-SIDE-EFFECT-COUNT",
+          "SV2023-10.9.2-EXTRACT-STRUCT-SIDE-EFFECT-COUNT",
+          "SV2023-11.9-EXTRACT-TAGGED-DEFAULT-UNDEFINED",
+          "SV2023-12.4.2-EXTRACT-AFTER-VIOLATION-LATITUDE",
+          "SV2023-12.4.2-EXTRACT-UNIQUENESS-CONTRACT",
+          "SV2023-12.5.3-EXTRACT-CASE-OVERLAP-STOP",
+          "SV2023-13.4.3-EXTRACT-DEFPARAM-UNDEFINED",
+          "SV2023-15.5.5.2-EXTRACT-NULL-WAIT-UNDEFINED",
+          "SV2023-16.5-EXTRACT-MULTIPLE-TRANSITIONS",
+          "SV2023-18.13.4-EXTRACT-STATE-IMPLEMENTATION",
+          "SV2023-18.13.5-EXTRACT-STATE-FORMAT",
+          "SV2023-18.17.7-EXTRACT-UNGENERATED-RESULT",
+          "SV2023-23.3.3.3-EXTRACT-PORT-TYPE-TIMEZERO",
+          "SV2023-24.3.1-EXTRACT-PROGRAM-ASSERTION-CLOCK-RECOMMENDATION",
+          "SV2023-24.4-EXTRACT-DESIGN-NONDETERMINISM",
+          "SV2023-24.7-EXTRACT-PROGRAM-EXIT-WARNING",
+          "SV2023-3.12-EXTRACT-COMBINED-PHASES",
+          "SV2023-4.7-EXTRACT-PROCEDURAL-INTERLEAVING",
+          "SV2023-6.5-EXTRACT-VARIABLE-STRENGTH-WARNING",
+          "SV2023-7.12-EXTRACT-SIDE-EFFECT-LATITUDE",
+          "SV2023-7.3.2-EXTRACT-TAGGED-UNDEFINED-GAP",
+          "SV2023-8.7-EXTRACT-PREINITIALIZATION-UNDEFINED",
+          "SV2023-9.4.2-EXTRACT-EXTRA-REEVALUATION-LATITUDE",
+          "SV2023-9.6.2-EXTRACT-FUNCTION-DISABLE-CALLER-UNDEFINED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 24,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12304,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-library-cells-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:12:25.427329+00:00",
+        "executed": [
+          "SV2023-3.10-EXTRACT-LIBRARY-CELL-CATEGORIES"
         ],
         "stale_links": 0,
         "status_counts": {
@@ -24387,6 +24566,50 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12327,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-stacktrace-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:12:25.209496+00:00",
+        "executed": [
+          "SV2023-20.17.2-EXTRACT-STACKTRACE-CONTEXT",
+          "SV2023-20.17.2-EXTRACT-STACKTRACE-RESULT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12326,
+          "unmapped": 4,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-waveform-sections-refreshed-20261204.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-03T23:11:23.947378+00:00",
+        "executed": [
+          "SV2023-21.7.3-EXTRACT-EXTENDED-INHERITANCE",
+          "SV2023-21.7.3.6-EXTRACT-PORT-KEYWORDS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 1,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
           "unmapped": 4,
           "interpretation_pending": 0
         }

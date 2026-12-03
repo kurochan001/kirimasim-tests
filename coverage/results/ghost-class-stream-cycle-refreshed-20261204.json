@@ -1,0 +1,22 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build d6a13b60e2a3",
+ "tests": {
+  "ch11/test_class_stream_cycle_observation": {
+   "status": "pass",
+   "inputs_sha256": "f6de6c0bfe3dcb0ffe9b3c5c776ce09ea309bca59a96127b89e6488a870c9148"
+  }
+ },
+ "generated_at": "2026-12-03T23:12:25.931178+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-class-stream-cycle",
+  "checker_sha256": "6255952ffbae6b6927a293e93ce2f45c9a693e97bdbb01201e168dbbae70daf3",
+  "artifact_sha256": {
+   "ghost": "d6a13b60e2a37d72e3a5e5e34d5cf3930ff5ba1fe9b54dc250d22674741074bd"
+  },
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}

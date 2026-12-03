@@ -14,7 +14,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 - Requirement coverage (test design): 99.97% ( 12328/12332 ).
 - Execution confirmation rate without Ghost: 52.37% ( 6458/12332 ). Union of successes on Icarus Verilog, Verilator and SymbiYosys, which third parties can reproduce. Of these, 6166 rows are confirmed by a simulator and 292 rows by formal checks alone.
-- The execution confirmation rate is 91.36% ( 11266/12332 ). Union of successes across environments. Of these, 10974 rows are confirmed by a simulator and 292 rows by formal checks alone.
+- The execution confirmation rate is 91.70% ( 11308/12332 ). Union of successes across environments. Of these, 11016 rows are confirmed by a simulator and 292 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. We do not exclude non-implemented and non-supported.
 - The registration unit is the occurrence point, condition, and observation case of the requirement, and the duplication of meaning is integrated by the review of the denominator. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
 
@@ -33,7 +33,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 ## Definite value
 
 - Requirement coverage (test design): 99.97%.
-- Requirement execution-confirmation rate: 52.37% without Ghost, 91.36% with Ghost and kirimasim.
+- Requirement execution-confirmation rate: 52.37% without Ghost, 91.70% with Ghost and kirimasim.
 - Approval of denominator: Approval. The measured state is `confirmed`.
 - The method was confirmed after document verification, resolution of the reservation interpretation, duplication of the requirement unit, and review of the denominator.
 
@@ -41,8 +41,8 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Remains
 
-- There is a record of the path result corresponding to the current input: 11266 line.
-- No record of passed/passout results: 1062 line.
+- There is a record of the path result corresponding to the current input: 11308 line.
+- No record of passed/passout results: 1020 line.
 - Test compatibility not confirmed (except for interpretation reservation): 4 line.
 - Interpretation reservation: 0 line.
 
@@ -140,6 +140,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-25T07:11:11.721730+00:00` / `dpi-pure-calls-20261125-verilator5.054-qualified.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052` : 2/12332 ( 0.02% )。 Measurement source: `2026-11-25T07:20:11.221914+00:00` / `dpi-pure-io-20261125-verilator5.052-qualified.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12326; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 2/12332 ( 0.02% )。 Measurement source: `2026-11-25T07:20:08.595512+00:00` / `dpi-pure-io-20261125-verilator5.054-qualified.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12326; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 5/12332 ( 0.04% )。 Measurement source: `2026-12-03T23:13:23.978748+00:00` / `dpi-shared-binary-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12323; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-24T22:27:14.834575+00:00` / `dpi-user-keys-controls-20261125-verilator5.054.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-25T08:29:38.642229+00:00` / `dpi-vpi-boundaries-20261125-verilator5.052.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-25T08:29:43.566068+00:00` / `dpi-vpi-boundaries-20261125-verilator5.054.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
@@ -168,11 +169,19 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 3082/12332 ( 24.99% )。 Measurement source: `2026-11-11T16:51:00.391888+00:00` / `full-20261112-icarus13.json` 。 Failures 0; known mismatches 7312; unsupported 0; not run 1455; stale evidence 296; unapproved judgment evidence for illegal-design tests 183 rows.
 - `verilator` / `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` : 3879/12332 ( 31.45% )。 Measurement source: `2026-11-11T17:39:23.398627+00:00` / `full-20261112-verilator5.052-seed1.json` 。 Failures 0; known mismatches 6061; unsupported 0; not run 1444; stale evidence 315; unapproved judgment evidence for illegal-design tests 629 rows.
 - `verilator` / `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` : 3590/12332 ( 29.11% )。 Measurement source: `2026-11-11T17:00:30.807783+00:00` / `full-20261112-verilator5.052-seed73.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 8705; stale evidence 33; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 1/12332 ( 0.01% )。 Measurement source: `2026-12-03T23:12:25.931178+00:00` / `ghost-class-stream-cycle-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 3/12332 ( 0.02% )。 Measurement source: `2026-12-03T23:11:26.761502+00:00` / `ghost-dpi-function-ack-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12325; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-03T23:11:28.776138+00:00` / `ghost-dpi-object-loading-refreshed-20261204.json` 。 Failures 10; known mismatches 0; unsupported 0; not run 12314; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 1/12332 ( 0.01% )。 Measurement source: `2026-12-03T23:12:25.370174+00:00` / `ghost-evcd-close-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `ghost` / `private build d6a13b60e2a3` : 0/12332 ( 0.00% )。 Measurement source: `2026-12-03T23:03:39.433585+00:00` / `ghost-finish-default-control-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12328; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `ghost` / `private build d6a13b60e2a3` : 1/12332 ( 0.01% )。 Measurement source: `2026-12-03T23:03:40.285211+00:00` / `ghost-finish-paired-control-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 24/12332 ( 0.19% )。 Measurement source: `2026-12-03T23:11:27.876504+00:00` / `ghost-language-latitude-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12304; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 1/12332 ( 0.01% )。 Measurement source: `2026-12-03T23:12:25.427329+00:00` / `ghost-library-cells-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `ghost` / `private build d6a13b60e2a3` : 9996/12332 ( 81.06% )。 Measurement source: `2026-12-03T23:08:12.590153+00:00` / `ghost-mapped-witnesses-negative-timing-20261204.json` 。 Failures 1; known mismatches 0; unsupported 1; not run 770; stale evidence 1; unapproved judgment evidence for illegal-design tests 1559 rows.
 - `ghost` / `private build d6a13b60e2a3` : 18/12332 ( 0.15% )。 Measurement source: `2026-12-03T23:05:32.554567+00:00` / `ghost-negative-timing-qualified-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12310; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 1/12332 ( 0.01% )。 Measurement source: `2026-12-03T11:50:59.100398+00:00` / `ghost-setup-icarus-simtime-20261203.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 2/12332 ( 0.02% )。 Measurement source: `2026-12-03T23:12:25.209496+00:00` / `ghost-stacktrace-refreshed-20261204.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12326; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `ghost` / `private build d6a13b60e2a3` : 2/12332 ( 0.02% )。 Measurement source: `2026-12-03T23:11:23.947378+00:00` / `ghost-waveform-sections-refreshed-20261204.json` 。 Failures 1; known mismatches 0; unsupported 0; not run 12325; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-23T21:21:56.180203+00:00` / `handle-equality-20261124-icarus13.json` 。 Failures 0; known mismatches 1; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-23T21:21:56.677218+00:00` / `handle-equality-20261124-verilator5.054-seed1.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-23T21:21:56.673809+00:00` / `handle-equality-20261124-verilator5.054-seed73.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
@@ -857,28 +866,28 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 
 - 1 Overview: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
 - 2 Normative references: test mapping 2/2 ( 100.00% ), execution confirmed 0/2 ( 0.00% ), execution confirmed without Ghost 0/2 ( 0.00% ), interpretation pending 0 rows.
-- 3 Design and verification building blocks: test mapping 146/146 ( 100.00% ), execution confirmed 138/146 ( 94.52% ), execution confirmed without Ghost 126/146 ( 86.30% ), interpretation pending 0 rows.
-- 4 Scheduling semantics: test mapping 107/107 ( 100.00% ), execution confirmed 92/107 ( 85.98% ), execution confirmed without Ghost 61/107 ( 57.01% ), interpretation pending 0 rows.
+- 3 Design and verification building blocks: test mapping 146/146 ( 100.00% ), execution confirmed 140/146 ( 95.89% ), execution confirmed without Ghost 126/146 ( 86.30% ), interpretation pending 0 rows.
+- 4 Scheduling semantics: test mapping 107/107 ( 100.00% ), execution confirmed 93/107 ( 86.92% ), execution confirmed without Ghost 61/107 ( 57.01% ), interpretation pending 0 rows.
 - 5 Lexical conventions: test mapping 155/155 ( 100.00% ), execution confirmed 149/155 ( 96.13% ), execution confirmed without Ghost 137/155 ( 88.39% ), interpretation pending 0 rows.
-- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 659/720 ( 91.53% ), execution confirmed without Ghost 520/720 ( 72.22% ), interpretation pending 0 rows.
-- 7 Aggregate data types: test mapping 347/347 ( 100.00% ), execution confirmed 304/347 ( 87.61% ), execution confirmed without Ghost 186/347 ( 53.60% ), interpretation pending 0 rows.
-- 8 Classes: test mapping 255/255 ( 100.00% ), execution confirmed 193/255 ( 75.69% ), execution confirmed without Ghost 152/255 ( 59.61% ), interpretation pending 0 rows.
-- 9 Processes: test mapping 192/192 ( 100.00% ), execution confirmed 176/192 ( 91.67% ), execution confirmed without Ghost 120/192 ( 62.50% ), interpretation pending 0 rows.
-- 10 Assignment statements: test mapping 156/156 ( 100.00% ), execution confirmed 132/156 ( 84.62% ), execution confirmed without Ghost 86/156 ( 55.13% ), interpretation pending 0 rows.
-- 11 Operators and expressions: test mapping 459/459 ( 100.00% ), execution confirmed 436/459 ( 94.99% ), execution confirmed without Ghost 362/459 ( 78.87% ), interpretation pending 0 rows.
-- 12 Procedural programming statements: test mapping 115/115 ( 100.00% ), execution confirmed 103/115 ( 89.57% ), execution confirmed without Ghost 58/115 ( 50.43% ), interpretation pending 0 rows.
-- 13 Tasks and functions (subroutines): test mapping 124/124 ( 100.00% ), execution confirmed 102/124 ( 82.26% ), execution confirmed without Ghost 85/124 ( 68.55% ), interpretation pending 0 rows.
+- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 660/720 ( 91.67% ), execution confirmed without Ghost 520/720 ( 72.22% ), interpretation pending 0 rows.
+- 7 Aggregate data types: test mapping 347/347 ( 100.00% ), execution confirmed 306/347 ( 88.18% ), execution confirmed without Ghost 186/347 ( 53.60% ), interpretation pending 0 rows.
+- 8 Classes: test mapping 255/255 ( 100.00% ), execution confirmed 194/255 ( 76.08% ), execution confirmed without Ghost 152/255 ( 59.61% ), interpretation pending 0 rows.
+- 9 Processes: test mapping 192/192 ( 100.00% ), execution confirmed 178/192 ( 92.71% ), execution confirmed without Ghost 120/192 ( 62.50% ), interpretation pending 0 rows.
+- 10 Assignment statements: test mapping 156/156 ( 100.00% ), execution confirmed 134/156 ( 85.90% ), execution confirmed without Ghost 86/156 ( 55.13% ), interpretation pending 0 rows.
+- 11 Operators and expressions: test mapping 459/459 ( 100.00% ), execution confirmed 438/459 ( 95.42% ), execution confirmed without Ghost 362/459 ( 78.87% ), interpretation pending 0 rows.
+- 12 Procedural programming statements: test mapping 115/115 ( 100.00% ), execution confirmed 106/115 ( 92.17% ), execution confirmed without Ghost 58/115 ( 50.43% ), interpretation pending 0 rows.
+- 13 Tasks and functions (subroutines): test mapping 124/124 ( 100.00% ), execution confirmed 103/124 ( 83.06% ), execution confirmed without Ghost 85/124 ( 68.55% ), interpretation pending 0 rows.
 - 14 Clocking blocks: test mapping 87/87 ( 100.00% ), execution confirmed 79/87 ( 90.80% ), execution confirmed without Ghost 60/87 ( 68.97% ), interpretation pending 0 rows.
-- 15 Interprocess synchronization and communication: test mapping 88/88 ( 100.00% ), execution confirmed 78/88 ( 88.64% ), execution confirmed without Ghost 47/88 ( 53.41% ), interpretation pending 0 rows.
-- 16 Assertions: test mapping 557/557 ( 100.00% ), execution confirmed 453/557 ( 81.33% ), execution confirmed without Ghost 110/557 ( 19.75% ), interpretation pending 0 rows.
+- 15 Interprocess synchronization and communication: test mapping 88/88 ( 100.00% ), execution confirmed 79/88 ( 89.77% ), execution confirmed without Ghost 47/88 ( 53.41% ), interpretation pending 0 rows.
+- 16 Assertions: test mapping 557/557 ( 100.00% ), execution confirmed 454/557 ( 81.51% ), execution confirmed without Ghost 110/557 ( 19.75% ), interpretation pending 0 rows.
 - 17 Checkers: test mapping 81/81 ( 100.00% ), execution confirmed 55/81 ( 67.90% ), execution confirmed without Ghost 14/81 ( 17.28% ), interpretation pending 0 rows.
-- 18 Constrained random value generation: test mapping 323/323 ( 100.00% ), execution confirmed 276/323 ( 85.45% ), execution confirmed without Ghost 142/323 ( 43.96% ), interpretation pending 0 rows.
+- 18 Constrained random value generation: test mapping 323/323 ( 100.00% ), execution confirmed 279/323 ( 86.38% ), execution confirmed without Ghost 142/323 ( 43.96% ), interpretation pending 0 rows.
 - 19 Functional coverage: test mapping 276/276 ( 100.00% ), execution confirmed 224/276 ( 81.16% ), execution confirmed without Ghost 29/276 ( 10.51% ), interpretation pending 0 rows.
-- 20 Utility system tasks and system functions: test mapping 320/320 ( 100.00% ), execution confirmed 304/320 ( 95.00% ), execution confirmed without Ghost 139/320 ( 43.44% ), interpretation pending 0 rows.
-- 21 Input/output system tasks and system functions: test mapping 382/383 ( 99.74% ), execution confirmed 364/383 ( 95.04% ), execution confirmed without Ghost 228/383 ( 59.53% ), interpretation pending 0 rows.
+- 20 Utility system tasks and system functions: test mapping 320/320 ( 100.00% ), execution confirmed 306/320 ( 95.62% ), execution confirmed without Ghost 139/320 ( 43.44% ), interpretation pending 0 rows.
+- 21 Input/output system tasks and system functions: test mapping 382/383 ( 99.74% ), execution confirmed 367/383 ( 95.82% ), execution confirmed without Ghost 228/383 ( 59.53% ), interpretation pending 0 rows.
 - 22 Compiler directives: test mapping 363/363 ( 100.00% ), execution confirmed 353/363 ( 97.25% ), execution confirmed without Ghost 349/363 ( 96.14% ), interpretation pending 0 rows.
-- 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 229/260 ( 88.08% ), execution confirmed without Ghost 127/260 ( 48.85% ), interpretation pending 0 rows.
-- 24 Programs: test mapping 29/29 ( 100.00% ), execution confirmed 22/29 ( 75.86% ), execution confirmed without Ghost 6/29 ( 20.69% ), interpretation pending 0 rows.
+- 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 230/260 ( 88.46% ), execution confirmed without Ghost 127/260 ( 48.85% ), interpretation pending 0 rows.
+- 24 Programs: test mapping 29/29 ( 100.00% ), execution confirmed 25/29 ( 86.21% ), execution confirmed without Ghost 6/29 ( 20.69% ), interpretation pending 0 rows.
 - 25 Interfaces: test mapping 63/63 ( 100.00% ), execution confirmed 41/63 ( 65.08% ), execution confirmed without Ghost 26/63 ( 41.27% ), interpretation pending 0 rows.
 - 26 Packages: test mapping 44/44 ( 100.00% ), execution confirmed 39/44 ( 88.64% ), execution confirmed without Ghost 35/44 ( 79.55% ), interpretation pending 0 rows.
 - 27 Generate constructs: test mapping 32/32 ( 100.00% ), execution confirmed 28/32 ( 87.50% ), execution confirmed without Ghost 23/32 ( 71.88% ), interpretation pending 0 rows.
@@ -889,7 +898,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 32 Backannotation using the standard delay format: test mapping 128/131 ( 97.71% ), execution confirmed 128/131 ( 97.71% ), execution confirmed without Ghost 65/131 ( 49.62% ), interpretation pending 0 rows.
 - 33 Configuring the contents of a design: test mapping 63/63 ( 100.00% ), execution confirmed 38/63 ( 60.32% ), execution confirmed without Ghost 17/63 ( 26.98% ), interpretation pending 0 rows.
 - 34 Protected envelopes: test mapping 214/214 ( 100.00% ), execution confirmed 5/214 ( 2.34% ), execution confirmed without Ghost 5/214 ( 2.34% ), interpretation pending 0 rows.
-- 35 Direct programming interface: test mapping 143/143 ( 100.00% ), execution confirmed 124/143 ( 86.71% ), execution confirmed without Ghost 85/143 ( 59.44% ), interpretation pending 0 rows.
+- 35 Direct programming interface: test mapping 143/143 ( 100.00% ), execution confirmed 126/143 ( 88.11% ), execution confirmed without Ghost 85/143 ( 59.44% ), interpretation pending 0 rows.
 - 36 Programming language interface ( PLI / VPI ) overview: test mapping 163/163 ( 100.00% ), execution confirmed 150/163 ( 92.02% ), execution confirmed without Ghost 46/163 ( 28.22% ), interpretation pending 0 rows.
 - 37 VPI object model diagrams: test mapping 1757/1757 ( 100.00% ), execution confirmed 1724/1757 ( 98.12% ), execution confirmed without Ghost 74/1757 ( 4.21% ), interpretation pending 0 rows.
 - 38 VPI routine definitions: test mapping 348/348 ( 100.00% ), execution confirmed 330/348 ( 94.83% ), execution confirmed without Ghost 152/348 ( 43.68% ), interpretation pending 0 rows.
@@ -903,9 +912,9 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - E Optional compiler directives: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
 - F Formal semantics of concurrent assertions: test mapping 253/253 ( 100.00% ), execution confirmed 253/253 ( 100.00% ), execution confirmed without Ghost 253/253 ( 100.00% ), interpretation pending 0 rows.
 - G Std package: test mapping 32/32 ( 100.00% ), execution confirmed 30/32 ( 93.75% ), execution confirmed without Ghost 20/32 ( 62.50% ), interpretation pending 0 rows.
-- H DPI C layer: test mapping 223/223 ( 100.00% ), execution confirmed 211/223 ( 94.62% ), execution confirmed without Ghost 131/223 ( 58.74% ), interpretation pending 0 rows.
-- I svdpi.h : test mapping 147/147 ( 100.00% ), execution confirmed 145/147 ( 98.64% ), execution confirmed without Ghost 116/147 ( 78.91% ), interpretation pending 0 rows.
-- J Inclusion of foreign language code: test mapping 16/16 ( 100.00% ), execution confirmed 1/16 ( 6.25% ), execution confirmed without Ghost 1/16 ( 6.25% ), interpretation pending 0 rows.
+- H DPI C layer: test mapping 223/223 ( 100.00% ), execution confirmed 215/223 ( 96.41% ), execution confirmed without Ghost 131/223 ( 58.74% ), interpretation pending 0 rows.
+- I svdpi.h : test mapping 147/147 ( 100.00% ), execution confirmed 146/147 ( 99.32% ), execution confirmed without Ghost 116/147 ( 78.91% ), interpretation pending 0 rows.
+- J Inclusion of foreign language code: test mapping 16/16 ( 100.00% ), execution confirmed 5/16 ( 31.25% ), execution confirmed without Ghost 1/16 ( 6.25% ), interpretation pending 0 rows.
 - K vpi_user.h : test mapping 544/544 ( 100.00% ), execution confirmed 543/544 ( 99.82% ), execution confirmed without Ghost 542/544 ( 99.63% ), interpretation pending 0 rows.
 - L vpi_compatibility.h : test mapping 88/88 ( 100.00% ), execution confirmed 86/88 ( 97.73% ), execution confirmed without Ghost 0/88 ( 0.00% ), interpretation pending 0 rows.
 - M sv_vpi_user.h : test mapping 412/412 ( 100.00% ), execution confirmed 412/412 ( 100.00% ), execution confirmed without Ghost 409/412 ( 99.27% ), interpretation pending 0 rows.
