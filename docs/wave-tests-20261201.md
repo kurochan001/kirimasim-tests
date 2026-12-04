@@ -269,13 +269,32 @@ Records: [kirimasim](../coverage/wave/wave-20261202-kirimasim-4133d0df.json),
 - kirimasim `e8812898f6c5` matched 12 of 13 cases. A terminating space in an escaped FST scope name still reproduces. [Run evidence](../coverage/wave/wave-20261203-kirimasim-e8812898.json) · [kirimasim #147](https://github.com/kurochan001/kirimasim/issues/147)
 - Ghost matched all 13 cases. Icarus Verilog 13.0 matched 8 of 13. The reader and runner unit tests passed all 17 checks, including the comparison with libfst. [Ghost results](../coverage/wave/wave-20261203-ghost.json) · [Icarus results](../coverage/wave/wave-20261203-icarus.json)
 
+<a id="results-2026-12-05"></a>
+
+## Results (2026-12-05)
+
+- kirimasim `402f217b5605` (0.4.1) matched 12 of 13 cases. The escaped FST scope name still keeps its terminating space (kirimasim #147). [Run evidence](../coverage/wave/wave-20261205-kirimasim-402f217b.json)
+- Ghost, build `bab5ba40edd9`, matched all 13 cases. Icarus Verilog 13.0 matched 8 of 13, the same eight as before. The reader and runner unit tests passed all 20 checks with pywellen 0.25.7, including the comparison with libfst. [Ghost results](../coverage/wave/wave-20261205-ghost.json) · [Icarus results](../coverage/wave/wave-20261205-icarus.json)
+
+<a id="surfer-wcp-2026-12-05"></a>
+
+## Surfer and WCP (2026-12-05)
+
+This section checks what a WCP smoke test against a real Surfer needs. Surfer 0.7.0 was run as the Homebrew bottle on macOS arm64. It was also run as the release's Linux x86-64 build, in an Ubuntu 24.04 container under emulation. Its peer was a small TCP listener written for the check, and its input a VCD from Icarus Verilog 13.0. Surfer's WCP definitions were read, but no code was copied: `surfer-wcp/src/proto.rs` and `libsurfer/src/wcp/wcp_handler.rs` at the tag `v0.7.0`.
+
+- `surfer --wcp-initiate PORT` connects to a client that listens on PORT. Each message is a JSON object ended by a NUL byte. The client sends its greeting first, naming the events it handles; Surfer then answers with its own greeting.
+- These commands worked on both platforms. `load` answers `ack` and then sends the event `waveforms_loaded`. `add_variables`, `get_item_list`, `get_item_info`, `set_cursor`, `add_markers`, `set_viewport_range`, `add_scope` and `remove_items` also worked. `shutdown` ends Surfer without an answer. Item ids start at 1, and `get_item_info` names a vector with its declared range, such as `count [3:0]`.
+- Surfer's greeting lists three names that its own parser rejects: `cursor_set`, `clear_item` and `set_viewport_range_to`. The accepted names are `set_cursor`, `remove_items` and `set_viewport_range`. A message that does not parse ends the connection without an error message. `shutdown` is accepted but not listed. A client should use the accepted names, not the greeting's list.
+- Without a display, Surfer stops at start-up. On Linux with neither `DISPLAY` nor `WAYLAND_DISPLAY` set, it panics with exit code 101 (`neither WAYLAND_DISPLAY nor WAYLAND_SOCKET nor DISPLAY is set.`). `surfer server` is not a headless WCP host: it serves a waveform file to a remote Surfer. Under Xvfb, with Mesa's software renderer, the whole sequence above ran as on macOS. A smoke test can therefore run on a Linux machine without a screen if it starts Xvfb first.
+
 <a id="not-covered"></a>
 
 ## Not covered yet
 
 - Neither the Check workflow nor the Nightly runs `tools/run_wave.py`;
   pywellen is not installed there.
-- The later steps of the issue wait for kirimasim: a smoke test of WCP against
-  a real Surfer (P13 M2), after it is confirmed that Surfer can run without a
-  screen, and a comparison of the CDSP bridge's `query_interval` with the FST
-  file of the same run read with wellen (P13 M4).
+- The later steps wait for kirimasim and moved to
+  [#130](https://github.com/kurochan001/kirimasim-tests/issues/130): a smoke test of
+  WCP against a real Surfer (P13 M2), which can run under Xvfb
+  ([above](#surfer-wcp-2026-12-05)), and a comparison of the CDSP bridge's
+  `query_interval` with the FST file of the same run read with wellen (P13 M4).

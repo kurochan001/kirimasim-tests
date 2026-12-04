@@ -242,12 +242,31 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 - kirimasim `e8812898f6c5` は13本中12本が一致しました。FST のエスケープされたスコープ名に末尾の空白が残る問題は再現しました。[実行証跡](../coverage/wave/wave-20261203-kirimasim-e8812898.json)・[kirimasim #147](https://github.com/kurochan001/kirimasim/issues/147)
 - Ghost は13本すべて、Icarus Verilog 13.0 は13本中8本が一致しました。リーダーとランナーの単体テストは、libfst との突き合わせを含む17件すべてが成功しました。[Ghost の結果](../coverage/wave/wave-20261203-ghost.json)・[Icarus の結果](../coverage/wave/wave-20261203-icarus.json)
 
+<a id="results-2026-12-05"></a>
+
+## 結果（2026-12-05）
+
+- kirimasim `402f217b5605`（0.4.1）は13本中12本が一致しました。FST のエスケープされたスコープ名に末尾の空白が残る問題は、まだ再現します（kirimasim #147）。[実行証跡](../coverage/wave/wave-20261205-kirimasim-402f217b.json)
+- Ghost のビルド `bab5ba40edd9` は13本すべて、Icarus Verilog 13.0 は前回と同じ8本が一致しました。リーダーとランナーの単体テストは、pywellen 0.25.7 で、libfst との突き合わせを含む20件すべてが成功しました。[Ghost の結果](../coverage/wave/wave-20261205-ghost.json)・[Icarus の結果](../coverage/wave/wave-20261205-icarus.json)
+
+<a id="surfer-wcp-2026-12-05"></a>
+
+## Surfer と WCP（2026-12-05）
+
+実物の Surfer に対する WCP のスモークテストに何が要るかを確かめました。Surfer 0.7.0 は、macOS arm64 の Homebrew のビルドと、リリースの Linux x86-64 版（Ubuntu 24.04 のコンテナでエミュレーション）で動かしました。相手は、この確認のために書いた小さな TCP の待ち受けで、入力は Icarus Verilog 13.0 の VCD です。Surfer の WCP の定義は読みましたが、コードは写していません。読んだのは、タグ `v0.7.0` の `surfer-wcp/src/proto.rs` と `libsurfer/src/wcp/wcp_handler.rs` です。
+
+- `surfer --wcp-initiate PORT` で、Surfer は PORT で待ち受けているクライアントにつなぎます。メッセージは、NUL バイトで終わる JSON のオブジェクトです。クライアントが先に、扱うイベントを挙げた greeting を送り、Surfer が自分の greeting を返します。
+- 次の命令が両方のプラットフォームで動きました。`load` は `ack` を返し、続けてイベント `waveforms_loaded` を送ります。`add_variables`、`get_item_list`、`get_item_info`、`set_cursor`、`add_markers`、`set_viewport_range`、`add_scope`、`remove_items` も動きました。`shutdown` は返事をせずに Surfer を終わらせます。項目の ID は1から振られ、`get_item_info` はベクタを `count [3:0]` のように宣言した範囲付きの名前で返します。
+- Surfer の greeting が挙げる名前のうち3つは、Surfer 自身の読み取りが受け付けません。`cursor_set`、`clear_item`、`set_viewport_range_to` です。受け付ける名前は `set_cursor`、`remove_items`、`set_viewport_range` です。読めないメッセージを受け取ると、エラーを返さずに接続を切ります。`shutdown` は受け付けますが、一覧にはありません。クライアントは greeting の一覧ではなく、受け付ける名前を使う必要があります。
+- 画面がないと、Surfer は起動の時点で止まります。`DISPLAY` も `WAYLAND_DISPLAY` もない Linux では、終了コード101で panic します（`neither WAYLAND_DISPLAY nor WAYLAND_SOCKET nor DISPLAY is set.`）。`surfer server` は、波形ファイルを別のマシンの Surfer に配るもので、画面なしで WCP を受ける仕組みではありません。Xvfb の下では、Mesa のソフトウェア描画で、上の一連の操作が macOS と同じく動きました。したがって、画面のない Linux のマシンでも、先に Xvfb を起動すればスモークテストを動かせます。
+
 <a id="not-covered"></a>
 
 ## まだ扱っていないこと
 
 - Check ワークフローも Nightly も `tools/run_wave.py` を実行しません。どちらにも pywellen
   を入れていないからです。
-- Issue の後の段階は kirimasim 側を待ちます。1つは、実物の Surfer に対する WCP のスモークテスト
-  （P13 M2）で、Surfer を画面なしで動かせると確かめてから検討します。もう1つは、CDSP ブリッジの
-  `query_interval` の値を、同じ実行の FST を wellen で読んだ値と比べるテスト（P13 M4）です。
+- 後の段階は kirimasim 側を待つもので、[#130](https://github.com/kurochan001/kirimasim-tests/issues/130)
+  に移しました。1つは、実物の Surfer に対する WCP のスモークテスト（P13 M2）で、Xvfb の下で
+  動かせます（[上記](#surfer-wcp-2026-12-05)）。もう1つは、CDSP ブリッジの `query_interval` の値を、
+  同じ実行の FST を wellen で読んだ値と比べるテスト（P13 M4）です。

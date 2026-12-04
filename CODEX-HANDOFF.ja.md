@@ -12,7 +12,7 @@
 ## 現在の状態
 
 - スイート全体は 23,062 本です。IEEE 1800-2023 の 12,332 要求のすべて（100.00%）にテストが対応しています。12月4日の修正で対応付けが外れた4要求は、12月5日に対応付け直しました（[次に行うこと](#次に行うこと)の2）。保存済みの実行で確認できた要求は 11,310 件（91.71%）、うち公開ツールで再現できるのは 6,459 件（52.38%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
-- テスト側の Open Issue は #110 だけです。kirimasim の Surfer 連携（P13 M2/M4）を待っています。[#110](https://github.com/kurochan001/kirimasim-tests/issues/110)
+- テスト側の Open Issue は #130 だけです。kirimasim の Surfer 連携（P13 M2/M4）を待っています。#110 は、前半の2つが終わったので12月5日に閉じ、残りを #130 に移しました。[#130](https://github.com/kurochan001/kirimasim-tests/issues/130)
 - Z3 を有効にした kirimasim `d9d771544d55` で固定シミュレーションテスト 22,791 本を流しました。18,162 一致、4,392 未対応、236 Fail、既知の差異1本です。選択クロステスト 4,519 本はこの内数で、4,103 一致、367 未対応、49 Fail です。[クロスの記録](docs/cross-verification-followup.md)
 - クロスの 49 Fail の内訳は次のとおりです。
   - 分布式 15 本: kirimasim #180 と #187 はクローズ済みです。修正後のビルドで再確認します。
@@ -39,7 +39,7 @@
   - SDF の設定ファイルの上書きは、専用チェッカー `tools/run_sdf_config_override.py` で確かめます。
 - **証跡の更新（`f7619b0e3`、`ffc5ebe39`、`231f8cec4`）:** ランナーの変更で古くなった専用チェッカーとクロス検査の記録を、両シミュレータで流し直しました。kirimasim `d9d771544d55` のクロス検査の結果から、kirimasim #187（Z3 が重み0の値を選ぶ）と #188（config のリセット後に `defparam` が残る）を起票しました。
 - **README の進捗図（`fc03ef00b`）:** 日英の README の冒頭に、要求カバレッジと各シミュレータの Nightly 結果の図（`docs/diagrams/suite-progress.*.svg`）を置きました。
-- **#110 の前提:** Surfer 0.7.0 のヘッドレス `server` は、`--wcp-initiate` で指定した接続先に接続しませんでした。WCP の統合テストには、ビューアを起動できる環境と kirimasim の P13 M2 が要ります。
+- **#130 の前提:** Surfer 0.7.0 の `surfer server` は波形ファイルを配るだけで、WCP は話しません。12月5日に、macOS の Surfer のウィンドウと、Linux の Xvfb の下で、WCP の命令が動くことを確かめました。画面がないと、Surfer は起動の時点で panic します。Surfer の greeting にある名前のうち3つは、Surfer 自身が受け付けません。WCP の統合テストには、Xvfb か画面と、kirimasim の P13 M2 が要ります。[Surfer と WCP](docs/wave-tests-20261201.ja.md#surfer-wcp-2026-12-05)
 
 それ以前の作業は [変更履歴](docs/history.ja.md) と、このファイルの Git の履歴にあります。
 
@@ -64,7 +64,7 @@
 
 ## 未決の判断
 
-- **#110:** kirimasim の P13 M2/M4 と、ビューアを起動できる環境を待っています。[波形の再検証](docs/wave-tests-20261201.ja.md#results-2026-12-03)
+- **#130:** kirimasim の P13 M2/M4 を待っています。12月5日の波形テスト13本は、kirimasim `402f217b` で12本（#147）、監査対象のシミュレータで13本、Icarus 13.0 で8本が一致しました。[波形の再検証](docs/wave-tests-20261201.ja.md#results-2026-12-05)
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
 ## 作業の手順と注意

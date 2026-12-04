@@ -12,7 +12,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 ## Current state
 
 - The suite contains 23,062 tests. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design; the four that lost their mapping in the December 4 fixes were mapped again on December 5 (item 2 of [Next steps](#next-steps)). Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,459 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
-- The only open suite issue is #110. It waits for kirimasim's Surfer integration (P13 M2 and M4). [#110](https://github.com/kurochan001/kirimasim-tests/issues/110)
+- The only open suite issue is #130. It waits for kirimasim's Surfer integration (P13 M2 and M4). #110 was closed on December 5 after its first two parts were done, and its last part moved to #130. [#130](https://github.com/kurochan001/kirimasim-tests/issues/130)
 - kirimasim `d9d771544d55`, built with Z3, ran the 22,791 fixed simulation tests: 18,162 pass, 4,392 unsupported, 236 fail and one known difference. The total includes the 4,519 selected cross tests, with 4,103 pass, 367 unsupported and 49 fail. [Cross record](docs/cross-verification-followup.en.md)
 - The 49 cross failures break down as follows.
   - 15 distribution cases: kirimasim #180 and #187 are closed. Recheck them on a build with the fixes.
@@ -39,7 +39,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
   - The SDF configuration file override is checked by the dedicated checker `tools/run_sdf_config_override.py`.
 - **Evidence refresh (`f7619b0e3`, `ffc5ebe39`, `231f8cec4`):** the dedicated checker and cross records that the runner changes made stale were rerun on both simulators. From the cross run on kirimasim `d9d771544d55`, kirimasim #187 (Z3 selects zero-weight values) and #188 (`defparam` survives a config reset) were filed.
 - **README progress diagram (`fc03ef00b`):** both READMEs now open with a diagram of requirement coverage and each simulator's Nightly results (`docs/diagrams/suite-progress.*.svg`).
-- **Prerequisite for #110:** the headless `server` of Surfer 0.7.0 did not connect to the address given with `--wcp-initiate`. A WCP integration test needs an environment that can start the viewer, and kirimasim P13 M2.
+- **Prerequisite for #130:** `surfer server` in Surfer 0.7.0 only serves a waveform file and does not speak WCP. On December 5, the WCP commands worked with the Surfer window on macOS and under Xvfb on Linux; without a display, Surfer panics at start-up. Three names in Surfer's greeting are not accepted by its parser. A WCP integration test needs Xvfb or a screen, and kirimasim P13 M2. [Surfer and WCP](docs/wave-tests-20261201.md#surfer-wcp-2026-12-05)
 
 Earlier work is in the [history](docs/history.md) and in the Git history of this file.
 
@@ -64,7 +64,7 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 ## Open decisions
 
-- **#110:** waits for kirimasim P13 M2 and M4, and an environment that can start the viewer. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-03)
+- **#130:** waits for kirimasim P13 M2 and M4. On December 5 the 13 waveform tests gave 12/13 on kirimasim `402f217b` (#147), 13/13 on the audited simulator and 8/13 on Icarus 13.0. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-05)
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
 ## Procedure and cautions
