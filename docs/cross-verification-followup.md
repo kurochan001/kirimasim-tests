@@ -2,10 +2,14 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-2026-12-02（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
+2026-12-04（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
 既知の不一致の修正、未対応の整理、要精査の章対の確認の順に進めています。
 
-現在の全クロス選択は113モデル・4,519件で、kirimasim `91df496c2005` で4,047 pass・411 unsupported・61 failです。駆動方法を修正したUDPの25件はすべて一致しました。同じ入力の28件が未対応から一致へ、型付きmailboxの27件と連想配列照会の18件が未対応から不一致へ変わりました。 [全クロスのローカル選択](../coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
+現在の全クロス選択113モデル・4,519件を、既定のZ3有効設定でビルドしたkirimasim `d9d771544d55` で再実行しました。4,103件一致、367件未対応、49件不一致でした。Z3無効の `e8812898f6c5` と全入力のハッシュは同じです。型付きmailboxの27件と制約の4件が一致に変わり、分布式の8件は未対応から不一致に変わりました。 [今回の実行](../coverage/interaction-results/full-20261204-kirimasim-d9d77154-z3.json) · [比較元](../coverage/interaction-results/full-20261204-kirimasim-e8812898-vectored-setup.json) · [mailbox修正](https://github.com/kurochan001/kirimasim/issues/150)
+
+不一致のうち分布式の15件では、全重みが0となる場合の誤った成功や、正の重みがある場合にも重み0の値が選ばれることを確認しました。残りは連想配列照会18件、configのリセット4件、virtual interface経由の呼び出し8件、パラメータ付きprogramの暗黙展開4件です。 [全重み0](https://github.com/kurochan001/kirimasim/issues/180) · [Z3での重み0の選択](https://github.com/kurochan001/kirimasim/issues/187) · [配列照会](https://github.com/kurochan001/kirimasim/issues/151) · [config](https://github.com/kurochan001/kirimasim/issues/188) · [virtual interface](https://github.com/kurochan001/kirimasim/issues/149) · [program](https://github.com/kurochan001/kirimasim/issues/132)
+
+12月2日のkirimasim `91df496c2005` では4,047 pass・411 unsupported・61 failでした。駆動方法を修正したUDPの25件はすべて一致しました。同じ入力の28件が未対応から一致へ、型付きmailboxの27件と連想配列照会の18件が未対応から不一致へ変わりました。 [全クロスのローカル選択](../coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
 
 一つ前の4,519件はkirimasim `7881392117fa` で4,019 pass・484 unsupported・16 failです。内訳はconfigの4件、パラメータを持つ入れ子のprogramを暗黙にインスタンス化しない4件、virtual interfaceを通して呼んだinterfaceのサブルーチンの8件です。 [保存実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) · [virtual interfaceの経路](#program-interface-virtual-route-20261202) · [kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)
 

@@ -2,11 +2,15 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-Updated on 2026-12-02 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
+Updated on 2026-12-04 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
 and selected models while addressing known failures, inventorying unsupported mechanisms
 and reviewing unexamined chapter pairs, in that order.
 
-The current complete selection of 113 models and 4,519 cases records 4,047 pass, 411 unsupported and 61 failures on kirimasim `91df496c2005`. All 25 UDP cases match after the driver correction. Among the cases with identical inputs that were previously unsupported, 28 pass and 45 fail. The 45 failures cover 27 typed mailbox cases and 18 associative-array query cases. [Complete local selection](../coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
+The complete selection of 113 models and 4,519 cases recorded 4,103 passes, 367 unsupported cases and 49 failures on kirimasim `d9d771544d55`, built with Z3 enabled by default. All input hashes match the run on `e8812898f6c5` with Z3 disabled. All 27 typed mailbox cases and four constraint cases now pass. Eight distribution-expression cases changed from unsupported to failing. [Current run](../coverage/interaction-results/full-20261204-kirimasim-d9d77154-z3.json) · [Comparison run](../coverage/interaction-results/full-20261204-kirimasim-e8812898-vectored-setup.json) · [Mailbox fix](https://github.com/kurochan001/kirimasim/issues/150)
+
+The 15 distribution-expression failures include successful randomization with all weights zero and selection of zero-weight values when positive-weight values are available. The remaining failures cover 18 associative-array queries, four configuration resets, eight calls through virtual interfaces and four implicit parameterized program instances. [All weights zero](https://github.com/kurochan001/kirimasim/issues/180) · [Z3 selects zero-weight alternatives](https://github.com/kurochan001/kirimasim/issues/187) · [Array queries](https://github.com/kurochan001/kirimasim/issues/151) · [Configuration reset](https://github.com/kurochan001/kirimasim/issues/188) · [Virtual interfaces](https://github.com/kurochan001/kirimasim/issues/149) · [Program instances](https://github.com/kurochan001/kirimasim/issues/132)
+
+The December 2 run on kirimasim `91df496c2005` recorded 4,047 pass, 411 unsupported and 61 failures. All 25 UDP cases match after the driver correction. Among the cases with identical inputs that were previously unsupported, 28 pass and 45 fail. The 45 failures cover 27 typed mailbox cases and 18 associative-array query cases. [Complete local selection](../coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
 
 The previous 4,519-case run on kirimasim `7881392117fa` recorded 4,019 pass, 484 unsupported and 16 failures. These were four config cases, four nested programs with parameters that kirimasim does not instantiate implicitly, and eight interface subroutines called through a virtual interface. [Saved run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) · [Virtual interface route](#program-interface-virtual-route-20261202) · [kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)
 
