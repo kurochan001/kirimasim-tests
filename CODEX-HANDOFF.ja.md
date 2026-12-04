@@ -47,7 +47,7 @@
 
 1. **12月5日の Nightly を確かめる。** 12月4日の変更を含む最初の Nightly です。
    - 監査対象のシミュレータで、ライブラリマップ 16 本、別コンパイル 2 本、SDF の設定ファイルの判定を見ます。非公開 Issue #4126〜#4128 の修正が Nightly のビルドで効いているかを確かめます。
-   - 負のタイミング検査の 19 本は、`GHOST_PROFILE` に `negative_timing_arguments` がないため、未対応と記録される見込みです（[未決の判断](#未決の判断)）。
+   - 負のタイミング検査の 19 本と無効時の対照を見ます。12月4日 23:24 JST に、所有者の承認を得て `GHOST_PROFILE` シークレットに `negative_timing_arguments` を加えました。対照を通って判定されるかを確かめます。
    - kirimasim の結果を、ローカルの `d9d771544d55` の全件実行と比べます。
 2. **対応付けが外れた4要求にテストを用意する。**
    - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS`: #125 の修正（`6a2c2eff1`）で、VCD のテストが対象ビットをスカラー経由で出す形に変わり、外れました。ベクタのネットのビットを個別にダンプすることを、移植可能な形で確かめるテストが要ります。
@@ -65,7 +65,6 @@
 
 ## 未決の判断
 
-- **`GHOST_PROFILE` シークレットの更新:** Nightly で負のタイミング検査を実行するには、プロファイルに `negative_timing_arguments` が要ります。候補は `out/issue-continuation-20261204/candidate-negative-profile.json`（非公開）で、現在のシークレット（12月1日更新）との違いはこの項目だけです。シークレットの変更には所有者の承認が要ります。
 - **#110:** kirimasim の P13 M2/M4 と、ビューアを起動できる環境を待っています。[波形の再検証](docs/wave-tests-20261201.ja.md#results-2026-12-03)
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
@@ -101,7 +100,7 @@
   - `kirimasim-d9d-full.json`: kirimasim `d9d771544d55` の全件実行
   - `ghost-latest-full.json`: 監査対象のシミュレータの全件実行（非公開）
   - `icarus-final-suite.log`: Icarus 13.0 の全件実行
-  - `candidate-negative-profile.json`: 負のタイミング検査の引数を加えたプロファイル（非公開）
+  - `candidate-negative-profile.json`: 負のタイミング検査の引数を加えたプロファイル（非公開）。12月4日に `GHOST_PROFILE` シークレットへ登録した内容です。シークレットの変更には所有者の承認が要ります。
   - `surfer-headless/`: Surfer 0.7.0 での WCP の確認
 - `out/ghost-differ59-20261204/`: 59 Differ の再実行、対照、最小例（非公開）
 - `../kirimasim-tests-work/kirimasim-main-d9d77154-20261204/build/release/src/driver/kirimasim`: 12月4日の全件実行に使ったバイナリです。新しい版で再確認するときは `kirimasim --version` を記録し、別の出力先に保存します。

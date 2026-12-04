@@ -47,7 +47,7 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 1. **Check the December 5 Nightly.** It is the first Nightly with the December 4 changes.
    - On the audited simulator, look at the 16 library map tests, the two separate compilation tests and the SDF configuration file test. They show whether the fixes for private issues #4126 to #4128 work in the Nightly build.
-   - The 19 negative timing tests are expected to be recorded as unsupported, because `GHOST_PROFILE` has no `negative_timing_arguments` (see [Open decisions](#open-decisions)).
+   - Look at the 19 negative timing tests and the control with the checks disabled. With the owner's approval, `negative_timing_arguments` was added to the `GHOST_PROFILE` secret at 23:24 JST on December 4. Check that the tests pass the control and get a verdict.
    - Compare the kirimasim results with the local full run on `d9d771544d55`.
 2. **Write tests for the four requirements that lost their mapping.**
    - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS` lost its mapping in the fix for #125 (`6a2c2eff1`), when the VCD test started dumping the selected bit through a scalar. It needs a portable test that dumps individual bits of a vector net.
@@ -65,7 +65,6 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 ## Open decisions
 
-- **Updating the `GHOST_PROFILE` secret:** Nightly runs the negative timing tests only if the profile has `negative_timing_arguments`. The candidate is `out/issue-continuation-20261204/candidate-negative-profile.json` (private). It differs from the current secret (updated on December 1) in that entry only. Changing the secret needs the owner's approval.
 - **#110:** waits for kirimasim P13 M2 and M4, and an environment that can start the viewer. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-03)
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
@@ -101,7 +100,7 @@ These are outside the repository or ignored by Git.
   - `kirimasim-d9d-full.json`: the full run on kirimasim `d9d771544d55`
   - `ghost-latest-full.json`: the full run on the audited simulator (private)
   - `icarus-final-suite.log`: the full run on Icarus 13.0
-  - `candidate-negative-profile.json`: the profile with the negative timing arguments (private)
+  - `candidate-negative-profile.json`: the profile with the negative timing arguments (private). This is what the `GHOST_PROFILE` secret holds since December 4. Changing the secret needs the owner's approval.
   - `surfer-headless/`: the WCP check with Surfer 0.7.0
 - `out/ghost-differ59-20261204/`: reruns, controls and minimal reproducers for the 59 Differ results (private)
 - `../kirimasim-tests-work/kirimasim-main-d9d77154-20261204/build/release/src/driver/kirimasim` is the binary used for the December 4 full run. For a rerun on a new build, record `kirimasim --version` and save the results separately.
