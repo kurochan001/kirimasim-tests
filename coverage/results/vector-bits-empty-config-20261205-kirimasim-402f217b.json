@@ -1,0 +1,20 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.1 (commit 402f217b5605), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch21/test_vcd_vector_net_bits_keep_declared_indices": {
+   "status": "pass",
+   "inputs_sha256": "a74268f1fc74380db8ad96bcf8a103da59beca91e1ceeefb18cc45a0931cb7e9"
+  },
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "unsupported",
+   "reason": "system task $sdf_annotate (not implemented yet)",
+   "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48"
+  }
+ },
+ "generated_at": "2026-12-04T21:27:28.074821+00:00",
+ "runner_sha256": "d5a008019e808a687dc2cba7213a5ded4600ee31bff4ff0d23cd48b2afc572d9",
+ "runner_changed": false,
+ "configuration": {}
+}

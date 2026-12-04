@@ -1,0 +1,23 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch21/test_vcd_vector_net_bits_keep_declared_indices": {
+   "status": "known",
+   "reason": "output differs: line 1 is '-Info: tests/ch21/test_vcd_vector_net_bits_keep_declared_...', expected 'bus[7] 1=0 3=1 7=0'",
+   "inputs_sha256": "a74268f1fc74380db8ad96bcf8a103da59beca91e1ceeefb18cc45a0931cb7e9"
+  },
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'default mtm_spec: same delay 1, a member of the triple 0', expected 'default mtm_spec: same delay 1, a member of the triple 1'",
+   "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48"
+  }
+ },
+ "generated_at": "2026-12-04T21:27:44.945416+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

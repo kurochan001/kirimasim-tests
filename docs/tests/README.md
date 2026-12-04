@@ -30,7 +30,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 18 | [Constrained random value generation](ch18.md) | 303 | 57 |
 | 19 | [Functional coverage](ch19.md) | 260 | 50 |
 | 20 | [Utility system tasks and system functions](ch20.md) | 1060 | 730 |
-| 21 | [Input/output system tasks and system functions](ch21.md) | 1293 | 1020 |
+| 21 | [Input/output system tasks and system functions](ch21.md) | 1294 | 1020 |
 | 22 | [Compiler directives](ch22.md) | 1332 | 1206 |
 | 23 | [Modules and hierarchy](ch23.md) | 624 | 337 |
 | 24 | [Programs](ch24.md) | 235 | 181 |
@@ -41,7 +41,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 29 | [User-defined primitives](ch29.md) | 148 | 61 |
 | 30 | [Specify blocks](ch30.md) | 74 ||
 | 31 | [Timing checks](ch31.md) | 92 ||
-| 32 | [Backannotation using the standard delay format](ch32.md) | 79 | 18 |
+| 32 | [Backannotation using the standard delay format](ch32.md) | 80 | 18 |
 | 33 | [Configuring the contents of a design](ch33.md) | 112 | 41 |
 | 34 | [Protected envelopes](ch34.md) | 59 ||
 | 35 | [Direct programming interface](ch35.md) | 488 | 288 |

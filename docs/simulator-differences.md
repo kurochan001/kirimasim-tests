@@ -1787,3 +1787,9 @@ In `ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments`,
 ## String methods on array elements and structure members (2026-12-02)
 
 In `ch6/test_string_methods_on_array_elements_and_structure_members`, Icarus Verilog 13.0 rejects `putc` called on an element of a string array as an enable of an unknown task, and Verilator 5.054 stops with an internal error (`AstNode is not of expected type, but instead has type 'ARRAYSEL'`) on the same call. §6.16 lets the string methods apply to any string expression with the dot notation, and §6.16.2 has `putc` replace a character of its receiver. Icarus Verilog 13.0 also has no unpacked structures. [Test](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv)
+
+<a id="string-conditional-method-result-20261205"></a>
+
+## Conditional operator with a string method result (2026-12-05)
+
+While `ch21/test_vcd_vector_net_bits_keep_declared_indices` was being written, Icarus Verilog 13.0 stopped on an internal assertion (`draw_eval_vec4`, `eval_vec4.c` line 1360) when one operand of the conditional operator was the result of a string method, as in `name = open < 0 ? reference : reference.substr(0, open - 1);` with `reference` and `name` of type `string`. Both operands are `string`, so the operator yields that type (§11.4.11, §6.16.8). The test uses `if`–`else` instead, and no test of the suite shows the failure; this is an observation, not a counted difference. kirimasim 402f217b runs the same statement.

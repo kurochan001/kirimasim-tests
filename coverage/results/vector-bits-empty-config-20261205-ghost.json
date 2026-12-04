@@ -1,0 +1,24 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build bab5ba40edd9",
+ "tests": {
+  "ch21/test_vcd_vector_net_bits_keep_declared_indices": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "a74268f1fc74380db8ad96bcf8a103da59beca91e1ceeefb18cc45a0931cb7e9"
+  },
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "pass",
+   "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48"
+  }
+ },
+ "generated_at": "2026-12-04T21:28:00.095963+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "bab5ba40edd94ef432735d402bd94c954f4ce8f319edaf62dd75730ed6e9714b",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": false
+ }
+}

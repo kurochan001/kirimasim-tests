@@ -11,7 +11,7 @@
 
 ## 現在の状態
 
-- スイート全体は 23,060 本です。IEEE 1800-2023 の 12,332 要求のうち、12,328 件（99.97%）にテストが対応しています。残る4件は、12月4日の修正で対応付けが外れた要求です（[次に行うこと](#次に行うこと)の2）。保存済みの実行で確認できた要求は 11,308 件（91.70%）、うち公開ツールで再現できるのは 6,458 件（52.37%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
+- スイート全体は 23,062 本です。IEEE 1800-2023 の 12,332 要求のすべて（100.00%）にテストが対応しています。12月4日の修正で対応付けが外れた4要求は、12月5日に対応付け直しました（[次に行うこと](#次に行うこと)の2）。保存済みの実行で確認できた要求は 11,310 件（91.71%）、うち公開ツールで再現できるのは 6,459 件（52.38%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
 - テスト側の Open Issue は #110 だけです。kirimasim の Surfer 連携（P13 M2/M4）を待っています。[#110](https://github.com/kurochan001/kirimasim-tests/issues/110)
 - Z3 を有効にした kirimasim `d9d771544d55` で固定シミュレーションテスト 22,791 本を流しました。18,162 一致、4,392 未対応、236 Fail、既知の差異1本です。選択クロステスト 4,519 本はこの内数で、4,103 一致、367 未対応、49 Fail です。[クロスの記録](docs/cross-verification-followup.md)
 - クロスの 49 Fail の内訳は次のとおりです。
@@ -49,10 +49,9 @@
    - 監査対象のシミュレータで、ライブラリマップ 16 本、別コンパイル 2 本、SDF の設定ファイルの判定を見ます。非公開 Issue #4126〜#4128 の修正が Nightly のビルドで効いているかを確かめます。
    - 負のタイミング検査の 19 本と無効時の対照を見ます。12月4日 23:24 JST に、所有者の承認を得て `GHOST_PROFILE` シークレットに `negative_timing_arguments` を加えました。対照を通って判定されるかを確かめます。
    - kirimasim の結果を、ローカルの `d9d771544d55` の全件実行と比べます。
-2. **対応付けが外れた4要求にテストを用意する。**
-   - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS`: #125 の修正（`6a2c2eff1`）で、VCD のテストが対象ビットをスカラー経由で出す形に変わり、外れました。ベクタのネットのビットを個別にダンプすることを、移植可能な形で確かめるテストが要ります。
-   - `SV2023-32.9-EXTRACT-SDF-CONFIG-FILE`、`-SDF-SCALE-FACTORS`、`-SDF-SCALE-TYPE`: `3954447b3` で外れました。設定ファイルの上書きのテストは、専用チェッカーのフィクスチャ（`tools/fixtures/sdf_config/`）に移っています。`tests/ch32/test_sdf_scale_type_members.sv` と `test_sdf_mtm_spec.sv` の対応付けも同じコミットで外れていますが、理由は未確認です。
-   - どちらも、テストを足したら `coverage/behaviors.json` に対応付け、テスト設計を 100% に戻します。
+2. **12月5日に完了: 対応付けが外れた4要求を対応付け直した**（[#129](https://github.com/kurochan001/kirimasim-tests/issues/129)）。
+   - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS` と `-VAR-COMMAND` には `tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv` を対応付けました。Icarus Verilog 13.0 と kirimasim `402f217b` は合格です。監査対象のシミュレータは、すべてのベクタの範囲を `[N-1:0]` と書くため不合格です（非公開 Issue #4131）。修正が入ったら確かめます。
+   - `SV2023-32.9-EXTRACT-SDF-CONFIG-FILE` には、新しい `tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv` を対応付けました。監査対象のシミュレータは合格です。`-SDF-SCALE-FACTORS` と `-SDF-SCALE-TYPE` には、`test_sdf_scale_type_members.sv`、`test_sdf_mtm_spec.sv`（倍率のみ）と新しいテストを対応付け直しました。§32.9 は設定ファイルの書式を定めていないため、設定ファイル自身の指定を引数が上書きする部分は移植可能な形では確かめていないことを、観察文に明記しています。その部分は `tools/run_sdf_config_override.py` が検査します。
 3. **kirimasim の新しい `main` で確かめる。**
    - kirimasim では P5 の作業が `main` に入る予定です（v0.4.1）。入ったら、別の場所にビルドして全件とクロス選択を流します。
    - #151 の修正（`d1659190`）は、`tests/gen/ch20/test_gen_cross_assocquery_*.sv` の 18 本と `tests/ch20/test_associative_array_query_functions.sv` で確かめます。

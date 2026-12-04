@@ -248312,7 +248312,37 @@
       "acceptance": "Individual vector net bits may be dumped individually.",
       "source_note": "IEEE 1800-2023 21.7.2.3; complete own-body source review, blocks B022. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "permission",
-      "checks": [],
+      "checks": [
+        {
+          "test": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+          "observation": "降順の bus [7:4] と昇順の asc [2:5] のベクタネットを $dumpvars で名指してダンプし、VCD を読み戻す。ネット全体を一つの宣言にした形と、bus [7] のようにビットごとに宣言した形のどちらも受け付け、各ビットの変化を宣言した添字の下で時刻=値として取り出す。手書きの VCD で、ビットごとの形と名前だけの形が同じ出力になることを確認した。 区別: ビットごとの宣言を読み取れない、または添字を取り違える実装や読み手では、該当するビットが missing になるか、別のビットの遷移が並ぶ。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a74268f1fc74380db8ad96bcf8a103da59beca91e1ceeefb18cc45a0931cb7e9",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+              "contains": "  wire [7:4] bus = drive;"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+              "contains": "    #1 $dumpvars(0, bus, asc);"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+              "contains": "        if ($sscanf(bracketed, \"%d\", msb) != 1) return;"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.expected",
+              "contains": "bus[6] 1=0 5=1 9=0"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.expected",
+              "contains": "asc[4] 1=0 5=1 9=0"
+            }
+          ]
+        }
+      ],
       "source_spans": [
         {
           "section": "21.7.2.3",
@@ -248727,6 +248757,31 @@
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
               "contains": "the module scope is named: 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+          "observation": "$var の msb と lsb の添字を、0 でない添字の降順 [7:4] と昇順 [2:5] のネットについて宣言どおりに読む。asc[2] から asc[5] は drive[4] から drive[7] を写すので、範囲の向きを取り違えると bus と asc の遷移が入れ替わる。 区別: 宣言にかかわらず [N-1:0] を書く実装では、bus のビットがすべて missing になる。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a74268f1fc74380db8ad96bcf8a103da59beca91e1ceeefb18cc45a0931cb7e9",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+              "contains": "  wire [2:5] asc = {drive[4], drive[5], drive[6], drive[7]};"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv",
+              "contains": "        pos_of[slot(name, index)] = msb >= lsb ? index - lsb : lsb - index;"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.expected",
+              "contains": "bus[7] 1=0 3=1 7=0"
+            },
+            {
+              "file": "tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.expected",
+              "contains": "asc[5] 1=0 3=1 7=0"
             }
           ]
         }
@@ -359210,7 +359265,37 @@
       "acceptance": "Optional config-file character string selects detailed annotation configuration.",
       "source_note": "IEEE 1800-2023 32.9; complete own-body source review, blocks B008. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [],
+      "checks": [
+        {
+          "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+          "observation": "config_file を省略した呼出しと、指定を一つも書かない空の設定ファイルを名指した同じ呼出しを、既定の mtm_spec、MINIMUM、倍率付きの TYPICAL、FROM_MINIMUM 付きの MAXIMUM、ログファイル付きの MAXIMUM の5組で比べ、同じ遅延になることを確かめる。既定の TOOL_CONTROL の組は、値が三つ組のいずれかで、二つが等しいことだけを見る。§32.9 は設定ファイルの書式を定めていないため、設定ファイルが詳細な制御を選ぶ部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 設定ファイルの引数を位置として扱わない実装や、空の設定ファイルで注釈を変える実装では、組の値が食い違う。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48",
+          "evidence": [
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "    $sdf_annotate(\"empty_config.sdf\", w3, \"empty_config.cfg\", , \"MINIMUM\");"
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "    $sdf_annotate(\"empty_config.sdf\", w9, \"empty_config.cfg\", \"empty_config_named.log\","
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "default mtm_spec: same delay 1, a member of the triple 1"
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "MINIMUM: omitted 2, empty file 2"
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "MAXIMUM, log file: omitted 5, empty file 5"
+            }
+          ]
+        }
+      ],
       "source_spans": [
         {
           "section": "32.9",
@@ -359392,13 +359477,94 @@
       "acceptance": "The scale-factor character string supplies minimum/typical/maximum multipliers, defaults to 1.0:1.0:1.0 and overrides configuration SCALE_FACTORS.",
       "source_note": "IEEE 1800-2023 32.9; complete own-body source review, blocks B017. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [],
+      "checks": [
+        {
+          "test": "tests/ch32/test_sdf_scale_type_members.sv",
+          "observation": "異なる三つの倍率を最小、標準、最大の値へ独立に適用する結果を確かめる。",
+          "reviewed_on": "2026-11-24",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "evidence": [
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.sv",
+              "contains": "\"2.0:3.0:4.0\""
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.expected",
+              "contains": "w1, MINIMUM, default scale_type: 4"
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.expected",
+              "contains": "w2, TYPICAL, default scale_type: 9"
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.expected",
+              "contains": "w3, MAXIMUM, default scale_type: 20"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch32/test_sdf_mtm_spec.sv",
+          "observation": "係数の引数を省略した最小と最大の選択で元の遅延を維持し、新規の標準値の検査と合わせて既定の倍率を照合する。",
+          "reviewed_on": "2026-11-24",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "584940a70903bf6a56ab6d1960abf8aa2f9df54f79d71b6673b5f85064b636fc",
+          "evidence": [
+            {
+              "file": "tests/ch32/test_sdf_mtm_spec.sv",
+              "contains": "p1, , , \"MINIMUM\""
+            },
+            {
+              "file": "tests/ch32/test_sdf_mtm_spec.sv",
+              "contains": "p2, , , \"MAXIMUM\""
+            },
+            {
+              "file": "tests/ch32/test_sdf_mtm_spec.expected",
+              "contains": "12: y1=1 y2=0"
+            },
+            {
+              "file": "tests/ch32/test_sdf_mtm_spec.expected",
+              "contains": "16: y1=1 y2=1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+          "observation": "空の設定ファイルを名指した呼出しでも、引数の倍率 2.0:3.0:4.0 が TYPICAL の 3 に掛かって 9 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の引数を捨てる実装では、9 と 3 が並ぶ。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48",
+          "evidence": [
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "    $sdf_annotate(\"empty_config.sdf\", w5, \"empty_config.cfg\", , \"TYPICAL\", \"2.0:3.0:4.0\");"
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "TYPICAL, factors: omitted 9, empty file 9"
+            }
+          ]
+        }
+      ],
       "source_spans": [
         {
           "section": "32.9",
           "blocks": [
             "B017"
           ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "independent-members-and-default-portable",
+          "tests": [
+            "tests/ch32/test_sdf_scale_type_members.sv",
+            "tests/ch32/test_sdf_mtm_spec.sv",
+            "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv"
+          ],
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "observation": "三つの倍率を最小・標準・最大の各値に独立に掛けること、倍率を省略すると 1.0:1.0:1.0 として元の遅延が残ること、空の設定ファイルを名指しても引数の倍率が使われることを、三つのテストで確かめる。§32.9 は設定ファイルの書式を定めていないため、設定ファイルに書いた指定を引数が上書きする部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 倍率を一つだけ全値に掛ける、省略時に倍率を変える、または設定ファイルを名指すと引数を捨てる実装は、いずれかのテストで不合格になる。"
         }
       ]
     },
@@ -359410,13 +359576,76 @@
       "acceptance": "The optional scale-type string chooses the base triple members for scaling and overrides configuration SCALE_TYPE.",
       "source_note": "IEEE 1800-2023 32.9; complete own-body source review, blocks B018. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [],
+      "checks": [
+        {
+          "test": "tests/ch32/test_sdf_scale_type_members.sv",
+          "observation": "最小、標準、最大の各選択について四通りの基準値の決め方を比較する。",
+          "reviewed_on": "2026-11-24",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "evidence": [
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.sv",
+              "contains": "\"FROM_MINIMUM\""
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.sv",
+              "contains": "\"FROM_TYPICAL\""
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.sv",
+              "contains": "\"FROM_MAXIMUM\""
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.expected",
+              "contains": "w7, MAXIMUM, FROM_MINIMUM: 8"
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.expected",
+              "contains": "w10, MAXIMUM, FROM_TYPICAL: 12"
+            },
+            {
+              "file": "tests/ch32/test_sdf_scale_type_members.expected",
+              "contains": "w13, MAXIMUM, FROM_MAXIMUM, all arguments: 20"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+          "observation": "空の設定ファイルを名指した呼出しでも、引数の FROM_MINIMUM が最小値 2 に MAXIMUM の倍率 4 を掛けて 8 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の種類の引数を捨てる実装では、8 と 20 が並ぶ。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48",
+          "evidence": [
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "    $sdf_annotate(\"empty_config.sdf\", w7, \"empty_config.cfg\", , \"MAXIMUM\", \"2.0:3.0:4.0\","
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "MAXIMUM, FROM_MINIMUM: omitted 8, empty file 8"
+            }
+          ]
+        }
+      ],
       "source_spans": [
         {
           "section": "32.9",
           "blocks": [
             "B018"
           ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "triple-member-selection-portable",
+          "tests": [
+            "tests/ch32/test_sdf_scale_type_members.sv",
+            "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv"
+          ],
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "observation": "FROM_MTM・FROM_MINIMUM・FROM_TYPICAL・FROM_MAXIMUM のすべての選択を最小・標準・最大の注釈と組み合わせ、空の設定ファイルを名指しても引数の選択が使われることを、二つのテストで確かめる。§32.9 は設定ファイルの書式を定めていないため、設定ファイルの SCALE_TYPEを引数が上書きする部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 倍率の種類を無視する、または設定ファイルを名指すと引数を捨てる実装は、どちらかのテストで不合格になる。"
         }
       ]
     },

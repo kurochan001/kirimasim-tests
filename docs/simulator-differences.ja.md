@@ -1786,3 +1786,9 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 ## 配列の要素と構造体のメンバーへの文字列メソッド（2026-12-02）
 
 `ch6/test_string_methods_on_array_elements_and_structure_members`で、Icarus Verilog 13.0は文字列の配列の要素に対する`putc`を未知のtaskの呼出しとして拒み、Verilator 5.054は同じ呼出しで内部エラー（`AstNode is not of expected type, but instead has type 'ARRAYSEL'`）を出して止まります。§6.16は文字列のメソッドをドット記法で任意の文字列の式に適用でき、§6.16.2の`putc`は受け手の1文字を置き換えます。Icarus Verilog 13.0はアンパック構造体にも未対応です。[テスト](../tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv)
+
+<a id="string-conditional-method-result-20261205"></a>
+
+## 文字列メソッドの結果を取る条件演算子（2026-12-05）
+
+`ch21/test_vcd_vector_net_bits_keep_declared_indices`を書く途中で、Icarus Verilog 13.0は、条件演算子の片方のオペランドが文字列メソッドの結果のとき、内部の表明（`draw_eval_vec4`、`eval_vec4.c`の1360行）で止まりました。例は、`reference`と`name`が`string`型の`name = open < 0 ? reference : reference.substr(0, open - 1);`です。両方のオペランドが`string`なので、演算子はその型の値を返します（§11.4.11、§6.16.8）。テストは代わりに`if`–`else`を使っており、この失敗を示すテストはスイートにありません。差異として数えない観察です。kirimasim 402f217bは同じ文を実行します。

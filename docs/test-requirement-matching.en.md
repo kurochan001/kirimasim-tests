@@ -6,7 +6,7 @@
 
 [Requirement-coverage aggregation](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](../coverage/test-matching/) / [Content check errors](existing-test-matching-review-20261022.en.md)
 
-The reference candidates are listed from the citation section for all 23060 tests. The test which has registered the demand response based on stimulus and expected result is 7442 tests, and the test which is not registered is 15618 tests.
+The reference candidates are listed from the citation section for all 23062 tests. The test which has registered the demand response based on stimulus and expected result is 7444 tests, and the test which is not registered is 15618 tests.
 
 The mapping based on the verification content of all tests is not complete. The list of candidates is an automatic process and does not represent approval of the match. The number of registered units is the number of units that correspond to at least one requirement, and not the number of completed verification of each test. Multiple observations of one test and the response of another test verifying the same requirement are recorded in sequence.
 
@@ -57,7 +57,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch18 : All 303 tests, registered 211 tests, unregistered 92 tests.
 - ch19 : All 260 tests, registered 190 tests, unregistered 70 tests.
 - ch20 : All 1060 tests, registered 155 tests, unregistered 905 tests.
-- ch21 : All 1293 tests, registered 188 tests, unregistered 1105 tests.
+- ch21 : All 1294 tests, registered 189 tests, unregistered 1105 tests.
 - ch22 : All 1332 tests, registered 1159 tests, unregistered 173 tests.
 - ch23 : All 624 tests, registered 216 tests, unregistered 408 tests.
 - ch24 : All 235 tests, registered 43 tests, unregistered 192 tests.
@@ -68,7 +68,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch29 : All 148 tests, registered 62 tests, unregistered 86 tests.
 - ch30 : All 74 tests, registered 72 tests, unregistered 2 tests.
 - ch31 : All 92 tests, registered 84 tests, unregistered 8 tests.
-- ch32 : All 79 tests, registered 47 tests, unregistered 32 tests.
+- ch32 : All 80 tests, registered 48 tests, unregistered 32 tests.
 - ch33 : All 112 tests, registered 62 tests, unregistered 50 tests.
 - ch34 : All 59 tests, registered 59 tests, unregistered 0 tests.
 - ch35 : All 488 tests, registered 187 tests, unregistered 301 tests.

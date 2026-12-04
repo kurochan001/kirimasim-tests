@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 99.97%、Ghostを除く実行 52.37%、Ghostとkirimasimを含む実行 91.70%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.38%、Ghostとkirimasimを含む実行 91.71%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 99.97%。** 規格要求の実行確認率: Ghostを除いて 52.37%、Ghostとkirimasimを含めて 91.70%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.38%、Ghostとkirimasimを含めて 91.71%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
 - 規定部分の資料確認: 1703/1703 節 (100.00%)。
 - 解釈保留: 0 論点、0 節、0 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1703/1703 見出し (100.00%)。資料確認率・動作網羅率とは別です。
-- 登録済み動作に対する要求カバレッジ（テスト設計）: 12328/12332 (99.97%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11308/12332 (91.70%)。
-- 登録済みだがテスト未対応: 4 動作。
+- 登録済み動作に対する要求カバレッジ（テスト設計）: 12332/12332 (100.00%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11310/12332 (91.71%)。
+- 登録済みだがテスト未対応: 0 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
 
@@ -748,6 +748,11 @@
 - `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.202629+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
+- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `vector-bits-empty-config-20261205-kirimasim-402f217b.json`: `kirimasim 0.4.1 (commit 402f217b5605), built with AppleClang 21.0.0.21000401` / `2026-12-04T21:27:28.074821+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `vector-bits-empty-config-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:44.945416+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `vector-bits-empty-config-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:59.887952+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
@@ -1737,7 +1742,7 @@
 - 18 Constrained random value generation: 解釈保留なし 58/58、登録 323、テスト対応 323。
 - 19 Functional coverage: 解釈保留なし 34/34、登録 276、テスト対応 276。
 - 20 Utility system tasks and system functions: 解釈保留なし 45/45、登録 320、テスト対応 320。
-- 21 入出力システムタスクとシステム関数：解釈保留なし65/65、登録383、テスト対応382。
+- 21 入出力システムタスクとシステム関数：解釈保留なし65/65、登録383、テスト対応383。
 - 22 Compiler directives: 解釈保留なし 28/28、登録 363、テスト対応 363。
 - 23 Modules and hierarchy: 解釈保留なし 47/47、登録 260、テスト対応 260。
 - 24 Programs: 解釈保留なし 10/10、登録 29、テスト対応 29。
@@ -1748,7 +1753,7 @@
 - 29 User-defined primitives: 解釈保留なし 17/17、登録 52、テスト対応 52。
 - 30 Specify blocks: 解釈保留なし 31/31、登録 157、テスト対応 157。
 - 31 Timing checks: 解釈保留なし 26/26、登録 180、テスト対応 180。
-- 32 Backannotation using the standard delay format: 解釈保留なし 14/14、登録 131、テスト対応 128。
+- 32 Backannotation using the standard delay format: 解釈保留なし 14/14、登録 131、テスト対応 131。
 - 33 Configuring the contents of a design: 解釈保留なし 36/36、登録 63、テスト対応 63。
 - 34 Protected envelopes: 解釈保留なし 104/104、登録 214、テスト対応 214。
 - 35 Direct programming interface: 解釈保留なし 31/31、登録 143、テスト対応 143。
@@ -61163,7 +61168,7 @@ enddefinitions はヘッダと定義を終了します。
 
 ### SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS
 
-`21.7.2.3` / `normal` / テスト未対応
+`21.7.2.3` / `normal` / 実行確認あり
 
 個々のベクトルネットビットは個々にダンプされる。
 
@@ -61171,6 +61176,7 @@ enddefinitions はヘッダと定義を終了します。
 
 規定の性質: `permission`。
 
+- [test_vcd_vector_net_bits_keep_declared_indices.sv](../tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv): 降順の bus \[7:4\] と昇順の asc \[2:5\] のベクタネットを $dumpvars で名指してダンプし、VCD を読み戻す。ネット全体を一つの宣言にした形と、bus \[7\] のようにビットごとに宣言した形のどちらも受け付け、各ビットの変化を宣言した添字の下で時刻=値として取り出す。手書きの VCD で、ビットごとの形と名前だけの形が同じ出力になることを確認した。 区別: ビットごとの宣言を読み取れない、または添字を取り違える実装や読み手では、該当するビットが missing になるか、別のビットの遷移が並ぶ。
 
 ### SV2023-21.7.2.3-EXTRACT-KEYWORD-CLASSES-6
 
@@ -61291,6 +61297,7 @@ bit のサイズは、var のレコード名、印刷可能な識別子、およ
 規定の性質: `mandatory`。
 
 - [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv) : シミュレーションで 21.7.2.3 - EXTRACT-VAR-COMMAND を観測する。4 - bitベクトルの$varエントリはフィールドごとにチェックされる：タイプ，サイズ，印刷可能な識別子コード，参照名，\[ 3:0 \]msb／lsb範囲。test_vcd_type_mappingsはvar_typeの対応付けを追加します。 区別: 既存テストの再利用で要求の条件を刺激し、規格から導いた期待値と比較する。
+- [test_vcd_vector_net_bits_keep_declared_indices.sv](../tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv): $var の msb と lsb の添字を、0 でない添字の降順 \[7:4\] と昇順 \[2:5\] のネットについて宣言どおりに読む。asc\[2\] から asc\[5\] は drive\[4\] から drive\[7\] を写すので、範囲の向きを取り違えると bus と asc の遷移が入れ替わる。 区別: 宣言にかかわらず \[N-1:0\] を書く実装では、bus のビットがすべて missing になる。
 
 ### SV2023-21.7.2.3-EXTRACT-VCD-KEYWORD-INSERTION
 
@@ -84350,7 +84357,7 @@ Sdf_annotateは設計領域のタイミングデータを読み込み，ファ�
 
 ### SV2023-32.9-EXTRACT-SDF-CONFIG-FILE
 
-`32.9` / `normal` / テスト未対応
+`32.9` / `normal` / 実行確認あり
 
 詳細な注釈の設定は、オプションの config-file 文字列で選択できます。
 
@@ -84358,6 +84365,7 @@ Sdf_annotateは設計領域のタイミングデータを読み込み，ファ�
 
 規定の性質: `mandatory`。
 
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): config_file を省略した呼出しと、指定を一つも書かない空の設定ファイルを名指した同じ呼出しを、既定の mtm_spec、MINIMUM、倍率付きの TYPICAL、FROM_MINIMUM 付きの MAXIMUM、ログファイル付きの MAXIMUM の5組で比べ、同じ遅延になることを確かめる。既定の TOOL_CONTROL の組は、値が三つ組のいずれかで、二つが等しいことだけを見る。§32.9 は設定ファイルの書式を定めていないため、設定ファイルが詳細な制御を選ぶ部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 設定ファイルの引数を位置として扱わない実装や、空の設定ファイルで注釈を変える実装では、組の値が食い違う。
 
 ### SV2023-32.9-EXTRACT-SDF-FILENAME-TYPE
 
@@ -84409,7 +84417,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-FACTORS
 
-`32.9` / `normal` / テスト未対応
+`32.9` / `normal` / テスト対応あり・実行未確認
 
 1.0:1.0:1.0 SCALE_FACTORS はデフォルト値であり、設定を上書きします。
 
@@ -84417,10 +84425,13 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 規定の性質: `mandatory`。
 
+- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): 異なる三つの倍率を最小、標準、最大の値へ独立に適用する結果を確かめる。
+- [test_sdf_mtm_spec.sv](../tests/ch32/test_sdf_mtm_spec.sv): 係数の引数を省略した最小と最大の選択で元の遅延を維持し、新規の標準値の検査と合わせて既定の倍率を照合する。
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): 空の設定ファイルを名指した呼出しでも、引数の倍率 2.0:3.0:4.0 が TYPICAL の 3 に掛かって 9 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の引数を捨てる実装では、9 と 3 が並ぶ。
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-TYPE
 
-`32.9` / `normal` / テスト未対応
+`32.9` / `normal` / テスト対応あり・実行未確認
 
 選択的なスケール型文字列はスケールのためのベース三重項を選択し，構成 SCALE_TYPE を上書きする。
 
@@ -84428,6 +84439,8 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 規定の性質: `mandatory`。
 
+- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): 最小、標準、最大の各選択について四通りの基準値の決め方を比較する。
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): 空の設定ファイルを名指した呼出しでも、引数の FROM_MINIMUM が最小値 2 に MAXIMUM の倍率 4 を掛けて 8 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の種類の引数を捨てる実装では、8 と 20 が並ぶ。
 
 ### SV2023-33.2-EXTRACT-CONFIG-BINDING
 

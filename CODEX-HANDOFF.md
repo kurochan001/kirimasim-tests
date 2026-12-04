@@ -11,7 +11,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 ## Current state
 
-- The suite contains 23,060 tests. Tests cover 12,328 of the 12,332 IEEE 1800-2023 requirements (99.97%) by design. The other four lost their mapping in the December 4 fixes (item 2 of [Next steps](#next-steps)). Recorded runs confirm 11,308 requirements (91.70%), of which public tools reproduce 6,458 (52.37%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
+- The suite contains 23,062 tests. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design; the four that lost their mapping in the December 4 fixes were mapped again on December 5 (item 2 of [Next steps](#next-steps)). Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,459 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
 - The only open suite issue is #110. It waits for kirimasim's Surfer integration (P13 M2 and M4). [#110](https://github.com/kurochan001/kirimasim-tests/issues/110)
 - kirimasim `d9d771544d55`, built with Z3, ran the 22,791 fixed simulation tests: 18,162 pass, 4,392 unsupported, 236 fail and one known difference. The total includes the 4,519 selected cross tests, with 4,103 pass, 367 unsupported and 49 fail. [Cross record](docs/cross-verification-followup.en.md)
 - The 49 cross failures break down as follows.
@@ -49,10 +49,9 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
    - On the audited simulator, look at the 16 library map tests, the two separate compilation tests and the SDF configuration file test. They show whether the fixes for private issues #4126 to #4128 work in the Nightly build.
    - Look at the 19 negative timing tests and the control with the checks disabled. With the owner's approval, `negative_timing_arguments` was added to the `GHOST_PROFILE` secret at 23:24 JST on December 4. Check that the tests pass the control and get a verdict.
    - Compare the kirimasim results with the local full run on `d9d771544d55`.
-2. **Write tests for the four requirements that lost their mapping.**
-   - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS` lost its mapping in the fix for #125 (`6a2c2eff1`), when the VCD test started dumping the selected bit through a scalar. It needs a portable test that dumps individual bits of a vector net.
-   - `SV2023-32.9-EXTRACT-SDF-CONFIG-FILE`, `-SDF-SCALE-FACTORS` and `-SDF-SCALE-TYPE` lost theirs in `3954447b3`. The configuration file override test moved to the dedicated checker's fixtures (`tools/fixtures/sdf_config/`). The same commit also removed the mappings of `tests/ch32/test_sdf_scale_type_members.sv` and `test_sdf_mtm_spec.sv`; the reason is not confirmed.
-   - In both cases, map the new tests in `coverage/behaviors.json` to bring test design back to 100%.
+2. **Done on December 5: the four requirements that lost their mapping are mapped again** ([#129](https://github.com/kurochan001/kirimasim-tests/issues/129)).
+   - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS` and `-VAR-COMMAND` map `tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv`. Icarus Verilog 13.0 and kirimasim `402f217b` pass it. The audited simulator fails it because it writes every vector range as `[N-1:0]` (private issue #4131); check the fix there when it lands.
+   - `SV2023-32.9-EXTRACT-SDF-CONFIG-FILE` maps the new `tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv`, which the audited simulator passes. `-SDF-SCALE-FACTORS` and `-SDF-SCALE-TYPE` map `test_sdf_scale_type_members.sv`, `test_sdf_mtm_spec.sv` (scale factors only) and the new test again. Their observations state that the override of a configuration file's own directives is not checked portably, because §32.9 defines no grammar for the file; `tools/run_sdf_config_override.py` checks that part.
 3. **Check the next kirimasim `main`.**
    - kirimasim's P5 work is about to land on `main` (v0.4.1). Once it does, build it in a separate directory and run the full suite and the cross selection.
    - Check the fix for #151 (`d1659190`) with the 18 tests `tests/gen/ch20/test_gen_cross_assocquery_*.sv` and `tests/ch20/test_associative_array_query_functions.sv`.

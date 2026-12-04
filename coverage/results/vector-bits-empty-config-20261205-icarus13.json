@@ -1,0 +1,20 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch21/test_vcd_vector_net_bits_keep_declared_indices": {
+   "status": "pass",
+   "inputs_sha256": "a74268f1fc74380db8ad96bcf8a103da59beca91e1ceeefb18cc45a0931cb7e9"
+  },
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "known",
+   "reason": "compile failed: tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv:86: sorry: \"inside\" expressions not supported yet.",
+   "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48"
+  }
+ },
+ "generated_at": "2026-12-04T21:27:28.302334+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

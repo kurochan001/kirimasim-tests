@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 99.97%, execution without Ghost 52.37%, execution with Ghost and kirimasim 91.70%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.38%, execution with Ghost and kirimasim 91.71%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 99.97%. Requirement execution-confirmation rate: 52.37% without Ghost, 91.70% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.38% without Ghost, 91.71% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
 - The references for the regulations are: Section 1703/1703 ( 100.00% ).
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
-- The requirement coverage (test design) for registered behaviors is 12328/12332 ( 99.97% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11308/12332 ( 91.70% ).
-- Registered but not tested: 4.
+- The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11310/12332 ( 91.71% ).
+- Registered but not tested: 0.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
 
@@ -748,6 +748,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.202629+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-kirimasim-402f217b.json`: `kirimasim 0.4.1 (commit 402f217b5605), built with AppleClang 21.0.0.21000401` / `2026-12-04T21:27:28.074821+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:44.945416+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:59.887952+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
@@ -1737,7 +1742,7 @@ The number of items is the investigation status of the article by heading. This 
 - 18 Constrained random value generation: 58/58 without pending interpretation issues, 323 registered, 323 mapped to tests.
 - 19 Functional coverage: no interpretation reservation 34/34, registration 276, test support 276.
 - 20 Utility system tasks and system functions: No interpretation reservation 45/45, registration 320, test support 320.
-- 21 Input/output system tasks and system functions: no interpretation reservation 65/65, registration 383, test support 382.
+- 21 Input/output system tasks and system functions: no interpretation reservation 65/65, registration 383, test support 383.
 - 22 Compiler directives: 28/28 without pending interpretation issues, 363 registered, 363 mapped to tests.
 - 23 Modules and hierarchy: No interpretation reservation 47/47, registration 260, test support 260.
 - 24 Programs: No interpretation restrictions 10/10, registration 29, test support 29.
@@ -1748,7 +1753,7 @@ The number of items is the investigation status of the article by heading. This 
 - 29 User-defined primitives: no interpretation reservation 17/17, registration 52, test support 52.
 - 30 Specify blocks: no interpretation restrictions 31/31, registration 157, test support 157.
 - 31 Timing checks: no interpretation reservation 26/26, registration 180, test support 180.
-- 32 Backannotation using the standard delay format: no interpretation reservation 14/14, registration 131, test support 128.
+- 32 Backannotation using the standard delay format: no interpretation reservation 14/14, registration 131, test support 131.
 - 33 Configuring the contents of a design: No interpretation reservation 36/36, registration 63, test support 63.
 - 34 Protected envelopes: No interpretation reservation 104/104, registration 214, test support 214.
 - 35 Direct programming interface: No interpretation reservation 31/31, registration 143, test support 143.
@@ -61163,7 +61168,7 @@ Normative role: `mandatory`。
 
 ### SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS
 
-`21.7.2.3` / `normal` / No mapped test
+`21.7.2.3` / `normal` / Execution confirmed
 
 Individual vector net bits may be dumped individually.
 
@@ -61171,6 +61176,7 @@ Acceptance criterion: Individual vector net bits may be dumped individually.
 
 Normative role: `permission`。
 
+- [test_vcd_vector_net_bits_keep_declared_indices.sv](../tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv) : dumps the descending vector net bus \[ 7:4 \] and the ascending vector net asc \[ 2:5 \], named in $dumpvars, and reads the VCD file back. It accepts a net declared as one reference and a net declared bit by bit, as in bus \[ 7 \], and extracts each bit's changes as time=value under its declared index. Hand-written VCD files confirmed that the bit-by-bit form and the bare-name form give the same output. Distinguishing observation: An implementation or reader that cannot read bit-by-bit declarations, or that confuses the indices, reports the affected bits as missing or lists another bit's transitions.
 
 ### SV2023-21.7.2.3-EXTRACT-KEYWORD-CLASSES-6
 
@@ -61291,6 +61297,7 @@ Acceptance criterion: var records names, printable identifiers and bit sizes; ms
 Normative role: `mandatory`。
 
 - [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): 21.7.2.3 - EXTRACT-VAR-COMMAND are observed in simulation. The $var entry for a 4 - bit vector is checked field by field: the type, the size, a printable identifier code, the reference name and the \[ 3:0 \] msb/lsb range; test_vcd_type_mappings adds the var_type mapping. Distinguishing observation: The condition of the requirement is stimulated by reuse of existing test and compared with the expected value derived from the standard.
+- [test_vcd_vector_net_bits_keep_declared_indices.sv](../tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv) : reads the msb and lsb indices of $var as declared, for nets with indices other than 0, the descending \[ 7:4 \] and the ascending \[ 2:5 \]. asc \[ 2 \] to asc \[ 5 \] copy drive \[ 4 \] to drive \[ 7 \], so reading a range in the wrong direction swaps the transitions of bus and asc. Distinguishing observation: An implementation that writes \[ N-1 : 0 \] whatever the declaration reports every bit of bus as missing.
 
 ### SV2023-21.7.2.3-EXTRACT-VCD-KEYWORD-INSERTION
 
@@ -84350,7 +84357,7 @@ Normative role: `definition`。
 
 ### SV2023-32.9-EXTRACT-SDF-CONFIG-FILE
 
-`32.9` / `normal` / No mapped test
+`32.9` / `normal` / Execution confirmed
 
 Optional config-file character string selects detailed annotation configuration.
 
@@ -84358,6 +84365,7 @@ Acceptance criterion: Optional config-file character string selects detailed ann
 
 Normative role: `mandatory`。
 
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv) : compares, in 5 pairs, a call that leaves config_file out with the same call naming an empty configuration file that holds no directive: the default mtm_spec, MINIMUM, TYPICAL with scale factors, MAXIMUM with FROM_MINIMUM, and MAXIMUM with a log file. Each pair must get the same delay. For the pair with the default TOOL_CONTROL, it checks only that the value is a member of the triple and that the two are equal. § 32.9 does not define the grammar of the configuration file, so the part where the file selects detailed control cannot be checked by a portable test. That part is checked by tools/run_sdf_config_override.py, only on simulators that accept the reference syntax and only after a control passes (kirimasim-tests # 104). Distinguishing observation: An implementation that does not treat the configuration file argument as a position, or that changes the annotation for an empty configuration file, gives different values within a pair.
 
 ### SV2023-32.9-EXTRACT-SDF-FILENAME-TYPE
 
@@ -84409,7 +84417,7 @@ Normative role: `mandatory`。
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-FACTORS
 
-`32.9` / `normal` / No mapped test
+`32.9` / `normal` / Test mapped; execution unconfirmed
 
 The scale-factor character string supplies minimum/typical/maximum multipliers, defaults to 1.0:1.0:1.0 and overrides configuration SCALE_FACTORS.
 
@@ -84417,10 +84425,13 @@ Acceptance criterion: The scale-factor character string supplies minimum/typical
 
 Normative role: `mandatory`。
 
+- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): Three distinct multipliers are applied independently to the minimum, typical, and maximum members.
+- [test_sdf_mtm_spec.sv](../tests/ch32/test_sdf_mtm_spec.sv): Minimum and maximum retain the original delays when the factors are omitted, complementing the new typical-member control.
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv) : a call naming an empty configuration file still applies the scale factors 2.0:3.0:4.0 given as an argument to the TYPICAL value 3, giving 9, the same as the call that leaves the file out. Distinguishing observation: An implementation that drops the scale-factor argument when a configuration file is named lists 9 beside 3.
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-TYPE
 
-`32.9` / `normal` / No mapped test
+`32.9` / `normal` / Test mapped; execution unconfirmed
 
 The optional scale-type string chooses the base triple members for scaling and overrides configuration SCALE_TYPE.
 
@@ -84428,6 +84439,8 @@ Acceptance criterion: The optional scale-type string chooses the base triple mem
 
 Normative role: `mandatory`。
 
+- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): The test compares the four base-member modes across minimum, typical, and maximum selection.
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv) : a call naming an empty configuration file still applies FROM_MINIMUM given as an argument, multiplying the minimum value 2 by the MAXIMUM factor 4 to give 8, the same as the call that leaves the file out. Distinguishing observation: An implementation that drops the scale-type argument when a configuration file is named lists 8 beside 20.
 
 ### SV2023-33.2-EXTRACT-CONFIG-BINDING
 

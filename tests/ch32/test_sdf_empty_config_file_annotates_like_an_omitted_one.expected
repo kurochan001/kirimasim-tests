@@ -1,0 +1,5 @@
+default mtm_spec: same delay 1, a member of the triple 1
+MINIMUM: omitted 2, empty file 2
+TYPICAL, factors: omitted 9, empty file 9
+MAXIMUM, FROM_MINIMUM: omitted 8, empty file 8
+MAXIMUM, log file: omitted 5, empty file 5
