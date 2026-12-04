@@ -1,60 +1,43 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1368-gf8b324c8)",
-   "time": "2026-12-02T19:07:28Z",
-   "suite_commit": "240091193208c0bbe5d44ea88bb5fd129d061d12"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1375-gdf626f7b)",
+   "time": "2026-12-04T12:19:34Z",
+   "suite_commit": "79f38ec404fd88fb0f048198195048d84b785aac"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-496-g7d52d0d6",
-   "time": "2026-12-02T19:07:28Z",
-   "suite_commit": "240091193208c0bbe5d44ea88bb5fd129d061d12"
+   "version": "Verilator 5.055 devel rev v5.054-511-g53f7e427",
+   "time": "2026-12-04T12:19:34Z",
+   "suite_commit": "79f38ec404fd88fb0f048198195048d84b785aac"
   },
   "kirimasim": {
-   "version": "kirimasim 0.4.0 (commit 5ff8a0ed5f29), built with GNU 13.3.0",
-   "time": "2026-12-02T19:07:28Z",
-   "suite_commit": "240091193208c0bbe5d44ea88bb5fd129d061d12"
+   "version": "kirimasim 0.4.0 (commit d9d771544d55), built with GNU 13.3.0",
+   "time": "2026-12-04T12:19:34Z",
+   "suite_commit": "79f38ec404fd88fb0f048198195048d84b785aac"
   },
   "lyra": {
-   "version": "Lyra (commit 58d74fe4ea72)",
-   "time": "2026-12-02T19:07:28Z",
-   "suite_commit": "240091193208c0bbe5d44ea88bb5fd129d061d12"
+   "version": "Lyra (commit 283cf5beaff5)",
+   "time": "2026-12-04T12:19:34Z",
+   "suite_commit": "79f38ec404fd88fb0f048198195048d84b785aac"
   },
   "ghost": {
-   "version": "private build 6fb5a810a85b",
-   "time": "2026-12-02T19:07:28Z",
-   "suite_commit": "240091193208c0bbe5d44ea88bb5fd129d061d12"
+   "version": "private build a94e01922a76",
+   "time": "2026-12-04T12:19:34Z",
+   "suite_commit": "79f38ec404fd88fb0f048198195048d84b785aac"
   }
  },
  "candidates": {
   "spec_fail_all": [
-   "ch20/test_stop_suspends_each_call_and_resumes_same_tick",
+   "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu",
    "ch21/test_scan_reports_destination_for_suppressed_conversion",
-   "ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices",
-   "ch22/test_angle_include_search_uses_only_standard_files",
-   "ch22/test_selected_default_keyword_set_controls_bit",
-   "ch3/test_library_contains_all_seven_cell_categories",
-   "ch33/test_config_precompiled_cells",
-   "ch33/test_config_precompiled_transitive_cells",
-   "ch33/test_illegal_library_map_contains_a_module_declaration",
-   "ch33/test_illegal_library_map_same_priority_file_match",
-   "ch33/test_library_map_dot_and_parent_are_relative_to_the_map",
-   "ch33/test_library_map_grammar_binds_config_and_local_include_lists",
-   "ch33/test_library_map_hierarchical_wildcard_matches_zero_and_nested_directories",
-   "ch33/test_library_map_include_preserves_its_own_relative_paths",
-   "ch33/test_library_map_question_matches_exactly_one_character",
-   "ch33/test_library_map_relative_directory_path_aliases",
-   "ch33/test_library_map_reversed_order_changes_selected_cell",
-   "ch33/test_library_map_star_stays_within_a_path_component",
-   "ch33/test_library_maps_prefer_explicit_then_wildcard_then_directory",
-   "ch33/test_library_search_option_overrides_map_default_order",
-   "ch33/test_nested_library_map_includes_restore_the_containing_directory"
+   "ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices"
   ],
   "kirimasim_only": [],
   "spec_no_pass": [
-   "ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns",
-   "ch20/test_stacktrace_resumed_task_context",
-   "ch20/test_stacktrace_task_and_function_results",
+   "ch20/test_stop_suspends_each_call_and_resumes_same_tick",
+   "ch22/test_angle_include_search_uses_only_standard_files",
+   "ch22/test_selected_default_keyword_set_controls_bit",
+   "ch3/test_library_contains_all_seven_cell_categories",
    "ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit",
    "ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation",
    "ch31/test_negative_recrem_delayed_condition_roles",
@@ -75,14 +58,27 @@
    "ch31/test_specify_output_waits_for_longer_negative_timing_delay",
    "ch31/test_timing_condition_can_use_explicit_delayed_reference_value",
    "ch32/test_sdf_task_arguments_override_configuration_scaling",
+   "ch33/test_config_precompiled_cells",
+   "ch33/test_config_precompiled_transitive_cells",
+   "ch33/test_illegal_library_map_contains_a_module_declaration",
+   "ch33/test_illegal_library_map_same_priority_file_match",
+   "ch33/test_library_map_dot_and_parent_are_relative_to_the_map",
+   "ch33/test_library_map_grammar_binds_config_and_local_include_lists",
+   "ch33/test_library_map_hierarchical_wildcard_matches_zero_and_nested_directories",
+   "ch33/test_library_map_include_preserves_its_own_relative_paths",
+   "ch33/test_library_map_question_matches_exactly_one_character",
+   "ch33/test_library_map_relative_directory_path_aliases",
+   "ch33/test_library_map_reversed_order_changes_selected_cell",
+   "ch33/test_library_map_star_stays_within_a_path_component",
+   "ch33/test_library_maps_prefer_explicit_then_wildcard_then_directory",
+   "ch33/test_library_search_option_overrides_map_default_order",
+   "ch33/test_nested_library_map_includes_restore_the_containing_directory",
    "ch37/test_vpi_interface_and_module_specify_paths_distinguish_legacy_owner",
    "ch37/test_vpi_interface_specify_paths_keep_interface_owner",
    "ch37/test_vpi_program_array_interface_port_relation",
-   "ch37/test_vpi_program_scalar_interface_port_relation",
-   "ch37/test_vpi_size_callbacks_precede_value_callbacks_and_report_new_size"
+   "ch37/test_vpi_program_scalar_interface_port_relation"
   ],
   "oracle_ghost_lyra": [
-   "ch5/test_tool_system_function_raw_simulation_time",
    "ch6/test_vectored_bit_select_when_permitted",
    "ch6/test_vectored_part_select_when_permitted"
   ]
@@ -1213,7 +1209,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
+    "kirimasim": "pass",
     "lyra": "pass",
     "ghost": "pass"
    }
@@ -1225,7 +1221,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
+    "kirimasim": "pass",
     "lyra": "pass",
     "ghost": "pass"
    }
@@ -1237,7 +1233,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
+    "kirimasim": "pass",
     "lyra": "pass",
     "ghost": "pass"
    }
@@ -1394,7 +1390,7 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "unsupported",
-    "lyra": "fail",
+    "lyra": "unsupported",
     "ghost": "pass"
    }
   },

@@ -8,6 +8,8 @@
 <text x="38.0" y="74.0" text-anchor="start">match</text>
 <rect class="c-fail" x="89.0" y="64" width="12" height="12" rx="2"/>
 <text x="107.0" y="74.0" text-anchor="start">differ</text>
+<rect class="c-unsupported" x="164.6" y="64" width="12" height="12" rx="2"/>
+<text x="182.6" y="74.0" text-anchor="start">unsupported</text>
 <line class="grid" x1="64" x2="856" y1="300.0" y2="300.0"/>
 <text x="56.0" y="304.0" class="muted" text-anchor="end">0</text>
 <line class="grid" x1="64" x2="856" y1="258.4" y2="258.4"/>
@@ -21,99 +23,102 @@
 <line class="grid" x1="64" x2="856" y1="92.0" y2="92.0"/>
 <text x="56.0" y="96.0" class="muted" text-anchor="end">24000</text>
 <line class="axis" x1="64" x2="856" y1="300" y2="300"/>
-<line class="axis" x1="89.6" x2="89.6" y1="300" y2="304"/>
-<text x="89.6" y="318.0" class="muted" text-anchor="middle">10-20</text>
-<line class="axis" x1="210.9" x2="210.9" y1="300" y2="304"/>
-<text x="210.9" y="318.0" class="muted" text-anchor="middle">10-27</text>
-<line class="axis" x1="332.2" x2="332.2" y1="300" y2="304"/>
-<text x="332.2" y="318.0" class="muted" text-anchor="middle">11-03</text>
-<line class="axis" x1="453.6" x2="453.6" y1="300" y2="304"/>
-<text x="453.6" y="318.0" class="muted" text-anchor="middle">11-10</text>
-<line class="axis" x1="574.9" x2="574.9" y1="300" y2="304"/>
-<text x="574.9" y="318.0" class="muted" text-anchor="middle">11-17</text>
-<line class="axis" x1="696.2" x2="696.2" y1="300" y2="304"/>
-<text x="696.2" y="318.0" class="muted" text-anchor="middle">11-24</text>
-<line class="axis" x1="817.5" x2="817.5" y1="300" y2="304"/>
-<text x="817.5" y="318.0" class="muted" text-anchor="middle">12-01</text>
-<rect class="c-pass" x="213.1" y="249.5" width="2.0" height="50.5"/>
-<rect class="c-fail" x="213.1" y="233.9" width="2.0" height="15.7"/>
-<rect class="c-pass" x="218.9" y="248.6" width="2.0" height="51.4"/>
-<rect class="c-fail" x="218.9" y="233.0" width="2.0" height="15.6"/>
-<rect class="c-pass" x="225.7" y="248.5" width="2.0" height="51.5"/>
-<rect class="c-fail" x="225.7" y="232.9" width="2.0" height="15.6"/>
-<rect class="c-pass" x="236.5" y="247.3" width="2.0" height="52.7"/>
-<rect class="c-fail" x="236.5" y="232.9" width="2.0" height="14.4"/>
-<rect class="c-pass" x="238.7" y="247.2" width="2.0" height="52.8"/>
-<rect class="c-fail" x="238.7" y="232.9" width="2.0" height="14.3"/>
-<rect class="c-pass" x="254.5" y="238.0" width="2.0" height="62.0"/>
-<rect class="c-fail" x="254.5" y="223.9" width="2.0" height="14.0"/>
-<rect class="c-pass" x="272.2" y="230.4" width="2.0" height="69.6"/>
-<rect class="c-fail" x="272.2" y="222.6" width="2.0" height="7.8"/>
-<rect class="c-pass" x="289.8" y="222.8" width="2.0" height="77.2"/>
-<rect class="c-fail" x="289.8" y="215.3" width="2.0" height="7.5"/>
-<rect class="c-pass" x="316.7" y="220.4" width="2.0" height="79.6"/>
-<rect class="c-fail" x="316.7" y="213.2" width="2.0" height="7.2"/>
-<rect class="c-pass" x="326.8" y="218.0" width="2.0" height="82.0"/>
-<rect class="c-fail" x="326.8" y="211.2" width="2.0" height="6.8"/>
-<rect class="c-pass" x="334.3" y="215.9" width="2.0" height="84.1"/>
-<rect class="c-fail" x="334.3" y="209.8" width="2.0" height="6.1"/>
-<rect class="c-pass" x="342.4" y="215.9" width="2.0" height="84.1"/>
-<rect class="c-fail" x="342.4" y="209.8" width="2.0" height="6.1"/>
-<rect class="c-pass" x="360.7" y="215.1" width="2.0" height="84.9"/>
-<rect class="c-fail" x="360.7" y="208.9" width="2.0" height="6.2"/>
-<rect class="c-pass" x="378.2" y="214.0" width="2.0" height="86.0"/>
-<rect class="c-fail" x="378.2" y="207.0" width="2.0" height="7.0"/>
-<rect class="c-pass" x="396.4" y="213.4" width="2.0" height="86.6"/>
-<rect class="c-fail" x="396.4" y="206.7" width="2.0" height="6.7"/>
-<rect class="c-pass" x="413.9" y="206.2" width="2.0" height="93.8"/>
-<rect class="c-fail" x="413.9" y="200.3" width="2.0" height="5.9"/>
-<rect class="c-pass" x="418.4" y="202.7" width="2.0" height="97.3"/>
-<rect class="c-fail" x="418.4" y="196.9" width="2.0" height="5.8"/>
-<rect class="c-pass" x="422.6" y="202.7" width="2.0" height="97.3"/>
-<rect class="c-fail" x="422.6" y="196.9" width="2.0" height="5.8"/>
-<rect class="c-pass" x="431.1" y="202.7" width="2.0" height="97.3"/>
-<rect class="c-fail" x="431.1" y="196.9" width="2.0" height="5.8"/>
-<rect class="c-pass" x="451.9" y="199.1" width="2.0" height="100.9"/>
-<rect class="c-fail" x="451.9" y="196.0" width="2.0" height="3.1"/>
-<rect class="c-pass" x="466.7" y="199.1" width="2.0" height="100.9"/>
-<rect class="c-fail" x="466.7" y="196.0" width="2.0" height="3.1"/>
-<rect class="c-pass" x="484.7" y="199.0" width="2.0" height="101.0"/>
-<rect class="c-fail" x="484.7" y="196.0" width="2.0" height="3.0"/>
-<rect class="c-pass" x="500.9" y="199.0" width="2.0" height="101.0"/>
-<rect class="c-fail" x="500.9" y="196.0" width="2.0" height="3.0"/>
-<rect class="c-pass" x="518.7" y="197.8" width="2.0" height="102.2"/>
-<rect class="c-fail" x="518.7" y="195.3" width="2.0" height="2.5"/>
-<rect class="c-pass" x="551.6" y="185.6" width="2.0" height="114.4"/>
-<rect class="c-fail" x="551.6" y="182.7" width="2.0" height="2.9"/>
-<rect class="c-pass" x="571.1" y="184.8" width="2.0" height="115.2"/>
-<rect class="c-fail" x="571.1" y="182.3" width="2.0" height="2.4"/>
-<rect class="c-pass" x="586.2" y="184.7" width="2.0" height="115.3"/>
-<rect class="c-fail" x="586.2" y="182.4" width="2.0" height="2.4"/>
-<rect class="c-pass" x="614.9" y="164.4" width="2.0" height="135.6"/>
-<rect class="c-fail" x="614.9" y="161.5" width="2.0" height="2.9"/>
-<rect class="c-pass" x="618.2" y="161.4" width="2.0" height="138.6"/>
-<rect class="c-fail" x="618.2" y="161.3" width="2.0" height="0.1"/>
-<rect class="c-pass" x="620.5" y="161.3" width="2.0" height="138.7"/>
-<rect class="c-fail" x="620.5" y="161.1" width="2.0" height="0.1"/>
-<rect class="c-pass" x="621.9" y="161.2" width="2.0" height="138.8"/>
-<rect class="c-fail" x="621.9" y="161.1" width="2.0" height="0.2"/>
-<rect class="c-pass" x="622.1" y="161.2" width="2.0" height="138.8"/>
-<rect class="c-fail" x="622.1" y="161.1" width="2.0" height="0.2"/>
-<rect class="c-pass" x="638.6" y="161.0" width="2.0" height="139.0"/>
-<rect class="c-fail" x="638.6" y="160.7" width="2.0" height="0.2"/>
-<rect class="c-pass" x="654.7" y="160.9" width="2.0" height="139.1"/>
-<rect class="c-fail" x="654.7" y="160.7" width="2.0" height="0.2"/>
-<rect class="c-pass" x="672.4" y="160.7" width="2.0" height="139.3"/>
-<rect class="c-pass" x="691.9" y="160.4" width="2.0" height="139.6"/>
-<rect class="c-fail" x="691.9" y="160.4" width="2.0" height="0.0"/>
-<rect class="c-pass" x="707.9" y="157.7" width="2.0" height="142.3"/>
-<rect class="c-fail" x="707.9" y="156.1" width="2.0" height="1.6"/>
-<rect class="c-pass" x="726.0" y="156.2" width="2.0" height="143.8"/>
-<rect class="c-fail" x="726.0" y="154.0" width="2.0" height="2.1"/>
-<rect class="c-pass" x="814.5" y="103.7" width="2.0" height="196.3"/>
-<rect class="c-fail" x="814.5" y="102.6" width="2.0" height="1.1"/>
-<rect class="c-pass" x="816.5" y="103.7" width="2.0" height="196.3"/>
-<rect class="c-fail" x="816.5" y="102.6" width="2.0" height="1.1"/>
+<line class="axis" x1="89.2" x2="89.2" y1="300" y2="304"/>
+<text x="89.2" y="318.0" class="muted" text-anchor="middle">10-20</text>
+<line class="axis" x1="206.0" x2="206.0" y1="300" y2="304"/>
+<text x="206.0" y="318.0" class="muted" text-anchor="middle">10-27</text>
+<line class="axis" x1="322.7" x2="322.7" y1="300" y2="304"/>
+<text x="322.7" y="318.0" class="muted" text-anchor="middle">11-03</text>
+<line class="axis" x1="439.5" x2="439.5" y1="300" y2="304"/>
+<text x="439.5" y="318.0" class="muted" text-anchor="middle">11-10</text>
+<line class="axis" x1="556.2" x2="556.2" y1="300" y2="304"/>
+<text x="556.2" y="318.0" class="muted" text-anchor="middle">11-17</text>
+<line class="axis" x1="673.0" x2="673.0" y1="300" y2="304"/>
+<text x="673.0" y="318.0" class="muted" text-anchor="middle">11-24</text>
+<line class="axis" x1="789.7" x2="789.7" y1="300" y2="304"/>
+<text x="789.7" y="318.0" class="muted" text-anchor="middle">12-01</text>
+<rect class="c-pass" x="208.0" y="249.5" width="2.0" height="50.5"/>
+<rect class="c-fail" x="208.0" y="233.9" width="2.0" height="15.7"/>
+<rect class="c-pass" x="213.7" y="248.6" width="2.0" height="51.4"/>
+<rect class="c-fail" x="213.7" y="233.0" width="2.0" height="15.6"/>
+<rect class="c-pass" x="220.2" y="248.5" width="2.0" height="51.5"/>
+<rect class="c-fail" x="220.2" y="232.9" width="2.0" height="15.6"/>
+<rect class="c-pass" x="230.6" y="247.3" width="2.0" height="52.7"/>
+<rect class="c-fail" x="230.6" y="232.9" width="2.0" height="14.4"/>
+<rect class="c-pass" x="232.7" y="247.2" width="2.0" height="52.8"/>
+<rect class="c-fail" x="232.7" y="232.9" width="2.0" height="14.3"/>
+<rect class="c-pass" x="247.9" y="238.0" width="2.0" height="62.0"/>
+<rect class="c-fail" x="247.9" y="223.9" width="2.0" height="14.0"/>
+<rect class="c-pass" x="264.9" y="230.4" width="2.0" height="69.6"/>
+<rect class="c-fail" x="264.9" y="222.6" width="2.0" height="7.8"/>
+<rect class="c-pass" x="281.8" y="222.8" width="2.0" height="77.2"/>
+<rect class="c-fail" x="281.8" y="215.3" width="2.0" height="7.5"/>
+<rect class="c-pass" x="307.8" y="220.4" width="2.0" height="79.6"/>
+<rect class="c-fail" x="307.8" y="213.2" width="2.0" height="7.2"/>
+<rect class="c-pass" x="317.5" y="218.0" width="2.0" height="82.0"/>
+<rect class="c-fail" x="317.5" y="211.2" width="2.0" height="6.8"/>
+<rect class="c-pass" x="324.7" y="215.9" width="2.0" height="84.1"/>
+<rect class="c-fail" x="324.7" y="209.8" width="2.0" height="6.1"/>
+<rect class="c-pass" x="332.5" y="215.9" width="2.0" height="84.1"/>
+<rect class="c-fail" x="332.5" y="209.8" width="2.0" height="6.1"/>
+<rect class="c-pass" x="350.1" y="215.1" width="2.0" height="84.9"/>
+<rect class="c-fail" x="350.1" y="208.9" width="2.0" height="6.2"/>
+<rect class="c-pass" x="367.0" y="214.0" width="2.0" height="86.0"/>
+<rect class="c-fail" x="367.0" y="207.0" width="2.0" height="7.0"/>
+<rect class="c-pass" x="384.5" y="213.4" width="2.0" height="86.6"/>
+<rect class="c-fail" x="384.5" y="206.7" width="2.0" height="6.7"/>
+<rect class="c-pass" x="401.3" y="206.2" width="2.0" height="93.8"/>
+<rect class="c-fail" x="401.3" y="200.3" width="2.0" height="5.9"/>
+<rect class="c-pass" x="405.6" y="202.7" width="2.0" height="97.3"/>
+<rect class="c-fail" x="405.6" y="196.9" width="2.0" height="5.8"/>
+<rect class="c-pass" x="409.7" y="202.7" width="2.0" height="97.3"/>
+<rect class="c-fail" x="409.7" y="196.9" width="2.0" height="5.8"/>
+<rect class="c-pass" x="417.8" y="202.7" width="2.0" height="97.3"/>
+<rect class="c-fail" x="417.8" y="196.9" width="2.0" height="5.8"/>
+<rect class="c-pass" x="437.9" y="199.1" width="2.0" height="100.9"/>
+<rect class="c-fail" x="437.9" y="196.0" width="2.0" height="3.1"/>
+<rect class="c-pass" x="452.1" y="199.1" width="2.0" height="100.9"/>
+<rect class="c-fail" x="452.1" y="196.0" width="2.0" height="3.1"/>
+<rect class="c-pass" x="469.4" y="199.0" width="2.0" height="101.0"/>
+<rect class="c-fail" x="469.4" y="196.0" width="2.0" height="3.0"/>
+<rect class="c-pass" x="485.0" y="199.0" width="2.0" height="101.0"/>
+<rect class="c-fail" x="485.0" y="196.0" width="2.0" height="3.0"/>
+<rect class="c-pass" x="502.1" y="197.8" width="2.0" height="102.2"/>
+<rect class="c-fail" x="502.1" y="195.3" width="2.0" height="2.5"/>
+<rect class="c-pass" x="533.8" y="185.6" width="2.0" height="114.4"/>
+<rect class="c-fail" x="533.8" y="182.7" width="2.0" height="2.9"/>
+<rect class="c-pass" x="552.6" y="184.8" width="2.0" height="115.2"/>
+<rect class="c-fail" x="552.6" y="182.3" width="2.0" height="2.4"/>
+<rect class="c-pass" x="567.1" y="184.7" width="2.0" height="115.3"/>
+<rect class="c-fail" x="567.1" y="182.4" width="2.0" height="2.4"/>
+<rect class="c-pass" x="594.7" y="164.4" width="2.0" height="135.6"/>
+<rect class="c-fail" x="594.7" y="161.5" width="2.0" height="2.9"/>
+<rect class="c-pass" x="597.9" y="161.4" width="2.0" height="138.6"/>
+<rect class="c-fail" x="597.9" y="161.3" width="2.0" height="0.1"/>
+<rect class="c-pass" x="600.1" y="161.3" width="2.0" height="138.7"/>
+<rect class="c-fail" x="600.1" y="161.1" width="2.0" height="0.1"/>
+<rect class="c-pass" x="601.4" y="161.2" width="2.0" height="138.8"/>
+<rect class="c-fail" x="601.4" y="161.1" width="2.0" height="0.2"/>
+<rect class="c-pass" x="601.7" y="161.2" width="2.0" height="138.8"/>
+<rect class="c-fail" x="601.7" y="161.1" width="2.0" height="0.2"/>
+<rect class="c-pass" x="617.5" y="161.0" width="2.0" height="139.0"/>
+<rect class="c-fail" x="617.5" y="160.7" width="2.0" height="0.2"/>
+<rect class="c-pass" x="633.0" y="160.9" width="2.0" height="139.1"/>
+<rect class="c-fail" x="633.0" y="160.7" width="2.0" height="0.2"/>
+<rect class="c-pass" x="650.0" y="160.7" width="2.0" height="139.3"/>
+<rect class="c-pass" x="668.8" y="160.4" width="2.0" height="139.6"/>
+<rect class="c-fail" x="668.8" y="160.4" width="2.0" height="0.0"/>
+<rect class="c-pass" x="684.2" y="157.7" width="2.0" height="142.3"/>
+<rect class="c-fail" x="684.2" y="156.1" width="2.0" height="1.6"/>
+<rect class="c-pass" x="701.6" y="156.2" width="2.0" height="143.8"/>
+<rect class="c-fail" x="701.6" y="154.0" width="2.0" height="2.1"/>
+<rect class="c-pass" x="786.7" y="103.7" width="2.0" height="196.3"/>
+<rect class="c-fail" x="786.7" y="102.6" width="2.0" height="1.1"/>
+<rect class="c-pass" x="788.7" y="103.7" width="2.0" height="196.3"/>
+<rect class="c-fail" x="788.7" y="102.6" width="2.0" height="1.1"/>
+<rect class="c-pass" x="810.4" y="102.9" width="2.0" height="197.1"/>
+<rect class="c-fail" x="810.4" y="102.4" width="2.0" height="0.5"/>
 <rect class="c-pass" x="839.0" y="102.9" width="2.0" height="197.1"/>
-<rect class="c-fail" x="839.0" y="102.4" width="2.0" height="0.5"/>
+<rect class="c-fail" x="839.0" y="102.6" width="2.0" height="0.3"/>
+<rect class="c-unsupported" x="839.0" y="102.4" width="2.0" height="0.2"/>
 </svg>
