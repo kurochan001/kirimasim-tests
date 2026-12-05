@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "2ee87151f1e2a961680e8a057bc06f89ab78a8f6ea663083afeb40c093f5fbbe",
+  "source_sha256": "08ba77d1011a620fd657bddf4b8bf924ef2775a45174dab38345840754d783f8",
   "models": [
     {
       "id": "scheduling_visibility",
@@ -58335,7 +58335,8 @@
         "kind": [
           "simple",
           "observed",
-          "final"
+          "final",
+          "concurrent"
         ],
         "site": [
           "initial",
@@ -58348,7 +58349,7 @@
         ]
       },
       "constraints": [
-        "vの初期値は1111、途中の値は0011で、どちらも観測する値と重ならない。$onehot・$onehot0・$countonesは1のビットだけを、$countbitsは指定した値のビットだけを数え、xとzのビットは数えない。$isunknownはxかzのビットがあれば1になる。always_combは時刻0に一度評価する。途中の値で再評価すると、遅延アサーションの報告は取り消され、即時アサーションの報告は残る。クロックの立上りと同時のNBAは、その立上りで評価する値を変えない。initialでの途中の値は評価の前に上書きされるので除外する。並行アサーションはkirimasimの実装を待つので、このモデルに含めない。"
+        "vの初期値は1111、途中の値は0011で、どちらも観測する値と重ならない。$onehot・$onehot0・$countonesは1のビットだけを、$countbitsは指定した値のビットだけを数え、xとzのビットは数えない。$isunknownはxかzのビットがあれば1になる。always_combは時刻0に一度評価する。途中の値で再評価すると、遅延アサーションの報告は取り消され、即時アサーションの報告は残る。クロックの立上りと同時のNBAは、その立上りで評価する値を変えない。initialでの途中の値は評価の前に上書きされるので除外する。並行アサーションはモジュールに置き、clkの立上りで、そのタイムスロットのPreponed領域の値を評価する。立上りの直前に同じタイムスロットで書いた値は評価されない。並行アサーションはclockedとだけ組み合わせる。"
       ],
       "higher_strength_groups": [
         [
@@ -58357,13 +58358,13 @@
           "timing"
         ]
       ],
-      "witness": "x・zを含む値に$onehot・$onehot0・$countones・$isunknown・$countbitsを使い、即時・#0・finalのアサーションで判定する。always_combの途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時のNBAを確かめる。",
-      "legal_rows": 450,
-      "available_cases": 30,
-      "selected_cases": 30,
+      "witness": "x・zを含む値に$onehot・$onehot0・$countones・$isunknown・$countbitsを使い、即時・#0・final・並行のアサーションで判定する。always_combの途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時のNBA、並行アサーションのサンプル値を確かめる。",
+      "legal_rows": 510,
+      "available_cases": 32,
+      "selected_cases": 32,
       "targets_by_strength": {
-        "2": 138,
-        "3": 15
+        "2": 152,
+        "3": 17
       },
       "mandatory_witnesses": [
         "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_observed_comb_glitch.sv",
@@ -58371,7 +58372,8 @@
         "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv",
         "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv",
         "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv",
-        "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv"
+        "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv",
+        "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv"
       ],
       "selection": [
         {
@@ -58383,7 +58385,7 @@
             "site": "comb",
             "timing": "glitch"
           },
-          "inputs_sha256": "416a85001e3b97cfc57e3971e1ba776bd69db661d07479dbb81dc96e1f47da80"
+          "inputs_sha256": "6d16d2c53a17886d751fc186ff5b849543694e4b9ac0ad73fcb6d1ecba9fc7b6"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_zone_final_comb_glitch.sv",
@@ -58394,7 +58396,7 @@
             "site": "comb",
             "timing": "glitch"
           },
-          "inputs_sha256": "26c57158ff64ce2179fad845a5b99ec34321d17cb487eb34cbccea4285ef29d0"
+          "inputs_sha256": "fee5deeb847c6832559e9de651c290f087f76ce5ebe4f04c64417cf5478cb2a7"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv",
@@ -58405,7 +58407,7 @@
             "site": "comb",
             "timing": "glitch"
           },
-          "inputs_sha256": "41ef37ee7f2405c3fdb15fc53d7580c74edd51f53fd4a5cb63fa2484003305e0"
+          "inputs_sha256": "ba437818eccbb9cd41fbaeffbfdbace908a9669519df215e1d7e081f11c82ffd"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv",
@@ -58416,7 +58418,7 @@
             "site": "clocked",
             "timing": "glitch"
           },
-          "inputs_sha256": "54fe447c4fdce6777ad344d94eca40d2511fea473715cca255d2fb1f298d80c3"
+          "inputs_sha256": "7f356364dd7844fc416d521204f26d029c5782918d66e5bbe1848ea03046e26d"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv",
@@ -58427,7 +58429,7 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "c28689ce63591002313f57b829eee91eb9b0ea98b9731dd8d827f8b55fdc9f27"
+          "inputs_sha256": "453394681baa66ac237b77739594fd01e325908149b2c04ac13ee9b865a50c91"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv",
@@ -58438,7 +58440,18 @@
             "site": "clocked",
             "timing": "settled"
           },
-          "inputs_sha256": "f9ecc54cd9bc354908eec41e58a087e244ad0407ee5ba3c6a99953cf8ae2a359"
+          "inputs_sha256": "ec22a4f6e60524f88e960fb54ff3b17915ac1ae9f531a6d7e5694bfc6b4e8ef5"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv",
+          "values": {
+            "query": "onehot",
+            "pattern": "xone",
+            "kind": "concurrent",
+            "site": "clocked",
+            "timing": "glitch"
+          },
+          "inputs_sha256": "378543c08da858823da1fe5235133db912f88247700d3175d7c19e0b0aaabf65"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_known_one_final_initial_settled.sv",
@@ -58449,7 +58462,7 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "0cfe7bd91834245e412d7feeddac4599b012b84c1a5a405206f2e77716379dd0"
+          "inputs_sha256": "0c2fbbec34dee02def83301fd03cc323f8dd93500494ae0cefce7dfc238972a4"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_zero_simple_initial_settled.sv",
@@ -58460,7 +58473,7 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "9ee288063d6e1443e98c8d19199c62c9bcb7435879e08f8be353dfcfe9501c82"
+          "inputs_sha256": "7ba69baf729df2eae791f7932067573baf613a69999d14ff5473f67efec5b795"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_one_simple_clocked_glitch.sv",
@@ -58471,7 +58484,7 @@
             "site": "clocked",
             "timing": "glitch"
           },
-          "inputs_sha256": "af68ef4255200df02b76ad556f13f757fd00670d130cb7c5a959817604331666"
+          "inputs_sha256": "3a24c077da2357da5f6eba4c077fa2c27a29cb8bd98ee40a9ef4463a7f5452d4"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_known_zero_observed_clocked_glitch.sv",
@@ -58482,7 +58495,18 @@
             "site": "clocked",
             "timing": "glitch"
           },
-          "inputs_sha256": "900a3d62f34a5f0092f64dc940b44aa223089dad6f331ba00edd462e152d3b35"
+          "inputs_sha256": "7f56ccca593e48417ef6c2724230e1fac5d0f0e904fb155869d4d746771ec730"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled.sv",
+          "values": {
+            "query": "countzero",
+            "pattern": "two",
+            "kind": "concurrent",
+            "site": "clocked",
+            "timing": "settled"
+          },
+          "inputs_sha256": "8abc17a46e468c743b92a2c9207d38a8e3f408a2bf6f6e265c93dd0d08c1d7dc"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_one_observed_comb_settled.sv",
@@ -58493,18 +58517,7 @@
             "site": "comb",
             "timing": "settled"
           },
-          "inputs_sha256": "b30c2c4b32ca52cdc8ca7e63a7ecbb7ef37101e571aae181a97e018d0d17959d"
-        },
-        {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_xone_simple_initial_settled.sv",
-          "values": {
-            "query": "countzero",
-            "pattern": "xone",
-            "kind": "simple",
-            "site": "initial",
-            "timing": "settled"
-          },
-          "inputs_sha256": "967ce68844bc6a7dd67801d72b725ac95bb536449daab43aac6481a3b891534c"
+          "inputs_sha256": "26f9fc8096e2acd7e15b0a3be11442b976dcdc99942a2e27d987520cd2ac1f2a"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_zero_final_comb_settled.sv",
@@ -58515,18 +58528,18 @@
             "site": "comb",
             "timing": "settled"
           },
-          "inputs_sha256": "7ea1e8f016feddce1ef467ef7ffb59a7b27528ded68735b4965923f91f307f99"
+          "inputs_sha256": "09128ba54e747d3a4a05eef7b55f125cc8b05e5c6b1e6e5b687cdb926a95629d"
         },
         {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_xall_observed_clocked_settled.sv",
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_xone_simple_initial_settled.sv",
           "values": {
             "query": "countzero",
-            "pattern": "xall",
-            "kind": "observed",
-            "site": "clocked",
+            "pattern": "xone",
+            "kind": "simple",
+            "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "6ff6fc8f0ea187b4fdd204a1192722a292c2186719813eefa57c34941f8407ad"
+          "inputs_sha256": "41beea6a5979d9527e74d12f45fad8abe2e54eb2508f5ab43d178dc29d9751e0"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_two_final_comb_glitch.sv",
@@ -58537,29 +58550,18 @@
             "site": "comb",
             "timing": "glitch"
           },
-          "inputs_sha256": "2b30cf5bb87ec2a98d915394520618a21e609105df852c43fb741faf7ecd1e83"
+          "inputs_sha256": "bbcda5e1b519c5c37e408487b1d30742741e1cf2bc2e58f1c037f3c907c41bc0"
         },
         {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xone_final_clocked_settled.sv",
-          "values": {
-            "query": "onehot0",
-            "pattern": "xone",
-            "kind": "final",
-            "site": "clocked",
-            "timing": "settled"
-          },
-          "inputs_sha256": "3879156ad26b231f8408ae028f1d957f816ca801db0110c6ff10ba48296d426f"
-        },
-        {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_xall_simple_initial_settled.sv",
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_xall_observed_initial_settled.sv",
           "values": {
             "query": "onehot",
             "pattern": "xall",
-            "kind": "simple",
+            "kind": "observed",
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "48362e1e6c6913ab0bcd40a8fd45f93c7dd01367c15154ed4f8c3f54fe42755a"
+          "inputs_sha256": "78516c0f2a33818b2d0ea79fbaf6670381559aebc66aeb66e1a547b5374dbaf7"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_two_simple_comb_settled.sv",
@@ -58570,7 +58572,18 @@
             "site": "comb",
             "timing": "settled"
           },
-          "inputs_sha256": "24ec562d3182019c3d0d4917a1975b3cc4ed118a316e113ded47ad7a121f272d"
+          "inputs_sha256": "8529bc43126abeab9c320e0ffc096747e6b3ce420411c1cda885f24ef1fd507c"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xone_final_clocked_settled.sv",
+          "values": {
+            "query": "onehot0",
+            "pattern": "xone",
+            "kind": "final",
+            "site": "clocked",
+            "timing": "settled"
+          },
+          "inputs_sha256": "697c0c2a24ca4638ed81f74531a030e8ea7eea041cd2f1cbc3964cfc3b336af2"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_zone_observed_initial_settled.sv",
@@ -58581,40 +58594,73 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "d1da17cbcea5e8bd434a7e62ce8d97a0b6f0a1476b3ca93091f71c0cefe64f9f"
+          "inputs_sha256": "cfd559e2d13eb4ba08d939886a5479441e95b56d14fbab0a1a0e86d66860e364"
         },
         {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_known_two_simple_clocked_settled.sv",
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_xall_concurrent_clocked_settled.sv",
           "values": {
-            "query": "known",
-            "pattern": "two",
-            "kind": "simple",
+            "query": "countones",
+            "pattern": "xall",
+            "kind": "concurrent",
             "site": "clocked",
             "timing": "settled"
           },
-          "inputs_sha256": "ab2ba1b9cc17fc390299060c15e3602c8250e6efd2e75fe6943ecfff7ec3d916"
+          "inputs_sha256": "4560f44bf833e4f45147acbed6ed867c645fd2e5b74aff33213d66106c462ad3"
         },
         {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_one_simple_initial_settled.sv",
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_known_zone_concurrent_clocked_settled.sv",
+          "values": {
+            "query": "known",
+            "pattern": "zone",
+            "kind": "concurrent",
+            "site": "clocked",
+            "timing": "settled"
+          },
+          "inputs_sha256": "620673c0b3bed67ac57a6b7d5c13cecbddce627fe283a81129e1f8a7226c159e"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_one_observed_clocked_settled.sv",
+          "values": {
+            "query": "countzero",
+            "pattern": "one",
+            "kind": "observed",
+            "site": "clocked",
+            "timing": "settled"
+          },
+          "inputs_sha256": "bbf753f80f9d5ca1a77d86c1c7db4dfe1807db87b8a85f8cfaca28ea76b8d1b7"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_one_concurrent_clocked_settled.sv",
           "values": {
             "query": "onehot",
             "pattern": "one",
-            "kind": "simple",
-            "site": "initial",
+            "kind": "concurrent",
+            "site": "clocked",
             "timing": "settled"
           },
-          "inputs_sha256": "9dd6824b8073939d836d0f73d43ae42a64280970b240202a3871c0fb74008665"
+          "inputs_sha256": "f59363c1882a3879bb671b56811d540e479e416a73db931ba8017d672e14e306"
         },
         {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_zero_simple_initial_settled.sv",
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot_zero_concurrent_clocked_settled.sv",
           "values": {
             "query": "onehot",
             "pattern": "zero",
-            "kind": "simple",
-            "site": "initial",
+            "kind": "concurrent",
+            "site": "clocked",
             "timing": "settled"
           },
-          "inputs_sha256": "09d4e2496ab1d7eab7de6139efdebecd9f225c197cc04e3df9d408a0a3caec61"
+          "inputs_sha256": "9a21d4558c5f7a8347a34d5816dd2f0d938c320aadce910797b45284192abc33"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_onehot0_one_concurrent_clocked_settled.sv",
+          "values": {
+            "query": "onehot0",
+            "pattern": "one",
+            "kind": "concurrent",
+            "site": "clocked",
+            "timing": "settled"
+          },
+          "inputs_sha256": "a2a5e7a179740a3a02ea56d27e2b91a3653b7ac0abf633c7a3ccdc69cda39f2e"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_xone_simple_initial_settled.sv",
@@ -58625,18 +58671,7 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "98b2e4930d3b953838a2c8366891b5cd8ab174562ab0b81a3b5c455577319112"
-        },
-        {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_xall_simple_initial_settled.sv",
-          "values": {
-            "query": "countones",
-            "pattern": "xall",
-            "kind": "simple",
-            "site": "initial",
-            "timing": "settled"
-          },
-          "inputs_sha256": "b0e3b1470a78051a6a8a4fb4ef6c6cdaef7a2a8d005e5f1b1d13130c48a434b8"
+          "inputs_sha256": "680ffa7479076158a2f0b88bd4b5094dfbfdcfc8309c0b682dd5048526dfd09b"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countones_zone_simple_initial_settled.sv",
@@ -58647,7 +58682,18 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "bf65f7e4a1117605a9dd1c4181b8eb63c89361a70a46baf762c92aee0f274639"
+          "inputs_sha256": "7b2274c2ff41cfc917c861c628a85f15535067e94eb7698f0027e7d5f6fe1253"
+        },
+        {
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_known_two_simple_initial_settled.sv",
+          "values": {
+            "query": "known",
+            "pattern": "two",
+            "kind": "simple",
+            "site": "initial",
+            "timing": "settled"
+          },
+          "inputs_sha256": "b6011a5709435266462af2fe4608b992ace11ee5945e366d51e3efb4f242e3d7"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_known_xone_simple_initial_settled.sv",
@@ -58658,29 +58704,7 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "2ea53fc797dd27657c2aa87d36efe857e9b6181d5c154a786fefc55d71353d4e"
-        },
-        {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_known_zone_simple_initial_settled.sv",
-          "values": {
-            "query": "known",
-            "pattern": "zone",
-            "kind": "simple",
-            "site": "initial",
-            "timing": "settled"
-          },
-          "inputs_sha256": "26d5cb45af38f991ec8bcbd63918cd9405953a302b05215327788931447da38b"
-        },
-        {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_one_simple_initial_settled.sv",
-          "values": {
-            "query": "countzero",
-            "pattern": "one",
-            "kind": "simple",
-            "site": "initial",
-            "timing": "settled"
-          },
-          "inputs_sha256": "bfce67b4bf47c827ad0b34bd724efad894f019590b30bc5ca2ee860bae50fa7e"
+          "inputs_sha256": "0fdfb456c3c96e87b3863f12c4786082a5beddea1da379ead1f1709b495841b5"
         },
         {
           "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_zero_simple_initial_settled.sv",
@@ -58691,18 +58715,494 @@
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "8cf8fc9b4f845999ba47e8ed2a618bb3a1763db09839399622ba9b36cfc0ce8c"
+          "inputs_sha256": "4f290085eb9fd8ac464237dfed8e5569281cbd28c154577481b53f9309bad315"
         },
         {
-          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_two_simple_initial_settled.sv",
+          "test": "tests/gen/ch16/test_gen_cross_assertquery_countzero_xall_simple_initial_settled.sv",
           "values": {
             "query": "countzero",
-            "pattern": "two",
+            "pattern": "xall",
             "kind": "simple",
             "site": "initial",
             "timing": "settled"
           },
-          "inputs_sha256": "5522c7a02259132c07478a464dc4bec5b7c275c1c2233054040af1d2e3ba230e"
+          "inputs_sha256": "375cb35ad7cae02e49b93cb4740e4230564a5816b1a17cd0db6f6ebcbf7fd2ab"
+        }
+      ]
+    },
+    {
+      "id": "assertion_control",
+      "version": 1,
+      "factors": {
+        "control": [
+          "off",
+          "kill",
+          "failoff",
+          "passoff",
+          "locked"
+        ],
+        "form": [
+          "task",
+          "all_types",
+          "own_type",
+          "other_type"
+        ],
+        "kind": [
+          "simple",
+          "observed",
+          "final",
+          "concurrent"
+        ],
+        "site": [
+          "top",
+          "child"
+        ],
+        "target": [
+          "all",
+          "scope0",
+          "scope1",
+          "name"
+        ],
+        "timing": [
+          "before",
+          "queued"
+        ],
+        "result": [
+          "pass",
+          "fail"
+        ]
+      },
+      "constraints": [
+        "制御は時刻1の評価の前か、同じタイムスロットで評価が遅延アサーションの報告を待ち行列に入れた後に呼ぶ。時刻3の評価は制御が効いたまま、時刻5の評価は同じ形の対の制御で戻した後に行う。Offは待ち行列の報告を残し、Killは消す。Lockの後のOffは効かない。levels=1は指定したスコープだけを、0はその下の全体を選び、名前は1つのアサーションを選ぶ。assertion_typeに別の種類のビットだけを指定した制御は効かない。同じタイムスロットで既に始まった並行アサーションの試行と、待ち行列にある遅延アサーションの報告に対する動作の制御は、20.11が定めていないので除外する。"
+      ],
+      "higher_strength_groups": [
+        [
+          "control",
+          "kind",
+          "timing"
+        ]
+      ],
+      "witness": "Off・Kill・FailOff・PassOff・Lockの制御を、タスクと$assertcontrolの形、全体・スコープ・levels=1・名前・assertion_typeで即時・#0・final・並行のアサーションに掛ける。待ち行列の報告の残し方と消し方、levelsと型の選択、Lockの効果、戻しの制御を確かめる。",
+      "legal_rows": 1984,
+      "available_cases": 31,
+      "selected_cases": 31,
+      "targets_by_strength": {
+        "2": 221,
+        "3": 31
+      },
+      "mandatory_witnesses": [
+        "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv",
+        "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv"
+      ],
+      "selection": [
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv",
+          "values": {
+            "control": "off",
+            "form": "task",
+            "kind": "observed",
+            "site": "top",
+            "target": "name",
+            "timing": "queued",
+            "result": "fail"
+          },
+          "inputs_sha256": "744378ad019ea016eb14571e783831f79d2b54ad80e5a880b37aa6d596849541"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv",
+          "values": {
+            "control": "kill",
+            "form": "task",
+            "kind": "observed",
+            "site": "top",
+            "target": "name",
+            "timing": "queued",
+            "result": "fail"
+          },
+          "inputs_sha256": "a86598b5a1d6a6b5aa83dca1c92597cf9b495f023435c5fe8e1542316cf34b11"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv",
+          "values": {
+            "control": "kill",
+            "form": "all_types",
+            "kind": "final",
+            "site": "child",
+            "target": "scope0",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "1d77e9dd57330d2e5d4ab62495e858b52d02be3aae64789db8940b2f2855f391"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv",
+          "values": {
+            "control": "off",
+            "form": "task",
+            "kind": "simple",
+            "site": "top",
+            "target": "all",
+            "timing": "queued",
+            "result": "fail"
+          },
+          "inputs_sha256": "1b9e787a4edf30a476875c9340934954a92a93edb784d2ccfc6ca19316626f29"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv",
+          "values": {
+            "control": "failoff",
+            "form": "own_type",
+            "kind": "concurrent",
+            "site": "child",
+            "target": "name",
+            "timing": "before",
+            "result": "fail"
+          },
+          "inputs_sha256": "7e46740ae13ccc1538aa5b6d34fb36308203facaf9e434b296b1c0b6596036d0"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv",
+          "values": {
+            "control": "passoff",
+            "form": "task",
+            "kind": "simple",
+            "site": "child",
+            "target": "scope1",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "7d3d91d41ce4ec2a0ef6daa11a7472a45e2d93e384109924f51fa820dcb0669f"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv",
+          "values": {
+            "control": "locked",
+            "form": "all_types",
+            "kind": "observed",
+            "site": "top",
+            "target": "scope0",
+            "timing": "before",
+            "result": "fail"
+          },
+          "inputs_sha256": "5a0d3d487af798f0fed9117d1f693d97ec3d6a9fb561bd03282c8b9840bacdca"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv",
+          "values": {
+            "control": "off",
+            "form": "other_type",
+            "kind": "concurrent",
+            "site": "top",
+            "target": "scope1",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "1d13182562b661c7809255e20f1a48c802b1229589ce2bac98521dc29f2e07c3"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_own_type_observed_child_all_queued_pass.sv",
+          "values": {
+            "control": "locked",
+            "form": "own_type",
+            "kind": "observed",
+            "site": "child",
+            "target": "all",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "70a132226bc1d6470792e92c718ad7fc077fe1566eae91445863020fad1e22c4"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_passoff_other_type_final_top_all_before_fail.sv",
+          "values": {
+            "control": "passoff",
+            "form": "other_type",
+            "kind": "final",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "fail"
+          },
+          "inputs_sha256": "d1d8c567065033d7aa2e20ce58fbad3ae41fdf04ce2a378fca646cc41113eb42"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_failoff_other_type_simple_top_scope0_queued_pass.sv",
+          "values": {
+            "control": "failoff",
+            "form": "other_type",
+            "kind": "simple",
+            "site": "top",
+            "target": "scope0",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "d0ae4358d438f3d462658a2196910f283a1c0307baaf43f0a84e14ec7c32cd24"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_own_type_final_top_scope1_queued_fail.sv",
+          "values": {
+            "control": "off",
+            "form": "own_type",
+            "kind": "final",
+            "site": "top",
+            "target": "scope1",
+            "timing": "queued",
+            "result": "fail"
+          },
+          "inputs_sha256": "96b65d6e5527f87dd0bcebdd974da834268b2269b7ddc1b3e6688f54a5ba0854"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_other_type_simple_child_name_before_pass.sv",
+          "values": {
+            "control": "kill",
+            "form": "other_type",
+            "kind": "simple",
+            "site": "child",
+            "target": "name",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "a725ef15bb938764071dc68b9a84767cb52002770428f68e0185a7e0bfce86e3"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_concurrent_top_all_before_pass.sv",
+          "values": {
+            "control": "kill",
+            "form": "all_types",
+            "kind": "concurrent",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "aad988d99a001c5df92e333ed5494280f52ea2425bea39ca4479817564083012"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_failoff_all_types_observed_top_scope1_before_pass.sv",
+          "values": {
+            "control": "failoff",
+            "form": "all_types",
+            "kind": "observed",
+            "site": "top",
+            "target": "scope1",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "c3f20cfa6c4c7ded37e313a6c4794b903cb89f3ea2848a203ebc89e06e9664a0"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_concurrent_top_scope0_before_pass.sv",
+          "values": {
+            "control": "passoff",
+            "form": "task",
+            "kind": "concurrent",
+            "site": "top",
+            "target": "scope0",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "a0721904eb4f70d9e2e2cddf76fcef44cc0b544f17c4b142377fed7d5a8d23e2"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_passoff_all_types_simple_top_name_queued_pass.sv",
+          "values": {
+            "control": "passoff",
+            "form": "all_types",
+            "kind": "simple",
+            "site": "top",
+            "target": "name",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "c3c78dacc523112532655c74145787002854a60ba28fac24e0db6662b296b399"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_task_final_top_name_before_pass.sv",
+          "values": {
+            "control": "locked",
+            "form": "task",
+            "kind": "final",
+            "site": "top",
+            "target": "name",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "b08db574afa360c77e23a97886847dc23bb846f7f2aad9552baaeac7a2f90f65"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_own_type_simple_child_scope0_before_pass.sv",
+          "values": {
+            "control": "off",
+            "form": "own_type",
+            "kind": "simple",
+            "site": "child",
+            "target": "scope0",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "1992c0015148f8282c76f8e7cf7e5122eb4bfe0d75750b8ffb0edebdcc683969"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_failoff_task_final_top_all_before_pass.sv",
+          "values": {
+            "control": "failoff",
+            "form": "task",
+            "kind": "final",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "8ae6a20a4e33862e41ffc172c298784c61566f12abdd935b702b03c226089337"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_other_type_simple_top_scope1_before_pass.sv",
+          "values": {
+            "control": "locked",
+            "form": "other_type",
+            "kind": "simple",
+            "site": "top",
+            "target": "scope1",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "6d2936d54559ed86426b3f8e3e0e32c27c745abb672649100d0e7286c068740e"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_own_type_simple_top_scope1_queued_pass.sv",
+          "values": {
+            "control": "kill",
+            "form": "own_type",
+            "kind": "simple",
+            "site": "top",
+            "target": "scope1",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "c4042ce3295523f172141121b8f7864b2f503351b1f88b6a6f0d01ddfc37b3a5"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_passoff_own_type_observed_top_all_before_pass.sv",
+          "values": {
+            "control": "passoff",
+            "form": "own_type",
+            "kind": "observed",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "93dbb70acb79fb062bd90e46fad69c8f106c042714b4aeca12d8bd831f751cae"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_all_types_observed_top_all_before_pass.sv",
+          "values": {
+            "control": "off",
+            "form": "all_types",
+            "kind": "observed",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "5fa3dba550631039e86ecb0822b473753f3dca90201f0484a0e2f54268848f89"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_other_type_observed_top_all_before_pass.sv",
+          "values": {
+            "control": "kill",
+            "form": "other_type",
+            "kind": "observed",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "70952310839ea1485274226230b823016e173ec6f60f924b89fe96f5e233dd50"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_task_concurrent_top_all_before_pass.sv",
+          "values": {
+            "control": "locked",
+            "form": "task",
+            "kind": "concurrent",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "730a1fe427662ec381cb9dac61118ca21bb9028ee964058e424cc5e64a5f6867"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_off_task_final_top_all_before_pass.sv",
+          "values": {
+            "control": "off",
+            "form": "task",
+            "kind": "final",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "c0b1e29009637c89f7cc99f469605b527757fdae3076bf252eaf6cc6dd452dcf"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_kill_task_final_top_all_before_pass.sv",
+          "values": {
+            "control": "kill",
+            "form": "task",
+            "kind": "final",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "5e312b134a6c11ebe1fd007e065896ce1b77be67cde42a59bb8d43cc45eb7dd9"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_failoff_task_simple_top_all_before_pass.sv",
+          "values": {
+            "control": "failoff",
+            "form": "task",
+            "kind": "simple",
+            "site": "top",
+            "target": "all",
+            "timing": "before",
+            "result": "pass"
+          },
+          "inputs_sha256": "1812d433ed12275246cfff245fa1af70afedfdaf577fad0f5af43766b8622463"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_task_simple_top_all_queued_pass.sv",
+          "values": {
+            "control": "locked",
+            "form": "task",
+            "kind": "simple",
+            "site": "top",
+            "target": "all",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "7414a47393b5a5f5924710a875a6bd0e7789eb9628d1ed6eaa6503efe5858b8f"
+        },
+        {
+          "test": "tests/gen/ch20/test_gen_cross_assertctl_locked_task_final_top_all_queued_pass.sv",
+          "values": {
+            "control": "locked",
+            "form": "task",
+            "kind": "final",
+            "site": "top",
+            "target": "all",
+            "timing": "queued",
+            "result": "pass"
+          },
+          "inputs_sha256": "f96405f269d72066ac14f1bbd4fe5fb7360b315e75125584d6132ee4b1a95f7f"
         }
       ]
     },

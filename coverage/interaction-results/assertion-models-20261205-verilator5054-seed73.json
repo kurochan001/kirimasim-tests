@@ -1,0 +1,282 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "gen/ch16/test_gen_cross_assertquery_countones_one_simple_clocked_glitch": {
+   "status": "pass",
+   "inputs_sha256": "3a24c077da2357da5f6eba4c077fa2c27a29cb8bd98ee40a9ef4463a7f5452d4"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "453394681baa66ac237b77739594fd01e325908149b2c04ac13ee9b865a50c91"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countones_xall_concurrent_clocked_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '2 pass', expected '2 fail'",
+   "inputs_sha256": "4560f44bf833e4f45147acbed6ed867c645fd2e5b74aff33213d66106c462ad3"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countones_xone_simple_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "680ffa7479076158a2f0b88bd4b5094dfbfdcfc8309c0b682dd5048526dfd09b"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countones_zero_final_comb_settled": {
+   "status": "known",
+   "reason": "output differs: line 3 is extra: '1 fail'",
+   "inputs_sha256": "09128ba54e747d3a4a05eef7b55f125cc8b05e5c6b1e6e5b687cdb926a95629d"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countones_zone_simple_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "7b2274c2ff41cfc917c861c628a85f15535067e94eb7698f0027e7d5f6fe1253"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countzero_one_observed_clocked_settled": {
+   "status": "pass",
+   "inputs_sha256": "bbf753f80f9d5ca1a77d86c1c7db4dfe1807db87b8a85f8cfaca28ea76b8d1b7"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled": {
+   "status": "pass",
+   "inputs_sha256": "8abc17a46e468c743b92a2c9207d38a8e3f408a2bf6f6e265c93dd0d08c1d7dc"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countzero_xall_simple_initial_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '1 pass', expected '1 fail'",
+   "inputs_sha256": "375cb35ad7cae02e49b93cb4740e4230564a5816b1a17cd0db6f6ebcbf7fd2ab"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countzero_xone_simple_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "41beea6a5979d9527e74d12f45fad8abe2e54eb2508f5ab43d178dc29d9751e0"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countzero_zero_simple_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "4f290085eb9fd8ac464237dfed8e5569281cbd28c154577481b53f9309bad315"
+  },
+  "gen/ch16/test_gen_cross_assertquery_countzero_zone_final_comb_glitch": {
+   "status": "known",
+   "reason": "output differs: line 2 is '1 fail', expected '1 pass'",
+   "inputs_sha256": "fee5deeb847c6832559e9de651c290f087f76ce5ebe4f04c64417cf5478cb2a7"
+  },
+  "gen/ch16/test_gen_cross_assertquery_known_one_final_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "0c2fbbec34dee02def83301fd03cc323f8dd93500494ae0cefce7dfc238972a4"
+  },
+  "gen/ch16/test_gen_cross_assertquery_known_two_simple_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "b6011a5709435266462af2fe4608b992ace11ee5945e366d51e3efb4f242e3d7"
+  },
+  "gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch": {
+   "status": "known",
+   "reason": "output differs: line 2 is missing, expected '1 pass'",
+   "inputs_sha256": "ba437818eccbb9cd41fbaeffbfdbace908a9669519df215e1d7e081f11c82ffd"
+  },
+  "gen/ch16/test_gen_cross_assertquery_known_xone_simple_initial_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '1 pass', expected '1 fail'",
+   "inputs_sha256": "0fdfb456c3c96e87b3863f12c4786082a5beddea1da379ead1f1709b495841b5"
+  },
+  "gen/ch16/test_gen_cross_assertquery_known_zero_observed_clocked_glitch": {
+   "status": "pass",
+   "inputs_sha256": "7f56ccca593e48417ef6c2724230e1fac5d0f0e904fb155869d4d746771ec730"
+  },
+  "gen/ch16/test_gen_cross_assertquery_known_zone_concurrent_clocked_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '2 pass', expected '2 fail'",
+   "inputs_sha256": "620673c0b3bed67ac57a6b7d5c13cecbddce627fe283a81129e1f8a7226c159e"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_one_concurrent_clocked_settled": {
+   "status": "pass",
+   "inputs_sha256": "a2a5e7a179740a3a02ea56d27e2b91a3653b7ac0abf633c7a3ccdc69cda39f2e"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_one_observed_comb_settled": {
+   "status": "known",
+   "reason": "output differs: line 3 is extra: '1 pass'",
+   "inputs_sha256": "26f9fc8096e2acd7e15b0a3be11442b976dcdc99942a2e27d987520cd2ac1f2a"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_two_simple_comb_settled": {
+   "status": "known",
+   "reason": "output differs: line 3 is extra: '1 fail'",
+   "inputs_sha256": "8529bc43126abeab9c320e0ffc096747e6b3ce420411c1cda885f24ef1fd507c"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch": {
+   "status": "pass",
+   "inputs_sha256": "7f356364dd7844fc416d521204f26d029c5782918d66e5bbe1848ea03046e26d"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_xone_final_clocked_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '2 fail', expected '2 pass'",
+   "inputs_sha256": "697c0c2a24ca4638ed81f74531a030e8ea7eea041cd2f1cbc3964cfc3b336af2"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_zero_simple_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "7ba69baf729df2eae791f7932067573baf613a69999d14ff5473f67efec5b795"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot0_zone_observed_initial_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '1 fail', expected '1 pass'",
+   "inputs_sha256": "cfd559e2d13eb4ba08d939886a5479441e95b56d14fbab0a1a0e86d66860e364"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_one_concurrent_clocked_settled": {
+   "status": "pass",
+   "inputs_sha256": "f59363c1882a3879bb671b56811d540e479e416a73db931ba8017d672e14e306"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_two_final_comb_glitch": {
+   "status": "known",
+   "reason": "output differs: line 3 is extra: '5 fail'",
+   "inputs_sha256": "bbcda5e1b519c5c37e408487b1d30742741e1cf2bc2e58f1c037f3c907c41bc0"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_xall_observed_initial_settled": {
+   "status": "pass",
+   "inputs_sha256": "78516c0f2a33818b2d0ea79fbaf6670381559aebc66aeb66e1a547b5374dbaf7"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch": {
+   "status": "pass",
+   "inputs_sha256": "378543c08da858823da1fe5235133db912f88247700d3175d7c19e0b0aaabf65"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_xone_observed_comb_glitch": {
+   "status": "known",
+   "reason": "output differs: line 2 is '1 fail', expected '1 pass'",
+   "inputs_sha256": "6d16d2c53a17886d751fc186ff5b849543694e4b9ac0ad73fcb6d1ecba9fc7b6"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_zero_concurrent_clocked_settled": {
+   "status": "pass",
+   "inputs_sha256": "9a21d4558c5f7a8347a34d5816dd2f0d938c320aadce910797b45284192abc33"
+  },
+  "gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled": {
+   "status": "known",
+   "reason": "output differs: line 1 is '2 fail', expected '2 pass'",
+   "inputs_sha256": "ec22a4f6e60524f88e960fb54ff3b17915ac1ae9f531a6d7e5694bfc6b4e8ef5"
+  },
+  "gen/ch20/test_gen_cross_assertctl_failoff_all_types_observed_top_scope1_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "c3f20cfa6c4c7ded37e313a6c4794b903cb89f3ea2848a203ebc89e06e9664a0"
+  },
+  "gen/ch20/test_gen_cross_assertctl_failoff_other_type_simple_top_scope0_queued_pass": {
+   "status": "pass",
+   "inputs_sha256": "d0ae4358d438f3d462658a2196910f283a1c0307baaf43f0a84e14ec7c32cd24"
+  },
+  "gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail": {
+   "status": "pass",
+   "inputs_sha256": "7e46740ae13ccc1538aa5b6d34fb36308203facaf9e434b296b1c0b6596036d0"
+  },
+  "gen/ch20/test_gen_cross_assertctl_failoff_task_final_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "8ae6a20a4e33862e41ffc172c298784c61566f12abdd935b702b03c226089337"
+  },
+  "gen/ch20/test_gen_cross_assertctl_failoff_task_simple_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "1812d433ed12275246cfff245fa1af70afedfdaf577fad0f5af43766b8622463"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_all_types_concurrent_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "aad988d99a001c5df92e333ed5494280f52ea2425bea39ca4479817564083012"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass": {
+   "status": "known",
+   "reason": "output differs: line 1 is '1 pass', expected '5 pass'",
+   "inputs_sha256": "1d77e9dd57330d2e5d4ab62495e858b52d02be3aae64789db8940b2f2855f391"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_other_type_observed_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "70952310839ea1485274226230b823016e173ec6f60f924b89fe96f5e233dd50"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_other_type_simple_child_name_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "a725ef15bb938764071dc68b9a84767cb52002770428f68e0185a7e0bfce86e3"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_own_type_simple_top_scope1_queued_pass": {
+   "status": "pass",
+   "inputs_sha256": "c4042ce3295523f172141121b8f7864b2f503351b1f88b6a6f0d01ddfc37b3a5"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_task_final_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "5e312b134a6c11ebe1fd007e065896ce1b77be67cde42a59bb8d43cc45eb7dd9"
+  },
+  "gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail": {
+   "status": "known",
+   "reason": "output differs: line 1 is '1 fail', expected '5 fail'",
+   "inputs_sha256": "a86598b5a1d6a6b5aa83dca1c92597cf9b495f023435c5fe8e1542316cf34b11"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail": {
+   "status": "pass",
+   "inputs_sha256": "5a0d3d487af798f0fed9117d1f693d97ec3d6a9fb561bd03282c8b9840bacdca"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_other_type_simple_top_scope1_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "6d2936d54559ed86426b3f8e3e0e32c27c745abb672649100d0e7286c068740e"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_own_type_observed_child_all_queued_pass": {
+   "status": "pass",
+   "inputs_sha256": "70a132226bc1d6470792e92c718ad7fc077fe1566eae91445863020fad1e22c4"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_task_concurrent_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "730a1fe427662ec381cb9dac61118ca21bb9028ee964058e424cc5e64a5f6867"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_task_final_top_all_queued_pass": {
+   "status": "pass",
+   "inputs_sha256": "f96405f269d72066ac14f1bbd4fe5fb7360b315e75125584d6132ee4b1a95f7f"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_task_final_top_name_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "b08db574afa360c77e23a97886847dc23bb846f7f2aad9552baaeac7a2f90f65"
+  },
+  "gen/ch20/test_gen_cross_assertctl_locked_task_simple_top_all_queued_pass": {
+   "status": "pass",
+   "inputs_sha256": "7414a47393b5a5f5924710a875a6bd0e7789eb9628d1ed6eaa6503efe5858b8f"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_all_types_observed_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "5fa3dba550631039e86ecb0822b473753f3dca90201f0484a0e2f54268848f89"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "1d13182562b661c7809255e20f1a48c802b1229589ce2bac98521dc29f2e07c3"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_own_type_final_top_scope1_queued_fail": {
+   "status": "pass",
+   "inputs_sha256": "96b65d6e5527f87dd0bcebdd974da834268b2269b7ddc1b3e6688f54a5ba0854"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_own_type_simple_child_scope0_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "1992c0015148f8282c76f8e7cf7e5122eb4bfe0d75750b8ffb0edebdcc683969"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_task_final_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "c0b1e29009637c89f7cc99f469605b527757fdae3076bf252eaf6cc6dd452dcf"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail": {
+   "status": "pass",
+   "inputs_sha256": "744378ad019ea016eb14571e783831f79d2b54ad80e5a880b37aa6d596849541"
+  },
+  "gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail": {
+   "status": "pass",
+   "inputs_sha256": "1b9e787a4edf30a476875c9340934954a92a93edb784d2ccfc6ca19316626f29"
+  },
+  "gen/ch20/test_gen_cross_assertctl_passoff_all_types_simple_top_name_queued_pass": {
+   "status": "pass",
+   "inputs_sha256": "c3c78dacc523112532655c74145787002854a60ba28fac24e0db6662b296b399"
+  },
+  "gen/ch20/test_gen_cross_assertctl_passoff_other_type_final_top_all_before_fail": {
+   "status": "pass",
+   "inputs_sha256": "d1d8c567065033d7aa2e20ce58fbad3ae41fdf04ce2a378fca646cc41113eb42"
+  },
+  "gen/ch20/test_gen_cross_assertctl_passoff_own_type_observed_top_all_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "93dbb70acb79fb062bd90e46fad69c8f106c042714b4aeca12d8bd831f751cae"
+  },
+  "gen/ch20/test_gen_cross_assertctl_passoff_task_concurrent_top_scope0_before_pass": {
+   "status": "pass",
+   "inputs_sha256": "a0721904eb4f70d9e2e2cddf76fcef44cc0b544f17c4b142377fed7d5a8d23e2"
+  },
+  "gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass": {
+   "status": "known",
+   "reason": "output differs: line 1 is '5 pass', expected '1 pass'",
+   "inputs_sha256": "7d3d91d41ce4ec2a0ef6daa11a7472a45e2d93e384109924f51fa820dcb0669f"
+  }
+ },
+ "generated_at": "2026-12-05T05:23:17.156737+00:00",
+ "runner_sha256": "791cf84af55c8ccdf9e335d168eb8b4343323344d08722b8f33cffcc45302d76",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

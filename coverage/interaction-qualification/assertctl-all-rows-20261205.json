@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-05T05:44:01.989627+00:00",
+  "scope": "One run of every legal row of assertion_control, outside the selected witnesses, to look for expectations that the model and its independent interpretation share in error. The rows are not fixed-suite tests and do not enter any count. Rows are compiled from the generator in a temporary directory; each run is judged by the suite runner.",
+  "kirimasim": {
+    "version": "kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401"
+  },
+  "icarus": {
+    "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)"
+  },
+  "verilator": {
+    "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+    "seed": 1
+  },
+  "model": {
+    "name": "assertion_control",
+    "version": 1,
+    "legal_rows": 1984,
+    "selected": 31,
+    "kirimasim": {
+      "statuses": {
+        "pass": 1984
+      },
+      "nonmatching_rows_by_factor": {},
+      "nonmatching_rows": []
+    },
+    "icarus": {
+      "statuses": {
+        "fail": 1984
+      },
+      "nonmatching_rows_by_factor": {
+        "control": {
+          "failoff": 320,
+          "kill": 448,
+          "locked": 448,
+          "off": 448,
+          "passoff": 320
+        },
+        "form": {
+          "all_types": 496,
+          "other_type": 496,
+          "own_type": 496,
+          "task": 496
+        },
+        "kind": {
+          "concurrent": 320,
+          "final": 512,
+          "observed": 512,
+          "simple": 640
+        },
+        "site": {
+          "child": 992,
+          "top": 992
+        },
+        "target": {
+          "all": 496,
+          "name": 496,
+          "scope0": 496,
+          "scope1": 496
+        },
+        "timing": {
+          "before": 1280,
+          "queued": 704
+        },
+        "result": {
+          "fail": 992,
+          "pass": 992
+        }
+      }
+    },
+    "verilator": {
+      "statuses": {
+        "pass": 1786,
+        "known": 198
+      },
+      "nonmatching_rows_by_factor": {
+        "control": {
+          "failoff": 15,
+          "kill": 126,
+          "off": 42,
+          "passoff": 15
+        },
+        "form": {
+          "all_types": 66,
+          "own_type": 66,
+          "task": 66
+        },
+        "kind": {
+          "concurrent": 18,
+          "final": 72,
+          "observed": 72,
+          "simple": 36
+        },
+        "site": {
+          "child": 150,
+          "top": 48
+        },
+        "target": {
+          "scope1": 126,
+          "all": 24,
+          "name": 24,
+          "scope0": 24
+        },
+        "timing": {
+          "before": 72,
+          "queued": 126
+        },
+        "result": {
+          "fail": 99,
+          "pass": 99
+        }
+      }
+    }
+  }
+}

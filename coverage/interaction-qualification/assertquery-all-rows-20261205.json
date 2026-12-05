@@ -1,0 +1,295 @@
+{
+  "generated_at": "2026-12-05T05:29:47.739321+00:00",
+  "scope": "One run of every legal row of assertion_vector_query, outside the selected witnesses, to look for expectations that the model and its independent interpretation share in error. The rows are not fixed-suite tests and do not enter any count. Rows are compiled from the generator in a temporary directory; each run is judged by the suite runner.",
+  "kirimasim": {
+    "version": "kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401"
+  },
+  "icarus": {
+    "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)"
+  },
+  "verilator": {
+    "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+    "seed": 1
+  },
+  "model": {
+    "name": "assertion_vector_query",
+    "version": 1,
+    "legal_rows": 510,
+    "selected": 32,
+    "kirimasim": {
+      "statuses": {
+        "unsupported": 24,
+        "pass": 486
+      },
+      "nonmatching_rows_by_factor": {
+        "query": {
+          "countones": 12,
+          "countzero": 12
+        },
+        "pattern": {
+          "one": 4,
+          "two": 4,
+          "xall": 4,
+          "xone": 4,
+          "zero": 4,
+          "zone": 4
+        },
+        "kind": {
+          "concurrent": 24
+        },
+        "site": {
+          "clocked": 24
+        },
+        "timing": {
+          "glitch": 12,
+          "settled": 12
+        }
+      },
+      "nonmatching_rows": [
+        [
+          "countones",
+          "one",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countones",
+          "one",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countones",
+          "two",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countones",
+          "two",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countones",
+          "xall",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countones",
+          "xall",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countones",
+          "xone",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countones",
+          "xone",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countones",
+          "zero",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countones",
+          "zero",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countones",
+          "zone",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countones",
+          "zone",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countzero",
+          "one",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countzero",
+          "one",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countzero",
+          "two",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countzero",
+          "two",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countzero",
+          "xall",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countzero",
+          "xall",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countzero",
+          "xone",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countzero",
+          "xone",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countzero",
+          "zero",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countzero",
+          "zero",
+          "concurrent",
+          "clocked",
+          "settled"
+        ],
+        [
+          "countzero",
+          "zone",
+          "concurrent",
+          "clocked",
+          "glitch"
+        ],
+        [
+          "countzero",
+          "zone",
+          "concurrent",
+          "clocked",
+          "settled"
+        ]
+      ]
+    },
+    "icarus": {
+      "statuses": {
+        "fail": 360,
+        "pass": 150
+      },
+      "nonmatching_rows_by_factor": {
+        "query": {
+          "countones": 72,
+          "countzero": 72,
+          "known": 72,
+          "onehot0": 72,
+          "onehot": 72
+        },
+        "pattern": {
+          "one": 60,
+          "two": 60,
+          "xall": 60,
+          "xone": 60,
+          "zero": 60,
+          "zone": 60
+        },
+        "kind": {
+          "concurrent": 60,
+          "final": 150,
+          "observed": 150
+        },
+        "site": {
+          "clocked": 180,
+          "comb": 120,
+          "initial": 60
+        },
+        "timing": {
+          "glitch": 150,
+          "settled": 210
+        }
+      }
+    },
+    "verilator": {
+      "statuses": {
+        "pass": 253,
+        "known": 257
+      },
+      "nonmatching_rows_by_factor": {
+        "query": {
+          "countones": 45,
+          "countzero": 52,
+          "known": 57,
+          "onehot0": 52,
+          "onehot": 51
+        },
+        "pattern": {
+          "one": 30,
+          "two": 30,
+          "xall": 50,
+          "xone": 51,
+          "zero": 30,
+          "zone": 66
+        },
+        "kind": {
+          "final": 82,
+          "observed": 83,
+          "simple": 78,
+          "concurrent": 14
+        },
+        "site": {
+          "comb": 180,
+          "clocked": 48,
+          "initial": 29
+        },
+        "timing": {
+          "glitch": 98,
+          "settled": 159
+        }
+      }
+    }
+  }
+}

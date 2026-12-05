@@ -1,4 +1,4 @@
-"""Bit vector functions in immediate and deferred assertions, with x and z bits and flushed reports."""
+"""Bit vector functions in immediate, deferred and concurrent assertions, with x and z bits and flushed reports."""
 
 from pathlib import Path
 import sys
@@ -23,9 +23,9 @@ class AssertionVectorQuery(unittest.TestCase):
 
     def test_legal_pair_anchor_selection_is_deterministic(self):
         selected = g.MODEL.select()
-        self.assertEqual(len(g.MODEL.rows()), 450)
-        self.assertEqual(len(selected), 30)
-        self.assertEqual(len(g.MODEL.universe()), 153)
+        self.assertEqual(len(g.MODEL.rows()), 510)
+        self.assertEqual(len(selected), 32)
+        self.assertEqual(len(g.MODEL.universe()), 169)
         self.assertEqual({t for row in selected for t in g.MODEL.targets(row)}, g.MODEL.universe())
         self.assertTrue(set(g.MODEL.anchors) <= set(selected))
         self.assertEqual(g.MODEL.select(), selected)
@@ -66,7 +66,7 @@ class AssertionVectorQuery(unittest.TestCase):
             self.assertEqual(lines(row)[0].startswith('0 '), row[3] == 'comb', row)
 
     def test_a_rerun_flushes_only_deferred_reports(self):
-        for kind in g.KINDS:
+        for kind in ('simple', 'observed', 'final'):
             reports = [line for line in lines(('countones', 'one', kind, 'comb', 'glitch')) if line[0] == '1']
             # The glitch 0011 has two ones; the final value 0100 has one.
             self.assertEqual(reports, ['1 pass', '1 fail'] if kind == 'simple' else ['1 fail'], kind)
@@ -76,10 +76,21 @@ class AssertionVectorQuery(unittest.TestCase):
             self.assertEqual(lines(('known', 'xall', kind, 'clocked', 'glitch')), ['2 pass'], kind)
             self.assertEqual(lines(('known', 'xall', kind, 'clocked', 'settled')), ['2 fail'], kind)
 
-    def test_six_controls_and_six_executable_source_faults(self):
+    def test_concurrent_assertions_read_the_preponed_value(self):
+        # The value written just before the rise in the same slot is not sampled.
+        self.assertEqual(lines(('countones', 'xone', 'concurrent', 'clocked', 'glitch')), ['2 pass'])
+        self.assertEqual(lines(('countones', 'xone', 'concurrent', 'clocked', 'settled')), ['2 fail'])
+        self.assertEqual(lines(('known', 'zone', 'concurrent', 'clocked', 'glitch')), ['2 pass'])
+        self.assertEqual(lines(('known', 'zone', 'concurrent', 'clocked', 'settled')), ['2 fail'])
+
+    def test_concurrent_assertions_only_stand_with_a_clock(self):
+        kinds = {(row[2], row[3]) for row in g.MODEL.rows()}
+        self.assertEqual({site for kind, site in kinds if kind == 'concurrent'}, {'clocked'})
+
+    def test_seven_controls_and_seven_executable_source_faults(self):
         controls, programs = q.variants()
-        self.assertEqual(len(controls), 6)
-        self.assertEqual(len(programs), 12)
+        self.assertEqual(len(controls), 7)
+        self.assertEqual(len(programs), 14)
         for name, (parent, source, kind) in programs.items():
             with self.subTest(name=name):
                 if kind == 'control': self.assertEqual(q.interpret(source), controls[parent].expected)

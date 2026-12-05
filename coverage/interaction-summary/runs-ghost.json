@@ -3114,19 +3114,19 @@
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 30,
-            "not_run": 0
+            "stale": 21,
+            "not_run": 11
           },
           "coverage": {
             "2": {
               "passed": 0,
-              "total": 138,
-              "missing": 138
+              "total": 152,
+              "missing": 152
             },
             "3": {
               "passed": 0,
-              "total": 15,
-              "missing": 15
+              "total": 17,
+              "missing": 17
             }
           },
           "mandatory_witnesses": {
@@ -3135,7 +3135,42 @@
             "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv": "stale",
             "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv": "stale",
             "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv": "stale",
-            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "stale"
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv": "not_run"
+          },
+          "provenance_problem": "runner fingerprint differs",
+          "complete": false
+        },
+        "assertion_control": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 221,
+              "missing": 221
+            },
+            "3": {
+              "passed": 0,
+              "total": 31,
+              "missing": 31
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "not_run"
           },
           "provenance_problem": "runner fingerprint differs",
           "complete": false
@@ -6667,19 +6702,19 @@
             "fail": 0,
             "known": 0,
             "unsupported": 0,
-            "stale": 30,
-            "not_run": 0
+            "stale": 21,
+            "not_run": 11
           },
           "coverage": {
             "2": {
               "passed": 0,
-              "total": 138,
-              "missing": 138
+              "total": 152,
+              "missing": 152
             },
             "3": {
               "passed": 0,
-              "total": 15,
-              "missing": 15
+              "total": 17,
+              "missing": 17
             }
           },
           "mandatory_witnesses": {
@@ -6688,7 +6723,42 @@
             "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv": "stale",
             "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv": "stale",
             "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv": "stale",
-            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "stale"
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv": "not_run"
+          },
+          "provenance_problem": "runner fingerprint differs",
+          "complete": false
+        },
+        "assertion_control": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 221,
+              "missing": 221
+            },
+            "3": {
+              "passed": 0,
+              "total": 31,
+              "missing": 31
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "not_run"
           },
           "provenance_problem": "runner fingerprint differs",
           "complete": false
@@ -10216,35 +10286,70 @@
         },
         "assertion_vector_query": {
           "case_statuses": {
-            "pass": 30,
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 21,
+            "not_run": 11
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 152,
+              "missing": 152
+            },
+            "3": {
+              "passed": 0,
+              "total": 17,
+              "missing": 17
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_observed_comb_glitch.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_countzero_zone_final_comb_glitch.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "stale",
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv": "not_run"
+          },
+          "provenance_problem": "",
+          "complete": false
+        },
+        "assertion_control": {
+          "case_statuses": {
+            "pass": 0,
             "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
-            "not_run": 0
+            "not_run": 31
           },
           "coverage": {
             "2": {
-              "passed": 138,
-              "total": 138,
-              "missing": 0
+              "passed": 0,
+              "total": 221,
+              "missing": 221
             },
             "3": {
-              "passed": 15,
-              "total": 15,
-              "missing": 0
+              "passed": 0,
+              "total": 31,
+              "missing": 31
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_observed_comb_glitch.sv": "pass",
-            "tests/gen/ch16/test_gen_cross_assertquery_countzero_zone_final_comb_glitch.sv": "pass",
-            "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv": "pass",
-            "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv": "pass",
-            "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv": "pass",
-            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "pass"
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "not_run"
           },
           "provenance_problem": "",
-          "complete": true
+          "complete": false
         },
         "literal_argument_conversion": {
           "case_statuses": {
@@ -13774,18 +13879,18 @@
             "known": 0,
             "unsupported": 0,
             "stale": 0,
-            "not_run": 30
+            "not_run": 32
           },
           "coverage": {
             "2": {
               "passed": 0,
-              "total": 138,
-              "missing": 138
+              "total": 152,
+              "missing": 152
             },
             "3": {
               "passed": 0,
-              "total": 15,
-              "missing": 15
+              "total": 17,
+              "missing": 17
             }
           },
           "mandatory_witnesses": {
@@ -13794,7 +13899,42 @@
             "tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv": "not_run",
             "tests/gen/ch16/test_gen_cross_assertquery_onehot0_xall_final_clocked_glitch.sv": "not_run",
             "tests/gen/ch16/test_gen_cross_assertquery_countones_two_observed_initial_settled.sv": "not_run",
-            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "not_run"
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_zone_simple_clocked_settled.sv": "not_run",
+            "tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv": "not_run"
+          },
+          "provenance_problem": "runner fingerprint differs",
+          "complete": false
+        },
+        "assertion_control": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 221,
+              "missing": 221
+            },
+            "3": {
+              "passed": 0,
+              "total": 31,
+              "missing": 31
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "not_run",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "not_run"
           },
           "provenance_problem": "runner fingerprint differs",
           "complete": false

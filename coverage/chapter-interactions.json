@@ -2750,10 +2750,11 @@
           "when": {
             "kind": [
               "observed",
-              "final"
+              "final",
+              "concurrent"
             ]
           },
-          "reason": "遅延アサーションの報告がObserved領域とPostponed領域で出て、同じタイムスロットの再評価で取り消されることを確かめる。"
+          "reason": "遅延アサーションの報告がObserved領域とPostponed領域で出て、同じタイムスロットの再評価で取り消されること、並行アサーションがそのタイムスロットのPreponed領域の値で評価されることを確かめる。"
         },
         {
           "chapters": [
@@ -2766,6 +2767,43 @@
             ]
           },
           "reason": "always_combの時刻0の評価と、途中の値による再実行が、アサーションの報告の数を変えることを確かめる。"
+        }
+      ]
+    },
+    {
+      "id": "assertion_control",
+      "primary_chapter": 20,
+      "pairs": [
+        {
+          "chapters": [
+            16,
+            20
+          ],
+          "reason": "アサーション制御タスクが、即時・遅延・並行アサーションの検査と成功・失敗の動作を、スコープ・levels・名前・assertion_typeで選んで止め、同じ形の制御で戻すことを確かめる。"
+        },
+        {
+          "chapters": [
+            4,
+            20
+          ],
+          "when": {
+            "timing": [
+              "queued"
+            ]
+          },
+          "reason": "同じタイムスロットで待ち行列に入った遅延アサーションの報告を、Offは残してObserved・Postponed領域で出し、Killは消すことを確かめる。"
+        },
+        {
+          "chapters": [
+            20,
+            23
+          ],
+          "when": {
+            "site": [
+              "child"
+            ]
+          },
+          "reason": "子インスタンスのアサーションを、上位モジュールのスコープとlevels、階層名で選ぶことを確かめる。"
         }
       ]
     },

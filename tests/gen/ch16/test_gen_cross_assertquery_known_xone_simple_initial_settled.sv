@@ -1,6 +1,6 @@
 /*
 :name: test_gen_cross_assertquery_known_xone_simple_initial_settled
-:description: Bit vector functions count only the bits they name, inside immediate and deferred assertions (IEEE 1800-2023 Section 16.3)
+:description: Bit vector functions count only the bits they name, inside immediate, deferred and concurrent assertions (IEEE 1800-2023 Section 16.3)
 :tags: ch16
 :type: simulation
 :lrm: 1800-2023 16.3 20.9 9.2.1
@@ -8,7 +8,7 @@
 :spec_check: ai
 :fourstate: yes
 :nondeterministic: no
-:generator: interaction_assertquery@1
+:generator: interaction_assertquery@2
 :interaction_model: assertion_vector_query@1
 :interaction_values: query=known pattern=xone kind=simple site=initial timing=settled
 :expected_stdout: @test_gen_cross_assertquery_known_xone_simple_initial_settled.expected
@@ -20,7 +20,9 @@
 // evaluation. A deferred assertion reports in the observed or postponed region,
 // and an always_comb that runs again for a later value in the same slot flushes
 // the earlier report. A nonblocking write at a rising clock does not change the
-// value that the clocked procedure reads at that edge.
+// value that the clocked procedure reads at that edge. A concurrent assertion
+// evaluates the values sampled in the preponed region of the slot of its clock
+// edge.
 
 module test_gen_cross_assertquery_known_xone_simple_initial_settled;
   logic [3:0] v = 4'b1111;

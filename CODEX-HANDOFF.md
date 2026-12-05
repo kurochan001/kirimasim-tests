@@ -6,58 +6,47 @@
 
 Open the repository root in Codex and resume from “Next steps” in `CODEX-HANDOFF.md`.
 
-- The base on December 4 is `231f8cec4`. The Check rerun on that commit passed all four jobs. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits. [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/47244967502)
+- The base on December 5 is the commit that adds the cross models for concurrent assertions and assertion control. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits.
 - The standing plan is to keep adding regression tests that aim at specification boundaries and combinations, each with a normal control. Report reproducible simulator defects to the simulator's tracker, and test, expectation or runner problems to kirimasim-tests. [Previous handoff](CLAUDE-HANDOFF.md)
 
 ## Current state
 
-- The suite contains 23,062 tests. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design; the four that lost their mapping in the December 4 fixes were mapped again on December 5 (item 2 of [Next steps](#next-steps)). Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,459 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
-- The only open suite issue is #130. It waits for kirimasim's Surfer integration (P13 M2 and M4). #110 was closed on December 5 after its first two parts were done, and its last part moved to #130. [#130](https://github.com/kurochan001/kirimasim-tests/issues/130)
-- kirimasim `d9d771544d55`, built with Z3, ran the 22,791 fixed simulation tests: 18,162 pass, 4,392 unsupported, 236 fail and one known difference. The total includes the 4,519 selected cross tests, with 4,103 pass, 367 unsupported and 49 fail. [Cross record](docs/cross-verification-followup.en.md)
-- The 49 cross failures break down as follows.
-  - 15 distribution cases: kirimasim #180 and #187 are closed. Recheck them on a build with the fixes.
-  - 18 associative-array query cases: kirimasim #151 was closed after the build used for this run. Recheck them on a build with the fix.
-  - Still open: four config reset cases (#188, slang), eight calls through a virtual interface (#149), and four implicit instantiations of a parameterized program (#132, slang)
-- Other kirimasim issues to keep in view:
-  - #186, where `always_comb` and `always_latch` accept virtual-interface components, is open.
-  - #147, on escaped names in FST, is open. It accounts for the only one of the 13 waveform tests that does not match.
-  - #150, on typed mailboxes, is closed, and the 27 related cross tests pass.
-- The audited simulator (private build `bab5ba40edd9`) passed 22,762 of 22,791 tests, with 27 unsupported and 2 fail. The two are recorded interpretation differences in the VPI structure of programs. Private issues #4125 to #4128 and #4130 are closed, and the related tests pass on a local build with the fixes.
-- Icarus Verilog 13.0 matched all 10,574 compared tests. All 1,913 unit tests passed with no skips.
-- Every job in the December 4 JST Nightly (`79f38ec40`) passed, but that run predates the December 4 changes below. The December 5 Nightly is the first to run `231f8cec4`. [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/47193526969)
+- The suite contains 23,095 tests, 15,258 of them generated. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design. Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,459 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
+- Open suite issues:
+  - #130 waits for kirimasim's Surfer integration (P13 M2 and M4).
+  - #131 asks whether to report to Surfer that three names in its WCP greeting are not accepted by its own parser.
+  - #132 (four tests that require a fail at the end of the trace for a pending strong obligation), #133 (two tests whose error regex asks for more than the standard fixes: the order of `error` and `file:line:`, and the name of the bin) and #134 (§19.5.1 against §19.5.7 b)3 for x and z in bin values) need the owner's decision, because changing those tests invalidates their evidence.
+- kirimasim `c738e43d910d` (main, 0.4.1, built with Z3) ran the 22,793 fixed simulation tests of `473402c9d`: 18,631 pass, 3,948 unsupported, 213 fail and one known difference. No test went from pass to fail. [Cross record](docs/cross-verification-followup.en.md#assertion-models-20261205)
+- The cross selection now has 114 models and 4,552 cases. On `c738e43d910d` it records 4,306 pass, 238 unsupported and 8 fail.
+  - The eight failures are four config resets (kirimasim #188) and four implicit instances of parameterized programs (kirimasim #132).
+  - The 15 distribution cases (#180, #187), the 18 associative-array query cases (#151) and the eight calls through a virtual interface (#149) now pass. #149 is still open on GitHub.
+- On `c738e43d910d`, 29 fixed tests changed from unsupported to fail:
+  - nine kirimasim bugs, filed as kirimasim #190 to #194: sequence matches that end on the same tick are merged; a local variable does not flow out of `.triggered`; transition bins are not pruned by ignored and illegal transitions; `illegal_bins` with `default sequence` reports nothing; action controls affect attempts already executing.
+  - 14 illegal tests that slang (and so kirimasim) accepts, recorded as kirimasim #195 with “(slang)”.
+  - five tests suspected on the test side (#132, #133) and one contested reading (#134).
+- Other kirimasim issues to keep in view: #186 (`always_comb` and `always_latch` accept virtual-interface components) and #147 (escaped names in FST) are open.
+- The audited simulator (private build `932d5087f19e` in Nightly) passed 22,763 of 22,793 tests, with 27 unsupported and 3 fail: the VCD range test (private issue #4131) and the two recorded interpretation differences in the VPI structure of programs. Locally it matches 62 of the 63 new or changed cross cases. It reports `$countbits` in a concurrent assertion as unsupported and prints `fail` for `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled`; this is not filed yet.
+- All 1,929 unit tests pass locally; 89 of them were skipped because the external simulators were not configured for that run. Icarus Verilog 13.0 matched all 10,574 compared tests in the last Check; 10,569 tests list `iverilog@13.0` now that the assertion model selection changed.
+- Both Nightlies of December 5 on `473402c9d` (the manual [47454250154](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) and the scheduled [47464320001](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001)) passed every job. In the manual run, Verilator master (`v5.054-531-gd246a9d5`) newly accepts the illegal `ch6/test_illegal_parameter_from_specparam`; this is recorded in the [differences](docs/simulator-differences.md#verilator-development-specparam-20261205) and not reported.
 
-## Work done from the evening of 2026-12-03 to 2026-12-04
+## Work done on 2026-12-05
 
-- **The 59 Differ results of the audited simulator in Nightly:** a rerun on the current build gave 4 pass, 23 that the generic runner could not set up, and 32 mismatches. Private issues #4125 to #4128 report the simulator defects: no option to enable negative timing checks, no library map support, `$sdf_annotate` ignoring its configuration file, and separately compiled cells that cannot be reused. #4130 reports the loading order of DPI libraries. All five are closed.
-- **#125 and #126 (`6a2c2eff1`):** the VCD test now copies the selected bit into a named scalar and passes that to `$dumpvars`. The virtual interface tests now separate a read on a real clock from the rejection of an implicit sensitivity list entry. kirimasim accepts both rejection tests, which is filed as kirimasim #186.
-- **#123 (`a0b15ac3a`, `87c4ba782`):** the `$finish(2)` resource diagnostic is compared with a `$finish(1)` control, so the simulator's generic exit statistics alone cannot pass it.
-- **#97 to #99, #101 to #104 and #128 (`3954447b3`):**
-  - Reference cases specific to one simulator are separated from the portable tests.
-  - Optional features are judged only after their run conditions are confirmed.
-  - The argument order of `$recrem` is fixed (#128).
-  - The Ghost runner passes the private profile's `negative_timing_arguments` to tests marked `:negative_timing: enabled`. A test that gets a diagnostic restricting selects of a `vectored` net is recorded as unsupported (§6.9.2).
-  - The SDF configuration file override is checked by the dedicated checker `tools/run_sdf_config_override.py`.
-- **Evidence refresh (`f7619b0e3`, `ffc5ebe39`, `231f8cec4`):** the dedicated checker and cross records that the runner changes made stale were rerun on both simulators. From the cross run on kirimasim `d9d771544d55`, kirimasim #187 (Z3 selects zero-weight values) and #188 (`defparam` survives a config reset) were filed.
-- **README progress diagram (`fc03ef00b`):** both READMEs now open with a diagram of requirement coverage and each simulator's Nightly results (`docs/diagrams/suite-progress.*.svg`).
-- **Prerequisite for #130:** `surfer server` in Surfer 0.7.0 only serves a waveform file and does not speak WCP. On December 5, the WCP commands worked with the Surfer window on macOS and under Xvfb on Linux; without a display, Surfer panics at start-up. Three names in Surfer's greeting are not accepted by its parser. A WCP integration test needs Xvfb or a screen, and kirimasim P13 M2. [Surfer and WCP](docs/wave-tests-20261201.md#surfer-wcp-2026-12-05)
+- **The December 5 Nightly (item 1 of the previous steps):** all 19 negative timing tests passed on the audited simulator with the profile updated on December 4, and the SDF configuration file test passed. The 18 library map tests and the two separate compilation tests stay unsupported in the generic runner by design, so the Nightly cannot judge the fixes for private issues #4126 and #4128.
+- **#129 (`2d59b9de8`):** the four requirements that lost their tests were mapped again.
+- **#110 (`473402c9d`):** closed after the waveform tests were rechecked; the WCP part moved to #130 and the question about Surfer's command names to #131.
+- **kirimasim `c738e43d910d` (item 3 of the previous steps):** built from a fresh clone in `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205`, with slang at kirimasim's pin `1340a98f4` in `../kirimasim-tests-work/slang-1340a98f-20261205`. The full suite and the cross selection ran, the 29 new failures were triaged, and kirimasim #190 to #195 and kirimasim-tests #132 to #134 were filed.
+- **Two cross models:** the waiting-list probes for assertion control and concurrent assertions now run on kirimasim, so `assertion_vector_query@2` adds concurrent assertions (510 legal rows, 32 cases) and the new `assertion_control@1` crosses Off, Kill, FailOff, PassOff and Lock with their forms, selections and four kinds of assertion (1,984 legal rows, 31 cases). Both independent checks match every row. Every legal row ran once: kirimasim matches all but the 24 concurrent rows with `$countones` and `$countbits`. Verilator 5.054 does not flush queued deferred reports on Kill and applies a levels-1 control to a child instance; both are recorded in the [differences](docs/simulator-differences.md#assertion-control-differences). [Design](docs/interaction-verification.en.md#assertion-control)
 
 Earlier work is in the [history](docs/history.md) and in the Git history of this file.
 
 ## Next steps
 
-1. **Check the December 5 Nightly.** It is the first Nightly with the December 4 changes.
-   - On the audited simulator, look at the 16 library map tests, the two separate compilation tests and the SDF configuration file test. They show whether the fixes for private issues #4126 to #4128 work in the Nightly build.
-   - Look at the 19 negative timing tests and the control with the checks disabled. With the owner's approval, `negative_timing_arguments` was added to the `GHOST_PROFILE` secret at 23:24 JST on December 4. Check that the tests pass the control and get a verdict.
-   - Compare the kirimasim results with the local full run on `d9d771544d55`.
-2. **Done on December 5: the four requirements that lost their mapping are mapped again** ([#129](https://github.com/kurochan001/kirimasim-tests/issues/129)).
-   - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS` and `-VAR-COMMAND` map `tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv`. Icarus Verilog 13.0 and kirimasim `402f217b` pass it. The audited simulator fails it because it writes every vector range as `[N-1:0]` (private issue #4131); check the fix there when it lands.
-   - `SV2023-32.9-EXTRACT-SDF-CONFIG-FILE` maps the new `tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv`, which the audited simulator passes. `-SDF-SCALE-FACTORS` and `-SDF-SCALE-TYPE` map `test_sdf_scale_type_members.sv`, `test_sdf_mtm_spec.sv` (scale factors only) and the new test again. Their observations state that the override of a configuration file's own directives is not checked portably, because §32.9 defines no grammar for the file; `tools/run_sdf_config_override.py` checks that part.
+1. **Check the next Nightly.** It is the first with the two assertion models (63 new or changed cross tests). kirimasim's Nightly build should match them as `c738e43d910d` does, except for the two concurrent `$countones` and `$countbits` cases that kirimasim reports as not implemented. The audited simulator is expected to fail the `$countbits` case above.
+2. **Ask the owner about #132 to #134.** Each issue lists the options; the tests stay as they are until a decision is made.
 3. **Check the next kirimasim `main`.**
-   - kirimasim's P5 work is about to land on `main` (v0.4.1). Once it does, build it in a separate directory and run the full suite and the cross selection.
-   - Check the fix for #151 (`d1659190`) with the 18 tests `tests/gen/ch20/test_gen_cross_assocquery_*.sv` and `tests/ch20/test_associative_array_query_functions.sv`.
-   - Check #180 and #187 with the 15 distribution cross tests.
-   - When the open issues #149, #186, #188, #132 and #147 are fixed, check them with their tests.
-   - Rerun the probes of the waiting list. [Waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim)
+   - Build it in a separate directory and run the full suite and the cross selection, as on December 5.
+   - Check kirimasim #190 to #195 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
+   - Rerun the probes of the five items left in the [waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim).
 4. **Keep adding regression tests.** Choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
    - **Where the variable is declared:** package, $unit, class (static and instance), interface, program
    - **What kind of value it holds:** queue, dynamic array, associative array, structure, string, real
@@ -65,6 +54,8 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 ## Open decisions
 
 - **#130:** waits for kirimasim P13 M2 and M4. On December 5 the 13 waveform tests gave 12/13 on kirimasim `402f217b` (#147), 13/13 on the audited simulator and 8/13 on Icarus 13.0. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-05)
+- **#132 to #134:** see Next steps.
+- **The audited simulator's `$countbits` in a concurrent assertion:** whether to file it as a private issue.
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
 ## Procedure and cautions
@@ -95,6 +86,11 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 These are outside the repository or ignored by Git.
 
+- `out/kirimasim-c738e43d-20261205/` holds the December 5 runs on kirimasim `c738e43d910d`.
+  - `full.json`, `interactions.json`: the full run and the 4,519-case cross run before the new models
+  - `TRIAGE.md`: the triage of the 29 tests that changed from unsupported to fail
+  - `models/`: the runs of the two assertion models and `pipeline.sh`, which reran them after the selection changed
+- `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205/build/release/src/driver/kirimasim` is the binary of the December 5 runs, and `../kirimasim-tests-work/slang-1340a98f-20261205/bin/slang` the slang driver at kirimasim's pin.
 - `out/issue-continuation-20261204/` holds the December 4 runs.
   - `kirimasim-d9d-full.json`: the full run on kirimasim `d9d771544d55`
   - `ghost-latest-full.json`: the full run on the audited simulator (private)
@@ -108,7 +104,7 @@ These are outside the repository or ignored by Git.
 - `../kirimasim-tests-work/tools-20261202/`: helper scripts
   - `missing_translations.py`: lists missing translations
   - `add_translation.py`: adds translations to a dictionary
-  - `all_rows.py`: runs every legal row of a cross model
+  - `all_rows.py`: runs every legal row of a cross model (`-j` sets the jobs of each runner, 8 by default)
 - `../kirimasim-tests-work/slang-issue-subnormal-20261201/`: the draft slang issue and its patch
 
 An example command that reruns a few tests on Ghost. Replace the paths with local ones.

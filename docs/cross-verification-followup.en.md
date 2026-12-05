@@ -2,11 +2,15 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-Updated on 2026-12-04 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
+Updated on 2026-12-05 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
 and selected models while addressing known failures, inventorying unsupported mechanisms
 and reviewing unexamined chapter pairs, in that order.
 
-The complete selection of 113 models and 4,519 cases recorded 4,103 passes, 367 unsupported cases and 49 failures on kirimasim `d9d771544d55`, built with Z3 enabled by default. All input hashes match the run on `e8812898f6c5` with Z3 disabled. All 27 typed mailbox cases and four constraint cases now pass. Eight distribution-expression cases changed from unsupported to failing. [Current run](../coverage/interaction-results/full-20261204-kirimasim-d9d77154-z3.json) · [Comparison run](../coverage/interaction-results/full-20261204-kirimasim-e8812898-vectored-setup.json) · [Mailbox fix](https://github.com/kurochan001/kirimasim/issues/150)
+The complete selection of 114 models and 4,552 cases records 4,306 passes, 238 unsupported cases and 8 failures on kirimasim `c738e43d910d`, built from the latest main with Z3 enabled. The failures are the four config resets and the four implicit parameterized program instances. Concurrent assertions and assertion control now run, so two models were added. [Current run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) · [Added models](#assertion-models-20261205)
+
+Over the 4,519 cases before the models were added, 131 cases changed from unsupported to passing and 41 from failing to passing since `d9d771544d55`. The unsupported-to-pass changes are 28 concurrent-assertion sample values, 21 program assertion attempts, 33 container coverage samples, 18 generate default disables, 13 class-held virtual interfaces and 18 clocking inputs and named events. The fail-to-pass changes are 18 associative-array queries, 15 distribution expressions and eight calls through virtual interfaces. [kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149) is still open on GitHub.
+
+Before that, the complete selection of 113 models and 4,519 cases recorded 4,103 passes, 367 unsupported cases and 49 failures on kirimasim `d9d771544d55`, built with Z3 enabled by default. All input hashes match the run on `e8812898f6c5` with Z3 disabled. All 27 typed mailbox cases and four constraint cases now pass. Eight distribution-expression cases changed from unsupported to failing. [Current run](../coverage/interaction-results/full-20261204-kirimasim-d9d77154-z3.json) · [Comparison run](../coverage/interaction-results/full-20261204-kirimasim-e8812898-vectored-setup.json) · [Mailbox fix](https://github.com/kurochan001/kirimasim/issues/150)
 
 The 15 distribution-expression failures include successful randomization with all weights zero and selection of zero-weight values when positive-weight values are available. The remaining failures cover 18 associative-array queries, four configuration resets, eight calls through virtual interfaces and four implicit parameterized program instances. [All weights zero](https://github.com/kurochan001/kirimasim/issues/180) · [Z3 selects zero-weight alternatives](https://github.com/kurochan001/kirimasim/issues/187) · [Array queries](https://github.com/kurochan001/kirimasim/issues/151) · [Configuration reset](https://github.com/kurochan001/kirimasim/issues/188) · [Virtual interfaces](https://github.com/kurochan001/kirimasim/issues/149) · [Program instances](https://github.com/kurochan001/kirimasim/issues/132)
 
@@ -183,10 +187,10 @@ Requirement bindings, thirteen random profiles, existing regressions and core so
 
 ## Candidates waiting for kirimasim
 
-The seven items below were left out because kirimasim has not implemented them. They have no tests yet, so no result changes when the feature arrives, and only a check reveals it.
+The five items below were left out because kirimasim has not implemented them. They have no tests yet, so no result changes when the feature arrives, and only a check reveals it.
 When a full cross run uses a new kirimasim build, try the programs below. When one no longer reports `not implemented yet`, add the model or observation.
 The 484 existing unsupported cases (in the full run of 2026-11-14) are not listed: they have tests, and their results change once the feature is implemented.
-Add anything else left out for this reason here, and remove an item once it is added. The status is from kirimasim `33cee3fa2f0d` on 2026-11-08; all six are unchanged since `f029ddd0eee1`, and all six are still not implemented on `afc7733c8167` and `77c27531437c` of 2026-11-14. The seventh, the virtual interface, and the eighth, the ref port, were added on 2026-11-14 with `77c27531437c`. All eight are still not implemented on `d1d8a1782d0a` of the same day. On 2026-12-02 the virtual interface worked on `7881392117fa` and its route was added (see the [last section](#program-interface-virtual-route-20261202)); the other seven are still not implemented there.
+Add anything else left out for this reason here, and remove an item once it is added. The status is from kirimasim `33cee3fa2f0d` on 2026-11-08; all six are unchanged since `f029ddd0eee1`, and all six are still not implemented on `afc7733c8167` and `77c27531437c` of 2026-11-14. The seventh, the virtual interface, and the eighth, the ref port, were added on 2026-11-14 with `77c27531437c`. All eight are still not implemented on `d1d8a1782d0a` of the same day. On 2026-12-02 the virtual interface worked on `7881392117fa` and its route was added (see [that section](#program-interface-virtual-route-20261202)); the other seven were still not implemented there. On 2026-12-05 assertion control and concurrent assertions worked on `c738e43d910d`, and both were [added as models](#assertion-models-20261205); the other five are still not implemented there.
 
 Take expectations from the standard, and check them by [running every legal row once](interaction-verification-method.en.md#run-every-legal-row-once).
 
@@ -204,18 +208,6 @@ module top;
 endmodule
 ```
 
-### Assertion control (new model, chapter 16 x 20)
-
-In 20.11, Off leaves queued reports of deferred assertions, and Kill removes them. Lock stops later changes, and PassOff and FailOff stop action blocks.
-Cross the control type, the assertion kind (simple, observed deferred, final deferred), scope and level, and the order of the control against a queued report.
-Pinned Icarus 13.0 does not support deferred assertions. Pinned Verilator 5.052 has not been tried.
-
-```systemverilog
-module top;
-  initial begin $assertoff(0, top); a: assert (0); $asserton(0, top); $display("end"); $finish; end
-endmodule
-```
-
 ### `$printtimescale` in a package (added observation for `time_scope_delay`)
 
 20.4.2 defines printing the unit and precision of the current scope.
@@ -224,20 +216,6 @@ Print it in the task of [`interaction_timescope.py`](../generators/interaction_t
 ```systemverilog
 package pk; timeunit 1ns / 1ps; task automatic t; $printtimescale; endtask endpackage
 module top; timeunit 1ns / 1ps; initial begin pk::t; $finish; end endmodule
-```
-
-### Concurrent assertions (added kind for `assertion_vector_query`)
-
-kirimasim reports `assert property` as not implemented (`concurrent assertion` on `afc7733c8167`, `statement 'ConcurrentAssertion'` before it). The 36 existing `cross_assert` cases are unsupported too.
-Once it is implemented, add concurrent assertions to the assertion kinds of [`interaction_assertquery.py`](../generators/interaction_assertquery.py), raise `VERSION` and refresh the evidence.
-Pinned Icarus 13.0 does not support concurrent assertions, and pinned Verilator 5.052 cannot compare the x and z rows, being two-state.
-
-```systemverilog
-module top;
-  logic [3:0] v = 4'b01x0; bit clk;
-  a: assert property (@(posedge clk) $onehot(v)) $display("pass"); else $display("fail");
-  initial begin #1 clk = 1; #1 $finish; end
-endmodule
 ```
 
 ### Cycle delays and synchronous drives (new model, chapter 12 x 14)
@@ -423,3 +401,14 @@ endmodule
 - The independent check reads virtual interface variables (a null one stops the run, as 25.9 requires) and matches all 640 rows. It has two more controls and two more faults: the virtual interface holding another instance of the interface, and an old value written through it.
 - One complete 4,519-case run on kirimasim `7881392117fa` records 4,019 pass, 484 unsupported and 16 failures. The statuses of the other 4,499 cases do not change. 12 of the 20 changed or new cases pass; the other eight write through an interface task or function called through the virtual interface, which in kirimasim does not reach the instance ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)). Totals: 113 models, 193 chapter pairs, 86 full-selection-pass models.
 - Every one of the 640 legal rows ran once. kirimasim matches 496 rows: all 144 others take the virtual interface route, 128 of them through an interface subroutine and 16 a direct nonblocking write, which kirimasim reports as not implemented. Pinned Icarus 13.0 does not accept a virtual interface and matches 57 rows; Verilator 5.054 matches 502 rows, its differences being those already recorded for the other routes.
+
+<a id="assertion-models-20261205"></a>
+
+## Concurrent assertions and assertion control (2026-12-05)
+
+- kirimasim `c738e43d910d` runs the probes of the [waiting list](#models-waiting-for-kirimasim) for assertion control and concurrent assertions, so two models were added. [`assertion_vector_query@2`](interaction-verification.en.md#assertion-vector-query) adds the concurrent `assert property` to the kinds of assertion and selects 32 cases from 510 legal rows. The new [`assertion_control@1`](interaction-verification.en.md#assertion-control) applies Off, Kill, FailOff, PassOff and Lock, in the task and `$assertcontrol` forms and selecting by everything, scope, levels, name and assertion_type, to four kinds of assertion, and selects 31 cases from 1,984 legal rows.
+- The independent check evaluates a concurrent assertion with the values at the start of the time slot and reports in the reactive region, and applies an assertion control after rewriting a task form as the `$assertcontrol` it equals. All 2,494 rows of the two models match their expectations. `assertion_vector_query@2` has seven controls and seven faults, `assertion_control@1` eight of each, and every fault is detected.
+- The mandatory concurrent-assertion row uses `$onehot` rather than `$countones`, which kirimasim reports as not implemented. The expectations come from the standard and were not fitted to kirimasim's results.
+- In one complete 4,552-case run on kirimasim `c738e43d910d`, 61 of the 63 changed or new cases pass. The other two use `$countones(v) == 2` and `$countbits(v, '0) == 2` in a concurrent assertion, which kirimasim reports as a `sampled operand of this form` not implemented yet. The statuses of the other 4,489 cases do not change. Totals: 114 models, 195 chapter pairs, 95 full-selection-pass models.
+- Every one of the 2,494 legal rows ran once. kirimasim matches all 1,984 rows of `assertion_control@1` and 486 rows of `assertion_vector_query@2`; the other 24 are the rows with `$countones` and `$countbits` in a concurrent assertion. Pinned Icarus 13.0 matches only the 150 immediate-assertion rows. Verilator 5.054 matches 2,039 rows, and its assertion control differences are recorded in the [list of differences](simulator-differences.md#assertion-control-differences).
+- The whole fixed simulation suite also ran on the same build, and the 29 tests that changed from unsupported to failing were examined. The kirimasim bugs are [kirimasim#190](https://github.com/kurochan001/kirimasim/issues/190) to [#194](https://github.com/kurochan001/kirimasim/issues/194), the 14 illegal tests that slang does not diagnose are [kirimasim#195](https://github.com/kurochan001/kirimasim/issues/195), and the five tests suspected on the test side and the one contested reading are [#132](https://github.com/kurochan001/kirimasim-tests/issues/132) to [#134](https://github.com/kurochan001/kirimasim-tests/issues/134).

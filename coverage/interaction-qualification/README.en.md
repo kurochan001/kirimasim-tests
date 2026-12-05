@@ -636,3 +636,14 @@ The [single run](../interaction-results/full-20261114-kirimasim-77c27531-progmod
 Pinned comparisons record [Icarus](../interaction-results/progmod-20261114-icarus13.json) 24 known, and Verilator 5.054 24 known at both [seed 1](../interaction-results/progmod-20261114-verilator5054-seed1.json) and [seed 73](../interaction-results/progmod-20261114-verilator5054-seed73.json).
 The [all-row record](progmod-all-rows-20261114.json) is one run of all 66 rows (Verilator 5.052) and enters neither the fixed suite nor requirement coverage. kirimasim matches 58 rows, and Icarus and Verilator match none.
 See the [design and rerun](../../docs/interaction-verification.en.md#program-hierarchy-instances).
+
+<a id="assertion-models-qualification"></a>
+
+## Independent check of concurrent assertions and assertion control
+
+[`assertquery-20261205.json`](assertquery-20261205.json) checks all 510 rows of `assertion_vector_query@2` by an independent interpretation, which evaluates a concurrent assertion with the values at the start of the time slot and reports in the reactive region. On kirimasim `c738e43d910d`, all seven normal controls match and all seven faulty SV programs are detected by an output difference after a normal exit.
+[`assertctl.json`](assertctl.json) checks all 1,984 rows of `assertion_control@1` by an independent interpretation, which rewrites each task form as the `$assertcontrol` it equals and requires the same output in two runs that process events ready together in different orders. On kirimasim `c738e43d910d`, all eight normal controls match and all eight faulty SV programs are detected by an output difference after a normal exit.
+The [single run](../interaction-results/full-20261205-kirimasim-c738e43d.json) of all 4,552 selected cases on `c738e43d910d` records 4,306 pass / 238 unsupported / 8 fail. 61 of the 63 changed or new cases pass; in the other two kirimasim reports `$countones` and `$countbits` in a concurrent assertion as not implemented. Totals: 114 models / 195 chapter pairs / 95 full-selection-pass models.
+Pinned comparisons record [Icarus](../interaction-results/assertion-models-20261205-icarus13.json) 12 pass / 51 known, and Verilator 5.054 48 pass / 15 known at [seed 1](../interaction-results/assertion-models-20261205-verilator5054-seed1.json) and 46 pass / 17 known at [seed 73](../interaction-results/assertion-models-20261205-verilator5054-seed73.json).
+[`assertquery-all-rows-20261205.json`](assertquery-all-rows-20261205.json) and [`assertctl-all-rows-20261205.json`](assertctl-all-rows-20261205.json) are one run of all 2,494 rows and enter neither the fixed suite nor requirement coverage. kirimasim matches every row of `assertion_control@1` and 486 rows of `assertion_vector_query@2`, Icarus 150 rows and Verilator 5.054 2,039 rows.
+See the [design and rerun](../../docs/interaction-verification.en.md#assertion-control).

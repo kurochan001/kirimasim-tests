@@ -2,10 +2,14 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-2026-12-04（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
+2026-12-05（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
 既知の不一致の修正、未対応の整理、要精査の章対の確認の順に進めています。
 
-現在の全クロス選択113モデル・4,519件を、既定のZ3有効設定でビルドしたkirimasim `d9d771544d55` で再実行しました。4,103件一致、367件未対応、49件不一致でした。Z3無効の `e8812898f6c5` と全入力のハッシュは同じです。型付きmailboxの27件と制約の4件が一致に変わり、分布式の8件は未対応から不一致に変わりました。 [今回の実行](../coverage/interaction-results/full-20261204-kirimasim-d9d77154-z3.json) · [比較元](../coverage/interaction-results/full-20261204-kirimasim-e8812898-vectored-setup.json) · [mailbox修正](https://github.com/kurochan001/kirimasim/issues/150)
+現在の全クロス選択114モデル・4,552件を、最新のmainをビルドしたkirimasim `c738e43d910d`（Z3有効）で実行しました。4,306件一致、238件未対応、8件不一致です。不一致はconfigのリセットの4件と、パラメータ付きprogramの暗黙展開の4件です。並行アサーションとアサーション制御が動いたので、2つのモデルを加えました。 [今回の実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) · [追加したモデル](#assertion-models-20261205)
+
+モデルを加える前の4,519件では、`d9d771544d55`から131件が未対応から一致へ、41件が不一致から一致へ変わりました。未対応から一致へ変わったのは、並行アサーションのサンプル値の28件、programのアサーションの試行の21件、コンテナとカバレッジのサンプルの33件、generateの既定のdisableの18件、クラスが持つvirtual interfaceの13件、clockingの入力と名前付きイベントの18件です。不一致から一致へ変わったのは、連想配列照会の18件、分布式の15件、virtual interface経由の呼び出しの8件です。[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)はGitHubではまだ開いています。
+
+それより前、全クロス選択113モデル・4,519件を、既定のZ3有効設定でビルドしたkirimasim `d9d771544d55` で再実行しました。4,103件一致、367件未対応、49件不一致でした。Z3無効の `e8812898f6c5` と全入力のハッシュは同じです。型付きmailboxの27件と制約の4件が一致に変わり、分布式の8件は未対応から不一致に変わりました。 [今回の実行](../coverage/interaction-results/full-20261204-kirimasim-d9d77154-z3.json) · [比較元](../coverage/interaction-results/full-20261204-kirimasim-e8812898-vectored-setup.json) · [mailbox修正](https://github.com/kurochan001/kirimasim/issues/150)
 
 不一致のうち分布式の15件では、全重みが0となる場合の誤った成功や、正の重みがある場合にも重み0の値が選ばれることを確認しました。残りは連想配列照会18件、configのリセット4件、virtual interface経由の呼び出し8件、パラメータ付きprogramの暗黙展開4件です。 [全重み0](https://github.com/kurochan001/kirimasim/issues/180) · [Z3での重み0の選択](https://github.com/kurochan001/kirimasim/issues/187) · [配列照会](https://github.com/kurochan001/kirimasim/issues/151) · [config](https://github.com/kurochan001/kirimasim/issues/188) · [virtual interface](https://github.com/kurochan001/kirimasim/issues/149) · [program](https://github.com/kurochan001/kirimasim/issues/132)
 
@@ -178,10 +182,10 @@ Icarusは31入力に一致し、repeat回数1の5件は拒否を保持して、�
 
 ## kirimasimの実装を待つ候補
 
-次の7件は、kirimasimが未実装なので見送りました。テストがまだないので、実装されても結果は変わらず、確認しなければ気づけません。
+次の5件は、kirimasimが未実装なので見送りました。テストがまだないので、実装されても結果は変わらず、確認しなければ気づけません。
 kirimasimの新しいビルドで全クロスを実行するときに下のプログラムを試し、`not implemented yet`が出なくなったらモデルや観測を追加します。
 既存の未対応484件（2026-11-14の全実行）はテストがあり、実装されれば結果が変わるので、この一覧には入れません。
-同じ理由で見送るものが増えたらここへ足し、追加を終えた項目は消します。状態は2026-11-08のkirimasim `33cee3fa2f0d`のもので、6件とも`f029ddd0eee1`から変わっていません。2026-11-14の`afc7733c8167`と`77c27531437c`でも、6件ともまだ未実装です。7件目のvirtual interfaceと8件目のref ポートは、2026-11-14に`77c27531437c`で加えました。同じ日の`d1d8a1782d0a`でも、8件ともまだ未実装です。2026-12-02に`7881392117fa`でvirtual interfaceが動いたので、その経路を加えました（[最後の節](#program-interface-virtual-route-20261202)）。残る7件は、そこでもまだ未実装です。
+同じ理由で見送るものが増えたらここへ足し、追加を終えた項目は消します。状態は2026-11-08のkirimasim `33cee3fa2f0d`のもので、6件とも`f029ddd0eee1`から変わっていません。2026-11-14の`afc7733c8167`と`77c27531437c`でも、6件ともまだ未実装です。7件目のvirtual interfaceと8件目のref ポートは、2026-11-14に`77c27531437c`で加えました。同じ日の`d1d8a1782d0a`でも、8件ともまだ未実装です。2026-12-02に`7881392117fa`でvirtual interfaceが動いたので、その経路を加えました（[その節](#program-interface-virtual-route-20261202)）。残る7件は、そこでもまだ未実装でした。2026-12-05の`c738e43d910d`でアサーション制御と並行アサーションが動いたので、2件を[モデルに加えました](#assertion-models-20261205)。残る5件は、そこでもまだ未実装です。
 
 期待値は規格から求め、[全合法行を一度実行](interaction-verification-method.md#run-every-legal-row-once)して確かめます。
 
@@ -199,18 +203,6 @@ module top;
 endmodule
 ```
 
-### アサーション制御（第16×20章の新モデル）
-
-20.11のOffは待ち行列にある遅延アサーションの報告を残し、Killは消します。Lockは以後の変更を止め、PassOffとFailOffはアクションブロックを止めます。
-制御の種類、アサーションの種類（単純、observed遅延、final遅延）、スコープと階層、待ち行列の報告に対する制御の順序を交差します。
-固定Icarus 13.0は遅延アサーションを未対応とします。固定Verilator 5.052は未確認です。
-
-```systemverilog
-module top;
-  initial begin $assertoff(0, top); a: assert (0); $asserton(0, top); $display("end"); $finish; end
-endmodule
-```
-
 ### packageの`$printtimescale`（`time_scope_delay`への観測の追加）
 
 20.4.2は、現在のスコープの単位と精度の表示を定めています。
@@ -219,20 +211,6 @@ endmodule
 ```systemverilog
 package pk; timeunit 1ns / 1ps; task automatic t; $printtimescale; endtask endpackage
 module top; timeunit 1ns / 1ps; initial begin pk::t; $finish; end endmodule
-```
-
-### 並行アサーション（`assertion_vector_query`への種類の追加）
-
-`assert property`は、kirimasimが未実装とします（`afc7733c8167`では`concurrent assertion`、それより前は`statement 'ConcurrentAssertion'`と報告します）。既存の`cross_assert`の36件も未対応です。
-実装されたら、[`interaction_assertquery.py`](../generators/interaction_assertquery.py)のアサーションの種類に並行アサーションを加え、`VERSION`を上げて証跡を更新します。
-固定Icarus 13.0は並行アサーションを未対応とし、固定Verilator 5.052は二値なのでxとzの行を比べられません。
-
-```systemverilog
-module top;
-  logic [3:0] v = 4'b01x0; bit clk;
-  a: assert property (@(posedge clk) $onehot(v)) $display("pass"); else $display("fail");
-  initial begin #1 clk = 1; #1 $finish; end
-endmodule
 ```
 
 ### サイクル遅延と同期駆動（第12×14章の新モデル）
@@ -418,3 +396,14 @@ endmodule
 - 独立の確認はvirtual interfaceの変数を読み（25.9のとおり、ヌルのまま使うと実行を止めます）、640行すべてが一致します。対照と故障を2件ずつ加えました。故障は、virtual interfaceが同じinterfaceの別のインスタンスを持つものと、それを通して古い値を書くものです。
 - kirimasim `7881392117fa`の単一の全4,519件は4,019 pass・484 unsupported・16 failです。ほかの4,499件の状態は変わりません。変わったか新しい20件のうち12件がPASSで、残る8件は、virtual interfaceを通して呼んだinterfaceのtaskやfunctionで書くもので、kirimasimではインスタンスに届きません（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。113モデル・193章対・全選択ケースPASSは86モデルです。
 - 合法な640行をすべて1回実行しました。kirimasimは496行が一致します。残る144行はすべてvirtual interfaceの経路で、128行はinterfaceのサブルーチンを通すもの、16行は直接のノンブロッキング書込みで、kirimasimは未実装と報告します。固定Icarus 13.0はvirtual interfaceを受け付けず、57行が一致します。Verilator 5.054は502行が一致し、差異はほかの経路で記録済みのものと同じです。
+
+<a id="assertion-models-20261205"></a>
+
+## 並行アサーションとアサーション制御（2026-12-05）
+
+- kirimasim `c738e43d910d`が、[実装待ちの一覧](#models-waiting-for-kirimasim)のアサーション制御と並行アサーションのプログラムを実行できたので、2つのモデルを加えました。[`assertion_vector_query@2`](interaction-verification.md#assertion-vector-query)は並行の`assert property`をアサーションの種類に加え、合法510行から32件を選びます。新しい[`assertion_control@1`](interaction-verification.md#assertion-control)は、Off・Kill・FailOff・PassOff・Lockを、タスクと`$assertcontrol`の形、全体・スコープ・levels・名前・assertion_typeの選択で4種類のアサーションに掛け、合法1,984行から31件を選びます。
+- 独立の確認は、並行アサーションをタイムスロットの始めの値で評価してReactive領域で報告し、アサーション制御をタスクの形と同じ`$assertcontrol`に直して適用します。2つのモデルの全2,494行が期待値と一致しました。対照と故障は、`assertion_vector_query@2`が7件ずつ、`assertion_control@1`が8件ずつで、故障はすべて検出しました。
+- 必須の並行アサーションの行は、kirimasimが未実装と報告する`$countones`ではなく、`$onehot`で選びました。期待値は規格から求めたもので、kirimasimの結果に合わせてはいません。
+- kirimasim `c738e43d910d`の単一の全4,552件では、変わったか新しい63件のうち61件がPASSです。残る2件は並行アサーションの中の`$countones(v) == 2`と`$countbits(v, '0) == 2`で、kirimasimは`sampled operand of this form`を未実装と報告します。ほかの4,489件の状態は変わりません。114モデル・195章対・全選択ケースPASSは95モデルです。
+- 合法な2,494行をすべて1回実行しました。kirimasimは`assertion_control@1`の1,984行すべてと、`assertion_vector_query@2`の486行が一致し、残る24行は並行アサーションの中の`$countones`と`$countbits`の行です。固定Icarus 13.0は即時アサーションの150行だけが一致します。Verilator 5.054は2,039行が一致し、アサーション制御の差は[差異一覧](simulator-differences.ja.md#assertion-control-differences)に記録しました。
+- 同じビルドで固定シミュレーションテスト全体も実行し、未対応から不一致に変わった29本を調べました。kirimasimの不具合は[kirimasim#190](https://github.com/kurochan001/kirimasim/issues/190)〜[#194](https://github.com/kurochan001/kirimasim/issues/194)、slangが診断しない不正なテスト14本は[kirimasim#195](https://github.com/kurochan001/kirimasim/issues/195)、テスト側を疑う5本と解釈が分かれる1本は[#132](https://github.com/kurochan001/kirimasim-tests/issues/132)〜[#134](https://github.com/kurochan001/kirimasim-tests/issues/134)に記録しました。

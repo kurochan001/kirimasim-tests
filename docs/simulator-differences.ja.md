@@ -1792,3 +1792,27 @@ seed 1・73の両方で、`ch18/test_product_constraint_signed_singleton`の最�
 ## 文字列メソッドの結果を取る条件演算子（2026-12-05）
 
 `ch21/test_vcd_vector_net_bits_keep_declared_indices`を書く途中で、Icarus Verilog 13.0は、条件演算子の片方のオペランドが文字列メソッドの結果のとき、内部の表明（`draw_eval_vec4`、`eval_vec4.c`の1360行）で止まりました。例は、`reference`と`name`が`string`型の`name = open < 0 ? reference : reference.substr(0, open - 1);`です。両方のオペランドが`string`なので、演算子はその型の値を返します（§11.4.11、§6.16.8）。テストは代わりに`if`–`else`を使っており、この失敗を示すテストはスイートにありません。差異として数えない観察です。kirimasim 402f217bは同じ文を実行します。
+
+<a id="assertion-control-differences"></a>
+
+## アサーション制御と並行アサーション（2026-12-05）
+
+[アサーション制御のクロス](interaction-verification.md#assertion-control)と、並行アサーションを加えた[アサーションの中のビットベクタ関数](interaction-verification.md#assertion-vector-query)で見つかった差です。
+- **Verilator 5.054のKill：** `$assertkill`と`$assertcontrol(5, …)`が、同じタイムスロットで待ち行列に入った`assert #0`と`assert final`の報告を消さず、Offと同じく時刻1の報告を出します。20.11では、Killは待ち行列にある遅延アサーションの報告を消し、それらは成熟しません。選択では[`#0`の1件](../tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv)と[`final`の1件](../tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv)です。
+- **Verilator 5.054のlevels：** トップのスコープとlevels=1を指定した制御が、子インスタンスのアサーションにも効きます。levelsは21.7.1.2のとおりで、1はそのスコープだけを指します。選択では[PassOffの1件](../tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv)です。
+- **全合法行：** `assertion_control@1`の全1,984行では、Verilator 5.054（seed 1）は1,786行が一致します。異なる198行は、因子ごとの行数が、上の2つ（levels=1の制御を子インスタンスに掛ける114行と、Killが報告を消さない84行）から求めた数と一致します。`assertion_vector_query@2`の全510行では253行が一致し、異なる257行のうち180行が`always_comb`の行です。
+- **Icarus 13.0：** アサーション制御のシステムタスクを定義せず（`$assertoff() is not defined by any module`）、並行アサーションは`sorry: concurrent_assertion_item not supported`で拒否します。
+
+<a id="verilator-development-specparam-20261205"></a>
+
+## 開発版：specparamを使うパラメータの値を受け付ける（Verilator、2026-12-05）
+
+この節の項目はリリースの差異ではありません。テスト名は、差異一覧のレポートが数えないように、コードブロックに書いています。
+[2026-12-05の手動のNightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154)で、Verilatorの最新の`master`（`5.055 devel rev v5.054-531-gd246a9d5`）は、次の1本で違法な設計を受け付けました。前日のNightlyの`v5.054-511-g53f7e427`は拒否していました。
+
+```
+ch6/test_illegal_parameter_from_specparam
+```
+
+`parameter int P = tDelay + 1;`の`tDelay`はspecparamです。6.20.5では、パラメータにspecparamを含む定数式を代入できません。
+`:oracle:`のVerilator 5.052はこの行で拒否します。Nightlyの実行の観察で、ローカルでは再現しておらず、報告もしていません。

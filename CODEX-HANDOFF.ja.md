@@ -6,58 +6,47 @@
 
 このリポジトリのルートを Codex で開き、`CODEX-HANDOFF.ja.md` の「次に行うこと」から再開します。
 
-- 12月4日時点の基点は `231f8cec4` です。同じコミットで再実行した Check は全4ジョブ成功しました。再開時は `git status --short --branch` と `git log -1 --oneline` で現在のコミットを確認します。未追跡の `coverage.dat` はコミット対象から外します。[Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/47244967502)
+- 12月5日時点の基点は、並行アサーションとアサーション制御のクロスモデルを加えたコミットです。再開時は `git status --short --branch` と `git log -1 --oneline` で現在のコミットを確認します。未追跡の `coverage.dat` はコミット対象から外します。
 - 継続方針は、仕様の境界や組み合わせを狙った回帰テストを、通常系の対照と一緒に追加することです。再現したシミュレータの不具合はシミュレータ側へ、テスト・期待値・ランナーの問題は kirimasim-tests へ報告します。[前回の引き継ぎ](CLAUDE-HANDOFF.ja.md)
 
 ## 現在の状態
 
-- スイート全体は 23,062 本です。IEEE 1800-2023 の 12,332 要求のすべて（100.00%）にテストが対応しています。12月4日の修正で対応付けが外れた4要求は、12月5日に対応付け直しました（[次に行うこと](#次に行うこと)の2）。保存済みの実行で確認できた要求は 11,310 件（91.71%）、うち公開ツールで再現できるのは 6,459 件（52.38%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
-- テスト側の Open Issue は #130 だけです。kirimasim の Surfer 連携（P13 M2/M4）を待っています。#110 は、前半の2つが終わったので12月5日に閉じ、残りを #130 に移しました。[#130](https://github.com/kurochan001/kirimasim-tests/issues/130)
-- Z3 を有効にした kirimasim `d9d771544d55` で固定シミュレーションテスト 22,791 本を流しました。18,162 一致、4,392 未対応、236 Fail、既知の差異1本です。選択クロステスト 4,519 本はこの内数で、4,103 一致、367 未対応、49 Fail です。[クロスの記録](docs/cross-verification-followup.md)
-- クロスの 49 Fail の内訳は次のとおりです。
-  - 分布式 15 本: kirimasim #180 と #187 はクローズ済みです。修正後のビルドで再確認します。
-  - 連想配列の照会 18 本: kirimasim #151 は、この実行に使ったビルドの後にクローズされました。修正後のビルドで再確認します。
-  - Open のまま: config のリセット 4 本（#188、slang 側）、virtual interface 経由の呼び出し 8 本（#149）、パラメータ付き program の暗黙展開 4 本（#132、slang 側）
-- kirimasim の Issue のうち、ほかに確認しておくものは次のとおりです。
-  - `always_comb`・`always_latch` が virtual interface の要素を受理する問題（#186）は Open です。
-  - FST のエスケープ名の問題（#147）は Open です。波形テスト 13 本のうち、これに当たる1本だけが一致しません。
-  - 型付き mailbox の #150 はクローズ済みで、関連するクロステスト 27 本が一致しました。
-- 監査対象のシミュレータ（非公開ビルド `bab5ba40edd9`）では 22,791 本中 22,762 一致、27 未対応、2 Fail でした。2本は program の VPI 構造についての解釈差で、記録済みです。非公開 Issue #4125〜#4128 と #4130 はクローズ済みです。修正後のローカルビルドで、関連テストの一致を確認しました。
-- Icarus Verilog 13.0 では、比較対象の 10,574 本がすべて一致しました。単体テスト 1,913 件も、スキップなしで成功しました。
-- 12月4日 JST の Nightly（`79f38ec40`）は全ジョブ成功でした。ただし、下の12月4日の変更より前のコミットで動いています。12月5日の Nightly が、`231f8cec4` を流す最初の回です。[Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/47193526969)
+- スイート全体は 23,095 本で、そのうち 15,258 本が生成したテストです。IEEE 1800-2023 の 12,332 要求のすべて（100.00%）にテストが対応しています。保存済みの実行で確認できた要求は 11,310 件（91.71%）、うち公開ツールで再現できるのは 6,459 件（52.38%）です。[README](README.ja.md)・[要求カバレッジ](docs/behavior-coverage-summary.md)
+- 開いているスイートの Issue:
+  - #130 は kirimasim の Surfer 連携（P13 M2・M4）を待っています。
+  - #131 は、Surfer の WCP の greeting にある名前のうち3つを Surfer 自身のパーサが受け付けないことを、上流に報告するかどうかです。
+  - #132（strong の義務が未決のまま終わったときに fail を求める4本）、#133（エラーの正規表現が規格の定める以上を求める2本。`error` と `file:line:` の順序、ビンの名前）、#134（ビンの値の x・z についての §19.5.1 と §19.5.7 b)3 の食い違い）は、テストを変えると証跡が無効になるので、所有者の判断が必要です。
+- kirimasim `c738e43d910d`（main、0.4.1、Z3 有効）で、`473402c9d` の固定シミュレーションテスト 22,793 本を実行しました。18,631 本が一致、3,948 本が未対応、213 本が不一致、1 本が既知の差です。一致から不一致に変わったテストはありません。[クロスの記録](docs/cross-verification-followup.md#assertion-models-20261205)
+- クロス選択は 114 モデル・4,552 件になりました。`c738e43d910d` では 4,306 件が一致、238 件が未対応、8 件が不一致です。
+  - 不一致 8 件は、config のリセットの4件（kirimasim #188）と、パラメータ付き program の暗黙のインスタンスの4件（kirimasim #132）です。
+  - 分布式の 15 件（#180、#187）、連想配列の照会の 18 件（#151）、virtual interface を通した呼び出しの 8 件（#149）は一致するようになりました。#149 は GitHub ではまだ開いています。
+- `c738e43d910d` で、固定テストのうち 29 本が未対応から不一致に変わりました。
+  - kirimasim の不具合 9 本は kirimasim #190〜#194 として起票しました。同じ時点で終わるシーケンスの一致がまとめられる、`.triggered` から局所変数が流れ出ない、無視・不正な遷移で遷移ビンが刈り込まれない、`default sequence` の `illegal_bins` が何も報告しない、動作の制御が実行中の試行に効く、の5件です。
+  - slang（したがって kirimasim）が受け付ける不正なテスト 14 本は、「(slang)」を付けて kirimasim #195 に記録しました。
+  - テスト側を疑う 5 本（#132、#133）と、解釈が分かれる 1 本（#134）です。
+- ほかに見ておく kirimasim の Issue: #186（`always_comb` と `always_latch` が virtual interface の要素を受け付ける）と #147（FST のエスケープした名前）は開いています。
+- 監査対象のシミュレータ（Nightly の非公開ビルド `932d5087f19e`）は、22,793 本のうち 22,763 本が一致、27 本が未対応、3 本が不一致でした。不一致は VCD の範囲のテスト（非公開 Issue #4131）と、記録済みの program の VPI 構造の解釈の差の2本です。ローカルでは、変わったか新しいクロスの 63 件のうち 62 件が一致します。並行アサーションの中の `$countbits` を未対応として `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled` で `fail` を出します。まだ起票していません。
+- 単体テスト 1,929 件はローカルで成功しました。うち 89 件は、その実行で外部のシミュレータを設定していなかったためスキップされました。前回の Check では、Icarus Verilog 13.0 で比較対象の 10,574 本がすべて一致しました。アサーションのモデルの選択が変わったので、`iverilog@13.0` を持つテストは 10,569 本になりました。
+- 12月5日の `473402c9d` の Nightly は、手動の [47454250154](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) と定期の [47464320001](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001) のどちらも全ジョブ成功しました。手動の実行で、Verilator の master（`v5.054-531-gd246a9d5`）が不正な `ch6/test_illegal_parameter_from_specparam` を新たに受け付けました。[差異](docs/simulator-differences.ja.md#verilator-development-specparam-20261205)に記録し、報告はしていません。
 
-## 2026-12-03 夜〜12-04 に行ったこと
+## 2026-12-05 に行ったこと
 
-- **監査対象の Nightly の 59 Differ:** 現行版で再実行すると、4本一致、23本は汎用ランナーで実行条件をそろえられず、32本が不一致でした。本体の不具合として、非公開 Issue #4125〜#4128 を起票しました。内容は、負のタイミング検査を有効にする起動オプション、ライブラリマップ、`$sdf_annotate` の設定ファイル、別コンパイルしたセルの再利用です。DPI ライブラリの読み込み順の問題（#4130）も起票しました。5件ともクローズ済みです。
-- **#125・#126（`6a2c2eff1`）:** VCD は、対象ビットを名前付きのスカラーに取り出してから `$dumpvars` に渡す形に変えました。仮想インターフェースは、実クロックでの読み取りと、暗黙の感度リストに入る場合の拒否を別のテストに分けました。kirimasim がこの拒否テスト2本を受理する問題は、kirimasim #186 として起票しました。
-- **#123（`a0b15ac3a`、`87c4ba782`）:** `$finish(2)` のリソース診断を `$finish(1)` の対照と比べます。シミュレータ全体の終了統計だけでは合格しません。
-- **#97〜#99、#101〜#104、#128（`3954447b3`）:**
-  - 特定のシミュレータ専用の参照ケースを、移植可能なテストから分けました。
-  - 任意機能は、実行条件を確認してから判定します。
-  - `$recrem` の引数の順序を直しました（#128）。
-  - Ghost ランナーは、`:negative_timing: enabled` のテストに、非公開プロファイルの `negative_timing_arguments` を使います。`vectored` ネットの選択を制限する診断が出たテストは、未対応と記録します（§6.9.2）。
-  - SDF の設定ファイルの上書きは、専用チェッカー `tools/run_sdf_config_override.py` で確かめます。
-- **証跡の更新（`f7619b0e3`、`ffc5ebe39`、`231f8cec4`）:** ランナーの変更で古くなった専用チェッカーとクロス検査の記録を、両シミュレータで流し直しました。kirimasim `d9d771544d55` のクロス検査の結果から、kirimasim #187（Z3 が重み0の値を選ぶ）と #188（config のリセット後に `defparam` が残る）を起票しました。
-- **README の進捗図（`fc03ef00b`）:** 日英の README の冒頭に、要求カバレッジと各シミュレータの Nightly 結果の図（`docs/diagrams/suite-progress.*.svg`）を置きました。
-- **#130 の前提:** Surfer 0.7.0 の `surfer server` は波形ファイルを配るだけで、WCP は話しません。12月5日に、macOS の Surfer のウィンドウと、Linux の Xvfb の下で、WCP の命令が動くことを確かめました。画面がないと、Surfer は起動の時点で panic します。Surfer の greeting にある名前のうち3つは、Surfer 自身が受け付けません。WCP の統合テストには、Xvfb か画面と、kirimasim の P13 M2 が要ります。[Surfer と WCP](docs/wave-tests-20261201.ja.md#surfer-wcp-2026-12-05)
+- **12月5日の Nightly（前回の手順 1）:** 12月4日に更新したプロファイルで、負のタイミング検査の 19 本はすべて監査対象のシミュレータで一致し、SDF の設定ファイルのテストも一致しました。ライブラリマップの 18 本と別コンパイルの 2 本は、汎用ランナーでは設計どおり未対応のままなので、Nightly では非公開 Issue #4126・#4128 の修正を判定できません。
+- **#129（`2d59b9de8`）:** テストがなくなった4要求を対応付け直しました。
+- **#110（`473402c9d`）:** 波形のテストを再確認して閉じ、WCP の部分を #130 に、Surfer の命令名の問題を #131 に移しました。
+- **kirimasim `c738e43d910d`（前回の手順 3）:** 新しく clone して `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205` にビルドし、kirimasim の固定版の slang `1340a98f4` を `../kirimasim-tests-work/slang-1340a98f-20261205` にビルドしました。全件とクロス選択を流し、新しい不一致 29 本を仕分けて、kirimasim #190〜#195 と kirimasim-tests #132〜#134 を起票しました。
+- **2つのクロスモデル:** 実装待ちの一覧のアサーション制御と並行アサーションのプローブが kirimasim で動いたので、`assertion_vector_query@2` に並行アサーションを加え（合法 510 行から 32 件）、新しい `assertion_control@1` で Off・Kill・FailOff・PassOff・Lock を、形・選び方・4種類のアサーションと交差しました（合法 1,984 行から 31 件）。独立の確認は両モデルの全行で一致します。全合法行を1回ずつ実行し、kirimasimは並行アサーションの`$countones`・`$countbits`の24行を除いて一致しました。 Verilator 5.054 は、Kill で待ち行列の遅延アサーションの報告を消さず、levels=1 の制御を子インスタンスにも掛けます。どちらも[差異](docs/simulator-differences.ja.md#assertion-control-differences)に記録しました。[設計](docs/interaction-verification.md#assertion-control)
 
-それ以前の作業は [変更履歴](docs/history.ja.md) と、このファイルの Git の履歴にあります。
+それより前の作業は[履歴](docs/history.ja.md)と、このファイルの Git の履歴にあります。
 
 ## 次に行うこと
 
-1. **12月5日の Nightly を確かめる。** 12月4日の変更を含む最初の Nightly です。
-   - 監査対象のシミュレータで、ライブラリマップ 16 本、別コンパイル 2 本、SDF の設定ファイルの判定を見ます。非公開 Issue #4126〜#4128 の修正が Nightly のビルドで効いているかを確かめます。
-   - 負のタイミング検査の 19 本と無効時の対照を見ます。12月4日 23:24 JST に、所有者の承認を得て `GHOST_PROFILE` シークレットに `negative_timing_arguments` を加えました。対照を通って判定されるかを確かめます。
-   - kirimasim の結果を、ローカルの `d9d771544d55` の全件実行と比べます。
-2. **12月5日に完了: 対応付けが外れた4要求を対応付け直した**（[#129](https://github.com/kurochan001/kirimasim-tests/issues/129)）。
-   - `SV2023-21.7.2.3-EXTRACT-INDIVIDUAL-NET-BITS` と `-VAR-COMMAND` には `tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv` を対応付けました。Icarus Verilog 13.0 と kirimasim `402f217b` は合格です。監査対象のシミュレータは、すべてのベクタの範囲を `[N-1:0]` と書くため不合格です（非公開 Issue #4131）。修正が入ったら確かめます。
-   - `SV2023-32.9-EXTRACT-SDF-CONFIG-FILE` には、新しい `tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv` を対応付けました。監査対象のシミュレータは合格です。`-SDF-SCALE-FACTORS` と `-SDF-SCALE-TYPE` には、`test_sdf_scale_type_members.sv`、`test_sdf_mtm_spec.sv`（倍率のみ）と新しいテストを対応付け直しました。§32.9 は設定ファイルの書式を定めていないため、設定ファイル自身の指定を引数が上書きする部分は移植可能な形では確かめていないことを、観察文に明記しています。その部分は `tools/run_sdf_config_override.py` が検査します。
-3. **kirimasim の新しい `main` で確かめる。**
-   - kirimasim では P5 の作業が `main` に入る予定です（v0.4.1）。入ったら、別の場所にビルドして全件とクロス選択を流します。
-   - #151 の修正（`d1659190`）は、`tests/gen/ch20/test_gen_cross_assocquery_*.sv` の 18 本と `tests/ch20/test_associative_array_query_functions.sv` で確かめます。
-   - #180・#187 は、分布式のクロス 15 本で確かめます。
-   - Open の #149、#186、#188、#132、#147 は、修正されたら対応するテストで確認します。
-   - 実装待ちのプローブも再実行します。[実装待ちの一覧](docs/cross-verification-followup.md#models-waiting-for-kirimasim)
+1. **次の Nightly を確かめる。** 2つのアサーションのモデル（変わったか新しいクロスの 63 本）を含む最初の Nightly です。kirimasim の Nightly のビルドは、`c738e43d910d` と同じく、未実装と報告する並行アサーションの `$countones`・`$countbits` の2件を除いて一致するはずです。監査対象のシミュレータは、上の `$countbits` の1件で不一致になる見込みです。
+2. **#132〜#134 を所有者に確認する。** 選択肢は各 Issue にあります。判断が出るまでテストは変えません。
+3. **kirimasim の次の `main` で確かめる。**
+   - 12月5日と同じく別の場所にビルドし、全件とクロス選択を流します。
+   - kirimasim #190〜#195 は各 Issue のテストで、#149、#186、#188、#132、#147 は修正されたら対応するテストで確かめます。
+   - [実装待ちの一覧](docs/cross-verification-followup.md#models-waiting-for-kirimasim)に残る5件のプローブを再実行します。
 4. **回帰テストの追加を続ける。** 確認が足りない境界と、それに合う正常対照を選びます。12月2日は次の2つの軸で境界を探しました。
    - **宣言の場所:** パッケージ、$unit、クラス（static とインスタンス）、インターフェース、program
    - **値の種類:** キュー、動的配列、連想配列、構造体、文字列、real
@@ -65,6 +54,8 @@
 ## 未決の判断
 
 - **#130:** kirimasim の P13 M2/M4 を待っています。12月5日の波形テスト13本は、kirimasim `402f217b` で12本（#147）、監査対象のシミュレータで13本、Icarus 13.0 で8本が一致しました。[波形の再検証](docs/wave-tests-20261201.ja.md#results-2026-12-05)
+- **#132〜#134:** 「次に行うこと」を参照してください。
+- **監査対象のシミュレータの、並行アサーションの中の `$countbits`:** 非公開 Issue として起票するかどうか。
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
 ## 作業の手順と注意
@@ -95,6 +86,11 @@
 
 次はリポジトリの外か、Git の管理外にあります。
 
+- `out/kirimasim-c738e43d-20261205/`: kirimasim `c738e43d910d` での12月5日の実行記録です。
+  - `full.json`、`interactions.json`: 全件実行と、新しいモデルを加える前の 4,519 件のクロス実行
+  - `TRIAGE.md`: 未対応から不一致に変わった 29 本の仕分け
+  - `models/`: 2つのアサーションのモデルの実行と、選択が変わった後に再実行した `pipeline.sh`
+- `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205/build/release/src/driver/kirimasim` は12月5日の実行のバイナリ、`../kirimasim-tests-work/slang-1340a98f-20261205/bin/slang` は kirimasim の固定版の slang のドライバです。
 - `out/issue-continuation-20261204/`: 12月4日の実行記録です。
   - `kirimasim-d9d-full.json`: kirimasim `d9d771544d55` の全件実行
   - `ghost-latest-full.json`: 監査対象のシミュレータの全件実行（非公開）
@@ -108,7 +104,7 @@
 - `../kirimasim-tests-work/tools-20261202/`: 補助スクリプト
   - `missing_translations.py`: 足りない訳を一覧にする
   - `add_translation.py`: 訳を辞書に足す
-  - `all_rows.py`: クロスモデルの全合法行を流す
+  - `all_rows.py`: クロスモデルの全合法行を流す（`-j` で各ランナーの並列数を指定、既定は 8）
 - `../kirimasim-tests-work/slang-issue-subnormal-20261201/`: slang の Issue の下書きとパッチ
 
 Ghost で一部のテストを流し直すコマンドの例です。パスは手元のものに置き換えてください。

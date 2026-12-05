@@ -25518,6 +25518,24 @@
     "ZXQPH0QXZ : 空の設定ファイルを名指した呼出しでも、引数の倍率 ZXQPH1QXZ が ZXQPH2QXZ の ZXQPH3QXZ に掛かって ZXQPH4QXZ になり、省略した呼出しと同じになる。": "ZXQPH0QXZ : a call naming an empty configuration file still applies the scale factors ZXQPH1QXZ given as an argument to the ZXQPH2QXZ value ZXQPH3QXZ, giving ZXQPH4QXZ, the same as the call that leaves the file out.",
     "設定ファイルを名指すと倍率の引数を捨てる実装では、 ZXQPH0QXZ と ZXQPH1QXZ が並ぶ。": "An implementation that drops the scale-factor argument when a configuration file is named lists ZXQPH0QXZ beside ZXQPH1QXZ.",
     "ZXQPH0QXZ : 空の設定ファイルを名指した呼出しでも、引数の ZXQPH1QXZ が最小値 ZXQPH2QXZ に ZXQPH3QXZ の倍率 ZXQPH4QXZ を掛けて ZXQPH5QXZ になり、省略した呼出しと同じになる。": "ZXQPH0QXZ : a call naming an empty configuration file still applies ZXQPH1QXZ given as an argument, multiplying the minimum value ZXQPH2QXZ by the ZXQPH3QXZ factor ZXQPH4QXZ to give ZXQPH5QXZ, the same as the call that leaves the file out.",
-    "設定ファイルを名指すと倍率の種類の引数を捨てる実装では、 ZXQPH0QXZ と ZXQPH1QXZ が並ぶ。": "An implementation that drops the scale-type argument when a configuration file is named lists ZXQPH0QXZ beside ZXQPH1QXZ."
+    "設定ファイルを名指すと倍率の種類の引数を捨てる実装では、 ZXQPH0QXZ と ZXQPH1QXZ が並ぶ。": "An implementation that drops the scale-type argument when a configuration file is named lists ZXQPH0QXZ beside ZXQPH1QXZ.",
+    "x・zを含む値に ZXQPH0QXZ ・ ZXQPH1QXZ ・ ZXQPH2QXZ ・ ZXQPH3QXZ ・ ZXQPH4QXZ を使い、即時・# ZXQPH5QXZ ・final・並行のアサーションで判定する。": "Apply ZXQPH0QXZ , ZXQPH1QXZ , ZXQPH2QXZ , ZXQPH3QXZ and ZXQPH4QXZ to values with x and z, judged by immediate, # ZXQPH5QXZ , final and concurrent assertions.",
+    "ZXQPH0QXZ の途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時の ZXQPH1QXZ 、並行アサーションのサンプル値を確かめる。": "Check that a value in between in ZXQPH0QXZ cancels the deferred assertion's report, the ZXQPH1QXZ at the rising clock edge, and the sampled value of a concurrent assertion.",
+    "並行アサーションはモジュールに置き、clkの立上りで、そのタイムスロットのPreponed領域の値を評価する。": "A concurrent assertion is placed in the module and, at the rising edge of clk, evaluates the values of the Preponed region of that time slot.",
+    "立上りの直前に同じタイムスロットで書いた値は評価されない。": "A value written in the same time slot just before the rising edge is not evaluated.",
+    "並行アサーションはclockedとだけ組み合わせる。": "A concurrent assertion is combined only with clocked.",
+    "Off・Kill・FailOff・PassOff・Lockの制御を、タスクと ZXQPH0QXZ の形、全体・スコープ・ ZXQPH1QXZ = ZXQPH2QXZ ・名前・ ZXQPH3QXZ で即時・# ZXQPH4QXZ ・final・並行のアサーションに掛ける。": "Apply the Off, Kill, FailOff, PassOff and Lock controls, in the task and ZXQPH0QXZ forms and selecting by everything, scope, ZXQPH1QXZ = ZXQPH2QXZ , name and ZXQPH3QXZ , to immediate, # ZXQPH4QXZ , final and concurrent assertions.",
+    "待ち行列の報告の残し方と消し方、levelsと型の選択、Lockの効果、戻しの制御を確かめる。": "Check how a queued report is kept or flushed, the selection by levels and type, the effect of Lock, and the restoring control.",
+    "制御は時刻 ZXQPH0QXZ の評価の前か、同じタイムスロットで評価が遅延アサーションの報告を待ち行列に入れた後に呼ぶ。": "The control is called before the evaluation at time ZXQPH0QXZ , or in the same time slot after the evaluation has queued the deferred assertion's report.",
+    "時刻 ZXQPH0QXZ の評価は制御が効いたまま、時刻 ZXQPH1QXZ の評価は同じ形の対の制御で戻した後に行う。": "The evaluation at time ZXQPH0QXZ runs with the control in effect, and the evaluation at time ZXQPH1QXZ runs after the paired control of the same form restores it.",
+    "Offは待ち行列の報告を残し、Killは消す。": "Off keeps a queued report, and Kill flushes it.",
+    "Lockの後のOffは効かない。": "Off after Lock has no effect.",
+    "ZXQPH0QXZ = ZXQPH1QXZ は指定したスコープだけを、 ZXQPH2QXZ はその下の全体を選び、名前は ZXQPH3QXZ つのアサーションを選ぶ。": "ZXQPH0QXZ = ZXQPH1QXZ selects only the given scope, ZXQPH2QXZ everything below it, and a name selects ZXQPH3QXZ assertion.",
+    "ZXQPH0QXZ に別の種類のビットだけを指定した制御は効かない。": "A control given only the bit of another kind in ZXQPH0QXZ has no effect.",
+    "同じタイムスロットで既に始まった並行アサーションの試行と、待ち行列にある遅延アサーションの報告に対する動作の制御は、 ZXQPH0QXZ が定めていないので除外する。": "Controls that reach a concurrent attempt already started in the same time slot, and action controls on a queued deferred report, are left out because ZXQPH0QXZ does not settle them.",
+    "遅延アサーションの報告がObserved領域とPostponed領域で出て、同じタイムスロットの再評価で取り消されること、並行アサーションがそのタイムスロットのPreponed領域の値で評価されることを確かめる。": "Check that deferred assertions report in the observed and postponed regions and that a reevaluation in the same time slot flushes the report, and that a concurrent assertion evaluates the values of the preponed region of its time slot.",
+    "同じタイムスロットで待ち行列に入った遅延アサーションの報告を、Offは残してObserved・Postponed領域で出し、Killは消すことを確かめる。": "Check that Off keeps the deferred assertion's report queued in the same time slot, which then appears in the observed or postponed region, and that Kill flushes it.",
+    "アサーション制御タスクが、即時・遅延・並行アサーションの検査と成功・失敗の動作を、スコープ・levels・名前・ ZXQPH0QXZ で選んで止め、同じ形の制御で戻すことを確かめる。": "Check that assertion control tasks stop the checks and the pass and fail actions of immediate, deferred and concurrent assertions selected by scope, levels, name and ZXQPH0QXZ , and that a control of the same form restores them.",
+    "子インスタンスのアサーションを、上位モジュールのスコープとlevels、階層名で選ぶことを確かめる。": "Check that an assertion in a child instance is selected by the scope and levels of the module above it and by its hierarchical name."
   }
 }

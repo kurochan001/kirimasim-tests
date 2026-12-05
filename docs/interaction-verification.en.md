@@ -14,10 +14,14 @@ Before reading model counts, see [a three-way condition missing from 100% pairwi
 
 ## Saved-run summary
 
-The 2026-12-02 virtual interface route for [the regions between a program and an interface](#program-interface-regions) brings totals to **113 models / 4,519 cases / 193 chapter pairs**.
-The [single run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on kirimasim `7881392117fa`, built from the latest main, records
-**4,019 pass / 484 unsupported / 16 fail**: the four config failures, the four nested-program cases, and eight cases that call an interface task or function through a virtual interface ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)).
-12 of the 20 changed or new cases pass, and the other 4,499 inputs and statuses are unchanged. 86 models pass their entire selection.
+On 2026-12-05 the concurrent assertions that run on kirimasim `c738e43d910d` were added to [bit vector functions in assertions](#assertion-vector-query), and a new model for [assertion control](#assertion-control) was added, bringing totals to **114 models / 4,552 cases / 195 chapter pairs**.
+The [single run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) on kirimasim `c738e43d910d`, built from the latest main, records **4,306 pass / 238 unsupported / 8 fail**.
+The failures are the four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and the four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). 95 models pass their entire selection.
+
+The 2026-12-02 virtual interface route for [the regions between a program and an interface](#program-interface-regions) brought totals to 113 models / 4,519 cases / 193 chapter pairs.
+The [single run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on kirimasim `7881392117fa`, built from the latest main, recorded
+4,019 pass / 484 unsupported / 16 fail: the four config failures, the four nested-program cases, and eight cases that call an interface task or function through a virtual interface ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)).
+12 of the 20 changed or new cases passed, and the other 4,499 inputs and statuses were unchanged. 86 models passed their entire selection.
 
 The 2026-11-14 addition for the ways of placing program instances in the hierarchy brought totals to 113 models / 4,509 cases / 193 chapter pairs.
 Its [single run](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json) on kirimasim `77c27531437c` records 4,017 pass / 484 unsupported / 8 fail; 87 models passed their entire selection.
@@ -4339,15 +4343,16 @@ See the [simulator differences](simulator-differences.md#param-assert-literal-di
 
 ## Bit vector functions in assertions (2026-11-07)
 
-[`interaction_assertquery.py`](../generators/interaction_assertquery.py) defines `assertion_vector_query@1`.
-Chapters 16 x 20 map to all 30 cases; chapters 4 x 16 map to deferred-assertion rows, and chapters 9 x 16 to `always_comb` rows.
+[`interaction_assertquery.py`](../generators/interaction_assertquery.py) defines `assertion_vector_query@2`; concurrent assertions were added on 2026-12-05, raising it from `@1`.
+Chapters 16 x 20 map to all 32 cases; chapters 4 x 16 map to deferred- and concurrent-assertion rows, and chapters 9 x 16 to `always_comb` rows.
 
 ### Factors and scope
 
 The function (`$onehot`, `$onehot0`, `$countones(v) == 2`, `!$isunknown`, `$countbits(v, '0) == 2`),
-the value (`0100`, `0000`, `0110`, `01x0`, `xxxx`, `1z00`), the assertion (immediate, `#0`, `final`),
+the value (`0100`, `0000`, `0110`, `01x0`, `xxxx`, `1z00`), the assertion (immediate, `#0`, `final`, concurrent `assert property`),
 the site (initial, `always_comb`, `always @(posedge clk)`) and the timing (settled, or a value in between or an NBA at the rising edge) are crossed.
-30 cases come from 450 legal rows, covering 153 targets including the kind, site and timing group and keeping six mandatory witnesses.
+A concurrent assertion is a module item evaluated at `@(posedge clk)`, so its only site is the rising clock.
+32 cases come from 510 legal rows, covering 169 targets including the kind, site and timing group and keeping seven mandatory witnesses.
 
 ### What it distinguishes
 
@@ -4355,20 +4360,25 @@ the site (initial, `always_comb`, `always @(posedge clk)`) and the timing (settl
 `$onehot` holds for `01x0`, and `$onehot0` for `xxxx`. `$isunknown` is 1 when a bit is x or z.
 `always_comb` evaluates once at time 0. When it runs again for the value `0011` in between, [the `#0` report](../tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_observed_comb_glitch.sv) is flushed and only the last value reports, while [an immediate assertion](../tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv) reports both (16.4.2).
 An NBA at a rising edge does not change the value evaluated at that edge.
+A concurrent assertion evaluates the values sampled in the preponed region of the time slot of the rising edge and runs its action block in the reactive region (16.5.1, 16.14.1).
+In [the case](../tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv) that writes the value `0011` in between and, one unit later, restores `01x0` together with the rising edge, the evaluation uses `0011` rather than `01x0`, so `$onehot` is false.
 
 ### Independent check and runs
 
 [`qualify_assertquery.py`](../tools/qualify_assertquery.py) computes the functions from four-state bits and runs a scheduler with active, inactive, NBA, observed and postponed regions.
-A rerun of the same process empties its queue of deferred reports. It also checks that every order of the processes ready together gives the same output, and all 450 programs match.
-The [auxiliary evidence](../coverage/interaction-qualification/assertquery.json) keeps six normal controls and six executable faults, all detected by an output difference after a normal exit.
+A rerun of the same process empties its queue of deferred reports. A concurrent assertion keeps the values at the start of each time slot, is evaluated at the rising clock and reports in the reactive region. It also checks that every order of the processes ready together gives the same output, and all 510 programs of `@2` match.
+The [auxiliary evidence](../coverage/interaction-qualification/assertquery.json) keeps six normal controls and six executable faults, all detected by an output difference after a normal exit. The [auxiliary evidence of `@2`](../coverage/interaction-qualification/assertquery-20261205.json) has seven controls and seven faults on kirimasim `c738e43d910d`; the added fault raises the clock once more after the value is restored, so that the value at the edge is evaluated.
 
-In the [single complete 4,023-case run](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json) on kirimasim `eee8cd16ba1d`, all 30 additions pass. kirimasim has no difference on all 450 rows.
-kirimasim has not implemented concurrent assertions, so they are left out of this model and added to the [candidates waiting for kirimasim](cross-verification-followup.en.md#models-waiting-for-kirimasim).
+In the [single complete 4,023-case run](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json) on kirimasim `eee8cd16ba1d`, all 30 cases of `@1` passed, and kirimasim had no difference on all 450 rows.
+kirimasim had not implemented concurrent assertions, so `@1` left them out and listed them among the [candidates waiting for kirimasim](cross-verification-followup.en.md#models-waiting-for-kirimasim). They run on kirimasim `c738e43d910d`, so `@2` adds them ([follow-up record](cross-verification-followup.en.md#assertion-models-20261205)).
+In the [single complete 4,552-case run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) on kirimasim `c738e43d910d`, 30 of the 32 cases of `@2` pass. The other two use `$countones(v) == 2` and `$countbits(v, '0) == 2` in a concurrent assertion, which kirimasim reports as a `sampled operand of this form` not implemented yet.
+In the [one run of all 510 rows](../coverage/interaction-qualification/assertquery-all-rows-20261205.json), kirimasim matches 486 rows. All 24 others are the rows with `$countones` and `$countbits` in a concurrent assertion, which kirimasim reports as not implemented.
 
 ### Pinned-release differences
 
 [Pinned Icarus 13.0](../coverage/interaction-results/cross101-paramassertlit-icarus13.json) has 18 pass / 12 known. Over all rows it matches the 150 immediate-assertion rows and rejects the 300 deferred ones.
 [Pinned Verilator 5.052](../coverage/interaction-results/cross101-paramassertlit-verilator5052-seed1.json) has 17 pass / 13 known also at [seed 73](../coverage/interaction-results/cross101-paramassertlit-verilator5052-seed73.json).
+Of the 32 cases of `@2`, [Icarus 13.0](../coverage/interaction-results/assertion-models-20261205-icarus13.json) passes 12 and does not accept concurrent assertions either. [Verilator 5.054](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed1.json) passes 20 at seed 1 and 18 at [seed 73](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json); it randomizes x and z, so the differing values change with the seed. Over all 510 rows, Icarus matches the 150 immediate-assertion rows and rejects the 360 deferred- and concurrent-assertion rows, and Verilator 5.054 (seed 1) matches 253.
 
 <a id="literal-argument-conversion"></a>
 
@@ -4848,3 +4858,42 @@ In the [one run of all 66 rows](../coverage/interaction-qualification/progmod-al
 
 [Pinned Icarus 13.0](../coverage/interaction-results/progmod-20261114-icarus13.json) matches none of the 24 cases. It cannot make an instance of a nested program, and it runs the display of the module at 50 after every program has ended.
 Verilator 5.054 ([seed 1](../coverage/interaction-results/progmod-20261114-verilator5054-seed1.json), [seed 73](../coverage/interaction-results/progmod-20261114-verilator5054-seed73.json)) matches none either. It does not support nested programs and goes on running after every program has ended. In the one run of all 66 rows (Verilator 5.052), neither Icarus nor Verilator matches any row. See also the [pinned-release differences](simulator-differences.md#program-hierarchy-differences).
+
+<a id="assertion-control"></a>
+
+## What assertion control tasks select and do (2026-12-05)
+
+[`interaction_assertctl.py`](../generators/interaction_assertctl.py) defines `assertion_control@1`.
+Chapters 16 x 20 map to all 31 cases; chapters 4 x 20 map to rows that control a queued report, and chapters 20 x 23 to rows whose assertion is in a child instance.
+It was added because the assertion control of the [candidates waiting for kirimasim](cross-verification-followup.en.md#models-waiting-for-kirimasim) runs on kirimasim `c738e43d910d` ([follow-up record](cross-verification-followup.en.md#assertion-models-20261205)).
+
+### Factors and scope
+
+The control (Off, Kill, FailOff, PassOff, Off after Lock), the form (the task, `$assertcontrol` for all types, the bit of the assertion's own type, the bit of another type),
+the assertion (immediate, `#0`, `final`, concurrent `assert property`), the site (the top module, a child instance),
+the target (everything, the top scope with levels 0, the top scope with levels 1, the hierarchical name of the assertion), the time of the control (before the evaluation at time 1, or after `#0` once the evaluation has queued its report) and the result (pass, fail) are crossed.
+Whether a control reaches a concurrent attempt already started in the same time slot, and whether FailOff or PassOff acts on a queued deferred report, are not settled by 20.11, so those rows are left out.
+31 cases come from 1,984 legal rows, covering 252 targets including the control, assertion and time group and keeping eight mandatory witnesses.
+
+### What it distinguishes
+
+The assertion is evaluated at the rising clock at times 1, 3 and 5. The control is applied before or after the evaluation at time 1; the evaluation at time 3 runs under the control, and at time 4 the paired control of the same form (On, FailOn, PassOn, Unlock) restores the assertion before the evaluation at time 5.
+The task forms equal `$assertcontrol` with assertion_type 15 for On, Off and Kill and 31 for the action controls (20.11). A control acts only on the assertions selected by the assertion_type bit (Table 20-6), assert (bit 1 of directive_type), the scope and levels, and the name. levels follows 21.7.1.2: 1 is the scope alone, 0 everything below it.
+Off stops new checks but lets [a deferred report already queued](../tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv) mature; [Kill flushes it as well](../tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv). An immediate assertion has already reported when it is evaluated, so a later control does not affect its report at time 1.
+[Off after Lock](../tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv) has no effect, and the state does not change until Unlock. FailOff and PassOff stop only their own action.
+
+### Independent check and runs
+
+[`qualify_assertctl.py`](../tools/qualify_assertctl.py) reads the actual SV as syntax, rewrites each task form as the `$assertcontrol` it equals, and applies the selection by type, directive, scope, levels and name and the Lock, On, Off, Kill and action controls.
+It runs a scheduler with active, inactive, observed, reactive and postponed regions, including the propagation through a port into the child instance. An immediate assertion reports at once, `#0` in the observed region, `final` in the postponed region, and a concurrent assertion in the reactive region with the values at the start of the time slot.
+Events ready together are processed first in, first out and last in, first out, and both orders must give the same output. All 1,984 programs match their expectations.
+The [auxiliary evidence](../coverage/interaction-qualification/assertctl.json) keeps eight normal controls and eight executable faults on kirimasim `c738e43d910d`. The faults swap Off and Kill, turn `final` into an immediate assertion, apply the control before the evaluation, swap FailOff and PassOff, use levels 2, apply Unlock instead of Lock, and give the assertion's own type instead of another type. All are detected by an output difference after a normal exit.
+
+In the [single complete 4,552-case run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) on kirimasim `c738e43d910d`, all 31 additions pass.
+In the [one run of all 1,984 rows](../coverage/interaction-qualification/assertctl-all-rows-20261205.json), kirimasim matches every row as well.
+
+### Pinned-release differences
+
+[Pinned Icarus 13.0](../coverage/interaction-results/assertion-models-20261205-icarus13.json) matches none of the 31 cases: it does not define the assertion control system tasks and does not accept concurrent assertions.
+Verilator 5.054 ([seed 1](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed1.json), [seed 73](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json)) passes 28. In two cases Kill does not flush a queued deferred report, and in one case PassOff with levels 1 also acts on the assertion of the child instance.
+Over all 1,984 rows, Icarus matches none and Verilator 5.054 (seed 1) matches 1,786. The factor counts of the 198 differing rows equal those derived from applying a levels-1 control to the child instance (114 rows) and Kill not flushing a queued report (84 rows). See also the [list of pinned-release differences](simulator-differences.md#assertion-control-differences).

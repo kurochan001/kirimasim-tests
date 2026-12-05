@@ -83,15 +83,15 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23062 tests** in 38 chapters. 15225 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23095 tests** in 38 chapters. 15258 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10575 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3575 |
-| The standard only, with no fixed-release simulator oracle recorded | 8912 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10569 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3608 |
+| The standard only, with no fixed-release simulator oracle recorded | 8918 |
 
-6165 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3157 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3157 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -108,11 +108,11 @@ The suite has **23062 tests** in 38 chapters. 15225 of them are generated. The [
 | 13 | Tasks and functions (subroutines) | 812 | 335 | 299 | 178 |
 | 14 | Clocking blocks | 174 |  | 103 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 3 | 69 | 146 |
-| 16 | Assertions | 883 | 38 | 123 | 722 |
+| 16 | Assertions | 885 | 32 | 128 | 725 |
 | 17 | Checkers | 142 |  | 49 | 93 |
 | 18 | Constrained random value generation | 303 | 4 | 139 | 160 |
 | 19 | Functional coverage | 260 |  | 72 | 188 |
-| 20 | Utility system tasks and system functions | 1060 | 553 | 135 | 372 |
+| 20 | Utility system tasks and system functions | 1091 | 553 | 163 | 375 |
 | 21 | Input/output system tasks and system functions | 1294 | 801 | 151 | 342 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
@@ -200,15 +200,15 @@ partial successes from separate runs are not combined into a successful requirem
 
 [Feature-interaction verification](docs/interaction-verification.en.md) uses constrained
 pairwise coverage, selected higher-order factor groups and mandatory boundary cases.
-The focused selection contains **4,509 tests across 113 models**; the normal full-suite
+The focused selection contains **4,552 tests across 114 models**; the normal full-suite
 run retains all existing tests. Models cover value/type conversion, scheduling,
 argument and reference binding, scope and hierarchy, state retention and I/O.
 The selection plan does not change the whole-standard requirement denominator.
 
-The latest complete local run on kirimasim **`91df496c2005`** covers 113 models and 4,519 selected cases.
-It records **4,047 pass, 411 unsupported and 61 fail**. [Saved run](coverage/interaction-results/full-20261202-kirimasim-91df496c-udp-strength.json)
+The latest complete local run on kirimasim **`c738e43d910d`** covers 114 models and 4,552 selected cases.
+It records **4,306 pass, 238 unsupported and 8 fail**. [Saved run](coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)
 The Check and the Nightly run the generated cross tests with the rest of the fixed suite; the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) has the latest Nightly results.
-The 16 previous failures recur. Of the cases previously marked unsupported, 28 now match and 45 fail on unchanged inputs. Those 45 cover typed mailboxes (27) and associative-array queries (18). [Follow-up record](docs/cross-verification-followup.en.md)
+The eight failures are four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). Since this build runs concurrent assertions and assertion control, a concurrent kind was added to the assertion bit-vector model and a new [assertion control model](docs/interaction-verification.en.md#assertion-control) was added; 61 of their 63 cases pass. [Follow-up record](docs/cross-verification-followup.en.md#assertion-models-20261205)
 The chapter CSVs use this single complete local run; formal confirmation is recorded separately.
 
 Named events and loop transfers (Chapters 12×15) select 36 of 2,016 legal representative combinations.
@@ -272,9 +272,9 @@ Clocking inputs and named-event waiters (Chapters 14×15) select 24 of 192 combi
 
 - The [interaction report](docs/interaction-coverage.en.md) separates the selection plan
   from fingerprint-qualified passes in each saved execution.
-- The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **193 distinct
+- The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **195 distinct
   chapter pairs**, with separate CSVs for registered models, models whose full selection
-  passed (**87 models** in this run), and detailed test/run evidence.
+  passed (**95 models** in this run), and detailed test/run evidence.
 - The [zero-cell triage](docs/chapter-cross-triage.en.md) records reviewed existing tests,
   proposed additions, scope exclusions and pairs awaiting review. A zero is not a claim
   that no tests exist for that chapter pair.

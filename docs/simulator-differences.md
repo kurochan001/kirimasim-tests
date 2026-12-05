@@ -1793,3 +1793,27 @@ In `ch6/test_string_methods_on_array_elements_and_structure_members`, Icarus Ver
 ## Conditional operator with a string method result (2026-12-05)
 
 While `ch21/test_vcd_vector_net_bits_keep_declared_indices` was being written, Icarus Verilog 13.0 stopped on an internal assertion (`draw_eval_vec4`, `eval_vec4.c` line 1360) when one operand of the conditional operator was the result of a string method, as in `name = open < 0 ? reference : reference.substr(0, open - 1);` with `reference` and `name` of type `string`. Both operands are `string`, so the operator yields that type (§11.4.11, §6.16.8). The test uses `if`–`else` instead, and no test of the suite shows the failure; this is an observation, not a counted difference. kirimasim 402f217b runs the same statement.
+
+<a id="assertion-control-differences"></a>
+
+## Assertion control and concurrent assertions (2026-12-05)
+
+Differences found by the [assertion control cross](interaction-verification.en.md#assertion-control) and by [bit vector functions in assertions](interaction-verification.en.md#assertion-vector-query) with concurrent assertions added.
+- **Verilator 5.054, Kill:** `$assertkill` and `$assertcontrol(5, …)` do not flush the reports of `assert #0` and `assert final` queued in the same time slot, and the report at time 1 appears as it does after Off. By 20.11, Kill flushes the queued reports of deferred assertions, which then do not mature. In the selection these are [one `#0` case](../tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv) and [one `final` case](../tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv).
+- **Verilator 5.054, levels:** a control given the top scope with levels 1 also acts on the assertion of a child instance. levels follows 21.7.1.2, where 1 means the scope alone. In the selection this is [one PassOff case](../tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv).
+- **All legal rows:** over all 1,984 rows of `assertion_control@1`, Verilator 5.054 (seed 1) matches 1,786. The factor counts of the 198 differing rows equal those derived from the two causes above (114 rows with a levels-1 control applied to the child instance and 84 rows where Kill keeps the report). Over all 510 rows of `assertion_vector_query@2` it matches 253; 180 of the 257 differing rows are `always_comb` rows.
+- **Icarus 13.0:** it does not define the assertion control system tasks (`$assertoff() is not defined by any module`) and rejects concurrent assertions with `sorry: concurrent_assertion_item not supported`.
+
+<a id="verilator-development-specparam-20261205"></a>
+
+## Development version: a parameter value that uses a specparam is accepted (Verilator, 2026-12-05)
+
+This item is not a difference of a release. The test name is in a code block so that the report of the differences does not count it.
+In the [manual Nightly of 2026-12-05](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154), the latest Verilator `master` (`5.055 devel rev v5.054-531-gd246a9d5`) accepted the illegal design of this test. `v5.054-511-g53f7e427`, in the Nightly of the day before, rejected it.
+
+```
+ch6/test_illegal_parameter_from_specparam
+```
+
+`tDelay` in `parameter int P = tDelay + 1;` is a specparam. By 6.20.5, a parameter cannot be assigned a constant expression that includes a specify parameter.
+Verilator 5.052, the release in `:oracle:`, rejects this line. This is an observation of a Nightly run; it was not reproduced locally and has not been reported.

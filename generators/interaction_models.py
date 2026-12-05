@@ -99,6 +99,7 @@ import interaction_sense
 import interaction_ifexpr
 import interaction_paramtype
 import interaction_assertquery
+import interaction_assertctl
 import interaction_litarg
 import interaction_scopeclass
 import interaction_casedigit
@@ -122,7 +123,7 @@ import combination_monitors
 import scheduling
 from interaction_cover import Model, Row
 
-GENERATORS = (interaction_progmod, interaction_progif, interaction_simend, interaction_scopeclass, interaction_casedigit, interaction_agglit, interaction_delayval, interaction_pkglookup, interaction_escname, interaction_hierproc, interaction_hiername, interaction_arrayloop, interaction_paramtype, interaction_assertquery, interaction_litarg, interaction_ifexpr, interaction_loopsched, interaction_litfmt, interaction_macro, interaction_force, interaction_sense, interaction_gatearray, interaction_literal, interaction_timescope, interaction_eventflow, interaction_pkgquery, interaction_progframe, interaction_scansel, interaction_genexpr, interaction_ifquery, interaction_genloop, interaction_class_select, interaction_gensub, interaction_class_import, scheduling, interaction_nba, interaction_expr, interaction_select, interaction_cond,
+GENERATORS = (interaction_progmod, interaction_progif, interaction_simend, interaction_scopeclass, interaction_casedigit, interaction_agglit, interaction_delayval, interaction_pkglookup, interaction_escname, interaction_hierproc, interaction_hiername, interaction_arrayloop, interaction_paramtype, interaction_assertquery, interaction_assertctl, interaction_litarg, interaction_ifexpr, interaction_loopsched, interaction_litfmt, interaction_macro, interaction_force, interaction_sense, interaction_gatearray, interaction_literal, interaction_timescope, interaction_eventflow, interaction_pkgquery, interaction_progframe, interaction_scansel, interaction_genexpr, interaction_ifquery, interaction_genloop, interaction_class_select, interaction_gensub, interaction_class_import, scheduling, interaction_nba, interaction_expr, interaction_select, interaction_cond,
               interaction_shift, interaction_cast, interaction_task, interaction_binding,
               interaction_struct, interaction_case, interaction_port,
               interaction_array, interaction_query, interaction_stream,
@@ -886,8 +887,17 @@ def registered() -> tuple[SuiteModel, ...]:
             interaction_assertquery.MODEL,
             lambda row: "tests/gen/ch16/" + interaction_assertquery.case_name(row) + ".sv",
             interaction_assertquery.MODEL.select(),
-            "x・zを含む値に$onehot・$onehot0・$countones・$isunknown・$countbitsを使い、即時・#0・finalのアサーションで判定する。"
-            "always_combの途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時のNBAを確かめる。",
+            "x・zを含む値に$onehot・$onehot0・$countones・$isunknown・$countbitsを使い、即時・#0・final・並行のアサーションで判定する。"
+            "always_combの途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時のNBA、"
+            "並行アサーションのサンプル値を確かめる。",
+        ),
+        SuiteModel(
+            interaction_assertctl.MODEL,
+            lambda row: "tests/gen/ch20/" + interaction_assertctl.case_name(row) + ".sv",
+            interaction_assertctl.MODEL.select(),
+            "Off・Kill・FailOff・PassOff・Lockの制御を、タスクと$assertcontrolの形、全体・スコープ・levels=1・名前・"
+            "assertion_typeで即時・#0・final・並行のアサーションに掛ける。待ち行列の報告の残し方と消し方、"
+            "levelsと型の選択、Lockの効果、戻しの制御を確かめる。",
         ),
         SuiteModel(
             interaction_litarg.MODEL,

@@ -54,10 +54,13 @@ suite `19cd790a5f639348ad67fd63959dce9811d3ab56`の[Nightly](https://github.com/
 
 ### 直近のローカル追加
 
-最新のローカルの変更は2026-12-02のもので、[programとinterfaceの間の書込みと反応の領域](interaction-verification.md#program-interface-regions)にvirtual interfaceの経路を加え、その選択が40件になって、113モデル・4,519件です。
+最新のローカルの変更は2026-12-05のもので、[アサーションの中のビットベクタ関数](interaction-verification.md#assertion-vector-query)に並行アサーションを加えて選択を32件とし、[アサーション制御](interaction-verification.md#assertion-control)の31件を加えて、114モデル・4,552件です。
+最新のmainをビルドした`c738e43d910d`による[単一実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)は4,306 pass・238 unsupported・8 failです。変わったか新しい63件のうち61件がPASSで、残る2件は並行アサーションの中の`$countones`と`$countbits`で、kirimasimは未実装と報告します。ほかの4,489件の状態は不変です。記録した時点では、これらのケースはCheckでもNightlyでも未実行でした。
+
+その前の変更は2026-12-02のもので、[programとinterfaceの間の書込みと反応の領域](interaction-verification.md#program-interface-regions)にvirtual interfaceの経路を加え、その選択が40件になって、113モデル・4,519件です。
 最新のmainをビルドした`7881392117fa`による[単一実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は4,019 pass・484 unsupported・16 failです。変わったか新しい20件のうち12件がPASSで、残る8件はvirtual interfaceを通してinterfaceのtaskやfunctionを呼ぶもので、kirimasimではインスタンスに届きません（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。ほかの4,499件の入力と状態は不変です。記録した時点では、これらのケースはCheckでもNightlyでも未実行でした。
 
-その前の追加は[programのインスタンスを階層に置く方法](interaction-verification.md#program-hierarchy-instances)の24件で、113モデル・4,509件です。
+さらに前の追加は[programのインスタンスを階層に置く方法](interaction-verification.md#program-hierarchy-instances)の24件で、113モデル・4,509件です。
 最新のmainをビルドした`77c27531437c`による[単一実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は4,017 pass・484 unsupported・8 failです。追加24件のうち20件がPASSで、4件は入れ子のprogramをkirimasimが暗黙にインスタンス化しないものです。従来4,485件の入力と状態は不変です。今回の24件は[`5871523d`のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/43555973796)に含まれ、Checkは成功しました（24件は規格だけを根拠にし、固定版の一致を求めるケースはありません）。記録した時点ではNightlyで未実行でした。
 下の30件と42件は、2026-11-14のNightly（suite `aef04b93`）で実行しました。
 この節の各追加に書いた「Nightlyでは未実行」は、記録した時点の状態です。2026-11-20のNightly（suite `7e233e9`）では、113モデルの全4,509件を5つのシミュレータがすべて実行しています（`results`ブランチの`latest/<シミュレータ>.json`）。

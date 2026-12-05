@@ -635,3 +635,14 @@ kirimasim `77c27531437c`で、正常対照5件はすべて一致し、誤ったS
 固定版比較は、[Icarus](../interaction-results/progmod-20261114-icarus13.json)が24 known、Verilator 5.054は[seed 1](../interaction-results/progmod-20261114-verilator5054-seed1.json)・[seed 73](../interaction-results/progmod-20261114-verilator5054-seed73.json)とも24 knownです。
 [全行の記録](progmod-all-rows-20261114.json)は全66行の一度きりの実行（Verilatorは5.052）で、固定suiteや要求カバレッジへ加算しません。kirimasimは58行が一致し、IcarusとVerilatorはどの行も一致しません。
 [設計と再実行](../../docs/interaction-verification.md#program-hierarchy-instances)を参照してください。
+
+<a id="assertion-models-qualification"></a>
+
+## 並行アサーションとアサーション制御の独立確認
+
+[`assertquery-20261205.json`](assertquery-20261205.json)は`assertion_vector_query@2`の全510行を独立した解釈で照合します。並行アサーションは、タイムスロットの始めの値で評価してReactive領域で報告します。kirimasim `c738e43d910d`で、正常対照7件はすべて一致し、誤ったSV 7件はすべて正常終了後の出力差で検出しました。
+[`assertctl.json`](assertctl.json)は`assertion_control@1`の全1,984行を独立した解釈で照合します。解釈はタスクの形を対応する`$assertcontrol`に直し、同時に動ける事象の処理順を変えた2通りで同じ出力になることを求めます。kirimasim `c738e43d910d`で、正常対照8件はすべて一致し、誤ったSV 8件はすべて正常終了後の出力差で検出しました。
+選択した全4,552件は`c738e43d910d`の[単一実行](../interaction-results/full-20261205-kirimasim-c738e43d.json)で4,306 pass・238 unsupported・8 failです。変わったか新しい63件のうち61件がPASSで、2件は並行アサーションの中の`$countones`と`$countbits`をkirimasimが未実装と報告するものです。114モデル・195章対・全選択ケースPASSは95モデルです。
+固定版比較は、[Icarus](../interaction-results/assertion-models-20261205-icarus13.json)が12 pass・51 known、Verilator 5.054は[seed 1](../interaction-results/assertion-models-20261205-verilator5054-seed1.json)が48 pass・15 known、[seed 73](../interaction-results/assertion-models-20261205-verilator5054-seed73.json)が46 pass・17 knownです。
+[`assertquery-all-rows-20261205.json`](assertquery-all-rows-20261205.json)と[`assertctl-all-rows-20261205.json`](assertctl-all-rows-20261205.json)は全2,494行の一度きりの実行で、固定suiteや要求カバレッジへ加算しません。kirimasimは`assertion_control@1`の全行と`assertion_vector_query@2`の486行、Icarusは150行、Verilator 5.054は2,039行が一致します。
+[設計と再実行](../../docs/interaction-verification.md#assertion-control)を参照してください。

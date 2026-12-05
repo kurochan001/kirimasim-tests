@@ -14,10 +14,14 @@
 
 ## 保存実行の概要
 
-2026-12-02に[programとinterfaceの間の領域](#program-interface-regions)へvirtual interfaceの経路を加え、**113モデル・4,519件・193章対**になりました。
+2026-12-05に、kirimasim `c738e43d910d`で動いた並行アサーションを[アサーションの中のビットベクタ関数](#assertion-vector-query)へ加え、[アサーション制御](#assertion-control)のモデルを新しく加えて、**114モデル・4,552件・195章対**になりました。
+最新のmainをビルドしたkirimasim `c738e43d910d`の[単一実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)は、**4,306 pass・238 unsupported・8 fail**です。
+failはconfigのリセットの4件（[kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)）と、パラメータを持つ入れ子のprogramの4件（[kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)）です。全選択ケースPASSは95モデルです。
+
+2026-12-02に[programとinterfaceの間の領域](#program-interface-regions)へvirtual interfaceの経路を加え、113モデル・4,519件・193章対になりました。
 最新のmainをビルドしたkirimasim `7881392117fa`の[単一実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は、
-**4,019 pass・484 unsupported・16 fail**です。failはconfigの4件、入れ子のprogramの4件、virtual interfaceを通してinterfaceのtaskやfunctionを呼ぶ8件です（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
-変わったか新しい20件のうち12件がPASSで、ほかの4,499件の入力と状態は不変です。全選択ケースPASSは86モデルです。
+4,019 pass・484 unsupported・16 failでした。failはconfigの4件、入れ子のprogramの4件、virtual interfaceを通してinterfaceのtaskやfunctionを呼ぶ8件です（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
+変わったか新しい20件のうち12件がPASSで、ほかの4,499件の入力と状態は不変でした。全選択ケースPASSは86モデルでした。
 
 2026-11-14のprogramのインスタンスを階層に置く方法の追加で、113モデル・4,509件・193章対になりました。
 kirimasim `77c27531437c`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は4,017 pass・484 unsupported・8 failで、全選択ケースPASSは87モデルでした。
@@ -4315,15 +4319,16 @@ kirimasim `eee8cd16ba1d`の[単一の全4,023件](../coverage/interaction-result
 
 ## アサーションの中のビットベクタ関数（2026-11-07）
 
-[`interaction_assertquery.py`](../generators/interaction_assertquery.py)は`assertion_vector_query@1`を定義します。
-第16章×第20章は全30件に対応し、第4章×第16章は遅延アサーションの行、第9章×第16章は`always_comb`の行に対応します。
+[`interaction_assertquery.py`](../generators/interaction_assertquery.py)は`assertion_vector_query@2`を定義します。2026-12-05に並行アサーションを加え、`@1`から上げました。
+第16章×第20章は全32件に対応し、第4章×第16章は遅延アサーションと並行アサーションの行、第9章×第16章は`always_comb`の行に対応します。
 
 ### 因子・対象範囲
 
 関数（`$onehot`、`$onehot0`、`$countones(v) == 2`、`!$isunknown`、`$countbits(v, '0) == 2`）、
-値（`0100`、`0000`、`0110`、`01x0`、`xxxx`、`1z00`）、アサーション（即時、`#0`、`final`）、
+値（`0100`、`0000`、`0110`、`01x0`、`xxxx`、`1z00`）、アサーション（即時、`#0`、`final`、並行の`assert property`）、
 場所（initial、`always_comb`、`always @(posedge clk)`）、タイミング（確定済み、途中の値または立上りと同時のNBA）を交差します。
-合法450行から30件を選びます。種類・場所・タイミングの3因子群を含む153目標、必須6件を保持します。
+並行アサーションはmoduleの項目として置き、`@(posedge clk)`で評価するので、場所はクロックの立上りだけです。
+合法510行から32件を選びます。種類・場所・タイミングの3因子群を含む169目標、必須7件を保持します。
 
 ### 何を区別するか
 
@@ -4331,20 +4336,25 @@ kirimasim `eee8cd16ba1d`の[単一の全4,023件](../coverage/interaction-result
 `01x0`は`$onehot`が真、`xxxx`は`$onehot0`が真です。`$isunknown`はxかzがあれば1です。
 `always_comb`は時刻0に一度評価します。途中の値`0011`で再評価すると、[`#0`の報告](../tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_observed_comb_glitch.sv)は取り消されて最後の値だけが残り、[即時アサーション](../tests/gen/ch16/test_gen_cross_assertquery_known_xall_simple_comb_glitch.sv)は両方を報告します（16.4.2）。
 立上りと同時のNBAは、その立上りで評価する値を変えません。
+並行アサーションは、立上りのタイムスロットのPreponed領域でサンプルした値で評価し、アクションブロックをReactive領域で実行します（16.5.1、16.14.1）。
+途中の値`0011`を書き、1後に`01x0`へ戻すと同時に立ち上げる[ケース](../tests/gen/ch16/test_gen_cross_assertquery_onehot_xone_concurrent_clocked_glitch.sv)では、`01x0`ではなく`0011`で評価するので、`$onehot`は偽です。
 
 ### 独立検算と実行結果
 
 [`qualify_assertquery.py`](../tools/qualify_assertquery.py)は4値のビットから関数を計算し、Active・Inactive・NBA・Observed・Postponedの領域を持つスケジューラで実行します。
-同じプロセスの再実行で、遅延アサーションの待ち行列を空にします。同時に動けるプロセスの全順序で同じ出力になることも確かめ、全450プログラムが一致しました。
-[補助証跡](../coverage/interaction-qualification/assertquery.json)には正常対照6件と実行可能な誤り6件を保存し、すべて正常終了後の出力差で検出しました。
+同じプロセスの再実行で、遅延アサーションの待ち行列を空にします。並行アサーションは、各タイムスロットの始めの値を取っておき、クロックの立上りで評価してReactive領域で報告します。同時に動けるプロセスの全順序で同じ出力になることも確かめ、`@2`の全510プログラムが一致しました。
+[補助証跡](../coverage/interaction-qualification/assertquery.json)には正常対照6件と実行可能な誤り6件を保存し、すべて正常終了後の出力差で検出しました。`@2`の[補助証跡](../coverage/interaction-qualification/assertquery-20261205.json)は、kirimasim `c738e43d910d`での正常対照7件と誤り7件です。加えた誤りは、値を戻した後にもう一度立ち上げ、立上りの時点の値が評価に入るものです。
 
-kirimasim `eee8cd16ba1d`の[単一の全4,023件](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json)で追加30件は全PASSです。全450行でkirimasimの差は0件です。
-並行アサーションはkirimasimが未実装なので、このモデルに含めず、[実装を待つ候補](cross-verification-followup.md#models-waiting-for-kirimasim)に加えました。
+kirimasim `eee8cd16ba1d`の[単一の全4,023件](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json)で`@1`の30件は全PASSでした。全450行でkirimasimの差は0件でした。
+並行アサーションはkirimasimが未実装だったので`@1`には含めず、[実装を待つ候補](cross-verification-followup.md#models-waiting-for-kirimasim)に挙げていました。kirimasim `c738e43d910d`で動いたので`@2`に加えました（[追跡記録](cross-verification-followup.md#assertion-models-20261205)）。
+kirimasim `c738e43d910d`の[単一の全4,552件](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)では、`@2`の32件のうち30件がPASSです。残る2件は並行アサーションの中の`$countones(v) == 2`と`$countbits(v, '0) == 2`で、kirimasimは`sampled operand of this form`を未実装と報告します。
+[全510行の1回実行](../coverage/interaction-qualification/assertquery-all-rows-20261205.json)では、kirimasimは486行が一致します。残る24行はすべて並行アサーションの中の`$countones`と`$countbits`の行で、kirimasimは未実装と報告します。
 
 ### 固定版の差異
 
 [固定Icarus 13.0](../coverage/interaction-results/cross101-paramassertlit-icarus13.json)は18 pass・12 knownです。全行では即時アサーションの150行が一致し、遅延アサーションの300行を拒否します。
 [固定Verilator 5.052](../coverage/interaction-results/cross101-paramassertlit-verilator5052-seed1.json)は[seed 73](../coverage/interaction-results/cross101-paramassertlit-verilator5052-seed73.json)でも17 pass・13 knownです。
+`@2`の32件では、[Icarus 13.0](../coverage/interaction-results/assertion-models-20261205-icarus13.json)は12件がPASSで、並行アサーションも受け付けません。[Verilator 5.054](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed1.json)はseed 1で20件、[seed 73](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json)で18件がPASSです。xとzを乱数にするので、値の差はseedで変わります。全510行では、Icarusは即時アサーションの150行が一致し、遅延アサーションと並行アサーションの360行を拒否します。Verilator 5.054（seed 1）は253行が一致します。
 
 <a id="literal-argument-conversion"></a>
 
@@ -4824,3 +4834,42 @@ kirimasim `77c27531437c`の[単一の全4,509件](../coverage/interaction-result
 
 [固定Icarus 13.0](../coverage/interaction-results/progmod-20261114-icarus13.json)は24件とも一致しません。入れ子のprogramのインスタンスを作れず、全programの終了後も時刻50のmoduleの表示を実行します。
 Verilator 5.054（[seed 1](../coverage/interaction-results/progmod-20261114-verilator5054-seed1.json)、[seed 73](../coverage/interaction-results/progmod-20261114-verilator5054-seed73.json)）も24件とも一致しません。入れ子のprogramを未対応とし、全programの終了後も実行を続けます。全66行の1回実行（Verilator 5.052）でも、IcarusとVerilatorはどの行も一致しません。[固定版の差異一覧](simulator-differences.ja.md#program-hierarchy-differences)も参照してください。
+
+<a id="assertion-control"></a>
+
+## アサーション制御タスクの選択と効果（2026-12-05）
+
+[`interaction_assertctl.py`](../generators/interaction_assertctl.py)は`assertion_control@1`を定義します。
+第16章×第20章は全31件に対応します。第4章×第20章は待ち行列の報告に制御を掛ける行、第20章×第23章は子インスタンスのアサーションの行に対応します。
+kirimasim `c738e43d910d`で[実装を待つ候補](cross-verification-followup.md#models-waiting-for-kirimasim)のアサーション制御が動いたので加えました（[追跡記録](cross-verification-followup.md#assertion-models-20261205)）。
+
+### 因子・対象範囲
+
+制御（Off、Kill、FailOff、PassOff、Lockの後のOff）、形（タスク、`$assertcontrol`で全種類、自身の種類のビット、別の種類のビット）、
+アサーション（即時、`#0`、`final`、並行の`assert property`）、置き場所（トップのmodule、子インスタンス）、
+対象（全体、トップのスコープとlevels=0、トップのスコープとlevels=1、アサーションの階層名）、制御の時期（時刻1の評価の前、評価が報告を待ち行列に入れた後の`#0`）、結果（成功、失敗）を交差します。
+同じタイムスロットで既に始まった並行アサーションの試行に制御が届くかと、待ち行列にある遅延アサーションの報告にFailOff・PassOffが効くかは、20.11が定めていないので除きます。
+合法1,984行から31件を選びます。制御・アサーション・時期の3因子群を含む252目標と、必須8件を保持します。
+
+### 何を区別するか
+
+アサーションは時刻1、3、5のクロックの立上りで評価します。制御は時刻1の評価の前か後に掛け、時刻3の評価はその制御の下で行い、時刻4に同じ形の対の制御（On、FailOn、PassOn、Unlock）で戻してから時刻5に評価します。
+タスクの形は、On・Off・Killがassertion_type 15、動作の制御が31の`$assertcontrol`と同じです（20.11）。制御はassertion_typeのビット（表20-6）とassert（directive_typeのビット1）、スコープとlevels、名前で選んだアサーションにだけ効きます。levelsは21.7.1.2のとおりで、1はそのスコープだけ、0はその下の全体です。
+Offは新しい検査を止めますが、[待ち行列にある遅延アサーションの報告](../tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv)は残して出させます。[Killはそれも消します](../tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv)。即時アサーションは評価の時点で報告を終えているので、後の制御は時刻1の報告に効きません。
+[Lockの後のOff](../tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv)は効かず、Unlockまで状態は変わりません。FailOffとPassOffは、それぞれの動作だけを止めます。
+
+### 独立検算と実行結果
+
+[`qualify_assertctl.py`](../tools/qualify_assertctl.py)は実際のSVを構文として読み、タスクの形を対応する`$assertcontrol`に直してから、型・directive・スコープ・levels・名前の選択とLock・On・Off・Kill・動作の制御を適用します。
+Active・Inactive・Observed・Reactive・Postponedの領域を持つスケジューラで、ポートの接続による子インスタンスへの伝わりも含めて実行します。即時アサーションはその場で、`#0`はObserved領域、`final`はPostponed領域、並行アサーションはタイムスロットの始めの値でReactive領域に報告します。
+同時に動ける事象を先入れ先出しと後入れ先出しで処理し、両方が同じ出力になることを求めます。全1,984プログラムが期待値と一致しました。
+[補助証跡](../coverage/interaction-qualification/assertctl.json)には、kirimasim `c738e43d910d`での正常対照8件と実行可能な誤り8件を保存しました。誤りは、OffとKillの取り違え、`final`を即時にしたもの、評価の前に制御を掛けたもの、FailOffとPassOffの取り違え、levelsを2にしたもの、Lockの代わりにUnlockを掛けたもの、別の種類のビットを自身の種類にしたものです。すべて正常終了後の出力差で検出しました。
+
+kirimasim `c738e43d910d`の[単一の全4,552件](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)で、追加31件は全PASSです。
+[全1,984行の1回実行](../coverage/interaction-qualification/assertctl-all-rows-20261205.json)でも、kirimasimは全行が一致しました。
+
+### 固定版の差異
+
+[固定Icarus 13.0](../coverage/interaction-results/assertion-models-20261205-icarus13.json)は31件とも一致しません。アサーション制御のシステムタスクを定義せず、並行アサーションも受け付けません。
+Verilator 5.054（[seed 1](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed1.json)、[seed 73](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json)）は28件がPASSです。Killが待ち行列にある遅延アサーションの報告を消さない2件と、levels=1のPassOffが子インスタンスのアサーションにも効く1件が異なります。
+全1,984行では、Icarusはどの行も一致せず、Verilator 5.054（seed 1）は1,786行が一致します。異なる198行は、因子ごとの行数が、levels=1の制御を子インスタンスにも掛けること（114行）と、Killが待ち行列の報告を消さないこと（84行）から求めた数と一致します。[固定版の差異一覧](simulator-differences.ja.md#assertion-control-differences)も参照してください。
