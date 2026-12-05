@@ -6,9 +6,9 @@
 
 This report is only for registered finite models. The coverage of the requirements and the combination of all languages is not the same. The coverage on the plan and the confirmation of the pass based on the execution result are divided. The existing test is not reduced. A reduction in selected case count is not a measured reduction in runtime.
 
-For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/interaction-verification.en.md).
+For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/interaction-verification.en.md).
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2077,22 +2077,43 @@ Constraints: A value parameter without a type or range takes the type and range 
 
 ## assertion_vector_query / model 1
 
-- The number of combinations satisfying the constraint is 450.
-- Existing and new tests available: 30.
-- Selected cases for focused execution: 30.
-- Mandatory cases retained individually: 6.
-- Planned 2-factor coverage: 138/138.
-- Planned 3-factor coverage: 15/15.
+- The number of combinations satisfying the constraint is 510.
+- Existing and new tests available: 32.
+- Selected cases for focused execution: 32.
+- Mandatory cases retained individually: 7.
+- Planned 2-factor coverage: 152/152.
+- Planned 3-factor coverage: 17/17.
 
-Apply $onehot , $onehot0 , $countones , $isunknown and $countbits to values with x or z, and judge them in immediate, #0 and final assertions. Check that a value in between flushes the report of a deferred assertion in always_comb , and what an NBA at a rising clock does.
+Apply $onehot , $onehot0 , $countones , $isunknown and $countbits to values with x and z, judged by immediate, # 0 , final and concurrent assertions. Check that a value in between in always_comb cancels the deferred assertion's report, the NBA at the rising clock edge, and the sampled value of a concurrent assertion.
 
 - query: onehot, onehot0, countones, known, countzero。
 - pattern: one, zero, two, xone, xall, zone。
-- kind: simple, observed, final。
+- kind: simple, observed, final, concurrent。
 - site: initial, comb, clocked。
 - timing: settled, glitch。
 
-Constraints: v starts at 1111 and passes through 0011 , and neither equals an observed value. $onehot , $onehot0 and $countones count only the bits that are 1 , $countbits counts only the bits equal to the given values, and x and z bits are not counted. $isunknown is 1 when a bit is x or z. always_comb evaluates once at time 0 . A reevaluation for a value in between flushes the report of a deferred assertion, while the report of an immediate assertion stays. An NBA at a rising clock does not change the value evaluated at that edge. A value in between in an initial procedure is overwritten before the evaluation, so it is left out. Concurrent assertions wait for kirimasim to implement them, so they are not in this model.
+Constraints: v starts at 1111 and passes through 0011 , and neither equals an observed value. $onehot , $onehot0 and $countones count only the bits that are 1 , $countbits counts only the bits equal to the given values, and x and z bits are not counted. $isunknown is 1 when a bit is x or z. always_comb evaluates once at time 0 . A reevaluation for a value in between flushes the report of a deferred assertion, while the report of an immediate assertion stays. An NBA at a rising clock does not change the value evaluated at that edge. A value in between in an initial procedure is overwritten before the evaluation, so it is left out. A concurrent assertion is placed in the module and, at the rising edge of clk, evaluates the values of the Preponed region of that time slot. A value written in the same time slot just before the rising edge is not evaluated. A concurrent assertion is combined only with clocked.
+
+## assertion_control / model 1
+
+- The number of combinations satisfying the constraint is 1984.
+- Existing and new tests available: 31.
+- Selected cases for focused execution: 31.
+- Mandatory cases retained individually: 8.
+- Planned 2-factor coverage: 221/221.
+- Planned 3-factor coverage: 31/31.
+
+Apply the Off, Kill, FailOff, PassOff and Lock controls, in the task and $assertcontrol forms and selecting by everything, scope, levels = 1 , name and assertion_type , to immediate, # 0 , final and concurrent assertions. Check how a queued report is kept or flushed, the selection by levels and type, the effect of Lock, and the restoring control.
+
+- control: off, kill, failoff, passoff, locked。
+- form: task, all_types, own_type, other_type。
+- kind: simple, observed, final, concurrent。
+- site: top, child。
+- target: all, scope0, scope1, name。
+- timing: before, queued。
+- result: pass, fail。
+
+Constraints: The control is called before the evaluation at time 1 , or in the same time slot after the evaluation has queued the deferred assertion's report. The evaluation at time 3 runs with the control in effect, and the evaluation at time 5 runs after the paired control of the same form restores it. Off keeps a queued report, and Kill flushes it. Off after Lock has no effect. levels = 1 selects only the given scope, 0 everything below it, and a name selects 1 assertion. A control given only the bit of another kind in assertion_type has no effect. Controls that reach a concurrent attempt already started in the same time slot, and action controls on a queued deferred report, are left out because 20.11 does not settle them.
 
 ## literal_argument_conversion / model 1
 
@@ -2337,8 +2358,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build d27fe685b1bf.
-- Execution timestamp: 2026-12-05T03:20:34.972035+00:00.
+- Environment: private build 4761beb63148.
+- Execution timestamp: 2026-12-05T16:18:37.710759+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2620,10 +2641,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 4/4.
   - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - array_reduction_constraint:
-  - The confirmed combination of the 2 factor: 96/96.
-  - The confirmed combination of the 3 factor: 40/40.
+  - The confirmed combination of the 2 factor: 95/96.
+  - The confirmed combination of the 3 factor: 37/40.
   - Mandatory case: 4/4.
-  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 93/93.
   - The confirmed combination of the 3 factor: 54/54.
@@ -2830,10 +2851,15 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 8/8.
   - Case statuses: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 138/138.
-  - The confirmed combination of the 3 factor: 15/15.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 152/152.
+  - The confirmed combination of the 3 factor: 17/17.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- assertion_control:
+  - The confirmed combination of the 2 factor: 221/221.
+  - The confirmed combination of the 3 factor: 31/31.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 169/169.
   - Mandatory case: 8/8.
@@ -2897,8 +2923,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706).
-- Execution timestamp: 2026-12-05T02:53:42.523327+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1399-g73a3a2a2).
+- Execution timestamp: 2026-12-05T15:59:02.291875+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3390,10 +3416,15 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 7/8.
   - Case statuses: pass=36, fail=0, known=8, unsupported=0, stale=0, not_run=0.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 75/138.
-  - The confirmed combination of the 3 factor: 5/15.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 64/152.
+  - The confirmed combination of the 3 factor: 5/17.
+  - Mandatory case: 2/7.
+  - Case statuses: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0.
+- assertion_control:
+  - The confirmed combination of the 2 factor: 0/221.
+  - The confirmed combination of the 3 factor: 0/31.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 169/169.
   - Mandatory case: 8/8.
@@ -3457,8 +3488,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-05T03:32:35.593070+00:00.
+- Environment: kirimasim 0.5.0 (commit 214df8c530d0), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-05T16:23:43.502710+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3620,10 +3651,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 7/7.
   - Case statuses: pass=34, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - clocking_input_sampling:
-  - The confirmed combination of the 2 factor: 118/165.
-  - The confirmed combination of the 3 factor: 38/72.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=24, fail=0, known=0, unsupported=12, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 165/165.
+  - The confirmed combination of the 3 factor: 72/72.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 184/225.
   - The confirmed combination of the 3 factor: 68/96.
@@ -3755,10 +3786,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=12, stale=0, not_run=0.
 - class_virtual_interface:
-  - The confirmed combination of the 2 factor: 0/96.
-  - The confirmed combination of the 3 factor: 0/48.
-  - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=13, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 96/96.
+  - The confirmed combination of the 3 factor: 48/48.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 87/87.
   - The confirmed combination of the 3 factor: 78/78.
@@ -3830,10 +3861,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=27, stale=0, not_run=0.
 - clocking_named_event:
-  - The confirmed combination of the 2 factor: 78/100.
-  - The confirmed combination of the 3 factor: 22/40.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=0, unsupported=12, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 100/100.
+  - The confirmed combination of the 3 factor: 40/40.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 145/145.
   - The confirmed combination of the 3 factor: 71/71.
@@ -3950,10 +3981,15 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 8/8.
   - Case statuses: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 138/138.
-  - The confirmed combination of the 3 factor: 15/15.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 145/152.
+  - The confirmed combination of the 3 factor: 17/17.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=30, fail=0, known=0, unsupported=2, stale=0, not_run=0.
+- assertion_control:
+  - The confirmed combination of the 2 factor: 221/221.
+  - The confirmed combination of the 3 factor: 31/31.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 169/169.
   - Mandatory case: 8/8.
@@ -4001,10 +4037,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 5/6.
   - Case statuses: pass=20, fail=4, known=0, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 137/146.
-  - The confirmed combination of the 3 factor: 76/92.
+  - The confirmed combination of the 2 factor: 146/146.
+  - The confirmed combination of the 3 factor: 92/92.
   - Mandatory case: 12/12.
-  - Case statuses: pass=32, fail=8, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 110/110.
   - The confirmed combination of the 3 factor: 95/95.
@@ -4017,8 +4053,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit a23206c634bc).
-- Execution timestamp: 2026-12-05T05:07:52.890004+00:00.
+- Environment: Lyra (commit 165052c14680).
+- Execution timestamp: 2026-12-05T17:24:46.514239+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4510,10 +4546,15 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 6/8.
   - Case statuses: pass=40, fail=4, known=0, unsupported=0, stale=0, not_run=0.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 138/138.
-  - The confirmed combination of the 3 factor: 15/15.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 152/152.
+  - The confirmed combination of the 3 factor: 17/17.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- assertion_control:
+  - The confirmed combination of the 2 factor: 221/221.
+  - The confirmed combination of the 3 factor: 31/31.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 169/169.
   - Mandatory case: 8/8.
@@ -4577,8 +4618,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-536-ged8c2485.
-- Execution timestamp: 2026-12-05T03:56:21.420123+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-541-g7d38c2ce.
+- Execution timestamp: 2026-12-05T16:30:14.084767+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5070,10 +5111,15 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 6/8.
   - Case statuses: pass=37, fail=0, known=7, unsupported=0, stale=0, not_run=0.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 95/138.
-  - The confirmed combination of the 3 factor: 9/15.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 114/152.
+  - The confirmed combination of the 3 factor: 11/17.
+  - Mandatory case: 3/7.
+  - Case statuses: pass=21, fail=0, known=11, unsupported=0, stale=0, not_run=0.
+- assertion_control:
+  - The confirmed combination of the 2 factor: 210/221.
+  - The confirmed combination of the 3 factor: 28/31.
+  - Mandatory case: 5/8.
+  - Case statuses: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 157/169.
   - Mandatory case: 7/8.

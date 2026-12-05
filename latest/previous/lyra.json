@@ -1,9 +1,9 @@
 {
  "name": "Lyra",
- "version": "Lyra (commit e3ccc7d10c7a)",
- "time": "2026-12-05T02:33:54Z",
+ "version": "Lyra (commit a23206c634bc)",
+ "time": "2026-12-05T05:08:22Z",
  "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -2271,7 +2271,7 @@
   "ch19/test_19_extra_set_visibility": "pass",
   "ch19/test_19_extra_type_option_comment": "pass",
   "ch19/test_19_extra_type_option_mutation": "pass",
-  "ch19/test_19_rest_set_visibility": "fail",
+  "ch19/test_19_rest_set_visibility": "pass",
   "ch19/test_A_extra_spec_option": "pass",
   "ch19/test_annex_set_expression_construction": "pass",
   "ch19/test_cg_at_least": "pass",

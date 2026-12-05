@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2077,22 +2077,43 @@ x・zの詰め、?、下線、unbased unsized、符号、否定、エスケー�
 
 ## assertion_vector_query / model 1
 
-- 制約を満たす組合せ数: 450。
-- 利用できる既存・新規テスト: 30。
-- 短時間実行の選択: 30。
-- 個別に保持する必須ケース: 6。
-- 2因子の計画上の網羅: 138/138。
-- 3因子の計画上の網羅: 15/15。
+- 制約を満たす組合せ数: 510。
+- 利用できる既存・新規テスト: 32。
+- 短時間実行の選択: 32。
+- 個別に保持する必須ケース: 7。
+- 2因子の計画上の網羅: 152/152。
+- 3因子の計画上の網羅: 17/17。
 
-x・zを含む値に$onehot・$onehot0・$countones・$isunknown・$countbitsを使い、即時・#0・finalのアサーションで判定する。always_combの途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時のNBAを確かめる。
+x・zを含む値に$onehot・$onehot0・$countones・$isunknown・$countbitsを使い、即時・#0・final・並行のアサーションで判定する。always_combの途中の値による遅延アサーションの報告の取消しと、クロックの立上りと同時のNBA、並行アサーションのサンプル値を確かめる。
 
 - query: onehot, onehot0, countones, known, countzero。
 - pattern: one, zero, two, xone, xall, zone。
-- kind: simple, observed, final。
+- kind: simple, observed, final, concurrent。
 - site: initial, comb, clocked。
 - timing: settled, glitch。
 
-制約: vの初期値は1111、途中の値は0011で、どちらも観測する値と重ならない。$onehot・$onehot0・$countonesは1のビットだけを、$countbitsは指定した値のビットだけを数え、xとzのビットは数えない。$isunknownはxかzのビットがあれば1になる。always_combは時刻0に一度評価する。途中の値で再評価すると、遅延アサーションの報告は取り消され、即時アサーションの報告は残る。クロックの立上りと同時のNBAは、その立上りで評価する値を変えない。initialでの途中の値は評価の前に上書きされるので除外する。並行アサーションはkirimasimの実装を待つので、このモデルに含めない。
+制約: vの初期値は1111、途中の値は0011で、どちらも観測する値と重ならない。$onehot・$onehot0・$countonesは1のビットだけを、$countbitsは指定した値のビットだけを数え、xとzのビットは数えない。$isunknownはxかzのビットがあれば1になる。always_combは時刻0に一度評価する。途中の値で再評価すると、遅延アサーションの報告は取り消され、即時アサーションの報告は残る。クロックの立上りと同時のNBAは、その立上りで評価する値を変えない。initialでの途中の値は評価の前に上書きされるので除外する。並行アサーションはモジュールに置き、clkの立上りで、そのタイムスロットのPreponed領域の値を評価する。立上りの直前に同じタイムスロットで書いた値は評価されない。並行アサーションはclockedとだけ組み合わせる。
+
+## assertion_control / model 1
+
+- 制約を満たす組合せ数: 1984。
+- 利用できる既存・新規テスト: 31。
+- 短時間実行の選択: 31。
+- 個別に保持する必須ケース: 8。
+- 2因子の計画上の網羅: 221/221。
+- 3因子の計画上の網羅: 31/31。
+
+Off・Kill・FailOff・PassOff・Lockの制御を、タスクと$assertcontrolの形、全体・スコープ・levels=1・名前・assertion_typeで即時・#0・final・並行のアサーションに掛ける。待ち行列の報告の残し方と消し方、levelsと型の選択、Lockの効果、戻しの制御を確かめる。
+
+- control: off, kill, failoff, passoff, locked。
+- form: task, all_types, own_type, other_type。
+- kind: simple, observed, final, concurrent。
+- site: top, child。
+- target: all, scope0, scope1, name。
+- timing: before, queued。
+- result: pass, fail。
+
+制約: 制御は時刻1の評価の前か、同じタイムスロットで評価が遅延アサーションの報告を待ち行列に入れた後に呼ぶ。時刻3の評価は制御が効いたまま、時刻5の評価は同じ形の対の制御で戻した後に行う。Offは待ち行列の報告を残し、Killは消す。Lockの後のOffは効かない。levels=1は指定したスコープだけを、0はその下の全体を選び、名前は1つのアサーションを選ぶ。assertion_typeに別の種類のビットだけを指定した制御は効かない。同じタイムスロットで既に始まった並行アサーションの試行と、待ち行列にある遅延アサーションの報告に対する動作の制御は、20.11が定めていないので除外する。
 
 ## literal_argument_conversion / model 1
 
@@ -2337,8 +2358,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build d27fe685b1bf。
-- 実行日時: 2026-12-05T03:20:34.972035+00:00。
+- 環境: private build 4761beb63148。
+- 実行日時: 2026-12-05T16:18:37.710759+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2620,10 +2641,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 4/4。
   - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - array_reduction_constraint:
-  - 2因子の合格確認済み組合せ: 96/96。
-  - 3因子の合格確認済み組合せ: 40/40。
+  - 2因子の合格確認済み組合せ: 95/96。
+  - 3因子の合格確認済み組合せ: 37/40。
   - 必須ケース: 4/4。
-  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 93/93。
   - 3因子の合格確認済み組合せ: 54/54。
@@ -2830,10 +2851,15 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 8/8。
   - ケース状態: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 138/138。
-  - 3因子の合格確認済み組合せ: 15/15。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 152/152。
+  - 3因子の合格確認済み組合せ: 17/17。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- assertion_control:
+  - 2因子の合格確認済み組合せ: 221/221。
+  - 3因子の合格確認済み組合せ: 31/31。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -2897,8 +2923,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706)。
-- 実行日時: 2026-12-05T02:53:42.523327+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1399-g73a3a2a2)。
+- 実行日時: 2026-12-05T15:59:02.291875+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3390,10 +3416,15 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 7/8。
   - ケース状態: pass=36, fail=0, known=8, unsupported=0, stale=0, not_run=0。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 75/138。
-  - 3因子の合格確認済み組合せ: 5/15。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 64/152。
+  - 3因子の合格確認済み組合せ: 5/17。
+  - 必須ケース: 2/7。
+  - ケース状態: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0。
+- assertion_control:
+  - 2因子の合格確認済み組合せ: 0/221。
+  - 3因子の合格確認済み組合せ: 0/31。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -3457,8 +3488,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0。
-- 実行日時: 2026-12-05T03:32:35.593070+00:00。
+- 環境: kirimasim 0.5.0 (commit 214df8c530d0), built with GNU 13.3.0。
+- 実行日時: 2026-12-05T16:23:43.502710+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3620,10 +3651,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 7/7。
   - ケース状態: pass=34, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - clocking_input_sampling:
-  - 2因子の合格確認済み組合せ: 118/165。
-  - 3因子の合格確認済み組合せ: 38/72。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=24, fail=0, known=0, unsupported=12, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 165/165。
+  - 3因子の合格確認済み組合せ: 72/72。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 184/225。
   - 3因子の合格確認済み組合せ: 68/96。
@@ -3755,10 +3786,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=12, stale=0, not_run=0。
 - class_virtual_interface:
-  - 2因子の合格確認済み組合せ: 0/96。
-  - 3因子の合格確認済み組合せ: 0/48。
-  - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=0, unsupported=13, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 96/96。
+  - 3因子の合格確認済み組合せ: 48/48。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 87/87。
   - 3因子の合格確認済み組合せ: 78/78。
@@ -3830,10 +3861,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=27, stale=0, not_run=0。
 - clocking_named_event:
-  - 2因子の合格確認済み組合せ: 78/100。
-  - 3因子の合格確認済み組合せ: 22/40。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=0, unsupported=12, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 100/100。
+  - 3因子の合格確認済み組合せ: 40/40。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 145/145。
   - 3因子の合格確認済み組合せ: 71/71。
@@ -3950,10 +3981,15 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 8/8。
   - ケース状態: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 138/138。
-  - 3因子の合格確認済み組合せ: 15/15。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 145/152。
+  - 3因子の合格確認済み組合せ: 17/17。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=30, fail=0, known=0, unsupported=2, stale=0, not_run=0。
+- assertion_control:
+  - 2因子の合格確認済み組合せ: 221/221。
+  - 3因子の合格確認済み組合せ: 31/31。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -4001,10 +4037,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 5/6。
   - ケース状態: pass=20, fail=4, known=0, unsupported=0, stale=0, not_run=0。
 - program_interface_regions:
-  - 2因子の合格確認済み組合せ: 137/146。
-  - 3因子の合格確認済み組合せ: 76/92。
+  - 2因子の合格確認済み組合せ: 146/146。
+  - 3因子の合格確認済み組合せ: 92/92。
   - 必須ケース: 12/12。
-  - ケース状態: pass=32, fail=8, known=0, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 110/110。
   - 3因子の合格確認済み組合せ: 95/95。
@@ -4017,8 +4053,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit a23206c634bc)。
-- 実行日時: 2026-12-05T05:07:52.890004+00:00。
+- 環境: Lyra (commit 165052c14680)。
+- 実行日時: 2026-12-05T17:24:46.514239+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4510,10 +4546,15 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 6/8。
   - ケース状態: pass=40, fail=4, known=0, unsupported=0, stale=0, not_run=0。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 138/138。
-  - 3因子の合格確認済み組合せ: 15/15。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 152/152。
+  - 3因子の合格確認済み組合せ: 17/17。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- assertion_control:
+  - 2因子の合格確認済み組合せ: 221/221。
+  - 3因子の合格確認済み組合せ: 31/31。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -4577,8 +4618,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-536-ged8c2485。
-- 実行日時: 2026-12-05T03:56:21.420123+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-541-g7d38c2ce。
+- 実行日時: 2026-12-05T16:30:14.084767+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -5070,10 +5111,15 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 6/8。
   - ケース状態: pass=37, fail=0, known=7, unsupported=0, stale=0, not_run=0。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 95/138。
-  - 3因子の合格確認済み組合せ: 9/15。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 114/152。
+  - 3因子の合格確認済み組合せ: 11/17。
+  - 必須ケース: 3/7。
+  - ケース状態: pass=21, fail=0, known=11, unsupported=0, stale=0, not_run=0。
+- assertion_control:
+  - 2因子の合格確認済み組合せ: 210/221。
+  - 3因子の合格確認済み組合せ: 28/31。
+  - 必須ケース: 5/8。
+  - ケース状態: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 157/169。
   - 必須ケース: 7/8。
