@@ -25,7 +25,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
   - 14 illegal tests that slang (and so kirimasim) accepts, recorded as kirimasim #195 with “(slang)”.
   - five tests suspected on the test side (#132, #133) and one contested reading (#134).
 - Other kirimasim issues to keep in view: #186 (`always_comb` and `always_latch` accept virtual-interface components) and #147 (escaped names in FST) are open.
-- The audited simulator (private build `932d5087f19e` in Nightly) passed 22,763 of 22,793 tests, with 27 unsupported and 3 fail: the VCD range test (private issue #4131) and the two recorded interpretation differences in the VPI structure of programs. Locally it matches 62 of the 63 new or changed cross cases. It reports `$countbits` in a concurrent assertion as unsupported and prints `fail` for `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled`; this is not filed yet.
+- The audited simulator (private build `932d5087f19e` in Nightly) passed 22,763 of 22,793 tests, with 27 unsupported and 3 fail: the VCD range test (private issue #4131) and the two recorded interpretation differences in the VPI structure of programs. Locally it matches 62 of the 63 new or changed cross cases. It reports `$countbits` in a concurrent assertion as unsupported and prints `fail` for `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled`; this was filed as private issue #4134.
 - All 1,929 unit tests pass locally; 89 of them were skipped because the external simulators were not configured for that run. Icarus Verilog 13.0 matched all 10,574 compared tests in the last Check; 10,569 tests list `iverilog@13.0` now that the assertion model selection changed.
 - Both Nightlies of December 5 on `473402c9d` (the manual [47454250154](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) and the scheduled [47464320001](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001)) passed every job. In the manual run, Verilator master (`v5.054-531-gd246a9d5`) newly accepts the illegal `ch6/test_illegal_parameter_from_specparam`; this is recorded in the [differences](docs/simulator-differences.md#verilator-development-specparam-20261205) and not reported.
 
@@ -36,13 +36,14 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 - **#110 (`473402c9d`):** closed after the waveform tests were rechecked; the WCP part moved to #130 and the question about Surfer's command names to #131.
 - **kirimasim `c738e43d910d` (item 3 of the previous steps):** built from a fresh clone in `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205`, with slang at kirimasim's pin `1340a98f4` in `../kirimasim-tests-work/slang-1340a98f-20261205`. The full suite and the cross selection ran, the 29 new failures were triaged, and kirimasim #190 to #195 and kirimasim-tests #132 to #134 were filed.
 - **Two cross models:** the waiting-list probes for assertion control and concurrent assertions now run on kirimasim, so `assertion_vector_query@2` adds concurrent assertions (510 legal rows, 32 cases) and the new `assertion_control@1` crosses Off, Kill, FailOff, PassOff and Lock with their forms, selections and four kinds of assertion (1,984 legal rows, 31 cases). Both independent checks match every row. Every legal row ran once: kirimasim matches all but the 24 concurrent rows with `$countones` and `$countbits`. Verilator 5.054 does not flush queued deferred reports on Kill and applies a levels-1 control to a child instance; both are recorded in the [differences](docs/simulator-differences.md#assertion-control-differences). [Design](docs/interaction-verification.en.md#assertion-control)
+- **Private issues #4134 and #4135, and a ch9 regression test:** #4134 is the `$countbits` case above. While checking a kirimasim #194 repro, the audited simulator turned out to run the next statement of a block when an event control or `wait` is satisfied, without waiting for a controlled statement that has its own timing control, and to crash on one such form (#4135). The new test `tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv` covers the forms, with delay controls as the controls; Icarus 13.0, Verilator 5.054 and kirimasim `c738e43d910d` pass it.
 
 Earlier work is in the [history](docs/history.md) and in the Git history of this file.
 
 ## Next steps
 
-1. **Check the next Nightly.** It is the first with the two assertion models (63 new or changed cross tests). kirimasim's Nightly build should match them as `c738e43d910d` does, except for the two concurrent `$countones` and `$countbits` cases that kirimasim reports as not implemented. The audited simulator is expected to fail the `$countbits` case above.
-2. **Ask the owner about #132 to #134.** Each issue lists the options; the tests stay as they are until a decision is made.
+1. **Check the next Nightly.** It is the first with the two assertion models (63 new or changed cross tests). kirimasim's Nightly build should match them as `c738e43d910d` does, except for the two concurrent `$countones` and `$countbits` cases that kirimasim reports as not implemented. The audited simulator is expected to fail the `$countbits` case above (#4134) and the new ch9 test (#4135).
+2. **Wait for the owner's decision on #132 to #134.** Draft test changes for the recommended options are in `../kirimasim-tests-work/tests-132-134-20261205` (branch `tests-132-134`, not committed); the tests on `main` stay as they are until a decision is made.
 3. **Check the next kirimasim `main`.**
    - Build it in a separate directory and run the full suite and the cross selection, as on December 5.
    - Check kirimasim #190 to #195 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
@@ -55,7 +56,6 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 - **#130:** waits for kirimasim P13 M2 and M4. On December 5 the 13 waveform tests gave 12/13 on kirimasim `402f217b` (#147), 13/13 on the audited simulator and 8/13 on Icarus 13.0. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-05)
 - **#132 to #134:** see Next steps.
-- **The audited simulator's `$countbits` in a concurrent assertion:** whether to file it as a private issue.
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
 ## Procedure and cautions

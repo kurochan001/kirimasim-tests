@@ -1,0 +1,20 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build bab5ba40edd9",
+ "tests": {
+  "ch9/test_statement_after_event_or_wait_control_finishes_before_the_next": {
+   "status": "fail",
+   "reason": "crashed (signal 11)",
+   "inputs_sha256": "ec7a4fccba617618325a82400b78d46d799875d488f25061c8d04dfe9d9a3888"
+  }
+ },
+ "generated_at": "2026-12-05T07:13:55.899017+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "bab5ba40edd94ef432735d402bd94c954f4ce8f319edaf62dd75730ed6e9714b",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": false
+ }
+}

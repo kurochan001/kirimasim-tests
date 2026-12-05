@@ -93094,6 +93094,35 @@
               "contains": "5 seq second"
             }
           ]
+        },
+        {
+          "test": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+          "observation": "イベント制御や wait の後の文が自分の遅延・イベント制御・repeat・fork...join を含むとき、同じ順次ブロックの次の文はその文が終わってから実行される。次の文は、@(e) #1 の後で 4、二つのイベント制御の後で 10、wait (go) #1 の後で 14、遅延を二つ持つ begin-end の後で 27、repeat (2) #1 の後で 37、fork...join の後で 46 に出る。手続きごとに待つ時刻を分けたので、同じタイムステップで二つの手続きが出力することはない。 区別: 制御が成立した時刻でブロックを再開する実装では、次の文が 3、5、13、25、35 などに早く出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ec7a4fccba617618325a82400b78d46d799875d488f25061c8d04dfe9d9a3888",
+          "evidence": [
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+              "contains": "    @(e) #1 $display(\"event, delay: statement at %0t\", $time);"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+              "contains": "    #30 @(posedge clk) repeat (2) #1;"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "event, delay: next at 4"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "event, block: next at 27"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "event, repeat: next at 37"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -96794,6 +96823,27 @@
             {
               "file": "tests/ch9/test_ch9_extra_wait_forms.expected",
               "contains": "wait_stmt=1 wait_null=1 wait_fork=1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+          "observation": "wait (go) の後に遅延を持つ文を置き、go が 13 で真になった後、文は 14 に実行され、次の文も 14 まで待つ。 区別: wait の条件が成り立った時点でブロックを再開する実装では、次の文が 13 に出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ec7a4fccba617618325a82400b78d46d799875d488f25061c8d04dfe9d9a3888",
+          "evidence": [
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+              "contains": "    wait (go) #1 $display(\"wait, delay: statement at %0t\", $time);"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "wait, delay: statement at 14"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "wait, delay: next at 14"
             }
           ]
         }
@@ -539482,6 +539532,35 @@
             {
               "file": "tests/ch9/test_a6_5_procedural_timing_control_statement.expected",
               "contains": "second 25"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+          "observation": "イベント制御とそれに続く文を一つの手続き的タイミング制御文として扱い、続く文が遅延、別のイベント制御、begin-end、repeat、fork...join のどれでも、その全体が終わるまで次の文に進まない。対照として遅延の後の遅延（62）と遅延の後のイベント制御（65）を置く。 区別: 制御の後の文を別の流れとして走らせる実装では、文自体は正しい時刻に出るが、次の文が制御の成立した時刻に出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ec7a4fccba617618325a82400b78d46d799875d488f25061c8d04dfe9d9a3888",
+          "evidence": [
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+              "contains": "    @(posedge clk) @(negedge clk) $display(\"event, event: statement at %0t\", $time);"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv",
+              "contains": "    #40 @(posedge clk) fork"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "event, event: next at 10"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "event, fork: next at 46"
+            },
+            {
+              "file": "tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.expected",
+              "contains": "delay, event: next at 65"
             }
           ]
         }

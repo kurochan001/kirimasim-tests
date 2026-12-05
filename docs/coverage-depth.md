@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23095 |
+| Tests | 23096 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -26,7 +26,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Oracle | Tests |
 | --- | ---: |
-| both releases | 1833 |
+| both releases | 1834 |
 | Icarus Verilog 13.0 only | 8736 |
 | Verilator 5.052 or 5.054 only | 3608 |
 | standard only | 8918 |
@@ -43,7 +43,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 6 | Data types | 1877 | 76 | 24.7 | 0 | 826 |
 | 7 | Aggregate data types | 2565 | 49 | 52.3 | 0 | 1456 |
 | 8 | Classes | 648 | 43 | 15.1 | 0 | 277 |
-| 9 | Processes | 774 | 25 | 31.0 | 0 | 83 |
+| 9 | Processes | 775 | 25 | 31.0 | 0 | 83 |
 | 10 | Assignment statements | 1350 | 18 | 75.0 | 0 | 582 |
 | 11 | Operators and expressions | 3768 | 42 | 89.7 | 0 | 1173 |
 | 12 | Procedural programming statements | 440 | 20 | 22.0 | 0 | 142 |

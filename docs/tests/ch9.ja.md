@@ -4,7 +4,7 @@
 
 [English](ch9.md) / [日本語](ch9.ja.md)
 
-[すべての章](README.ja.md) .テストは774本で、そのうち513本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは775本で、そのうち513本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -118,6 +118,7 @@
 | [`test_block_item_declaration_kinds`](../../tests/ch9/test_block_item_declaration_kinds.sv) |順序ブロックと並列ブロックはブロック項目の宣言を受け入れます。データ宣言、localparam 、パラメータ、そして let 宣言で、それぞれの前に任意の数の属性インスタンスがある。| 9.3.1 9.3.2 11.12 A.2.8 | Verilator 5.052 ||
 | [`test_block_scope_shadowing`](../../tests/ch9/test_block_scope_shadowing.sv) |異なるネストされた始末ブロックに同じ名前の変数| 9.3.1 6.21 23.9 | Icarus Verilog 13.0 ||
 | [`test_scope_nba`](../../tests/ch9/test_scope_nba.sv) |NBA (非ブロック) 代入を持つブロックスコープ変数| 9.3.1 10.4.2 23.9 6.21 | Icarus Verilog 13.0 ||
+| [`test_statement_after_event_or_wait_control_finishes_before_the_next`](../../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv) |イベント制御や wait が制御する文は、その中の遅延、イベント制御、ループ、fork も含めて終わってから、ブロックの次の文が実行される。遅延制御を対照に置く| 9.3.1 9.4 9.4.1 9.4.2 9.4.3 9.3.2 12.7.2 13.3 A.6.5 | Icarus Verilog 13.0 ||
 | [`test_stmt_begin_end`](../../tests/ch9/test_stmt_begin_end.sv) |始末ブロックのテスト| 9.3.1 | Icarus Verilog 13.0 ||
 | [`test_fork_automatic_declaration_per_iteration`](../../tests/ch9/test_fork_automatic_declaration_per_iteration.sv) |フォークブロックに宣言された自動変数は、 for、while、do-while ループの各スパウンドプロセスでその反復のループ値を取得します。| 9.3.2 6.21 | Verilator 5.052 ||
 | [`test_fork_child_zero_delay`](../../tests/ch9/test_fork_child_zero_delay.sv) |#0 で始まるフォークブランチは、遅延なくブランチの後で実行されます。| 9.3.2 9.4.1 4.4.2.3 | Icarus Verilog 13.0 ||

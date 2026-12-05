@@ -1,0 +1,16 @@
+event, delay: statement at 4
+event, delay: next at 4
+event, event: statement at 10
+event, event: next at 10
+wait, delay: statement at 14
+wait, delay: next at 14
+event, block: first at 26
+event, block: second at 27
+event, block: next at 27
+event, repeat: next at 37
+event, fork: branch at 46
+event, fork: next at 46
+task: next at 56
+delay, delay: next at 62
+delay, event: statement at 65
+delay, event: next at 65

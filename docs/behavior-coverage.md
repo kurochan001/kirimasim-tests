@@ -97,6 +97,11 @@
 - `constcall-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:53.247659+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constraint-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T06:47:34.612911+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constraint-calls-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:47:47.720459+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `controlled-statement-timing-20261205-kirimasim-c738e43d.json`: `kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401` / `2026-12-05T07:13:55.759390+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `controlled-statement-timing-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:46.920358+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `controlled-statement-timing-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:55.647153+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.664843+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
@@ -23938,6 +23943,7 @@ $finish 終了シミュレーションは最終的な実行を引き起こす。
 規定の性質: `mandatory`。
 
 - [test_block_statements_sequential_order_parallel_children.sv](../tests/ch9/test_block_statements_sequential_order_parallel_children.sv): a = 1 内で始まり-終わり;b =a+ 1 ;a =b* 3 をこの順に実行して a = 6 b = 2 を表示し、続く # 2 と # 3 が直前の文から測られて 2 と 5 に表示される。最後の文の後でブロックを抜けて join の表示へ進む。区別: 文を逆順・並列に実行する実装では a/b が 6/2 にならず、遅延をブロック開始から測る実装では 2 秒後に 5 ではなく 3 が表示される。
+- [test_statement_after_event_or_wait_control_finishes_before_the_next.sv](../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv): イベント制御や wait の後の文が自分の遅延・イベント制御・repeat・fork...join を含むとき、同じ順次ブロックの次の文はその文が終わってから実行される。次の文は、@(e) #1 の後で 4、二つのイベント制御の後で 10、wait (go) #1 の後で 14、遅延を二つ持つ begin-end の後で 27、repeat (2) #1 の後で 37、fork...join の後で 46 に出る。手続きごとに待つ時刻を分けたので、同じタイムステップで二つの手続きが出力することはない。 区別: 制御が成立した時刻でブロックを再開する実装では、次の文が 3、5、13、25、35 などに早く出る。
 
 ### SV2023-9.3.2-EXTRACT-DEFER-CHILD-START
 
@@ -24881,6 +24887,7 @@ wait_order を用いたWait構文は，Waitの構文を用いて，Waitを実行
 規定の性質: `definition`。
 
 - [test_ch9_extra_wait_forms.sv](../tests/ch9/test_ch9_extra_wait_forms.sv) : シミュレーションで 9.4.3 - EXTRACT-WAIT-GRAMMAR を観測する。1つのフォークブランチは、ステートメントを持つ wait (flag) を使い、2つ目は、nullステートメントを持った wait (flag)を使い、3つ目は、fork-join_none 子を起動して wait fork を実行します。3つとも完了し、それぞれの表示は1になります。 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。
+- [test_statement_after_event_or_wait_control_finishes_before_the_next.sv](../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv): wait (go) の後に遅延を持つ文を置き、go が 13 で真になった後、文は 14 に実行され、次の文も 14 まで待つ。 区別: wait の条件が成り立った時点でブロックを再開する実装では、次の文が 13 に出る。
 
 ### SV2023-9.4.3-EXTRACT-WAIT-LEVEL
 
@@ -125621,6 +125628,7 @@ lvalue は遅延／イベント制御表現である。
 規定の性質: `definition`。
 
 - [test_a6_5_procedural_timing_control_statement.sv](../tests/ch9/test_a6_5_procedural_timing_control_statement.sv)：第1の手順はサイクル遅延で始まる3つのステートメントを持つ：＃1は5で走行，＃2は25で走行，＃1は35で走行。2番目には、遅延制御#2で始まり2で実行される文と、イベント制御@(negedge clk)で始まり10で実行される文があります。区別: サイクル遅延を誤ったイベントから数えるツールや、遅延制御またはイベント制御の形式を受理しないツールでは、出力時刻が変わるか、設計をコンパイルできません。
+- [test_statement_after_event_or_wait_control_finishes_before_the_next.sv](../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv): イベント制御とそれに続く文を一つの手続き的タイミング制御文として扱い、続く文が遅延、別のイベント制御、begin-end、repeat、fork...join のどれでも、その全体が終わるまで次の文に進まない。対照として遅延の後の遅延（62）と遅延の後のイベント制御（65）を置く。 区別: 制御の後の文を別の流れとして走らせる実装では、文自体は正しい時刻に出るが、次の文が制御の成立した時刻に出る。
 
 ### SV2023-A.6.5-EXTRACT-DELAY-EVENT
 

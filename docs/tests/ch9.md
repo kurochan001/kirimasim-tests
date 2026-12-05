@@ -4,7 +4,7 @@
 
 [English](ch9.md) / [日本語](ch9.ja.md)
 
-[All chapters](README.md). 774 tests, 513 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 775 tests, 513 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -118,6 +118,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_block_item_declaration_kinds`](../../tests/ch9/test_block_item_declaration_kinds.sv) | A sequential block and a parallel block accept block item declarations: a data declaration, a localparam, a parameter and a let declaration, each with any number of attribute instances before it | 9.3.1 9.3.2 11.12 A.2.8 | Verilator 5.052 ||
 | [`test_block_scope_shadowing`](../../tests/ch9/test_block_scope_shadowing.sv) | Variables with the same name in different and nested begin-end blocks | 9.3.1 6.21 23.9 | Icarus Verilog 13.0 ||
 | [`test_scope_nba`](../../tests/ch9/test_scope_nba.sv) | Block-scoped variables with NBA (non-blocking) assignments | 9.3.1 10.4.2 23.9 6.21 | Icarus Verilog 13.0 ||
+| [`test_statement_after_event_or_wait_control_finishes_before_the_next`](../../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv) | A statement controlled by an event control or a wait finishes, including its own delays, event controls, loop and fork, before the next statement of the block runs; delay controls are the controls | 9.3.1 9.4 9.4.1 9.4.2 9.4.3 9.3.2 12.7.2 13.3 A.6.5 | Icarus Verilog 13.0 ||
 | [`test_stmt_begin_end`](../../tests/ch9/test_stmt_begin_end.sv) | Test for begin-end blocks | 9.3.1 | Icarus Verilog 13.0 ||
 | [`test_fork_automatic_declaration_per_iteration`](../../tests/ch9/test_fork_automatic_declaration_per_iteration.sv) | An automatic variable declared in a fork block gets the loop's value of that iteration in each spawned process, in for, while and do-while loops | 9.3.2 6.21 | Verilator 5.052 ||
 | [`test_fork_child_zero_delay`](../../tests/ch9/test_fork_child_zero_delay.sv) | A fork branch that starts with #0 runs after the branches without a delay | 9.3.2 9.4.1 4.4.2.3 | Icarus Verilog 13.0 ||

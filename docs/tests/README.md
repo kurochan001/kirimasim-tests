@@ -18,7 +18,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 6 | [Data types](ch6.md) | 1877 | 1213 |
 | 7 | [Aggregate data types](ch7.md) | 2565 | 2028 |
 | 8 | [Classes](ch8.md) | 648 | 266 |
-| 9 | [Processes](ch9.md) | 774 | 513 |
+| 9 | [Processes](ch9.md) | 775 | 513 |
 | 10 | [Assignment statements](ch10.md) | 1350 | 1101 |
 | 11 | [Operators and expressions](ch11.md) | 3768 | 3184 |
 | 12 | [Procedural programming statements](ch12.md) | 440 | 237 |

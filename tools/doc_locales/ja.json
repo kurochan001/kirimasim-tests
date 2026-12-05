@@ -26804,6 +26804,8 @@
     "the bits of a descending and an ascending vector net with nonzero indices read back from the ZXQPH0QXZ file under their declared indices, whether the dumper declares each net as one vector or each of its bits separately": "0 でない添字を持つ降順と昇順のベクタネットの各ビットを、ダンプする側がネットを一つのベクタとして宣言してもビットごとに宣言しても、ZXQPH0QXZ ファイルから宣言どおりの添字で読み戻せる",
     "the ZXQPH0QXZ argument of ZXQPH1QXZ is optional, and naming a configuration file that holds no directive annotates the same delays as leaving the argument out, for the default and each explicit ZXQPH2QXZ , with and without scale arguments": "ZXQPH1QXZ の ZXQPH0QXZ 引数は省略でき、指定を何も書かない設定ファイルを名指しても、引数を省略したときと同じ遅延が注釈される。既定と明示した各 ZXQPH2QXZ について、倍率の引数があってもなくても同じになる",
     "Bit vector functions count only the bits they name, inside immediate, deferred and concurrent assertions": "ビットベクタ関数は、即時・遅延・並行アサーションの中でも指定したビットだけを数える",
-    "Assertion control tasks select assertions by scope, level, name and type, and Off, Kill and Lock differ": "アサーション制御タスクはスコープ・レベル・名前・種類でアサーションを選び、Off・Kill・Lockは効果が異なる"
+    "Assertion control tasks select assertions by scope, level, name and type, and Off, Kill and Lock differ": "アサーション制御タスクはスコープ・レベル・名前・種類でアサーションを選び、Off・Kill・Lockは効果が異なる",
+    "A statement controlled by an event control or a wait finishes, including its own delays, event controls, loop and fork, before the next statement of the block runs;": "イベント制御や wait が制御する文は、その中の遅延、イベント制御、ループ、fork も含めて終わってから、ブロックの次の文が実行される。",
+    "delay controls are the controls": "遅延制御を対照に置く"
   }
 }

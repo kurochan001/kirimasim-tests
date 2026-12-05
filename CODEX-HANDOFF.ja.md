@@ -25,7 +25,7 @@
   - slang（したがって kirimasim）が受け付ける不正なテスト 14 本は、「(slang)」を付けて kirimasim #195 に記録しました。
   - テスト側を疑う 5 本（#132、#133）と、解釈が分かれる 1 本（#134）です。
 - ほかに見ておく kirimasim の Issue: #186（`always_comb` と `always_latch` が virtual interface の要素を受け付ける）と #147（FST のエスケープした名前）は開いています。
-- 監査対象のシミュレータ（Nightly の非公開ビルド `932d5087f19e`）は、22,793 本のうち 22,763 本が一致、27 本が未対応、3 本が不一致でした。不一致は VCD の範囲のテスト（非公開 Issue #4131）と、記録済みの program の VPI 構造の解釈の差の2本です。ローカルでは、変わったか新しいクロスの 63 件のうち 62 件が一致します。並行アサーションの中の `$countbits` を未対応として `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled` で `fail` を出します。まだ起票していません。
+- 監査対象のシミュレータ（Nightly の非公開ビルド `932d5087f19e`）は、22,793 本のうち 22,763 本が一致、27 本が未対応、3 本が不一致でした。不一致は VCD の範囲のテスト（非公開 Issue #4131）と、記録済みの program の VPI 構造の解釈の差の2本です。ローカルでは、変わったか新しいクロスの 63 件のうち 62 件が一致します。並行アサーションの中の `$countbits` を未対応として `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled` で `fail` を出します。非公開 Issue #4134 として起票しました。
 - 単体テスト 1,929 件はローカルで成功しました。うち 89 件は、その実行で外部のシミュレータを設定していなかったためスキップされました。前回の Check では、Icarus Verilog 13.0 で比較対象の 10,574 本がすべて一致しました。アサーションのモデルの選択が変わったので、`iverilog@13.0` を持つテストは 10,569 本になりました。
 - 12月5日の `473402c9d` の Nightly は、手動の [47454250154](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) と定期の [47464320001](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001) のどちらも全ジョブ成功しました。手動の実行で、Verilator の master（`v5.054-531-gd246a9d5`）が不正な `ch6/test_illegal_parameter_from_specparam` を新たに受け付けました。[差異](docs/simulator-differences.ja.md#verilator-development-specparam-20261205)に記録し、報告はしていません。
 
@@ -36,13 +36,14 @@
 - **#110（`473402c9d`）:** 波形のテストを再確認して閉じ、WCP の部分を #130 に、Surfer の命令名の問題を #131 に移しました。
 - **kirimasim `c738e43d910d`（前回の手順 3）:** 新しく clone して `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205` にビルドし、kirimasim の固定版の slang `1340a98f4` を `../kirimasim-tests-work/slang-1340a98f-20261205` にビルドしました。全件とクロス選択を流し、新しい不一致 29 本を仕分けて、kirimasim #190〜#195 と kirimasim-tests #132〜#134 を起票しました。
 - **2つのクロスモデル:** 実装待ちの一覧のアサーション制御と並行アサーションのプローブが kirimasim で動いたので、`assertion_vector_query@2` に並行アサーションを加え（合法 510 行から 32 件）、新しい `assertion_control@1` で Off・Kill・FailOff・PassOff・Lock を、形・選び方・4種類のアサーションと交差しました（合法 1,984 行から 31 件）。独立の確認は両モデルの全行で一致します。全合法行を1回ずつ実行し、kirimasimは並行アサーションの`$countones`・`$countbits`の24行を除いて一致しました。 Verilator 5.054 は、Kill で待ち行列の遅延アサーションの報告を消さず、levels=1 の制御を子インスタンスにも掛けます。どちらも[差異](docs/simulator-differences.ja.md#assertion-control-differences)に記録しました。[設計](docs/interaction-verification.md#assertion-control)
+- **非公開 Issue #4134・#4135 と ch9 の回帰テスト:** #4134 は上の `$countbits` の件です。kirimasim #194 の再現を確かめる中で、監査対象のシミュレータが、イベント制御や `wait` が成立した時刻にブロックの次の文を実行し、制御される文自身のタイミング制御を待たないこと、そのような形の1つで異常終了することが分かりました（#4135）。新しいテスト `tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv` がこれらの形を確かめ、遅延制御を対照に置きます。Icarus 13.0、Verilator 5.054、kirimasim `c738e43d910d` は一致します。
 
 それより前の作業は[履歴](docs/history.ja.md)と、このファイルの Git の履歴にあります。
 
 ## 次に行うこと
 
-1. **次の Nightly を確かめる。** 2つのアサーションのモデル（変わったか新しいクロスの 63 本）を含む最初の Nightly です。kirimasim の Nightly のビルドは、`c738e43d910d` と同じく、未実装と報告する並行アサーションの `$countones`・`$countbits` の2件を除いて一致するはずです。監査対象のシミュレータは、上の `$countbits` の1件で不一致になる見込みです。
-2. **#132〜#134 を所有者に確認する。** 選択肢は各 Issue にあります。判断が出るまでテストは変えません。
+1. **次の Nightly を確かめる。** 2つのアサーションのモデル（変わったか新しいクロスの 63 本）を含む最初の Nightly です。kirimasim の Nightly のビルドは、`c738e43d910d` と同じく、未実装と報告する並行アサーションの `$countones`・`$countbits` の2件を除いて一致するはずです。監査対象のシミュレータは、上の `$countbits` の1件（#4134）と新しい ch9 のテスト（#4135）で不一致になる見込みです。
+2. **#132〜#134 の所有者の判断を待つ。** 推奨案でのテストの変更の下書きは `../kirimasim-tests-work/tests-132-134-20261205`（ブランチ `tests-132-134`、未コミット）にあります。判断が出るまで `main` のテストは変えません。
 3. **kirimasim の次の `main` で確かめる。**
    - 12月5日と同じく別の場所にビルドし、全件とクロス選択を流します。
    - kirimasim #190〜#195 は各 Issue のテストで、#149、#186、#188、#132、#147 は修正されたら対応するテストで確かめます。
@@ -55,7 +56,6 @@
 
 - **#130:** kirimasim の P13 M2/M4 を待っています。12月5日の波形テスト13本は、kirimasim `402f217b` で12本（#147）、監査対象のシミュレータで13本、Icarus 13.0 で8本が一致しました。[波形の再検証](docs/wave-tests-20261201.ja.md#results-2026-12-05)
 - **#132〜#134:** 「次に行うこと」を参照してください。
-- **監査対象のシミュレータの、並行アサーションの中の `$countbits`:** 非公開 Issue として起票するかどうか。
 - **slang の Issue の下書き:** 非正規化数のリテラルに誤った警告が出て、Debug ビルドでは内部エラーになります。利用者の slang の Issue（#2159）と、順番待ちのストリーミングの Issue が片づくまで保留です。
 
 ## 作業の手順と注意

@@ -83,11 +83,11 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23095 tests** in 38 chapters. 15258 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23096 tests** in 38 chapters. 15258 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10569 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10570 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3608 |
 | The standard only, with no fixed-release simulator oracle recorded | 8918 |
 
@@ -101,7 +101,7 @@ The suite has **23095 tests** in 38 chapters. 15258 of them are generated. The [
 | 6 | Data types | 1877 | 748 | 303 | 826 |
 | 7 | Aggregate data types | 2565 | 419 | 690 | 1456 |
 | 8 | Classes | 648 | 78 | 293 | 277 |
-| 9 | Processes | 774 | 633 | 58 | 83 |
+| 9 | Processes | 775 | 634 | 58 | 83 |
 | 10 | Assignment statements | 1350 | 647 | 121 | 582 |
 | 11 | Operators and expressions | 3768 | 2338 | 257 | 1173 |
 | 12 | Procedural programming statements | 440 | 216 | 82 | 142 |

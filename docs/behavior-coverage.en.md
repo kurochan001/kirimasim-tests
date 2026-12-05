@@ -97,6 +97,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `constcall-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:53.247659+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constraint-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T06:47:34.612911+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constraint-calls-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:47:47.720459+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `controlled-statement-timing-20261205-kirimasim-c738e43d.json`: `kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401` / `2026-12-05T07:13:55.759390+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `controlled-statement-timing-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:46.920358+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `controlled-statement-timing-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:55.647153+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.664843+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
@@ -23938,6 +23943,7 @@ Acceptance criterion: A sequential block executes statements one after another, 
 Normative role: `mandatory`。
 
 - [test_block_statements_sequential_order_parallel_children.sv](../tests/ch9/test_block_statements_sequential_order_parallel_children.sv) : a = 1 within begin-end ; b =a+ 1 ; a =b* 3 in this order displays a = 6 b = 2, followed by # 2 and # 3 measured from the immediately preceding sentences and displayed in 2 and 5. After the last sentence, the block is skipped and the join is displayed. Distinguishing observation: In an implementation that runs the sentences in reverse and parallel, a/b is not 6/2, and in an implementation that measures the delay from the block start, 5 is displayed after 2 seconds, instead of 3.
+- [test_statement_after_event_or_wait_control_finishes_before_the_next.sv](../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv) : When the statement after an event control or a wait has its own delay, event control, repeat or fork...join, the next statement of the same sequential block runs only after that statement has finished. The next statement prints at 4 after @(e) # 1 , at 10 after two event controls, at 14 after wait (go) # 1 , at 27 after a begin-end with two delays, at 37 after repeat ( 2 ) # 1 and at 46 after fork...join. Each procedure waits at a different time, so no two procedures print in the same time step. Distinguishing observation: An implementation that resumes the block when the control is satisfied prints the next statement too early, at 3 , 5 , 13 , 25 , 35 and so on.
 
 ### SV2023-9.3.2-EXTRACT-DEFER-CHILD-START
 
@@ -24881,6 +24887,7 @@ Acceptance criterion: Wait syntax permits expression plus statement-or-null, wai
 Normative role: `definition`。
 
 - [test_ch9_extra_wait_forms.sv](../tests/ch9/test_ch9_extra_wait_forms.sv): 9.4.3 - EXTRACT-WAIT-GRAMMAR are observed in simulation. One fork branch uses wait (flag) with a statement, a second uses wait (flag) with the null statement, and a third starts a fork- join_none child and runs wait fork; all three complete and the display reads 1 for each. Distinguishing observation: The condition of the requirement is stimulated in the new test and compared with the expected value derived from the standard.
+- [test_statement_after_event_or_wait_control_finishes_before_the_next.sv](../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv) : A statement with a delay follows wait (go); after go becomes true at 13 , the statement runs at 14 and the next statement also waits until 14 . Distinguishing observation: An implementation that resumes the block when the wait condition holds prints the next statement at 13 .
 
 ### SV2023-9.4.3-EXTRACT-WAIT-LEVEL
 
@@ -125621,6 +125628,7 @@ Acceptance criterion: Procedural timing-control statement prefixes statement/nul
 Normative role: `definition`。
 
 - [test_a6_5_procedural_timing_control_statement.sv](../tests/ch9/test_a6_5_procedural_timing_control_statement.sv): The first procedure has three statements that start with a cycle delay: ##1 runs at 5, ##2 runs at 25 and ##1 runs at 35; the second has a statement that starts with the delay control #2, which runs at 2, and one that starts with the event control @(negedge clk), which runs at 10 Distinguishing observation: A tool that counted the cycle delays from the wrong event, or that did not accept the delay or event control form, prints other times or does not compile the design.
+- [test_statement_after_event_or_wait_control_finishes_before_the_next.sv](../tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv) : An event control and the statement after it are one procedural timing control statement: whether that statement is a delay, another event control, a begin-end, a repeat or a fork...join, the next statement waits until all of it has finished. The controls are a delay after a delay ( 62 ) and an event control after a delay ( 65 ). Distinguishing observation: An implementation that runs the statement after the control as a separate flow prints that statement at the right time, but the next statement at the time the control was satisfied.
 
 ### SV2023-A.6.5-EXTRACT-DELAY-EVENT
 

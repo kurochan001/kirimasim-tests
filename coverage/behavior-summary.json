@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "c2e614944f52e1e28694264de7148e30a5191a1d0ef16168308b0e2b607f0758",
+  "registry_sha256": "f1c462da4852c4e35c113221dab5327ec6e6915e452d3dd9dcebfb934f5391ef",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -51,8 +51,8 @@
     "interpretation_pending": 0
   },
   "test_mapping": {
-    "suite_test_files": 23095,
-    "linked_test_files": 7444,
+    "suite_test_files": 23096,
+    "linked_test_files": 7445,
     "unlinked_test_files": 15651
   },
   "collective_requirement_count": 879,
@@ -2147,6 +2147,117 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12331,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "controlled-statement-timing-20261205-ghost.json",
+        "simulator": "ghost",
+        "version": "private build bab5ba40edd9",
+        "generated_at": "2026-12-05T07:13:55.899017+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 3,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "controlled-statement-timing-20261205-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-05T07:14:14.558080+00:00",
+        "executed": [
+          "SV2023-9.3.1-EXTRACT-SEQUENTIAL-ORDER",
+          "SV2023-9.4.3-EXTRACT-WAIT-GRAMMAR",
+          "SV2023-A.6.5-EXTRACT-CONTROL-STATEMENT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "controlled-statement-timing-20261205-kirimasim-c738e43d.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-05T07:13:55.759390+00:00",
+        "executed": [
+          "SV2023-9.3.1-EXTRACT-SEQUENTIAL-ORDER",
+          "SV2023-9.4.3-EXTRACT-WAIT-GRAMMAR",
+          "SV2023-A.6.5-EXTRACT-CONTROL-STATEMENT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "controlled-statement-timing-20261205-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-05T07:13:46.920358+00:00",
+        "executed": [
+          "SV2023-9.3.1-EXTRACT-SEQUENTIAL-ORDER",
+          "SV2023-9.4.3-EXTRACT-WAIT-GRAMMAR",
+          "SV2023-A.6.5-EXTRACT-CONTROL-STATEMENT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "controlled-statement-timing-20261205-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-05T07:13:55.647153+00:00",
+        "executed": [
+          "SV2023-9.3.1-EXTRACT-SEQUENTIAL-ORDER",
+          "SV2023-9.4.3-EXTRACT-WAIT-GRAMMAR",
+          "SV2023-A.6.5-EXTRACT-CONTROL-STATEMENT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12329,
           "unmapped": 0,
           "interpretation_pending": 0
         }
