@@ -26,7 +26,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
   - two tests fixed on the test side with the owner's approval: the negative cycle delay test also accepts `below zero` and `less than zero`, and the edge descriptor test ignores notifier changes at time 0.
 - Other kirimasim issues to keep in view: #190 to #196 (filed on December 5), #186, #147 and #149 are open.
 - The audited simulator (private build `4761beb63148` in Nightly 47537912140) passed 22,796 of 22,827 tests, with 27 unsupported and 4 fail. The failures are the VPI test of the thread identity on resume (private issue #4137, a regression from the fix of #4135), a ch18 randomization cross case that timed out only in CI (17 s locally), and the two recorded interpretation differences in the VPI structure of programs. Private issues #4131, #4134, #4135 and #4136 are fixed there.
-- Locally the audited simulator fails 4 of the 31 new cycle delay cases (32 of the 240 legal rows): it rejects an automatic variable in `##(k)` on the right side of a synchronous drive, and `##0` between edges inside fork-join does not wait. Neither is filed yet (see Open decisions).
+- Locally the audited simulator fails 4 of the 31 new cycle delay cases (32 of the 240 legal rows): it rejects an automatic variable in `##(k)` on the right side of a synchronous drive, and `##0` between edges inside fork-join does not wait. Both were filed on December 6 as private issues #4138 and #4139; #4139 also covers a `join` that does not wait for a branch that is a single `##N` statement, which the suite does not test yet.
 - All 1,942 unit tests pass locally; 89 of them were skipped because the external simulators were not configured for that run. `tools/test_nightly_diagnostics.py` now expects the negative cycle delay error on line 28 and also checks the new wording. Icarus Verilog 13.0 matched all 10,574 compared tests in the last Check; the 31 new cross cases list only `verilator@5.054`.
 - The manual Nightly [47537912140](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140) on `9bf0dd389` (December 6) passed every job.
 
@@ -42,7 +42,7 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 ## Next steps
 
-1. **Check the next Nightly.** It is the first with the cycle delay model (31 new cross tests), the runner change and the two test fixes. kirimasim's Nightly build should pass the 31 cases and report the 15 negative timing tests as unsupported. The audited simulator is expected to fail four of the 31 cases and the #4137 test; recheck whether the randomization cross case still times out.
+1. **Check the next Nightly.** It is the first with the cycle delay model (31 new cross tests), the runner change and the two test fixes. kirimasim's Nightly build should pass the 31 cases and report the 15 negative timing tests as unsupported. The audited simulator is expected to fail four of the 31 cases (#4138, #4139) and the #4137 test; recheck whether the randomization cross case still times out.
 2. **Check the next kirimasim `main`.**
    - Build it in a separate directory and run the full suite and the cross selection, as on December 6.
    - Check kirimasim #190 to #196, #200 and #201 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
@@ -53,7 +53,6 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 ## Open decisions
 
-- **Two differences of the audited simulator from the cycle delay model:** it rejects an automatic variable in `##(k)` on the right side of a synchronous drive (§13.3.2 restricts only intra-assignment event controls of nonblocking assignments, and §14.16.1 separates synchronous drives from them), and `##0` between edges inside fork-join does not wait (§14.11). Filing them as private issues waits for the owner's approval.
 - **#130:** waits for kirimasim P13 M2 and M4. On December 5 the 13 waveform tests gave 12/13 on kirimasim `402f217b` (#147), 13/13 on the audited simulator and 8/13 on Icarus 13.0. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-05)
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
