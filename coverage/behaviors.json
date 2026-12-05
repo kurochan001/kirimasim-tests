@@ -177826,12 +177826,77 @@
       "acceptance": "An unqualified sequence property is weak in assert property and assume property, and strong in other assertion statements.",
       "source_note": "IEEE 1800-2023 16.12.2; complete own-body source review, blocks B003. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
-      "checks": [],
+      "checks": [
+        {
+          "test": "tests/ch16/test_formal_f531_implicit_assert.sv",
+          "observation": "SymbiYosysでformalケースf531_implicit_assertを実行し、strongもweakも付けない `a ##[1:$] b` をassert propertyとして全64語で評価した結果を独立RTL参照と比較する。aがティック0で真でbが現れない語は弱いシーケンスとして保持3fになり、マッチ（01、02）とティック0の失敗10はcoverと同じであることをBMCで証明する。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "ad128b40388500aaa7b35488d5dfe1d1ad86305ca3c1cdef8b274ef9f2bc2f84",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_formal_f531_implicit_assert.sv",
+              "contains": ":formal_case: f531_implicit_assert"
+            },
+            {
+              "file": "tests/ch16/test_formal_f531_implicit_assert.sv",
+              "contains": "// formal result: PASS"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_formal_f531_implicit_assume.sv",
+          "observation": "SymbiYosysでformalケースf531_implicit_assumeを実行し、strongもweakも付けない `a ##[1:$] b` をassume propertyとして全64語で評価した結果を独立RTL参照と比較する。aがティック0で真でbが現れない語はassertと同じく保持3fになることをBMCで証明する。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "616f6253ca08788f5ed4c7e717f3c68451703bf0bb10bd5bc2b296a2a6e8b8fe",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_formal_f531_implicit_assume.sv",
+              "contains": ":formal_case: f531_implicit_assume"
+            },
+            {
+              "file": "tests/ch16/test_formal_f531_implicit_assume.sv",
+              "contains": "// formal result: PASS"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_formal_f531_implicit_cover.sv",
+          "observation": "SymbiYosysでformalケースf531_implicit_coverを実行し、strongもweakも付けない `a ##[1:$] b` を1回のcover propertyの試行として全64語で評価した結果を独立RTL参照と比較する。aがティック0で真でbが現れない語は強いシーケンスとして保留4fになり、assertとassumeの3fと異なることをBMCで証明する。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "a3ce73e3623ae787be1a57f289a34b4cbaec508d8bb5fe19ca629996f8cb280c",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_formal_f531_implicit_cover.sv",
+              "contains": ":formal_case: f531_implicit_cover"
+            },
+            {
+              "file": "tests/ch16/test_formal_f531_implicit_cover.sv",
+              "contains": "// formal result: PASS"
+            }
+          ]
+        }
+      ],
       "source_spans": [
         {
           "section": "16.12.2",
           "blocks": [
             "B003"
+          ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "assert-assume-cover",
+          "observation": "同じ語の集合で、assertとassumeの弱い既定（3f）とcoverの強い既定（4f）の違いをまとめて確かめる。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "tests": [
+            "tests/ch16/test_formal_f531_implicit_assert.sv",
+            "tests/ch16/test_formal_f531_implicit_assume.sv",
+            "tests/ch16/test_formal_f531_implicit_cover.sv"
           ]
         }
       ]

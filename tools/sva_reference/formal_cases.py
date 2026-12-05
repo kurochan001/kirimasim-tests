@@ -620,6 +620,42 @@ F531_PROPERTIES = {
             else reference_result=8'h3f;
           end
         """},
+    # 16.12.2: a sequence used as a property without strong or weak is weak
+    # in assert property and assume property and strong in every other
+    # assertion statement.  On the unbounded sequence of f531_strong and
+    # f531_weak, a word with a[0] but no b is therefore a neutral hold (3f)
+    # for assert and assume, and pending (4f) for a single cover attempt.
+    # Matches and the failure at tick 0 are the same for all three kinds.
+    "f531_implicit_assert": {
+        "expression": "a ##[1:$] b", "signals": "ab", "horizon": 3,
+        "clause": "16.12.2", "reference": """
+          always @* begin
+            if (!a[0]) reference_result=8'h10;
+            else if (b[1]) reference_result=8'h01;
+            else if (b[2]) reference_result=8'h02;
+            else reference_result=8'h3f;
+          end
+        """},
+    "f531_implicit_assume": {
+        "expression": "a ##[1:$] b", "signals": "ab", "horizon": 3,
+        "kind": "assume property", "clause": "16.12.2", "reference": """
+          always @* begin
+            if (!a[0]) reference_result=8'h10;
+            else if (b[1]) reference_result=8'h01;
+            else if (b[2]) reference_result=8'h02;
+            else reference_result=8'h3f;
+          end
+        """},
+    "f531_implicit_cover": {
+        "expression": "a ##[1:$] b", "signals": "ab", "horizon": 3,
+        "kind": "cover property", "clause": "16.12.2", "reference": """
+          always @* begin
+            if (!a[0]) reference_result=8'h10;
+            else if (b[1]) reference_result=8'h01;
+            else if (b[2]) reference_result=8'h02;
+            else reference_result=8'h4f;
+          end
+        """},
     # assume property uses the same word-satisfaction as the corresponding
     # assert property form; only the directive kind differs.
     "f531_assume": {

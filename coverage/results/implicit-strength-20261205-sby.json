@@ -1,0 +1,26 @@
+{
+ "simulator": "sby",
+ "name": "SymbiYosys",
+ "version": "SBY v0.68",
+ "tests": {
+  "ch16/test_formal_f531_implicit_assert": {
+   "status": "pass",
+   "inputs_sha256": "ad128b40388500aaa7b35488d5dfe1d1ad86305ca3c1cdef8b274ef9f2bc2f84"
+  },
+  "ch16/test_formal_f531_implicit_assume": {
+   "status": "pass",
+   "inputs_sha256": "616f6253ca08788f5ed4c7e717f3c68451703bf0bb10bd5bc2b296a2a6e8b8fe"
+  },
+  "ch16/test_formal_f531_implicit_cover": {
+   "status": "pass",
+   "inputs_sha256": "a3ce73e3623ae787be1a57f289a34b4cbaec508d8bb5fe19ca629996f8cb280c"
+  }
+ },
+ "generated_at": "2026-12-05T08:39:10.729313+00:00",
+ "runner_sha256": "c38abbc33d5960393f62a67b0e7a9dbb47db9c5f5acf0bb1fa8e1546aea02ede",
+ "runner_changed": false,
+ "configuration": {
+  "prove": true,
+  "timeout": 30
+ }
+}

@@ -11,7 +11,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
 
 ## Current state
 
-- The suite contains 23,096 tests, 15,258 of them generated. Tests cover 12,331 of the 12,332 IEEE 1800-2023 requirements (99.99%) by design; the one unmapped row is the default strength of 16.12.2 (#132). Recorded runs confirm 11,309 requirements (91.70%), of which public tools reproduce 6,459 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
+- The suite contains 23,099 tests, 15,258 of them generated. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design. Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,460 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
 - Open suite issues:
   - #130 waits for kirimasim's Surfer integration (P13 M2 and M4).
   - #131 asks whether to report to Surfer that three names in its WCP greeting are not accepted by its own parser.
@@ -24,7 +24,7 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
   - nine kirimasim bugs, filed as kirimasim #190 to #194: sequence matches that end on the same tick are merged; a local variable does not flow out of `.triggered`; transition bins are not pruned by ignored and illegal transitions; `illegal_bins` with `default sequence` reports nothing; action controls affect attempts already executing.
   - 14 illegal tests that slang (and so kirimasim) accepts, recorded as kirimasim #195 with “(slang)”.
   - five tests suspected on the test side (#132, #133) and one contested reading (#134).
-- Other kirimasim issues to keep in view: #186 (`always_comb` and `always_latch` accept virtual-interface components) and #147 (escaped names in FST) are open.
+- Other kirimasim issues to keep in view: #186 (`always_comb` and `always_latch` accept virtual-interface components), #147 (escaped names in FST) and #196 (an evaluated x or z bin value, from #134) are open.
 - The audited simulator (private build `932d5087f19e` in Nightly) passed 22,763 of 22,793 tests, with 27 unsupported and 3 fail: the VCD range test (private issue #4131) and the two recorded interpretation differences in the VPI structure of programs. Locally it matches 62 of the 63 new or changed cross cases. It reports `$countbits` in a concurrent assertion as unsupported and prints `fail` for `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled`; this was filed as private issue #4134.
 - All 1,929 unit tests pass locally; 89 of them were skipped because the external simulators were not configured for that run. Icarus Verilog 13.0 matched all 10,574 compared tests in the last Check; 10,569 tests list `iverilog@13.0` now that the assertion model selection changed.
 - Both Nightlies of December 5 on `473402c9d` (the manual [47454250154](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) and the scheduled [47464320001](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001)) passed every job. In the manual run, Verilator master (`v5.054-531-gd246a9d5`) newly accepts the illegal `ch6/test_illegal_parameter_from_specparam`; this is recorded in the [differences](docs/simulator-differences.md#verilator-development-specparam-20261205) and not reported.
@@ -43,24 +43,27 @@ Open the repository root in Codex and resume from “Next steps” in `CODEX-HAN
   - kirimasim `c738e43d910d` now passes five of the seven tests (it still lacks the error of #193 and the §19.5.7 b) 3) warning); the audited simulator fails the four #132 tests, because it runs the action statements at the end of the run. The runs are saved as `coverage/results/issues-132-134-20261205-*.json`, together with the three tests that share their check groups.
 - **Private issues #4134 and #4135, and a ch9 regression test:** #4134 is the `$countbits` case above. While checking a kirimasim #194 repro, the audited simulator turned out to run the next statement of a block when an event control or `wait` is satisfied, without waiting for a controlled statement that has its own timing control, and to crash on one such form (#4135). The new test `tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv` covers the forms, with delay controls as the controls; Icarus 13.0, Verilator 5.054 and kirimasim `c738e43d910d` pass it.
 
+- **Follow-ups of #132 and #134 (requested by the owner):**
+  - kirimasim #196: a bin value that only evaluates to x or z (`4'b1000 | UNKNOWN_BIT`) is kept as `1x00` and matched with `===`, without the warning of §19.5.7 b) 3).
+  - Private issue #4136: after `$finish`, the audited simulator runs the fail statements of strong assertions and assumptions and the pass statement of a negated cover whose evaluation is still running. The issue explains how this differs from the closed #723, which was about a bounded delay that runs out during the run.
+  - Three formal cases, `f531_implicit_assert`, `f531_implicit_assume` and `f531_implicit_cover` in `tools/sva_reference/formal_cases.py`, evaluate `a ##[1:$] b` without `strong` or `weak` on all 64 words of three ticks. A word with `a` and no `b` is a hold (`3f`) for assert and assume and pending (`4f`) for a cover attempt. SymbiYosys 0.68 passes BMC and cover for all three, and a cover reference changed to `3f` fails BMC. The tests `tests/ch16/test_formal_f531_implicit_*.sv` map §16.12.2 again as one check group, so design coverage is back to 100.00% (12,332/12,332) and execution coverage to 91.71% (11,310/12,332). The result is saved as `coverage/results/implicit-strength-20261205-sby.json`.
+
 Earlier work is in the [history](docs/history.md) and in the Git history of this file.
 
 ## Next steps
 
-1. **Check the next Nightly.** It is the first with the two assertion models (63 new or changed cross tests). kirimasim's Nightly build should match them as `c738e43d910d` does, except for the two concurrent `$countones` and `$countbits` cases that kirimasim reports as not implemented. The audited simulator is expected to fail the `$countbits` case above (#4134), the new ch9 test (#4135) and the four #132 tests; kirimasim should newly pass five of the #132 to #134 tests.
-2. **Ask the owner about the follow-ups of #132 and #134.** See Open decisions; nothing is filed yet.
-3. **Check the next kirimasim `main`.**
+1. **Check the next Nightly.** It is the first with the two assertion models (63 new or changed cross tests). kirimasim's Nightly build should match them as `c738e43d910d` does, except for the two concurrent `$countones` and `$countbits` cases that kirimasim reports as not implemented. The audited simulator is expected to fail the `$countbits` case above (#4134), the new ch9 test (#4135) and the four #132 tests (#4136); kirimasim should newly pass five of the #132 to #134 tests.
+2. **Check the next kirimasim `main`.**
    - Build it in a separate directory and run the full suite and the cross selection, as on December 5.
-   - Check kirimasim #190 to #195 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
+   - Check kirimasim #190 to #196 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
    - Rerun the probes of the five items left in the [waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim).
-4. **Keep adding regression tests.** Choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
+3. **Keep adding regression tests.** Choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
    - **Where the variable is declared:** package, $unit, class (static and instance), interface, program
    - **What kind of value it holds:** queue, dynamic array, associative array, structure, string, real
 
 ## Open decisions
 
 - **#130:** waits for kirimasim P13 M2 and M4. On December 5 the 13 waveform tests gave 12/13 on kirimasim `402f217b` (#147), 13/13 on the audited simulator and 8/13 on Icarus 13.0. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-05)
-- **Follow-ups of #132 and #134:** whether to file a kirimasim issue for the missing §19.5.7 b) 3) warning and drop of an evaluated x value (kirimasim keeps `1x00` in the bin), and a private issue for the action statements that the audited simulator runs for evaluations still running at the end of a run. A formal-case witness for the default strength of §16.12.2 would bring design coverage back to 100%.
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
 ## Procedure and cautions

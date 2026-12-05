@@ -28510,6 +28510,7 @@
     "SV2023-16.12-EXTRACT-PRECEDENCE-NOT-NEXT": "92e232cb261fcab6b235c92cc555c2a1e4c28f5bb0706f2d394837398b71ca72",
     "SV2023-16.12-EXTRACT-PRECEDENCE-OR": "c5ea3a34805d978181804ce024b69449ee64f5355c2c13febbbf7ccd5539add5",
     "SV2023-16.12.1-EXTRACT-INSTANCE-LEGALITY": "ba7eba06fb24b1663b5876e9a1b5ff3cc9b1dbf56481646ae3c98d92c63e3946",
+    "SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH": "39f80add039313d5065c7d44893f6cbc5b4a0f37e2f228e8466ae1a0343ec651",
     "SV2023-16.12.2-EXTRACT-NO-EMPTY-PROPERTY": "5f364a70d24219bbd1d40f4a37d7a2037c659b3e19de89db748a3c54bdb8dae5",
     "SV2023-16.12.8-EXTRACT-IFF": "d8603cf477986298b2203c983e7bdb4138e9ccd311b0f3efe1e7c4a7fdc42c42",
     "SV2023-16.12.9-EXTRACT-EXISTENTIAL-MATCH": "b997a28e4d7cfaa7dc55e05a664edf1d15582044e04d9065be99792b9368dc97",
@@ -30139,6 +30140,7 @@
     "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
     "SV2023-16.12.19-EXTRACT-INPUT-ONLY",
     "SV2023-16.12.19-EXTRACT-LOCAL-SEQUENCE-RULES",
+    "SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH",
     "SV2023-16.12.2-EXTRACT-NO-EMPTY-PROPERTY",
     "SV2023-16.12.2-EXTRACT-STRONG",
     "SV2023-16.12.2-EXTRACT-STRONG-FIRST-MATCH",
@@ -44814,5 +44816,5 @@
     "P",
     "Q"
   ],
-  "reason": "Issue #132: the four end-of-trace ch16 tests now require that an evaluation still running at the end of the run executes no action statement (16.12.21, 16.14.1, 16.14.2, 16.14.3, Annex F.5.3.2). The action statements of a finite run cannot tell the default strength of 16.12.2 apart, so SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH lost its three witnesses; the tests now witness the action rules of 16.14.1, 16.14.2 and 16.14.3."
+  "reason": "Monotonic additions of requirements, mappings or completed investigations, recorded by --update"
 }

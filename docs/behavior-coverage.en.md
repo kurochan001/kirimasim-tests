@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 99.99%, execution without Ghost 52.38%, execution with Ghost and kirimasim 91.70%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.38%, execution with Ghost and kirimasim 91.71%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 99.99%. Requirement execution-confirmation rate: 52.38% without Ghost, 91.70% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.38% without Ghost, 91.71% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
 - The references for the regulations are: Section 1703/1703 ( 100.00% ).
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
-- The requirement coverage (test design) for registered behaviors is 12331/12332 ( 99.99% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11309/12332 ( 91.70% ).
-- Registered but not tested: 1.
+- The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11310/12332 ( 91.71% ).
+- Registered but not tested: 0.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
 
@@ -178,6 +178,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `identifier-1024-requalification-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:46:19.548716+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538526+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538546+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -1744,7 +1745,7 @@ The number of items is the investigation status of the article by heading. This 
 - 13 Tasks and functions (subroutines): no interpretation reservation 20/20, registration 124, test support 124.
 - 14 Clocking blocks: no interpretation reservation 19/19, registration 87, test support 87.
 - 15 Interprocess synchronization and communication: no interpretation reservation 27/27, registration 88, test support 88.
-- 16 Assertions: No interpretation reservation 82/82, registration 557, test support 556.
+- 16 Assertions: No interpretation reservation 82/82, registration 557, test support 557.
 - 17 Checkers: No interpretation reservations 13/13, registration 81, test support 81.
 - 18 Constrained random value generation: 58/58 without pending interpretation issues, 323 registered, 323 mapped to tests.
 - 19 Functional coverage: no interpretation reservation 34/34, registration 276, test support 276.
@@ -42540,7 +42541,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH
 
-`16.12.2` / `normal` / No mapped test
+`16.12.2` / `normal` / Execution confirmed
 
 An unqualified sequence property is weak in assert property and assume property, and strong in other assertion statements.
 
@@ -42548,6 +42549,9 @@ Acceptance criterion: An unqualified sequence property is weak in assert propert
 
 Normative role: `definition`。
 
+- [test_formal_f531_implicit_assert.sv](../tests/ch16/test_formal_f531_implicit_assert.sv): SymbiYosys runs the formal case f531_implicit_assert, evaluates `a ##[1:$] b` without strong or weak as an assert property on all 64 words, and compares the result with an independent RTL reference. A word with a true at tick 0 and no b is a hold 3f as a weak sequence, while the matches (01, 02) and the failure 10 at tick 0 are the same as for cover; BMC proves this.
+- [test_formal_f531_implicit_assume.sv](../tests/ch16/test_formal_f531_implicit_assume.sv): SymbiYosys runs the formal case f531_implicit_assume, evaluates `a ##[1:$] b` without strong or weak as an assume property on all 64 words, and compares the result with an independent RTL reference. A word with a true at tick 0 and no b is a hold 3f, as for assert; BMC proves this.
+- [test_formal_f531_implicit_cover.sv](../tests/ch16/test_formal_f531_implicit_cover.sv): SymbiYosys runs the formal case f531_implicit_cover, evaluates `a ##[1:$] b` without strong or weak as 1 cover property attempt on all 64 words, and compares the result with an independent RTL reference. A word with a true at tick 0 and no b is pending 4f as a strong sequence, unlike the 3f of assert and assume; BMC proves this.
 
 ### SV2023-16.12.2-EXTRACT-NO-EMPTY-PROPERTY
 

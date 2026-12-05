@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 99.99%、Ghostを除く実行 52.38%、Ghostとkirimasimを含む実行 91.70%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（確定）: 設計 100.00%、Ghostを除く実行 52.38%、Ghostとkirimasimを含む実行 91.71%。** 解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。
 
 
-**要求カバレッジ（テスト設計）: 99.99%。** 規格要求の実行確認率: Ghostを除いて 52.38%、Ghostとkirimasimを含めて 91.70%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
+**要求カバレッジ（テスト設計）: 100.00%。** 規格要求の実行確認率: Ghostを除いて 52.38%、Ghostとkirimasimを含めて 91.71%。 節の引用やテスト本数を、全動作の網羅率に換算しません。
 
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
 - 規定部分の資料確認: 1703/1703 節 (100.00%)。
 - 解釈保留: 0 論点、0 節、0 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1703/1703 見出し (100.00%)。資料確認率・動作網羅率とは別です。
-- 登録済み動作に対する要求カバレッジ（テスト設計）: 12331/12332 (99.99%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11309/12332 (91.70%)。
-- 登録済みだがテスト未対応: 1 動作。
+- 登録済み動作に対する要求カバレッジ（テスト設計）: 12332/12332 (100.00%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11310/12332 (91.71%)。
+- 登録済みだがテスト未対応: 0 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
 
@@ -178,6 +178,7 @@
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `identifier-1024-requalification-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:46:19.548716+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538526+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538546+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
@@ -1744,7 +1745,7 @@
 - 13 Tasks and functions (subroutines): 解釈保留なし 20/20、登録 124、テスト対応 124。
 - 14 Clocking blocks: 解釈保留なし 19/19、登録 87、テスト対応 87。
 - 15 Interprocess synchronization and communication: 解釈保留なし 27/27、登録 88、テスト対応 88。
-- 16 Assertions: 解釈保留なし 82/82、登録 557、テスト対応 556。
+- 16 Assertions: 解釈保留なし 82/82、登録 557、テスト対応 557。
 - 17 Checkers: 解釈保留なし 13/13、登録 81、テスト対応 81。
 - 18 Constrained random value generation: 解釈保留なし 58/58、登録 323、テスト対応 323。
 - 19 Functional coverage: 解釈保留なし 34/34、登録 276、テスト対応 276。
@@ -42540,7 +42541,7 @@ property_expr／property_specとして使用するプロパティインスタン
 
 ### SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH
 
-`16.12.2` / `normal` / テスト未対応
+`16.12.2` / `normal` / 実行確認あり
 
 修飾のないシーケンスプロパティは、assert propertyとassume propertyではweak、その他のアサーション文ではstrongとなる。
 
@@ -42548,6 +42549,9 @@ property_expr／property_specとして使用するプロパティインスタン
 
 規定の性質: `definition`。
 
+- [test_formal_f531_implicit_assert.sv](../tests/ch16/test_formal_f531_implicit_assert.sv): SymbiYosysでformalケースf531_implicit_assertを実行し、strongもweakも付けない `a ##[1:$] b` をassert propertyとして全64語で評価した結果を独立RTL参照と比較する。aがティック0で真でbが現れない語は弱いシーケンスとして保持3fになり、マッチ（01、02）とティック0の失敗10はcoverと同じであることをBMCで証明する。
+- [test_formal_f531_implicit_assume.sv](../tests/ch16/test_formal_f531_implicit_assume.sv): SymbiYosysでformalケースf531_implicit_assumeを実行し、strongもweakも付けない `a ##[1:$] b` をassume propertyとして全64語で評価した結果を独立RTL参照と比較する。aがティック0で真でbが現れない語はassertと同じく保持3fになることをBMCで証明する。
+- [test_formal_f531_implicit_cover.sv](../tests/ch16/test_formal_f531_implicit_cover.sv): SymbiYosysでformalケースf531_implicit_coverを実行し、strongもweakも付けない `a ##[1:$] b` を1回のcover propertyの試行として全64語で評価した結果を独立RTL参照と比較する。aがティック0で真でbが現れない語は強いシーケンスとして保留4fになり、assertとassumeの3fと異なることをBMCで証明する。
 
 ### SV2023-16.12.2-EXTRACT-NO-EMPTY-PROPERTY
 
