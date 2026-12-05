@@ -18,14 +18,14 @@ SystemVerilog.
 
 ![Requirements with tests and confirmed execution evidence, plus Nightly verdicts for five simulators](docs/diagrams/suite-progress.en.svg)
 
-The top cards use the requirement ledger and saved execution evidence. The bars show the same 22,797 simulation tests from the December 3 JST Nightly. [Requirement coverage](docs/behavior-coverage-summary.en.md) · [Nightly snapshot](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)
+The top cards use the requirement ledger and saved execution evidence. The bars show the same 22,827 simulation tests from the December 6 JST Nightly. [Requirement coverage](docs/behavior-coverage-summary.en.md) · [Nightly snapshot](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)
 
 This README describes the suite as it is now; records of earlier work and
 measurements are in the [history](docs/history.md).
 The [document index](docs/README.md) links every guide, generated report and historical record in both languages.
 The Nightly runs all simulator, build and publication jobs on `main` every night. Its latest results are in the
 [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme), and the [Nightly guide](docs/nightly-results.en.md) explains how to read them.
-For resuming development, see the [OpenCode handoff](HANDOFF.md) at the repository root.
+For resuming development, see the [current handoff](CODEX-HANDOFF.md) at the repository root.
 
 Each simulation test is a small, self-contained design with an expected result.
 A legal design passes when its normalized standard output matches and any specified
@@ -135,14 +135,14 @@ The suite has **23130 tests** in 38 chapters. 15289 of them are generated. The [
 | 40 | Code coverage control and API | 46 | 1 | 3 | 42 |
 <!-- suite-stats:end -->
 
-The total includes 267 `:type: formal` tests. They are checked with SymbiYosys
+The total includes 272 `:type: formal` tests. They are checked with SymbiYosys
 through `:formal_case:` rather than by comparing simulator standard output;
 see [running formal tests](#symbiyosys).
 
 SVA/formal PASS has a different scope from simulation: read [real BMC, PDR, cover and counterexample results](docs/faq.en.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing).
 
 Additional SVA validation is recorded separately: the reference evaluator
-reproduces **45 test outputs**; formal evidence covers the **267-case catalogue**
+reproduces **45 test outputs**; formal evidence covers the **272-case catalogue**
 and a separate **111-case parameter-boundary sweep**. These overlapping model
 sets are not added to the suite total or the oracle counts above.
 The [SVA reference and formal verification guide](docs/sva-reference-formal-verification.en.md)
@@ -430,7 +430,7 @@ Each test of a run gets one of these statuses:
 | match | The output and any specified exit-code and runtime-diagnostic checks match, or an illegal design is rejected with the required diagnostic. |
 | differ | A result does not match, a required diagnostic is missing, an illegal design is accepted, or a build or run fails without being classified otherwise. |
 | known difference | An Icarus mismatch without `iverilog@13.0`, or a Verilator mismatch without `verilator@5.052` (including a test tagged only with `verilator@5.054`). Also used by kirimasim when a test has only another simulator's expectation and no common or kirimasim-specific expectation. |
-| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests). |
+| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; kirimasim has no negative timing check option for tests with `:negative_timing: enabled`). |
 
 Nightly uses `iverilog@13.0` and `verilator@5.052` respectively to classify a mismatch as differ. Check separately compares the `verilator@5.054` tests with that release.
 An untagged test that now matches is a candidate for review, including the
@@ -726,8 +726,10 @@ listed in [docs/simulator-differences.md](docs/simulator-differences.md).
 The [SVA reference evaluator](tools/sva_reference/README.md) independently
 reproduces 45 selected test outputs from sampled input traces. An optional
 Yosys/SymbiYosys suite additionally compares its semantics with separately
-written RTL models under unconstrained inputs. The current 267-case catalogue
-passed 267 BMC checks and 44 unbounded streaming PDR proofs on 2026-10-29. The
+written RTL models under unconstrained inputs. The catalogue passed 267 BMC
+checks and 44 unbounded streaming PDR proofs on 2026-10-29, and its 267 cases
+passed again on SymbiYosys 0.68 on 2026-11-24. It now has 272 cases; the five
+added since passed when they were added. The
 [boundary sweep](docs/sva-formal-expansion-20261026.en.md) passed BMC and PDR for
 all 111 cases, with bindings to 127 sequence fragments in 28 suite tests.
 These sets overlap; the bindings cover Boolean sequence calculations, not
@@ -1007,7 +1009,7 @@ will remain saved, following the same rules as other retired participants.
 
 Check [bounded, proof and cover PASS versus expected FAIL](docs/faq.en.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing) before selecting a model and verification scope.
 
-The suite includes 267 tests with `:type: formal`. They name a `:formal_case:`
+The suite includes 272 tests with `:type: formal`. They name a `:formal_case:`
 and are run by `tools/run_sby.py`, which compares the reference evaluator with
 an independent RTL model. The Icarus, Verilator, kirimasim, Lyra and Ghost
 runners exclude them.

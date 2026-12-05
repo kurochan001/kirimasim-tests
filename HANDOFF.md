@@ -2,6 +2,8 @@
 
 [English](HANDOFF.md) / [日本語](HANDOFF.ja.md)
 
+> **Earlier handoff.** This file records the state of November 29, 2026 and is no longer updated. The current handoff is [CODEX-HANDOFF.md](CODEX-HANDOFF.md).
+
 ## Status as of November 29, 2026 (JST)
 
 - Commit `c8683fea` adds 460 regression tests and brings the suite to 18,776 tests. All four GitHub Actions `Check` jobs for that commit passed. [Commit](https://github.com/kurochan001/kirimasim-tests/commit/c8683fea0d92d349a208abedee141a7b40eec2a7) · [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46236456292)

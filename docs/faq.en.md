@@ -187,7 +187,7 @@ Finishing source review does not approve a denominator. Interpretation holds, du
 
 The current denominator is 12,332 requirements. AI review approved 12,298 on 2026-10-28, and later, with the owner's approval, rows that mixed an accepted and a rejected form were split (7 on 2026-11-14 and 27 on 2026-11-15). Zero interpretation holds does not mean independent human approval or complete semantic review of every test. The [denominator review](denominator-review-20261028.en.md) records the basis and limitations.
 
-The requirement registry and the test interpretation ledger count different things. On 2026-11-23 the registry had zero rows on hold. The test ledger had 77 unresolved entries and one resolved entry. [Test interpretation ledger](interpretation-splits.en.md)
+The requirement registry and the test interpretation ledger count different things. On 2026-12-06 the registry had zero rows on hold. The test ledger had 79 unresolved entries and one resolved entry. [Test interpretation ledger](interpretation-splits.en.md)
 
 <a id="q19-複数シミュレータの成功を集めてand集合を合格にできますか"></a>
 

@@ -27,7 +27,7 @@ Its limits:
 - slang does not load the C code of `:vpi_c:`. That code registers system tasks such as `$vt_...`, so slang rejects most VPI tests. The tool marks them, and the counts keep them apart.
 - The options are those of kirimasim's front end (`src/front/front.cpp`). kirimasim also chooses the first config as the top when no `--top` is given, and it has checks of its own after slang. So slang alone can accept what kirimasim rejects.
 - The slang commit follows kirimasim's pin. When kirimasim changes the pin, build the new commit and make a new dated record. The commit of Lyra's slang was not checked.
-- kirimasim moved its slang pin to `e81bcd25` on 2026-11-19 (`155b8e8e`). There is no record of that commit yet; the records below are of earlier pins.
+- kirimasim moved its slang pin to `e81bcd25` on 2026-11-19 (`155b8e8e`) and to `8970e0b1` on 2026-11-28 (`c61db05d`). Since 2026-12-04 (`e87e699c`) it pins `1340a98f`, a commit of kirimasim's own slang fork with patches on upstream `8970e0b1`; `c738e43d910d` and `683c3126d60d` use it. Its record is the [results of 2026-12-06](#results-of-2026-12-06); `e81bcd25` and `8970e0b1` have no record.
 
 <a id="build-the-pinned-driver"></a>
 
@@ -69,7 +69,35 @@ python3 tools/run_slang.py --slang slang-build/bin/slang \
 - The record has the slang commit, the suite commit, the date, the options, the hash of the tool and, for each test, the verdict, the first error and the input fingerprint. Files are named relative to the repository.
 - Records go to `coverage/slang/`, not `coverage/results/`. The coverage tools read every `coverage/results/*.json` as the results of a simulator, and no tool reads `coverage/slang/`.
 - The Nightly workflow does not run the tool. `tools/results_history.py` draws only simulators that have results in the history, and slang has none.
-- The whole suite takes about 95 seconds with `-j 12`, including the input fingerprints.
+- The whole suite takes about 110 seconds with `-j 12` (22,858 tests on 2026-12-06), including the input fingerprints.
+
+<a id="results-of-2026-12-06"></a>
+
+## Results of 2026-12-06
+
+slang `1340a98f4ff8bf99fbde96724772d7c2caace103`, the pin of kirimasim since 2026-12-04 (`c738e43d910d` and `683c3126d60d` use it), on suite commit `2c9e68ea6`.
+The record is [`coverage/slang/slang-1340a98f-20261206.json`](../coverage/slang/slang-1340a98f-20261206.json).
+The driver was built as [above](#build-the-pinned-driver) from the slang sources of a kirimasim `release` build (`build/release/_deps`); `slang --version` prints `slang version 12.2.0+1340a98f4`.
+No test timed out or crashed. The 22,858 tests took about 110 seconds with `-j 12`.
+
+| Tests | Verdicts | Count |
+| --- | --- | ---: |
+| Illegal | rejected at the marked line / elsewhere / accepted | 2,984 / 2 / 171 |
+| Legal without `:vpi_c:` | clean / rejected | 18,828 / 58 |
+| Legal with `:vpi_c:` | clean / rejected | 222 / 593 |
+
+Compared with the record of 2026-11-14:
+
+- 10,624 tests were added and 19 removed. The removed ones are generated cross cases that their models no longer select; all were clean.
+- 49 tests whose inputs are unchanged got another verdict. 31 legal tests that slang rejected are now clean, and 16 illegal tests that it accepted are now rejected at the marked line. Two went the other way:
+  - `ch11/test_equality_class_interface_chandle_handles` is now rejected with `invalid operands to binary expression ('base_c' and 'base_c')` at its `==?` on class handles. Its expectation follows one reading of 11.4.6 and is in the [list of contested readings](interpretation-splits.en.md).
+  - The illegal `ch16/test_illegal_typed_formal_queue_actual` (a queue bound to a typed sequence formal of type `int`, 16.8.1) is now accepted.
+- `ch3/test_declaration_across_file_boundary` changed and is now clean.
+- Of the added tests, slang accepts 39 illegal ones, rejects two illegal ones at another line (`ch33/test_illegal_library_map_contains_a_module_declaration` and `ch33/test_illegal_library_map_same_priority_file_match`), and rejects 33 legal ones without `:vpi_c:`. 16 of the 33 are clause 33 tests of library maps and configurations, 12 of which stop at `design element does not have a time scale defined`; three are clause 20 tests whose elaboration-time `$error` or `$fatal` slang reports as an error. The record lists them all.
+- 239 of the 313 added VPI tests stop at a system task that their C code registers.
+- Of the 171 accepted illegal tests, 15 have an Icarus Verilog 13.0 or Verilator oracle and 156 are spec only.
+
+None of these was triaged.
 
 <a id="results-of-2026-11-14"></a>
 

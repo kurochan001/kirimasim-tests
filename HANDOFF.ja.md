@@ -2,6 +2,8 @@
 
 [English](HANDOFF.md) / [日本語](HANDOFF.ja.md)
 
+> **過去の引き継ぎです。** 2026年11月29日の状態の記録で、これ以上は更新しません。現在の引き継ぎは[CODEX-HANDOFF.ja.md](CODEX-HANDOFF.ja.md)です。
+
 ## 現在地（2026-11-29 JST）
 
 - コミット `c8683fea` で回帰テスト460件を追加し、スイートは合計18,776件になりました。このコミットの GitHub Actions `Check` は4ジョブすべて成功しました。 [コミット](https://github.com/kurochan001/kirimasim-tests/commit/c8683fea0d92d349a208abedee141a7b40eec2a7) · [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/46236456292)

@@ -2,6 +2,8 @@
 
 [English](CLAUDE-HANDOFF.md) / [日本語](CLAUDE-HANDOFF.ja.md)
 
+> **Earlier handoff.** This file records the state of November 30, 2026 and is no longer updated. The current handoff is [CODEX-HANDOFF.md](CODEX-HANDOFF.md).
+
 ## Resume work
 
 Open this repository root in Claude Code and ask it to read `CLAUDE-HANDOFF.md` and continue verifying Ghost fixes and adding tests.

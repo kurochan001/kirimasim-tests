@@ -16,13 +16,13 @@ IEEE 1800-2023 SystemVerilogのシミュレーションの意味論を確認す�
 
 ![テストを対応付けた要求と実行で確認した要求、5つのシミュレータのNightly結果](docs/diagrams/suite-progress.ja.svg)
 
-上段は要求台帳と保存済みの実行証跡に基づきます。下段は12月3日（JST）のNightlyで、各シミュレータが実行した同じ22,797本の結果です。[要求カバレッジ](docs/behavior-coverage-summary.md) · [Nightlyの測定結果](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636)
+上段は要求台帳と保存済みの実行証跡に基づきます。下段は12月6日（JST）のNightlyで、各シミュレータが実行した同じ22,827本の結果です。[要求カバレッジ](docs/behavior-coverage-summary.md) · [Nightlyの測定結果](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)
 
 このREADMEには現時点の情報だけを載せます。以前の作業の記録や測定は[履歴](docs/history.ja.md)にあります。
 [資料一覧](docs/README.ja.md)から、ガイド・生成レポート・過去の記録の日英両版を辿れます。
 Nightlyは毎晩`main`でシミュレータ・ビルド・公開の全ジョブを実行します。最新の結果は
 [`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあり、読み方は[Nightlyの説明](docs/nightly-results.md)にあります。
-開発を引き継ぐ場合は、ルートの[OpenCodeへの引き継ぎ](HANDOFF.ja.md)を参照してください。
+開発を引き継ぐ場合は、ルートの[現在の引き継ぎ](CODEX-HANDOFF.ja.md)を参照してください。
 
 各シミュレーションテストは、期待結果を持つ小さな独立した設計です。規格上正しいコードは、正規化した標準出力が
 期待出力に一致し、指定された終了コード・診断の検査にも通れば合格です。
@@ -124,13 +124,13 @@ Icarus Verilog、Verilator、kirimasim、
 | 40 | コードカバレッジの制御とAPI | 46 | 1 | 3 | 42 |
 <!-- suite-stats:end -->
 
-総数には`:type: formal`の267本を含みます。これらはシミュレータの標準出力を比較せず、
+総数には`:type: formal`の272本を含みます。これらはシミュレータの標準出力を比較せず、
 `:formal_case:`を使ってSymbiYosysで検査します。[実行方法](#symbiyosys)を参照してください。
 
 SVAやformalのPASSは、通常のシミュレーションと確認範囲が異なります。[BMC・PDR・cover・反例の実レポートの読み方](docs/faq.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing)を参照してください。
 
 SVAの追加検証は別に記録しています。参照評価器は**45本のテスト出力**を再現し、
-フォーマル検証の証跡は**267ケースのカタログ**と、別の**111ケースの境界値検査**を対象とします。
+フォーマル検証の証跡は**272ケースのカタログ**と、別の**111ケースの境界値検査**を対象とします。
 二つのモデル集合には重複があり、収録済みのテスト本数や上のoracle別件数へ加算しません。
 範囲・証跡・再実行手順は[SVA参照評価器とフォーマル検証](docs/sva-reference-formal-verification.md)、
 詳しい件数と再実行日は[過去のSVA検証記録](docs/readme-records-20261101.ja.md#sva-verification-record-2026-10-29)と
@@ -373,7 +373,7 @@ Lyraは下向き三角、Ghostはオレンジの上向き三角を使います�
 | match（一致） | 出力と、指定された終了コード・実行時診断の検査が一致した、または不正な設計が必要な診断付きで拒否された |
 | differ（不一致） | 結果が一致しない、必要な診断がない、不正な設計が受理された、または他の分類に当たらないビルド・実行の失敗 |
 | known difference（既知の差異） | Icarusで不一致かつ`iverilog@13.0`がない場合、またはVerilatorで不一致かつ`verilator@5.052`がない場合。`verilator@5.054`だけのテストの不一致も含む。kirimasimでは、他ツール専用の期待出力しかない場合もこの区分 |
-| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない |
+| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない。kirimasimには `:negative_timing: enabled` のテストに要る負のタイミングチェックのオプションがない |
 
 Nightlyは、Icarusでは`iverilog@13.0`、Verilatorでは`verilator@5.052`が付いたテストの不一致をdifferに分類します。Checkは`verilator@5.054`のテストを5.054で別途照合します。
 oracleのないテストが一致するようになった場合は、
@@ -626,7 +626,7 @@ sv-testsの実行スクリプトはこれらのフィールドを知らず、Sys
 [SVA参照評価器](tools/sva_reference/README.ja.md)は、サンプル済みの入力トレースから、
 選択した45本のテスト出力を独立に再現します。任意で実行するYosys/SymbiYosysの検査は、
 入力を固定せず、別に書いたRTLモデルと計算規則を比較します。
-2026-10-29の現行カタログの再実行は267件のBMCと、入力長の上限を置かない44件のPDR証明に成功しました。
+2026-10-29のカタログの再実行は267件のBMCと、入力長の上限を置かない44件のPDR証明に成功し、2026-11-24にはその267ケースがSymbiYosys 0.68で再び成功しました。カタログは現在272ケースで、その後に加えた5ケースは追加時に成功しています。
 後続の[境界値の拡張](docs/sva-formal-expansion-20261026.md)は全111ケースでBMC・PDRに成功し、
 28本のテストの127個のシーケンス部分式と対応付けています。セット同士には重複があります。
 対応付けが対象とするのは0／1のシーケンス計算で、アサーション全体やシミュレータの動作ではありません。
@@ -863,7 +863,7 @@ NightlyはリポジトリのSecretsから`GHOST_REPOSITORY`、`GHOST_DEPLOY_KEY`
 
 [BMC・証明・coverのPASSと予定したFAILの違い](docs/faq.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing)を確認してから、モデル名と検証範囲を選んでください。
 
-スイートには`:type: formal`のテストが267本あります。`:formal_case:`に検証ケース名を
+スイートには`:type: formal`のテストが272本あります。`:formal_case:`に検証ケース名を
 指定し、`tools/run_sby.py`が参照評価器と独立したRTLモデルを比較します。
 Icarus・Verilator・kirimasim・Lyra・Ghostのランナーはこれらを除外します。
 

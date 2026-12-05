@@ -10,12 +10,12 @@ This directory stores records of fixed-version verification-source selection, in
 
 ## Current evidence checkpoint (2026-11-06 JST)
 
-The selection now contains 113 models / 4,509 cases; for the model added last, see the [independent check of the ways of placing program instances in the hierarchy](#program-hierarchy-qualification).
+The selection now contains 115 models / 4,583 cases; for the model added last, see the [independent check of cycle delays and synchronous drives](#cycle-delay-drive-qualification).
 [`handoff-ci-67321079-20261106.json`](handoff-ci-67321079-20261106.json) records successful Check/Nightly workflows and all jobs on baseline 67321079. Individual artifacts remain uninspected; retain the older detailed checkpoints below separately.
 [`check-9c39d865-20261106.json`](check-9c39d865-20261106.json) confirms Check’s pinned comparisons/static checks for the preceding 86-model suite.
 [`formal-ci-19cd790a-20261105.json`](formal-ci-19cd790a-20261105.json) records an 82-model formal Nightly/publish and 96 random passes; these are separate runs.
 The new 36 cases have not run in Check/Nightly. The 252 cases added since generated loops remain outside this earlier artifact-reviewed Nightly.
-These two sentences describe 2026-11-06. Nightly runs since 2026-11-15 use suites that contain all 113 models, but no record in this directory reviews their individual artifacts. The execution check of each Nightly is in [Feature interaction execution](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) on the `results` branch.
+These two sentences describe 2026-11-06. Nightly runs since 2026-11-15 use suites that contain all the models of their day, but no record in this directory reviews their individual artifacts. The execution check of each Nightly is in [Feature interaction execution](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) on the `results` branch.
 
 <a id="checkpoint-9926160a"></a>
 

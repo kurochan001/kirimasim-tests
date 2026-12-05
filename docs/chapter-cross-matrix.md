@@ -18,9 +18,9 @@ IEEE 1800-2023のどの章とどの章を組み合わせて検証しているか
 
 たとえば第7章「集合データ型」×第13章「タスクと関数」は4モデルで、
 配列要素の引数渡し、添字変更後の引数の結合先、キュー要素の参照、生成スコープ内の配列を読む既定引数を確認しています。
-第7章「集合データ型」×第20章「ユーティリティ用システムタスク・関数」は2モデルで、
-連想配列の割当てと範囲の問い合わせ、いくつかの種類の配列への問い合わせ関数を確認しています。
-後者は登録2モデルのうち、全選択ケースPASSは1モデルなので、全選択ケースPASSのマトリクスでは2ではなく1になります。
+第9章「プロセス」×第14章「クロッキングブロック」は2モデルで、
+`iff`で限定したクロッキングイベントと、手続き文の中のサイクル遅延と同期ドライブを確認しています。
+この章対は登録2モデルのうち、全選択ケースPASSは1モデル（`iff`のモデルの選択12件はkirimasimで未対応）なので、全選択ケースPASSのマトリクスでは2ではなく1になります。
 
 <a id="reading-the-counts"></a>
 
@@ -73,10 +73,12 @@ CSVに使用した結果は[kirimasim f029ddd0eee1の全110モデルのローカ
 同じ日に、programとinterfaceの間の書込みと反応の領域のモデルを加えました。対応付けは112モデル・4,485選択ケース・192組の章対です。[kirimasim 77c27531437cの全モデルのローカル保存実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)は3,997 pass・484 unsupported・4 failで、全選択ケースPASSは87モデルです。
 同じ日に、programのインスタンスを階層に置く方法のモデルを加えました。対応付けは113モデル・4,509選択ケース・193組の章対です。[kirimasim 77c27531437cの全モデルのローカル保存実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json)は4,017 pass・484 unsupported・8 failで、全選択ケースPASSは87モデルです。
 2026-12-02に、programとinterfaceの間の領域のモデルへvirtual interfaceの経路を加えました。対応付けは113モデル・4,519選択ケースで、章対は同じ193組です。[kirimasim 7881392117faの全モデルのローカル保存実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は4,019 pass・484 unsupported・16 failで、全選択ケースPASSは86モデルです。新しい8件のfailは、virtual interfaceを通してinterfaceのtaskやfunctionを呼ぶものです（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
+2026-12-05に、アサーションの中のビットベクタ関数のモデルへ並行アサーションを加え、アサーション制御のモデルを加えました。対応付けは114モデル・4,552選択ケース・195組の章対です。[kirimasim c738e43d910dの全モデルのローカル保存実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)は4,306 pass・238 unsupported・8 failで、全選択ケースPASSは95モデルです。
+2026-12-06に、サイクル遅延と同期ドライブのモデルを加えました。対応付けは115モデル・4,583選択ケース・197組の章対です。[kirimasim 683c3126d60dの全モデルのローカル保存実行](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json)は4,343 pass・232 unsupported・8 failで、全選択ケースPASSは97モデルです。
 
 [基点67321079のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42120289584)は成功し、追加前の88モデルを含む固定版比較・静的検査を確認しました。
 [同じ基点のNightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265)もworkflowと全ジョブが成功しましたが、個別artifactは未照合です。その後の追加は両実行の対象外です。
-CSVの出典は2026-11-14の全4,509件の単一ローカル実行とし、別の実行の部分成功を合成しません。
+CSVの出典は2026-12-06の全4,583件の単一ローカル実行とし、別の実行の部分成功を合成しません。
 13プロファイルのランダム比較や、そのNightlyの96 PASSも章間表へ加算しません。
 
 第12章×第15章にskip/stopの24件を対応付け、登録1モデル・全選択ケースPASS 1モデルを追加します。モデルの成功にはallの対照12件も含め、同じ保存実行で全36件の成功が必要です。[設計と独立証跡](interaction-verification.md#named-event-loop-transfer)を参照してください。

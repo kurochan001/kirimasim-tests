@@ -27,7 +27,7 @@
 - slangは`:vpi_c:`のCコードを読み込みません。そのコードが`$vt_...`などのシステムタスクを登録するので、slangはVPIテストの大半を拒否します。ツールはこれらに印を付け、集計でも別にします。
 - オプションはkirimasimの前段（`src/front/front.cpp`）と同じです。kirimasimはさらに、`--top`がないとき最初のconfigを最上位に選び、slangの後に独自の検査をします。このため、kirimasimが拒否するものをslang単体では受理することがあります。
 - slangのコミットはkirimasimの固定に合わせます。kirimasimが固定を変えたら、新しいコミットをビルドし、日付付きの記録を新しく作ります。Lyraが使うslangのコミットは確かめていません。
-- kirimasimは2026-11-19（`155b8e8e`）にslangの固定を`e81bcd25`へ移しました。このコミットの記録はまだありません。下の記録は、それより前の固定版のものです。
+- kirimasimは2026-11-19（`155b8e8e`）にslangの固定を`e81bcd25`へ、2026-11-28（`c61db05d`）に`8970e0b1`へ移しました。2026-12-04（`e87e699c`）からは、上流の`8970e0b1`にパッチを載せたkirimasim独自のslangのフォークのコミット`1340a98f`を固定しています。`c738e43d910d`と`683c3126d60d`はこれを使います。その記録は[2026-12-06の結果](#results-of-2026-12-06)です。`e81bcd25`と`8970e0b1`の記録はありません。
 
 <a id="build-the-pinned-driver"></a>
 
@@ -69,7 +69,35 @@ python3 tools/run_slang.py --slang slang-build/bin/slang \
 - 記録には、slangのコミット、スイートのコミット、日時、オプション、ツールのハッシュ、テストごとの判定・最初のエラー・入力の指紋が入ります。ファイル名はリポジトリからの相対です。
 - 記録は`coverage/results/`ではなく`coverage/slang/`に置きます。カバレッジのツールは`coverage/results/*.json`をすべてシミュレータの結果として読み、`coverage/slang/`を読むツールはありません。
 - Nightlyのワークフローはこのツールを実行しません。`tools/results_history.py`は履歴に結果のあるシミュレータだけを描き、slangの結果は履歴にありません。
-- スイート全体で、入力の指紋を含めて`-j 12`で約95秒です。
+- スイート全体で、入力の指紋を含めて`-j 12`で約110秒です（2026-12-06の22,858本）。
+
+<a id="results-of-2026-12-06"></a>
+
+## 2026-12-06の結果
+
+slang `1340a98f4ff8bf99fbde96724772d7c2caace103`（2026-12-04からのkirimasimの固定版。`c738e43d910d`と`683c3126d60d`が使う）を、スイートのコミット`2c9e68ea6`で実行しました。
+記録は[`coverage/slang/slang-1340a98f-20261206.json`](../coverage/slang/slang-1340a98f-20261206.json)です。
+ドライバーは[上記](#build-the-pinned-driver)のとおり、kirimasimの`release`ビルドが取得したslangのソース（`build/release/_deps`）から作り、`slang --version`は`slang version 12.2.0+1340a98f4`を表示します。
+タイムアウトやクラッシュしたテストはありません。22,858本は`-j 12`で約110秒でした。
+
+| テスト | 判定 | 本数 |
+| --- | --- | ---: |
+| 規格違反 | 印の行で拒否／ほかの行で拒否／受理 | 2,984／2／171 |
+| 規格に合う（`:vpi_c:`なし） | エラーなし／拒否 | 18,828／58 |
+| 規格に合う（`:vpi_c:`あり） | エラーなし／拒否 | 222／593 |
+
+2026-11-14の記録と比べると、次のとおりです。
+
+- 10,624本が加わり、19本がなくなりました。なくなったのは、モデルが選ばなくなった生成クロスのケースで、すべてエラーなしでした。
+- 入力が変わらない49本で判定が変わりました。slangが拒否していた規格に合うテスト31本がエラーなしになり、受理していた規格違反のテスト16本が印の行で拒否されるようになりました。逆向きの変化は2本です。
+  - `ch11/test_equality_class_interface_chandle_handles`は、クラスのハンドルの`==?`で`invalid operands to binary expression ('base_c' and 'base_c')`となり、拒否されるようになりました。このテストの期待値は11.4.6の一方の読みに従い、[読み方が割れるテスト](interpretation-splits.md)に載っています。
+  - 規格違反の`ch16/test_illegal_typed_formal_queue_actual`（型が`int`のsequenceの形式引数にキューを渡す。16.8.1）を受理するようになりました。
+- `ch3/test_declaration_across_file_boundary`はテストが変わり、エラーなしになりました。
+- 加わったテストのうち、slangは規格違反の39本を受理し、規格違反の2本をほかの行で拒否し（`ch33/test_illegal_library_map_contains_a_module_declaration`と`ch33/test_illegal_library_map_same_priority_file_match`）、`:vpi_c:`のない規格に合う33本を拒否します。33本のうち16本はライブラリマップとconfigの33章のテストで、そのうち12本は`design element does not have a time scale defined`で止まります。3本は、展開時の`$error`や`$fatal`をslangがエラーとして報告する20章のテストです。記録にすべて載っています。
+- 加わったVPIのテスト313本のうち239本は、Cコードが登録するシステムタスクで止まります。
+- 受理した規格違反の171本のうち、15本はIcarus Verilog 13.0かVerilatorのoracleがあり、156本は規格のみです。
+
+どれもまだ仕分けていません。
 
 <a id="results-of-2026-11-14"></a>
 

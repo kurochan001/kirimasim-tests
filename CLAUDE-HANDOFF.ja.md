@@ -2,6 +2,8 @@
 
 [English](CLAUDE-HANDOFF.md) / [日本語](CLAUDE-HANDOFF.ja.md)
 
+> **過去の引き継ぎです。** 2026年11月30日の状態の記録で、これ以上は更新しません。現在の引き継ぎは[CODEX-HANDOFF.ja.md](CODEX-HANDOFF.ja.md)です。
+
 ## 作業の再開
 
 このリポジトリのルートを Claude Code で開き、「`CLAUDE-HANDOFF.ja.md` を読んで、Ghost の修正確認とテスト追加を続けてください」と伝えます。

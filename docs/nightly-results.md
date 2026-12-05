@@ -24,7 +24,9 @@
 Nightlyは毎晩`main`で、icarus・verilator・kirimasim・lyra-build・lyra-shards（4分割）・lyra（統合）・ghost・publishを実行します。
 最新の実行の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
 
-[2026-11-23の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/45088300638)はスイート `c3179844` には16,338本が収録されていました。各シミュレータが集計したのは、形式検証専用267本を除く16,071本です。厳格モードのGhostは16,071本すべてが一致し、kirimasimは13,160本が一致、293本が不一致、2,618本が未対応でした。
+[2026-12-06（JST）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)は手動でスイート `9bf0dd389` に対して起動し、全ジョブが成功しました。スイートには23,099本が収録され、各シミュレータは形式検証専用272本を除く同じ22,827本を集計しました。厳格モードのGhostは22,796本が一致、27本が未対応、4本が不一致でした。kirimasim `214df8c530d0` は18,761本が一致、235本が不一致、3,830本が未対応、既知の差異が1本でした。Lyraは19,432本が一致、1,185本が不一致、2,210本が未対応でした。
+
+その前の[2026-11-23の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/45088300638)では、スイート `c3179844` には16,338本が収録されていました。各シミュレータが集計したのは、形式検証専用267本を除く16,071本です。厳格モードのGhostは16,071本すべてが一致し、kirimasimは13,160本が一致、293本が不一致、2,618本が未対応でした。
 
 分割導入前に最後に成功したNightlyは2026-11-18の[実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/44217725110)で、suite `befffe90`を対象にしました。
 2026-11-19の[実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/44540686011)はsuite `68ce2bc2`を対象にし、Ghostを含む6ジョブは成功しましたが、lyraのテストステップが345分の上限に達しました。lyraの結果JSONはなく、ほかのシミュレータの結果は公開されています。
@@ -33,7 +35,7 @@ Nightlyは毎晩`main`で、icarus・verilator・kirimasim・lyra-build・lyra-s
 最初に検証した4分割の実行はsuite `03b2e107`を使用し、全11ジョブが成功して結果を公開しました。Lyraはシミュレーション16,004本を収録し、テストステップの最長は91.8分でした。統合結果は13,384 pass、1,735 unsupported、885 failの判定を保持しました。担当テスト、入力とランナーの指紋、共通のビルドと設定、各テストの判定と理由を照合しました。[Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505) · [検証記録](../coverage/qualification/lyra-nightly-shards-20261120.json)
 
 2026-11-15の[実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/43651437455)はsuite `ed5ded9a`が対象で、Ghostのパーサ取得中に失敗し、ビルド・テストには進みませんでした。kirimasimのランダム照合とpublishを含む、ほかの6ジョブは成功しました。元の実行にはGitの直接の診断が残っていません。その後の取得専用の診断でアクセス失敗を再現し、CIの取得先設定が現在の依存先設定と食い違っていることを確認しました。
-開発を引き継ぐときは、最新の[引き継ぎ資料](claude-code-handoff-20261112.md)を参照してください。この節の以下の記録は、以前の確認時点のものです。
+開発を引き継ぐときは、[現在の引き継ぎ資料](../CODEX-HANDOFF.ja.md)を参照してください。この節の以下の記録は、以前の確認時点のものです。
 
 手動の[Parser checkout diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/workflows/parser-checkout.yml)は、Nightlyから直接取り出した2つの取得スクリプトを、同じリポジトリのシークレットとrunnerイメージで実行します。パーサには専用の読み取り専用deploy keyでアクセスします。任意の`check_identity`入力は、失敗後に鍵の認証と取得先への適合を調べ、固定ラベルだけを出します。シミュレータのビルド・実行、生ログのアップロード、結果の公開は行いません。Nightlyの残りの処理とは分けて取得を確認する診断です。
 
