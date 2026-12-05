@@ -26806,6 +26806,10 @@
     "Bit vector functions count only the bits they name, inside immediate, deferred and concurrent assertions": "ビットベクタ関数は、即時・遅延・並行アサーションの中でも指定したビットだけを数える",
     "Assertion control tasks select assertions by scope, level, name and type, and Off, Kill and Lock differ": "アサーション制御タスクはスコープ・レベル・名前・種類でアサーションを選び、Off・Kill・Lockは効果が異なる",
     "A statement controlled by an event control or a wait finishes, including its own delays, event controls, loop and fork, before the next statement of the block runs;": "イベント制御や wait が制御する文は、その中の遅延、イベント制御、ループ、fork も含めて終わってから、ブロックの次の文が実行される。",
-    "delay controls are the controls": "遅延制御を対照に置く"
+    "delay controls are the controls": "遅延制御を対照に置く",
+    "An unfinished weak or strong assertion runs no action statement at the end of the run: the strong obligation is pending, not failed": "終わっていない weak と strong のアサーションは、実行の終わりにアクション文を実行しない。strong の義務は失敗ではなく Pending である",
+    "An unfinished weak or strong assumption runs no action statement at the end of the run: the strong obligation is pending, not failed": "終わっていない weak と strong の仮定は、実行の終わりにアクション文を実行しない。strong の義務は失敗ではなく Pending である",
+    "A cover of a negated unqualified or weak sequence runs no pass statement when the run ends before the sequence completes": "強さを省いたシーケンスや weak のシーケンスの否定の cover は、シーケンスが終わる前に実行が終わると成功の文を実行しない",
+    "A cover of a negated strong sequence runs no pass statement when the run ends before the sequence completes": "strong のシーケンスの否定の cover は、シーケンスが終わる前に実行が終わると成功の文を実行しない"
   }
 }

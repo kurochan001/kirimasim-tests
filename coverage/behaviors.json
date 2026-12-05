@@ -177826,89 +177826,12 @@
       "acceptance": "An unqualified sequence property is weak in assert property and assume property, and strong in other assertion statements.",
       "source_note": "IEEE 1800-2023 16.12.2; complete own-body source review, blocks B003. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
-      "checks": [
-        {
-          "test": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-          "observation": "未完了のシーケンスで暗黙の assert は失敗を通知せず、明示した strong の assert が失敗することを確かめる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "3c512b3ed3394bca6d78a780f26499c37332ffa5ba70bf239e57523002ca68da",
-          "evidence": [
-            {
-              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-              "contains": "assert property (@(posedge clock) completion)"
-            },
-            {
-              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-              "contains": "strong(completion)"
-            },
-            {
-              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.expected",
-              "contains": "strong failed"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
-          "observation": "最終クロックで完了できないシーケンスを二つの assume に渡し、明示した strong の失敗だけを観測する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "377b624072c8056047c5feb8a4e58f96133909efd8f9dae887d53993e4897e46",
-          "evidence": [
-            {
-              "file": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
-              "contains": "assume property (@(posedge clk) completion)"
-            },
-            {
-              "file": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
-              "contains": "strong(completion)"
-            },
-            {
-              "file": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.expected",
-              "contains": "strong assumption failed"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
-          "observation": "cover 内の否定により未完了の暗黙シーケンスの strong と、明示した weak の違いを観測する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "1008e02c54ce9950f22b6bb6441bb38199c7515d50867b0e99aae6901dacd0b0",
-          "evidence": [
-            {
-              "file": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
-              "contains": "not completion"
-            },
-            {
-              "file": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
-              "contains": "not weak(completion)"
-            },
-            {
-              "file": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.expected",
-              "contains": "implicit cover matched"
-            }
-          ]
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "16.12.2",
           "blocks": [
             "B003"
-          ]
-        }
-      ],
-      "check_groups": [
-        {
-          "id": "assert-assume-cover",
-          "observation": "assert と assume の weak、cover の strong を同じ実行で確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "tests": [
-            "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-            "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
-            "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv"
           ]
         }
       ]
@@ -183296,7 +183219,7 @@
           "observation": "$assertoff(0, test_...g_n.a_deep)を15と25の間に、$asserton(0, ...)を25と35の間に呼ぶ。a_deepは入力t2が立つ15と45で失敗表示し、off中の25では表示しない。同じblockのa_otherは35で失敗表示する。 区別: assertion制御taskが個別assertionの実行を止めない実装では'25: a_deep'が加わり、名前で指定した以外も止める実装では'35: a_other'が消え、$assertonで再開しない実装では'45: a_deep'が消える。",
           "reviewed_on": "2026-10-26",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "061d38ce9c9eebb0d191eb1f78371589762fe6893874e8dd4cfa78719d53143c",
+          "inputs_sha256": "5bf59fc25f74db87e95f1abb5f7d2eb33f45b258986eb96eed0707553a830db0",
           "evidence": [
             {
               "file": "tests/ch16/test_concurrent_assertion_names_and_control.sv",
@@ -183448,7 +183371,7 @@
           "observation": "名前付き a_deep を階層名 ...g_n.a_deep で $assertoff/$asserton して15と45だけ失敗させ、無名の assert property の失敗アクションの %m が g_u を指して無名文がスコープを作らないことを示す。無名文の違反は55にエラーとして報告される。 区別: 無名の同時文が独自スコープを作る実装では %m が g_u より深い名前を出し、階層名で制御できない実装では a_deep が25でも失敗する。報告名が割り当てられない実装では55のエラー行が出ない。",
           "reviewed_on": "2026-10-26",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "061d38ce9c9eebb0d191eb1f78371589762fe6893874e8dd4cfa78719d53143c",
+          "inputs_sha256": "5bf59fc25f74db87e95f1abb5f7d2eb33f45b258986eb96eed0707553a830db0",
           "evidence": [
             {
               "file": "tests/ch16/test_concurrent_assertion_names_and_control.sv",
@@ -183492,7 +183415,7 @@
           "observation": "同じ形のp_unusedとp_used(s_trig時にmatch itemで計数関数を呼ぶsequence |-> 1'b1)のうちp_usedだけをassertする。s_trigが2tickで立ち、assertされたp_usedの関数は2回、どのassertionにも使われないp_unusedの関数は0回呼ばれる。 区別: assertion文で使われないproperty宣言も評価する実装ではp_unusedの関数が呼ばれ'calls through the asserted property 2, through the unused one 0'の0が2になる。",
           "reviewed_on": "2026-10-26",
           "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "061d38ce9c9eebb0d191eb1f78371589762fe6893874e8dd4cfa78719d53143c",
+          "inputs_sha256": "5bf59fc25f74db87e95f1abb5f7d2eb33f45b258986eb96eed0707553a830db0",
           "evidence": [
             {
               "file": "tests/ch16/test_concurrent_assertion_names_and_control.sv",
@@ -183585,6 +183508,27 @@
             {
               "file": "tests/ch16/test_concurrent_assert_actions.expected",
               "contains": "a_pf passes at ticks 1 5; failures at ticks 2 8"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
+          "observation": "系列 completion（start の後のいずれかのクロックで done）の done が来ないまま 7 で終わる実行で、強さを省いた assert と strong(completion) の assert のどちらの評価も終わっておらず、真とも偽とも評価されないので、成功・失敗のどちらのアクションも実行されない。強い方は附属書 F.5.3.2 の Pending、弱い方は Holds で、どちらも失敗ではない。 区別: 終了時に残った strong の義務を失敗として扱う実装では strong failed が出て、終了時に成り立つ弱い評価を成功として扱う実装では weak completed が出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "4e88c9f9544fc05faa70bca2b27da910395041b69aab8059fa2ec28001c0640d",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
+              "contains": "  assert property (@(posedge clock) strong(completion))"
+            },
+            {
+              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
+              "contains": "    $display(\"strong failed\");"
+            },
+            {
+              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.expected",
+              "contains": "end of run at 7"
             }
           ]
         }
@@ -183993,6 +183937,27 @@
               "contains": "u_pf passes 5 45; failures 15 75"
             }
           ]
+        },
+        {
+          "test": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
+          "observation": "assume でも同じ未完了の実行で、強さを省いた assume と strong(...) の assume のどちらも真とも偽とも評価されず、成功・失敗のアクションが実行されない。 区別: 終了時に残った strong の義務を仮定の違反として扱う実装では strong assumption failed が出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "7bf834b8a9a45841aaa1c612195c186ea08f5823fa25358ac3703b9155f70d61",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
+              "contains": "  assume property (@(posedge clk) strong(completion))"
+            },
+            {
+              "file": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv",
+              "contains": "    $display(\"strong assumption failed\");"
+            },
+            {
+              "file": "tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.expected",
+              "contains": "end of run at 7"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -184220,6 +184185,48 @@
             {
               "file": "tests/ch16/test_cover_pass_statements.expected",
               "contains": "cover property pass statement at ticks 2 7 15"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
+          "observation": "cover property の not completion（cover では strong(completion) の否定）と not weak(completion) は、どちらの試行も 7 で終わる時点まで成功した時間ステップを持たないので、成功のアクションを実行しない。 区別: 終了時に成り立つ評価を成功として数え、終了時にアクションを実行する実装では implicit cover matched が出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "bf73ebef13bfad901247d485232cd5d26674b4caecaaa8c2f4017ebd39762088",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
+              "contains": "implicit_negative: cover property (@(posedge clk) not completion)"
+            },
+            {
+              "file": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv",
+              "contains": "weak_negative: cover property (@(posedge clk) not weak(completion))"
+            },
+            {
+              "file": "tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.expected",
+              "contains": "end of run at 7"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace.sv",
+          "observation": "cover property (not strong(completion)) の試行は、7 で終わる時点で附属書 F.5.3.2 の Holds だが、成功した時間ステップがないので、成功のアクションを実行しない。 区別: 終了時に成り立つ評価で成功のアクションを実行する実装では strong cover matched が出る。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "bc956928e0e8cfeb75978417276d4a408b896545937af3c7b279ee66765f4e51",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace.sv",
+              "contains": "strong_negative: cover property (@(posedge clk) not strong(completion))"
+            },
+            {
+              "file": "tests/ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace.sv",
+              "contains": "    $display(\"strong cover matched\");"
+            },
+            {
+              "file": "tests/ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace.expected",
+              "contains": "end of run at 7"
             }
           ]
         }
@@ -209580,10 +209587,10 @@
         },
         {
           "test": "tests/ch19/test_default_sequence_catches_first_unmatched_transition.sv",
-          "observation": "明示遷移が成立するまで違反を出さず、次の一致しない遷移に対するデフォルト遷移ビンの診断を要求する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "363b9a8f723809b2fe4e068f46de2b408556c56babfb5dee9237de3ac3a49a97",
+          "observation": "明示遷移が成立するまで違反を出さず、次の一致しない遷移 2 => 5 に対してデフォルト遷移ビンの実行時エラーを要求する。§19.5.6 はエラーの形を定めないので、エラーがあることだけを確かめる。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "496da4a086dbaead0ad00c4f02404433f07743c78ab42e9c8658787557fba7e4",
           "evidence": [
             {
               "file": "tests/ch19/test_default_sequence_catches_first_unmatched_transition.sv",
@@ -209595,7 +209602,7 @@
             },
             {
               "file": "tests/ch19/test_default_sequence_catches_first_unmatched_transition.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\bunmatched_path\\b)[^\\n]+"
+              "contains": ":expected_stderr_regex: (?i:\\b(?:error|fatal)\\b)"
             },
             {
               "file": "tests/ch19/test_default_sequence_catches_first_unmatched_transition.expected",
@@ -213053,10 +213060,10 @@
       "checks": [
         {
           "test": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
-          "observation": "明示した 1x0z だけがリテラルのビンに入り、式で生じた 1x00 は警告とともに除かれ、ワイルドカードは16値中の4値に一致する。",
-          "reviewed_on": "2026-12-03",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "7f006cabe20486caad1c37b7f4466ab96384721c08b1bc19245e273857cdf1cc",
+          "observation": "ビンの定義に x や z を書いた 1x0z（§19.5.4）だけがリテラルのビンに入り、ソースに x を書かずに 0 除算から x を得た式の値 1x00 は §19.5.7 b) 3) の警告とともに除かれ、ワイルドカードは16値中の4値に一致する。",
+          "reviewed_on": "2026-12-05",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "bb2d036c986d1448a10f1853a087b6fa815ddbc5b88a91d2a0c9c5a4ff9e6fc5",
           "evidence": [
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
@@ -213064,11 +213071,15 @@
             },
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
-              "contains": "bins expression_bin = {4'd2, (4'b1000 | 4'b0x00)}"
+              "contains": "  localparam logic [3:0] UNKNOWN_BIT = 4'b0100 & (4'd1 / 4'd0);"
             },
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
-              "contains": ":expected_stderr_regex: (?m)^(?=[^\\n]*(?i:\\bwarning\\b))(?=[^\\n]*(?:\\bexpression_bin\\b|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\\.sv:22:))[^\\n]+"
+              "contains": "bins expression_bin = {4'd2, (4'b1000 | UNKNOWN_BIT)}"
+            },
+            {
+              "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv",
+              "contains": ":expected_stderr_regex: (?m)^(?=[^\\n]*(?i:\\bwarning\\b))(?=[^\\n]*(?:\\bexpression_bin\\b|test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns\\.sv:37:))[^\\n]+"
             },
             {
               "file": "tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.expected",

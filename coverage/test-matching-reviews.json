@@ -56211,38 +56211,6 @@
       ]
     },
     {
-      "test": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-      "inputs_sha256": "3c512b3ed3394bca6d78a780f26499c37332ffa5ba70bf239e57523002ca68da",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
-      "scope": "Review of the listed requirement observations.",
-      "decisions": [
-        {
-          "requirement_ids": [
-            "SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH"
-          ],
-          "disposition": "partial_observation",
-          "explanation": "系列の後半が来ない状態で終了すると、強さを省略したアサーションは失敗せず、強い系列は失敗する。仮定と他のアサーション文の既定値は検証しない。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "evidence": [
-            {
-              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-              "contains": "assert property (@(posedge clock) completion)"
-            },
-            {
-              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-              "contains": "assert property (@(posedge clock) strong(completion))"
-            },
-            {
-              "file": "tests/ch16/test_assertion_default_strength_at_end_of_trace.sv",
-              "contains": "$display(\"strong failed\");"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "test": "tests/ch38/test_vpi_readonly_callback_observes_latest_nonblocking_value.sv",
       "inputs_sha256": "cdf51e4cc51febe2e6b6bf7b9678d9caf1262231d47515d099c918bb952b7531",
       "reviewed_on": "2026-11-24",
@@ -57867,34 +57835,6 @@
             {
               "file": "tests/ch11/test_stream_unpack_outside_fixed_array_updates_only_in_range_entries.sv",
               "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*(?:\\bstream|\\bunpack|\\bfixed array))(?=[^\\n]*(?:out of bounds|beyond|outside|outside the range|range exceeds|out.of.range))[^\\n]+"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "test": "tests/ch16/test_cover_property_negated_explicit_strong_matches_at_end_of_trace.sv",
-      "inputs_sha256": "c02c5847b4d6c1317d4f5b869dfd21c52ab56ab2605e457c31de35603d2df129",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
-      "scope": "Review of the listed requirement observations.",
-      "decisions": [
-        {
-          "requirement_ids": [
-            "SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH"
-          ],
-          "disposition": "partial_observation",
-          "explanation": "同じ未完了トレースに対する明示した strong の cover を対照にし、暗黙の強さと終了時の cover 評価を切り分ける。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "evidence": [
-            {
-              "file": "tests/ch16/test_cover_property_negated_explicit_strong_matches_at_end_of_trace.sv",
-              "contains": "not strong(completion)"
-            },
-            {
-              "file": "tests/ch16/test_cover_property_negated_explicit_strong_matches_at_end_of_trace.sv",
-              "contains": "#7 $finish;"
             }
           ]
         }

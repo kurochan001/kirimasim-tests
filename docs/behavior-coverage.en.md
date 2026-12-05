@@ -6,19 +6,19 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 100.00%, execution without Ghost 52.38%, execution with Ghost and kirimasim 91.71%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (confirmed): design 99.99%, execution without Ghost 52.38%, execution with Ghost and kirimasim 91.70%. The denominator includes the interpretation reservation and non-coordination. This is the value that is consolidated from the duplicate meaning in the review of the denominator.
 
 
-Requirement coverage (test design): 100.00%. Requirement execution-confirmation rate: 52.38% without Ghost, 91.71% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
+Requirement coverage (test design): 99.99%. Requirement execution-confirmation rate: 52.38% without Ghost, 91.70% with Ghost and kirimasim. The citation of the section and the number of tests are not converted to the coverage of all actions.
 
 - Standard shelf loading: Title of the main text 1–41 and the appendix A–Q, total 1740.
 - The following are the results of the verification and requirement extraction of all the documents: Section 1740/1740 ( 100.00% ), 15846/15846 Citation blocks are classified.
 - The references for the regulations are: Section 1703/1703 ( 100.00% ).
 - Interpretation reservations: 0 argument, 0 section, 0 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1703/1703 heading ( 100.00% ). This is different from the data confirmation rate and the operation coverage rate.
-- The requirement coverage (test design) for registered behaviors is 12332/12332 ( 100.00% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11310/12332 ( 91.71% ).
-- Registered but not tested: 0.
+- The requirement coverage (test design) for registered behaviors is 12331/12332 ( 99.99% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11309/12332 ( 91.70% ).
+- Registered but not tested: 1.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
 
@@ -149,8 +149,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `fourstate-boundaries-20261119d-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:28:09.101257+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 execution checked; 431 entries refer to older inputs.
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 execution checked; 431 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 execution checked; 434 entries refer to older inputs.
+- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 execution checked; 434 entries refer to older inputs.
 - `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 execution checked; 37 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
@@ -160,7 +160,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9996/12332 execution checked; 3 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9990/12332 execution checked; 11 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-stacktrace-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.209496+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -190,10 +190,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
+- `issues-132-134-20261205-kirimasim-c738e43d.json`: `kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401` / `2026-12-05T07:55:31.919050+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-vectored-qualification-20261204.json`: `kirimasim 0.4.0 (commit e8812898f6c5), built with AppleClang 21.0.0.21000401` / `2026-12-03T22:58:40.824716+00:00` / 3474/12332 execution checked; 3 entries refer to older inputs.
+- `kirimasim-vectored-qualification-20261204.json`: `kirimasim 0.4.0 (commit e8812898f6c5), built with AppleClang 21.0.0.21000401` / `2026-12-03T22:58:40.824716+00:00` / 3474/12332 execution checked; 11 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -213,9 +215,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-ac-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.038257+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.923225+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.918941+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
@@ -489,9 +491,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-e-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:51:48.684487+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.377574+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-e-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.372608+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-f-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:53:38.810927+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-f-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.448552+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-f-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.533956+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-f-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:53:38.810927+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-f-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.448552+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-f-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.533956+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-g-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:46.299275+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-g-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828463+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-g-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828516+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -711,11 +713,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `sv2023-thin-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:24:39.791096+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:04.136848+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:22.711190+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.850471+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.923260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.426871+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.427849+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
+- `target-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.850471+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `target-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.923260+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `target-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.426871+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `target-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.427849+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.582144+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `task-dpi-linkage-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.545932+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -1742,7 +1744,7 @@ The number of items is the investigation status of the article by heading. This 
 - 13 Tasks and functions (subroutines): no interpretation reservation 20/20, registration 124, test support 124.
 - 14 Clocking blocks: no interpretation reservation 19/19, registration 87, test support 87.
 - 15 Interprocess synchronization and communication: no interpretation reservation 27/27, registration 88, test support 88.
-- 16 Assertions: No interpretation reservation 82/82, registration 557, test support 557.
+- 16 Assertions: No interpretation reservation 82/82, registration 557, test support 556.
 - 17 Checkers: No interpretation reservations 13/13, registration 81, test support 81.
 - 18 Constrained random value generation: 58/58 without pending interpretation issues, 323 registered, 323 mapped to tests.
 - 19 Functional coverage: no interpretation reservation 34/34, registration 276, test support 276.
@@ -42538,7 +42540,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.12.2-EXTRACT-IMPLICIT-STRENGTH
 
-`16.12.2` / `normal` / Execution confirmed
+`16.12.2` / `normal` / No mapped test
 
 An unqualified sequence property is weak in assert property and assume property, and strong in other assertion statements.
 
@@ -42546,9 +42548,6 @@ Acceptance criterion: An unqualified sequence property is weak in assert propert
 
 Normative role: `definition`。
 
-- [test_assertion_default_strength_at_end_of_trace.sv](../tests/ch16/test_assertion_default_strength_at_end_of_trace.sv): Checks that an implicit assertion does not report a failure on the incomplete sequence while the explicit strong assertion fails.
-- [test_assume_property_defaults_to_weak_at_end_of_trace.sv](../tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv): Gives both assumptions the same sequence with no completion before the final clock and observes only the explicit strong failure.
-- [test_cover_property_defaults_to_strong_under_property_negation.sv](../tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv): Exposes the implicit strong semantics in cover by negating the incomplete sequence and comparing it with the negation of explicit weak.
 
 ### SV2023-16.12.2-EXTRACT-NO-EMPTY-PROPERTY
 
@@ -44128,6 +44127,7 @@ Acceptance criterion: Enabled concurrent assert pass actions execute on true, fa
 Normative role: `mandatory`。
 
 - [test_concurrent_assert_actions.sv](../tests/ch16/test_concurrent_assert_actions.sv): disable iff (rst) go |-\> x's a_pf is a pass statement, and the failed statement records its tick number n. Pass with tick1 (true) and 5 (vacuous true), fail with 2 and 8 (false), and neither 3 (false input) nor 4 (true input) of rst = 1 are executed. The tick6 (true) and 7 (false) in $assertpassoff / $assertfailoff are not executed either. Distinguishing observation: an implementation that performs pass/fail with disabled evaluation adds 3/4 to either column, and an implementation that ignores the action control adds 6/7. 'a_pf passes at ticks 1 5; failures at ticks 2 8' changes.
+- [test_assertion_default_strength_at_end_of_trace.sv](../tests/ch16/test_assertion_default_strength_at_end_of_trace.sv) : In a run that ends at 7 before done of the sequence completion (done at some clock after start) arrives, neither the assert without a strength nor the assert of strong(completion) has finished its evaluation; neither is evaluated to be true or false, so neither the pass nor the fail action runs. The strong one is Pending in Annex F.5.3.2 and the weak one Holds; neither is a failure. Distinguishing observation: An implementation that treats a strong obligation left at the end as a failure prints strong failed, and one that treats a weak evaluation that holds at the end as a success prints weak completed.
 
 ### SV2023-16.14.1-EXTRACT-ASSERT-DEFAULT
 
@@ -44248,6 +44248,7 @@ Acceptance criterion: Simulation shall check assumed properties and report viola
 Normative role: `mandatory`。
 
 - [test_assume_property_actions.sv](../tests/ch16/test_assume_property_actions.sv): disable iff (rst) go |-\> x's assume u_pf records the time in pass and fail statements, and passes in true 5 and vacuous true 45 and fails in false 15 and 75 (checked and reported in simulation). Failure of 15 in u_def without an else (line 41) is reported as an error. Distinguishing observation: Not checking assume, treating it solely as an environment constraint, leaves 'u_pf passes 5 45; failures 15 75' empty and fails the 41-line stderr regex condition. The expected line changes even in the pass/fail implementation.
+- [test_assume_property_defaults_to_weak_at_end_of_trace.sv](../tests/ch16/test_assume_property_defaults_to_weak_at_end_of_trace.sv) : For assume, in the same unfinished run, neither the assume without a strength nor the assume of strong(...) is evaluated to be true or false, and no pass or fail action runs. Distinguishing observation: An implementation that treats a strong obligation left at the end as a violated assumption prints strong assumption failed.
 
 ### SV2023-16.14.3-EXTRACT-COVER-ACTION-CONTENT
 
@@ -44320,6 +44321,8 @@ Acceptance criterion: Enabled cover property pass actions execute once per succe
 Normative role: `mandatory`。
 
 - [test_cover_pass_statements.sv](../tests/ch16/test_cover_pass_statements.sv): cover property (disable iff (rst) a ## \[ 1:3 \] b) pass statements record n (k with the kth tick) increasing by NBA. 3 times match 1 successful ticks 2 only 1 times in the initial attempt, 6 initials 7 1 times (before being invalidated by the next rst), 12 in $assertpassoff is not executed, and 15 is executed after $assertpasson. Distinguishing observation: The following appear in 'cover property pass statement at ticks 2 7 15': 3/4 if execution occurs multiple times per attempt; k-1 (actual output of 1 6 14 and Verilator 5.052) if execution occurs before NBA; and 12 if action control is ignored.
+- [test_cover_property_defaults_to_strong_under_property_negation.sv](../tests/ch16/test_cover_property_defaults_to_strong_under_property_negation.sv) : For cover property, neither not completion (in a cover, the negation of strong(completion)) nor not weak(completion) has an attempt that succeeded in a time step before the run ends at 7 , so neither runs its pass action. Distinguishing observation: An implementation that counts an evaluation that holds at the end as a success and runs the action at the end prints implicit cover matched.
+- [test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace.sv](../tests/ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace.sv) : The attempt of cover property (not strong(completion)) Holds in the sense of Annex F.5.3.2 when the run ends at 7 , but it has no time step in which it succeeded, so the pass action does not run. Distinguishing observation: An implementation that runs the pass action for an evaluation that holds at the end prints strong cover matched.
 
 ### SV2023-16.14.3-EXTRACT-SEQUENCE-COUNT-EQUIVALENCE
 
@@ -51003,7 +51006,7 @@ Acceptance criterion: A default bin catches values outside defined bins; default
 Normative role: `definition`。
 
 - [test_default_coverpoint_bins_count_only_other_values.sv](../tests/ch19/test_default_coverpoint_bins_count_only_other_values.sv): Sample both listed values before checking for a diagnostic from the default value bin on a value outside the listed set.
-- [test_default_sequence_catches_first_unmatched_transition.sv](../tests/ch19/test_default_sequence_catches_first_unmatched_transition.sv): Complete the listed transition without a violation and require the default transition bin to diagnose the next unmatched transition.
+- [test_default_sequence_catches_first_unmatched_transition.sv](../tests/ch19/test_default_sequence_catches_first_unmatched_transition.sv) : No violation is reported until the explicit transition completes, and the default sequence bin has to issue a run-time error for the next unmatched transition 2 = \> 5 . § 19.5.6 does not fix the form of the error, so only its presence is checked.
 
 ### SV2023-19.5-EXTRACT-GROUP-EXPRESSION-VARIABLES
 
@@ -51890,7 +51893,7 @@ Acceptance criterion: bins b = {4'b1x0z}; produces no x/z warning, is not remove
 
 Normative role: `definition`。
 
-- [test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv](../tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv): Only the explicit 1x 0z sample enters the literal bin, the computed 1x 00 element is warned and excluded, and the wildcard matches 4 inputs among all 16 binary values.
+- [test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv](../tests/ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns.sv) : Only 1x 0z, written with x and z in the bin definition (§ 19.5.4 ), goes into the literal bin; the value 1x 00 of an expression that gets its x from a division by 0 , with no x in its text, is dropped with the warning of § 19.5.7 b) 3 ), and the wildcard bin matches 4 of the 16 values.
 - [test_cg_four_state_literal_wildcard_enum.sv](../tests/ch19/test_cg_four_state_literal_wildcard_enum.sv): The explicit four-state transition bin is covered when the exact transition occurs, and the wildcard bin ignores samples containing unknown bits.
 - [test_cg_bins_value_resolution.sv](../tests/ch19/test_cg_bins_value_resolution.sv): Signed and unsigned ranges retain their representable intersections, with no wrapping of the values outside the effective type.
 

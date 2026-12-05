@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_concurrent_assertion_names_and_control.expected
-:expected_stderr_regex: (?i)\A(?=[\s\S]*error[^\n]*test_concurrent_assertion_names_and_control\.sv:56:)
+:expected_stderr_regex: (?im)^(?=[^\n]*error)(?=[^\n]*test_concurrent_assertion_names_and_control\.sv:59:)[^\n]+
 */
 // IEEE 1800-2023 §16.14: a property on its own is never evaluated for
 // checking; only an assertion statement makes it so. A concurrent assertion
@@ -24,8 +24,11 @@
 // its own. $assertoff(0, ...g_n.a_deep) between 15 and 25 and $asserton
 // between 25 and 35 switch off only a_deep: it fails at 15 and 45 but not at
 // 25, while a_other in the same block fails at 35. The unnamed assertion
-// without else at line 56 fails at 55 and has to be reported with an error
-// (§20.10); the wording of the message is not compared. Icarus Verilog 13.0
+// without else at line 59 fails at 55 and has to be reported with an error
+// (§20.10); the wording of the message and the order of its parts are not
+// compared, as §20.10 lists the information but not its order: one line of
+// the messages has to name an error and line 59. Until 2026-12-05 the error
+// had to come before the location. Icarus Verilog 13.0
 // does not support these assertions. The 5.052 release of Verilator gives
 // the other lines but never calls the function of the match item.
 

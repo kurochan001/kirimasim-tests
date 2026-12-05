@@ -6,7 +6,7 @@
 
 [Requirement-coverage aggregation](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](../coverage/test-matching/) / [Content check errors](existing-test-matching-review-20261022.en.md)
 
-The reference candidates are listed from the citation section for all 23096 tests. The test which has registered the demand response based on stimulus and expected result is 7445 tests, and the test which is not registered is 15651 tests.
+The reference candidates are listed from the citation section for all 23096 tests. The test which has registered the demand response based on stimulus and expected result is 7446 tests, and the test which is not registered is 15650 tests.
 
 The mapping based on the verification content of all tests is not complete. The list of candidates is an automatic process and does not represent approval of the match. The number of registered units is the number of units that correspond to at least one requirement, and not the number of completed verification of each test. Multiple observations of one test and the response of another test verifying the same requirement are recorded in sequence.
 
@@ -28,12 +28,12 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 
 ## Reasons for retention of response
 
-1495 The range and judgment of the present paper were recorded in [Review judgement table](../coverage/test-matching-reviews.json). This is a record of the scope-limited judgments, not the number of completed reviews of the whole test. This information is not used as information for the corresponding registration or to increase the operation coverage rate. Checks the input hash, the string base, and the request ID, preventing the reuse of the decision after the change.
+1493 The range and judgment of the present paper were recorded in [Review judgement table](../coverage/test-matching-reviews.json). This is a record of the scope-limited judgments, not the number of completed reviews of the whole test. This information is not used as information for the corresponding registration or to increase the operation coverage rate. Checks the input hash, the string base, and the request ID, preventing the reuse of the decision after the change.
 
 - `citation_refinement` : 191 item.
 - `compound_requirement` : 176 item.
 - `oracle_issue` : 241 item.
-- `partial_observation` : 2294 item.
+- `partial_observation` : 2292 item.
 
 <a id="章別の登録状況"></a>
 
@@ -52,7 +52,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch13 : All 812 tests, registered 177 tests, unregistered 635 tests.
 - ch14 : All 174 tests, registered 79 tests, unregistered 95 tests.
 - ch15 : All 218 tests, registered 64 tests, unregistered 154 tests.
-- ch16 : All 885 tests, registered 629 tests, unregistered 256 tests.
+- ch16 : All 885 tests, registered 630 tests, unregistered 255 tests.
 - ch17 : All 142 tests, registered 87 tests, unregistered 55 tests.
 - ch18 : All 303 tests, registered 211 tests, unregistered 92 tests.
 - ch19 : All 260 tests, registered 190 tests, unregistered 70 tests.

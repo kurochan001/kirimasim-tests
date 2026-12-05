@@ -9,8 +9,16 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_default_sequence_catches_first_unmatched_transition.expected
-:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\bunmatched_path\b)[^\n]+
+:expected_stderr_regex: (?i:\b(?:error|fatal)\b)
 */
+// IEEE 1800-2023 §19.5.2, §19.5.6: default sequence collects every
+// transition that no other transition bin covers, and an illegal transition
+// bin issues a run-time error when such a transition occurs. 1 => 2 is the
+// bin known_path; 2 => 5 matches no other bin, so it is caught by
+// unmatched_path and the run reports an error. The standard does not fix the
+// form of the run-time error, such as the name of the bin in it, so the
+// messages of the run are checked only for an error. Until 2026-12-05 the
+// test required the name unmatched_path in the error line.
 `timescale 1ns/1ns
 module test_default_sequence_catches_first_unmatched_transition;
   bit [2:0] value;

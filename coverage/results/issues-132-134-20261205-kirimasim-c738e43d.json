@@ -1,0 +1,53 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.4.1 (commit c738e43d910d), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch16/test_assertion_default_strength_at_end_of_trace": {
+   "status": "pass",
+   "inputs_sha256": "4e88c9f9544fc05faa70bca2b27da910395041b69aab8059fa2ec28001c0640d"
+  },
+  "ch16/test_assume_property_defaults_to_weak_at_end_of_trace": {
+   "status": "pass",
+   "inputs_sha256": "7bf834b8a9a45841aaa1c612195c186ea08f5823fa25358ac3703b9155f70d61"
+  },
+  "ch16/test_concurrent_assertion_names_and_control": {
+   "status": "pass",
+   "inputs_sha256": "5bf59fc25f74db87e95f1abb5f7d2eb33f45b258986eb96eed0707553a830db0"
+  },
+  "ch16/test_cover_property_defaults_to_strong_under_property_negation": {
+   "status": "pass",
+   "inputs_sha256": "bf73ebef13bfad901247d485232cd5d26674b4caecaaa8c2f4017ebd39762088"
+  },
+  "ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace": {
+   "status": "pass",
+   "inputs_sha256": "bc956928e0e8cfeb75978417276d4a408b896545937af3c7b279ee66765f4e51"
+  },
+  "ch19/test_cg_bins_value_resolution": {
+   "status": "pass",
+   "inputs_sha256": "d59565be76fa6dda1cdcaa226d297003357ca8c46ae5fd92a18dfc1f6aa30866"
+  },
+  "ch19/test_cg_four_state_literal_wildcard_enum": {
+   "status": "pass",
+   "inputs_sha256": "3c612de15f2c5e1354a92319cfe9d45d7be1079f18e74291e35759e045cf288d"
+  },
+  "ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns": {
+   "status": "fail",
+   "reason": "output differs: line 2 is 'different unknown positions=50.00', expected 'different unknown positions=0.00'",
+   "inputs_sha256": "bb2d036c986d1448a10f1853a087b6fa815ddbc5b88a91d2a0c9c5a4ff9e6fc5"
+  },
+  "ch19/test_default_coverpoint_bins_count_only_other_values": {
+   "status": "pass",
+   "inputs_sha256": "5fc28961625402009b6fbb30463e0538f4b9d634bf60b7181d998678cca17265"
+  },
+  "ch19/test_default_sequence_catches_first_unmatched_transition": {
+   "status": "fail",
+   "reason": "no message matches '(?i:\\\\b(?:error|fatal)\\\\b)'",
+   "inputs_sha256": "496da4a086dbaead0ad00c4f02404433f07743c78ab42e9c8658787557fba7e4"
+  }
+ },
+ "generated_at": "2026-12-05T07:55:31.919050+00:00",
+ "runner_sha256": "d5a008019e808a687dc2cba7213a5ded4600ee31bff4ff0d23cd48b2afc572d9",
+ "runner_changed": false,
+ "configuration": {}
+}

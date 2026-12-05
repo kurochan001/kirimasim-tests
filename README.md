@@ -315,13 +315,13 @@ The requirement denominator is **12,332 requirements**: those that the
 merging duplicate rows, with 34 rows that mixed an accepted and a rejected form
 each split in two with the owner's approval. The [history](docs/history.md)
 records how the denominator changed. The reviewer was an AI, not an independent human.
-Design coverage is **100.00% (12,332/12,332)**.
+Design coverage is **99.99% (12,331/12,332)**; the one unmapped row is the default strength of 16.12.2, which the action statements of a finite run cannot show (see the [history](docs/history.md)).
 Execution coverage from the saved `coverage/results/` evidence of the tools
 anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
 **52.38% (6,459/12,332)**.
 Of these rows, 6,167 are confirmed by a simulator and 292 by formal checks alone, which run no simulator.
-With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.71% (11,310/12,332).
-Clauses 1 to 40 have 100.00% (9,499/9,499) design coverage.
+With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.70% (11,309/12,332).
+Clauses 1 to 40 have 99.99% (9,498/9,499) design coverage.
 See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
 measurement inputs and denominator.
 The full existing-test semantic review is still incomplete.
