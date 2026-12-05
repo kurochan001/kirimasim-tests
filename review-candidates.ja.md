@@ -8,11 +8,11 @@
 
 | シミュレータ | 版 | 時刻 | スイートのコミット |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e)` | 2026-12-05T02:33:54Z | `473402c9` |
-| Verilator | `Verilator 5.055 devel rev v5.054-531-gd246a9d5` | 2026-12-05T02:33:54Z | `473402c9` |
-| kirimasim | `kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0` | 2026-12-05T02:33:54Z | `473402c9` |
-| Lyra | `Lyra (commit e3ccc7d10c7a)` | 2026-12-05T02:33:54Z | `473402c9` |
-| Ghost | `private build 932d5087f19e` | 2026-12-05T02:33:54Z | `473402c9` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706)` | 2026-12-05T05:08:22Z | `473402c9` |
+| Verilator | `Verilator 5.055 devel rev v5.054-536-ged8c2485` | 2026-12-05T05:08:22Z | `473402c9` |
+| kirimasim | `kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0` | 2026-12-05T05:08:22Z | `473402c9` |
+| Lyra | `Lyra (commit a23206c634bc)` | 2026-12-05T05:08:22Z | `473402c9` |
+| Ghost | `private build d27fe685b1bf` | 2026-12-05T05:08:22Z | `473402c9` |
 
 ## 件数
 
@@ -343,7 +343,7 @@
 | [`ch18/test_rand_mode_inactive_handle`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch18/test_rand_mode_inactive_handle.sv) | `contested` | `unresolved` | `Ik Vk Kp Lp Gp` |
 | [`ch18/test_randomize_callback_override`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch18/test_randomize_callback_override.sv) | `contested` | `unresolved` | `Ik Vk Kp Lp Gp` |
 | [`ch19/test_cg_four_state_literal_wildcard_enum`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch19/test_cg_four_state_literal_wildcard_enum.sv) | `contested` | `unresolved` | `Ik Vk Kp Lf Gp` |
-| [`ch19/test_cg_option_levels_readback`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch19/test_cg_option_levels_readback.sv) | `contested` | `unresolved` | `Ik Vk Ku Lp Gp` |
+| [`ch19/test_cg_option_levels_readback`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch19/test_cg_option_levels_readback.sv) | `contested` | `unresolved` | `Ik Vk Kp Lp Gp` |
 | [`ch20/test_pla_all_forms`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch20/test_pla_all_forms.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp` |
 | [`ch20/test_pla_sync_snapshot_versus_async_update`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch20/test_pla_sync_snapshot_versus_async_update.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp` |
 | [`ch21/test_fwrite_unformatted_aggregates`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch21/test_fwrite_unformatted_aggregates.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp` |

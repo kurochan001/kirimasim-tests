@@ -1,28 +1,28 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e)",
-   "time": "2026-12-05T02:33:54Z",
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706)",
+   "time": "2026-12-05T05:08:22Z",
    "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-531-gd246a9d5",
-   "time": "2026-12-05T02:33:54Z",
+   "version": "Verilator 5.055 devel rev v5.054-536-ged8c2485",
+   "time": "2026-12-05T05:08:22Z",
    "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f"
   },
   "kirimasim": {
-   "version": "kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0",
-   "time": "2026-12-05T02:33:54Z",
+   "version": "kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0",
+   "time": "2026-12-05T05:08:22Z",
    "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f"
   },
   "lyra": {
-   "version": "Lyra (commit e3ccc7d10c7a)",
-   "time": "2026-12-05T02:33:54Z",
+   "version": "Lyra (commit a23206c634bc)",
+   "time": "2026-12-05T05:08:22Z",
    "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f"
   },
   "ghost": {
-   "version": "private build 932d5087f19e",
-   "time": "2026-12-05T02:33:54Z",
+   "version": "private build d27fe685b1bf",
+   "time": "2026-12-05T05:08:22Z",
    "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f"
   }
  },
@@ -1228,7 +1228,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
+    "kirimasim": "pass",
     "lyra": "pass",
     "ghost": "pass"
    }

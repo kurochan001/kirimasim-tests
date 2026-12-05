@@ -6,8 +6,8 @@
 
 | シミュレータ | 実行した版 | 実行（UTC） | スイート | 挙げられたテスト | まだ異なる | 一致した | 未実行 |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e) | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 254 | 208 | 46 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-531-gd246a9d5 | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 649 | 560 | 89 | 0 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706) | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 254 | 208 | 46 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-536-ged8c2485 | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 649 | 559 | 90 | 0 |
 
 挙げられたテストは、シミュレータごとに各テストを1回数えます。パターンと「一覧で確かめること」の項目は、この数に含みません。
 
@@ -299,7 +299,7 @@
 
 ## Verilator
 
-### 一致した (89)
+### 一致した (90)
 
 | テスト | 一覧の項目 |
 | --- | --- |
@@ -364,6 +364,7 @@
 | [`ch6/test_net_wor`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_net_wor.sv) | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#結果-1) |
 | [`ch6/test_real_unary_minus_zero_keeps_sign`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_real_unary_minus_zero_keeps_sign.sv) | [realの負のゼロ（2026-12-01）](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#realの負のゼロ2026-12-01) |
 | [`ch6/test_string_atoi`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_atoi.sv) | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#結果-1) |
+| [`ch6/test_string_methods_on_array_elements_and_structure_members`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv) | [配列の要素と構造体のメンバーへの文字列メソッド（2026-12-02）](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#配列の要素と構造体のメンバーへの文字列メソッド2026-12-02) |
 | [`ch6/test_type_matching_rules_by_type_compare`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_type_matching_rules_by_type_compare.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#verilator-5052-結果) |
 | [`ch7/test_illegal_packed_array_of_real`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_illegal_packed_array_of_real.sv) | [Verilator 5.052 › 受け入れる違法デザイン](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#受け入れる違法デザイン-1) |
 | [`ch7/test_illegal_packed_array_range_real_bound`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_illegal_packed_array_range_real_bound.sv) | [固定版をVerilator 5.054へ移す間（2026-11-14から）](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#固定版をverilator-5054へ移す間2026-11-14から) |
@@ -409,7 +410,7 @@
 | `gen/ch35/test_gen_cross_dpi_nba_*_65_*` | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#結果-1) | 6 | 2 | 4 | 0 |
 | `gen/ch4/test_gen_sched_*_{strobe,monitor}_*` | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#結果-1) | 192 | 192 | 0 | 0 |
 
-### まだ異なる (560)
+### まだ異なる (559)
 
 <details>
 <summary>テストの一覧</summary>
@@ -836,7 +837,6 @@
 | [`ch6/test_string_ato_integer_scan_rules`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_ato_integer_scan_rules.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#verilator-5052-結果) |
 | [`ch6/test_string_atoi_2`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_atoi_2.sv) | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#結果-1) |
 | [`ch6/test_string_getc_index_rules`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_getc_index_rules.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#verilator-5052-結果) |
-| [`ch6/test_string_methods_on_array_elements_and_structure_members`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv) | [配列の要素と構造体のメンバーへの文字列メソッド（2026-12-02）](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#配列の要素と構造体のメンバーへの文字列メソッド2026-12-02) |
 | [`ch7/test_array_invalid_index_read_aggregates`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_array_invalid_index_read_aggregates.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#verilator-5052-結果) |
 | [`ch7/test_array_invalid_index_read_chandle`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_array_invalid_index_read_chandle.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#verilator-5052-結果) |
 | [`ch7/test_array_invalid_index_read_handles_real_string`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_array_invalid_index_read_handles_real_string.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.ja.md#verilator-5052-結果) |

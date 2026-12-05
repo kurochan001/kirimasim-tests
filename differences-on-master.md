@@ -6,8 +6,8 @@ The [list of differences](https://github.com/kurochan001/kirimasim-tests/blob/47
 
 | Simulator | Version of the run | Run (UTC) | Suite | Named tests | Still differ | Now match | Not run |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e) | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 254 | 208 | 46 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-531-gd246a9d5 | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 649 | 560 | 89 | 0 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706) | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 254 | 208 | 46 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-536-ged8c2485 | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 649 | 559 | 90 | 0 |
 
 Named tests counts each test once per simulator. Patterns and the items under "To check in the list" are not in these counts.
 
@@ -299,7 +299,7 @@ The tests whose names match the pattern; the item may narrow them.
 
 ## Verilator
 
-### Now match (89)
+### Now match (90)
 
 | Test | Item of the list |
 | --- | --- |
@@ -364,6 +364,7 @@ The tests whose names match the pattern; the item may narrow them.
 | [`ch6/test_net_wor`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_net_wor.sv) | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#results-1) |
 | [`ch6/test_real_unary_minus_zero_keeps_sign`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_real_unary_minus_zero_keeps_sign.sv) | [Negative zero of a real (2026-12-01)](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#negative-zero-of-a-real-2026-12-01) |
 | [`ch6/test_string_atoi`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_atoi.sv) | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#results-1) |
+| [`ch6/test_string_methods_on_array_elements_and_structure_members`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv) | [String methods on array elements and structure members (2026-12-02)](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#string-methods-on-array-elements-and-structure-members-2026-12-02) |
 | [`ch6/test_type_matching_rules_by_type_compare`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_type_matching_rules_by_type_compare.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5052-results) |
 | [`ch7/test_illegal_packed_array_of_real`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_illegal_packed_array_of_real.sv) | [Verilator 5.052 › Illegal designs that it accepts](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#illegal-designs-that-it-accepts-1) |
 | [`ch7/test_illegal_packed_array_range_real_bound`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_illegal_packed_array_range_real_bound.sv) | [Verilator 5.054 while the pin moves (from 2026-11-14)](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5054-while-the-pin-moves-from-2026-11-14) |
@@ -409,7 +410,7 @@ The tests whose names match the pattern; the item may narrow them.
 | `gen/ch35/test_gen_cross_dpi_nba_*_65_*` | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#results-1) | 6 | 2 | 4 | 0 |
 | `gen/ch4/test_gen_sched_*_{strobe,monitor}_*` | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#results-1) | 192 | 192 | 0 | 0 |
 
-### Still differ (560)
+### Still differ (559)
 
 <details>
 <summary>The tests</summary>
@@ -836,7 +837,6 @@ The tests whose names match the pattern; the item may narrow them.
 | [`ch6/test_string_ato_integer_scan_rules`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_ato_integer_scan_rules.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5052-results) |
 | [`ch6/test_string_atoi_2`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_atoi_2.sv) | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#results-1) |
 | [`ch6/test_string_getc_index_rules`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_getc_index_rules.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5052-results) |
-| [`ch6/test_string_methods_on_array_elements_and_structure_members`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv) | [String methods on array elements and structure members (2026-12-02)](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#string-methods-on-array-elements-and-structure-members-2026-12-02) |
 | [`ch7/test_array_invalid_index_read_aggregates`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_array_invalid_index_read_aggregates.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5052-results) |
 | [`ch7/test_array_invalid_index_read_chandle`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_array_invalid_index_read_chandle.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5052-results) |
 | [`ch7/test_array_invalid_index_read_handles_real_string`](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/tests/ch7/test_array_invalid_index_read_handles_real_string.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/simulator-differences.md#verilator-5052-results) |

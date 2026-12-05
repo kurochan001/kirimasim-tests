@@ -2337,8 +2337,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build 932d5087f19e。
-- 実行日時: 2026-12-05T00:48:50.686560+00:00。
+- 環境: private build d27fe685b1bf。
+- 実行日時: 2026-12-05T03:20:34.972035+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2897,8 +2897,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e)。
-- 実行日時: 2026-12-05T00:30:44.725173+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706)。
+- 実行日時: 2026-12-05T02:53:42.523327+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3457,8 +3457,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0。
-- 実行日時: 2026-12-05T00:54:30.560188+00:00。
+- 環境: kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0。
+- 実行日時: 2026-12-05T03:32:35.593070+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3815,10 +3815,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 3/6。
   - ケース状態: pass=21, fail=0, known=0, unsupported=6, stale=0, not_run=0。
 - container_coverage_sampling:
-  - 2因子の合格確認済み組合せ: 136/172。
-  - 3因子の合格確認済み組合せ: 33/79。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=10, fail=0, known=0, unsupported=23, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 172/172。
+  - 3因子の合格確認済み組合せ: 79/79。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 151/151。
   - 3因子の合格確認済み組合せ: 92/92。
@@ -4017,8 +4017,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit e3ccc7d10c7a)。
-- 実行日時: 2026-12-05T02:20:22.486842+00:00。
+- 環境: Lyra (commit a23206c634bc)。
+- 実行日時: 2026-12-05T05:07:52.890004+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4577,8 +4577,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-531-gd246a9d5。
-- 実行日時: 2026-12-05T02:19:30.632916+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-536-ged8c2485。
+- 実行日時: 2026-12-05T03:56:21.420123+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。

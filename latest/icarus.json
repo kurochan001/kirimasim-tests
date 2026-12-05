@@ -1,9 +1,9 @@
 {
  "name": "Icarus Verilog",
- "version": "Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e)",
- "time": "2026-12-05T02:33:54Z",
+ "version": "Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706)",
+ "time": "2026-12-05T05:08:22Z",
  "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "known",
   "ch10/test_adder_edge_cases": "pass",

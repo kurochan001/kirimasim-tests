@@ -4,7 +4,7 @@
 
 The [nightly workflow](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml) of [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) writes this branch. Each night it runs the simulation tests on `main` with each simulator, adds the results to `history.json` and draws the charts below. The suite total includes formal-only tests. Each simulator row counts simulation tests. Local runs can also be imported and are marked `local`. A test matches when its output and specified checks agree with the expected result, or an illegal design is rejected with the required diagnostic; see the suite's README for what each status means.
 
-Latest run: 2026-12-05 02:33 UTC, suite commit [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f), 23062 tests, [workflow run](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154).
+Latest run: 2026-12-05 05:08 UTC, suite commit [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f), 23062 tests, [workflow run](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001).
 
 ## Latest results per simulator
 
@@ -14,79 +14,51 @@ A green workflow does not mean every test passed: [why Differ can remain](https:
 
 | Simulator | Version | Run (UTC) | Suite | Source | Match | Differ | Known differences | Unsupported |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e) | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 12355 (54.2%) | 21 | 10417 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-531-gd246a9d5 | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 11704 (51.3%) | 29 | 11060 | 0 |
-| kirimasim | kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0 | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 18457 (81.0%) | 221 | 1 | 4114 |
-| Lyra | Lyra (commit e3ccc7d10c7a) | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 19389 (85.1%) | 1194 | 0 | 2210 |
-| Ghost | private build 932d5087f19e | 2026-12-05 02:33 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 22763 (99.9%) | 3 | 0 | 27 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706) | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 12355 (54.2%) | 21 | 10417 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-536-ged8c2485 | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 11706 (51.4%) | 29 | 11058 | 0 |
+| kirimasim | kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0 | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 18524 (81.3%) | 219 | 1 | 4049 |
+| Lyra | Lyra (commit a23206c634bc) | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 19390 (85.1%) | 1193 | 0 | 2210 |
+| Ghost | private build d27fe685b1bf | 2026-12-05 05:08 | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | nightly | 22763 (99.9%) | 3 | 0 | 27 |
 
 Ghost is an unidentified simulator taking part before its public debut. For now, only its test results step out from behind the curtain. Its name, source and build logs remain private; build IDs are executable hashes.
 
-![Tests that match their expected results](charts/overview.svg?v=20261205T023354)
+![Tests that match their expected results](charts/overview.svg?v=20261205T050822)
 
-![Share of the tests that match](charts/rate.svg?v=20261205T023354)
+![Share of the tests that match](charts/rate.svg?v=20261205T050822)
 
 ## Changes in the latest run
 
 Tests that match now but did not in the previous run of the same simulator, and tests that matched then but do not now. Tests added to the suite are counted in the table above.
 
-### Icarus Verilog
-
-Newly match (24): `ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu`, `ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices`, `ch25/test_illegal_continuous_drive_through_virtual_interface`, `ch25/test_illegal_virtual_interface_assigned_integer`, `ch25/test_illegal_virtual_interface_assigned_other_interface`, `ch25/test_illegal_virtual_interface_compared_other_interface`, `ch25/test_illegal_virtual_interface_component_in_continuous_assign`, `ch25/test_illegal_virtual_interface_procedural_net_write`, `ch25/test_illegal_virtual_interface_relational_operator`, `ch25/test_sv_virtual_if`, `ch25/test_virtual_interface`, `ch25/test_virtual_interface_2`, `ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies`, `ch25/test_virtual_interface_null`, `ch25/test_virtual_interface_null_component_access_fatal`, `ch25/test_virtual_interface_signal_access`, `ch25/test_virtual_intf_edge_cases`, `gen/ch25/test_gen_cross_vif_class_1_bit_full_a_shallow_copy_method`, `gen/ch25/test_gen_cross_vif_class_1_bit_full_b_alias_source_property`, `gen/ch25/test_gen_cross_vif_class_1_logic_full_a_alias_source_property`, `gen/ch25/test_gen_cross_vif_class_33_bit_full_a_shallow_source_method`, `gen/ch25/test_gen_cross_vif_class_33_bit_full_b_alias_copy_property`, `gen/ch25/test_gen_cross_vif_class_8_bit_full_a_shallow_copy_property`, `gen/ch25/test_gen_cross_vif_class_8_logic_full_a_alias_source_property`
-
-No longer match (5):
-
-- `ch25/test_illegal_virtual_interface_as_union_member`: known difference — no error matches 'test_illegal_virtual_interface_as_union_member\\.sv:33:'
-- `ch25/test_illegal_virtual_interface_with_interface_port`: known difference — the design was accepted, but it is illegal
-- `ch25/test_illegal_virtual_interface_with_outside_reference`: known difference — the design was accepted, but it is illegal
-- `ch6/test_illegal_continuous_assign_reads_dynamic_element`: known difference — no error matches 'test_illegal_continuous_assign_reads_dynamic_element\\.sv:23:'; the first is: 1 error(s) during elaboration.
-- `ch6/test_illegal_continuous_assign_reads_queue_element`: known difference — no error matches 'test_illegal_continuous_assign_reads_queue_element\\.sv:26:'; the first is: 1 error(s) during elaboration.
-
 ### Verilator
 
-Newly match (12): `gen/ch11/test_gen_cross_index_w129_z_a_b_u_before_known`, `gen/ch11/test_gen_cross_index_w65_n_a_b_s_before_known`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w1_signed`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w1_unsigned`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w32_signed`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w32_unsigned`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w33_signed`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w33_unsigned`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w8_signed`, `gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w8_unsigned`, `gen/ch7/test_gen_cross_qref_w32_b_u_l_copy_known`, `gen/ch7/test_gen_cross_qref_w33_b_t_m_copy_known`
-
-No longer match (9):
-
-- `ch6/test_illegal_parameter_from_specparam`: differ — the design was accepted, but it is illegal
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w1_signed`: known difference — output differs: line 12 is 'inside item[1]=0', expected 'inside item[1]=1'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w1_unsigned`: known difference — output differs: line 12 is 'inside item[1]=0', expected 'inside item[1]=1'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w32_signed`: known difference — output differs: line 12 is 'inside item[1]=10101010101010101010101010101010', expected 'inside item[1]=01010101010101010101010101010101'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w32_unsigned`: known difference — output differs: line 12 is 'inside item[1]=10101010101010101010101010101010', expected 'inside item[1]=01010101010101010101010101010101'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w33_signed`: known difference — output differs: line 12 is 'inside item[1]=010101010101010101010101010101010', expected 'inside item[1]=101010101010101010101010101010101'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w33_unsigned`: known difference — output differs: line 12 is 'inside item[1]=010101010101010101010101010101010', expected 'inside item[1]=101010101010101010101010101010101'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w8_signed`: known difference — output differs: line 12 is 'inside item[1]=10101010', expected 'inside item[1]=01010101'
-- `gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w8_unsigned`: known difference — output differs: line 12 is 'inside item[1]=10101010', expected 'inside item[1]=01010101'
+Newly match (2): `ch12/test_case_qualifier_report_respects_assertcontrol`, `ch6/test_string_methods_on_array_elements_and_structure_members`
 
 ### kirimasim
 
-Newly match (296): `ch12/test_case_qualifier_report_respects_assertcontrol`, `ch12/test_unique_if_report_deferred_and_matured_in_observed`, `ch15/test_semaphore_get_negative_count_error`, `ch15/test_semaphore_put_negative_count_error`, `ch16/test_A_extra_repetitions`, `ch16/test_A_extra_throughout`, `ch16/test_a2_10_assertion_variable_and_sequence_atom`, `ch16/test_assertion_clock_multiple_transitions_observation`, `ch16/test_assertion_clock_sampled_value`, `ch16/test_assertion_kinds_checked_covered_restricted`, `ch16/test_assertions_in_interface_and_program`, `ch16/test_assume_property_actions`, `ch16/test_ch16_edge_instance_flow`, `ch16/test_ch16_sim_declaration_inert`, `ch16/test_ch16_sim_glitch_free`, `ch16/test_ch16_sim_prop_inherited_always`, `ch16/test_ch16_sim_prop_inherited_case`, `ch16/test_ch16_sim_prop_inherited_conditional`, `ch16/test_ch16_sim_prop_inherited_eventually`, `ch16/test_ch16_sim_reported_interval`, `ch16/test_comb_assert_binary_ops`, `ch16/test_concurrent_assert_actions`, `ch16/test_cover_disable_iff`, `ch16/test_cover_pass_statements`, `ch16/test_cover_property_restrict`, `ch16/test_cover_property_sequence_counters`, `ch16/test_default_disable_iff`, `ch16/test_default_disable_iff_nested_module`, `ch16/test_default_disable_iff_scopes`, `ch16/test_disable_iff_attempt_interval`, `ch16/test_first_match_antecedent`, `ch16/test_followed_by_dual_forms`, `ch16/test_followed_by_existential`, `ch16/test_immediate_assertion_default_error`, `ch16/test_immediate_assertion_statement_places`, `ch16/test_nonoverlapped_implication_expansion`, `ch16/test_nonvacuous_always_eventually`, `ch16/test_nonvacuous_evaluation_forms`, `ch16/test_nonvacuous_followed_by_nexttime`, `ch16/test_nonvacuous_if_nonoverlap_instance_disable`, `ch16/test_nonvacuous_property_case`, `ch16/test_nonvacuous_sequence_strong_weak`, `ch16/test_nonvacuous_until_forms`, `ch16/test_past_deep_history`, `ch16/test_property_always_ranges`, `ch16/test_property_argument_lists_named_only_and_property_actual`, `ch16/test_property_binary_operator_forms`, `ch16/test_property_expression_operands_bind_first`, `ch16/test_property_if_case_forms`, `ch16/test_property_if_else_case`, `ch16/test_property_implication_operator_forms`, `ch16/test_property_implies_iff_followed_by`, `ch16/test_property_negation_of_instances`, `ch16/test_property_nested_if_case`, `ch16/test_property_nexttime_eventually`, `ch16/test_property_not_or_and`, `ch16/test_property_operator_precedence_temporal`, `ch16/test_property_strong_unbounded_operators`, `ch16/test_property_temporal_operator_forms`, `ch16/test_property_until`, `ch16/test_property_until_strong_forms`, `ch16/test_rose_fell_lsb_four_state`, `ch16/test_sampled_in_action_block`, `ch16/test_sampled_value_functions_with_clocking_event`, `ch16/test_sampled_without_clocking_event`, `ch16/test_sequence_consecutive_repetition`, `ch16/test_sequence_default_actuals_and_name_scopes`, `ch16/test_sequence_empty_match_concatenation`, `ch16/test_sequence_empty_match_fusion`, `ch16/test_sequence_expression_forms_and_match_items`, `ch16/test_sequence_formal_arguments_substitution`, `ch16/test_sequence_goto_nonconsecutive`, `ch16/test_sequence_instance_vs_triggered`, `ch16/test_sequence_intersect_within_precedence`, `ch16/test_sequence_linear_and_ranges`, `ch16/test_sequence_local_formal_assignment`, `ch16/test_sequence_local_variable_initialization`, `ch16/test_sequence_local_variables`, `ch16/test_sequence_match_search_and_extension`, `ch16/test_sequence_operator_and_delay_forms`, `ch16/test_sequence_operator_precedence`, `ch16/test_sequence_operator_precedence_table`, `ch16/test_sequence_or_and_local_flow`, `ch16/test_sequence_ports_and_instances`, `ch16/test_sequence_precedence_repetition_within`, `ch16/test_sequence_repetition_and_concat_precedence`, `ch16/test_sequence_repetition_and_delay_shorthands`, `ch16/test_sequence_throughout_within`, `ch16/test_sequence_throughout_within_expansions`, `ch16/test_sequence_triggered_replaces_ended`, `ch16/test_static_assertions_start_every_tick`, `ch16/test_strong_weak_first_match_same_truth`, `ch16/test_sva_property_grammar_forms`, `ch16/test_sva_satisfaction_fail_strong`, `ch16/test_value_change_first_tick`, `ch16/test_value_change_functions_on_vectors`, `ch16/test_zero_repetition_no_sample`, `ch18/test_constraint_guard_null`, `ch18/test_constraint_unique`, `ch18/test_illegal_solve_before_circular` and 196 more
+Newly match (67): `ch19/test_19_extra_option_comment`, `ch19/test_19_extra_option_cross_num_print_missing`, `ch19/test_19_extra_option_detect_overlap`, `ch19/test_19_extra_option_per_instance`, `ch19/test_19_extra_type_option_comment`, `ch19/test_A_extra_spec_option`, `ch19/test_cg_at_least`, `ch19/test_cg_auto_denominator_enum_and_empty_bins`, `ch19/test_cg_bin_hit_counts`, `ch19/test_cg_class_two_covergroups`, `ch19/test_cg_constructor_arguments`, `ch19/test_cg_coverage_query_methods`, `ch19/test_cg_coverpoint_and_cross_items`, `ch19/test_cg_cross_bin_counts_retain_auto`, `ch19/test_cg_cross_iff_guards`, `ch19/test_cg_cross_illegal_excluded`, `ch19/test_cg_cross_illegal_per_instance`, `ch19/test_cg_cross_matches_binds_before_or`, `ch19/test_cg_cross_matches_minimum_count`, `ch19/test_cg_cross_select_bins`, `ch19/test_cg_cross_set_array_literal_tuples`, `ch19/test_cg_cross_set_expression`, `ch19/test_cg_cross_with_expression`, `ch19/test_cg_cross_with_policy`, `ch19/test_cg_cross_with_side_effect_observation`, `ch19/test_cg_illegal_cross_error`, `ch19/test_cg_item_start_stop`, `ch19/test_cg_option_evaluated_at_new`, `ch19/test_cg_option_group_defaults`, `ch19/test_cg_option_levels_readback`, `ch19/test_cg_option_name_unique_and_retain_scope`, `ch19/test_cg_set_inst_name_option_name`, `ch19/test_cg_transition_binsof_last_value`, `ch19/test_cg_type_coverage_item_weights`, `ch19/test_cg_zero_denominator_items`, `ch19/test_illegal_cg_cross_bin_ref_formal`, `ch19/test_illegal_cg_ignore_unbounded_transition`, `ch19/test_illegal_cg_illegal_unbounded_transition`, `ch19/test_illegal_cg_matches_negative`, `ch19/test_illegal_cg_matches_zero`, `ch19/test_illegal_cg_ref_formal_expression`, `ch19/test_illegal_cg_ref_formal_variable`, `ch19/test_type_option_goal_defaults_and_shared_targets`, `ch6/test_dollar_cross_bin_matches_all_tuples`, `gen/ch19/test_gen_cross_cgsample_dynamic_clear_after_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_clear_before_live_last_2_all_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_overwrite_after_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_overwrite_both_live_first_1_nonempty_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_replace_before_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_replace_both_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_reverse_before_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_dynamic_reverse_both_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_fixed_overwrite_after_live_last_2_nonempty_1`, `gen/ch19/test_gen_cross_cgsample_fixed_overwrite_both_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_fixed_replace_after_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_fixed_replace_before_live_first_1_nonempty_1`, `gen/ch19/test_gen_cross_cgsample_fixed_reverse_before_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_fixed_reverse_both_live_last_2_all_3`, `gen/ch19/test_gen_cross_cgsample_queue_clear_after_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_clear_before_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_overwrite_before_live_first_2_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_overwrite_both_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_replace_after_live_first_2_nonempty_3`, `gen/ch19/test_gen_cross_cgsample_queue_replace_before_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_replace_both_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_reverse_after_live_first_1_all_1`, `gen/ch19/test_gen_cross_cgsample_queue_reverse_both_live_first_1_all_1`
 
 ### Lyra
 
-Newly match (2): `ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu`, `ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices`
-
-### Ghost
-
-Newly match (22): `ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu`, `ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices`, `ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies`, `ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit`, `ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation`, `ch31/test_negative_recrem_delayed_condition_roles`, `ch31/test_negative_setup_shift_clamps_adjusted_hold_and_warns`, `ch31/test_negative_setuphold_delayed_condition_roles`, `ch31/test_negative_setuphold_explicit_and_implicit_latches`, `ch31/test_negative_setuphold_has_exclusive_window_endpoints`, `ch31/test_negative_setuphold_notifier_tracks_repeated_delayed_edges`, `ch31/test_negative_timing_adjusts_all_check_categories`, `ch31/test_negative_timing_condition_compares_undelayed_input_at_delayed_edge`, `ch31/test_negative_timing_copies_align_setup_and_hold`, `ch31/test_negative_timing_notifiers_follow_delayed_violating_edges`, `ch31/test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions`, `ch31/test_setuphold_and_recrem_shift_the_same_violation_window`, `ch31/test_setuphold_negative_limits_event_roles_and_conditions`, `ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks`, `ch31/test_skew_checks_use_undelayed_timing_inputs`, `ch31/test_specify_output_waits_for_longer_negative_timing_delay`, `ch31/test_timing_condition_can_use_explicit_delayed_reference_value`
+Newly match (1): `ch19/test_19_rest_set_visibility`
 
 ## By chapter
 
 Cells show matching tests / recorded results, including known and unsupported in the denominator: [8/10 example](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/faq.en.md#q12-what-percentage-does-by-chapter-show). This is [not requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/473402c9d4a9791a2888f7ec05a9d0031b5f686f/docs/faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage).
 
-![Matching tests by chapter](charts/chapters.svg?v=20261205T023354)
+![Matching tests by chapter](charts/chapters.svg?v=20261205T050822)
 
 ## Each simulator over time
 
-![Icarus Verilog: results by status](charts/status-icarus.svg?v=20261205T023354)
+![Icarus Verilog: results by status](charts/status-icarus.svg?v=20261205T050822)
 
-![Verilator: results by status](charts/status-verilator.svg?v=20261205T023354)
+![Verilator: results by status](charts/status-verilator.svg?v=20261205T050822)
 
-![kirimasim: results by status](charts/status-kirimasim.svg?v=20261205T023354)
+![kirimasim: results by status](charts/status-kirimasim.svg?v=20261205T050822)
 
-![Lyra: results by status](charts/status-lyra.svg?v=20261205T023354)
+![Lyra: results by status](charts/status-lyra.svg?v=20261205T050822)
 
-![Ghost: results by status](charts/status-ghost.svg?v=20261205T023354)
+![Ghost: results by status](charts/status-ghost.svg?v=20261205T050822)
 
 ## Recent runs
 
@@ -94,6 +66,7 @@ Matching tests of each simulator, with the change since its previous run. The ve
 
 | Run (UTC) | Suite | Tests | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-05 05:08](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001) | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 23062 | 12355 `14.0 devel 9044170` | 11706 (+2 −0) `5.055 devel ed8c248` | 18524 (+67 −0) `81e6e9f21` | 19390 (+1 −0) `a23206c63` | 22763 `private build d27fe685b1bf` |
 | [2026-12-05 02:33](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 23062 | 12355 (+25 −5) `14.0 devel b2ec1b4` | 11704 (+12 −9) `5.055 devel d246a9d` | 18457 (+297 −0) `e7ed320fb` | 19389 (+3 −0) `e3ccc7d10` | 22763 (+24 −0) `private build 932d5087f19e` |
 | [2026-12-04 12:19](https://github.com/kurochan001/kirimasim-tests/actions/runs/47193526969) | [`79f38ec`](https://github.com/kurochan001/kirimasim-tests/commit/79f38ec404fd88fb0f048198195048d84b785aac) | 23066 | 12337 `14.0 devel df626f7` | 11701 (+5 −0) `5.055 devel 53f7e42` | 18162 (+136 −0) `d9d771544` | 19389 (+16 −8) `283cf5bea` | 22739 (+4 −3) `private build a94e01922a76` |
 | [2026-12-02 19:07](https://github.com/kurochan001/kirimasim-tests/actions/runs/46917455636) | [`2400911`](https://github.com/kurochan001/kirimasim-tests/commit/240091193208c0bbe5d44ea88bb5fd129d061d12) | 23066 | 12337 (+20 −0) `14.0 devel f8b324c` | 11696 (+96 −1) `5.055 devel 7d52d0d` | 18026 (+885 −0) `5ff8a0ed5` | 19381 (+35 −4) `58d74fe4e` | 22738 (+97 −0) `private build 6fb5a810a85b` |
@@ -123,7 +96,6 @@ Matching tests of each simulator, with the change since its previous run. The ve
 | [2026-11-13 06:56](https://github.com/kurochan001/kirimasim-tests/actions/runs/43338039082) | [`67d26cf`](https://github.com/kurochan001/kirimasim-tests/commit/67d26cfdbe3799438b00a2117c56689b0be5f446) | 12272 | 7367 (+7 −0) `14.0 devel c489c3a` | 6804 (+6 −13) `5.055 devel ab558b4` | 9492 (+15 −0) `614332613` | 9792 (+7 −0) | 11658 (+7 −3) `private build ace38e2ddc53` |
 | [2026-11-12 08:32](https://github.com/kurochan001/kirimasim-tests/actions/runs/43135452856) | [`68f5ecc`](https://github.com/kurochan001/kirimasim-tests/commit/68f5ecc7507d6157f7944b48aa50c61fcc6fa2e1) | 12262 | 7360 (+17 −0) `14.0 devel 3c970ad` | 6811 (+11 −0) `5.055 devel 12ce860` | 9477 (+17 −0) `cae3134e4` | 9785 (+49 −1) `0d94fc7d2` | 11654 (+46 −1) `private build 909f828b22b0` |
 | [2026-11-11 07:32](https://github.com/kurochan001/kirimasim-tests/actions/runs/42928672063) | [`a155aec`](https://github.com/kurochan001/kirimasim-tests/commit/a155aec8d7a87178f5abfa352286105aa5afbb58) | 12268 | 7362 (+1 −1) `14.0 devel bd5af29` | 6813 (+3 −0) `5.055 devel 18c1650` | 9479 | 9759 | 11638 (+2 −3) `private build 8d5097472bdb` |
-| [2026-11-10 11:08](https://github.com/kurochan001/kirimasim-tests/actions/runs/42741584464) | [`a155aec`](https://github.com/kurochan001/kirimasim-tests/commit/a155aec8d7a87178f5abfa352286105aa5afbb58) | 12268 | 7362 (+33 −0) | 6810 (+45 −0) `5.055 devel 4ab62c3` | 9479 (+62 −0) `7de185f77` | 9759 (+85 −0) `eaaea0380` | 11639 (+407 −0) `private build edda91f4108d` |
 
 ## Files
 

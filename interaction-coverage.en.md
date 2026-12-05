@@ -2337,8 +2337,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build 932d5087f19e.
-- Execution timestamp: 2026-12-05T00:48:50.686560+00:00.
+- Environment: private build d27fe685b1bf.
+- Execution timestamp: 2026-12-05T03:20:34.972035+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2897,8 +2897,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e).
-- Execution timestamp: 2026-12-05T00:30:44.725173+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1388-g90441706).
+- Execution timestamp: 2026-12-05T02:53:42.523327+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3457,8 +3457,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-05T00:54:30.560188+00:00.
+- Environment: kirimasim 0.4.1 (commit 81e6e9f21cc4), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-05T03:32:35.593070+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3815,10 +3815,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 3/6.
   - Case statuses: pass=21, fail=0, known=0, unsupported=6, stale=0, not_run=0.
 - container_coverage_sampling:
-  - The confirmed combination of the 2 factor: 136/172.
-  - The confirmed combination of the 3 factor: 33/79.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=10, fail=0, known=0, unsupported=23, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 172/172.
+  - The confirmed combination of the 3 factor: 79/79.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 151/151.
   - The confirmed combination of the 3 factor: 92/92.
@@ -4017,8 +4017,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit e3ccc7d10c7a).
-- Execution timestamp: 2026-12-05T02:20:22.486842+00:00.
+- Environment: Lyra (commit a23206c634bc).
+- Execution timestamp: 2026-12-05T05:07:52.890004+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4577,8 +4577,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-531-gd246a9d5.
-- Execution timestamp: 2026-12-05T02:19:30.632916+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-536-ged8c2485.
+- Execution timestamp: 2026-12-05T03:56:21.420123+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
