@@ -65334,8 +65334,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build a94e01922a76",
-      "generated_at": "2026-12-03T23:11:44.400456+00:00",
+      "version": "private build 932d5087f19e",
+      "generated_at": "2026-12-05T00:48:50.686560+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -68887,8 +68887,8 @@
     {
       "source": "results/icarus.json",
       "simulator": "icarus",
-      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1375-gdf626f7b)",
-      "generated_at": "2026-12-03T23:00:22.107844+00:00",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e)",
+      "generated_at": "2026-12-05T00:30:44.725173+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -70713,30 +70713,30 @@
         },
         "class_virtual_interface": {
           "case_statuses": {
-            "pass": 0,
+            "pass": 7,
             "fail": 0,
-            "known": 13,
+            "known": 6,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 73,
               "total": 96,
-              "missing": 96
+              "missing": 23
             },
             "3": {
-              "passed": 0,
+              "passed": 27,
               "total": 48,
-              "missing": 48
+              "missing": 21
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch25/test_gen_cross_vif_class_1_bit_full_a_shallow_copy_method.sv": "known",
+            "tests/gen/ch25/test_gen_cross_vif_class_1_bit_full_a_shallow_copy_method.sv": "pass",
             "tests/gen/ch25/test_gen_cross_vif_class_33_logic_modport_b_shallow_source_property.sv": "known",
             "tests/gen/ch25/test_gen_cross_vif_class_8_bit_modport_a_alias_source_method.sv": "known",
-            "tests/gen/ch25/test_gen_cross_vif_class_33_bit_full_b_alias_copy_property.sv": "known"
+            "tests/gen/ch25/test_gen_cross_vif_class_33_bit_full_b_alias_copy_property.sv": "pass"
           },
           "provenance_problem": "",
           "complete": false
@@ -72440,8 +72440,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.4.0 (commit d9d771544d55), built with GNU 13.3.0",
-      "generated_at": "2026-12-03T23:05:46.263787+00:00",
+      "version": "kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0",
+      "generated_at": "2026-12-05T00:54:30.560188+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -73437,33 +73437,33 @@
         },
         "assertion_sample_visibility": {
           "case_statuses": {
-            "pass": 0,
+            "pass": 28,
             "fail": 0,
             "known": 0,
-            "unsupported": 36,
+            "unsupported": 8,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 184,
               "total": 225,
-              "missing": 225
+              "missing": 41
             },
             "3": {
-              "passed": 0,
+              "passed": 68,
               "total": 96,
-              "missing": 96
+              "missing": 28
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch16/test_gen_cross_assert_1_bit_known_reduce_or_posedge_nba_edge_module.sv": "unsupported",
+            "tests/gen/ch16/test_gen_cross_assert_1_bit_known_reduce_or_posedge_nba_edge_module.sv": "pass",
             "tests/gen/ch16/test_gen_cross_assert_129_logic_z_equal_negedge_nba_edge_interface.sv": "unsupported",
-            "tests/gen/ch16/test_gen_cross_assert_65_logic_x_case_equal_posedge_blocking_after_module.sv": "unsupported",
+            "tests/gen/ch16/test_gen_cross_assert_65_logic_x_case_equal_posedge_blocking_after_module.sv": "pass",
             "tests/gen/ch16/test_gen_cross_assert_33_bit_x_equal_negedge_blocking_before_interface.sv": "unsupported",
-            "tests/gen/ch16/test_gen_cross_assert_32_logic_known_equal_posedge_blocking_edge_module.sv": "unsupported",
+            "tests/gen/ch16/test_gen_cross_assert_32_logic_known_equal_posedge_blocking_edge_module.sv": "pass",
             "tests/gen/ch16/test_gen_cross_assert_64_bit_known_reduce_or_negedge_blocking_before_interface.sv": "unsupported",
-            "tests/gen/ch16/test_gen_cross_assert_65_logic_known_case_equal_posedge_nba_after_module.sv": "unsupported"
+            "tests/gen/ch16/test_gen_cross_assert_65_logic_known_case_equal_posedge_nba_after_module.sv": "pass"
           },
           "provenance_problem": "",
           "complete": false
@@ -74112,8 +74112,8 @@
         },
         "distribution_expression_binding": {
           "case_statuses": {
-            "pass": 16,
-            "fail": 15,
+            "pass": 31,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -74121,58 +74121,58 @@
           },
           "coverage": {
             "2": {
-              "passed": 97,
+              "passed": 154,
               "total": 154,
-              "missing": 57
+              "missing": 0
             },
             "3": {
-              "passed": 44,
+              "passed": 81,
               "total": 81,
-              "missing": 37
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch18/test_gen_cross_dist_4_signed_add_shift_implicit_each_singleton_fail_sat_fail.sv": "fail",
-            "tests/gen/ch18/test_gen_cross_dist_33_unsigned_add_mul_implicit_total_zero_sat_fail_sat.sv": "fail",
-            "tests/gen/ch18/test_gen_cross_dist_8_signed_add_rel_implicit_each_singleton_sat_fail_sat.sv": "fail",
-            "tests/gen/ch18/test_gen_cross_dist_4_unsigned_add_mul_altered_each_overlap_fail_sat_fail.sv": "fail",
+            "tests/gen/ch18/test_gen_cross_dist_4_signed_add_shift_implicit_each_singleton_fail_sat_fail.sv": "pass",
+            "tests/gen/ch18/test_gen_cross_dist_33_unsigned_add_mul_implicit_total_zero_sat_fail_sat.sv": "pass",
+            "tests/gen/ch18/test_gen_cross_dist_8_signed_add_rel_implicit_each_singleton_sat_fail_sat.sv": "pass",
+            "tests/gen/ch18/test_gen_cross_dist_4_unsigned_add_mul_altered_each_overlap_fail_sat_fail.sv": "pass",
             "tests/gen/ch18/test_gen_cross_dist_4_signed_add_shift_implicit_each_singleton_sat_only.sv": "pass",
-            "tests/gen/ch18/test_gen_cross_dist_33_unsigned_add_mul_implicit_total_zero_sat_only.sv": "fail",
+            "tests/gen/ch18/test_gen_cross_dist_33_unsigned_add_mul_implicit_total_zero_sat_only.sv": "pass",
             "tests/gen/ch18/test_gen_cross_dist_8_signed_add_rel_implicit_each_singleton_sat_only.sv": "pass",
             "tests/gen/ch18/test_gen_cross_dist_4_unsigned_add_mul_altered_each_overlap_sat_only.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "generate_default_disable": {
           "case_statuses": {
-            "pass": 0,
+            "pass": 18,
             "fail": 0,
             "known": 0,
-            "unsupported": 18,
+            "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 93,
               "total": 93,
-              "missing": 93
+              "missing": 0
             },
             "3": {
-              "passed": 0,
+              "passed": 60,
               "total": 60,
-              "missing": 60
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch16/test_gen_cross_gendisable_if_inherit_present_default_between_after.sv": "unsupported",
-            "tests/gen/ch16/test_gen_cross_gendisable_case_override_present_default_at_end_before.sv": "unsupported",
-            "tests/gen/ch16/test_gen_cross_gendisable_loop_override_absent_zero_at_start_after.sv": "unsupported",
-            "tests/gen/ch16/test_gen_cross_gendisable_loop_inherit_present_explicit_at_end_after.sv": "unsupported"
+            "tests/gen/ch16/test_gen_cross_gendisable_if_inherit_present_default_between_after.sv": "pass",
+            "tests/gen/ch16/test_gen_cross_gendisable_case_override_present_default_at_end_before.sv": "pass",
+            "tests/gen/ch16/test_gen_cross_gendisable_loop_override_absent_zero_at_start_after.sv": "pass",
+            "tests/gen/ch16/test_gen_cross_gendisable_loop_inherit_present_explicit_at_end_after.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "array_reduction_constraint": {
           "case_statuses": {
@@ -74206,8 +74206,8 @@
         },
         "associative_array_queries": {
           "case_statuses": {
-            "pass": 0,
-            "fail": 18,
+            "pass": 18,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -74215,24 +74215,24 @@
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 93,
               "total": 93,
-              "missing": 93
+              "missing": 0
             },
             "3": {
-              "passed": 0,
+              "passed": 54,
               "total": 54,
-              "missing": 54
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch20/test_gen_cross_assocquery_4_unsigned_compact_ascending_low_implicit.sv": "fail",
-            "tests/gen/ch20/test_gen_cross_assocquery_33_unsigned_extreme_descending_high_explicit.sv": "fail",
-            "tests/gen/ch20/test_gen_cross_assocquery_8_signed_extreme_zigzag_middle_implicit.sv": "fail",
-            "tests/gen/ch20/test_gen_cross_assocquery_33_signed_compact_descending_low_explicit.sv": "fail"
+            "tests/gen/ch20/test_gen_cross_assocquery_4_unsigned_compact_ascending_low_implicit.sv": "pass",
+            "tests/gen/ch20/test_gen_cross_assocquery_33_unsigned_extreme_descending_high_explicit.sv": "pass",
+            "tests/gen/ch20/test_gen_cross_assocquery_8_signed_extreme_zigzag_middle_implicit.sv": "pass",
+            "tests/gen/ch20/test_gen_cross_assocquery_33_signed_compact_descending_low_explicit.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "clocking_event_iff": {
           "case_statuses": {
@@ -74606,61 +74606,61 @@
         },
         "program_assertion_attempts": {
           "case_statuses": {
-            "pass": 0,
+            "pass": 21,
             "fail": 0,
             "known": 0,
-            "unsupported": 27,
+            "unsupported": 6,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 118,
               "total": 138,
-              "missing": 138
+              "missing": 20
             },
             "3": {
-              "passed": 0,
+              "passed": 57,
               "total": 75,
-              "missing": 75
+              "missing": 18
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch24/test_gen_cross_progassert_1_plain_edge_nba_posedge_positional_3.sv": "unsupported",
+            "tests/gen/ch24/test_gen_cross_progassert_1_plain_edge_nba_posedge_positional_3.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progassert_33_overlap_before_blocking_negedge_named_5.sv": "unsupported",
-            "tests/gen/ch24/test_gen_cross_progassert_8_next_after_nba_posedge_wildcard_5.sv": "unsupported",
+            "tests/gen/ch24/test_gen_cross_progassert_8_next_after_nba_posedge_wildcard_5.sv": "pass",
             "tests/gen/ch24/test_gen_cross_progassert_33_next_edge_blocking_negedge_positional_3.sv": "unsupported",
             "tests/gen/ch24/test_gen_cross_progassert_8_plain_before_nba_negedge_named_5.sv": "unsupported",
-            "tests/gen/ch24/test_gen_cross_progassert_1_overlap_after_blocking_posedge_wildcard_3.sv": "unsupported"
+            "tests/gen/ch24/test_gen_cross_progassert_1_overlap_after_blocking_posedge_wildcard_3.sv": "pass"
           },
           "provenance_problem": "",
           "complete": false
         },
         "container_coverage_sampling": {
           "case_statuses": {
-            "pass": 0,
+            "pass": 10,
             "fail": 0,
             "known": 0,
-            "unsupported": 33,
+            "unsupported": 23,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 136,
               "total": 172,
-              "missing": 172
+              "missing": 36
             },
             "3": {
-              "passed": 0,
+              "passed": 33,
               "total": 79,
-              "missing": 79
+              "missing": 46
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch19/test_gen_cross_cgsample_fixed_overwrite_before_arguments_first_1_all_3.sv": "unsupported",
-            "tests/gen/ch19/test_gen_cross_cgsample_dynamic_replace_after_arguments_last_1_all_1.sv": "unsupported",
-            "tests/gen/ch19/test_gen_cross_cgsample_queue_clear_both_arguments_first_1_nonempty_3.sv": "unsupported",
+            "tests/gen/ch19/test_gen_cross_cgsample_fixed_overwrite_before_arguments_first_1_all_3.sv": "pass",
+            "tests/gen/ch19/test_gen_cross_cgsample_dynamic_replace_after_arguments_last_1_all_1.sv": "pass",
+            "tests/gen/ch19/test_gen_cross_cgsample_queue_clear_both_arguments_first_1_nonempty_3.sv": "pass",
             "tests/gen/ch19/test_gen_cross_cgsample_fixed_reverse_both_live_last_2_all_3.sv": "unsupported",
             "tests/gen/ch19/test_gen_cross_cgsample_dynamic_clear_before_live_last_2_all_1.sv": "unsupported",
             "tests/gen/ch19/test_gen_cross_cgsample_queue_replace_after_live_first_2_nonempty_3.sv": "unsupported"
@@ -75993,8 +75993,8 @@
     {
       "source": "results/lyra.json",
       "simulator": "lyra",
-      "version": "Lyra (commit 283cf5beaff5)",
-      "generated_at": "2026-12-04T07:58:49.224183+00:00",
+      "version": "Lyra (commit e3ccc7d10c7a)",
+      "generated_at": "2026-12-05T02:20:22.486842+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -79546,8 +79546,8 @@
     {
       "source": "results/verilator.json",
       "simulator": "verilator",
-      "version": "Verilator 5.055 devel rev v5.054-511-g53f7e427",
-      "generated_at": "2026-12-03T23:40:33.634271+00:00",
+      "version": "Verilator 5.055 devel rev v5.054-531-gd246a9d5",
+      "generated_at": "2026-12-05T02:19:30.632916+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -80053,23 +80053,23 @@
         },
         "variable_bit_index": {
           "case_statuses": {
-            "pass": 9,
+            "pass": 11,
             "fail": 0,
-            "known": 35,
+            "known": 33,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 109,
+              "passed": 119,
               "total": 253,
-              "missing": 144
+              "missing": 134
             },
             "3": {
-              "passed": 24,
+              "passed": 28,
               "total": 106,
-              "missing": 82
+              "missing": 78
             }
           },
           "mandatory_witnesses": {
@@ -80114,23 +80114,23 @@
         },
         "queue_element_reference": {
           "case_statuses": {
-            "pass": 20,
+            "pass": 22,
             "fail": 0,
-            "known": 40,
+            "known": 38,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 135,
+              "passed": 139,
               "total": 257,
-              "missing": 122
+              "missing": 118
             },
             "3": {
-              "passed": 30,
+              "passed": 32,
               "total": 96,
-              "missing": 66
+              "missing": 64
             }
           },
           "mandatory_witnesses": {

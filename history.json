@@ -53900,6 +53900,1156 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-12-05T02:33:54Z",
+   "suite_commit": "473402c9d4a9791a2888f7ec05a9d0031b5f686f",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154",
+   "tests": 23062,
+   "chapters": {
+    "10": 1350,
+    "11": 3768,
+    "12": 440,
+    "13": 812,
+    "14": 174,
+    "15": 218,
+    "16": 883,
+    "17": 142,
+    "18": 303,
+    "19": 260,
+    "20": 1060,
+    "21": 1294,
+    "22": 1332,
+    "23": 624,
+    "24": 235,
+    "25": 289,
+    "26": 273,
+    "27": 295,
+    "28": 423,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 92,
+    "32": 80,
+    "33": 112,
+    "34": 59,
+    "35": 488,
+    "36": 105,
+    "37": 304,
+    "38": 278,
+    "39": 51,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1877,
+    "7": 2565,
+    "8": 648,
+    "9": 774
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1380-gb2ec1b4e)",
+     "counts": {
+      "pass": 12355,
+      "fail": 21,
+      "known": 10417,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       447,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       1029,
+       1877
+      ],
+      "7": [
+       625,
+       2565
+      ],
+      "8": [
+       418,
+       648
+      ],
+      "9": [
+       660,
+       774
+      ],
+      "10": [
+       692,
+       1350
+      ],
+      "11": [
+       2469,
+       3768
+      ],
+      "12": [
+       230,
+       440
+      ],
+      "13": [
+       447,
+       812
+      ],
+      "14": [
+       27,
+       174
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       165,
+       614
+      ],
+      "17": [
+       1,
+       142
+      ],
+      "18": [
+       66,
+       303
+      ],
+      "19": [
+       84,
+       260
+      ],
+      "20": [
+       605,
+       1060
+      ],
+      "21": [
+       848,
+       1294
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       392,
+       624
+      ],
+      "24": [
+       47,
+       235
+      ],
+      "25": [
+       141,
+       289
+      ],
+      "26": [
+       103,
+       273
+      ],
+      "27": [
+       245,
+       295
+      ],
+      "28": [
+       339,
+       423
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       41,
+       74
+      ],
+      "31": [
+       25,
+       92
+      ],
+      "32": [
+       28,
+       80
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       488
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       304
+      ],
+      "38": [
+       75,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 24,
+      "failing": 5,
+      "passing_tests": [
+       "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu",
+       "ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices",
+       "ch25/test_illegal_continuous_drive_through_virtual_interface",
+       "ch25/test_illegal_virtual_interface_assigned_integer",
+       "ch25/test_illegal_virtual_interface_assigned_other_interface",
+       "ch25/test_illegal_virtual_interface_compared_other_interface",
+       "ch25/test_illegal_virtual_interface_component_in_continuous_assign",
+       "ch25/test_illegal_virtual_interface_procedural_net_write",
+       "ch25/test_illegal_virtual_interface_relational_operator",
+       "ch25/test_sv_virtual_if",
+       "ch25/test_virtual_interface",
+       "ch25/test_virtual_interface_2",
+       "ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies",
+       "ch25/test_virtual_interface_null",
+       "ch25/test_virtual_interface_null_component_access_fatal",
+       "ch25/test_virtual_interface_signal_access",
+       "ch25/test_virtual_intf_edge_cases",
+       "gen/ch25/test_gen_cross_vif_class_1_bit_full_a_shallow_copy_method",
+       "gen/ch25/test_gen_cross_vif_class_1_bit_full_b_alias_source_property",
+       "gen/ch25/test_gen_cross_vif_class_1_logic_full_a_alias_source_property",
+       "gen/ch25/test_gen_cross_vif_class_33_bit_full_a_shallow_source_method",
+       "gen/ch25/test_gen_cross_vif_class_33_bit_full_b_alias_copy_property",
+       "gen/ch25/test_gen_cross_vif_class_8_bit_full_a_shallow_copy_property",
+       "gen/ch25/test_gen_cross_vif_class_8_logic_full_a_alias_source_property"
+      ],
+      "failing_tests": [
+       [
+        "ch25/test_illegal_virtual_interface_as_union_member",
+        "known",
+        "no error matches 'test_illegal_virtual_interface_as_union_member\\\\.sv:33:'"
+       ],
+       [
+        "ch25/test_illegal_virtual_interface_with_interface_port",
+        "known",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "ch25/test_illegal_virtual_interface_with_outside_reference",
+        "known",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "ch6/test_illegal_continuous_assign_reads_dynamic_element",
+        "known",
+        "no error matches 'test_illegal_continuous_assign_reads_dynamic_element\\\\.sv:23:'; the first is: 1 error(s) during elaboration."
+       ],
+       [
+        "ch6/test_illegal_continuous_assign_reads_queue_element",
+        "known",
+        "no error matches 'test_illegal_continuous_assign_reads_queue_element\\\\.sv:26:'; the first is: 1 error(s) during elaboration."
+       ]
+      ],
+      "added": 3,
+      "added_passing": 1,
+      "removed": 7
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-531-gd246a9d5",
+     "counts": {
+      "pass": 11704,
+      "fail": 29,
+      "known": 11060,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       70,
+       166
+      ],
+      "4": [
+       400,
+       487
+      ],
+      "5": [
+       425,
+       533
+      ],
+      "6": [
+       1062,
+       1877
+      ],
+      "7": [
+       1236,
+       2565
+      ],
+      "8": [
+       496,
+       648
+      ],
+      "9": [
+       320,
+       774
+      ],
+      "10": [
+       474,
+       1350
+      ],
+      "11": [
+       1732,
+       3768
+      ],
+      "12": [
+       262,
+       440
+      ],
+      "13": [
+       566,
+       812
+      ],
+      "14": [
+       126,
+       174
+      ],
+      "15": [
+       84,
+       218
+      ],
+      "16": [
+       250,
+       614
+      ],
+      "17": [
+       67,
+       142
+      ],
+      "18": [
+       181,
+       303
+      ],
+      "19": [
+       129,
+       260
+      ],
+      "20": [
+       645,
+       1060
+      ],
+      "21": [
+       605,
+       1294
+      ],
+      "22": [
+       1258,
+       1332
+      ],
+      "23": [
+       258,
+       624
+      ],
+      "24": [
+       81,
+       235
+      ],
+      "25": [
+       180,
+       289
+      ],
+      "26": [
+       155,
+       273
+      ],
+      "27": [
+       160,
+       295
+      ],
+      "28": [
+       90,
+       423
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       15,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       29,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       231,
+       488
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       304
+      ],
+      "38": [
+       25,
+       278
+      ],
+      "39": [
+       1,
+       51
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 12,
+      "failing": 9,
+      "passing_tests": [
+       "gen/ch11/test_gen_cross_index_w129_z_a_b_u_before_known",
+       "gen/ch11/test_gen_cross_index_w65_n_a_b_s_before_known",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w1_signed",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w1_unsigned",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w32_signed",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w32_unsigned",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w33_signed",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w33_unsigned",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w8_signed",
+       "gen/ch13/test_gen_array_ref_dynamic_equal_assignment_w8_unsigned",
+       "gen/ch7/test_gen_cross_qref_w32_b_u_l_copy_known",
+       "gen/ch7/test_gen_cross_qref_w33_b_t_m_copy_known"
+      ],
+      "failing_tests": [
+       [
+        "ch6/test_illegal_parameter_from_specparam",
+        "fail",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w1_signed",
+        "known",
+        "output differs: line 12 is 'inside item[1]=0', expected 'inside item[1]=1'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w1_unsigned",
+        "known",
+        "output differs: line 12 is 'inside item[1]=0', expected 'inside item[1]=1'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w32_signed",
+        "known",
+        "output differs: line 12 is 'inside item[1]=10101010101010101010101010101010', expected 'inside item[1]=01010101010101010101010101010101'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w32_unsigned",
+        "known",
+        "output differs: line 12 is 'inside item[1]=10101010101010101010101010101010', expected 'inside item[1]=01010101010101010101010101010101'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w33_signed",
+        "known",
+        "output differs: line 12 is 'inside item[1]=010101010101010101010101010101010', expected 'inside item[1]=101010101010101010101010101010101'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w33_unsigned",
+        "known",
+        "output differs: line 12 is 'inside item[1]=010101010101010101010101010101010', expected 'inside item[1]=101010101010101010101010101010101'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w8_signed",
+        "known",
+        "output differs: line 12 is 'inside item[1]=10101010', expected 'inside item[1]=01010101'"
+       ],
+       [
+        "gen/ch13/test_gen_array_ref_dynamic_delete_recreate_w8_unsigned",
+        "known",
+        "output differs: line 12 is 'inside item[1]=10101010', expected 'inside item[1]=01010101'"
+       ]
+      ],
+      "added": 3,
+      "added_passing": 0,
+      "removed": 7
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.4.1 (commit e7ed320fb05a), built with GNU 13.3.0",
+     "counts": {
+      "pass": 18457,
+      "fail": 221,
+      "known": 1,
+      "unsupported": 4114
+     },
+     "chapters": {
+      "3": [
+       148,
+       166
+      ],
+      "4": [
+       470,
+       487
+      ],
+      "5": [
+       516,
+       533
+      ],
+      "6": [
+       1580,
+       1877
+      ],
+      "7": [
+       1963,
+       2565
+      ],
+      "8": [
+       602,
+       648
+      ],
+      "9": [
+       743,
+       774
+      ],
+      "10": [
+       974,
+       1350
+      ],
+      "11": [
+       3546,
+       3768
+      ],
+      "12": [
+       360,
+       440
+      ],
+      "13": [
+       800,
+       812
+      ],
+      "14": [
+       75,
+       174
+      ],
+      "15": [
+       135,
+       218
+      ],
+      "16": [
+       399,
+       614
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       197,
+       303
+      ],
+      "19": [
+       135,
+       260
+      ],
+      "20": [
+       970,
+       1060
+      ],
+      "21": [
+       1211,
+       1294
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       515,
+       624
+      ],
+      "24": [
+       210,
+       235
+      ],
+      "25": [
+       228,
+       289
+      ],
+      "26": [
+       268,
+       273
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       390,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       30,
+       74
+      ],
+      "31": [
+       12,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       80,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       23,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 296,
+      "failing": 0,
+      "passing_tests": [
+       "ch12/test_case_qualifier_report_respects_assertcontrol",
+       "ch12/test_unique_if_report_deferred_and_matured_in_observed",
+       "ch15/test_semaphore_get_negative_count_error",
+       "ch15/test_semaphore_put_negative_count_error",
+       "ch16/test_A_extra_repetitions",
+       "ch16/test_A_extra_throughout",
+       "ch16/test_a2_10_assertion_variable_and_sequence_atom",
+       "ch16/test_assertion_clock_multiple_transitions_observation",
+       "ch16/test_assertion_clock_sampled_value",
+       "ch16/test_assertion_kinds_checked_covered_restricted",
+       "ch16/test_assertions_in_interface_and_program",
+       "ch16/test_assume_property_actions",
+       "ch16/test_ch16_edge_instance_flow",
+       "ch16/test_ch16_sim_declaration_inert",
+       "ch16/test_ch16_sim_glitch_free",
+       "ch16/test_ch16_sim_prop_inherited_always",
+       "ch16/test_ch16_sim_prop_inherited_case",
+       "ch16/test_ch16_sim_prop_inherited_conditional",
+       "ch16/test_ch16_sim_prop_inherited_eventually",
+       "ch16/test_ch16_sim_reported_interval",
+       "ch16/test_comb_assert_binary_ops",
+       "ch16/test_concurrent_assert_actions",
+       "ch16/test_cover_disable_iff",
+       "ch16/test_cover_pass_statements",
+       "ch16/test_cover_property_restrict",
+       "ch16/test_cover_property_sequence_counters",
+       "ch16/test_default_disable_iff",
+       "ch16/test_default_disable_iff_nested_module",
+       "ch16/test_default_disable_iff_scopes",
+       "ch16/test_disable_iff_attempt_interval",
+       "ch16/test_first_match_antecedent",
+       "ch16/test_followed_by_dual_forms",
+       "ch16/test_followed_by_existential",
+       "ch16/test_immediate_assertion_default_error",
+       "ch16/test_immediate_assertion_statement_places",
+       "ch16/test_nonoverlapped_implication_expansion",
+       "ch16/test_nonvacuous_always_eventually",
+       "ch16/test_nonvacuous_evaluation_forms",
+       "ch16/test_nonvacuous_followed_by_nexttime",
+       "ch16/test_nonvacuous_if_nonoverlap_instance_disable",
+       "ch16/test_nonvacuous_property_case",
+       "ch16/test_nonvacuous_sequence_strong_weak",
+       "ch16/test_nonvacuous_until_forms",
+       "ch16/test_past_deep_history",
+       "ch16/test_property_always_ranges",
+       "ch16/test_property_argument_lists_named_only_and_property_actual",
+       "ch16/test_property_binary_operator_forms",
+       "ch16/test_property_expression_operands_bind_first",
+       "ch16/test_property_if_case_forms",
+       "ch16/test_property_if_else_case",
+       "ch16/test_property_implication_operator_forms",
+       "ch16/test_property_implies_iff_followed_by",
+       "ch16/test_property_negation_of_instances",
+       "ch16/test_property_nested_if_case",
+       "ch16/test_property_nexttime_eventually",
+       "ch16/test_property_not_or_and",
+       "ch16/test_property_operator_precedence_temporal",
+       "ch16/test_property_strong_unbounded_operators",
+       "ch16/test_property_temporal_operator_forms",
+       "ch16/test_property_until",
+       "ch16/test_property_until_strong_forms",
+       "ch16/test_rose_fell_lsb_four_state",
+       "ch16/test_sampled_in_action_block",
+       "ch16/test_sampled_value_functions_with_clocking_event",
+       "ch16/test_sampled_without_clocking_event",
+       "ch16/test_sequence_consecutive_repetition",
+       "ch16/test_sequence_default_actuals_and_name_scopes",
+       "ch16/test_sequence_empty_match_concatenation",
+       "ch16/test_sequence_empty_match_fusion",
+       "ch16/test_sequence_expression_forms_and_match_items",
+       "ch16/test_sequence_formal_arguments_substitution",
+       "ch16/test_sequence_goto_nonconsecutive",
+       "ch16/test_sequence_instance_vs_triggered",
+       "ch16/test_sequence_intersect_within_precedence",
+       "ch16/test_sequence_linear_and_ranges",
+       "ch16/test_sequence_local_formal_assignment",
+       "ch16/test_sequence_local_variable_initialization",
+       "ch16/test_sequence_local_variables",
+       "ch16/test_sequence_match_search_and_extension",
+       "ch16/test_sequence_operator_and_delay_forms",
+       "ch16/test_sequence_operator_precedence",
+       "ch16/test_sequence_operator_precedence_table",
+       "ch16/test_sequence_or_and_local_flow",
+       "ch16/test_sequence_ports_and_instances",
+       "ch16/test_sequence_precedence_repetition_within",
+       "ch16/test_sequence_repetition_and_concat_precedence",
+       "ch16/test_sequence_repetition_and_delay_shorthands",
+       "ch16/test_sequence_throughout_within",
+       "ch16/test_sequence_throughout_within_expansions",
+       "ch16/test_sequence_triggered_replaces_ended",
+       "ch16/test_static_assertions_start_every_tick",
+       "ch16/test_strong_weak_first_match_same_truth",
+       "ch16/test_sva_property_grammar_forms",
+       "ch16/test_sva_satisfaction_fail_strong",
+       "ch16/test_value_change_first_tick",
+       "ch16/test_value_change_functions_on_vectors",
+       "ch16/test_zero_repetition_no_sample",
+       "ch18/test_constraint_guard_null",
+       "ch18/test_constraint_unique",
+       "ch18/test_illegal_solve_before_circular"
+      ],
+      "failing_tests": [],
+      "added": 3,
+      "added_passing": 1,
+      "removed": 7
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit e3ccc7d10c7a)",
+     "counts": {
+      "pass": 19389,
+      "fail": 1194,
+      "known": 0,
+      "unsupported": 2210
+     },
+     "chapters": {
+      "3": [
+       132,
+       166
+      ],
+      "4": [
+       362,
+       487
+      ],
+      "5": [
+       521,
+       533
+      ],
+      "6": [
+       1791,
+       1877
+      ],
+      "7": [
+       2355,
+       2565
+      ],
+      "8": [
+       608,
+       648
+      ],
+      "9": [
+       752,
+       774
+      ],
+      "10": [
+       1293,
+       1350
+      ],
+      "11": [
+       3607,
+       3768
+      ],
+      "12": [
+       428,
+       440
+      ],
+      "13": [
+       805,
+       812
+      ],
+      "14": [
+       161,
+       174
+      ],
+      "15": [
+       207,
+       218
+      ],
+      "16": [
+       387,
+       614
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       235,
+       303
+      ],
+      "19": [
+       215,
+       260
+      ],
+      "20": [
+       990,
+       1060
+      ],
+      "21": [
+       1045,
+       1294
+      ],
+      "22": [
+       1319,
+       1332
+      ],
+      "23": [
+       566,
+       624
+      ],
+      "24": [
+       226,
+       235
+      ],
+      "25": [
+       264,
+       289
+      ],
+      "26": [
+       264,
+       273
+      ],
+      "27": [
+       289,
+       295
+      ],
+      "28": [
+       84,
+       423
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       12,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       278,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 2,
+      "failing": 0,
+      "passing_tests": [
+       "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu",
+       "ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices"
+      ],
+      "failing_tests": [],
+      "added": 3,
+      "added_passing": 1,
+      "removed": 7
+     }
+    },
+    "ghost": {
+     "name": "Ghost",
+     "version": "private build 932d5087f19e",
+     "counts": {
+      "pass": 22763,
+      "fail": 3,
+      "known": 0,
+      "unsupported": 27
+     },
+     "chapters": {
+      "3": [
+       165,
+       166
+      ],
+      "4": [
+       487,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1875,
+       1877
+      ],
+      "7": [
+       2565,
+       2565
+      ],
+      "8": [
+       648,
+       648
+      ],
+      "9": [
+       774,
+       774
+      ],
+      "10": [
+       1350,
+       1350
+      ],
+      "11": [
+       3768,
+       3768
+      ],
+      "12": [
+       440,
+       440
+      ],
+      "13": [
+       812,
+       812
+      ],
+      "14": [
+       174,
+       174
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       614,
+       614
+      ],
+      "17": [
+       142,
+       142
+      ],
+      "18": [
+       303,
+       303
+      ],
+      "19": [
+       260,
+       260
+      ],
+      "20": [
+       1058,
+       1060
+      ],
+      "21": [
+       1293,
+       1294
+      ],
+      "22": [
+       1330,
+       1332
+      ],
+      "23": [
+       624,
+       624
+      ],
+      "24": [
+       235,
+       235
+      ],
+      "25": [
+       289,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       295,
+       295
+      ],
+      "28": [
+       423,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       74,
+       74
+      ],
+      "31": [
+       92,
+       92
+      ],
+      "32": [
+       80,
+       80
+      ],
+      "33": [
+       93,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       488,
+       488
+      ],
+      "36": [
+       105,
+       105
+      ],
+      "37": [
+       302,
+       304
+      ],
+      "38": [
+       278,
+       278
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       46,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 22,
+      "failing": 0,
+      "passing_tests": [
+       "ch20/test_finish_diagnostic_two_reports_time_location_memory_and_cpu",
+       "ch21/test_vcd_dumpvars_selects_single_bit_with_nonzero_vector_indices",
+       "ch25/test_virtual_interface_handle_rebinding_in_procedural_block_bodies",
+       "ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit",
+       "ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation",
+       "ch31/test_negative_recrem_delayed_condition_roles",
+       "ch31/test_negative_setup_shift_clamps_adjusted_hold_and_warns",
+       "ch31/test_negative_setuphold_delayed_condition_roles",
+       "ch31/test_negative_setuphold_explicit_and_implicit_latches",
+       "ch31/test_negative_setuphold_has_exclusive_window_endpoints",
+       "ch31/test_negative_setuphold_notifier_tracks_repeated_delayed_edges",
+       "ch31/test_negative_timing_adjusts_all_check_categories",
+       "ch31/test_negative_timing_condition_compares_undelayed_input_at_delayed_edge",
+       "ch31/test_negative_timing_copies_align_setup_and_hold",
+       "ch31/test_negative_timing_notifiers_follow_delayed_violating_edges",
+       "ch31/test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions",
+       "ch31/test_setuphold_and_recrem_shift_the_same_violation_window",
+       "ch31/test_setuphold_negative_limits_event_roles_and_conditions",
+       "ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks",
+       "ch31/test_skew_checks_use_undelayed_timing_inputs",
+       "ch31/test_specify_output_waits_for_longer_negative_timing_delay",
+       "ch31/test_timing_condition_can_use_explicit_delayed_reference_value"
+      ],
+      "failing_tests": [],
+      "added": 3,
+      "added_passing": 2,
+      "removed": 7
+     }
+    }
+   }
   }
  ]
 }
