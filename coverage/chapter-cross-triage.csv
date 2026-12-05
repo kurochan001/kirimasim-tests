@@ -193,7 +193,7 @@ tests/gen/ch10/test_gen_cross_loop_nba_129_bit_x_while_3_scalar_nba_module.sv",�
 4,スケジューリングの意味論,13,タスクと関数（サブルーチン）,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,291,"tests/ch4/test_sched_deferred_action_arguments.sv
 tests/ch4/test_sched_disable_fork_in_called_task.sv
 tests/ch4/test_sched_fork_join_none_in_function.sv",既存モデルの計画・実行証跡を維持する,,
-4,スケジューリングの意味論,14,クロッキングブロック,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,85,"tests/ch14/test_clocking_block_event_after_nba_before_reactive.sv
+4,スケジューリングの意味論,14,クロッキングブロック,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,85,"tests/ch14/test_clocking_block_event_after_nba_before_reactive.sv
 tests/ch14/test_clocking_drive_and_nba_same_step_both_take_place.sv
 tests/ch14/test_clocking_drives_glitch_in_two_re_nba_iterations.sv",既存モデルの計画・実行証跡を維持する,,
 4,スケジューリングの意味論,15,プロセス間の同期と通信,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,106,"tests/ch15/test_event_nonblocking_trigger.sv
@@ -557,7 +557,7 @@ tests/ch12/test_foreach_block_scope.sv",既存モデルの計画・実行証跡�
 9,プロセス,13,タスクと関数（サブルーチン）,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,529,"tests/ch13/test_function_background_work_from_initial_and_descendant_threads.sv
 tests/ch13/test_function_controls_other_and_own_process.sv
 tests/ch13/test_function_in_always_comb.sv",既存モデルの計画・実行証跡を維持する,,
-9,プロセス,14,クロッキングブロック,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,16,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
+9,プロセス,14,クロッキングブロック,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,29,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/ch14/test_clocking_event_iff.sv
 tests/ch16/test_procedural_assertion_clock_inference.sv",既存モデルの計画・実行証跡を維持する,,
 9,プロセス,15,プロセス間の同期と通信,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,138,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
@@ -754,9 +754,9 @@ tests/ch38/test_vpi_handle_by_name_scope_index.sv",引用探索の候補とソ�
 12,手続き型プログラミング文,13,タスクと関数（サブルーチン）,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,211,"tests/ch12/test_case_expr.sv
 tests/ch12/test_return_edge_cases.sv
 tests/ch12/test_return_ops_edge_cases.sv",既存モデルの計画・実行証跡を維持する,,
-12,手続き型プログラミング文,14,クロッキングブロック,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,13,"tests/ch25/test_virtual_interface_clocking_read_after_forever_wait.sv
+12,手続き型プログラミング文,14,クロッキングブロック,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,25,"tests/ch25/test_virtual_interface_clocking_read_after_forever_wait.sv
 tests/gen/ch14/test_gen_cross_clockiff_1_bit_posedge_step_nba_scalar_before.sv
-tests/gen/ch14/test_gen_cross_clockiff_1_bit_posedge_zero_blocking_wide_low_after.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
+tests/gen/ch14/test_gen_cross_clockiff_1_bit_posedge_zero_blocking_wide_low_after.sv",既存モデルの計画・実行証跡を維持する,,
 12,手続き型プログラミング文,15,プロセス間の同期と通信,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,63,"tests/gen/ch15/test_gen_cross_eventflow_129_bit_known_edge_late_blocking_skip_last.sv
 tests/gen/ch15/test_gen_cross_eventflow_129_bit_x_triggered_early_nba_stop_middle.sv
 tests/gen/ch15/test_gen_cross_eventflow_129_bit_z_edge_early_blocking_stop_first.sv",既存モデルの計画・実行証跡を維持する,,
@@ -807,7 +807,9 @@ tests/ch37/test_vpi_for_expect_children.sv",引用探索の候補とソースを
 12,手続き型プログラミング文,39,アサーションAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 12,手続き型プログラミング文,40,コードカバレッジの制御とAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 12,手続き型プログラミング文,41,データ読出しAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-13,タスクと関数（サブルーチン）,14,クロッキングブロック,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch13/test_function_nonblocking_statements_no_delay.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
+13,タスクと関数（サブルーチン）,14,クロッキングブロック,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,7,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
+tests/gen/ch14/test_gen_cross_cycledrive_expr_task_between_now_skew2.sv
+tests/gen/ch14/test_gen_cross_cycledrive_expr_task_edge_now_noskew.sv",既存モデルの計画・実行証跡を維持する,,
 13,タスクと関数（サブルーチン）,15,プロセス間の同期と通信,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,48,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/ch13/test_ref_event_argument.sv
 tests/ch15/test_mailbox_get_peek_task_ref_destination.sv",既存モデルの計画・実行証跡を維持する,,

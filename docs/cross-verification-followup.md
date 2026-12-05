@@ -2,10 +2,12 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-2026-12-05（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
+2026-12-06（日本時間）の更新です。2026-11-03の対応記録を保持し、固定回帰・正式Nightly・既存期待値・選択モデルを維持し、
 既知の不一致の修正、未対応の整理、要精査の章対の確認の順に進めています。
 
-現在の全クロス選択114モデル・4,552件を、最新のmainをビルドしたkirimasim `c738e43d910d`（Z3有効）で実行しました。4,306件一致、238件未対応、8件不一致です。不一致はconfigのリセットの4件と、パラメータ付きprogramの暗黙展開の4件です。並行アサーションとアサーション制御が動いたので、2つのモデルを加えました。 [今回の実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) · [追加したモデル](#assertion-models-20261205)
+現在の全クロス選択115モデル・4,583件を、最新のmainをビルドしたkirimasim `683c3126d60d`（Z3有効）で実行しました。4,343件一致、232件未対応、8件不一致です。不一致はconfigのリセットの4件と、パラメータ付きprogramの暗黙展開の4件です。サイクル遅延と同期ドライブが動いたので、モデルを1つ加えました。 [今回の実行](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json) · [追加したモデル](#cycle-delay-drive-20261206)
+
+2026-12-05には、全クロス選択114モデル・4,552件をkirimasim `c738e43d910d`で実行し、4,306件一致、238件未対応、8件不一致でした。並行アサーションとアサーション制御が動いたので、2つのモデルを加えました。 [その実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) · [追加したモデル](#assertion-models-20261205)
 
 モデルを加える前の4,519件では、`d9d771544d55`から131件が未対応から一致へ、41件が不一致から一致へ変わりました。未対応から一致へ変わったのは、並行アサーションのサンプル値の28件、programのアサーションの試行の21件、コンテナとカバレッジのサンプルの33件、generateの既定のdisableの18件、クラスが持つvirtual interfaceの13件、clockingの入力と名前付きイベントの18件です。不一致から一致へ変わったのは、連想配列照会の18件、分布式の15件、virtual interface経由の呼び出しの8件です。[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)はGitHubではまだ開いています。
 
@@ -182,10 +184,10 @@ Icarusは31入力に一致し、repeat回数1の5件は拒否を保持して、�
 
 ## kirimasimの実装を待つ候補
 
-次の5件は、kirimasimが未実装なので見送りました。テストがまだないので、実装されても結果は変わらず、確認しなければ気づけません。
+次の4件は、kirimasimが未実装なので見送りました。テストがまだないので、実装されても結果は変わらず、確認しなければ気づけません。
 kirimasimの新しいビルドで全クロスを実行するときに下のプログラムを試し、`not implemented yet`が出なくなったらモデルや観測を追加します。
 既存の未対応484件（2026-11-14の全実行）はテストがあり、実装されれば結果が変わるので、この一覧には入れません。
-同じ理由で見送るものが増えたらここへ足し、追加を終えた項目は消します。状態は2026-11-08のkirimasim `33cee3fa2f0d`のもので、6件とも`f029ddd0eee1`から変わっていません。2026-11-14の`afc7733c8167`と`77c27531437c`でも、6件ともまだ未実装です。7件目のvirtual interfaceと8件目のref ポートは、2026-11-14に`77c27531437c`で加えました。同じ日の`d1d8a1782d0a`でも、8件ともまだ未実装です。2026-12-02に`7881392117fa`でvirtual interfaceが動いたので、その経路を加えました（[その節](#program-interface-virtual-route-20261202)）。残る7件は、そこでもまだ未実装でした。2026-12-05の`c738e43d910d`でアサーション制御と並行アサーションが動いたので、2件を[モデルに加えました](#assertion-models-20261205)。残る5件は、そこでもまだ未実装です。
+同じ理由で見送るものが増えたらここへ足し、追加を終えた項目は消します。状態は2026-11-08のkirimasim `33cee3fa2f0d`のもので、6件とも`f029ddd0eee1`から変わっていません。2026-11-14の`afc7733c8167`と`77c27531437c`でも、6件ともまだ未実装です。7件目のvirtual interfaceと8件目のref ポートは、2026-11-14に`77c27531437c`で加えました。同じ日の`d1d8a1782d0a`でも、8件ともまだ未実装です。2026-12-02に`7881392117fa`でvirtual interfaceが動いたので、その経路を加えました（[その節](#program-interface-virtual-route-20261202)）。残る7件は、そこでもまだ未実装でした。2026-12-05の`c738e43d910d`でアサーション制御と並行アサーションが動いたので、2件を[モデルに加えました](#assertion-models-20261205)。残る5件は、そこでもまだ未実装です。2026-12-06の`683c3126d60d`でサイクル遅延と同期ドライブが動いたので、[モデルに加えました](#cycle-delay-drive-20261206)。残る4件は、そこでもまだ未実装です。
 
 期待値は規格から求め、[全合法行を一度実行](interaction-verification-method.md#run-every-legal-row-once)して確かめます。
 
@@ -211,31 +213,6 @@ endmodule
 ```systemverilog
 package pk; timeunit 1ns / 1ps; task automatic t; $printtimescale; endtask endpackage
 module top; timeunit 1ns / 1ps; initial begin pk::t; $finish; end endmodule
-```
-
-### サイクル遅延と同期駆動（第12×14章の新モデル）
-
-kirimasimは`##`を`unsupported: timing control`、clockingの出力を`unsupported: output or inout clocking variable`として未実装とします。
-14.11の`##N`は既定のclockingのイベントをN回待ち、`##0`は現在の時刻にそのイベントがまだないときだけ待ちます。14.16の同期駆動は、clockingのイベントに出力のskewを足した時刻に値を変えます。
-`##0`・`##1`・`##(式)`を`for`・`repeat`・`fork`・taskの中で、クロックの時刻と時刻の間から始め、出力のskewと右辺の`##`を持つ同期駆動と交差します。
-固定Icarus 13.0はclockingブロックを受け付けず、固定Verilator 5.052は下のプログラムで`a 5`・`b 15`・`o 9`を出します。
-
-```systemverilog
-module top;
-  bit clk;
-  logic [3:0] o;
-  always #5 clk = ~clk;
-  default clocking cb @(posedge clk);
-    output #1 o;
-  endclocking
-  initial begin
-    #3 ##0 $display("a %0t", $time);
-    ##1 $display("b %0t", $time);
-    cb.o <= ##2 4'd9;
-    #30 $display("o %0d", o);
-    $finish;
-  end
-endmodule
 ```
 
 ### 式に結び付けたclockingの入力（第7×14・11×14章の新モデル）
@@ -407,3 +384,15 @@ endmodule
 - kirimasim `c738e43d910d`の単一の全4,552件では、変わったか新しい63件のうち61件がPASSです。残る2件は並行アサーションの中の`$countones(v) == 2`と`$countbits(v, '0) == 2`で、kirimasimは`sampled operand of this form`を未実装と報告します。ほかの4,489件の状態は変わりません。114モデル・195章対・全選択ケースPASSは95モデルです。
 - 合法な2,494行をすべて1回実行しました。kirimasimは`assertion_control@1`の1,984行すべてと、`assertion_vector_query@2`の486行が一致し、残る24行は並行アサーションの中の`$countones`と`$countbits`の行です。固定Icarus 13.0は即時アサーションの150行だけが一致します。Verilator 5.054は2,039行が一致し、アサーション制御の差は[差異一覧](simulator-differences.ja.md#assertion-control-differences)に記録しました。
 - 同じビルドで固定シミュレーションテスト全体も実行し、未対応から不一致に変わった29本を調べました。kirimasimの不具合は[kirimasim#190](https://github.com/kurochan001/kirimasim/issues/190)〜[#194](https://github.com/kurochan001/kirimasim/issues/194)、slangが診断しない不正なテスト14本は[kirimasim#195](https://github.com/kurochan001/kirimasim/issues/195)、テスト側を疑う5本と解釈が分かれる1本は[#132](https://github.com/kurochan001/kirimasim-tests/issues/132)〜[#134](https://github.com/kurochan001/kirimasim-tests/issues/134)に記録しました。
+
+<a id="cycle-delay-drive-20261206"></a>
+
+## サイクル遅延と同期ドライブ（2026-12-06）
+
+- kirimasim `683c3126d60d`（0.5.0）が、[実装待ちの一覧](#models-waiting-for-kirimasim)のサイクル遅延と同期ドライブのプログラムを実行できた（`a 5`、`b 15`、`o 9`）ので、新しいモデル[`cycle_delay_drive@1`](interaction-verification.md#cycle-delay-drive)を加えました。`##0`、`##1`、`##(式)`を、begin-end、`for`、`repeat`、fork-join、automaticなtaskの中で、クロッキングブロックのイベントの後かエッジの間から実行し、右辺に`##`を持つか持たない同期ドライブと、0か2の出力スキューと掛け合わせます。合法240行から31件を選びます。
+- 期待値は14.11、14.16、14.16.2から求めました。全合法行を一度実行すると、kirimasimとVerilator 5.054は、イベントの間で実行したドライブの右辺の`##1`や`##(k)`を実行時刻から数えていました。14.16では、そのドライブを次のイベントで実行したものとして扱います。これに依存する60行は、両方の読みが成熟した後の時刻にoを一度表示するので、どちらの読みでも一致します。ほかの期待値は、どのシミュレータの結果にも合わせていません。
+- 独立の確認は、240のプログラムすべてを両方の読みで実行し、同じ出力を求めます。対照と故障は6件ずつで、kirimasimは出力の差ですべての故障を検出しました。
+- 全240行を一度実行すると、kirimasimとVerilator 5.054（seed 1と73）はすべての行で一致し、固定Icarus 13.0はクロッキングブロックを受け付けないので、どの行も一致しません。
+- kirimasim `683c3126d60d`の単一の全4,583件では、新しい31件すべてがPASSで、ほかの4,552件は、下のrunnerの変更の前に同じビルドで実行したときと同じ状態です。115モデル・197章対・全選択ケースPASSは97モデルです。
+- kirimasimのrunnerは、`:negative_timing: enabled`のテストを実行せずに未対応と報告するようにしました。Ghostのrunnerが確認済みのオプションなしで行うのと同じです。kirimasimには負のタイミングチェックのオプション（31.9）がなく、負の制限値を0として使います。15本が不一致から未対応に変わりました。runnerが変わったので、要求に対応付けたテストのうちrunnerが選ぶ7,179本を同じビルドで実行し直し、[1つの記録](../coverage/results/kirimasim-mapped-witnesses-683c3126-20261206.json)に保存しました。
+- 固定スイートでは、`c738e43d910d`から`683c3126d60d`の間に27本が未対応から不一致に変わりました。上の15本のほか、2つのモジュールのモジュールパスが使うinterfaceのネットで起きる内部エラーを[kirimasim#201](https://github.com/kurochan001/kirimasim/issues/201)に、slangも受け付ける不正なspecifyとタイミングチェックのテスト9本を[kirimasim#200](https://github.com/kurochan001/kirimasim/issues/200)にしました。オーナーの承認を得て2本のテストを直しました。負のサイクル遅延のテストは値を述べる診断（`below zero`、`less than zero`）も受け入れ、エッジ記述子のテストは時刻0のnotifierの変化を無視します。ポートのネットが時刻0にドライバの値を取ることが、タイミングチェックの見る遷移かどうかを規格が述べていないためです。

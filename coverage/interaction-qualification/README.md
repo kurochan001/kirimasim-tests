@@ -646,3 +646,13 @@ kirimasim `77c27531437c`で、正常対照5件はすべて一致し、誤ったS
 固定版比較は、[Icarus](../interaction-results/assertion-models-20261205-icarus13.json)が12 pass・51 known、Verilator 5.054は[seed 1](../interaction-results/assertion-models-20261205-verilator5054-seed1.json)が48 pass・15 known、[seed 73](../interaction-results/assertion-models-20261205-verilator5054-seed73.json)が46 pass・17 knownです。
 [`assertquery-all-rows-20261205.json`](assertquery-all-rows-20261205.json)と[`assertctl-all-rows-20261205.json`](assertctl-all-rows-20261205.json)は全2,494行の一度きりの実行で、固定suiteや要求カバレッジへ加算しません。kirimasimは`assertion_control@1`の全行と`assertion_vector_query@2`の486行、Icarusは150行、Verilator 5.054は2,039行が一致します。
 [設計と再実行](../../docs/interaction-verification.md#assertion-control)を参照してください。
+
+<a id="cycle-delay-drive-qualification"></a>
+
+## サイクル遅延と同期ドライブの独立確認
+
+[`cycledrive.json`](cycledrive.json)は`cycle_delay_drive@1`の全240行を独立した解釈で照合します。解釈はループ、forkの枝、taskの呼出しを展開し、ソースから求めたクロックに対して各段を進め、ドライブをRe-NBA領域で適用します。イベントの間で実行した`##`付きのドライブの2つの読み（次のイベントから数える、実行時刻から数える）でそれぞれ実行し、同じ出力になることを求めます。kirimasim `683c3126d60d`で、正常対照6件はすべて一致し、誤ったSV 6件はすべて正常終了後の出力差で検出しました。
+選択した全4,583件は`683c3126d60d`の[単一実行](../interaction-results/full-20261206-kirimasim-683c3126.json)で4,343 pass・232 unsupported・8 failで、新しい31件はすべてPASSです。115モデル・197章対・全選択ケースPASSは97モデルです。
+固定版比較は、[Icarus](../interaction-results/cycledrive-20261206-icarus13.json)が31 known、Verilator 5.054は[seed 1](../interaction-results/cycledrive-20261206-verilator5054-seed1.json)と[seed 73](../interaction-results/cycledrive-20261206-verilator5054-seed73.json)がともに31 passです。
+[`cycledrive-all-rows-20261206.json`](cycledrive-all-rows-20261206.json)は全240行の一度きりの実行で、固定suiteや要求カバレッジへ加算しません。kirimasimとVerilator 5.054（seed 1）はすべての行が一致し、Icarusはどの行も一致しません。Verilatorのseed 73による別の実行でも、すべての行が一致しました。
+[設計と再実行](../../docs/interaction-verification.md#cycle-delay-drive)を参照してください。

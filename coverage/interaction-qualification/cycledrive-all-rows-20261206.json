@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-05T18:33:06.314217+00:00",
+  "scope": "One run of every legal row of cycle_delay_drive, outside the selected witnesses, to look for expectations that the model and its independent interpretation share in error. The rows are not fixed-suite tests and do not enter any count. Rows are compiled from the generator in a temporary directory; each run is judged by the suite runner.",
+  "kirimasim": {
+    "version": "kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401"
+  },
+  "icarus": {
+    "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)"
+  },
+  "verilator": {
+    "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+    "seed": 1
+  },
+  "model": {
+    "name": "cycle_delay_drive",
+    "version": 1,
+    "legal_rows": 240,
+    "selected": 31,
+    "kirimasim": {
+      "statuses": {
+        "pass": 240
+      },
+      "nonmatching_rows_by_factor": {},
+      "nonmatching_rows": []
+    },
+    "icarus": {
+      "statuses": {
+        "fail": 240
+      },
+      "nonmatching_rows_by_factor": {
+        "delay": {
+          "expr": 80,
+          "one": 80,
+          "zero": 80
+        },
+        "context": {
+          "block": 48,
+          "for": 48,
+          "fork": 48,
+          "repeat": 48,
+          "task": 48
+        },
+        "start": {
+          "between": 120,
+          "edge": 120
+        },
+        "drive": {
+          "now": 60,
+          "rhs0": 60,
+          "rhs1": 60,
+          "rhsk": 60
+        },
+        "skew": {
+          "noskew": 120,
+          "skew2": 120
+        }
+      }
+    },
+    "verilator": {
+      "statuses": {
+        "pass": 240
+      },
+      "nonmatching_rows_by_factor": {}
+    }
+  }
+}

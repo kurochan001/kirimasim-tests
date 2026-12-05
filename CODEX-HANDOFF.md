@@ -6,63 +6,54 @@
 
 Open the repository root in Codex and resume from “Next steps” in `CODEX-HANDOFF.md`.
 
-- The base on December 5 is the commit that adds the cross models for concurrent assertions and assertion control. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits.
+- The base on December 6 is the commit that adds the cross model for cycle delays and synchronous drives, reports negative timing tests as unsupported in the kirimasim runner and fixes two tests. Check the current commit with `git status --short --branch` and `git log -1 --oneline` before starting. Keep the untracked `coverage.dat` out of commits.
 - The standing plan is to keep adding regression tests that aim at specification boundaries and combinations, each with a normal control. Report reproducible simulator defects to the simulator's tracker, and test, expectation or runner problems to kirimasim-tests. [Previous handoff](CLAUDE-HANDOFF.md)
 
 ## Current state
 
-- The suite contains 23,099 tests, 15,258 of them generated. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design. Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,460 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
+- The suite contains 23,130 tests, 15,289 of them generated. Tests cover all 12,332 IEEE 1800-2023 requirements (100.00%) by design. Recorded runs confirm 11,310 requirements (91.71%), of which public tools reproduce 6,460 (52.38%). [README](README.md) and [requirement coverage](docs/behavior-coverage-summary.en.md)
 - Open suite issues:
   - #130 waits for kirimasim's Surfer integration (P13 M2 and M4).
   - #131 asks whether to report to Surfer that three names in its WCP greeting are not accepted by its own parser.
-  - #132 to #134 were decided by the owner on December 5 (the recommended options) and closed; see the work done below.
-- kirimasim `c738e43d910d` (main, 0.4.1, built with Z3) ran the 22,793 fixed simulation tests of `473402c9d`: 18,631 pass, 3,948 unsupported, 213 fail and one known difference. No test went from pass to fail. [Cross record](docs/cross-verification-followup.en.md#assertion-models-20261205)
-- The cross selection now has 114 models and 4,552 cases. On `c738e43d910d` it records 4,306 pass, 238 unsupported and 8 fail.
+- kirimasim `683c3126d60d` (main, 0.5.0, built with Z3) ran the 22,826 fixed simulation tests of `9bf0dd389`: 18,767 pass, 3,824 unsupported, 235 fail and one known difference, before the runner change below. No test went from pass to fail. [Cross record](docs/cross-verification-followup.en.md#cycle-delay-drive-20261206)
+- The cross selection now has 115 models and 4,583 cases. On `683c3126d60d` it records 4,343 pass, 232 unsupported and 8 fail.
   - The eight failures are four config resets (kirimasim #188) and four implicit instances of parameterized programs (kirimasim #132).
-  - The 15 distribution cases (#180, #187), the 18 associative-array query cases (#151) and the eight calls through a virtual interface (#149) now pass. #149 is still open on GitHub.
-- On `c738e43d910d`, 29 fixed tests changed from unsupported to fail:
-  - nine kirimasim bugs, filed as kirimasim #190 to #194: sequence matches that end on the same tick are merged; a local variable does not flow out of `.triggered`; transition bins are not pruned by ignored and illegal transitions; `illegal_bins` with `default sequence` reports nothing; action controls affect attempts already executing.
-  - 14 illegal tests that slang (and so kirimasim) accepts, recorded as kirimasim #195 with “(slang)”.
-  - five tests suspected on the test side (#132, #133) and one contested reading (#134).
-- Other kirimasim issues to keep in view: #186 (`always_comb` and `always_latch` accept virtual-interface components), #147 (escaped names in FST) and #196 (an evaluated x or z bin value, from #134) are open.
-- The audited simulator (private build `932d5087f19e` in Nightly) passed 22,763 of 22,793 tests, with 27 unsupported and 3 fail: the VCD range test (private issue #4131) and the two recorded interpretation differences in the VPI structure of programs. Locally it matches 62 of the 63 new or changed cross cases. It reports `$countbits` in a concurrent assertion as unsupported and prints `fail` for `test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled`; this was filed as private issue #4134.
-- All 1,929 unit tests pass locally; 89 of them were skipped because the external simulators were not configured for that run. Icarus Verilog 13.0 matched all 10,574 compared tests in the last Check; 10,569 tests list `iverilog@13.0` now that the assertion model selection changed.
-- Both Nightlies of December 5 on `473402c9d` (the manual [47454250154](https://github.com/kurochan001/kirimasim-tests/actions/runs/47454250154) and the scheduled [47464320001](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001)) passed every job. In the manual run, Verilator master (`v5.054-531-gd246a9d5`) newly accepts the illegal `ch6/test_illegal_parameter_from_specparam`; this is recorded in the [differences](docs/simulator-differences.md#verilator-development-specparam-20261205) and not reported.
+  - Six clocking cases through a virtual interface now pass, and all 31 cases of the new cycle delay model pass.
+- On `683c3126d60d`, 27 fixed tests changed from unsupported to fail:
+  - 15 tests with `:negative_timing: enabled`. kirimasim has no negative timing check option (§31.9) and uses a negative limit as 0, so the kirimasim runner now reports these tests as unsupported without running them.
+  - one kirimasim bug, filed as kirimasim #201: an internal error when an interface net is the destination of a module path in one module and the source of a module path in another.
+  - nine illegal specify and timing check tests that slang also accepts, filed as kirimasim #200 with “(slang)”.
+  - two tests fixed on the test side with the owner's approval: the negative cycle delay test also accepts `below zero` and `less than zero`, and the edge descriptor test ignores notifier changes at time 0.
+- Other kirimasim issues to keep in view: #190 to #196 (filed on December 5), #186, #147 and #149 are open.
+- The audited simulator (private build `4761beb63148` in Nightly 47537912140) passed 22,796 of 22,827 tests, with 27 unsupported and 4 fail. The failures are the VPI test of the thread identity on resume (private issue #4137, a regression from the fix of #4135), a ch18 randomization cross case that timed out only in CI (17 s locally), and the two recorded interpretation differences in the VPI structure of programs. Private issues #4131, #4134, #4135 and #4136 are fixed there.
+- Locally the audited simulator fails 4 of the 31 new cycle delay cases (32 of the 240 legal rows): it rejects an automatic variable in `##(k)` on the right side of a synchronous drive, and `##0` between edges inside fork-join does not wait. Neither is filed yet (see Open decisions).
+- All 1,942 unit tests pass locally; 89 of them were skipped because the external simulators were not configured for that run. `tools/test_nightly_diagnostics.py` now expects the negative cycle delay error on line 28 and also checks the new wording. Icarus Verilog 13.0 matched all 10,574 compared tests in the last Check; the 31 new cross cases list only `verilator@5.054`.
+- The manual Nightly [47537912140](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140) on `9bf0dd389` (December 6) passed every job.
 
-## Work done on 2026-12-05
+## Work done on 2026-12-06
 
-- **The December 5 Nightly (item 1 of the previous steps):** all 19 negative timing tests passed on the audited simulator with the profile updated on December 4, and the SDF configuration file test passed. The 18 library map tests and the two separate compilation tests stay unsupported in the generic runner by design, so the Nightly cannot judge the fixes for private issues #4126 and #4128.
-- **#129 (`2d59b9de8`):** the four requirements that lost their tests were mapped again.
-- **#110 (`473402c9d`):** closed after the waveform tests were rechecked; the WCP part moved to #130 and the question about Surfer's command names to #131.
-- **kirimasim `c738e43d910d` (item 3 of the previous steps):** built from a fresh clone in `../kirimasim-tests-work/kirimasim-main-c738e43d-20261205`, with slang at kirimasim's pin `1340a98f4` in `../kirimasim-tests-work/slang-1340a98f-20261205`. The full suite and the cross selection ran, the 29 new failures were triaged, and kirimasim #190 to #195 and kirimasim-tests #132 to #134 were filed.
-- **Two cross models:** the waiting-list probes for assertion control and concurrent assertions now run on kirimasim, so `assertion_vector_query@2` adds concurrent assertions (510 legal rows, 32 cases) and the new `assertion_control@1` crosses Off, Kill, FailOff, PassOff and Lock with their forms, selections and four kinds of assertion (1,984 legal rows, 31 cases). Both independent checks match every row. Every legal row ran once: kirimasim matches all but the 24 concurrent rows with `$countones` and `$countbits`. Verilator 5.054 does not flush queued deferred reports on Kill and applies a levels-1 control to a child instance; both are recorded in the [differences](docs/simulator-differences.md#assertion-control-differences). [Design](docs/interaction-verification.en.md#assertion-control)
-- **#132 to #134 (the owner chose the recommended options):**
-  - #133: the error regex of `test_concurrent_assertion_names_and_control` accepts `error` and `file:59:` on one line in either order, and `test_default_sequence_catches_first_unmatched_transition` checks only that an error is reported (§20.10, §19.5.6).
-  - #134: `test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns` keeps its expected output. A value written with x or z in the bin definition follows §19.5.4 (`===`), and a value that only evaluates to x or z follows §19.5.7 b) 3) (warning, dropped); the evaluated value now gets its x from `4'd1 / 4'd0`, so its text contains no x. The issue cited §19.5.1 by mistake; the rule is in §19.5.4.
-  - #132: the four end-of-trace ch16 tests require that an evaluation still running at the end of the run executes no action statement (§16.12.21, §16.14.1 to §16.14.3, Annex F.5.3.2); the fourth was renamed `test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace`. A finite run cannot show the default strength of §16.12.2, so that requirement lost its three witnesses (design coverage 99.99%) and the tests now witness the action rules of §16.14.1 to §16.14.3.
-  - kirimasim `c738e43d910d` now passes five of the seven tests (it still lacks the error of #193 and the §19.5.7 b) 3) warning); the audited simulator fails the four #132 tests, because it runs the action statements at the end of the run. The runs are saved as `coverage/results/issues-132-134-20261205-*.json`, together with the three tests that share their check groups.
-- **Private issues #4134 and #4135, and a ch9 regression test:** #4134 is the `$countbits` case above. While checking a kirimasim #194 repro, the audited simulator turned out to run the next statement of a block when an event control or `wait` is satisfied, without waiting for a controlled statement that has its own timing control, and to crash on one such form (#4135). The new test `tests/ch9/test_statement_after_event_or_wait_control_finishes_before_the_next.sv` covers the forms, with delay controls as the controls; Icarus 13.0, Verilator 5.054 and kirimasim `c738e43d910d` pass it.
-
-- **Follow-ups of #132 and #134 (requested by the owner):**
-  - kirimasim #196: a bin value that only evaluates to x or z (`4'b1000 | UNKNOWN_BIT`) is kept as `1x00` and matched with `===`, without the warning of §19.5.7 b) 3).
-  - Private issue #4136: after `$finish`, the audited simulator runs the fail statements of strong assertions and assumptions and the pass statement of a negated cover whose evaluation is still running. The issue explains how this differs from the closed #723, which was about a bounded delay that runs out during the run.
-  - Three formal cases, `f531_implicit_assert`, `f531_implicit_assume` and `f531_implicit_cover` in `tools/sva_reference/formal_cases.py`, evaluate `a ##[1:$] b` without `strong` or `weak` on all 64 words of three ticks. A word with `a` and no `b` is a hold (`3f`) for assert and assume and pending (`4f`) for a cover attempt. SymbiYosys 0.68 passes BMC and cover for all three, and a cover reference changed to `3f` fails BMC. The tests `tests/ch16/test_formal_f531_implicit_*.sv` map §16.12.2 again as one check group, so design coverage is back to 100.00% (12,332/12,332) and execution coverage to 91.71% (11,310/12,332). The result is saved as `coverage/results/implicit-strength-20261205-sby.json`.
+- **Nightly 47537912140 (run manually at the owner's request):** every job passed. The new failure of the audited simulator was bisected to the fix of #4135 and filed, with the owner's approval, as private issue #4137. The randomization timeout is to be rechecked in the next scheduled Nightly.
+- **kirimasim `683c3126d60d`:** built from a fresh clone in `../kirimasim-tests-work/kirimasim-main-683c3126-20261206` (slang pin `1340a98f4` unchanged). The full suite and the cross selection ran, and the 27 tests that changed from unsupported to fail were triaged in `out/kirimasim-683c3126-20261206/TRIAGE.md`. The owner approved all four proposals: file kirimasim #200 and #201, gate negative timing tests in the runner, fix the two tests with the recommended options, and add the cycle delay model.
+- **Runner:** `tools/run_kirimasim.py` returns unsupported for a test with `:negative_timing: enabled` before running it (unit test in `tools/test_runner_selection.py`). Because the runner hash changed, the 7,179 tests mapped to requirements that the runner selects ran again: [`kirimasim-mapped-witnesses-683c3126-20261206.json`](coverage/results/kirimasim-mapped-witnesses-683c3126-20261206.json) (5,441 pass, 1,587 unsupported, 150 fail, one known). Against the run before the change, only the 14 mapped negative timing tests (fail to unsupported) and the two fixed tests (fail to pass) differ. The cross selection ran again as well.
+- **Two test fixes:** `tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv` (regex wording; `file:line:` kept) and `tests/ch31/test_timing_edge_descriptors_all.sv` (time-0 notifier changes ignored, expected output unchanged). The audited simulator passes both; Icarus and Verilator stay known ([records](coverage/results/test-side-fixes-20261206-ghost.json)). The ten requirement mappings of the two tests have new hashes, reviewer and date, and the regex evidence of the ch14 mapping follows the new line.
+- **Cross model `cycle_delay_drive@1`:** `generators/interaction_cycledrive.py`, `tools/qualify_cycledrive.py` and `tools/test_interaction_cycledrive.py`; 31 cases in `tests/gen/ch14/` from 240 legal rows. The expectations follow §14.11, §14.16 and §14.16.2. kirimasim, Verilator 5.054 and the audited simulator count `##1` or `##(k)` on the right side of a drive executed between events from the execution time, while §14.16 has the drive act as if executed at the next event; the 60 rows that depend on this accept both readings (`$strobe` once both have matured). kirimasim and Verilator 5.054 (seeds 1 and 73) match all 240 rows. [Design](docs/interaction-verification.en.md#cycle-delay-drive)
 
 Earlier work is in the [history](docs/history.md) and in the Git history of this file.
 
 ## Next steps
 
-1. **Check the next Nightly.** It is the first with the two assertion models (63 new or changed cross tests). kirimasim's Nightly build should match them as `c738e43d910d` does, except for the two concurrent `$countones` and `$countbits` cases that kirimasim reports as not implemented. The audited simulator is expected to fail the `$countbits` case above (#4134), the new ch9 test (#4135) and the four #132 tests (#4136); kirimasim should newly pass five of the #132 to #134 tests.
+1. **Check the next Nightly.** It is the first with the cycle delay model (31 new cross tests), the runner change and the two test fixes. kirimasim's Nightly build should pass the 31 cases and report the 15 negative timing tests as unsupported. The audited simulator is expected to fail four of the 31 cases and the #4137 test; recheck whether the randomization cross case still times out.
 2. **Check the next kirimasim `main`.**
-   - Build it in a separate directory and run the full suite and the cross selection, as on December 5.
-   - Check kirimasim #190 to #196 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
-   - Rerun the probes of the five items left in the [waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim).
+   - Build it in a separate directory and run the full suite and the cross selection, as on December 6.
+   - Check kirimasim #190 to #196, #200 and #201 with the tests listed in each issue, and #149, #186, #188, #132 and #147 when they are fixed.
+   - Rerun the probes of the four items left in the [waiting list](docs/cross-verification-followup.en.md#models-waiting-for-kirimasim).
 3. **Keep adding regression tests.** Choose an under-tested boundary and a matching normal control. The December 2 tests varied two axes.
    - **Where the variable is declared:** package, $unit, class (static and instance), interface, program
    - **What kind of value it holds:** queue, dynamic array, associative array, structure, string, real
 
 ## Open decisions
 
+- **Two differences of the audited simulator from the cycle delay model:** it rejects an automatic variable in `##(k)` on the right side of a synchronous drive (§13.3.2 restricts only intra-assignment event controls of nonblocking assignments, and §14.16.1 separates synchronous drives from them), and `##0` between edges inside fork-join does not wait (§14.11). Filing them as private issues waits for the owner's approval.
 - **#130:** waits for kirimasim P13 M2 and M4. On December 5 the 13 waveform tests gave 12/13 on kirimasim `402f217b` (#147), 13/13 on the audited simulator and 8/13 on Icarus 13.0. [Waveform results](docs/wave-tests-20261201.md#results-2026-12-05)
 - **Draft slang issue:** a subnormal real literal gets a wrong warning, and an internal error in a Debug build. It is on hold until the user's open slang issue (#2159) and the queued streaming issue are handled.
 
@@ -94,6 +85,7 @@ Earlier work is in the [history](docs/history.md) and in the Git history of this
 
 These are outside the repository or ignored by Git.
 
+- `out/kirimasim-683c3126-20261206/` holds the December 6 runs on kirimasim `683c3126d60d`: `full.json` (the full run before the runner change), `new-fails.txt` and `TRIAGE.md` (the triage of the 27 tests). Its binary is `../kirimasim-tests-work/kirimasim-main-683c3126-20261206/build/release/src/driver/kirimasim`.
 - `out/kirimasim-c738e43d-20261205/` holds the December 5 runs on kirimasim `c738e43d910d`.
   - `full.json`, `interactions.json`: the full run and the 4,519-case cross run before the new models
   - `TRIAGE.md`: the triage of the 29 tests that changed from unsupported to fail

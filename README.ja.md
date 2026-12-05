@@ -72,12 +72,12 @@ Icarus Verilog、Verilator、kirimasim、
 以下は収録本数と確認元の内訳で、現在のシミュレータのPASS数ではありません。[`:lrm:`と`:oracle:`が記録すること](docs/faq.md#q4-are-expected-outputs-copied-from-a-simulator)を参照してください。
 
 <!-- suite-stats:begin -->
-スイートには38章にわたり**23099本のテスト**があります。 うち15258本は自動生成です。生成器ごとの本数と対象は[生成器カタログ](docs/generators.ja.md)で確認できます。
+スイートには38章にわたり**23130本のテスト**があります。 うち15289本は自動生成です。生成器ごとの本数と対象は[生成器カタログ](docs/generators.ja.md)で確認できます。
 
 | 期待結果の確認元 | テスト数 |
 | --- | ---: |
 | Icarus Verilog 13.0（`:oracle:`に`iverilog@13.0`） | 10570 |
-| Verilator 5.052か5.054（Icarus Verilog 13.0のoracle登録なし） | 3608 |
+| Verilator 5.052か5.054（Icarus Verilog 13.0のoracle登録なし） | 3639 |
 | 規格のみ（固定リリースのシミュレータのoracle登録なし） | 8921 |
 
 6166本はx/z値に依存します（`:fourstate: yes`）。1306本がCコードを含みます。DPIを使うのは493本（`:dpi_c:`）、VPIを使うのは817本（`:vpi_c:`）で、両方を使うテストもあります。3157本はシミュレータが拒否すべき不正な設計です（`:should_fail_because:`）。185本はシミュレーションの終了コードを確認します（`:expected_exit:`）。実行条件の指定は、追加ソース・インクルードファイル指定127本（`:files:`）、マクロ定義5本（`:defines:`）、インクルードディレクトリ指定9本（`:incdirs:`）、トップレベルのモジュールまたは構成指定248本（`:top_module:`）、実行時引数1318本（`:args:`）です。すべてのテストをAIモデルが規格と照合しました（`:spec_check: ai`）。人による照合はまだありません。
@@ -95,7 +95,7 @@ Icarus Verilog、Verilator、kirimasim、
 | 11 | 演算子と式 | 3768 | 2338 | 257 | 1173 |
 | 12 | 手続き型プログラミング文 | 440 | 216 | 82 | 142 |
 | 13 | タスクと関数（サブルーチン） | 812 | 335 | 299 | 178 |
-| 14 | クロッキングブロック | 174 |  | 103 | 71 |
+| 14 | クロッキングブロック | 205 |  | 134 | 71 |
 | 15 | プロセス間の同期と通信 | 218 | 3 | 69 | 146 |
 | 16 | アサーション | 888 | 32 | 128 | 728 |
 | 17 | チェッカー | 142 |  | 49 | 93 |
@@ -178,14 +178,14 @@ CIは台帳と生成した要約を検査します。Nightlyは、率、残件�
 
 [機能間クロス検証](docs/interaction-verification.md)は、制約付きの2因子網羅を基本に、
 重点的に確認する高次因子群と必須の境界ケースを併用します。短時間実行用の選択は
-**114モデル・4,552件**です。値・型の変換、スケジューリング、引数・参照の結合先、
+**115モデル・4,583件**です。値・型の変換、スケジューリング、引数・参照の結合先、
 スコープ・階層、状態保持、I/Oなどの相互作用を扱います。通常の全件実行では既存テストを
 すべて保持し、規格要求の分母は変更しません。
 
-最新の全クロス実行は、**kirimasim `c738e43d910d`** で114モデル・選択4,552件を実行しました。
-**4,306 pass・238 unsupported・8 fail**です。 [保存実行](coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)
+最新の全クロス実行は、**kirimasim `683c3126d60d`** で115モデル・選択4,583件を実行しました。
+**4,343 pass・232 unsupported・8 fail**です。 [保存実行](coverage/interaction-results/full-20261206-kirimasim-683c3126.json)
 CheckとNightlyは、生成したクロステストを固定スイートのほかのテストと一緒に実行します。Nightlyの最新の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
-不一致8件は、configのリセットの4件（[kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)）と、パラメータを持つ入れ子のprogramの4件（[kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)）です。このビルドで並行アサーションとアサーション制御が動いたので、アサーションのビットベクタ関数のモデルに並行アサーションを加え、[アサーション制御のモデル](docs/interaction-verification.md#assertion-control)を新しく加えました。その63件のうち61件が一致します。 [不一致対応と次の優先順位](docs/cross-verification-followup.md#assertion-models-20261205)
+不一致8件は、configのリセットの4件（[kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)）と、パラメータを持つ入れ子のprogramの4件（[kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)）です。このビルドでサイクル遅延と同期ドライブが動いたので、[サイクル遅延と同期ドライブのモデル](docs/interaction-verification.md#cycle-delay-drive)を新しく加えました。その31件はすべて一致します。 [不一致対応と次の優先順位](docs/cross-verification-followup.md#cycle-delay-drive-20261206)
 章間CSVの出典はこの単一の全クロスローカル実行とし、正式実行による確認は別に記録しています。
 
 名前付きイベントとループ制御（第12章×第15章）は、代表化後の合法2,016通りから36件を選びます。
@@ -246,7 +246,7 @@ clocking入力と名前付きイベントの待機（第14×15章）は192通り
 
 - [クロス検証レポート](docs/interaction-coverage.md)：計画上の網羅と、入力・ランナーのハッシュが
   一致した保存実行の合格を分けて集計します。
-- [章間クロス検証マトリクス](docs/chapter-cross-matrix.md)：重複を除く**195章対**を対応付けています。
+- [章間クロス検証マトリクス](docs/chapter-cross-matrix.md)：重複を除く**197章対**を対応付けています。
   登録モデル数、全選択ケースPASSのモデル数（上記の実行では**95モデル**）、
   テスト・実行の明細を41章×41章のCSVから確認できます。
 - [0セルの仕分けと優先候補](docs/chapter-cross-triage.md)：既存検証あり・追加検証候補・対象外・
@@ -783,6 +783,8 @@ python3 tools/run_kirimasim.py --kirimasim /path/to/kirimasim -j 8
 Cコードをまだ読み込めないため、Cコード付きのテストも未対応です。
 kirimasimを根拠に記録したoracleはなく、formal以外を実行対象にします。
 合法なテストの実行で `kirima-randomize-no-solver` が出た場合は、そのビルドで未対応と記録します。
+`:negative_timing: enabled` のテストは、実行せずに未対応とします。kirimasimには負のタイミングチェックの
+オプション（§31.9）がなく、負の制限値を0として使うためです。
 使える共通・kirimasim専用の期待出力がなく、他ツール専用の期待出力だけがある場合は、
 `known`として端末の一致率の分母から除きます。JSONにはその結果も記録します。
 `$stacktrace` の2本は、ソースのパスや行番号を除いてフレーム名の順序を照合します。

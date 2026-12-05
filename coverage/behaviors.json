@@ -156765,9 +156765,9 @@
         {
           "test": "tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv",
           "observation": "既定のクロッキングを定義し、負の定数をサイクル遅延として使う箇所で診断を求める。",
-          "reviewed_on": "2026-12-02",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "55542d22e25631a0b19d06c269c76e1c72a37768f08fca0f6d7f27dd770a7557",
+          "reviewed_on": "2026-12-06",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "b561b74a2a5e35469c1b9cd08a276e2adad53ff8f028a371029e66273916ffba",
           "evidence": [
             {
               "file": "tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv",
@@ -156783,7 +156783,7 @@
             },
             {
               "file": "tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv",
-              "contains": ":expected_stderr_regex: ^(?=[^\\n]*test_illegal_clocking_cycle_delay_negative_integer\\.sv:23:)(?![^\\n]*(?i:\\b(?:unsupported|not implemented)\\b))[^\\n]*(?i:\\b(?:negative|non[- ]?negative|greater than or equal)\\b)"
+              "contains": ":expected_stderr_regex: ^(?=[^\\n]*test_illegal_clocking_cycle_delay_negative_integer\\.sv:28:)(?![^\\n]*(?i:\\b(?:unsupported|not implemented)\\b))[^\\n]*(?i:\\b(?:negative|non[- ]?negative|greater than or equal|below zero|less than (?:0|zero))\\b)"
             }
           ]
         }
@@ -351045,9 +351045,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "clk に 0->1,1->x,x->0,0->x,x->1,1->0,0->z,z->1,1->z,z->0 の10遷移（10おき）を起こし、各遷移の1後に d を変える。$hold(edge[0x] clk, d, 2, ...) は 0->x の 40 と 0->z の 70 の直後だけ報告し（'edge[0x]: 41 71'）、他の8遷移では報告しないことを比較している。 区別: edge[0x] を別の遷移（逆向きや 0/1 間の遷移）にも一致させる誤実装では他の時刻が加わり、該当遷移に一致させない誤実装では報告が消えて 'edge[0x]: 41 71' 行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351085,9 +351085,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "clk に 0->1,1->x,x->0,0->x,x->1,1->0,0->z,z->1,1->z,z->0 の10遷移（10おき）を起こし、各遷移の1後に d を変える。$hold(edge[10] clk, d, 2, ...) は 1->0 の 60 の直後だけ報告し（'edge[10]: 61'）、他の8遷移では報告しないことを比較している。 区別: edge[10] を別の遷移（逆向きや 0/1 間の遷移）にも一致させる誤実装では他の時刻が加わり、該当遷移に一致させない誤実装では報告が消えて 'edge[10]: 61' 行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351125,9 +351125,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "clk に 0->1,1->x,x->0,0->x,x->1,1->0,0->z,z->1,1->z,z->0 の10遷移（10おき）を起こし、各遷移の1後に d を変える。$hold(edge[1x] clk, d, 2, ...) は 1->x の 20 と 1->z の 90 の直後だけ報告し（'edge[1x]: 21 91'）、他の8遷移では報告しないことを比較している。 区別: edge[1x] を別の遷移（逆向きや 0/1 間の遷移）にも一致させる誤実装では他の時刻が加わり、該当遷移に一致させない誤実装では報告が消えて 'edge[1x]: 21 91' 行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351165,9 +351165,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "edge[01]、edge[10]、edge[0x]、edge[x0]、edge[1x]、edge[x1] の各 1 要素、edge[0X, Z1] の大文字 x/z を含む 2 要素、6 要素全部、posedge/negedge とその等価リストを $hold の参照イベントに置き、各 notifier が 11/61/41,71/31,101/... と対応する遷移だけで変化することを示す。 区別: edge リストの要素や大文字表記、posedge/negedge の等価集合を誤ると、notifier が変化する時刻の集合が期待値と変わる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "reviewed_on": "2026-12-06",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351239,9 +351239,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "clk に 0->1,1->x,x->0,0->x,x->1,1->0,0->z,z->1,1->z,z->0 の10遷移（10おき）を起こし、各遷移の1後に d を変える。$hold(edge[x0] clk, d, 2, ...) は x->0 の 30 と z->0 の 100 の直後だけ報告し（'edge[x0]: 31 101'）、他の8遷移では報告しないことを比較している。 区別: edge[x0] を別の遷移（逆向きや 0/1 間の遷移）にも一致させる誤実装では他の時刻が加わり、該当遷移に一致させない誤実装では報告が消えて 'edge[x0]: 31 101' 行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351279,9 +351279,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "clk に 0->1,1->x,x->0,0->x,x->1,1->0,0->z,z->1,1->z,z->0 の10遷移（10おき）を起こし、各遷移の1後に d を変える。$hold(edge[x1] clk, d, 2, ...) は x->1 の 50 と z->1 の 80 の直後だけ報告し（'edge[x1]: 51 81'）、他の8遷移では報告しないことを比較している。 区別: edge[x1] を別の遷移（逆向きや 0/1 間の遷移）にも一致させる誤実装では他の時刻が加わり、該当遷移に一致させない誤実装では報告が消えて 'edge[x1]: 51 81' 行が変わる。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351319,9 +351319,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "同じ10遷移のうち z を含む 0->z(70), z->1(80), 1->z(90), z->0(100) が、x の記述子 edge[0x]（71）、edge[x1]（81）、edge[1x]（91）、edge[x0]（101）に一致し、edge[0X, Z1] も 71 と 81 を含むことを各行で比較している。 区別: z を含む遷移を x の遷移と同じに扱わない誤実装では 71, 81, 91, 101 が各行から消える。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351367,9 +351367,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "$hold(negedge clk, ...) と $hold(edge[10, x0, 1x] clk, ...) が、1->x(20), x->0(30), 1->0(60), 1->z(90), z->0(100) の直後だけを同じく報告すること（'negedge: 21 31 61 91 101' と 'edge[10, x0, 1x]: 21 31 61 91 101'）を比較している。 区別: negedge を 1->0 だけ、あるいは 0->x などを含めて解釈する誤実装では negedge 行が列挙形の行と異なる。z の遷移を除く誤実装では 91, 101 が消える。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",
@@ -351414,9 +351414,9 @@
         {
           "test": "tests/ch31/test_timing_edge_descriptors_all.sv",
           "observation": "$hold(posedge clk, ...) と $hold(edge[01, 0x, x1] clk, ...) が、10遷移のうち 0->1(10), 0->x(40), x->1(50), 0->z(70), z->1(80) の直後だけを同じく報告すること（'posedge: 11 41 51 71 81' と 'edge[01, 0x, x1]: 11 41 51 71 81'）を比較している。 区別: posedge を 0->1 だけ、あるいは x->0 などを含めて解釈する誤実装では posedge 行が列挙形の行と異なる時刻になる。z の遷移を除く誤実装では 71, 81 が消える。",
-          "reviewed_on": "2026-10-24",
+          "reviewed_on": "2026-12-06",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "e8dd9a78402b23feabdeea964b05b6e1c0dc192140bb5d05cacdc0982696e711",
+          "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_edge_descriptors_all.sv",

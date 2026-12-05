@@ -23,7 +23,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 11 | [Operators and expressions](ch11.md) | 3768 | 3184 |
 | 12 | [Procedural programming statements](ch12.md) | 440 | 237 |
 | 13 | [Tasks and functions (subroutines)](ch13.md) | 812 | 552 |
-| 14 | [Clocking blocks](ch14.md) | 174 | 72 |
+| 14 | [Clocking blocks](ch14.md) | 205 | 103 |
 | 15 | [Interprocess synchronization and communication](ch15.md) | 218 | 133 |
 | 16 | [Assertions](ch16.md) | 888 | 199 |
 | 17 | [Checkers](ch17.md) | 142 | 27 |

@@ -26813,6 +26813,7 @@
     "A cover of a negated strong sequence runs no pass statement when the run ends before the sequence completes": "strong のシーケンスの否定の cover は、シーケンスが終わる前に実行が終わると成功の文を実行しない",
     "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is weak in assert property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがassert propertyでは弱いことを、独立したZXQPH1QXZの参照と比較して確かめる",
     "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is weak in assume property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがassume propertyでは弱いことを、独立したZXQPH1QXZの参照と比較して確かめる",
-    "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is strong in cover property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがcover propertyでは強いことを、独立したZXQPH1QXZの参照と比較して確かめる"
+    "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is strong in cover property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがcover propertyでは強いことを、独立したZXQPH1QXZの参照と比較して確かめる",
+    "Cycle delays and synchronous drives inside procedural statements, started at and between clocking events": "手続き文の中のサイクル遅延と同期ドライブを、クロッキングブロックのイベントの後とエッジの間から始める"
   }
 }

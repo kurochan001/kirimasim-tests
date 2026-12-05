@@ -2,11 +2,13 @@
 
 [English](cross-verification-followup.en.md) / [日本語](cross-verification-followup.md)
 
-Updated on 2026-12-05 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
+Updated on 2026-12-06 JST, retaining the repair records from 2026-11-03. Preserve fixed regressions, formal Nightly, existing expectations
 and selected models while addressing known failures, inventorying unsupported mechanisms
 and reviewing unexamined chapter pairs, in that order.
 
-The complete selection of 114 models and 4,552 cases records 4,306 passes, 238 unsupported cases and 8 failures on kirimasim `c738e43d910d`, built from the latest main with Z3 enabled. The failures are the four config resets and the four implicit parameterized program instances. Concurrent assertions and assertion control now run, so two models were added. [Current run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) · [Added models](#assertion-models-20261205)
+The complete selection of 115 models and 4,583 cases records 4,343 passes, 232 unsupported cases and 8 failures on kirimasim `683c3126d60d`, built from the latest main with Z3 enabled. The failures are the four config resets and the four implicit parameterized program instances. Cycle delays and synchronous drives now run, so a model was added. [Current run](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json) · [Added model](#cycle-delay-drive-20261206)
+
+On 2026-12-05 the complete selection of 114 models and 4,552 cases recorded 4,306 passes, 238 unsupported cases and 8 failures on kirimasim `c738e43d910d`. Concurrent assertions and assertion control ran there, so two models were added. [That run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) · [Added models](#assertion-models-20261205)
 
 Over the 4,519 cases before the models were added, 131 cases changed from unsupported to passing and 41 from failing to passing since `d9d771544d55`. The unsupported-to-pass changes are 28 concurrent-assertion sample values, 21 program assertion attempts, 33 container coverage samples, 18 generate default disables, 13 class-held virtual interfaces and 18 clocking inputs and named events. The fail-to-pass changes are 18 associative-array queries, 15 distribution expressions and eight calls through virtual interfaces. [kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149) is still open on GitHub.
 
@@ -187,10 +189,10 @@ Requirement bindings, thirteen random profiles, existing regressions and core so
 
 ## Candidates waiting for kirimasim
 
-The five items below were left out because kirimasim has not implemented them. They have no tests yet, so no result changes when the feature arrives, and only a check reveals it.
+The four items below were left out because kirimasim has not implemented them. They have no tests yet, so no result changes when the feature arrives, and only a check reveals it.
 When a full cross run uses a new kirimasim build, try the programs below. When one no longer reports `not implemented yet`, add the model or observation.
 The 484 existing unsupported cases (in the full run of 2026-11-14) are not listed: they have tests, and their results change once the feature is implemented.
-Add anything else left out for this reason here, and remove an item once it is added. The status is from kirimasim `33cee3fa2f0d` on 2026-11-08; all six are unchanged since `f029ddd0eee1`, and all six are still not implemented on `afc7733c8167` and `77c27531437c` of 2026-11-14. The seventh, the virtual interface, and the eighth, the ref port, were added on 2026-11-14 with `77c27531437c`. All eight are still not implemented on `d1d8a1782d0a` of the same day. On 2026-12-02 the virtual interface worked on `7881392117fa` and its route was added (see [that section](#program-interface-virtual-route-20261202)); the other seven were still not implemented there. On 2026-12-05 assertion control and concurrent assertions worked on `c738e43d910d`, and both were [added as models](#assertion-models-20261205); the other five are still not implemented there.
+Add anything else left out for this reason here, and remove an item once it is added. The status is from kirimasim `33cee3fa2f0d` on 2026-11-08; all six are unchanged since `f029ddd0eee1`, and all six are still not implemented on `afc7733c8167` and `77c27531437c` of 2026-11-14. The seventh, the virtual interface, and the eighth, the ref port, were added on 2026-11-14 with `77c27531437c`. All eight are still not implemented on `d1d8a1782d0a` of the same day. On 2026-12-02 the virtual interface worked on `7881392117fa` and its route was added (see [that section](#program-interface-virtual-route-20261202)); the other seven were still not implemented there. On 2026-12-05 assertion control and concurrent assertions worked on `c738e43d910d`, and both were [added as models](#assertion-models-20261205); the other five are still not implemented there. On 2026-12-06 cycle delays and synchronous drives worked on `683c3126d60d` and were [added as a model](#cycle-delay-drive-20261206); the other four are still not implemented there.
 
 Take expectations from the standard, and check them by [running every legal row once](interaction-verification-method.en.md#run-every-legal-row-once).
 
@@ -216,31 +218,6 @@ Print it in the task of [`interaction_timescope.py`](../generators/interaction_t
 ```systemverilog
 package pk; timeunit 1ns / 1ps; task automatic t; $printtimescale; endtask endpackage
 module top; timeunit 1ns / 1ps; initial begin pk::t; $finish; end endmodule
-```
-
-### Cycle delays and synchronous drives (new model, chapter 12 x 14)
-
-kirimasim reports `##` as `unsupported: timing control` and clocking outputs as `unsupported: output or inout clocking variable`, not implemented yet.
-In 14.11, `##N` waits for N events of the default clocking, and `##0` waits only when that event has not yet occurred in the current time step. A synchronous drive of 14.16 changes the value at the clocking event plus the output skew.
-Cross `##0`, `##1` and `##(expression)` in `for`, `repeat`, `fork` and tasks, started at and between clock edges, with synchronous drives that have output skews and a `##` on the right side.
-Pinned Icarus 13.0 does not accept clocking blocks, and pinned Verilator 5.052 prints `a 5`, `b 15` and `o 9` for the program below.
-
-```systemverilog
-module top;
-  bit clk;
-  logic [3:0] o;
-  always #5 clk = ~clk;
-  default clocking cb @(posedge clk);
-    output #1 o;
-  endclocking
-  initial begin
-    #3 ##0 $display("a %0t", $time);
-    ##1 $display("b %0t", $time);
-    cb.o <= ##2 4'd9;
-    #30 $display("o %0d", o);
-    $finish;
-  end
-endmodule
 ```
 
 ### Clocking inputs bound to expressions (new model, chapters 7 x 14 and 11 x 14)
@@ -412,3 +389,15 @@ endmodule
 - In one complete 4,552-case run on kirimasim `c738e43d910d`, 61 of the 63 changed or new cases pass. The other two use `$countones(v) == 2` and `$countbits(v, '0) == 2` in a concurrent assertion, which kirimasim reports as a `sampled operand of this form` not implemented yet. The statuses of the other 4,489 cases do not change. Totals: 114 models, 195 chapter pairs, 95 full-selection-pass models.
 - Every one of the 2,494 legal rows ran once. kirimasim matches all 1,984 rows of `assertion_control@1` and 486 rows of `assertion_vector_query@2`; the other 24 are the rows with `$countones` and `$countbits` in a concurrent assertion. Pinned Icarus 13.0 matches only the 150 immediate-assertion rows. Verilator 5.054 matches 2,039 rows, and its assertion control differences are recorded in the [list of differences](simulator-differences.md#assertion-control-differences).
 - The whole fixed simulation suite also ran on the same build, and the 29 tests that changed from unsupported to failing were examined. The kirimasim bugs are [kirimasim#190](https://github.com/kurochan001/kirimasim/issues/190) to [#194](https://github.com/kurochan001/kirimasim/issues/194), the 14 illegal tests that slang does not diagnose are [kirimasim#195](https://github.com/kurochan001/kirimasim/issues/195), and the five tests suspected on the test side and the one contested reading are [#132](https://github.com/kurochan001/kirimasim-tests/issues/132) to [#134](https://github.com/kurochan001/kirimasim-tests/issues/134).
+
+<a id="cycle-delay-drive-20261206"></a>
+
+## Cycle delays and synchronous drives (2026-12-06)
+
+- kirimasim `683c3126d60d` (0.5.0) runs the cycle delay and synchronous drive program of the [waiting list](#models-waiting-for-kirimasim) (`a 5`, `b 15`, `o 9`), so the new model [`cycle_delay_drive@1`](interaction-verification.en.md#cycle-delay-drive) was added. It crosses `##0`, `##1` and `##(expression)` in begin-end, `for`, `repeat`, fork-join and an automatic task, started after a clocking block event or between edges, with synchronous drives with and without a `##` on the right side and output skews of 0 and 2. It selects 31 cases from 240 legal rows.
+- The expectations come from 14.11, 14.16 and 14.16.2. Running every legal row once showed that kirimasim and Verilator 5.054 count a `##1` or `##(k)` on the right side of a drive executed between events from the execution time, while 14.16 has such a drive act as if executed at the next event. The 60 rows that depend on this print o once, at the time by which both readings have matured, so either reading passes. The other expectations were not fitted to any simulator's results.
+- The independent check runs all 240 programs under both readings and requires the same output. It has six controls and six faults, and kirimasim detects every fault by an output difference.
+- In the one run of all 240 rows, kirimasim and Verilator 5.054 (seeds 1 and 73) match every row; pinned Icarus 13.0 matches none, because it does not accept clocking blocks.
+- In one complete 4,583-case run on kirimasim `683c3126d60d`, all 31 new cases pass, and the other 4,552 have the statuses of the run of the same build before the runner change below. Totals: 115 models, 197 chapter pairs, 97 full-selection-pass models.
+- The kirimasim runner now reports a test with `:negative_timing: enabled` as unsupported without running it, as the Ghost runner does without a qualified option: kirimasim has no negative timing check option (31.9) and uses a negative limit as 0. 15 tests went from failing to unsupported. Because the runner changed, the 7,179 tests mapped to requirements that the runner selects ran again on the same build and were saved as [one record](../coverage/results/kirimasim-mapped-witnesses-683c3126-20261206.json).
+- In the fixed suite, 27 tests changed from unsupported to failing between `c738e43d910d` and `683c3126d60d`. Besides the 15 above, an internal error for an interface net used by the module paths of two modules is [kirimasim#201](https://github.com/kurochan001/kirimasim/issues/201), and nine illegal specify and timing check tests that slang also accepts are [kirimasim#200](https://github.com/kurochan001/kirimasim/issues/200). Two tests were changed with the owner's approval: the negative cycle delay test also accepts a diagnostic that names the value (`below zero`, `less than zero`), and the edge descriptor test ignores notifier changes at time 0, because the standard does not say whether a port net taking its driver's value at time 0 is a transition that timing checks see.

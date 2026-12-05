@@ -2808,6 +2808,57 @@
       ]
     },
     {
+      "id": "cycle_delay_drive",
+      "primary_chapter": 14,
+      "pairs": [
+        {
+          "chapters": [
+            12,
+            14
+          ],
+          "when": {
+            "context": [
+              "for",
+              "repeat"
+            ]
+          },
+          "reason": "forとrepeatの繰返しの中で、ループ変数か繰返しで更新する変数を##(式)と同期ドライブの右辺の##(式)に使い、待つサイクル数と成熟時刻を確かめる。"
+        },
+        {
+          "chapters": [
+            9,
+            14
+          ],
+          "when": {
+            "context": [
+              "block",
+              "fork"
+            ]
+          },
+          "reason": "begin-endとfork-joinの中のサイクル遅延が、エッジの間では##0でも次のイベントまで待ち、イベントの後では待たないことを確かめる。"
+        },
+        {
+          "chapters": [
+            13,
+            14
+          ],
+          "when": {
+            "context": [
+              "task"
+            ]
+          },
+          "reason": "automaticなtaskの引数をサイクル遅延と同期ドライブの右辺の##(式)に使い、呼出しごとの値で待つことを確かめる。"
+        },
+        {
+          "chapters": [
+            4,
+            14
+          ],
+          "reason": "同期ドライブがRe-NBA領域で更新し、同じ領域で成熟した2つのドライブは最後の値だけを駆動することと、出力スキューで後の時刻に更新することを確かめる。"
+        }
+      ]
+    },
+    {
       "id": "literal_argument_conversion",
       "primary_chapter": 13,
       "pairs": [

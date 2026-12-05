@@ -83,12 +83,12 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23099 tests** in 38 chapters. 15258 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23130 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10570 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3608 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3639 |
 | The standard only, with no fixed-release simulator oracle recorded | 8921 |
 
 6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3157 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
@@ -106,7 +106,7 @@ The suite has **23099 tests** in 38 chapters. 15258 of them are generated. The [
 | 11 | Operators and expressions | 3768 | 2338 | 257 | 1173 |
 | 12 | Procedural programming statements | 440 | 216 | 82 | 142 |
 | 13 | Tasks and functions (subroutines) | 812 | 335 | 299 | 178 |
-| 14 | Clocking blocks | 174 |  | 103 | 71 |
+| 14 | Clocking blocks | 205 |  | 134 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 3 | 69 | 146 |
 | 16 | Assertions | 888 | 32 | 128 | 728 |
 | 17 | Checkers | 142 |  | 49 | 93 |
@@ -200,15 +200,15 @@ partial successes from separate runs are not combined into a successful requirem
 
 [Feature-interaction verification](docs/interaction-verification.en.md) uses constrained
 pairwise coverage, selected higher-order factor groups and mandatory boundary cases.
-The focused selection contains **4,552 tests across 114 models**; the normal full-suite
+The focused selection contains **4,583 tests across 115 models**; the normal full-suite
 run retains all existing tests. Models cover value/type conversion, scheduling,
 argument and reference binding, scope and hierarchy, state retention and I/O.
 The selection plan does not change the whole-standard requirement denominator.
 
-The latest complete local run on kirimasim **`c738e43d910d`** covers 114 models and 4,552 selected cases.
-It records **4,306 pass, 238 unsupported and 8 fail**. [Saved run](coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)
+The latest complete local run on kirimasim **`683c3126d60d`** covers 115 models and 4,583 selected cases.
+It records **4,343 pass, 232 unsupported and 8 fail**. [Saved run](coverage/interaction-results/full-20261206-kirimasim-683c3126.json)
 The Check and the Nightly run the generated cross tests with the rest of the fixed suite; the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) has the latest Nightly results.
-The eight failures are four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). Since this build runs concurrent assertions and assertion control, a concurrent kind was added to the assertion bit-vector model and a new [assertion control model](docs/interaction-verification.en.md#assertion-control) was added; 61 of their 63 cases pass. [Follow-up record](docs/cross-verification-followup.en.md#assertion-models-20261205)
+The eight failures are four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). Since this build runs cycle delays and synchronous drives, a new [cycle delay and synchronous drive model](docs/interaction-verification.en.md#cycle-delay-drive) was added; all 31 of its cases pass. [Follow-up record](docs/cross-verification-followup.en.md#cycle-delay-drive-20261206)
 The chapter CSVs use this single complete local run; formal confirmation is recorded separately.
 
 Named events and loop transfers (Chapters 12×15) select 36 of 2,016 legal representative combinations.
@@ -272,7 +272,7 @@ Clocking inputs and named-event waiters (Chapters 14×15) select 24 of 192 combi
 
 - The [interaction report](docs/interaction-coverage.en.md) separates the selection plan
   from fingerprint-qualified passes in each saved execution.
-- The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **195 distinct
+- The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **197 distinct
   chapter pairs**, with separate CSVs for registered models, models whose full selection
   passed (**95 models** in this run), and detailed test/run evidence.
 - The [zero-cell triage](docs/chapter-cross-triage.en.md) records reviewed existing tests,
@@ -909,6 +909,9 @@ unsupported, and so are the tests with C code, which kirimasim cannot load
 yet. No kirimasim oracle is recorded; non-formal tests are selected.
 A legal test that reaches a randomization error tagged
 `kirima-randomize-no-solver` is unsupported on that build.
+A test with `:negative_timing: enabled` is unsupported without running it:
+kirimasim has no negative timing check option (§31.9) and uses a negative
+limit as 0.
 When a test has only another simulator's expectation and neither a common
 nor a kirimasim-specific expectation, it is `known` and excluded from the
 terminal match-rate denominator. Its status is still recorded in JSON.

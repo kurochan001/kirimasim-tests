@@ -47,12 +47,16 @@ class NightlyDiagnosticsTests(unittest.TestCase):
     def test_negative_cycle_delay_requires_reason_and_location_on_the_error_line(self):
         path = (suite_results.ROOT / "tests/ch14" /
                 "test_illegal_clocking_cycle_delay_negative_integer.sv")
-        location = f"{path.name}:23:5"
+        location = f"{path.name}:28:5"
         reason = "cycle delay must be non-negative"
         self.assertTrue(suite_results.judge_illegal(path, False, f"{location}: error: {reason}")[0])
         self.assertTrue(suite_results.judge_illegal(path, False, f"error: {reason} ({location})")[0])
+        # The diagnostic can name the value instead of the rule.
+        for value in ("count of a cycle delay is below zero", "cycle delay is less than zero"):
+            with self.subTest(value=value):
+                self.assertTrue(suite_results.judge_illegal(path, False, f"{location}: error: {value}")[0])
         for diagnostic in (
-            f"error: {reason} ({path.name}:24:5)",
+            f"error: {reason} ({path.name}:29:5)",
             f"error: unrelated declaration ({location})",
             f"error: negative cycle delay is not implemented ({location})",
             f"error: {reason}\n{location}",

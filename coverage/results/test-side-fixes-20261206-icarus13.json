@@ -1,0 +1,21 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch14/test_illegal_clocking_cycle_delay_negative_integer": {
+   "status": "known",
+   "reason": "no error matches '^(?=[^\\\\n]*test_illegal_clocking_cycle_delay_negative_integer\\\\.sv:28:)(?![^\\\\n]*(?i:\\\\b(?:unsupported|not implemented)\\\\b))[^\\\\n]*(?i:\\\\b(?:negative|non[- ]?negative|greater than or equal|below zero|less than (?:0|zero))\\\\b)'; the first is: tests/ch14/test_illegal_clocking_cycle_delay_negative_integer.sv:23: syntax error",
+   "inputs_sha256": "b561b74a2a5e35469c1b9cd08a276e2adad53ff8f028a371029e66273916ffba"
+  },
+  "ch31/test_timing_edge_descriptors_all": {
+   "status": "known",
+   "reason": "compile failed: tests/ch31/test_timing_edge_descriptors_all.sv:46: warning: Timing checks are not supported.",
+   "inputs_sha256": "bd5d40554a16af745dfd99acd4178ee26b6d979a9494f1b6290fbd1c7635abad"
+  }
+ },
+ "generated_at": "2026-12-05T18:46:28.481812+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

@@ -14,6 +14,10 @@
 
 ## 保存実行の概要
 
+2026-12-06に、kirimasim `683c3126d60d`で動いたサイクル遅延と同期ドライブを[サイクル遅延と同期ドライブ](#cycle-delay-drive)のモデルとして新しく加え、**115モデル・4,583件・197章対**になりました。
+最新のmainをビルドしたkirimasim `683c3126d60d`の[単一実行](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json)は、**4,343 pass・232 unsupported・8 fail**です。
+failは同じconfigのリセットの4件と、パラメータを持つ入れ子のprogramの4件です。全選択ケースPASSは97モデルです。
+
 2026-12-05に、kirimasim `c738e43d910d`で動いた並行アサーションを[アサーションの中のビットベクタ関数](#assertion-vector-query)へ加え、[アサーション制御](#assertion-control)のモデルを新しく加えて、**114モデル・4,552件・195章対**になりました。
 最新のmainをビルドしたkirimasim `c738e43d910d`の[単一実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)は、**4,306 pass・238 unsupported・8 fail**です。
 failはconfigのリセットの4件（[kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)）と、パラメータを持つ入れ子のprogramの4件（[kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)）です。全選択ケースPASSは95モデルです。
@@ -4873,3 +4877,37 @@ kirimasim `c738e43d910d`の[単一の全4,552件](../coverage/interaction-result
 [固定Icarus 13.0](../coverage/interaction-results/assertion-models-20261205-icarus13.json)は31件とも一致しません。アサーション制御のシステムタスクを定義せず、並行アサーションも受け付けません。
 Verilator 5.054（[seed 1](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed1.json)、[seed 73](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json)）は28件がPASSです。Killが待ち行列にある遅延アサーションの報告を消さない2件と、levels=1のPassOffが子インスタンスのアサーションにも効く1件が異なります。
 全1,984行では、Icarusはどの行も一致せず、Verilator 5.054（seed 1）は1,786行が一致します。異なる198行は、因子ごとの行数が、levels=1の制御を子インスタンスにも掛けること（114行）と、Killが待ち行列の報告を消さないこと（84行）から求めた数と一致します。[固定版の差異一覧](simulator-differences.ja.md#assertion-control-differences)も参照してください。
+
+<a id="cycle-delay-drive"></a>
+
+## 手続き文の中のサイクル遅延と同期ドライブ（2026-12-06）
+
+[`interaction_cycledrive.py`](../generators/interaction_cycledrive.py)が`cycle_delay_drive@1`を定義します。
+4章×14章は31件すべてに、12章×14章は`for`と`repeat`の中の行に、9章×14章はbegin-endとfork-joinの中の行に、13章×14章はautomaticなtaskの中の行に対応します。
+[kirimasimを待つ候補](cross-verification-followup.md#models-waiting-for-kirimasim)のうちサイクル遅延と同期ドライブがkirimasim `683c3126d60d`で動いたので加えました（[追跡記録](cross-verification-followup.md#cycle-delay-drive-20261206)）。
+
+### 因子と範囲
+
+手続きのサイクル遅延（`##0`、`##1`、段の番号kを使う`##(k)`）、置き場所（begin-end、ループ変数を使う`for`、カウンタを使う`repeat`、fork-joinの1つの枝、引数を持つautomaticなtaskの呼出し）、開始（`@(cb)`でクロッキングブロックのイベントの後、または時刻3でエッジの間）、同期ドライブ（遅延なし、右辺に`##0`・`##1`・`##(k)`）、出力スキュー（0か2）を掛け合わせます。
+240行すべてが合法です。31件で、3因子の組3つを含む169個の目標を覆い、必須の6行を残します。
+
+### 区別すること
+
+クロックは5から10ごとに立ち上がります。2つの段で、段の番号を`cb.o`へドライブし、サイクル遅延で待ち、時刻を表示します。oの変化もすべて表示します。oは0から始まるので、2値のシミュレータでも最初のドライブで値が変わります。
+`##0`は、エッジの間では次のイベントまで待ち、イベントの後では待ちません。エッジの間からの`##1`は次のイベントで終わります（14.11）。イベントの間で実行したドライブは次のイベントで実行したものとして扱い、右辺の`##0`は効果を持たず、信号は成熟するイベントから出力スキューだけ後に変わります（14.16）。
+同じRe-NBA領域で成熟する2つのドライブは最後の値だけを駆動するので（14.16.2）、`##0`で2つの段が最初のイベントに留まると、[最初の値は現れません](../tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv)。
+最初のドライブがイベントの間で右辺に`##1`か`##(k)`を持つとき、14.16では次のイベントで実行したものとして扱うので、数え始めもそこからです。kirimasim、Verilator 5.054、Ghostは、実行時刻の後のイベントから数え、1サイクル早く更新します。この60行はどちらの読みも受け入れます。両方の読みが成熟した後の時刻に`$strobe`でoを一度表示し、その後の変化だけを表示します（[例](../tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv)）。31件のうち6件がこの行です。
+
+### 独立した確認と実行
+
+[`qualify_cycledrive.py`](../tools/qualify_cycledrive.py)は実際のSVを構文として読み、ループ、forkの枝、taskの呼出しを展開し、`clk`の初期値と反転から求めたクロックに対して各段を進めます。同じ時刻の更新は実行順にRe-NBA領域で適用し、その後に`always @(o)`を、Postponed領域で`$strobe`を実行します。
+イベントの間で実行した`##`付きのドライブの2つの読みでそれぞれ実行し、同じ出力になることを求めます。`$strobe`の形でない読み分かれる行は、この確認で失敗します。240のプログラムすべてが期待値と一致します。
+[補助証跡](../coverage/interaction-qualification/cycledrive.json)には、kirimasim `683c3126d60d`での通常の対照6件と、実行できる故障6件を残しています。故障は、`##0`を`##1`に、`##1`を`##0`に変え、最初のドライブを右辺の`##1`で遅らせ、出力スキューを外し、`##(i)`を`##1`に、右辺の`##1`を`##2`に替えます。すべて正常終了の後の出力の差で検出しました。
+
+kirimasim `683c3126d60d`による[全4,583件の単一実行](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json)では、追加した31件すべてがPASSです。
+[全240行を一度ずつ実行](../coverage/interaction-qualification/cycledrive-all-rows-20261206.json)すると、kirimasimとVerilator 5.054はすべての行で一致します。Verilatorはseed 73でもすべての行で一致します。
+
+### 固定版の差異
+
+[固定Icarus 13.0](../coverage/interaction-results/cycledrive-20261206-icarus13.json)は31件とも一致しません。クロッキングブロックを受け付けないためです。
+Verilator 5.054（[seed 1](../coverage/interaction-results/cycledrive-20261206-verilator5054-seed1.json)、[seed 73](../coverage/interaction-results/cycledrive-20261206-verilator5054-seed73.json)）は31件すべてPASSです。

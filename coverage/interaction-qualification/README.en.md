@@ -647,3 +647,13 @@ The [single run](../interaction-results/full-20261205-kirimasim-c738e43d.json) o
 Pinned comparisons record [Icarus](../interaction-results/assertion-models-20261205-icarus13.json) 12 pass / 51 known, and Verilator 5.054 48 pass / 15 known at [seed 1](../interaction-results/assertion-models-20261205-verilator5054-seed1.json) and 46 pass / 17 known at [seed 73](../interaction-results/assertion-models-20261205-verilator5054-seed73.json).
 [`assertquery-all-rows-20261205.json`](assertquery-all-rows-20261205.json) and [`assertctl-all-rows-20261205.json`](assertctl-all-rows-20261205.json) are one run of all 2,494 rows and enter neither the fixed suite nor requirement coverage. kirimasim matches every row of `assertion_control@1` and 486 rows of `assertion_vector_query@2`, Icarus 150 rows and Verilator 5.054 2,039 rows.
 See the [design and rerun](../../docs/interaction-verification.en.md#assertion-control).
+
+<a id="cycle-delay-drive-qualification"></a>
+
+## Independent check of cycle delays and synchronous drives
+
+[`cycledrive.json`](cycledrive.json) checks all 240 rows of `cycle_delay_drive@1` by an independent interpretation, which unrolls the loops, the fork branch and the task calls, schedules each step against the clock derived from the source, and applies the drives in the Re-NBA region. It runs every program under both readings of a drive with `##` executed between events (counting from the next event, or from the execution time) and requires the same output. On kirimasim `683c3126d60d`, all six normal controls match and all six faulty SV programs are detected by an output difference after a normal exit.
+The [single run](../interaction-results/full-20261206-kirimasim-683c3126.json) of all 4,583 selected cases on `683c3126d60d` records 4,343 pass / 232 unsupported / 8 fail; all 31 new cases pass. Totals: 115 models / 197 chapter pairs / 97 full-selection-pass models.
+Pinned comparisons record [Icarus](../interaction-results/cycledrive-20261206-icarus13.json) 31 known, and Verilator 5.054 31 pass at [seed 1](../interaction-results/cycledrive-20261206-verilator5054-seed1.json) and at [seed 73](../interaction-results/cycledrive-20261206-verilator5054-seed73.json).
+[`cycledrive-all-rows-20261206.json`](cycledrive-all-rows-20261206.json) is one run of all 240 rows and enters neither the fixed suite nor requirement coverage. kirimasim and Verilator 5.054 (seed 1) match every row, and Icarus none. A separate run with Verilator seed 73 also matched every row.
+See the [design and rerun](../../docs/interaction-verification.en.md#cycle-delay-drive).

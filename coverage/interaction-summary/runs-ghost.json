@@ -3175,6 +3175,38 @@
           "provenance_problem": "runner fingerprint differs",
           "complete": false
         },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 99,
+              "missing": 99
+            },
+            "3": {
+              "passed": 0,
+              "total": 70,
+              "missing": 70
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "not_run"
+          },
+          "provenance_problem": "runner fingerprint differs",
+          "complete": false
+        },
         "literal_argument_conversion": {
           "case_statuses": {
             "pass": 0,
@@ -6759,6 +6791,38 @@
             "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "not_run",
             "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "not_run",
             "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "not_run"
+          },
+          "provenance_problem": "runner fingerprint differs",
+          "complete": false
+        },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 99,
+              "missing": 99
+            },
+            "3": {
+              "passed": 0,
+              "total": 70,
+              "missing": 70
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "not_run"
           },
           "provenance_problem": "runner fingerprint differs",
           "complete": false
@@ -10351,6 +10415,38 @@
           "provenance_problem": "",
           "complete": false
         },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 99,
+              "missing": 99
+            },
+            "3": {
+              "passed": 0,
+              "total": 70,
+              "missing": 70
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "not_run"
+          },
+          "provenance_problem": "",
+          "complete": false
+        },
         "literal_argument_conversion": {
           "case_statuses": {
             "pass": 62,
@@ -13935,6 +14031,38 @@
             "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "not_run",
             "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "not_run",
             "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "not_run"
+          },
+          "provenance_problem": "runner fingerprint differs",
+          "complete": false
+        },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 31
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 99,
+              "missing": 99
+            },
+            "3": {
+              "passed": 0,
+              "total": 70,
+              "missing": 70
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "not_run",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "not_run"
           },
           "provenance_problem": "runner fingerprint differs",
           "complete": false

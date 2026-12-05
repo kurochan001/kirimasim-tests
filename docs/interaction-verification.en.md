@@ -14,6 +14,10 @@ Before reading model counts, see [a three-way condition missing from 100% pairwi
 
 ## Saved-run summary
 
+On 2026-12-06 the cycle delays and synchronous drives that run on kirimasim `683c3126d60d` were added as a new model for [cycle delays and synchronous drives](#cycle-delay-drive), bringing totals to **115 models / 4,583 cases / 197 chapter pairs**.
+The [single run](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json) on kirimasim `683c3126d60d`, built from the latest main, records **4,343 pass / 232 unsupported / 8 fail**.
+The failures are the same four config resets and four nested programs with parameters. 97 models pass their entire selection.
+
 On 2026-12-05 the concurrent assertions that run on kirimasim `c738e43d910d` were added to [bit vector functions in assertions](#assertion-vector-query), and a new model for [assertion control](#assertion-control) was added, bringing totals to **114 models / 4,552 cases / 195 chapter pairs**.
 The [single run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) on kirimasim `c738e43d910d`, built from the latest main, records **4,306 pass / 238 unsupported / 8 fail**.
 The failures are the four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and the four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). 95 models pass their entire selection.
@@ -4897,3 +4901,37 @@ In the [one run of all 1,984 rows](../coverage/interaction-qualification/assertc
 [Pinned Icarus 13.0](../coverage/interaction-results/assertion-models-20261205-icarus13.json) matches none of the 31 cases: it does not define the assertion control system tasks and does not accept concurrent assertions.
 Verilator 5.054 ([seed 1](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed1.json), [seed 73](../coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json)) passes 28. In two cases Kill does not flush a queued deferred report, and in one case PassOff with levels 1 also acts on the assertion of the child instance.
 Over all 1,984 rows, Icarus matches none and Verilator 5.054 (seed 1) matches 1,786. The factor counts of the 198 differing rows equal those derived from applying a levels-1 control to the child instance (114 rows) and Kill not flushing a queued report (84 rows). See also the [list of pinned-release differences](simulator-differences.md#assertion-control-differences).
+
+<a id="cycle-delay-drive"></a>
+
+## Cycle delays and synchronous drives in procedural statements (2026-12-06)
+
+[`interaction_cycledrive.py`](../generators/interaction_cycledrive.py) defines `cycle_delay_drive@1`.
+Chapters 4 x 14 map to all 31 cases; chapters 12 x 14 map to rows inside `for` and `repeat`, chapters 9 x 14 to rows inside begin-end and fork-join, and chapters 13 x 14 to rows inside an automatic task.
+It was added because the cycle delays and synchronous drives of the [candidates waiting for kirimasim](cross-verification-followup.en.md#models-waiting-for-kirimasim) run on kirimasim `683c3126d60d` ([follow-up record](cross-verification-followup.en.md#cycle-delay-drive-20261206)).
+
+### Factors and scope
+
+The procedural cycle delay (`##0`, `##1`, or `##(k)` with k the step number), the context (begin-end, `for` with the loop variable, `repeat` with a counter, one branch of fork-join, calls of an automatic task with an argument), the start (after a clocking block event with `@(cb)`, or between edges at time 3), the synchronous drive (no delay, or `##0`, `##1` or `##(k)` on its right side) and the output skew (0 or 2) are crossed.
+All 240 rows are legal. 31 cases cover 169 targets including three groups of three factors and keep six mandatory witnesses.
+
+### What it distinguishes
+
+The clock rises at 5 and every 10 after that. In each of two steps the program drives the step number to `cb.o`, waits with the cycle delay and prints the time; every change of o is printed. o starts at 0, so the first drive is a change in a two-state simulator as well.
+`##0` waits for the next event between edges and does not wait after the event, and `##1` from between edges ends at the next event (14.11). A drive executed between events acts as if executed at the next event, `##0` on its right side has no effect, and the signal changes after the maturing event by the output skew (14.16).
+Of two drives that mature in the same Re-NBA region only the last is driven (14.16.2), so [the first value is skipped](../tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv) when `##0` keeps both steps at the first event.
+When the first drive runs between events with `##1` or `##(k)` on its right side, 14.16 has it act as if executed at the next event, so its count starts there. kirimasim, Verilator 5.054 and Ghost instead count the events after the execution time and update one cycle earlier. These 60 rows accept either reading: they print o once with `$strobe` at the time by which both readings have matured, and print its changes after that time ([example](../tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv)). Six of the 31 cases are such rows.
+
+### Independent check and runs
+
+[`qualify_cycledrive.py`](../tools/qualify_cycledrive.py) reads the actual SV as syntax, unrolls the loops, the fork branch and the task calls, and schedules each step against the clock that it derives from the initial value and the toggle of `clk`. The updates of a time are applied in the Re-NBA region in execution order, `always @(o)` runs after them, and `$strobe` in the postponed region.
+Every program is run under both readings of a drive with `##` executed between events, and both must give the same output; a contested program without the `$strobe` form fails this check. All 240 programs match their expectations.
+The [auxiliary evidence](../coverage/interaction-qualification/cycledrive.json) keeps six normal controls and six executable faults on kirimasim `683c3126d60d`. The faults turn a `##0` into `##1` and a `##1` into `##0`, delay the first drive with `##1` on its right side, drop the output skew, replace `##(i)` with `##1`, and replace `##1` on the right side with `##2`. All are detected by an output difference after a normal exit.
+
+In the [single complete 4,583-case run](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json) on kirimasim `683c3126d60d`, all 31 additions pass.
+In the [one run of all 240 rows](../coverage/interaction-qualification/cycledrive-all-rows-20261206.json), kirimasim and Verilator 5.054 match every row; Verilator also matches every row with seed 73.
+
+### Pinned-release differences
+
+[Pinned Icarus 13.0](../coverage/interaction-results/cycledrive-20261206-icarus13.json) matches none of the 31 cases: it does not accept clocking blocks.
+Verilator 5.054 ([seed 1](../coverage/interaction-results/cycledrive-20261206-verilator5054-seed1.json), [seed 73](../coverage/interaction-results/cycledrive-20261206-verilator5054-seed73.json)) passes all 31.

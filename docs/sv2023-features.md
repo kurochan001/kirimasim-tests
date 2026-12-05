@@ -13,7 +13,7 @@
 | [配列メソッド呼び出しの index_argument](#array-method-index-argument) | 7.12, 7.12.4 | 5 | 5 | 0 | 0 | 5 | 0 | 0 | 0 | 1 | 3/3 | DVConの18項目 |
 | [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 2 | 3 | 2/2 | DVConの18項目 |
 | [dist の default 項目](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 3 | 5 | 3/3 | DVConの18項目 |
-| [real 型の coverpoint・real の bins と type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 0 | 7 | 17 | 26/26 | 追加の3項目 |
+| [real 型の coverpoint・real の bins と type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 0 | 8 | 17 | 26/26 | 追加の3項目 |
 | [$stacktrace](#stacktrace) | 20.17.2, 11.2.1 | 6 | 3 | 3 | 6 | 0 | 2 | 6 | 0 | 0 | 2/2 | DVConの18項目 |
 | [システム関数 $timeunit と $timeprecision](#timeunit-timeprecision-functions) | 20.4, 20.4.1, 11.2.1 | 8 | 8 | 0 | 1 | 7 | 0 | 1 | 5 | 5 | 25/25 | DVConの18項目 |
 | [制限付き型パラメータ（type enum / struct / union / class / interface class）](#type-parameter-restriction) | 6.20.3 | 10 | 5 | 5 | 8 | 2 | 4 | 8 | 3 | 3 | 2/2 | 追加の3項目 |
@@ -139,7 +139,7 @@
 | [`ch19/test_cg_real_interval_covergroup_level`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_cg_real_interval_covergroup_level.sv) | 正常系 | `spec` | `I- V- K- G-` |
 | [`ch19/test_cg_real_open_bin_names_merge`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_cg_real_open_bin_names_merge.sv) | 正常系 | `spec` | `I- V- K- Gp` |
 | [`ch19/test_option_member_defaults`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_member_defaults.sv) | 正常系 | `spec` | `I- V- K- Gp` |
-| [`ch19/test_option_struct_member_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_member_types.sv) | 正常系 | `spec` | `I- V- K- Gp` |
+| [`ch19/test_option_struct_member_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_member_types.sv) | 正常系 | `spec` | `I- V- Kp Gp` |
 | [`ch19/test_option_struct_members`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_members.sv) | 正常系 | `spec` | `I- V- K- Gp` |
 | [`ch19/test_illegal_cg_cross_real_variable`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_cross_real_variable.sv) | 規格違反 | `spec` | `Ip V- K- G-` |
 | [`ch19/test_illegal_cg_real_bins_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_bins_with.sv) | 規格違反 | `spec` | `Ip V- Kp Gp` |

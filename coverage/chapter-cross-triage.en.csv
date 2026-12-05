@@ -193,7 +193,7 @@ tests/gen/ch10/test_gen_cross_loop_nba_129_bit_x_while_3_scalar_nba_module.sv",M
 4,Scheduling semantics,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,291,"tests/ch4/test_sched_deferred_action_arguments.sv
 tests/ch4/test_sched_disable_fork_in_called_task.sv
 tests/ch4/test_sched_fork_join_none_in_function.sv",Maintaining the planning and execution evidence of existing models.,,
-4,Scheduling semantics,14,Clocking blocks,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,85,"tests/ch14/test_clocking_block_event_after_nba_before_reactive.sv
+4,Scheduling semantics,14,Clocking blocks,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,85,"tests/ch14/test_clocking_block_event_after_nba_before_reactive.sv
 tests/ch14/test_clocking_drive_and_nba_same_step_both_take_place.sv
 tests/ch14/test_clocking_drives_glitch_in_two_re_nba_iterations.sv",Maintaining the planning and execution evidence of existing models.,,
 4,Scheduling semantics,15,Interprocess synchronization and communication,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,106,"tests/ch15/test_event_nonblocking_trigger.sv
@@ -557,7 +557,7 @@ tests/ch12/test_foreach_block_scope.sv",Maintaining the planning and execution e
 9,Processes,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,529,"tests/ch13/test_function_background_work_from_initial_and_descendant_threads.sv
 tests/ch13/test_function_controls_other_and_own_process.sv
 tests/ch13/test_function_in_always_comb.sv",Maintaining the planning and execution evidence of existing models.,,
-9,Processes,14,Clocking blocks,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,16,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
+9,Processes,14,Clocking blocks,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,29,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/ch14/test_clocking_event_iff.sv
 tests/ch16/test_procedural_assertion_clock_inference.sv",Maintaining the planning and execution evidence of existing models.,,
 9,Processes,15,Interprocess synchronization and communication,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,138,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
@@ -754,9 +754,9 @@ tests/ch38/test_vpi_handle_by_name_scope_index.sv","The candidates and sources o
 12,Procedural programming statements,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,211,"tests/ch12/test_case_expr.sv
 tests/ch12/test_return_edge_cases.sv
 tests/ch12/test_return_ops_edge_cases.sv",Maintaining the planning and execution evidence of existing models.,,
-12,Procedural programming statements,14,Clocking blocks,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,13,"tests/ch25/test_virtual_interface_clocking_read_after_forever_wait.sv
+12,Procedural programming statements,14,Clocking blocks,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,25,"tests/ch25/test_virtual_interface_clocking_read_after_forever_wait.sv
 tests/gen/ch14/test_gen_cross_clockiff_1_bit_posedge_step_nba_scalar_before.sv
-tests/gen/ch14/test_gen_cross_clockiff_1_bit_posedge_zero_blocking_wide_low_after.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
+tests/gen/ch14/test_gen_cross_clockiff_1_bit_posedge_zero_blocking_wide_low_after.sv",Maintaining the planning and execution evidence of existing models.,,
 12,Procedural programming statements,15,Interprocess synchronization and communication,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,63,"tests/gen/ch15/test_gen_cross_eventflow_129_bit_known_edge_late_blocking_skip_last.sv
 tests/gen/ch15/test_gen_cross_eventflow_129_bit_x_triggered_early_nba_stop_middle.sv
 tests/gen/ch15/test_gen_cross_eventflow_129_bit_z_edge_early_blocking_stop_first.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -807,7 +807,9 @@ tests/ch37/test_vpi_for_expect_children.sv","The candidates and sources of the c
 12,Procedural programming statements,39,Assertion API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 12,Procedural programming statements,40,Code coverage control and API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 12,Procedural programming statements,41,Data read API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-13,Tasks and functions (subroutines),14,Clocking blocks,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch13/test_function_nonblocking_statements_no_delay.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
+13,Tasks and functions (subroutines),14,Clocking blocks,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,7,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
+tests/gen/ch14/test_gen_cross_cycledrive_expr_task_between_now_skew2.sv
+tests/gen/ch14/test_gen_cross_cycledrive_expr_task_edge_now_noskew.sv",Maintaining the planning and execution evidence of existing models.,,
 13,Tasks and functions (subroutines),15,Interprocess synchronization and communication,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,48,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/ch13/test_ref_event_argument.sv
 tests/ch15/test_mailbox_get_peek_task_ref_destination.sv",Maintaining the planning and execution evidence of existing models.,,

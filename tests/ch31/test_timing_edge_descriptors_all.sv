@@ -29,6 +29,12 @@
 //   edge[10, x0, 1x] 21, 31, 61, 91 and 101.
 // The times at which each notifier changes are printed at the end.
 //
+// Notifier changes at time 0 are not recorded. The ports clk and d of
+// ted_checks are nets, whose default initialization value is z (§6.7.1),
+// and they take the values of their drivers at time 0. The standard does
+// not say whether that is a z->0 transition the timing checks see, so a
+// simulator may report a hold violation of the x0 lists at 0 or not.
+//
 // Icarus Verilog 13.0 skips timing checks, so the notifiers never change.
 
 `timescale 1ns/1ns
@@ -60,18 +66,18 @@ module test_timing_edge_descriptors_all;
 
   ted_checks u (clk, d);
 
-  always @(u.n01) l01 = {l01, $sformatf(" %0d", $time)};
-  always @(u.n10) l10 = {l10, $sformatf(" %0d", $time)};
-  always @(u.n0x) l0x = {l0x, $sformatf(" %0d", $time)};
-  always @(u.nx0) lx0 = {lx0, $sformatf(" %0d", $time)};
-  always @(u.n1x) l1x = {l1x, $sformatf(" %0d", $time)};
-  always @(u.nx1) lx1 = {lx1, $sformatf(" %0d", $time)};
-  always @(u.nup) lup = {lup, $sformatf(" %0d", $time)};
-  always @(u.nall) lall = {lall, $sformatf(" %0d", $time)};
-  always @(u.npos) lpos = {lpos, $sformatf(" %0d", $time)};
-  always @(u.nposl) lposl = {lposl, $sformatf(" %0d", $time)};
-  always @(u.nneg) lneg = {lneg, $sformatf(" %0d", $time)};
-  always @(u.nnegl) lnegl = {lnegl, $sformatf(" %0d", $time)};
+  always @(u.n01) if ($time > 0) l01 = {l01, $sformatf(" %0d", $time)};
+  always @(u.n10) if ($time > 0) l10 = {l10, $sformatf(" %0d", $time)};
+  always @(u.n0x) if ($time > 0) l0x = {l0x, $sformatf(" %0d", $time)};
+  always @(u.nx0) if ($time > 0) lx0 = {lx0, $sformatf(" %0d", $time)};
+  always @(u.n1x) if ($time > 0) l1x = {l1x, $sformatf(" %0d", $time)};
+  always @(u.nx1) if ($time > 0) lx1 = {lx1, $sformatf(" %0d", $time)};
+  always @(u.nup) if ($time > 0) lup = {lup, $sformatf(" %0d", $time)};
+  always @(u.nall) if ($time > 0) lall = {lall, $sformatf(" %0d", $time)};
+  always @(u.npos) if ($time > 0) lpos = {lpos, $sformatf(" %0d", $time)};
+  always @(u.nposl) if ($time > 0) lposl = {lposl, $sformatf(" %0d", $time)};
+  always @(u.nneg) if ($time > 0) lneg = {lneg, $sformatf(" %0d", $time)};
+  always @(u.nnegl) if ($time > 0) lnegl = {lnegl, $sformatf(" %0d", $time)};
 
   initial begin
     foreach (seq[i]) begin

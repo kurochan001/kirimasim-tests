@@ -167,6 +167,17 @@ class KirimasimClassificationTests(unittest.TestCase):
                                        stderr="error: unsupported: later\n", code=2),
                          ("unsupported", "later"))
 
+    def test_negative_timing_tests_are_unsupported_without_running(self):
+        enabled = self.make_test("test_negative", ":expected_stdout: value\n"
+                                 ":negative_timing: enabled")
+        plain = self.make_test("test_plain", ":expected_stdout: value")
+        marker = self.root / "ran"
+        before = f"Path({str(marker)!r}).write_text('x')"
+        self.assertEqual(self.run_test(enabled, stdout="value\n", before=before),
+                         ("unsupported", "requires a negative timing check option"))
+        self.assertFalse(marker.exists())
+        self.assertEqual(self.run_test(plain, stdout="value\n")[0], "pass")
+
     def test_legal_run_reports_a_missing_randomization_solver(self):
         test = self.make_test("test_wide_randomize", ":expected_stdout: value")
         marker = "[kirima-randomize-no-solver]"
