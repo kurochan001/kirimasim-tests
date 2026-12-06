@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/9bf0dd3890bed07223324a7b60b4100eae507bd8/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2115,6 +2115,25 @@ Off・Kill・FailOff・PassOff・Lockの制御を、タスクと$assertcontrol�
 
 制約: 制御は時刻1の評価の前か、同じタイムスロットで評価が遅延アサーションの報告を待ち行列に入れた後に呼ぶ。時刻3の評価は制御が効いたまま、時刻5の評価は同じ形の対の制御で戻した後に行う。Offは待ち行列の報告を残し、Killは消す。Lockの後のOffは効かない。levels=1は指定したスコープだけを、0はその下の全体を選び、名前は1つのアサーションを選ぶ。assertion_typeに別の種類のビットだけを指定した制御は効かない。同じタイムスロットで既に始まった並行アサーションの試行と、待ち行列にある遅延アサーションの報告に対する動作の制御は、20.11が定めていないので除外する。
 
+## cycle_delay_drive / model 1
+
+- 制約を満たす組合せ数: 240。
+- 利用できる既存・新規テスト: 31。
+- 短時間実行の選択: 31。
+- 個別に保持する必須ケース: 6。
+- 2因子の計画上の網羅: 99/99。
+- 3因子の計画上の網羅: 70/70。
+
+サイクル遅延の##0・##1・##(式)と、右辺に##0・##1・##(式)を持つかどうかの同期ドライブを、begin-end・for・repeat・fork-join・automaticなtaskの中で、クロッキングブロックのイベントの後かエッジの間から実行する。サイクル遅延##0が待つかどうか、エッジの間のドライブと出力スキューの成熟時刻、同じRe-NBAでは最後の値だけを駆動することを確かめる。
+
+- delay: zero, one, expr。
+- context: block, for, repeat, fork, task。
+- start: edge, between。
+- drive: now, rhs0, rhs1, rhsk。
+- skew: noskew, skew2。
+
+制約: 全240行は合法。クロックの立上りは5から10ごとで、開始はクロッキングブロックのイベントの後(5)か、エッジの間(3)にする。各段は同期ドライブを1回実行してからサイクル遅延で待ち、時刻を表示する。サイクル遅延##0は、その時刻にイベントが既に起きていれば待たない。エッジの間のドライブは次のイベントで実行したものとして扱う。同じRe-NBAで成熟するドライブは最後の値だけを駆動する。エッジの間で右辺に##1以上を持つドライブは、次のイベントから数える読み(14.16)と実行時刻の後のイベントから数える読みがあるので、その60行は両方が成熟した後の時刻でoを一度表示し、どちらの読みも受け入れる。
+
 ## literal_argument_conversion / model 1
 
 - 制約を満たす組合せ数: 472。
@@ -2358,8 +2377,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build 4761beb63148。
-- 実行日時: 2026-12-05T16:18:37.710759+00:00。
+- 環境: private build 663f4ea98f50。
+- 実行日時: 2026-12-06T01:38:59.297102+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2641,10 +2660,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 4/4。
   - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - array_reduction_constraint:
-  - 2因子の合格確認済み組合せ: 95/96。
-  - 3因子の合格確認済み組合せ: 37/40。
+  - 2因子の合格確認済み組合せ: 96/96。
+  - 3因子の合格確認済み組合せ: 40/40。
   - 必須ケース: 4/4。
-  - ケース状態: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 93/93。
   - 3因子の合格確認済み組合せ: 54/54。
@@ -2860,6 +2879,11 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 31/31。
   - 必須ケース: 8/8。
   - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- cycle_delay_drive:
+  - 2因子の合格確認済み組合せ: 99/99。
+  - 3因子の合格確認済み組合せ: 70/70。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -2923,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1399-g73a3a2a2)。
-- 実行日時: 2026-12-05T15:59:02.291875+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1401-g8e9401fb)。
+- 実行日時: 2026-12-06T02:00:42.712586+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3425,6 +3449,11 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0。
+- cycle_delay_drive:
+  - 2因子の合格確認済み組合せ: 0/99。
+  - 3因子の合格確認済み組合せ: 0/70。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -3488,8 +3517,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.5.0 (commit 214df8c530d0), built with GNU 13.3.0。
-- 実行日時: 2026-12-05T16:23:43.502710+00:00。
+- 環境: kirimasim 0.5.0 (commit 1a5838e35997), built with GNU 13.3.0。
+- 実行日時: 2026-12-06T02:42:43.300688+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3990,6 +4019,11 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 31/31。
   - 必須ケース: 8/8。
   - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- cycle_delay_drive:
+  - 2因子の合格確認済み組合せ: 99/99。
+  - 3因子の合格確認済み組合せ: 70/70。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -4054,7 +4088,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/lyra.json
 
 - 環境: Lyra (commit 165052c14680)。
-- 実行日時: 2026-12-05T17:24:46.514239+00:00。
+- 実行日時: 2026-12-06T03:51:48.968628+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4555,6 +4589,11 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 31/31。
   - 必須ケース: 8/8。
   - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- cycle_delay_drive:
+  - 2因子の合格確認済み組合せ: 96/99。
+  - 3因子の合格確認済み組合せ: 62/70。
+  - 必須ケース: 5/6。
+  - ケース状態: pass=28, fail=3, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 169/169。
   - 必須ケース: 8/8。
@@ -4618,8 +4657,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-541-g7d38c2ce。
-- 実行日時: 2026-12-05T16:30:14.084767+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-548-gaf99c32c。
+- 実行日時: 2026-12-06T02:28:12.183335+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -5120,6 +5159,11 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 28/31。
   - 必須ケース: 5/8。
   - ケース状態: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0。
+- cycle_delay_drive:
+  - 2因子の合格確認済み組合せ: 99/99。
+  - 3因子の合格確認済み組合せ: 70/70。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 157/169。
   - 必須ケース: 7/8。

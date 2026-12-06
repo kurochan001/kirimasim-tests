@@ -57076,6 +57076,970 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-12-06T04:56:43Z",
+   "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47590894789",
+   "tests": 23130,
+   "chapters": {
+    "10": 1350,
+    "11": 3768,
+    "12": 440,
+    "13": 812,
+    "14": 205,
+    "15": 218,
+    "16": 888,
+    "17": 142,
+    "18": 303,
+    "19": 260,
+    "20": 1091,
+    "21": 1294,
+    "22": 1332,
+    "23": 624,
+    "24": 235,
+    "25": 289,
+    "26": 273,
+    "27": 295,
+    "28": 423,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 92,
+    "32": 80,
+    "33": 112,
+    "34": 59,
+    "35": 488,
+    "36": 105,
+    "37": 304,
+    "38": 278,
+    "39": 51,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1877,
+    "7": 2565,
+    "8": 648,
+    "9": 775
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1401-g8e9401fb)",
+     "counts": {
+      "pass": 12353,
+      "fail": 21,
+      "known": 10484,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       447,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       1029,
+       1877
+      ],
+      "7": [
+       625,
+       2565
+      ],
+      "8": [
+       418,
+       648
+      ],
+      "9": [
+       661,
+       775
+      ],
+      "10": [
+       693,
+       1350
+      ],
+      "11": [
+       2469,
+       3768
+      ],
+      "12": [
+       230,
+       440
+      ],
+      "13": [
+       447,
+       812
+      ],
+      "14": [
+       27,
+       205
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       159,
+       616
+      ],
+      "17": [
+       1,
+       142
+      ],
+      "18": [
+       66,
+       303
+      ],
+      "19": [
+       84,
+       260
+      ],
+      "20": [
+       605,
+       1091
+      ],
+      "21": [
+       848,
+       1294
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       392,
+       624
+      ],
+      "24": [
+       47,
+       235
+      ],
+      "25": [
+       143,
+       289
+      ],
+      "26": [
+       103,
+       273
+      ],
+      "27": [
+       245,
+       295
+      ],
+      "28": [
+       339,
+       423
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       41,
+       74
+      ],
+      "31": [
+       25,
+       92
+      ],
+      "32": [
+       28,
+       80
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       488
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       304
+      ],
+      "38": [
+       75,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 0,
+      "failing": 0,
+      "passing_tests": [],
+      "failing_tests": [],
+      "added": 31,
+      "added_passing": 0,
+      "removed": 0
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-548-gaf99c32c",
+     "counts": {
+      "pass": 11770,
+      "fail": 28,
+      "known": 11060,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       70,
+       166
+      ],
+      "4": [
+       400,
+       487
+      ],
+      "5": [
+       425,
+       533
+      ],
+      "6": [
+       1064,
+       1877
+      ],
+      "7": [
+       1236,
+       2565
+      ],
+      "8": [
+       496,
+       648
+      ],
+      "9": [
+       321,
+       775
+      ],
+      "10": [
+       474,
+       1350
+      ],
+      "11": [
+       1732,
+       3768
+      ],
+      "12": [
+       263,
+       440
+      ],
+      "13": [
+       566,
+       812
+      ],
+      "14": [
+       157,
+       205
+      ],
+      "15": [
+       84,
+       218
+      ],
+      "16": [
+       253,
+       616
+      ],
+      "17": [
+       67,
+       142
+      ],
+      "18": [
+       181,
+       303
+      ],
+      "19": [
+       129,
+       260
+      ],
+      "20": [
+       673,
+       1091
+      ],
+      "21": [
+       605,
+       1294
+      ],
+      "22": [
+       1258,
+       1332
+      ],
+      "23": [
+       258,
+       624
+      ],
+      "24": [
+       81,
+       235
+      ],
+      "25": [
+       180,
+       289
+      ],
+      "26": [
+       155,
+       273
+      ],
+      "27": [
+       160,
+       295
+      ],
+      "28": [
+       90,
+       423
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       15,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       29,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       231,
+       488
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       304
+      ],
+      "38": [
+       25,
+       278
+      ],
+      "39": [
+       1,
+       51
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 1,
+      "failing": 0,
+      "passing_tests": [
+       "ch6/test_illegal_parameter_from_specparam"
+      ],
+      "failing_tests": [],
+      "added": 31,
+      "added_passing": 31,
+      "removed": 0
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.5.0 (commit 1a5838e35997), built with GNU 13.3.0",
+     "counts": {
+      "pass": 18837,
+      "fail": 221,
+      "known": 1,
+      "unsupported": 3799
+     },
+     "chapters": {
+      "3": [
+       148,
+       166
+      ],
+      "4": [
+       470,
+       487
+      ],
+      "5": [
+       516,
+       533
+      ],
+      "6": [
+       1590,
+       1877
+      ],
+      "7": [
+       1963,
+       2565
+      ],
+      "8": [
+       602,
+       648
+      ],
+      "9": [
+       746,
+       775
+      ],
+      "10": [
+       982,
+       1350
+      ],
+      "11": [
+       3546,
+       3768
+      ],
+      "12": [
+       360,
+       440
+      ],
+      "13": [
+       801,
+       812
+      ],
+      "14": [
+       180,
+       205
+      ],
+      "15": [
+       135,
+       218
+      ],
+      "16": [
+       404,
+       616
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       197,
+       303
+      ],
+      "19": [
+       206,
+       260
+      ],
+      "20": [
+       1001,
+       1091
+      ],
+      "21": [
+       1211,
+       1294
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       522,
+       624
+      ],
+      "24": [
+       221,
+       235
+      ],
+      "25": [
+       266,
+       289
+      ],
+      "26": [
+       268,
+       273
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       400,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       65,
+       74
+      ],
+      "31": [
+       57,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       80,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       23,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 45,
+      "failing": 0,
+      "passing_tests": [
+       "ch10/test_alias_bidirectional_shared_drivers",
+       "ch10/test_alias_overlapping_statements_accumulate",
+       "ch10/test_alias_part_select_and_ports",
+       "ch10/test_builtin_net_declarations_combine_advisory_strength_type_and_delay",
+       "ch10/test_net_declaration_delay",
+       "ch10/test_net_declaration_delay_preserves_large_integral_tick",
+       "ch10/test_net_delay_port_driver_and_undriven",
+       "ch14/test_illegal_clocking_cycle_delay_negative_integer",
+       "ch23/test_port_collapse_trireg",
+       "ch23/test_port_collapse_trireg_charge_strength",
+       "ch23/test_port_collapse_trireg_external_charge",
+       "ch23/test_port_collapse_wand_external_delay",
+       "ch23/test_port_collapse_wire_external_delay",
+       "ch23/test_port_collapse_wor_external_delay",
+       "ch28/test_charge_strength_forms",
+       "ch28/test_large_charge_strength_level_in_ranges",
+       "ch28/test_min_typ_max_udp_and_net_delays",
+       "ch28/test_net_delay_counts_rise_fall_x_z",
+       "ch28/test_resistive_mos_switch_reduction_each_level",
+       "ch28/test_trireg_charge_decay",
+       "ch28/test_trireg_charge_strength",
+       "ch28/test_trireg_decay_redrive_and_no_z",
+       "ch28/test_trireg_declared_charge_strength_kept",
+       "ch28/test_trireg_three_delay_form",
+       "ch30/test_distributed_gate_and_net_delays_add",
+       "ch30/test_illegal_pathpulse_error_below_reject",
+       "ch30/test_illegal_pulsestyle_ondetect_after_path",
+       "ch30/test_illegal_pulsestyle_onevent_after_path",
+       "ch30/test_illegal_showcancelled_after_path",
+       "ch30/test_negative_pulse_cancelled",
+       "ch30/test_pathpulse_specparam_forms",
+       "ch30/test_showcancelled_negative_pulse_x",
+       "ch30/test_specify_pulse_filtering",
+       "ch30/test_specify_pulse_limit_boundaries",
+       "ch30/test_specify_pulsestyle_ondetect",
+       "ch30/test_syntax_specify_block_items",
+       "ch31/test_timing_edge_descriptors_all",
+       "ch6/test_builtin_net_declaration_forms",
+       "ch6/test_charge_strength_and_vectored_net_declarations",
+       "ch6/test_specparam_declaration_with_pulse_control",
+       "ch6/test_trireg_capacitive_network_sharing",
+       "ch6/test_trireg_default_value_strength",
+       "ch6/test_trireg_driven_capacitive_states_and_decay",
+       "ch6/test_trireg_holds_charge",
+       "ch6/test_trireg_retention_decay_and_recharge"
+      ],
+      "failing_tests": [],
+      "added": 31,
+      "added_passing": 31,
+      "removed": 0
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit 165052c14680)",
+     "counts": {
+      "pass": 19460,
+      "fail": 1188,
+      "known": 0,
+      "unsupported": 2210
+     },
+     "chapters": {
+      "3": [
+       132,
+       166
+      ],
+      "4": [
+       362,
+       487
+      ],
+      "5": [
+       521,
+       533
+      ],
+      "6": [
+       1791,
+       1877
+      ],
+      "7": [
+       2355,
+       2565
+      ],
+      "8": [
+       608,
+       648
+      ],
+      "9": [
+       753,
+       775
+      ],
+      "10": [
+       1293,
+       1350
+      ],
+      "11": [
+       3607,
+       3768
+      ],
+      "12": [
+       428,
+       440
+      ],
+      "13": [
+       805,
+       812
+      ],
+      "14": [
+       189,
+       205
+      ],
+      "15": [
+       208,
+       218
+      ],
+      "16": [
+       389,
+       616
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       241,
+       303
+      ],
+      "19": [
+       216,
+       260
+      ],
+      "20": [
+       1021,
+       1091
+      ],
+      "21": [
+       1045,
+       1294
+      ],
+      "22": [
+       1319,
+       1332
+      ],
+      "23": [
+       566,
+       624
+      ],
+      "24": [
+       226,
+       235
+      ],
+      "25": [
+       264,
+       289
+      ],
+      "26": [
+       264,
+       273
+      ],
+      "27": [
+       289,
+       295
+      ],
+      "28": [
+       84,
+       423
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       12,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       279,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 0,
+      "failing": 0,
+      "passing_tests": [],
+      "failing_tests": [],
+      "added": 31,
+      "added_passing": 28,
+      "removed": 0
+     }
+    },
+    "ghost": {
+     "name": "Ghost",
+     "version": "private build 663f4ea98f50",
+     "counts": {
+      "pass": 22829,
+      "fail": 2,
+      "known": 0,
+      "unsupported": 27
+     },
+     "chapters": {
+      "3": [
+       165,
+       166
+      ],
+      "4": [
+       487,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1875,
+       1877
+      ],
+      "7": [
+       2565,
+       2565
+      ],
+      "8": [
+       648,
+       648
+      ],
+      "9": [
+       775,
+       775
+      ],
+      "10": [
+       1350,
+       1350
+      ],
+      "11": [
+       3768,
+       3768
+      ],
+      "12": [
+       440,
+       440
+      ],
+      "13": [
+       812,
+       812
+      ],
+      "14": [
+       205,
+       205
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       616,
+       616
+      ],
+      "17": [
+       142,
+       142
+      ],
+      "18": [
+       303,
+       303
+      ],
+      "19": [
+       260,
+       260
+      ],
+      "20": [
+       1089,
+       1091
+      ],
+      "21": [
+       1294,
+       1294
+      ],
+      "22": [
+       1330,
+       1332
+      ],
+      "23": [
+       624,
+       624
+      ],
+      "24": [
+       235,
+       235
+      ],
+      "25": [
+       289,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       295,
+       295
+      ],
+      "28": [
+       423,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       74,
+       74
+      ],
+      "31": [
+       92,
+       92
+      ],
+      "32": [
+       80,
+       80
+      ],
+      "33": [
+       93,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       488,
+       488
+      ],
+      "36": [
+       105,
+       105
+      ],
+      "37": [
+       302,
+       304
+      ],
+      "38": [
+       278,
+       278
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       46,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 2,
+      "failing": 0,
+      "passing_tests": [
+       "ch38/test_vpi_enter_thread_resume_identity",
+       "gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail"
+      ],
+      "failing_tests": [],
+      "added": 31,
+      "added_passing": 31,
+      "removed": 0
+     }
+    }
+   }
   }
  ]
 }

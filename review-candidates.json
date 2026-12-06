@@ -1,29 +1,29 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1399-g73a3a2a2)",
-   "time": "2026-12-05T17:25:09Z",
-   "suite_commit": "9bf0dd3890bed07223324a7b60b4100eae507bd8"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1401-g8e9401fb)",
+   "time": "2026-12-06T04:56:43Z",
+   "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-541-g7d38c2ce",
-   "time": "2026-12-05T17:25:09Z",
-   "suite_commit": "9bf0dd3890bed07223324a7b60b4100eae507bd8"
+   "version": "Verilator 5.055 devel rev v5.054-548-gaf99c32c",
+   "time": "2026-12-06T04:56:43Z",
+   "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae"
   },
   "kirimasim": {
-   "version": "kirimasim 0.5.0 (commit 214df8c530d0), built with GNU 13.3.0",
-   "time": "2026-12-05T17:25:09Z",
-   "suite_commit": "9bf0dd3890bed07223324a7b60b4100eae507bd8"
+   "version": "kirimasim 0.5.0 (commit 1a5838e35997), built with GNU 13.3.0",
+   "time": "2026-12-06T04:56:43Z",
+   "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae"
   },
   "lyra": {
    "version": "Lyra (commit 165052c14680)",
-   "time": "2026-12-05T17:25:09Z",
-   "suite_commit": "9bf0dd3890bed07223324a7b60b4100eae507bd8"
+   "time": "2026-12-06T04:56:43Z",
+   "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae"
   },
   "ghost": {
-   "version": "private build 4761beb63148",
-   "time": "2026-12-05T17:25:09Z",
-   "suite_commit": "9bf0dd3890bed07223324a7b60b4100eae507bd8"
+   "version": "private build 663f4ea98f50",
+   "time": "2026-12-06T04:56:43Z",
+   "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae"
   }
  },
  "candidates": {
@@ -50,8 +50,7 @@
    "ch33/test_library_search_option_overrides_map_default_order",
    "ch33/test_nested_library_map_includes_restore_the_containing_directory",
    "ch37/test_vpi_program_array_interface_port_relation",
-   "ch37/test_vpi_program_scalar_interface_port_relation",
-   "ch38/test_vpi_enter_thread_resume_identity"
+   "ch37/test_vpi_program_scalar_interface_port_relation"
   ],
   "oracle_ghost_lyra": []
  },
@@ -1877,7 +1876,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
+    "kirimasim": "pass",
     "lyra": "unsupported",
     "ghost": "pass"
    }

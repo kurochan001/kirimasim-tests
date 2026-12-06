@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "08ba77d1011a620fd657bddf4b8bf924ef2775a45174dab38345840754d783f8",
+  "source_sha256": "71bfa5fdffcea39992de72e78c0e36a94c91c3569872958a715714167a7da05f",
   "models": [
     {
       "id": "scheduling_visibility",
@@ -59207,6 +59207,417 @@
       ]
     },
     {
+      "id": "cycle_delay_drive",
+      "version": 1,
+      "factors": {
+        "delay": [
+          "zero",
+          "one",
+          "expr"
+        ],
+        "context": [
+          "block",
+          "for",
+          "repeat",
+          "fork",
+          "task"
+        ],
+        "start": [
+          "edge",
+          "between"
+        ],
+        "drive": [
+          "now",
+          "rhs0",
+          "rhs1",
+          "rhsk"
+        ],
+        "skew": [
+          "noskew",
+          "skew2"
+        ]
+      },
+      "constraints": [
+        "全240行は合法。クロックの立上りは5から10ごとで、開始はクロッキングブロックのイベントの後(5)か、エッジの間(3)にする。各段は同期ドライブを1回実行してからサイクル遅延で待ち、時刻を表示する。サイクル遅延##0は、その時刻にイベントが既に起きていれば待たない。エッジの間のドライブは次のイベントで実行したものとして扱う。同じRe-NBAで成熟するドライブは最後の値だけを駆動する。エッジの間で右辺に##1以上を持つドライブは、次のイベントから数える読み(14.16)と実行時刻の後のイベントから数える読みがあるので、その60行は両方が成熟した後の時刻でoを一度表示し、どちらの読みも受け入れる。"
+      ],
+      "higher_strength_groups": [
+        [
+          "delay",
+          "start",
+          "drive"
+        ],
+        [
+          "context",
+          "delay",
+          "start"
+        ],
+        [
+          "drive",
+          "start",
+          "skew"
+        ]
+      ],
+      "witness": "サイクル遅延の##0・##1・##(式)と、右辺に##0・##1・##(式)を持つかどうかの同期ドライブを、begin-end・for・repeat・fork-join・automaticなtaskの中で、クロッキングブロックのイベントの後かエッジの間から実行する。サイクル遅延##0が待つかどうか、エッジの間のドライブと出力スキューの成熟時刻、同じRe-NBAでは最後の値だけを駆動することを確かめる。",
+      "legal_rows": 240,
+      "available_cases": 31,
+      "selected_cases": 31,
+      "targets_by_strength": {
+        "2": 99,
+        "3": 70
+      },
+      "mandatory_witnesses": [
+        "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv",
+        "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv",
+        "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv",
+        "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv",
+        "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv",
+        "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv"
+      ],
+      "selection": [
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "block",
+            "start": "between",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "412f0578e67c4ae506c6816b99ddb782e1b06f739ee07cbd47ee7ed34878bce7"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "block",
+            "start": "between",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "b44aede9146596e287e69c072b1fa1e1e4bde69ee429e90a7d021b097ead4695"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "fork",
+            "start": "edge",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "8a869835ed5cc2640db8da6a79cfe35931ba78682a7fa1bf44032dbde908e19b"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv",
+          "values": {
+            "delay": "zero",
+            "context": "repeat",
+            "start": "between",
+            "drive": "rhs0",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "3566e62491f898938dc939636e826b6dd835a745bd8cb3551b1391431c35162f"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv",
+          "values": {
+            "delay": "expr",
+            "context": "for",
+            "start": "between",
+            "drive": "rhsk",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "e32f4d957b9aa862bc44d421f58a2e390897b58d603dc455d41a0c6983b2c314"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv",
+          "values": {
+            "delay": "one",
+            "context": "task",
+            "start": "edge",
+            "drive": "rhs1",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "17551e4ee6699c7fffa77a0d89fc5e08d12eb8a8ef1ad593632165c040f80d0e"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_block_edge_rhs0_noskew.sv",
+          "values": {
+            "delay": "expr",
+            "context": "block",
+            "start": "edge",
+            "drive": "rhs0",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "040cc07e4290b18cb5942043aa6710368d014dd4d796d6b7c08d88cbbf1d3539"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_repeat_edge_rhsk_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "repeat",
+            "start": "edge",
+            "drive": "rhsk",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "443f0d32c4514818e9a59879867c198e208138a6ac06948483754e45831011d2"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_for_edge_rhs1_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "for",
+            "start": "edge",
+            "drive": "rhs1",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "b32bc8fff26a695e1e468ef8c3f2b556e4e083d6c4c5484cbb54a3ed4b3163a5"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_fork_between_rhs1_skew2.sv",
+          "values": {
+            "delay": "expr",
+            "context": "fork",
+            "start": "between",
+            "drive": "rhs1",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "a4473c0d0bab6e6a92caf81039f994b2e1607bb9eb8306ecacb88d9957da333c"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_task_between_rhsk_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "task",
+            "start": "between",
+            "drive": "rhsk",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "2af062aae81efebf0c0ac0ccc01ac4248bf834d1ab0cb14e0b6f50daeae1a6ea"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_repeat_edge_now_skew2.sv",
+          "values": {
+            "delay": "expr",
+            "context": "repeat",
+            "start": "edge",
+            "drive": "now",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "6182397be68ca54b2cb2fbfff23a347d21de15d9ffebcf1cf243f62d15f13b5c"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_for_edge_rhs0_skew2.sv",
+          "values": {
+            "delay": "one",
+            "context": "for",
+            "start": "edge",
+            "drive": "rhs0",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "ddaed296f0540aac11be7627386e1dfa1a9917fe505243b064edcb3eaa79bc3b"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_edge_rhsk_skew2.sv",
+          "values": {
+            "delay": "zero",
+            "context": "block",
+            "start": "edge",
+            "drive": "rhsk",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "38ecd2c234b5d88686411690bdad349a0bc290a23d78cabd1be5ea7088c8b3aa"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_fork_between_rhs0_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "fork",
+            "start": "between",
+            "drive": "rhs0",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "f278747f9349b10e1fc225cedc6faced650def288def0674846b8ac2abf090e5"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_task_between_now_skew2.sv",
+          "values": {
+            "delay": "expr",
+            "context": "task",
+            "start": "between",
+            "drive": "now",
+            "skew": "skew2"
+          },
+          "inputs_sha256": "1434518ec2ba7b55829e4f9d5dfcc1e37b5b4d7c468aebb8de2a94648362ef72"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_repeat_between_rhs1_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "repeat",
+            "start": "between",
+            "drive": "rhs1",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "f9b83c8ccadb0b09c1de9df7589907c67ab7b36716917676d2296e0ad99275ea"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_task_edge_rhs0_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "task",
+            "start": "edge",
+            "drive": "rhs0",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "95b62147681a1b80ce739ccbd49c82dcd7dd8b211c8a9fbb1a86a98f795f7293"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_fork_edge_rhsk_noskew.sv",
+          "values": {
+            "delay": "expr",
+            "context": "fork",
+            "start": "edge",
+            "drive": "rhsk",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "03775f00008d655375d7b28046b51d7349dc71ac751aa31c5b9cf72bf07b7663"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_rhs1_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "block",
+            "start": "between",
+            "drive": "rhs1",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "34a84e52cc9784233f03ba962f456965fb0d8efa25903385ac4ab7a2590ed039"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_for_between_now_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "for",
+            "start": "between",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "c55a81c2046576a0bfe1020d0de58c4a2a2007784790f426e94880cadeb165e0"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_block_edge_now_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "block",
+            "start": "edge",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "3488cb38aaa5a08223340c0eda1d669b7979ee4553edb3f81025603e1f835fc6"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_for_between_rhsk_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "for",
+            "start": "between",
+            "drive": "rhsk",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "0fd4b5fa6a50e34ca1f5162c3625079db7f984cdfd0efe1cb608f96313b732d3"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_block_between_rhs0_noskew.sv",
+          "values": {
+            "delay": "expr",
+            "context": "block",
+            "start": "between",
+            "drive": "rhs0",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "26e4795503a7fd0d434ccc2c3d190f41492c60f176df4d3992969aca30c70783"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_edge_rhs1_noskew.sv",
+          "values": {
+            "delay": "expr",
+            "context": "for",
+            "start": "edge",
+            "drive": "rhs1",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "d8d0051420b205e33780e058120bf63a35bc44fa439cd42dc77a15f718d81ae5"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_edge_now_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "repeat",
+            "start": "edge",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "0aafbfa7e99f1fe66166e336f45ebd04169282cb3acde2a0716d6b50f3c1708d"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_between_now_noskew.sv",
+          "values": {
+            "delay": "zero",
+            "context": "fork",
+            "start": "between",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "3a03ab66bc8d607cb48140d8834998587077687eb84add538d0dd9f2609a6f16"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_fork_edge_now_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "fork",
+            "start": "edge",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "3eb80eadfc63016b23fade6230af13bdcc3a15f61aa1f0650836dfbe791e5e8a"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_one_task_between_now_noskew.sv",
+          "values": {
+            "delay": "one",
+            "context": "task",
+            "start": "between",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "5cd9b4025d93a401b6b80276567eb6e7d8c2dc9769794e05b2144f19360b770a"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_repeat_between_now_noskew.sv",
+          "values": {
+            "delay": "expr",
+            "context": "repeat",
+            "start": "between",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "91862e838d44cc9eb945011eb3711366ad86281c42ba43f5bbab0f26b0d43df1"
+        },
+        {
+          "test": "tests/gen/ch14/test_gen_cross_cycledrive_expr_task_edge_now_noskew.sv",
+          "values": {
+            "delay": "expr",
+            "context": "task",
+            "start": "edge",
+            "drive": "now",
+            "skew": "noskew"
+          },
+          "inputs_sha256": "c8348c84951909832b1a6133969cb525718d7ef47ccb73f34c130a4459a9de9b"
+        }
+      ]
+    },
+    {
       "id": "literal_argument_conversion",
       "version": 1,
       "factors": {
@@ -65834,8 +66245,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build 4761beb63148",
-      "generated_at": "2026-12-05T16:18:37.710759+00:00",
+      "version": "private build 663f4ea98f50",
+      "generated_at": "2026-12-06T01:38:59.297102+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -67570,8 +67981,8 @@
         },
         "array_reduction_constraint": {
           "case_statuses": {
-            "pass": 12,
-            "fail": 1,
+            "pass": 13,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -67579,14 +67990,14 @@
           },
           "coverage": {
             "2": {
-              "passed": 95,
+              "passed": 96,
               "total": 96,
-              "missing": 1
+              "missing": 0
             },
             "3": {
-              "passed": 37,
+              "passed": 40,
               "total": 40,
-              "missing": 3
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
@@ -67596,7 +68007,7 @@
             "tests/gen/ch18/test_gen_cross_randreduce_33_signed_dynamic_sum_wide_2_sat_fail_sat.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "associative_array_queries": {
           "case_statuses": {
@@ -69005,6 +69416,38 @@
           "provenance_problem": "",
           "complete": true
         },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 31,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "coverage": {
+            "2": {
+              "passed": 99,
+              "total": 99,
+              "missing": 0
+            },
+            "3": {
+              "passed": 70,
+              "total": 70,
+              "missing": 0
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "pass"
+          },
+          "provenance_problem": "",
+          "complete": true
+        },
         "literal_argument_conversion": {
           "case_statuses": {
             "pass": 62,
@@ -69422,8 +69865,8 @@
     {
       "source": "results/icarus.json",
       "simulator": "icarus",
-      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1399-g73a3a2a2)",
-      "generated_at": "2026-12-05T15:59:02.291875+00:00",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1401-g8e9401fb)",
+      "generated_at": "2026-12-06T02:00:42.712586+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -72593,6 +73036,38 @@
           "provenance_problem": "",
           "complete": false
         },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 31,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "coverage": {
+            "2": {
+              "passed": 0,
+              "total": 99,
+              "missing": 99
+            },
+            "3": {
+              "passed": 0,
+              "total": 70,
+              "missing": 70
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "known",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "known",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "known",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "known",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "known",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "known"
+          },
+          "provenance_problem": "",
+          "complete": false
+        },
         "literal_argument_conversion": {
           "case_statuses": {
             "pass": 62,
@@ -73010,8 +73485,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.5.0 (commit 214df8c530d0), built with GNU 13.3.0",
-      "generated_at": "2026-12-05T16:23:43.502710+00:00",
+      "version": "kirimasim 0.5.0 (commit 1a5838e35997), built with GNU 13.3.0",
+      "generated_at": "2026-12-06T02:42:43.300688+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -76181,6 +76656,38 @@
           "provenance_problem": "",
           "complete": true
         },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 31,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "coverage": {
+            "2": {
+              "passed": 99,
+              "total": 99,
+              "missing": 0
+            },
+            "3": {
+              "passed": 70,
+              "total": 70,
+              "missing": 0
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "pass"
+          },
+          "provenance_problem": "",
+          "complete": true
+        },
         "literal_argument_conversion": {
           "case_statuses": {
             "pass": 62,
@@ -76599,7 +77106,7 @@
       "source": "results/lyra.json",
       "simulator": "lyra",
       "version": "Lyra (commit 165052c14680)",
-      "generated_at": "2026-12-05T17:24:46.514239+00:00",
+      "generated_at": "2026-12-06T03:51:48.968628+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -79769,6 +80276,38 @@
           "provenance_problem": "",
           "complete": true
         },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 28,
+            "fail": 3,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "coverage": {
+            "2": {
+              "passed": 96,
+              "total": 99,
+              "missing": 3
+            },
+            "3": {
+              "passed": 62,
+              "total": 70,
+              "missing": 8
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "fail",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "pass"
+          },
+          "provenance_problem": "",
+          "complete": false
+        },
         "literal_argument_conversion": {
           "case_statuses": {
             "pass": 62,
@@ -80186,8 +80725,8 @@
     {
       "source": "results/verilator.json",
       "simulator": "verilator",
-      "version": "Verilator 5.055 devel rev v5.054-541-g7d38c2ce",
-      "generated_at": "2026-12-05T16:30:14.084767+00:00",
+      "version": "Verilator 5.055 devel rev v5.054-548-gaf99c32c",
+      "generated_at": "2026-12-06T02:28:12.183335+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -83356,6 +83895,38 @@
           },
           "provenance_problem": "",
           "complete": false
+        },
+        "cycle_delay_drive": {
+          "case_statuses": {
+            "pass": 31,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "coverage": {
+            "2": {
+              "passed": 99,
+              "total": 99,
+              "missing": 0
+            },
+            "3": {
+              "passed": 70,
+              "total": 70,
+              "missing": 0
+            }
+          },
+          "mandatory_witnesses": {
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_block_between_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_fork_edge_now_noskew.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_zero_repeat_between_rhs0_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv": "pass",
+            "tests/gen/ch14/test_gen_cross_cycledrive_one_task_edge_rhs1_skew2.sv": "pass"
+          },
+          "provenance_problem": "",
+          "complete": true
         },
         "literal_argument_conversion": {
           "case_statuses": {
