@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "id": "actions-46353834173-1",
-  "started_at": "2026-11-30T05:02:13.807575+00:00",
-  "completed_at": "2026-11-30T05:40:00.490238+00:00",
+  "id": "actions-47750726809-1",
+  "started_at": "2026-12-07T05:31:53.148263+00:00",
+  "completed_at": "2026-12-07T06:08:49.812131+00:00",
   "mode": "formal",
-  "suite_commit": "06bd12b50ff46439f4919ff42128515afd7c9b40",
-  "latest_resolved_at": "2026-11-30T04:32:10.714847+00:00",
+  "suite_commit": "6cbd8f1df3f42b8a46321c580d03dabb4e863dfc",
+  "latest_resolved_at": "2026-12-07T04:39:15.487990+00:00",
   "actions": {
-    "run_id": "46353834173",
+    "run_id": "47750726809",
     "attempt": "1",
-    "url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/46353834173/attempts/1"
+    "url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47750726809/attempts/1"
   },
   "environment": {
     "machine": {
@@ -24,7 +24,7 @@
     "profile": "weekly",
     "environment": "github-hosted-ubuntu-24.04",
     "image_os": "ubuntu24",
-    "image_version": "20261122.23.1",
+    "image_version": "20261129.29.1",
     "settings": {
       "runs": 5,
       "warmups": 1,
@@ -113,9 +113,9 @@
     "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "cores": 4,
     "load_average": [
-      1.83,
-      2.05,
-      1.84
+      1.97,
+      2.07,
+      2.04
     ],
     "cpu": "AMD EPYC 9V74 80-Core Processor",
     "memory_gib": 16,
@@ -125,11 +125,11 @@
   "tools": {
     "latest": {
       "kind": "kirimasim",
-      "commit": "8f4ced235ec22c21c0a9f21fbb3ed4fa0d94a082",
-      "version": "kirimasim 0.3.0 (commit 8f4ced235ec2), built with GNU 13.3.0",
-      "binary_sha256": "c6115bbaac8b43780abeaaeece3345cfdba6184bcf798c94e45e5e6b9e4ae009",
+      "commit": "fe2d808db8f6f63cefe6d3110cae3403909ddc7f",
+      "version": "kirimasim 0.6.1 (commit fe2d808db8f6), built with GNU 13.3.0",
+      "binary_sha256": "13b07eaf1999892b77130a3a548ec06fc41ef516288e8e4769299d78f2c470f4",
       "simulator_build": {
-        "seconds": 581.117619564,
+        "seconds": 1915.298907512,
         "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "c_compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "flags": {
@@ -141,7 +141,7 @@
           "cmake": "-O3 -DNDEBUG -ffp-contract=off, no fast-math",
           "make_jobs": 2
         },
-        "finished_at": "2026-11-30T04:42:08.048985+00:00"
+        "finished_at": "2026-12-07T05:11:39.838778+00:00"
       }
     },
     "baseline": {
@@ -150,7 +150,7 @@
       "version": "kirimasim 0.1.0 (commit cfa2ccd75989), built with GNU 13.3.0",
       "binary_sha256": "c69cab4a72c63d218552613e9c505ff180e6a84c50760af21d629c6422578e31",
       "simulator_build": {
-        "seconds": 490.8465579,
+        "seconds": 491.8651207349999,
         "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "c_compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "flags": {
@@ -162,7 +162,7 @@
           "cmake": "-O3 -DNDEBUG -ffp-contract=off, no fast-math",
           "make_jobs": 2
         },
-        "finished_at": "2026-11-30T04:50:18.908578+00:00"
+        "finished_at": "2026-12-07T05:19:51.741875+00:00"
       }
     },
     "icarus": {
@@ -171,7 +171,7 @@
       "version": "Icarus Verilog version 13.0 (stable) (dfeee90-dirty)",
       "binary_sha256": "6954727c52a801a38d0adffb6a2796365809c6883520d4d9e1adeaa128a25cb6",
       "simulator_build": {
-        "seconds": 122.28438081500008,
+        "seconds": 123.8044000140003,
         "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "c_compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "flags": {
@@ -183,17 +183,17 @@
           "cmake": "-O3 -DNDEBUG -ffp-contract=off, no fast-math",
           "make_jobs": 2
         },
-        "finished_at": "2026-11-30T04:52:21.204531+00:00"
+        "finished_at": "2026-12-07T05:21:55.557939+00:00"
       },
       "vvp_sha256": "25d32d58d2ba513edda54126119c2370fdd728e2cc0a5e7cccad1de81581c51f"
     },
     "verilator": {
       "kind": "verilator",
       "commit": "bbb60a403932a9f695cb6ff001ceb73de6ad9234",
-      "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261130-bbb60a4",
+      "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261207-bbb60a4",
       "binary_sha256": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
       "simulator_build": {
-        "seconds": 444.5014535340001,
+        "seconds": 445.67361404300027,
         "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "c_compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "flags": {
@@ -205,17 +205,17 @@
           "cmake": "-O3 -DNDEBUG -ffp-contract=off, no fast-math",
           "make_jobs": 2
         },
-        "finished_at": "2026-11-30T04:59:45.763807+00:00"
+        "finished_at": "2026-12-07T05:29:21.289198+00:00"
       },
-      "verilator_bin_sha256": "f75a537d2f2ab25a49b6afc5671fe698880dbb9d49076fbd912313b5cf4446e5"
+      "verilator_bin_sha256": "a05e62c3f3f9269f3660840acc57f14b3f6d51c9a7673c78a022dda56db9bcc9"
     },
     "icarus_devel": {
       "kind": "icarus",
-      "commit": "d83e60876b3c1110891cfdb035bb0dc6e8e63eae",
-      "version": "Icarus Verilog version 14.0 (devel) (d83e608)",
-      "binary_sha256": "27e346274b2b7b24a076a9e88e7a92ac88867b991ea1eeaca2dfeccdf815c135",
+      "commit": "70e06496c7d59d3f87f2ad040d9087922f00cff4",
+      "version": "Icarus Verilog version 14.0 (devel) (70e0649)",
+      "binary_sha256": "8a0840fbb6b51eafdd0b2f93b2be6cff6163baf7c15dc8ced0a8ed7129739dd2",
       "simulator_build": {
-        "seconds": 143.30061407899984,
+        "seconds": 144.97632584199982,
         "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "c_compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "flags": {
@@ -227,9 +227,9 @@
           "cmake": "-O3 -DNDEBUG -ffp-contract=off, no fast-math",
           "make_jobs": 2
         },
-        "finished_at": "2026-11-30T05:02:09.250554+00:00"
+        "finished_at": "2026-12-07T05:31:46.451429+00:00"
       },
-      "vvp_sha256": "14a249c537ffa8389c3cf6ef5c5e7f32200b82280fa2e9950979b20f93142329"
+      "vvp_sha256": "1694ab48bb5fc74f2fe22e5fc86258a6dc4689c91813350e511768fa78890795"
     }
   },
   "definition": {
@@ -375,7 +375,7 @@
     },
     "profile": "weekly"
   },
-  "series": "04607a863e9eefeb81af9e860b4cc554592fdb1a92a804c2cec0c27b44d13a36",
+  "series": "54b46ceab09c376c332b4a3ae1e26e25469c5b9894211987f3177641cb8065c8",
   "metric": "incremental elapsed = median T(N) - median T(1); not isolated simulation CPU time",
   "execution": "serial; tool order reverses by case/round; count order reverses by round; one n=1 warmup",
   "cases": [
@@ -391,8 +391,8 @@
         "latest": {
           "build": null,
           "warmup": {
-            "seconds": 0.18764839800019217,
-            "max_rss_mib": 114.21484375,
+            "seconds": 0.19201317799979734,
+            "max_rss_mib": 124.2734375,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -403,8 +403,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.18980055800011542,
-                "max_rss_mib": 114.1484375,
+                "seconds": 0.18361881400005586,
+                "max_rss_mib": 122.1640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -414,8 +414,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.1904191329999776,
-                "max_rss_mib": 114.10546875,
+                "seconds": 0.18799973199975284,
+                "max_rss_mib": 123.8046875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -425,8 +425,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.19563436299995374,
-                "max_rss_mib": 116.1015625,
+                "seconds": 0.19337807000010798,
+                "max_rss_mib": 124.33203125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -436,8 +436,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.1963310799997089,
-                "max_rss_mib": 114.14453125,
+                "seconds": 0.1891686019998815,
+                "max_rss_mib": 124.49609375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -447,8 +447,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.20782398300025307,
-                "max_rss_mib": 116.08984375,
+                "seconds": 0.19127179499992053,
+                "max_rss_mib": 124.23828125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -460,8 +460,8 @@
             ],
             "large": [
               {
-                "seconds": 17.38928093200002,
-                "max_rss_mib": 114.1484375,
+                "seconds": 17.432994102000066,
+                "max_rss_mib": 124.30078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -471,8 +471,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 17.351508612999623,
-                "max_rss_mib": 114.078125,
+                "seconds": 17.93030016900002,
+                "max_rss_mib": 122.5,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -482,8 +482,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 17.710510601999886,
-                "max_rss_mib": 113.875,
+                "seconds": 18.094331323999995,
+                "max_rss_mib": 124.3671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -493,8 +493,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 19.984384288,
-                "max_rss_mib": 114.0703125,
+                "seconds": 18.25308534099986,
+                "max_rss_mib": 124.30078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -504,8 +504,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 19.337307080999835,
-                "max_rss_mib": 114.15234375,
+                "seconds": 17.804754168000272,
+                "max_rss_mib": 124.54296875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -522,27 +522,27 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.19563436299995374,
-            "minimum": 0.18980055800011542,
-            "maximum": 0.20782398300025307,
-            "mad": 0.005215229999976145
+            "median": 0.1891686019998815,
+            "minimum": 0.18361881400005586,
+            "maximum": 0.19337807000010798,
+            "mad": 0.0021031930000390275
           },
           "large_seconds": {
-            "median": 17.710510601999886,
-            "minimum": 17.351508612999623,
-            "maximum": 19.984384288,
-            "mad": 0.35900198900026226
+            "median": 17.93030016900002,
+            "minimum": 17.432994102000066,
+            "maximum": 18.25308534099986,
+            "mad": 0.16403115499997512
           },
-          "incremental_seconds": 17.514876238999932,
-          "median_peak_rss_mib": 114.078125,
+          "incremental_seconds": 17.74113156700014,
+          "median_peak_rss_mib": 124.30078125,
           "status": "measured",
           "warnings": []
         },
         "baseline": {
           "build": null,
           "warmup": {
-            "seconds": 0.12436229899981299,
-            "max_rss_mib": 108.5625,
+            "seconds": 0.1285788599998341,
+            "max_rss_mib": 108.47265625,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -553,8 +553,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.13461381599995548,
-                "max_rss_mib": 104.5,
+                "seconds": 0.11311110299993743,
+                "max_rss_mib": 104.4765625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -564,8 +564,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.13245386600010534,
-                "max_rss_mib": 106.43359375,
+                "seconds": 0.12149330100010047,
+                "max_rss_mib": 106.5625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -575,8 +575,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.12061424000012266,
-                "max_rss_mib": 106.5546875,
+                "seconds": 0.11891360599975087,
+                "max_rss_mib": 108.49609375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -586,8 +586,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.12899451599969325,
-                "max_rss_mib": 108.55078125,
+                "seconds": 0.12457194200032973,
+                "max_rss_mib": 108.5,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -597,8 +597,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.13292630500018277,
-                "max_rss_mib": 108.4375,
+                "seconds": 0.1359188510000422,
+                "max_rss_mib": 108.546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -610,8 +610,8 @@
             ],
             "large": [
               {
-                "seconds": 34.762278644999924,
-                "max_rss_mib": 108.45703125,
+                "seconds": 29.558855626000422,
+                "max_rss_mib": 108.61328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -621,8 +621,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 50.54394334300014,
-                "max_rss_mib": 108.4609375,
+                "seconds": 30.92008797799963,
+                "max_rss_mib": 108.40234375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -632,8 +632,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 31.223894471999756,
-                "max_rss_mib": 108.4375,
+                "seconds": 32.270018102999984,
+                "max_rss_mib": 108.37890625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -643,8 +643,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 34.463263693000044,
-                "max_rss_mib": 108.32421875,
+                "seconds": 35.535202821999974,
+                "max_rss_mib": 108.4921875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -654,8 +654,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 52.17849536999984,
-                "max_rss_mib": 108.28125,
+                "seconds": 30.505449707000025,
+                "max_rss_mib": 108.421875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -672,25 +672,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.13245386600010534,
-            "minimum": 0.12061424000012266,
-            "maximum": 0.13461381599995548,
-            "mad": 0.0021599499998501415
+            "median": 0.12149330100010047,
+            "minimum": 0.11311110299993743,
+            "maximum": 0.1359188510000422,
+            "mad": 0.003078641000229254
           },
           "large_seconds": {
-            "median": 34.762278644999924,
-            "minimum": 31.223894471999756,
-            "maximum": 52.17849536999984,
-            "mad": 3.5383841730001677
+            "median": 30.92008797799963,
+            "minimum": 29.558855626000422,
+            "maximum": 35.535202821999974,
+            "mad": 1.3499301250003555
           },
-          "incremental_seconds": 34.62982477899982,
-          "median_peak_rss_mib": 108.4375,
+          "incremental_seconds": 30.798594676999528,
+          "median_peak_rss_mib": 108.421875,
           "status": "measured",
           "warnings": []
         },
         "icarus": {
           "build": {
-            "seconds": 0.1515333269999246,
+            "seconds": 0.1369326390004062,
             "steps": [
               {
                 "command": [
@@ -700,15 +700,15 @@
                   "${WORK}/bench.vvp",
                   "${HOME}/work/kirimasim-tests/kirimasim-tests/bench/large_hierarchy.sv"
                 ],
-                "seconds": 0.1515333269999246,
+                "seconds": 0.1369326390004062,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.0877269109998906,
-            "max_rss_mib": 23.0078125,
+            "seconds": 0.08618357100021967,
+            "max_rss_mib": 23.00390625,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -719,8 +719,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.08857574199987539,
-                "max_rss_mib": 22.95703125,
+                "seconds": 0.08996965699998327,
+                "max_rss_mib": 22.87109375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -730,8 +730,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.08945174400014366,
-                "max_rss_mib": 23.015625,
+                "seconds": 0.08914703899972665,
+                "max_rss_mib": 22.953125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -741,8 +741,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.10050727899988487,
-                "max_rss_mib": 22.80859375,
+                "seconds": 0.08784691000028033,
+                "max_rss_mib": 23.0,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -752,8 +752,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.08859304699990389,
-                "max_rss_mib": 23.03125,
+                "seconds": 0.08946644900015599,
+                "max_rss_mib": 22.84375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -763,8 +763,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.08923180100009631,
-                "max_rss_mib": 22.9609375,
+                "seconds": 0.08855082800027958,
+                "max_rss_mib": 22.8671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -776,8 +776,8 @@
             ],
             "large": [
               {
-                "seconds": 75.49065528799997,
-                "max_rss_mib": 22.96484375,
+                "seconds": 74.60732091399996,
+                "max_rss_mib": 23.00390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -787,8 +787,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 76.3653227819998,
-                "max_rss_mib": 23.0,
+                "seconds": 75.06377794199989,
+                "max_rss_mib": 22.984375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -798,8 +798,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 74.46582296499992,
-                "max_rss_mib": 23.00390625,
+                "seconds": 74.71214608300033,
+                "max_rss_mib": 23.0390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -809,8 +809,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 74.90049850999958,
-                "max_rss_mib": 23.0390625,
+                "seconds": 74.8793948409998,
+                "max_rss_mib": 23.03515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -820,8 +820,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 75.2744669030003,
-                "max_rss_mib": 22.99609375,
+                "seconds": 74.89539117999993,
+                "max_rss_mib": 23.0390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -839,25 +839,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.08923180100009631,
-            "minimum": 0.08857574199987539,
-            "maximum": 0.10050727899988487,
-            "mad": 0.0006387540001924208
+            "median": 0.08914703899972665,
+            "minimum": 0.08784691000028033,
+            "maximum": 0.08996965699998327,
+            "mad": 0.0005962109994470666
           },
           "large_seconds": {
-            "median": 75.2744669030003,
-            "minimum": 74.46582296499992,
-            "maximum": 76.3653227819998,
-            "mad": 0.37396839300072315
+            "median": 74.8793948409998,
+            "minimum": 74.60732091399996,
+            "maximum": 75.06377794199989,
+            "mad": 0.16724875799945949
           },
-          "incremental_seconds": 75.1852351020002,
-          "median_peak_rss_mib": 23.0,
+          "incremental_seconds": 74.79024780200007,
+          "median_peak_rss_mib": 23.03515625,
           "status": "measured",
           "warnings": []
         },
         "verilator": {
           "build": {
-            "seconds": 13.053137090999826,
+            "seconds": 12.529301399999895,
             "steps": [
               {
                 "command": [
@@ -877,15 +877,15 @@
                   "--threads",
                   "1"
                 ],
-                "seconds": 13.053137090999826,
+                "seconds": 12.529301399999895,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.0031290939998598333,
-            "max_rss_mib": 0.578125,
+            "seconds": 0.0017009660000439908,
+            "max_rss_mib": 0.5546875,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -896,8 +896,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.0017301820000739099,
-                "max_rss_mib": 0.55859375,
+                "seconds": 0.001673555000252236,
+                "max_rss_mib": 0.484375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -907,7 +907,7 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.0016146980001394695,
+                "seconds": 0.001659063000261085,
                 "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -918,8 +918,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.001673356000083004,
-                "max_rss_mib": 0.5546875,
+                "seconds": 0.0017628689997764013,
+                "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -929,8 +929,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.001536880999992718,
-                "max_rss_mib": 0.4765625,
+                "seconds": 0.0016291279998768005,
+                "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -940,8 +940,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.001722189999782131,
-                "max_rss_mib": 0.5546875,
+                "seconds": 0.0017086479997487913,
+                "max_rss_mib": 0.48828125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -953,8 +953,8 @@
             ],
             "large": [
               {
-                "seconds": 0.08199366500002725,
-                "max_rss_mib": 4.0546875,
+                "seconds": 0.07839367700034927,
+                "max_rss_mib": 3.875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -964,8 +964,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.07608721599990531,
-                "max_rss_mib": 3.92578125,
+                "seconds": 0.08243544200013275,
+                "max_rss_mib": 3.921875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -975,8 +975,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.08034064399998897,
-                "max_rss_mib": 3.9296875,
+                "seconds": 0.08223471599967525,
+                "max_rss_mib": 3.8828125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -986,8 +986,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.07917842000006203,
-                "max_rss_mib": 3.92578125,
+                "seconds": 0.07796273399981146,
+                "max_rss_mib": 3.8828125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -997,8 +997,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.08308890199987218,
-                "max_rss_mib": 3.92578125,
+                "seconds": 0.08073696199971891,
+                "max_rss_mib": 3.890625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1014,25 +1014,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.001673356000083004,
-            "minimum": 0.001536880999992718,
-            "maximum": 0.0017301820000739099,
-            "mad": 5.6825999990905984e-05
+            "median": 0.001673555000252236,
+            "minimum": 0.0016291279998768005,
+            "maximum": 0.0017628689997764013,
+            "mad": 3.509299949655542e-05
           },
           "large_seconds": {
-            "median": 0.08034064399998897,
-            "minimum": 0.07608721599990531,
-            "maximum": 0.08308890199987218,
-            "mad": 0.0016530210000382795
+            "median": 0.08073696199971891,
+            "minimum": 0.07796273399981146,
+            "maximum": 0.08243544200013275,
+            "mad": 0.0016984800004138378
           },
-          "incremental_seconds": 0.07866728799990597,
-          "median_peak_rss_mib": 3.92578125,
+          "incremental_seconds": 0.07906340699946668,
+          "median_peak_rss_mib": 3.8828125,
           "status": "measured",
           "warnings": []
         },
         "icarus_devel": {
           "build": {
-            "seconds": 0.1617276640001819,
+            "seconds": 0.14529839199985872,
             "steps": [
               {
                 "command": [
@@ -1042,15 +1042,15 @@
                   "${WORK}/bench.vvp",
                   "${HOME}/work/kirimasim-tests/kirimasim-tests/bench/large_hierarchy.sv"
                 ],
-                "seconds": 0.1617276640001819,
+                "seconds": 0.14529839199985872,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.08743363300004603,
-            "max_rss_mib": 23.13671875,
+            "seconds": 0.08369851099996595,
+            "max_rss_mib": 23.29296875,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -1061,8 +1061,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.08801630099992508,
-                "max_rss_mib": 23.0703125,
+                "seconds": 0.08367113899976175,
+                "max_rss_mib": 23.31640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1072,8 +1072,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.08766487399998368,
-                "max_rss_mib": 23.09765625,
+                "seconds": 0.08456339200029106,
+                "max_rss_mib": 23.359375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1083,8 +1083,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.08704412099996262,
-                "max_rss_mib": 23.15625,
+                "seconds": 0.0869156059998204,
+                "max_rss_mib": 23.16015625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1094,8 +1094,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.08540899799982071,
-                "max_rss_mib": 23.21875,
+                "seconds": 0.08454463199996098,
+                "max_rss_mib": 23.28515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1105,8 +1105,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.08743257300011464,
-                "max_rss_mib": 23.16015625,
+                "seconds": 0.08595038499970542,
+                "max_rss_mib": 23.16796875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1118,8 +1118,8 @@
             ],
             "large": [
               {
-                "seconds": 11.819312438999987,
-                "max_rss_mib": 23.35546875,
+                "seconds": 11.987825951000104,
+                "max_rss_mib": 23.41015625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1129,8 +1129,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 11.883786219000058,
-                "max_rss_mib": 23.44140625,
+                "seconds": 12.07559173000027,
+                "max_rss_mib": 23.30078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1140,8 +1140,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 11.891618677000224,
-                "max_rss_mib": 23.296875,
+                "seconds": 11.955750323999837,
+                "max_rss_mib": 23.4140625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1151,8 +1151,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 11.855569315000139,
-                "max_rss_mib": 23.30859375,
+                "seconds": 12.030376951000108,
+                "max_rss_mib": 23.34375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1162,8 +1162,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 11.895413062999978,
-                "max_rss_mib": 23.3046875,
+                "seconds": 12.096455729000354,
+                "max_rss_mib": 23.3515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1181,28 +1181,28 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.08743257300011464,
-            "minimum": 0.08540899799982071,
-            "maximum": 0.08801630099992508,
-            "mad": 0.00038845200015202863
+            "median": 0.08456339200029106,
+            "minimum": 0.08367113899976175,
+            "maximum": 0.0869156059998204,
+            "mad": 0.0008922530005293083
           },
           "large_seconds": {
-            "median": 11.883786219000058,
-            "minimum": 11.819312438999987,
-            "maximum": 11.895413062999978,
-            "mad": 0.011626843999920311
+            "median": 12.030376951000108,
+            "minimum": 11.955750323999837,
+            "maximum": 12.096455729000354,
+            "mad": 0.0452147790001618
           },
-          "incremental_seconds": 11.796353645999943,
-          "median_peak_rss_mib": 23.30859375,
+          "incremental_seconds": 11.945813558999816,
+          "median_peak_rss_mib": 23.3515625,
           "status": "measured",
           "warnings": []
         }
       },
       "ratios": {
-        "baseline": 0.5057743246111163,
-        "icarus": 0.23295632733259847,
-        "verilator": 222.6449733340352,
-        "icarus_devel": 1.4847703590964398
+        "baseline": 0.5760370482179585,
+        "icarus": 0.23721183026386095,
+        "verilator": 224.39118475023233,
+        "icarus_devel": 1.4851338068669426
       }
     },
     {
@@ -1217,8 +1217,8 @@
         "latest": {
           "build": null,
           "warmup": {
-            "seconds": 0.05393111700004738,
-            "max_rss_mib": 40.0625,
+            "seconds": 0.054312697000113985,
+            "max_rss_mib": 46.41015625,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -1229,8 +1229,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.05266365899979064,
-                "max_rss_mib": 40.1328125,
+                "seconds": 0.06287917300005574,
+                "max_rss_mib": 46.41015625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1240,8 +1240,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.05325359700009358,
-                "max_rss_mib": 40.13671875,
+                "seconds": 0.05569946700006767,
+                "max_rss_mib": 46.56640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1251,8 +1251,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.05578993100016305,
-                "max_rss_mib": 40.0703125,
+                "seconds": 0.055599680999876,
+                "max_rss_mib": 46.4765625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1262,8 +1262,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.05468307899991487,
-                "max_rss_mib": 40.19921875,
+                "seconds": 0.06925298900023336,
+                "max_rss_mib": 46.52734375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1273,8 +1273,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.05455730199992104,
-                "max_rss_mib": 40.046875,
+                "seconds": 0.06393397800002276,
+                "max_rss_mib": 47.43359375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1286,8 +1286,8 @@
             ],
             "large": [
               {
-                "seconds": 14.475007269999878,
-                "max_rss_mib": 40.1328125,
+                "seconds": 13.970871637000073,
+                "max_rss_mib": 46.390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1297,8 +1297,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 14.042902325999876,
-                "max_rss_mib": 40.13671875,
+                "seconds": 14.125359056999969,
+                "max_rss_mib": 45.7265625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1308,8 +1308,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 14.352153473000271,
-                "max_rss_mib": 40.1171875,
+                "seconds": 13.981542687000001,
+                "max_rss_mib": 46.5390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1319,8 +1319,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 14.288529573000233,
-                "max_rss_mib": 40.13671875,
+                "seconds": 13.93584096199993,
+                "max_rss_mib": 46.5390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1330,8 +1330,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 13.552029143000254,
-                "max_rss_mib": 40.1328125,
+                "seconds": 13.768857815000047,
+                "max_rss_mib": 46.5390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1348,27 +1348,27 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.05455730199992104,
-            "minimum": 0.05266365899979064,
-            "maximum": 0.05578993100016305,
-            "mad": 0.0012326290002420137
+            "median": 0.06287917300005574,
+            "minimum": 0.055599680999876,
+            "maximum": 0.06925298900023336,
+            "mad": 0.006373816000177612
           },
           "large_seconds": {
-            "median": 14.288529573000233,
-            "minimum": 13.552029143000254,
-            "maximum": 14.475007269999878,
-            "mad": 0.18647769699964556
+            "median": 13.970871637000073,
+            "minimum": 13.768857815000047,
+            "maximum": 14.125359056999969,
+            "mad": 0.035030675000143674
           },
-          "incremental_seconds": 14.233972271000312,
-          "median_peak_rss_mib": 40.1328125,
+          "incremental_seconds": 13.907992464000017,
+          "median_peak_rss_mib": 46.5390625,
           "status": "measured",
           "warnings": []
         },
         "baseline": {
           "build": null,
           "warmup": {
-            "seconds": 0.1137847459999648,
-            "max_rss_mib": 44.40625,
+            "seconds": 0.11973935000014535,
+            "max_rss_mib": 44.49609375,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -1379,8 +1379,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.1221204769999531,
-                "max_rss_mib": 44.5390625,
+                "seconds": 0.11233199200023591,
+                "max_rss_mib": 44.3984375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1390,8 +1390,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.11669461200017395,
-                "max_rss_mib": 44.41796875,
+                "seconds": 0.11247664000029545,
+                "max_rss_mib": 44.54296875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1401,8 +1401,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.12467358799995054,
-                "max_rss_mib": 44.5390625,
+                "seconds": 0.12340229400069802,
+                "max_rss_mib": 44.44921875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1412,8 +1412,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.1098057509998398,
-                "max_rss_mib": 44.44140625,
+                "seconds": 0.11331724200044846,
+                "max_rss_mib": 44.41796875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1423,8 +1423,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.11152573400022447,
-                "max_rss_mib": 44.453125,
+                "seconds": 0.12153399499948137,
+                "max_rss_mib": 44.53515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1436,8 +1436,8 @@
             ],
             "large": [
               {
-                "seconds": 35.078449287999774,
-                "max_rss_mib": 44.54296875,
+                "seconds": 33.55907295799989,
+                "max_rss_mib": 44.5390625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1447,8 +1447,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 31.48998301199981,
-                "max_rss_mib": 44.44140625,
+                "seconds": 32.88961503700011,
+                "max_rss_mib": 44.48046875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1458,8 +1458,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 34.3576675420004,
-                "max_rss_mib": 44.5390625,
+                "seconds": 34.67008082400025,
+                "max_rss_mib": 44.44921875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1469,8 +1469,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 33.89732830999992,
-                "max_rss_mib": 44.54296875,
+                "seconds": 32.918893000000025,
+                "max_rss_mib": 44.421875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1480,8 +1480,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 32.69070905999979,
-                "max_rss_mib": 42.484375,
+                "seconds": 32.66974307500004,
+                "max_rss_mib": 42.54296875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1498,25 +1498,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.11669461200017395,
-            "minimum": 0.1098057509998398,
-            "maximum": 0.12467358799995054,
-            "mad": 0.005425864999779151
+            "median": 0.11331724200044846,
+            "minimum": 0.11233199200023591,
+            "maximum": 0.12340229400069802,
+            "mad": 0.0009852500002125453
           },
           "large_seconds": {
-            "median": 33.89732830999992,
-            "minimum": 31.48998301199981,
-            "maximum": 35.078449287999774,
-            "mad": 1.1811209779998535
+            "median": 32.918893000000025,
+            "minimum": 32.66974307500004,
+            "maximum": 34.67008082400025,
+            "mad": 0.24914992499998334
           },
-          "incremental_seconds": 33.78063369799975,
-          "median_peak_rss_mib": 44.5390625,
+          "incremental_seconds": 32.80557575799958,
+          "median_peak_rss_mib": 44.44921875,
           "status": "measured",
           "warnings": []
         },
         "icarus": {
           "build": {
-            "seconds": 0.004916448000130913,
+            "seconds": 0.004907212000034633,
             "steps": [
               {
                 "command": [
@@ -1526,15 +1526,15 @@
                   "${WORK}/bench.vvp",
                   "${HOME}/work/kirimasim-tests/kirimasim-tests/bench/large_memory.sv"
                 ],
-                "seconds": 0.004916448000130913,
+                "seconds": 0.004907212000034633,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.17205342599982032,
-            "max_rss_mib": 11.421875,
+            "seconds": 0.17168793299970275,
+            "max_rss_mib": 11.3203125,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -1545,8 +1545,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.17350580699985585,
-                "max_rss_mib": 11.31640625,
+                "seconds": 0.1718549309998707,
+                "max_rss_mib": 11.36328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1556,8 +1556,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.17101274899960117,
-                "max_rss_mib": 11.34765625,
+                "seconds": 0.17362918300023011,
+                "max_rss_mib": 11.3203125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1567,7 +1567,7 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.17140830100015592,
+                "seconds": 0.17114434700033598,
                 "max_rss_mib": 11.31640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -1578,8 +1578,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.1721061279999958,
-                "max_rss_mib": 11.35546875,
+                "seconds": 0.17128386800050066,
+                "max_rss_mib": 11.328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1589,8 +1589,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.17329620700002124,
-                "max_rss_mib": 11.3828125,
+                "seconds": 0.17103625099935016,
+                "max_rss_mib": 11.37109375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1602,8 +1602,8 @@
             ],
             "large": [
               {
-                "seconds": 49.090906099999756,
-                "max_rss_mib": 11.42578125,
+                "seconds": 49.57340951000015,
+                "max_rss_mib": 11.359375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1613,8 +1613,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 49.39156964800031,
-                "max_rss_mib": 11.4296875,
+                "seconds": 50.26853581999967,
+                "max_rss_mib": 11.33203125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1624,8 +1624,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 49.799308654000015,
-                "max_rss_mib": 11.31640625,
+                "seconds": 49.90325525800017,
+                "max_rss_mib": 11.3671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1635,8 +1635,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 49.256994462999955,
-                "max_rss_mib": 11.328125,
+                "seconds": 49.448433374999695,
+                "max_rss_mib": 11.484375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1646,8 +1646,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 50.83876865000002,
-                "max_rss_mib": 11.3203125,
+                "seconds": 48.88248250200013,
+                "max_rss_mib": 11.36328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1665,25 +1665,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.1721061279999958,
-            "minimum": 0.17101274899960117,
-            "maximum": 0.17350580699985585,
-            "mad": 0.0010933790003946342
+            "median": 0.17128386800050066,
+            "minimum": 0.17103625099935016,
+            "maximum": 0.17362918300023011,
+            "mad": 0.0002476170011505019
           },
           "large_seconds": {
-            "median": 49.39156964800031,
-            "minimum": 49.090906099999756,
-            "maximum": 50.83876865000002,
-            "mad": 0.30066354800055706
+            "median": 49.57340951000015,
+            "minimum": 48.88248250200013,
+            "maximum": 50.26853581999967,
+            "mad": 0.3298457480000252
           },
-          "incremental_seconds": 49.21946352000032,
-          "median_peak_rss_mib": 11.328125,
+          "incremental_seconds": 49.402125641999646,
+          "median_peak_rss_mib": 11.36328125,
           "status": "measured",
           "warnings": []
         },
         "verilator": {
           "build": {
-            "seconds": 6.364207226999952,
+            "seconds": 6.642593530999875,
             "steps": [
               {
                 "command": [
@@ -1703,15 +1703,15 @@
                   "--threads",
                   "1"
                 ],
-                "seconds": 6.364207226999952,
+                "seconds": 6.642593530999875,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.0025761730003068806,
-            "max_rss_mib": 0.4765625,
+            "seconds": 0.0025122189999819966,
+            "max_rss_mib": 0.46875,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -1722,8 +1722,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.002530594999825553,
-                "max_rss_mib": 0.484375,
+                "seconds": 0.002410394999969867,
+                "max_rss_mib": 0.5546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1733,7 +1733,7 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.0023018599999886646,
+                "seconds": 0.0022573050000573858,
                 "max_rss_mib": 0.48046875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -1744,7 +1744,7 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.002478547000009712,
+                "seconds": 0.002503936999346479,
                 "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -1755,8 +1755,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.0025573749999239226,
-                "max_rss_mib": 0.77734375,
+                "seconds": 0.002272077000270656,
+                "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1766,8 +1766,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.0024957330001598166,
-                "max_rss_mib": 0.4765625,
+                "seconds": 0.002411948999906599,
+                "max_rss_mib": 0.484375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1779,7 +1779,7 @@
             ],
             "large": [
               {
-                "seconds": 0.12653853100027845,
+                "seconds": 0.10663938099969528,
                 "max_rss_mib": 4.81640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -1790,8 +1790,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.10588186099994346,
-                "max_rss_mib": 4.85546875,
+                "seconds": 0.1071641329999693,
+                "max_rss_mib": 4.796875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1801,8 +1801,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.10790104299985614,
-                "max_rss_mib": 4.8515625,
+                "seconds": 0.10806713599959039,
+                "max_rss_mib": 4.85546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1812,8 +1812,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.10759675200006313,
-                "max_rss_mib": 4.84375,
+                "seconds": 0.10811559300054796,
+                "max_rss_mib": 4.8515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1823,8 +1823,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.10773499200013248,
-                "max_rss_mib": 4.81640625,
+                "seconds": 0.108157461000701,
+                "max_rss_mib": 4.79296875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1840,25 +1840,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.0024957330001598166,
-            "minimum": 0.0023018599999886646,
-            "maximum": 0.0025573749999239226,
-            "mad": 3.486199966573622e-05
+            "median": 0.002410394999969867,
+            "minimum": 0.0022573050000573858,
+            "maximum": 0.002503936999346479,
+            "mad": 9.354199937661178e-05
           },
           "large_seconds": {
-            "median": 0.10773499200013248,
-            "minimum": 0.10588186099994346,
-            "maximum": 0.12653853100027845,
-            "mad": 0.00016605099972366588
+            "median": 0.10806713599959039,
+            "minimum": 0.10663938099969528,
+            "maximum": 0.108157461000701,
+            "mad": 9.032500111061381e-05
           },
-          "incremental_seconds": 0.10523925899997266,
-          "median_peak_rss_mib": 4.84375,
+          "incremental_seconds": 0.10565674099962052,
+          "median_peak_rss_mib": 4.81640625,
           "status": "measured",
           "warnings": []
         },
         "icarus_devel": {
           "build": {
-            "seconds": 0.004715929999747459,
+            "seconds": 0.00490536899997096,
             "steps": [
               {
                 "command": [
@@ -1868,15 +1868,15 @@
                   "${WORK}/bench.vvp",
                   "${HOME}/work/kirimasim-tests/kirimasim-tests/bench/large_memory.sv"
                 ],
-                "seconds": 0.004715929999747459,
+                "seconds": 0.00490536899997096,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.11938383999995494,
-            "max_rss_mib": 11.53125,
+            "seconds": 0.12248101900013353,
+            "max_rss_mib": 11.5703125,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -1887,8 +1887,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.11931177099995693,
-                "max_rss_mib": 11.4609375,
+                "seconds": 0.11702107299970521,
+                "max_rss_mib": 11.53515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1898,8 +1898,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.11798560099987299,
-                "max_rss_mib": 11.58203125,
+                "seconds": 0.11865530600061902,
+                "max_rss_mib": 11.63671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1909,8 +1909,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.11843239200015887,
-                "max_rss_mib": 11.46875,
+                "seconds": 0.11843629499981034,
+                "max_rss_mib": 11.59765625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1920,7 +1920,7 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.1186680220002927,
+                "seconds": 0.12061196499962534,
                 "max_rss_mib": 11.56640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -1931,8 +1931,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.12283900200009157,
-                "max_rss_mib": 11.5078125,
+                "seconds": 0.12741322000056243,
+                "max_rss_mib": 11.53125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1944,8 +1944,8 @@
             ],
             "large": [
               {
-                "seconds": 40.973307119999845,
-                "max_rss_mib": 11.5,
+                "seconds": 40.38554202200021,
+                "max_rss_mib": 11.6328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1955,8 +1955,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 41.980350589999944,
-                "max_rss_mib": 11.4453125,
+                "seconds": 41.01645722499961,
+                "max_rss_mib": 11.53515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1966,8 +1966,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 40.975643265000144,
-                "max_rss_mib": 11.44921875,
+                "seconds": 40.776878480999585,
+                "max_rss_mib": 11.53515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1977,8 +1977,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 41.38048296900024,
-                "max_rss_mib": 11.5078125,
+                "seconds": 41.1720402130004,
+                "max_rss_mib": 11.6328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -1988,8 +1988,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 41.40918628500003,
-                "max_rss_mib": 11.5625,
+                "seconds": 41.574631299999965,
+                "max_rss_mib": 11.63671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2007,28 +2007,28 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.1186680220002927,
-            "minimum": 0.11798560099987299,
-            "maximum": 0.12283900200009157,
-            "mad": 0.0006437489996642398
+            "median": 0.11865530600061902,
+            "minimum": 0.11702107299970521,
+            "maximum": 0.12741322000056243,
+            "mad": 0.0016342330009138095
           },
           "large_seconds": {
-            "median": 41.38048296900024,
-            "minimum": 40.973307119999845,
-            "maximum": 41.980350589999944,
-            "mad": 0.4048397040000964
+            "median": 41.01645722499961,
+            "minimum": 40.38554202200021,
+            "maximum": 41.574631299999965,
+            "mad": 0.23957874400002765
           },
-          "incremental_seconds": 41.26181494699995,
-          "median_peak_rss_mib": 11.5,
+          "incremental_seconds": 40.897801918998994,
+          "median_peak_rss_mib": 11.6328125,
           "status": "measured",
           "warnings": []
         }
       },
       "ratios": {
-        "baseline": 0.4213648683518672,
-        "icarus": 0.2891939743556193,
-        "verilator": 135.25344444893906,
-        "icarus_devel": 0.3449671879262604
+        "baseline": 0.42395209176015086,
+        "icarus": 0.281526195143636,
+        "verilator": 131.63374463774127,
+        "icarus_devel": 0.34006699165754156
       }
     },
     {
@@ -2043,8 +2043,8 @@
         "latest": {
           "build": null,
           "warmup": {
-            "seconds": 0.006965637999655883,
-            "max_rss_mib": 0.54296875,
+            "seconds": 0.008416564000071958,
+            "max_rss_mib": 0.77734375,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -2055,8 +2055,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.007901281000158633,
-                "max_rss_mib": 0.66796875,
+                "seconds": 0.008483216000058746,
+                "max_rss_mib": 0.7265625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2066,8 +2066,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.007553753000138386,
-                "max_rss_mib": 0.60546875,
+                "seconds": 0.010208593000243127,
+                "max_rss_mib": 0.62109375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2077,8 +2077,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.007166445000166277,
-                "max_rss_mib": 0.5078125,
+                "seconds": 0.009385407000081614,
+                "max_rss_mib": 0.7890625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2088,8 +2088,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.008284899000045698,
-                "max_rss_mib": 0.66015625,
+                "seconds": 0.0072521450001659105,
+                "max_rss_mib": 0.72265625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2099,8 +2099,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.007975292999617523,
-                "max_rss_mib": 0.66796875,
+                "seconds": 0.008406120000472583,
+                "max_rss_mib": 0.7734375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2112,8 +2112,8 @@
             ],
             "large": [
               {
-                "seconds": 11.560646646999885,
-                "max_rss_mib": 30.125,
+                "seconds": 11.673026550000031,
+                "max_rss_mib": 36.62109375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2123,8 +2123,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 11.542689125999914,
-                "max_rss_mib": 30.19921875,
+                "seconds": 11.74155457300003,
+                "max_rss_mib": 36.58984375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2134,8 +2134,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 11.574907538999923,
-                "max_rss_mib": 30.0703125,
+                "seconds": 12.273423899999216,
+                "max_rss_mib": 36.57421875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2145,8 +2145,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 11.577302287000293,
-                "max_rss_mib": 30.17578125,
+                "seconds": 11.895298659999753,
+                "max_rss_mib": 36.4765625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2156,8 +2156,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 11.583109237000372,
-                "max_rss_mib": 30.171875,
+                "seconds": 11.718163473000459,
+                "max_rss_mib": 36.6015625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2174,27 +2174,27 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.007901281000158633,
-            "minimum": 0.007166445000166277,
-            "maximum": 0.008284899000045698,
-            "mad": 0.0003475280000202474
+            "median": 0.008483216000058746,
+            "minimum": 0.0072521450001659105,
+            "maximum": 0.010208593000243127,
+            "mad": 0.0009021910000228672
           },
           "large_seconds": {
-            "median": 11.574907538999923,
-            "minimum": 11.542689125999914,
-            "maximum": 11.583109237000372,
-            "mad": 0.008201698000448232
+            "median": 11.74155457300003,
+            "minimum": 11.673026550000031,
+            "maximum": 12.273423899999216,
+            "mad": 0.06852802299999894
           },
-          "incremental_seconds": 11.567006257999765,
-          "median_peak_rss_mib": 30.171875,
+          "incremental_seconds": 11.733071356999972,
+          "median_peak_rss_mib": 36.58984375,
           "status": "measured",
           "warnings": []
         },
         "baseline": {
           "build": null,
           "warmup": {
-            "seconds": 0.006986926000081439,
-            "max_rss_mib": 0.65625,
+            "seconds": 0.0076334240002324805,
+            "max_rss_mib": 0.53125,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -2205,8 +2205,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.007153163000111817,
-                "max_rss_mib": 0.72265625,
+                "seconds": 0.007137401000363752,
+                "max_rss_mib": 0.55859375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2216,8 +2216,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.00617135699985738,
-                "max_rss_mib": 0.5859375,
+                "seconds": 0.006160277999697428,
+                "max_rss_mib": 0.64453125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2227,8 +2227,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.006245179000416101,
-                "max_rss_mib": 0.484375,
+                "seconds": 0.006151848000627069,
+                "max_rss_mib": 0.66015625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2238,8 +2238,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.007355401000040729,
-                "max_rss_mib": 0.4921875,
+                "seconds": 0.0062609890001112944,
+                "max_rss_mib": 0.65625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2249,7 +2249,7 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.00624992699977156,
+                "seconds": 0.0063053109997781576,
                 "max_rss_mib": 0.65625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -2262,8 +2262,8 @@
             ],
             "large": [
               {
-                "seconds": 28.74879803900012,
-                "max_rss_mib": 28.609375,
+                "seconds": 29.02254729699962,
+                "max_rss_mib": 28.53125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2273,8 +2273,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 28.790914817000157,
-                "max_rss_mib": 28.33203125,
+                "seconds": 28.805864029000077,
+                "max_rss_mib": 28.4375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2284,8 +2284,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 29.181943186000353,
-                "max_rss_mib": 28.41796875,
+                "seconds": 28.964247636000437,
+                "max_rss_mib": 28.546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2295,8 +2295,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 31.364852582000367,
-                "max_rss_mib": 28.41796875,
+                "seconds": 29.35507486900042,
+                "max_rss_mib": 28.28515625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2306,7 +2306,7 @@
                 "repetition": 3
               },
               {
-                "seconds": 29.118627062000087,
+                "seconds": 28.861211566999373,
                 "max_rss_mib": 28.48046875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
@@ -2324,25 +2324,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.00624992699977156,
-            "minimum": 0.00617135699985738,
-            "maximum": 0.007355401000040729,
-            "mad": 7.856999991417979e-05
+            "median": 0.0062609890001112944,
+            "minimum": 0.006151848000627069,
+            "maximum": 0.007137401000363752,
+            "mad": 0.00010071100041386671
           },
           "large_seconds": {
-            "median": 29.118627062000087,
-            "minimum": 28.74879803900012,
-            "maximum": 31.364852582000367,
-            "mad": 0.3277122449999297
+            "median": 28.964247636000437,
+            "minimum": 28.805864029000077,
+            "maximum": 29.35507486900042,
+            "mad": 0.10303606900106388
           },
-          "incremental_seconds": 29.112377135000315,
-          "median_peak_rss_mib": 28.41796875,
+          "incremental_seconds": 28.957986647000325,
+          "median_peak_rss_mib": 28.48046875,
           "status": "measured",
           "warnings": []
         },
         "icarus": {
           "build": {
-            "seconds": 0.006196246999934374,
+            "seconds": 0.007390236999526678,
             "steps": [
               {
                 "command": [
@@ -2352,15 +2352,15 @@
                   "${WORK}/bench.vvp",
                   "${HOME}/work/kirimasim-tests/kirimasim-tests/bench/stream_pipeline.sv"
                 ],
-                "seconds": 0.006196246999934374,
+                "seconds": 0.007390236999526678,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.005121579999922687,
-            "max_rss_mib": 0.73046875,
+            "seconds": 0.0058755910004038014,
+            "max_rss_mib": 3.94921875,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -2371,8 +2371,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.005784587000107422,
-                "max_rss_mib": 0.6953125,
+                "seconds": 0.005396218999521807,
+                "max_rss_mib": 0.6875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2382,8 +2382,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.005223584999839659,
-                "max_rss_mib": 0.68359375,
+                "seconds": 0.005481537999912689,
+                "max_rss_mib": 0.6640625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2393,8 +2393,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.005261964000055741,
-                "max_rss_mib": 0.703125,
+                "seconds": 0.005373594999582565,
+                "max_rss_mib": 0.76953125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2404,8 +2404,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.005284142000164138,
-                "max_rss_mib": 0.671875,
+                "seconds": 0.005242727999757335,
+                "max_rss_mib": 0.7421875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2415,8 +2415,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.005255634000150167,
-                "max_rss_mib": 0.6953125,
+                "seconds": 0.005366854999920179,
+                "max_rss_mib": 0.7265625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2428,8 +2428,8 @@
             ],
             "large": [
               {
-                "seconds": 67.16101674899983,
-                "max_rss_mib": 7.57421875,
+                "seconds": 67.32059587999993,
+                "max_rss_mib": 7.52734375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2439,8 +2439,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 67.17210461599961,
-                "max_rss_mib": 7.57421875,
+                "seconds": 67.5390731690004,
+                "max_rss_mib": 7.5234375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2450,8 +2450,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 67.17036945900009,
-                "max_rss_mib": 7.578125,
+                "seconds": 67.34294948399929,
+                "max_rss_mib": 7.5078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2461,8 +2461,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 67.28143775800027,
-                "max_rss_mib": 7.53515625,
+                "seconds": 67.26797374799935,
+                "max_rss_mib": 7.58203125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2472,8 +2472,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 67.1114605380003,
-                "max_rss_mib": 7.5390625,
+                "seconds": 67.4598749099996,
+                "max_rss_mib": 7.58203125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2491,25 +2491,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.005261964000055741,
-            "minimum": 0.005223584999839659,
-            "maximum": 0.005784587000107422,
-            "mad": 2.21780001083971e-05
+            "median": 0.005373594999582565,
+            "minimum": 0.005242727999757335,
+            "maximum": 0.005481537999912689,
+            "mad": 2.2623999939241912e-05
           },
           "large_seconds": {
-            "median": 67.17036945900009,
-            "minimum": 67.1114605380003,
-            "maximum": 67.28143775800027,
-            "mad": 0.009352710000257503
+            "median": 67.34294948399929,
+            "minimum": 67.26797374799935,
+            "maximum": 67.5390731690004,
+            "mad": 0.07497573599994212
           },
-          "incremental_seconds": 67.16510749500003,
-          "median_peak_rss_mib": 7.57421875,
+          "incremental_seconds": 67.33757588899971,
+          "median_peak_rss_mib": 7.52734375,
           "status": "measured",
           "warnings": []
         },
         "verilator": {
           "build": {
-            "seconds": 6.610032718999719,
+            "seconds": 6.409439230999851,
             "steps": [
               {
                 "command": [
@@ -2529,15 +2529,15 @@
                   "--threads",
                   "1"
                 ],
-                "seconds": 6.610032718999719,
+                "seconds": 6.409439230999851,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.001656411000112712,
-            "max_rss_mib": 0.484375,
+            "seconds": 0.001631390000511601,
+            "max_rss_mib": 0.55078125,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -2548,8 +2548,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.0017026499999701628,
-                "max_rss_mib": 0.48828125,
+                "seconds": 0.0017258529996979632,
+                "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2559,8 +2559,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.0016016979998312308,
-                "max_rss_mib": 0.4921875,
+                "seconds": 0.0016916310005399282,
+                "max_rss_mib": 0.5546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2570,8 +2570,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.0016735459998926672,
-                "max_rss_mib": 0.48828125,
+                "seconds": 0.001650900999266014,
+                "max_rss_mib": 0.5546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2581,8 +2581,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.001656892000028165,
-                "max_rss_mib": 0.484375,
+                "seconds": 0.0015755260001242277,
+                "max_rss_mib": 0.55078125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2592,8 +2592,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.0017434520000279008,
-                "max_rss_mib": 0.55078125,
+                "seconds": 0.0017217570002685534,
+                "max_rss_mib": 0.48046875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2605,8 +2605,8 @@
             ],
             "large": [
               {
-                "seconds": 0.09995154100033687,
-                "max_rss_mib": 3.828125,
+                "seconds": 0.09880884300036996,
+                "max_rss_mib": 3.86328125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2616,8 +2616,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.10021104200041009,
-                "max_rss_mib": 3.83203125,
+                "seconds": 0.09987892600020132,
+                "max_rss_mib": 3.828125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2627,8 +2627,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.10211341200010793,
-                "max_rss_mib": 3.85546875,
+                "seconds": 0.09975891700014472,
+                "max_rss_mib": 3.8671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2638,8 +2638,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.0999622479998834,
-                "max_rss_mib": 3.86328125,
+                "seconds": 0.0997519819993613,
+                "max_rss_mib": 3.8671875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2649,8 +2649,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.0997968699998637,
-                "max_rss_mib": 3.82421875,
+                "seconds": 0.10031484399951296,
+                "max_rss_mib": 3.85546875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2666,25 +2666,25 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.0016735459998926672,
-            "minimum": 0.0016016979998312308,
-            "maximum": 0.0017434520000279008,
-            "mad": 2.9104000077495584e-05
+            "median": 0.0016916310005399282,
+            "minimum": 0.0015755260001242277,
+            "maximum": 0.0017258529996979632,
+            "mad": 3.422199915803503e-05
           },
           "large_seconds": {
-            "median": 0.0999622479998834,
-            "minimum": 0.0997968699998637,
-            "maximum": 0.10211341200010793,
-            "mad": 0.00016537800001970027
+            "median": 0.09975891700014472,
+            "minimum": 0.09880884300036996,
+            "maximum": 0.10031484399951296,
+            "mad": 0.00012000900005659787
           },
-          "incremental_seconds": 0.09828870199999074,
-          "median_peak_rss_mib": 3.83203125,
+          "incremental_seconds": 0.09806728599960479,
+          "median_peak_rss_mib": 3.86328125,
           "status": "measured",
           "warnings": []
         },
         "icarus_devel": {
           "build": {
-            "seconds": 0.05672099599996727,
+            "seconds": 0.005977896999866061,
             "steps": [
               {
                 "command": [
@@ -2694,15 +2694,15 @@
                   "${WORK}/bench.vvp",
                   "${HOME}/work/kirimasim-tests/kirimasim-tests/bench/stream_pipeline.sv"
                 ],
-                "seconds": 0.05672099599996727,
+                "seconds": 0.005977896999866061,
                 "exit_code": 0,
                 "timed_out": false
               }
             ]
           },
           "warmup": {
-            "seconds": 0.00512968400016689,
-            "max_rss_mib": 0.6640625,
+            "seconds": 0.004874562000622973,
+            "max_rss_mib": 0.71875,
             "rss_source": "VmHWM sampled 10ms",
             "exit_code": 0,
             "timed_out": false,
@@ -2713,8 +2713,8 @@
           "samples": {
             "small": [
               {
-                "seconds": 0.005978888999834453,
-                "max_rss_mib": 0.67578125,
+                "seconds": 0.005498373000591528,
+                "max_rss_mib": 0.6875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2724,8 +2724,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 0.005220548999659513,
-                "max_rss_mib": 0.6796875,
+                "seconds": 0.005483530000674364,
+                "max_rss_mib": 0.69921875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2735,8 +2735,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 0.005320118999861734,
-                "max_rss_mib": 0.6484375,
+                "seconds": 0.005169238999769732,
+                "max_rss_mib": 0.67578125,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2746,8 +2746,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 0.005543556999782595,
-                "max_rss_mib": 0.671875,
+                "seconds": 0.0052665249995698105,
+                "max_rss_mib": 0.69140625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2757,8 +2757,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 0.005168360999959987,
-                "max_rss_mib": 0.76171875,
+                "seconds": 0.005340386000170838,
+                "max_rss_mib": 0.69140625,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2770,8 +2770,8 @@
             ],
             "large": [
               {
-                "seconds": 53.39791058599985,
-                "max_rss_mib": 7.77734375,
+                "seconds": 53.29204267999921,
+                "max_rss_mib": 7.83984375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2781,8 +2781,8 @@
                 "repetition": 0
               },
               {
-                "seconds": 53.57254428199985,
-                "max_rss_mib": 7.6875,
+                "seconds": 53.27654681000058,
+                "max_rss_mib": 7.7421875,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2792,8 +2792,8 @@
                 "repetition": 1
               },
               {
-                "seconds": 53.46316241900013,
-                "max_rss_mib": 7.78125,
+                "seconds": 56.13540061999993,
+                "max_rss_mib": 7.84375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2803,8 +2803,8 @@
                 "repetition": 2
               },
               {
-                "seconds": 53.399550402000386,
-                "max_rss_mib": 7.7109375,
+                "seconds": 53.43515432700042,
+                "max_rss_mib": 7.77734375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2814,8 +2814,8 @@
                 "repetition": 3
               },
               {
-                "seconds": 53.61928015800004,
-                "max_rss_mib": 7.72265625,
+                "seconds": 53.54213134699967,
+                "max_rss_mib": 7.83984375,
                 "rss_source": "VmHWM sampled 10ms",
                 "exit_code": 0,
                 "timed_out": false,
@@ -2833,28 +2833,28 @@
             "+n=N"
           ],
           "small_seconds": {
-            "median": 0.005320118999861734,
-            "minimum": 0.005168360999959987,
-            "maximum": 0.005978888999834453,
-            "mad": 0.0001517579999017471
+            "median": 0.005340386000170838,
+            "minimum": 0.005169238999769732,
+            "maximum": 0.005498373000591528,
+            "mad": 0.0001431440005035256
           },
           "large_seconds": {
-            "median": 53.46316241900013,
-            "minimum": 53.39791058599985,
-            "maximum": 53.61928015800004,
-            "mad": 0.06525183300027493
+            "median": 53.43515432700042,
+            "minimum": 53.27654681000058,
+            "maximum": 56.13540061999993,
+            "mad": 0.1431116470012057
           },
-          "incremental_seconds": 53.457842300000266,
-          "median_peak_rss_mib": 7.72265625,
+          "incremental_seconds": 53.42981394100025,
+          "median_peak_rss_mib": 7.83984375,
           "status": "measured",
           "warnings": []
         }
       },
       "ratios": {
-        "baseline": 0.39732263031497167,
-        "icarus": 0.1722174904411617,
-        "verilator": 117.68398628360008,
-        "icarus_devel": 0.21637622770269774
+        "baseline": 0.4051756601737147,
+        "icarus": 0.17424255628597243,
+        "verilator": 119.64307197251544,
+        "icarus_devel": 0.2195978329618776
       }
     }
   ],
@@ -2863,9 +2863,9 @@
     "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "cores": 4,
     "load_average": [
-      1.16,
-      1.12,
-      1.16
+      1.07,
+      1.11,
+      1.18
     ],
     "cpu": "AMD EPYC 9V74 80-Core Processor",
     "memory_gib": 16,
@@ -2882,7 +2882,7 @@
       ],
       "expected_count": 3,
       "available_count": 3,
-      "ratio": 0.4391229492511571,
+      "ratio": 0.4625267436341841,
       "warning": false,
       "reason": null
     },
@@ -2896,7 +2896,7 @@
       ],
       "expected_count": 3,
       "available_count": 3,
-      "ratio": 0.22638466361877957,
+      "ratio": 0.22660516077538803,
       "warning": false,
       "reason": null
     },
@@ -2910,7 +2910,7 @@
       ],
       "expected_count": 3,
       "available_count": 3,
-      "ratio": 152.46126997768187,
+      "ratio": 152.31880635298694,
       "warning": false,
       "reason": null
     },
@@ -2924,7 +2924,7 @@
       ],
       "expected_count": 3,
       "available_count": 3,
-      "ratio": 0.48034013320942603,
+      "ratio": 0.4804549859120438,
       "warning": false,
       "reason": null
     }
