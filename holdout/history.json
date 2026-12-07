@@ -210,6 +210,76 @@
           "reason": null
         }
       ]
+    },
+    {
+      "id": "actions-47839819205-1",
+      "started_at": "2026-12-07T15:01:46.980194+00:00",
+      "completed_at": "2026-12-07T15:09:59.074466+00:00",
+      "series": "fcaf11833bbfbcddde125a03b40746820faf051452a477220f4b0e80d475f06a",
+      "status": "complete",
+      "groups": [
+        {
+          "name": "holdout-icarus14",
+          "peer": "icarus_devel",
+          "cases": [
+            "class_pool",
+            "dynarray_resize",
+            "intf_modport",
+            "real_filter",
+            "delayed_nets",
+            "specify_paths",
+            "file_output",
+            "bus_fabric_vcd",
+            "bus_fabric_fst"
+          ],
+          "expected_count": 9,
+          "available_count": 9,
+          "ratio": 0.6645389524274696,
+          "warning": false,
+          "reason": null
+        },
+        {
+          "name": "holdout-regression",
+          "peer": "baseline",
+          "cases": [
+            "class_pool",
+            "dynarray_resize",
+            "intf_modport",
+            "real_filter",
+            "force_release",
+            "delayed_nets",
+            "specify_paths",
+            "file_output",
+            "bus_fabric_vcd",
+            "bus_fabric_fst"
+          ],
+          "expected_count": 10,
+          "available_count": 10,
+          "ratio": 0.6719224224178334,
+          "warning": false,
+          "reason": null
+        },
+        {
+          "name": "holdout-verilator",
+          "peer": "verilator",
+          "cases": [
+            "class_pool",
+            "dynarray_resize",
+            "intf_modport",
+            "real_filter",
+            "force_release",
+            "delayed_nets",
+            "file_output",
+            "bus_fabric_vcd",
+            "bus_fabric_fst"
+          ],
+          "expected_count": 9,
+          "available_count": 9,
+          "ratio": 9.646888718013452,
+          "warning": false,
+          "reason": null
+        }
+      ]
     }
   ]
 }
