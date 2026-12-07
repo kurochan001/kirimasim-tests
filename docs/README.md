@@ -58,6 +58,8 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Metamorphic checks | [English](metamorphic.en.md) | [日本語](metamorphic.md) |
 | Specify blocks in interfaces and VPI | [English](vpi-interface-specify-interpretation.en.md) | [日本語](vpi-interface-specify-interpretation.md) |
 | Program interface ports and VPI | [English](vpi-program-interface-port-interpretation.en.md) | [日本語](vpi-program-interface-port-interpretation.md) |
+| Contributor Covenant Code of Conduct | [English](../CODE_OF_CONDUCT.md) | [日本語](../CODE_OF_CONDUCT.ja.md) |
+| Security policy | [English](../SECURITY.md) | [日本語](../SECURITY.ja.md) |
 
 <a id="自動生成レポートカタログ"></a>
 

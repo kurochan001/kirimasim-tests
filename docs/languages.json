@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "03b7936f28501c2720368dc96dfd6880930987630a5c7fa1bf26bf6ca3d9fa52",
-        "ja": "017a434e66cfd7a1879a007c15a983e9df9c6b97a2dcd31905b758ac46b1189c"
+        "en": "2e3acc8c0172537eb562be5f0059fba0e09e593b8f6a5a0007435372facf0690",
+        "ja": "dc34bc8bd342c3c5745e31609d5a435de9c6f85e7794a0f873b03afd7f9dad41"
       }
     },
     {
@@ -1478,6 +1478,28 @@
       "sha256": {
         "en": "f4270b8280b568e4879c164e47ceb998dda481e5e75e40f7c97cd391c588c801",
         "ja": "1a8e47bcd095f1083cc7a7375eb2f10d7c092a1d0691df9c4bd460ec34a290cc"
+      }
+    },
+    {
+      "en": "CODE_OF_CONDUCT.md",
+      "ja": "CODE_OF_CONDUCT.ja.md",
+      "source": "CODE_OF_CONDUCT.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "accb1435b669fe6f43209c679cc9bde3cc094ca6edc038345437da797591f777",
+        "ja": "2dbdc3823d8c2c2b037bef41a49ef54753903f28063d792337e12dd7887bfcba"
+      }
+    },
+    {
+      "en": "SECURITY.md",
+      "ja": "SECURITY.ja.md",
+      "source": "SECURITY.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "259e231c0b1927f3dca4d6939343399c96565ba8e5b787037bd211fe4770711f",
+        "ja": "ea6329d5cfabcca2e97eec413487c10c3b556d6c1df0e79bb9937a454ac756f1"
       }
     }
   ]
