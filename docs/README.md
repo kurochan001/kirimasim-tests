@@ -60,6 +60,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Program interface ports and VPI | [English](vpi-program-interface-port-interpretation.en.md) | [日本語](vpi-program-interface-port-interpretation.md) |
 | Contributor Covenant Code of Conduct | [English](../CODE_OF_CONDUCT.md) | [日本語](../CODE_OF_CONDUCT.ja.md) |
 | Security policy | [English](../SECURITY.md) | [日本語](../SECURITY.ja.md) |
+| Handoff of 2026-12-07: reorganize docs/ | [English](notes/claude-code-handoff-2026-12-07.md) | [日本語](notes/claude-code-handoff-2026-12-07.ja.md) |
 
 <a id="自動生成レポートカタログ"></a>
 

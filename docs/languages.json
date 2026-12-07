@@ -1501,6 +1501,17 @@
         "en": "259e231c0b1927f3dca4d6939343399c96565ba8e5b787037bd211fe4770711f",
         "ja": "ea6329d5cfabcca2e97eec413487c10c3b556d6c1df0e79bb9937a454ac756f1"
       }
+    },
+    {
+      "en": "docs/notes/claude-code-handoff-2026-12-07.md",
+      "ja": "docs/notes/claude-code-handoff-2026-12-07.ja.md",
+      "source": "docs/notes/claude-code-handoff-2026-12-07.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "5ba3f9cafdfa0a4a748ff3bf70fa01a844c2a7996a3cd57344c3c33db36ada75",
+        "ja": "75b2e8ebc4675a8dcf5310e57e173dd38e1f148e1fed9b0cf7553ee760a72dce"
+      }
     }
   ]
 }
