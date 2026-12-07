@@ -5,25 +5,25 @@
 <text x="20.0" y="28.0" class="title" text-anchor="start">Matching tests by chapter</text>
 <text x="20.0" y="48.0" class="muted" text-anchor="start">Latest recorded result for each simulator; dates and suite commits can differ</text>
 <text x="430.0" y="70.0" text-anchor="middle" font-weight="600">Icarus Verilog</text>
-<text x="430.0" y="86.0" class="muted" text-anchor="middle">14.0 devel 8e9401f</text>
-<text x="430.0" y="102.0" class="muted" text-anchor="middle">2026-12-06 04:56 UTC</text>
-<text x="430.0" y="118.0" class="muted" text-anchor="middle">Suite ee849e9 / nightly</text>
+<text x="430.0" y="86.0" class="muted" text-anchor="middle">14.0 devel 226425a</text>
+<text x="430.0" y="102.0" class="muted" text-anchor="middle">2026-12-07 04:11 UTC</text>
+<text x="430.0" y="118.0" class="muted" text-anchor="middle">Suite 6cbd8f1 / nightly</text>
 <text x="630.0" y="70.0" text-anchor="middle" font-weight="600">Verilator</text>
-<text x="630.0" y="86.0" class="muted" text-anchor="middle">5.055 devel af99c32</text>
-<text x="630.0" y="102.0" class="muted" text-anchor="middle">2026-12-06 04:56 UTC</text>
-<text x="630.0" y="118.0" class="muted" text-anchor="middle">Suite ee849e9 / nightly</text>
+<text x="630.0" y="86.0" class="muted" text-anchor="middle">5.055 devel 9cc4d2c</text>
+<text x="630.0" y="102.0" class="muted" text-anchor="middle">2026-12-07 04:11 UTC</text>
+<text x="630.0" y="118.0" class="muted" text-anchor="middle">Suite 6cbd8f1 / nightly</text>
 <text x="830.0" y="70.0" text-anchor="middle" font-weight="600">kirimasim</text>
-<text x="830.0" y="86.0" class="muted" text-anchor="middle">1a5838e35</text>
-<text x="830.0" y="102.0" class="muted" text-anchor="middle">2026-12-06 04:56 UTC</text>
-<text x="830.0" y="118.0" class="muted" text-anchor="middle">Suite ee849e9 / nightly</text>
+<text x="830.0" y="86.0" class="muted" text-anchor="middle">8c789ccfa</text>
+<text x="830.0" y="102.0" class="muted" text-anchor="middle">2026-12-07 04:11 UTC</text>
+<text x="830.0" y="118.0" class="muted" text-anchor="middle">Suite 6cbd8f1 / nightly</text>
 <text x="1030.0" y="70.0" text-anchor="middle" font-weight="600">Lyra</text>
-<text x="1030.0" y="86.0" class="muted" text-anchor="middle">165052c14</text>
-<text x="1030.0" y="102.0" class="muted" text-anchor="middle">2026-12-06 04:56 UTC</text>
-<text x="1030.0" y="118.0" class="muted" text-anchor="middle">Suite ee849e9 / nightly</text>
+<text x="1030.0" y="86.0" class="muted" text-anchor="middle">8970056a0</text>
+<text x="1030.0" y="102.0" class="muted" text-anchor="middle">2026-12-07 04:11 UTC</text>
+<text x="1030.0" y="118.0" class="muted" text-anchor="middle">Suite 6cbd8f1 / nightly</text>
 <text x="1230.0" y="70.0" text-anchor="middle" font-weight="600">Ghost</text>
-<text x="1230.0" y="86.0" class="muted" text-anchor="middle">private build 663f4ea98f50</text>
-<text x="1230.0" y="102.0" class="muted" text-anchor="middle">2026-12-06 04:56 UTC</text>
-<text x="1230.0" y="118.0" class="muted" text-anchor="middle">Suite ee849e9 / nightly</text>
+<text x="1230.0" y="86.0" class="muted" text-anchor="middle">private build 0ee2f820175a</text>
+<text x="1230.0" y="102.0" class="muted" text-anchor="middle">2026-12-07 04:11 UTC</text>
+<text x="1230.0" y="118.0" class="muted" text-anchor="middle">Suite 6cbd8f1 / nightly</text>
 <text x="20.0" y="149.0" text-anchor="start">3  Design and verification building blocks</text>
 <rect x="332" y="136" width="196" height="18" rx="3" style="fill:hsl(94,70%,45%);fill-opacity:0.35"/>
 <text x="430.0" y="149.0" text-anchor="middle">130/166  78%</text>
@@ -60,14 +60,14 @@
 <text x="20.0" y="215.0" text-anchor="start">6  Data types</text>
 <rect x="332" y="202" width="196" height="18" rx="3" style="fill:hsl(66,70%,45%);fill-opacity:0.35"/>
 <text x="430.0" y="215.0" text-anchor="middle">1029/1877  55%</text>
-<rect x="532" y="202" width="196" height="18" rx="3" style="fill:hsl(68,70%,45%);fill-opacity:0.35"/>
-<text x="630.0" y="215.0" text-anchor="middle">1064/1877  57%</text>
+<rect x="532" y="202" width="196" height="18" rx="3" style="fill:hsl(70,70%,45%);fill-opacity:0.35"/>
+<text x="630.0" y="215.0" text-anchor="middle">1094/1877  58%</text>
 <rect x="732" y="202" width="196" height="18" rx="3" style="fill:hsl(102,70%,45%);fill-opacity:0.35"/>
 <text x="830.0" y="215.0" text-anchor="middle">1590/1877  85%</text>
 <rect x="932" y="202" width="196" height="18" rx="3" style="fill:hsl(115,70%,45%);fill-opacity:0.35"/>
 <text x="1030.0" y="215.0" text-anchor="middle">1791/1877  95%</text>
 <rect x="1132" y="202" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
-<text x="1230.0" y="215.0" text-anchor="middle">1875/1877  100%</text>
+<text x="1230.0" y="215.0" text-anchor="middle">1877/1877  100%</text>
 <text x="20.0" y="237.0" text-anchor="start">7  Aggregate data types</text>
 <rect x="332" y="224" width="196" height="18" rx="3" style="fill:hsl(29,70%,45%);fill-opacity:0.35"/>
 <text x="430.0" y="237.0" text-anchor="middle">625/2565  24%</text>
@@ -198,8 +198,8 @@
 <text x="830.0" y="479.0" text-anchor="middle">197/303  65%</text>
 <rect x="932" y="466" width="196" height="18" rx="3" style="fill:hsl(95,70%,45%);fill-opacity:0.35"/>
 <text x="1030.0" y="479.0" text-anchor="middle">241/303  80%</text>
-<rect x="1132" y="466" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
-<text x="1230.0" y="479.0" text-anchor="middle">303/303  100%</text>
+<rect x="1132" y="466" width="196" height="18" rx="3" style="fill:hsl(119,70%,45%);fill-opacity:0.35"/>
+<text x="1230.0" y="479.0" text-anchor="middle">301/303  99%</text>
 <text x="20.0" y="501.0" text-anchor="start">19  Functional coverage</text>
 <rect x="332" y="488" width="196" height="18" rx="3" style="fill:hsl(39,70%,45%);fill-opacity:0.35"/>
 <text x="430.0" y="501.0" text-anchor="middle">84/260  32%</text>
@@ -291,8 +291,8 @@
 <text x="20.0" y="677.0" text-anchor="start">27  Generate constructs</text>
 <rect x="332" y="664" width="196" height="18" rx="3" style="fill:hsl(100,70%,45%);fill-opacity:0.35"/>
 <text x="430.0" y="677.0" text-anchor="middle">245/295  83%</text>
-<rect x="532" y="664" width="196" height="18" rx="3" style="fill:hsl(65,70%,45%);fill-opacity:0.35"/>
-<text x="630.0" y="677.0" text-anchor="middle">160/295  54%</text>
+<rect x="532" y="664" width="196" height="18" rx="3" style="fill:hsl(66,70%,45%);fill-opacity:0.35"/>
+<text x="630.0" y="677.0" text-anchor="middle">162/295  55%</text>
 <rect x="732" y="664" width="196" height="18" rx="3" style="fill:hsl(118,70%,45%);fill-opacity:0.35"/>
 <text x="830.0" y="677.0" text-anchor="middle">290/295  98%</text>
 <rect x="932" y="664" width="196" height="18" rx="3" style="fill:hsl(118,70%,45%);fill-opacity:0.35"/>
@@ -322,12 +322,12 @@
 <rect x="1132" y="708" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1230.0" y="721.0" text-anchor="middle">148/148  100%</text>
 <text x="20.0" y="743.0" text-anchor="start">30  Specify blocks</text>
-<rect x="332" y="730" width="196" height="18" rx="3" style="fill:hsl(66,70%,45%);fill-opacity:0.35"/>
-<text x="430.0" y="743.0" text-anchor="middle">41/74  55%</text>
+<rect x="332" y="730" width="196" height="18" rx="3" style="fill:hsl(65,70%,45%);fill-opacity:0.35"/>
+<text x="430.0" y="743.0" text-anchor="middle">40/74  54%</text>
 <rect x="532" y="730" width="196" height="18" rx="3" style="fill:hsl(6,70%,45%);fill-opacity:0.35"/>
 <text x="630.0" y="743.0" text-anchor="middle">4/74  5%</text>
-<rect x="732" y="730" width="196" height="18" rx="3" style="fill:hsl(105,70%,45%);fill-opacity:0.35"/>
-<text x="830.0" y="743.0" text-anchor="middle">65/74  88%</text>
+<rect x="732" y="730" width="196" height="18" rx="3" style="fill:hsl(109,70%,45%);fill-opacity:0.35"/>
+<text x="830.0" y="743.0" text-anchor="middle">67/74  91%</text>
 <rect x="932" y="730" width="196" height="18" rx="3" style="fill:hsl(19,70%,45%);fill-opacity:0.35"/>
 <text x="1030.0" y="743.0" text-anchor="middle">12/74  16%</text>
 <rect x="1132" y="730" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
@@ -348,8 +348,8 @@
 <text x="430.0" y="787.0" text-anchor="middle">28/80  35%</text>
 <rect x="532" y="774" width="196" height="18" rx="3" style="fill:hsl(0,70%,45%);fill-opacity:0.35"/>
 <text x="630.0" y="787.0" text-anchor="middle">0/80  0%</text>
-<rect x="732" y="774" width="196" height="18" rx="3" style="fill:hsl(0,70%,45%);fill-opacity:0.35"/>
-<text x="830.0" y="787.0" text-anchor="middle">0/80  0%</text>
+<rect x="732" y="774" width="196" height="18" rx="3" style="fill:hsl(99,70%,45%);fill-opacity:0.35"/>
+<text x="830.0" y="787.0" text-anchor="middle">66/80  82%</text>
 <rect x="932" y="774" width="196" height="18" rx="3" style="fill:hsl(0,70%,45%);fill-opacity:0.35"/>
 <text x="1030.0" y="787.0" text-anchor="middle">0/80  0%</text>
 <rect x="1132" y="774" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>

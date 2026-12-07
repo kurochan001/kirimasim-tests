@@ -4,61 +4,72 @@
 
 [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) の[夜間ワークフロー](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)がこのブランチを更新します。毎晩、main ブランチのシミュレーションテストを各シミュレータで実行し、結果を `history.json` に追加して、以下の図を生成します。スイート総数には形式検証専用テストも含みます。各シミュレータの行はシミュレーションテストの集計です。ローカル実行の結果も取り込むことができ、`local` と表示します。出力と指定された検査が期待結果に一致する場合、または不正な設計が必要な診断付きで拒否される場合に、テストを「一致」と数えます。各ステータスの意味はスイートの README を参照してください。
 
-最新の実行: 2026-12-06 04:56 UTC、スイートのコミット [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae)、テスト23130件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/47590894789)。
+最新の実行: 2026-12-07 04:11 UTC、スイートのコミット [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc)、テスト23130件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/47728073130)。
 
 ## シミュレータごとの最新結果
 
 各行と章別表の各列には、そのシミュレータの最新の実行記録を使います。実行日時、スイートのコミット、テスト数は異なる場合があります。古い結果の日時はそのまま保持し、最新の実行に含まれる結果としては扱いません。
 
-緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
+緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
 
 | シミュレータ | バージョン | 実行 (UTC) | スイート | 取り込み元 | 一致 (pass) | 不一致 (fail) | 既知の差異 (known) | 未対応 (unsupported) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1401-g8e9401fb) | 2026-12-06 04:56 | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | nightly | 12353 (54.0%) | 21 | 10484 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-548-gaf99c32c | 2026-12-06 04:56 | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | nightly | 11770 (51.5%) | 28 | 11060 | 0 |
-| kirimasim | kirimasim 0.5.0 (commit 1a5838e35997), built with GNU 13.3.0 | 2026-12-06 04:56 | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | nightly | 18837 (82.4%) | 221 | 1 | 3799 |
-| Lyra | Lyra (commit 165052c14680) | 2026-12-06 04:56 | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | nightly | 19460 (85.1%) | 1188 | 0 | 2210 |
-| Ghost | private build 663f4ea98f50 | 2026-12-06 04:56 | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | nightly | 22829 (99.9%) | 2 | 0 | 27 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1426-g226425ac) | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 12352 (54.0%) | 21 | 10485 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-568-g9cc4d2c1 | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 11802 (51.6%) | 28 | 11028 | 0 |
+| kirimasim | kirimasim 0.6.0 (commit 8c789ccfafd0), built with GNU 13.3.0 | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 18905 (82.7%) | 238 | 1 | 3714 |
+| Lyra | Lyra (commit 8970056a051f) | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 19460 (85.1%) | 1188 | 0 | 2210 |
+| Ghost | private build 0ee2f820175a | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 22829 (99.9%) | 4 | 0 | 25 |
 
 Ghost は正式公開前に参加している匿名のシミュレータです。現在公開しているのはテスト結果のみです。名称、ソースコード、ビルドログは非公開で、ビルドIDには実行ファイルのハッシュを使用します。
 
-![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261206T045643)
+![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261207T041152)
 
-![一致したテストの割合](charts/rate.ja.svg?v=20261206T045643)
+![一致したテストの割合](charts/rate.ja.svg?v=20261207T041152)
 
 ## 最新の実行での変化
 
 同じシミュレータの前回実行では一致せず今回は一致したテストと、前回は一致したものの今回は一致しなくなったテストです。スイートに追加されたテストの件数は上の表に示します。
 
+### Icarus Verilog
+
+一致しなくなったテスト（1件）:
+
+- `ch30/test_illegal_specify_edge_path_same_edge_and_condition`: 既知の差異 (known) — no error matches 'test_illegal_specify_edge_path_same_edge_and_condition\\.sv:(27|29):'; the first is: 3 error(s) during elaboration.
+
 ### Verilator
 
-新たに一致（1件）: `ch6/test_illegal_parameter_from_specparam`
+新たに一致（32件）: `ch27/test_genvar_hierarchical_reference`, `ch27/test_illegal_generate_nested_same_genvar`, `gen/ch6/test_gen_cross_genenum_129_signed_case_high_3_prev_beyond`, `gen/ch6/test_gen_cross_genenum_129_signed_if_dense_2_prev_zero`, `gen/ch6/test_gen_cross_genenum_129_signed_if_descending_2_next_zero`, `gen/ch6/test_gen_cross_genenum_129_unsigned_case_high_2_prev_cycle`, `gen/ch6/test_gen_cross_genenum_129_unsigned_if_dense_2_next_beyond`, `gen/ch6/test_gen_cross_genenum_129_unsigned_if_descending_3_prev_one`, `gen/ch6/test_gen_cross_genenum_64_signed_case_dense_2_next_cycle`, `gen/ch6/test_gen_cross_genenum_64_signed_case_descending_3_next_beyond`, `gen/ch6/test_gen_cross_genenum_64_signed_if_high_2_next_zero`, `gen/ch6/test_gen_cross_genenum_64_unsigned_if_dense_3_next_one`, `gen/ch6/test_gen_cross_genenum_64_unsigned_if_descending_2_next_zero`, `gen/ch6/test_gen_cross_genenum_64_unsigned_if_high_2_prev_zero`, `gen/ch6/test_gen_cross_genenum_65_signed_if_dense_2_next_zero`, `gen/ch6/test_gen_cross_genenum_65_signed_if_descending_3_prev_cycle`, `gen/ch6/test_gen_cross_genenum_65_signed_if_high_2_next_zero`, `gen/ch6/test_gen_cross_genenum_65_unsigned_case_dense_3_next_beyond`, `gen/ch6/test_gen_cross_genenum_65_unsigned_case_descending_2_next_zero`, `gen/ch6/test_gen_cross_genenum_65_unsigned_if_high_2_next_one`, `gen/ch6/test_gen_enum_runtime_w129_signed_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_signed_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_signed_scalar_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_unsigned_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_unsigned_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_signed_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_signed_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_signed_scalar_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_unsigned_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_unsigned_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_known_variable`
 
 ### kirimasim
 
-新たに一致（45件）: `ch10/test_alias_bidirectional_shared_drivers`, `ch10/test_alias_overlapping_statements_accumulate`, `ch10/test_alias_part_select_and_ports`, `ch10/test_builtin_net_declarations_combine_advisory_strength_type_and_delay`, `ch10/test_net_declaration_delay`, `ch10/test_net_declaration_delay_preserves_large_integral_tick`, `ch10/test_net_delay_port_driver_and_undriven`, `ch14/test_illegal_clocking_cycle_delay_negative_integer`, `ch23/test_port_collapse_trireg`, `ch23/test_port_collapse_trireg_charge_strength`, `ch23/test_port_collapse_trireg_external_charge`, `ch23/test_port_collapse_wand_external_delay`, `ch23/test_port_collapse_wire_external_delay`, `ch23/test_port_collapse_wor_external_delay`, `ch28/test_charge_strength_forms`, `ch28/test_large_charge_strength_level_in_ranges`, `ch28/test_min_typ_max_udp_and_net_delays`, `ch28/test_net_delay_counts_rise_fall_x_z`, `ch28/test_resistive_mos_switch_reduction_each_level`, `ch28/test_trireg_charge_decay`, `ch28/test_trireg_charge_strength`, `ch28/test_trireg_decay_redrive_and_no_z`, `ch28/test_trireg_declared_charge_strength_kept`, `ch28/test_trireg_three_delay_form`, `ch30/test_distributed_gate_and_net_delays_add`, `ch30/test_illegal_pathpulse_error_below_reject`, `ch30/test_illegal_pulsestyle_ondetect_after_path`, `ch30/test_illegal_pulsestyle_onevent_after_path`, `ch30/test_illegal_showcancelled_after_path`, `ch30/test_negative_pulse_cancelled`, `ch30/test_pathpulse_specparam_forms`, `ch30/test_showcancelled_negative_pulse_x`, `ch30/test_specify_pulse_filtering`, `ch30/test_specify_pulse_limit_boundaries`, `ch30/test_specify_pulsestyle_ondetect`, `ch30/test_syntax_specify_block_items`, `ch31/test_timing_edge_descriptors_all`, `ch6/test_builtin_net_declaration_forms`, `ch6/test_charge_strength_and_vectored_net_declarations`, `ch6/test_specparam_declaration_with_pulse_control`, `ch6/test_trireg_capacitive_network_sharing`, `ch6/test_trireg_default_value_strength`, `ch6/test_trireg_driven_capacitive_states_and_decay`, `ch6/test_trireg_holds_charge`, `ch6/test_trireg_retention_decay_and_recharge`
+新たに一致（68件）: `ch30/test_sdf_transition_pulse_values_override_local_specparam`, `ch30/test_specify_pulse_trailing_edge_limits`, `ch32/test_sdf_annotation_order`, `ch32/test_sdf_cond_iopath`, `ch32/test_sdf_cond_unknown_true`, `ch32/test_sdf_default_mtm_member`, `ch32/test_sdf_default_scope`, `ch32/test_sdf_device_all_paths`, `ch32/test_sdf_device_gate_three_delays`, `ch32/test_sdf_device_port_instance`, `ch32/test_sdf_device_primitive_without_paths`, `ch32/test_sdf_filename_types`, `ch32/test_sdf_increment_absolute`, `ch32/test_sdf_instance_array_index`, `ch32/test_sdf_interconnect`, `ch32/test_sdf_interconnect_diagnoses_primitive_pins_as_endpoints`, `ch32/test_sdf_interconnect_invalid_source_resets_both_driver_delays`, `ch32/test_sdf_interconnect_keeps_twenty_four_queued_transitions`, `ch32/test_sdf_interconnect_load_references`, `ch32/test_sdf_interconnect_pair_warning`, `ch32/test_sdf_interconnect_port_order_multisource`, `ch32/test_sdf_interconnect_transition_values`, `ch32/test_sdf_interconnect_uses_trailing_transition_pulse_limits`, `ch32/test_sdf_iopath_absolute`, `ch32/test_sdf_iopath_all_conditional_paths`, `ch32/test_sdf_iopath_cond_pulse_limits`, `ch32/test_sdf_iopath_one_two_three_values`, `ch32/test_sdf_iopath_retain_forms`, `ch32/test_sdf_iopath_six_twelve_values`, `ch32/test_sdf_iopath_turnoff_values`, `ch32/test_sdf_log_file_records_each_annotated_path`, `ch32/test_sdf_mtm_and_scale_factors`, `ch32/test_sdf_mtm_spec`, `ch32/test_sdf_multiple_files_increment_scope`, `ch32/test_sdf_named_log_has_distinct_entries_for_two_paths`, `ch32/test_sdf_netdelay_port_interconnect`, `ch32/test_sdf_pulse_limit_near_delay_boundary`, `ch32/test_sdf_pulse_limits`, `ch32/test_sdf_recrem_limits`, `ch32/test_sdf_scale_factors`, `ch32/test_sdf_scope_argument`, `ch32/test_sdf_separate_setup_hold`, `ch32/test_sdf_tchk_setup_recovery_family`, `ch32/test_sdf_tchk_skew_width_nochange`, `ch32/test_sdf_timescale`, `ch32/test_sdf_timing_check_limits`, `ch32/test_sdf_timingenv_ignored`, `ch32/test_sdf_two_values_turnoff`, `ch32/test_sdf_unannotatable_entry_warning`, `ch32/test_sdf_width_period_limits`, `gen/ch32/test_gen_cross_sdfpath_cond_absolute_balanced_parent_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_cond_absolute_fall_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_cond_absolute_rise_cell_v_low_same`, `gen/ch32/test_gen_cross_sdfpath_cond_increment_balanced_parent_g_high_opposite`, `gen/ch32/test_gen_cross_sdfpath_cond_increment_fall_cell_g_low_same`, `gen/ch32/test_gen_cross_sdfpath_cond_increment_rise_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_absolute_balanced_parent_v_low_opposite`, `gen/ch32/test_gen_cross_sdfpath_else_absolute_fall_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_absolute_rise_parent_g_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_increment_balanced_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_increment_fall_cell_g_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_increment_rise_cell_v_high_opposite`, `gen/ch32/test_gen_cross_sdfpath_plain_absolute_balanced_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_plain_absolute_fall_cell_g_high_opposite`, `gen/ch32/test_gen_cross_sdfpath_plain_absolute_rise_parent_g_low_opposite`, `gen/ch32/test_gen_cross_sdfpath_plain_increment_balanced_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_plain_increment_fall_parent_v_low_same`, `gen/ch32/test_gen_cross_sdfpath_plain_increment_rise_cell_v_high_same`
 
 ### Ghost
 
-新たに一致（2件）: `ch38/test_vpi_enter_thread_resume_identity`, `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`
+新たに一致（2件）: `ch6/test_vectored_bit_select_when_permitted`, `ch6/test_vectored_part_select_when_permitted`
+
+一致しなくなったテスト（2件）:
+
+- `ch18/test_constraint_block_all_forms`: 不一致 (fail) — timed out
+- `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`: 不一致 (fail) — timed out
 
 ## 章別の結果
 
-各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/ee849e95a46b92067f69ceb4cb50ba236d6d44ae/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
+各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
 
-![章別の一致テスト数](charts/chapters.ja.svg?v=20261206T045643)
+![章別の一致テスト数](charts/chapters.ja.svg?v=20261207T041152)
 
 ## シミュレータごとの推移
 
-![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261206T045643)
+![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261207T041152)
 
-![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261206T045643)
+![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261207T041152)
 
-![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261206T045643)
+![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261207T041152)
 
-![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261206T045643)
+![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261207T041152)
 
-![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261206T045643)
+![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261207T041152)
 
 ## 最近の実行
 
@@ -66,6 +77,7 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 
 | 実行 (UTC) | スイート | テスト数 | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-07 04:11](https://github.com/kurochan001/kirimasim-tests/actions/runs/47728073130) | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | 23130 | 12352 (+0 −1) `14.0 devel 226425a` | 11802 (+32 −0) `5.055 devel 9cc4d2c` | 18905 (+68 −0) `8c789ccfa` | 19460 `8970056a0` | 22829 (+2 −2) `private build 0ee2f820175a` |
 | [2026-12-06 04:56](https://github.com/kurochan001/kirimasim-tests/actions/runs/47590894789) | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | 23130 | 12353 `14.0 devel 8e9401f` | 11770 (+32 −0) `5.055 devel af99c32` | 18837 (+76 −0) `1a5838e35` | 19460 (+28 −0) | 22829 (+33 −0) `private build 663f4ea98f50` |
 | [2026-12-05 17:25](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140) | [`9bf0dd3`](https://github.com/kurochan001/kirimasim-tests/commit/9bf0dd3890bed07223324a7b60b4100eae507bd8) | 23099 | 12353 (+6 −0) `14.0 devel 73a3a2a` | 11738 (+38 −0) `5.055 devel 7d38c2c` | 18761 (+246 −0) `214df8c53` | 19432 (+51 −0) `165052c14` | 22796 (+45 −2) `private build 4761beb63148` |
 | [2026-12-05 05:08](https://github.com/kurochan001/kirimasim-tests/actions/runs/47464320001) | [`473402c`](https://github.com/kurochan001/kirimasim-tests/commit/473402c9d4a9791a2888f7ec05a9d0031b5f686f) | 23062 | 12355 `14.0 devel 9044170` | 11706 (+2 −0) `5.055 devel ed8c248` | 18524 (+67 −0) `81e6e9f21` | 19390 (+1 −0) `a23206c63` | 22763 `private build d27fe685b1bf` |
@@ -95,7 +107,6 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 | [2026-11-16 05:12](https://github.com/kurochan001/kirimasim-tests/actions/runs/43774666796) | [`9f9121f`](https://github.com/kurochan001/kirimasim-tests/commit/9f9121f0a5290dd2f2fdf1def77df5dded32ad9a) | 13800 | 8584 (+1007 −5) `14.0 devel 32d891a` | 7937 (+986 −0) `5.055 devel 1e30e73` | 10854 (+1106 −0) `c152d237a` | 11181 (+1120 −0) `05225260a` | 13203 (+1423 −8) `private build c82f33747734` |
 | [2026-11-15 06:20](https://github.com/kurochan001/kirimasim-tests/actions/runs/43651437455) | [`ed5ded9`](https://github.com/kurochan001/kirimasim-tests/commit/ed5ded9a0130470fb1e36fa46a9094a3326b0ad6) | 12630 | 7582 (+166 −4) `14.0 devel 77bb46f` | 6951 (+108 −0) `5.055 devel 9fc843a` | 9748 (+174 −0) `c3571569b` | 10061 (+193 −0) | — |
 | [2026-11-14 07:31](https://github.com/kurochan001/kirimasim-tests/actions/runs/43533749064) | [`aef04b9`](https://github.com/kurochan001/kirimasim-tests/commit/aef04b93c6ebe776c598f3a40474eeea1e88dfec) | 12344 | 7420 (+53 −0) `14.0 devel 27a70c8` | 6843 (+40 −1) `5.055 devel afacb7a` | 9574 (+82 −0) `c093a2a97` | 9868 (+76 −0) `2f842a92f` | 11788 (+132 −2) `private build 17224fd34b2f` |
-| [2026-11-13 06:56](https://github.com/kurochan001/kirimasim-tests/actions/runs/43338039082) | [`67d26cf`](https://github.com/kurochan001/kirimasim-tests/commit/67d26cfdbe3799438b00a2117c56689b0be5f446) | 12272 | 7367 (+7 −0) `14.0 devel c489c3a` | 6804 (+6 −13) `5.055 devel ab558b4` | 9492 (+15 −0) `614332613` | 9792 (+7 −0) | 11658 (+7 −3) `private build ace38e2ddc53` |
 
 ## ファイル
 

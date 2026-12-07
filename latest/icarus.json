@@ -1,9 +1,9 @@
 {
  "name": "Icarus Verilog",
- "version": "Icarus Verilog version 14.0 (devel) (s20260301-1401-g8e9401fb)",
- "time": "2026-12-06T04:56:43Z",
- "suite_commit": "ee849e95a46b92067f69ceb4cb50ba236d6d44ae",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47590894789",
+ "version": "Icarus Verilog version 14.0 (devel) (s20260301-1426-g226425ac)",
+ "time": "2026-12-07T04:11:52Z",
+ "suite_commit": "6cbd8f1df3f42b8a46321c580d03dabb4e863dfc",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/47728073130",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "known",
   "ch10/test_adder_edge_cases": "pass",
@@ -4248,7 +4248,7 @@
   "ch30/test_illegal_pulsestyle_onevent_after_path": "known",
   "ch30/test_illegal_showcancelled_after_path": "known",
   "ch30/test_illegal_specify_edge_path_part_and_bit_select": "known",
-  "ch30/test_illegal_specify_edge_path_same_edge_and_condition": "pass",
+  "ch30/test_illegal_specify_edge_path_same_edge_and_condition": "known",
   "ch30/test_illegal_specify_ifnone_with_unconditional_path": "known",
   "ch30/test_illegal_specify_parallel_multiple_destinations": "known",
   "ch30/test_illegal_specify_parallel_multiple_sources": "known",
