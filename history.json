@@ -59075,6 +59075,1000 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-12-08T09:12:24Z",
+   "suite_commit": "c1bfecce95a5f86a33f96e29dafc633d0670cded",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48002501368",
+   "tests": 23130,
+   "chapters": {
+    "10": 1350,
+    "11": 3768,
+    "12": 440,
+    "13": 812,
+    "14": 205,
+    "15": 218,
+    "16": 888,
+    "17": 142,
+    "18": 303,
+    "19": 260,
+    "20": 1091,
+    "21": 1294,
+    "22": 1332,
+    "23": 624,
+    "24": 235,
+    "25": 289,
+    "26": 273,
+    "27": 295,
+    "28": 423,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 92,
+    "32": 80,
+    "33": 112,
+    "34": 59,
+    "35": 488,
+    "36": 105,
+    "37": 304,
+    "38": 278,
+    "39": 51,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1877,
+    "7": 2565,
+    "8": 648,
+    "9": 775
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1436-gec8436c1)",
+     "counts": {
+      "pass": 12353,
+      "fail": 21,
+      "known": 10484,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       447,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       1029,
+       1877
+      ],
+      "7": [
+       626,
+       2565
+      ],
+      "8": [
+       418,
+       648
+      ],
+      "9": [
+       661,
+       775
+      ],
+      "10": [
+       693,
+       1350
+      ],
+      "11": [
+       2469,
+       3768
+      ],
+      "12": [
+       230,
+       440
+      ],
+      "13": [
+       447,
+       812
+      ],
+      "14": [
+       27,
+       205
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       159,
+       616
+      ],
+      "17": [
+       1,
+       142
+      ],
+      "18": [
+       66,
+       303
+      ],
+      "19": [
+       84,
+       260
+      ],
+      "20": [
+       605,
+       1091
+      ],
+      "21": [
+       848,
+       1294
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       392,
+       624
+      ],
+      "24": [
+       47,
+       235
+      ],
+      "25": [
+       143,
+       289
+      ],
+      "26": [
+       103,
+       273
+      ],
+      "27": [
+       245,
+       295
+      ],
+      "28": [
+       339,
+       423
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       40,
+       74
+      ],
+      "31": [
+       25,
+       92
+      ],
+      "32": [
+       28,
+       80
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       488
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       304
+      ],
+      "38": [
+       75,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 1,
+      "failing": 0,
+      "passing_tests": [
+       "ch7/test_array_reduction_and_or_xor_with"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-573-g822dc1e5",
+     "counts": {
+      "pass": 11807,
+      "fail": 32,
+      "known": 11019,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       73,
+       166
+      ],
+      "4": [
+       400,
+       487
+      ],
+      "5": [
+       425,
+       533
+      ],
+      "6": [
+       1094,
+       1877
+      ],
+      "7": [
+       1236,
+       2565
+      ],
+      "8": [
+       496,
+       648
+      ],
+      "9": [
+       321,
+       775
+      ],
+      "10": [
+       474,
+       1350
+      ],
+      "11": [
+       1732,
+       3768
+      ],
+      "12": [
+       263,
+       440
+      ],
+      "13": [
+       566,
+       812
+      ],
+      "14": [
+       159,
+       205
+      ],
+      "15": [
+       84,
+       218
+      ],
+      "16": [
+       253,
+       616
+      ],
+      "17": [
+       67,
+       142
+      ],
+      "18": [
+       181,
+       303
+      ],
+      "19": [
+       129,
+       260
+      ],
+      "20": [
+       673,
+       1091
+      ],
+      "21": [
+       605,
+       1294
+      ],
+      "22": [
+       1258,
+       1332
+      ],
+      "23": [
+       258,
+       624
+      ],
+      "24": [
+       81,
+       235
+      ],
+      "25": [
+       180,
+       289
+      ],
+      "26": [
+       155,
+       273
+      ],
+      "27": [
+       162,
+       295
+      ],
+      "28": [
+       90,
+       423
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       15,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       29,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       231,
+       488
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       304
+      ],
+      "38": [
+       25,
+       278
+      ],
+      "39": [
+       1,
+       51
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 14,
+      "failing": 9,
+      "passing_tests": [
+       "ch14/test_clocking_block_event_after_nba_before_reactive",
+       "ch14/test_clocking_zero_skew_input_not_resampled",
+       "ch24/test_program_design_signals_in_package_unit_and_interface",
+       "ch24/test_program_reactive_region_after_nba",
+       "ch24/test_program_reactive_sees_nba",
+       "ch24/test_program_stimulus_after_clock_edge",
+       "ch3/test_design_element_kinds",
+       "ch3/test_program_runs_in_reactive_region_set",
+       "ch3/test_seven_design_element_keywords_coexist_in_one_source_file",
+       "ch4/test_reactive_order_preserves_process_order_after_module_nba",
+       "gen/ch24/test_gen_cross_reactive_129_bit_known_1_blocking_blocking_direct",
+       "gen/ch24/test_gen_cross_reactive_1_logic_known_2_blocking_nba_direct",
+       "gen/ch24/test_gen_cross_reactive_32_logic_known_2_nba_blocking_direct",
+       "gen/ch24/test_gen_cross_reactive_64_bit_known_1_blocking_nba_invert"
+      ],
+      "failing_tests": [
+       [
+        "ch4/test_program_renba_after_zero_delay",
+        "fail",
+        "output differs: line 1 is 'before_update=7', expected 'before_update=0'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_hier_delayed_nba_nba_module",
+        "fail",
+        "output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_hier_direct_nba_assign_interface",
+        "known",
+        "output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_hier_task_blocking_nba_interface",
+        "known",
+        "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_nba_interface",
+        "known",
+        "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_modport_task_nba_comb_module",
+        "fail",
+        "output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_port_function_nba_assign_interface",
+        "fail",
+        "output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_virtual_delayed_blocking_nba_interface",
+        "known",
+        "output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ],
+       [
+        "gen/ch24/test_gen_cross_progif_program_virtual_wrapper_nba_always_interface",
+        "known",
+        "output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'"
+       ]
+      ],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.6.1 (commit 6351c8286d4c), built with GNU 13.3.0",
+     "counts": {
+      "pass": 18905,
+      "fail": 238,
+      "known": 1,
+      "unsupported": 3714
+     },
+     "chapters": {
+      "3": [
+       148,
+       166
+      ],
+      "4": [
+       470,
+       487
+      ],
+      "5": [
+       516,
+       533
+      ],
+      "6": [
+       1590,
+       1877
+      ],
+      "7": [
+       1963,
+       2565
+      ],
+      "8": [
+       602,
+       648
+      ],
+      "9": [
+       746,
+       775
+      ],
+      "10": [
+       982,
+       1350
+      ],
+      "11": [
+       3546,
+       3768
+      ],
+      "12": [
+       360,
+       440
+      ],
+      "13": [
+       801,
+       812
+      ],
+      "14": [
+       180,
+       205
+      ],
+      "15": [
+       135,
+       218
+      ],
+      "16": [
+       404,
+       616
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       197,
+       303
+      ],
+      "19": [
+       206,
+       260
+      ],
+      "20": [
+       1001,
+       1091
+      ],
+      "21": [
+       1211,
+       1294
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       522,
+       624
+      ],
+      "24": [
+       221,
+       235
+      ],
+      "25": [
+       266,
+       289
+      ],
+      "26": [
+       268,
+       273
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       400,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       67,
+       74
+      ],
+      "31": [
+       57,
+       92
+      ],
+      "32": [
+       66,
+       80
+      ],
+      "33": [
+       80,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       23,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 0,
+      "failing": 0,
+      "passing_tests": [],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit 9f236c66d26a)",
+     "counts": {
+      "pass": 19474,
+      "fail": 1183,
+      "known": 0,
+      "unsupported": 2201
+     },
+     "chapters": {
+      "3": [
+       132,
+       166
+      ],
+      "4": [
+       362,
+       487
+      ],
+      "5": [
+       521,
+       533
+      ],
+      "6": [
+       1792,
+       1877
+      ],
+      "7": [
+       2355,
+       2565
+      ],
+      "8": [
+       608,
+       648
+      ],
+      "9": [
+       753,
+       775
+      ],
+      "10": [
+       1296,
+       1350
+      ],
+      "11": [
+       3607,
+       3768
+      ],
+      "12": [
+       428,
+       440
+      ],
+      "13": [
+       805,
+       812
+      ],
+      "14": [
+       189,
+       205
+      ],
+      "15": [
+       208,
+       218
+      ],
+      "16": [
+       389,
+       616
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       248,
+       303
+      ],
+      "19": [
+       217,
+       260
+      ],
+      "20": [
+       1023,
+       1091
+      ],
+      "21": [
+       1045,
+       1294
+      ],
+      "22": [
+       1319,
+       1332
+      ],
+      "23": [
+       566,
+       624
+      ],
+      "24": [
+       226,
+       235
+      ],
+      "25": [
+       264,
+       289
+      ],
+      "26": [
+       264,
+       273
+      ],
+      "27": [
+       289,
+       295
+      ],
+      "28": [
+       84,
+       423
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       12,
+       92
+      ],
+      "32": [
+       0,
+       80
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       279,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 14,
+      "failing": 0,
+      "passing_tests": [
+       "ch10/test_net_decl_assign_resolution",
+       "ch10/test_strength_ops",
+       "ch18/test_constraint_guard_and_table",
+       "ch18/test_constraint_guard_error_sifting",
+       "ch18/test_constraint_guard_not_nested",
+       "ch18/test_constraint_guard_null",
+       "ch18/test_constraint_guard_or_table",
+       "ch18/test_disable_soft_size_derived_class",
+       "ch18/test_disable_soft_size_inline_queue",
+       "ch19/test_cg_cross_with_expression",
+       "ch20/test_stacktrace_function",
+       "ch20/test_stacktrace_function_call_contexts",
+       "ch6/test_variable_drive_strength_warning_observation",
+       "imported/ch10/test_net_highz_strengths"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     }
+    },
+    "ghost": {
+     "name": "Ghost",
+     "version": "private build 80706ea2fc31",
+     "counts": {
+      "pass": 22831,
+      "fail": 2,
+      "known": 0,
+      "unsupported": 25
+     },
+     "chapters": {
+      "3": [
+       165,
+       166
+      ],
+      "4": [
+       487,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1877,
+       1877
+      ],
+      "7": [
+       2565,
+       2565
+      ],
+      "8": [
+       648,
+       648
+      ],
+      "9": [
+       775,
+       775
+      ],
+      "10": [
+       1350,
+       1350
+      ],
+      "11": [
+       3768,
+       3768
+      ],
+      "12": [
+       440,
+       440
+      ],
+      "13": [
+       812,
+       812
+      ],
+      "14": [
+       205,
+       205
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       616,
+       616
+      ],
+      "17": [
+       142,
+       142
+      ],
+      "18": [
+       303,
+       303
+      ],
+      "19": [
+       260,
+       260
+      ],
+      "20": [
+       1089,
+       1091
+      ],
+      "21": [
+       1294,
+       1294
+      ],
+      "22": [
+       1330,
+       1332
+      ],
+      "23": [
+       624,
+       624
+      ],
+      "24": [
+       235,
+       235
+      ],
+      "25": [
+       289,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       295,
+       295
+      ],
+      "28": [
+       423,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       74,
+       74
+      ],
+      "31": [
+       92,
+       92
+      ],
+      "32": [
+       80,
+       80
+      ],
+      "33": [
+       93,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       488,
+       488
+      ],
+      "36": [
+       105,
+       105
+      ],
+      "37": [
+       302,
+       304
+      ],
+      "38": [
+       278,
+       278
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       46,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 2,
+      "failing": 0,
+      "passing_tests": [
+       "ch18/test_constraint_block_all_forms",
+       "gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     }
+    }
+   }
   }
  ]
 }

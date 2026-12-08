@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build 0ee2f820175a。
-- 実行日時: 2026-12-07T01:59:45.930014+00:00。
+- 環境: private build 80706ea2fc31。
+- 実行日時: 2026-12-08T07:27:58.530297+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2660,10 +2660,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 4/4。
   - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - array_reduction_constraint:
-  - 2因子の合格確認済み組合せ: 95/96。
-  - 3因子の合格確認済み組合せ: 37/40。
+  - 2因子の合格確認済み組合せ: 96/96。
+  - 3因子の合格確認済み組合せ: 40/40。
   - 必須ケース: 4/4。
-  - ケース状態: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 93/93。
   - 3因子の合格確認済み組合せ: 54/54。
@@ -2947,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1426-g226425ac)。
-- 実行日時: 2026-12-07T02:10:22.528150+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1436-gec8436c1)。
+- 実行日時: 2026-12-08T06:54:33.923781+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3517,8 +3517,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.6.0 (commit 8c789ccfafd0), built with GNU 13.3.0。
-- 実行日時: 2026-12-07T02:16:32.392729+00:00。
+- 環境: kirimasim 0.6.1 (commit 6351c8286d4c), built with GNU 13.3.0。
+- 実行日時: 2026-12-08T07:21:56.678356+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4087,8 +4087,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit 8970056a051f)。
-- 実行日時: 2026-12-07T03:15:53.742054+00:00。
+- 環境: Lyra (commit 9f236c66d26a)。
+- 実行日時: 2026-12-08T09:11:56.950017+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4657,8 +4657,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-568-g9cc4d2c1。
-- 実行日時: 2026-12-07T04:03:16.264048+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-573-g822dc1e5。
+- 実行日時: 2026-12-08T08:16:52.028454+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4900,10 +4900,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 3/6。
   - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
 - program_reactive_handoff:
-  - 2因子の合格確認済み組合せ: 0/183。
-  - 3因子の合格確認済み組合せ: 0/84。
-  - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 65/183。
+  - 3因子の合格確認済み組合せ: 16/84。
+  - 必須ケース: 2/6。
+  - ケース状態: pass=4, fail=0, known=32, unsupported=0, stale=0, not_run=0。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
@@ -5211,10 +5211,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0。
 - program_interface_regions:
-  - 2因子の合格確認済み組合せ: 138/146。
-  - 3因子の合格確認済み組合せ: 70/92。
-  - 必須ケース: 7/12。
-  - ケース状態: pass=26, fail=0, known=14, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 107/146。
+  - 3因子の合格確認済み組合せ: 44/92。
+  - 必須ケース: 5/12。
+  - ケース状態: pass=18, fail=3, known=19, unsupported=0, stale=0, not_run=0。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 62/110。
   - 3因子の合格確認済み組合せ: 36/95。

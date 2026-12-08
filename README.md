@@ -4,27 +4,27 @@
 
 The [nightly workflow](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml) of [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) writes this branch. Each night it runs the simulation tests on `main` with each simulator, adds the results to `history.json` and draws the charts below. The suite total includes formal-only tests. Each simulator row counts simulation tests. Local runs can also be imported and are marked `local`. A test matches when its output and specified checks agree with the expected result, or an illegal design is rejected with the required diagnostic; see the suite's README for what each status means.
 
-Latest run: 2026-12-07 04:11 UTC, suite commit [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc), 23130 tests, [workflow run](https://github.com/kurochan001/kirimasim-tests/actions/runs/47728073130).
+Latest run: 2026-12-08 09:12 UTC, suite commit [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded), 23130 tests, [workflow run](https://github.com/kurochan001/kirimasim-tests/actions/runs/48002501368).
 
 ## Latest results per simulator
 
 Each row and chapter-table column uses that simulator's most recent recorded run. Dates, suite commits and test counts can differ; older results retain their own dates and are not treated as part of the latest run.
 
-A green workflow does not mean every test passed: [why Differ can remain](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.en.md#q11-why-can-nightly-be-green-with-differ-results). Read [status meanings and per-test evidence](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.en.md#q9-what-do-match-differ-known-difference-and-unsupported-mean) before comparing totals.
+A green workflow does not mean every test passed: [why Differ can remain](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.en.md#q11-why-can-nightly-be-green-with-differ-results). Read [status meanings and per-test evidence](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.en.md#q9-what-do-match-differ-known-difference-and-unsupported-mean) before comparing totals.
 
 | Simulator | Version | Run (UTC) | Suite | Source | Match | Differ | Known differences | Unsupported |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1426-g226425ac) | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 12352 (54.0%) | 21 | 10485 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-568-g9cc4d2c1 | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 11802 (51.6%) | 28 | 11028 | 0 |
-| kirimasim | kirimasim 0.6.0 (commit 8c789ccfafd0), built with GNU 13.3.0 | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 18905 (82.7%) | 238 | 1 | 3714 |
-| Lyra | Lyra (commit 8970056a051f) | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 19460 (85.1%) | 1188 | 0 | 2210 |
-| Ghost | private build 0ee2f820175a | 2026-12-07 04:11 | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | nightly | 22829 (99.9%) | 4 | 0 | 25 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1436-gec8436c1) | 2026-12-08 09:12 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | nightly | 12353 (54.0%) | 21 | 10484 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-573-g822dc1e5 | 2026-12-08 09:12 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | nightly | 11807 (51.7%) | 32 | 11019 | 0 |
+| kirimasim | kirimasim 0.6.1 (commit 6351c8286d4c), built with GNU 13.3.0 | 2026-12-08 09:12 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | nightly | 18905 (82.7%) | 238 | 1 | 3714 |
+| Lyra | Lyra (commit 9f236c66d26a) | 2026-12-08 09:12 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | nightly | 19474 (85.2%) | 1183 | 0 | 2201 |
+| Ghost | private build 80706ea2fc31 | 2026-12-08 09:12 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | nightly | 22831 (99.9%) | 2 | 0 | 25 |
 
 Ghost is an unidentified simulator taking part before its public debut. For now, only its test results step out from behind the curtain. Its name, source and build logs remain private; build IDs are executable hashes.
 
-![Tests that match their expected results](charts/overview.svg?v=20261207T041152)
+![Tests that match their expected results](charts/overview.svg?v=20261208T091224)
 
-![Share of the tests that match](charts/rate.svg?v=20261207T041152)
+![Share of the tests that match](charts/rate.svg?v=20261208T091224)
 
 ## Changes in the latest run
 
@@ -32,44 +32,49 @@ Tests that match now but did not in the previous run of the same simulator, and 
 
 ### Icarus Verilog
 
-No longer match (1):
-
-- `ch30/test_illegal_specify_edge_path_same_edge_and_condition`: known difference — no error matches 'test_illegal_specify_edge_path_same_edge_and_condition\\.sv:(27|29):'; the first is: 3 error(s) during elaboration.
+Newly match (1): `ch7/test_array_reduction_and_or_xor_with`
 
 ### Verilator
 
-Newly match (32): `ch27/test_genvar_hierarchical_reference`, `ch27/test_illegal_generate_nested_same_genvar`, `gen/ch6/test_gen_cross_genenum_129_signed_case_high_3_prev_beyond`, `gen/ch6/test_gen_cross_genenum_129_signed_if_dense_2_prev_zero`, `gen/ch6/test_gen_cross_genenum_129_signed_if_descending_2_next_zero`, `gen/ch6/test_gen_cross_genenum_129_unsigned_case_high_2_prev_cycle`, `gen/ch6/test_gen_cross_genenum_129_unsigned_if_dense_2_next_beyond`, `gen/ch6/test_gen_cross_genenum_129_unsigned_if_descending_3_prev_one`, `gen/ch6/test_gen_cross_genenum_64_signed_case_dense_2_next_cycle`, `gen/ch6/test_gen_cross_genenum_64_signed_case_descending_3_next_beyond`, `gen/ch6/test_gen_cross_genenum_64_signed_if_high_2_next_zero`, `gen/ch6/test_gen_cross_genenum_64_unsigned_if_dense_3_next_one`, `gen/ch6/test_gen_cross_genenum_64_unsigned_if_descending_2_next_zero`, `gen/ch6/test_gen_cross_genenum_64_unsigned_if_high_2_prev_zero`, `gen/ch6/test_gen_cross_genenum_65_signed_if_dense_2_next_zero`, `gen/ch6/test_gen_cross_genenum_65_signed_if_descending_3_prev_cycle`, `gen/ch6/test_gen_cross_genenum_65_signed_if_high_2_next_zero`, `gen/ch6/test_gen_cross_genenum_65_unsigned_case_dense_3_next_beyond`, `gen/ch6/test_gen_cross_genenum_65_unsigned_case_descending_2_next_zero`, `gen/ch6/test_gen_cross_genenum_65_unsigned_if_high_2_next_one`, `gen/ch6/test_gen_enum_runtime_w129_signed_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_signed_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_signed_scalar_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_unsigned_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_unsigned_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_signed_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_signed_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_signed_scalar_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_unsigned_array_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_unsigned_record_known_variable`, `gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_known_variable`
+Newly match (14): `ch14/test_clocking_block_event_after_nba_before_reactive`, `ch14/test_clocking_zero_skew_input_not_resampled`, `ch24/test_program_design_signals_in_package_unit_and_interface`, `ch24/test_program_reactive_region_after_nba`, `ch24/test_program_reactive_sees_nba`, `ch24/test_program_stimulus_after_clock_edge`, `ch3/test_design_element_kinds`, `ch3/test_program_runs_in_reactive_region_set`, `ch3/test_seven_design_element_keywords_coexist_in_one_source_file`, `ch4/test_reactive_order_preserves_process_order_after_module_nba`, `gen/ch24/test_gen_cross_reactive_129_bit_known_1_blocking_blocking_direct`, `gen/ch24/test_gen_cross_reactive_1_logic_known_2_blocking_nba_direct`, `gen/ch24/test_gen_cross_reactive_32_logic_known_2_nba_blocking_direct`, `gen/ch24/test_gen_cross_reactive_64_bit_known_1_blocking_nba_invert`
 
-### kirimasim
+No longer match (9):
 
-Newly match (68): `ch30/test_sdf_transition_pulse_values_override_local_specparam`, `ch30/test_specify_pulse_trailing_edge_limits`, `ch32/test_sdf_annotation_order`, `ch32/test_sdf_cond_iopath`, `ch32/test_sdf_cond_unknown_true`, `ch32/test_sdf_default_mtm_member`, `ch32/test_sdf_default_scope`, `ch32/test_sdf_device_all_paths`, `ch32/test_sdf_device_gate_three_delays`, `ch32/test_sdf_device_port_instance`, `ch32/test_sdf_device_primitive_without_paths`, `ch32/test_sdf_filename_types`, `ch32/test_sdf_increment_absolute`, `ch32/test_sdf_instance_array_index`, `ch32/test_sdf_interconnect`, `ch32/test_sdf_interconnect_diagnoses_primitive_pins_as_endpoints`, `ch32/test_sdf_interconnect_invalid_source_resets_both_driver_delays`, `ch32/test_sdf_interconnect_keeps_twenty_four_queued_transitions`, `ch32/test_sdf_interconnect_load_references`, `ch32/test_sdf_interconnect_pair_warning`, `ch32/test_sdf_interconnect_port_order_multisource`, `ch32/test_sdf_interconnect_transition_values`, `ch32/test_sdf_interconnect_uses_trailing_transition_pulse_limits`, `ch32/test_sdf_iopath_absolute`, `ch32/test_sdf_iopath_all_conditional_paths`, `ch32/test_sdf_iopath_cond_pulse_limits`, `ch32/test_sdf_iopath_one_two_three_values`, `ch32/test_sdf_iopath_retain_forms`, `ch32/test_sdf_iopath_six_twelve_values`, `ch32/test_sdf_iopath_turnoff_values`, `ch32/test_sdf_log_file_records_each_annotated_path`, `ch32/test_sdf_mtm_and_scale_factors`, `ch32/test_sdf_mtm_spec`, `ch32/test_sdf_multiple_files_increment_scope`, `ch32/test_sdf_named_log_has_distinct_entries_for_two_paths`, `ch32/test_sdf_netdelay_port_interconnect`, `ch32/test_sdf_pulse_limit_near_delay_boundary`, `ch32/test_sdf_pulse_limits`, `ch32/test_sdf_recrem_limits`, `ch32/test_sdf_scale_factors`, `ch32/test_sdf_scope_argument`, `ch32/test_sdf_separate_setup_hold`, `ch32/test_sdf_tchk_setup_recovery_family`, `ch32/test_sdf_tchk_skew_width_nochange`, `ch32/test_sdf_timescale`, `ch32/test_sdf_timing_check_limits`, `ch32/test_sdf_timingenv_ignored`, `ch32/test_sdf_two_values_turnoff`, `ch32/test_sdf_unannotatable_entry_warning`, `ch32/test_sdf_width_period_limits`, `gen/ch32/test_gen_cross_sdfpath_cond_absolute_balanced_parent_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_cond_absolute_fall_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_cond_absolute_rise_cell_v_low_same`, `gen/ch32/test_gen_cross_sdfpath_cond_increment_balanced_parent_g_high_opposite`, `gen/ch32/test_gen_cross_sdfpath_cond_increment_fall_cell_g_low_same`, `gen/ch32/test_gen_cross_sdfpath_cond_increment_rise_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_absolute_balanced_parent_v_low_opposite`, `gen/ch32/test_gen_cross_sdfpath_else_absolute_fall_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_absolute_rise_parent_g_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_increment_balanced_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_increment_fall_cell_g_high_same`, `gen/ch32/test_gen_cross_sdfpath_else_increment_rise_cell_v_high_opposite`, `gen/ch32/test_gen_cross_sdfpath_plain_absolute_balanced_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_plain_absolute_fall_cell_g_high_opposite`, `gen/ch32/test_gen_cross_sdfpath_plain_absolute_rise_parent_g_low_opposite`, `gen/ch32/test_gen_cross_sdfpath_plain_increment_balanced_cell_v_high_same`, `gen/ch32/test_gen_cross_sdfpath_plain_increment_fall_parent_v_low_same`, `gen/ch32/test_gen_cross_sdfpath_plain_increment_rise_cell_v_high_same`
+- `ch4/test_program_renba_after_zero_delay`: differ — output differs: line 1 is 'before_update=7', expected 'before_update=0'
+- `gen/ch24/test_gen_cross_progif_program_hier_delayed_nba_nba_module`: differ — output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_hier_direct_nba_assign_interface`: known difference — output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_hier_task_blocking_nba_interface`: known difference — output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_modport_direct_blocking_nba_interface`: known difference — output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_modport_task_nba_comb_module`: differ — output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_port_function_nba_assign_interface`: differ — output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_virtual_delayed_blocking_nba_interface`: known difference — output differs: line 1 is 'a0=5a b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=5a b0=12 a1=5a b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+- `gen/ch24/test_gen_cross_progif_program_virtual_wrapper_nba_always_interface`: known difference — output differs: line 1 is 'a0=11 b0=12 a1=5a b1=5b a2=5a b2=5b ph=1 wt=5 nw=1', expected 'a0=11 b0=12 a1=11 b1=12 a2=5a b2=5b ph=2 wt=5 nw=1'
+
+### Lyra
+
+Newly match (14): `ch10/test_net_decl_assign_resolution`, `ch10/test_strength_ops`, `ch18/test_constraint_guard_and_table`, `ch18/test_constraint_guard_error_sifting`, `ch18/test_constraint_guard_not_nested`, `ch18/test_constraint_guard_null`, `ch18/test_constraint_guard_or_table`, `ch18/test_disable_soft_size_derived_class`, `ch18/test_disable_soft_size_inline_queue`, `ch19/test_cg_cross_with_expression`, `ch20/test_stacktrace_function`, `ch20/test_stacktrace_function_call_contexts`, `ch6/test_variable_drive_strength_warning_observation`, `imported/ch10/test_net_highz_strengths`
 
 ### Ghost
 
-Newly match (2): `ch6/test_vectored_bit_select_when_permitted`, `ch6/test_vectored_part_select_when_permitted`
-
-No longer match (2):
-
-- `ch18/test_constraint_block_all_forms`: differ — timed out
-- `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`: differ — timed out
+Newly match (2): `ch18/test_constraint_block_all_forms`, `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`
 
 ## By chapter
 
-Cells show matching tests / recorded results, including known and unsupported in the denominator: [8/10 example](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.en.md#q12-what-percentage-does-by-chapter-show). This is [not requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc/docs/faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage).
+Cells show matching tests / recorded results, including known and unsupported in the denominator: [8/10 example](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.en.md#q12-what-percentage-does-by-chapter-show). This is [not requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage).
 
-![Matching tests by chapter](charts/chapters.svg?v=20261207T041152)
+![Matching tests by chapter](charts/chapters.svg?v=20261208T091224)
 
 ## Each simulator over time
 
-![Icarus Verilog: results by status](charts/status-icarus.svg?v=20261207T041152)
+![Icarus Verilog: results by status](charts/status-icarus.svg?v=20261208T091224)
 
-![Verilator: results by status](charts/status-verilator.svg?v=20261207T041152)
+![Verilator: results by status](charts/status-verilator.svg?v=20261208T091224)
 
-![kirimasim: results by status](charts/status-kirimasim.svg?v=20261207T041152)
+![kirimasim: results by status](charts/status-kirimasim.svg?v=20261208T091224)
 
-![Lyra: results by status](charts/status-lyra.svg?v=20261207T041152)
+![Lyra: results by status](charts/status-lyra.svg?v=20261208T091224)
 
-![Ghost: results by status](charts/status-ghost.svg?v=20261207T041152)
+![Ghost: results by status](charts/status-ghost.svg?v=20261208T091224)
 
 ## Recent runs
 
@@ -77,6 +82,7 @@ Matching tests of each simulator, with the change since its previous run. The ve
 
 | Run (UTC) | Suite | Tests | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-08 09:12](https://github.com/kurochan001/kirimasim-tests/actions/runs/48002501368) | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 23130 | 12353 (+1 −0) `14.0 devel ec8436c` | 11807 (+14 −9) `5.055 devel 822dc1e` | 18905 `6351c8286` | 19474 (+14 −0) `9f236c66d` | 22831 (+2 −0) `private build 80706ea2fc31` |
 | [2026-12-07 04:11](https://github.com/kurochan001/kirimasim-tests/actions/runs/47728073130) | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | 23130 | 12352 (+0 −1) `14.0 devel 226425a` | 11802 (+32 −0) `5.055 devel 9cc4d2c` | 18905 (+68 −0) `8c789ccfa` | 19460 `8970056a0` | 22829 (+2 −2) `private build 0ee2f820175a` |
 | [2026-12-06 04:56](https://github.com/kurochan001/kirimasim-tests/actions/runs/47590894789) | [`ee849e9`](https://github.com/kurochan001/kirimasim-tests/commit/ee849e95a46b92067f69ceb4cb50ba236d6d44ae) | 23130 | 12353 `14.0 devel 8e9401f` | 11770 (+32 −0) `5.055 devel af99c32` | 18837 (+76 −0) `1a5838e35` | 19460 (+28 −0) | 22829 (+33 −0) `private build 663f4ea98f50` |
 | [2026-12-05 17:25](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140) | [`9bf0dd3`](https://github.com/kurochan001/kirimasim-tests/commit/9bf0dd3890bed07223324a7b60b4100eae507bd8) | 23099 | 12353 (+6 −0) `14.0 devel 73a3a2a` | 11738 (+38 −0) `5.055 devel 7d38c2c` | 18761 (+246 −0) `214df8c53` | 19432 (+51 −0) `165052c14` | 22796 (+45 −2) `private build 4761beb63148` |
@@ -106,7 +112,6 @@ Matching tests of each simulator, with the change since its previous run. The ve
 | [2026-11-17 08:08](https://github.com/kurochan001/kirimasim-tests/actions/runs/44003441634) | [`77dc1f7`](https://github.com/kurochan001/kirimasim-tests/commit/77dc1f7657aab90277f65cb008524ef7bd9ae323) | 13842 | 8654 (+72 −2) `14.0 devel 98bdb3a` | 7955 (+18 −0) `5.055 devel 2d6aba6` | 10896 (+42 −0) `26f359bcd` | 11224 (+43 −0) `5d2288cdc` | 13298 (+98 −3) `private build 5a7fd8588bb0` |
 | [2026-11-16 05:12](https://github.com/kurochan001/kirimasim-tests/actions/runs/43774666796) | [`9f9121f`](https://github.com/kurochan001/kirimasim-tests/commit/9f9121f0a5290dd2f2fdf1def77df5dded32ad9a) | 13800 | 8584 (+1007 −5) `14.0 devel 32d891a` | 7937 (+986 −0) `5.055 devel 1e30e73` | 10854 (+1106 −0) `c152d237a` | 11181 (+1120 −0) `05225260a` | 13203 (+1423 −8) `private build c82f33747734` |
 | [2026-11-15 06:20](https://github.com/kurochan001/kirimasim-tests/actions/runs/43651437455) | [`ed5ded9`](https://github.com/kurochan001/kirimasim-tests/commit/ed5ded9a0130470fb1e36fa46a9094a3326b0ad6) | 12630 | 7582 (+166 −4) `14.0 devel 77bb46f` | 6951 (+108 −0) `5.055 devel 9fc843a` | 9748 (+174 −0) `c3571569b` | 10061 (+193 −0) | — |
-| [2026-11-14 07:31](https://github.com/kurochan001/kirimasim-tests/actions/runs/43533749064) | [`aef04b9`](https://github.com/kurochan001/kirimasim-tests/commit/aef04b93c6ebe776c598f3a40474eeea1e88dfec) | 12344 | 7420 (+53 −0) `14.0 devel 27a70c8` | 6843 (+40 −1) `5.055 devel afacb7a` | 9574 (+82 −0) `c093a2a97` | 9868 (+76 −0) `2f842a92f` | 11788 (+132 −2) `private build 17224fd34b2f` |
 
 ## Files
 
