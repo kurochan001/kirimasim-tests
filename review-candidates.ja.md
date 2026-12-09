@@ -8,11 +8,11 @@
 
 | シミュレータ | 版 | 時刻 | スイートのコミット |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1436-gec8436c1)` | 2026-12-08T09:12:24Z | `c1bfecce` |
-| Verilator | `Verilator 5.055 devel rev v5.054-573-g822dc1e5` | 2026-12-08T09:12:24Z | `c1bfecce` |
-| kirimasim | `kirimasim 0.6.1 (commit 6351c8286d4c), built with GNU 13.3.0` | 2026-12-08T09:12:24Z | `c1bfecce` |
-| Lyra | `Lyra (commit 9f236c66d26a)` | 2026-12-08T09:12:24Z | `c1bfecce` |
-| Ghost | `private build 80706ea2fc31` | 2026-12-08T09:12:24Z | `c1bfecce` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1444-g560a2894)` | 2026-12-09T06:27:18Z | `c1bfecce` |
+| Verilator | `Verilator 5.055 devel rev v5.054-581-gfe8c5b00` | 2026-12-09T06:27:18Z | `c1bfecce` |
+| kirimasim | `kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0` | 2026-12-09T06:27:18Z | `c1bfecce` |
+| Lyra | `Lyra (commit 9e5402cb5158)` | 2026-12-09T06:27:18Z | `c1bfecce` |
+| Ghost | `private build deb8a9ba200d` | 2026-12-09T06:27:18Z | `c1bfecce` |
 
 ## 件数
 

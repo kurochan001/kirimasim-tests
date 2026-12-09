@@ -2377,8 +2377,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build 80706ea2fc31。
-- 実行日時: 2026-12-08T07:27:58.530297+00:00。
+- 環境: private build deb8a9ba200d。
+- 実行日時: 2026-12-09T05:15:03.600053+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2947,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1436-gec8436c1)。
-- 実行日時: 2026-12-08T06:54:33.923781+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1444-g560a2894)。
+- 実行日時: 2026-12-09T04:37:36.319215+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3517,8 +3517,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.6.1 (commit 6351c8286d4c), built with GNU 13.3.0。
-- 実行日時: 2026-12-08T07:21:56.678356+00:00。
+- 環境: kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0。
+- 実行日時: 2026-12-09T04:47:28.619319+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4087,8 +4087,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit 9f236c66d26a)。
-- 実行日時: 2026-12-08T09:11:56.950017+00:00。
+- 環境: Lyra (commit 9e5402cb5158)。
+- 実行日時: 2026-12-09T06:26:42.880640+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4657,8 +4657,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-573-g822dc1e5。
-- 実行日時: 2026-12-08T08:16:52.028454+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-581-gfe8c5b00。
+- 実行日時: 2026-12-09T05:38:42.225424+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
