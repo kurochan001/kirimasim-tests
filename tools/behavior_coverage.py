@@ -64,6 +64,7 @@ import run_ghost_vpi_restart_release
 import run_ghost_vpi_start_callbacks
 import run_ghost_vpi_valid_observation
 import run_ghost_library_cells
+import run_ghost_nightly
 import run_ghost_pulse_options
 import run_ghost_timing_options
 import run_icarus_control
@@ -603,6 +604,10 @@ def execution(rows: list, result_paths: list[Path]) -> tuple[dict, list]:
         simulator = data.get("simulator")
         configuration = data.get("configuration") or {}
         profile = configuration.get("evidence_profile")
+        extension = configuration.get("nightly_runner_sha256")
+        if extension is not None and (simulator != "ghost" or extension != run_ghost_nightly.nightly_digest()):
+            ignored.append(f"{path.name}: stale Nightly runner extension provenance")
+            continue
         checker = None
         if profile is not None:
             registered = EVIDENCE_PROFILES.get(profile) if isinstance(profile, str) else None

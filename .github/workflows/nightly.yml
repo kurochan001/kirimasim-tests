@@ -686,7 +686,7 @@ jobs:
           printf '%s' "$PRIVATE_PROFILE" > "$RUNNER_TEMP/ghost-profile.json"
           ulimit -v 6291456
           status=0
-          python3 tools/run_ghost.py --simulator "simulator/$PRIVATE_EXECUTABLE" \
+          python3 tools/run_ghost_nightly.py --simulator "simulator/$PRIVATE_EXECUTABLE" \
             --include simulator/include --profile "$RUNNER_TEMP/ghost-profile.json" \
             -j "$(nproc)" --json results/ghost.json > results/ghost.log \
             2> "$RUNNER_TEMP/ghost-runner.stderr" || status=$?

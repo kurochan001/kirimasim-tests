@@ -183,6 +183,19 @@ def compare(now: dict[str, dict], before: dict[str, str] | None) -> dict | None:
     }
 
 
+def special_results(result: dict) -> dict[str, str]:
+    """Keep the four historical status codes; annotate scope and interpretation."""
+    if result["simulator"] != "ghost":
+        return {}
+    reasons = {
+        ("known", "contested standard reading: verified alternative"): "contested",
+        ("unsupported", "not applicable: simulator-specific expectation"): "not_applicable",
+    }
+    return {test: reasons[(row["status"], row.get("reason"))]
+            for test, row in result["tests"].items()
+            if (row["status"], row.get("reason")) in reasons}
+
+
 def summarize(result: dict, before: dict[str, str] | None) -> dict:
     tests = result["tests"]
     counts = {s: 0 for s in STATUS_LABELS}
@@ -196,6 +209,7 @@ def summarize(result: dict, before: dict[str, str] | None) -> dict:
         "name": result["name"],
         "version": result["version"],
         "counts": counts,
+        **({"special_results": special_results(result)} if special_results(result) else {}),
         "chapters": dict(sorted(chapters.items(), key=lambda kv: int(kv[0]))),
         "changes": compare(tests, before),
     }
@@ -252,7 +266,9 @@ def update(directory: Path, results: list[Path], commit: str, run_url: str, time
                            "suite_commit": commit,
                            **({"run_url": run_url} if run_url else {}),
                            **({"source": source} if source != "nightly" else {}),
-                           "tests": {t: r["status"] for t, r in result["tests"].items()}})
+                           "tests": {t: r["status"] for t, r in result["tests"].items()},
+                           **({"special_results": special_results(result)}
+                              if special_results(result) else {})})
     runs = prune(directory)
     earlier = [r for r in runs if run_url and r.get("run_url") == run_url]
     if earlier:
@@ -708,6 +724,21 @@ def change_text(changes: dict | None, language: str = "en", earlier: bool = Fals
     return localized(language, ", ", "、").join(parts) or localized(language, "no change", "変化なし")
 
 
+def scope_note(info: dict, language: str) -> str:
+    values = list(info.get("special_results", {}).values())
+    if not values:
+        return ""
+    contested = values.count("contested")
+    na = values.count("not_applicable")
+    return localized(language,
+        f"Ghost: {contested} verified alternative standard readings (in Known), "
+        f"{na} not-applicable simulator-specific tests (in Unsupported). "
+        "The historical totals and denominator retain these records; the README progress chart separates them.",
+        f"Ghost：規格の別解釈と一致した {contested} 件（既知の差異の内数）、"
+        f"他ツール固有で適用対象外の {na} 件（未対応の内数）。"
+        "履歴の総数・分母は維持し、READMEの進捗図では別区分で表示します。")
+
+
 def latest_table(run: dict, language: str = "en") -> str:
     lines = [localized(language,
              "| Simulator | Version | Match | Differ | Known differences | Unsupported | Since the previous run |",
@@ -719,7 +750,8 @@ def latest_table(run: dict, language: str = "en") -> str:
                      f"({percent(c['pass'], ran(info))}) | {c['fail']} | {c['known']} | "
                      f"{c['unsupported']} | "
                      f"{change_text(info['changes'], language, info.get('earlier_than_latest', False))} |")
-    return "\n".join(lines)
+    note = scope_note(run["simulators"].get("ghost", {}), language)
+    return "\n".join(lines) + ("\n\n" + note if note else "")
 
 
 def latest_results_table(runs: list[dict], language: str = "en") -> str:
@@ -735,7 +767,9 @@ def latest_results_table(runs: list[dict], language: str = "en") -> str:
             f"| {commit_link(run['suite_commit'])} | {run.get('source', 'nightly')} "
             f"| {counts['pass']} ({percent(counts['pass'], ran(info))}) | {counts['fail']} "
             f"| {counts['known']} | {counts['unsupported']} |")
-    return "\n".join(lines)
+    ghost = latest_snapshots(runs).get("ghost")
+    note = scope_note(ghost[1], language) if ghost else ""
+    return "\n".join(lines) + ("\n\n" + note if note else "")
 
 
 def changes_section(run: dict, language: str = "en") -> str:

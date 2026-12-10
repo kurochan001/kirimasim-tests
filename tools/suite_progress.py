@@ -13,10 +13,22 @@ SIMULATORS = {
     "kirimasim": "kirimasim", "lyra": "Lyra", "ghost": "Ghost",
 }
 STATUSES = ("pass", "fail", "known", "unsupported")
+DISPLAY_STATUSES = (*STATUSES, "contested", "not_applicable")
 LABELS = {
-    "en": ("Match", "Differ", "Known", "Unsupported"),
-    "ja": ("一致", "不一致", "既知の差異", "未対応"),
+    "en": ("Match", "Differ", "Known", "Unsupported", "Contested", "N/A"),
+    "ja": ("一致", "不一致", "既知の差異", "未対応", "解釈保留", "適用対象外"),
 }
+
+
+def display_counts(run, sim, counts):
+    """Split annotated records without changing the raw historical denominator."""
+    special = list(run["simulators"][sim].get("special_results", {}).values())
+    contested, na = special.count("contested"), special.count("not_applicable")
+    if contested > counts["known"] or na > counts["unsupported"]:
+        raise ValueError("Invalid scope counts")
+    return {**counts, "known": counts["known"] - contested,
+            "unsupported": counts["unsupported"] - na,
+            "contested": contested, "not_applicable": na}
 
 
 def snapshot(history, run_url, simulators):
@@ -78,16 +90,17 @@ def render(run, coverage, rows, language):
          percent(coverage["executed"], registered), f'{coverage["executed"]:,} / {registered:,}'),
     ]
     labels = LABELS[language]
+    rows = {sim: display_counts(run, sim, counts) for sim, counts in rows.items()}
     descriptions = [f"{label}: {value} ({detail})" for label, value, detail in cards]
     for sim, name in SIMULATORS.items():
         counts = rows.get(sim)
         descriptions.append(name + ": " + (tr("No result", "欠測") if counts is None else
-                            " / ".join(f"{counts[k]:,} {label}" for k, label in zip(STATUSES, labels))))
+                            " / ".join(f"{counts[k]:,} {label}" for k, label in zip(DISPLAY_STATUSES, labels))))
     desc = html.escape(stamp + " · Run " + run_id + ". " + ". ".join(descriptions))
     body = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<!-- SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception -->',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="565" viewBox="0 0 880 565" role="img" aria-labelledby="title desc" xml:lang="{language}">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="585" viewBox="0 0 880 585" role="img" aria-labelledby="title desc" xml:lang="{language}">',
         f'<title id="title">{html.escape(title)}</title>', f'<desc id="desc">{desc}</desc>',
         """<style>
 text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
@@ -101,15 +114,16 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 .track { fill: #e1e7ef; }
 .pass { fill: #18796b; } .fail { fill: #ae442d; }
 .known { fill: #c7832e; } .unsupported { fill: #5869a5; }
+.contested { fill: #a97a29; } .not_applicable { fill: #a1a8b2; }
 </style>""",
-        '<rect x="1" y="1" width="878" height="563" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>',
+        '<rect x="1" y="1" width="878" height="583" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>',
         text(28, 44, title, "title"), text(28, 67, "kirimasim-tests · IEEE 1800-2023"),
     ]
     for i, (label, value, detail) in enumerate(cards):
         x = 28 + 280 * i
         body.extend([rect(x, 87, 264, 104, "card", 11), text(x + 16, 113, label, "label"),
                      text(x + 16, 151, value, "value"), text(x + 16, 175, detail)])
-    body.extend([rect(28, 209, 824, 332, "card", 11),
+    body.extend([rect(28, 209, 824, 352, "card", 11),
                  text(47, 240, tr("Nightly simulation results", "Nightly のシミュレーション結果"), "section"),
                  text(47, 263, stamp + " · Run " + run_id)])
     for i, (sim, name) in enumerate(SIMULATORS.items()):
@@ -121,18 +135,21 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
             continue
         total = sum(counts.values())
         summary = f'{counts["pass"]:,}/{total:,} {labels[0]} ({percent(counts["pass"], total)})'
-        summary += " · " + " · ".join(f"{counts[k]:,} {label}" for k, label in zip(STATUSES[1:], labels[1:]))
+        summary += " · " + " · ".join(f"{counts[k]:,} {label}" for k, label in zip(DISPLAY_STATUSES[1:], labels[1:])
+                                      if counts[k] or k in STATUSES)
         body.append(text(833, y, summary, "summary", "end"))
         x = 47.0
-        for key in STATUSES:
+        for key in DISPLAY_STATUSES:
             w = 786 * counts[key] / total
             if w:
                 body.append(rect(f"{x:.4f}", y + 6, f"{w:.4f}", 9, key))
             x += w
-    for x, key, label in zip((47, 206, 365, 567), STATUSES, labels):
+    for x, key, label in zip((47, 155, 258, 415, 570, 705), DISPLAY_STATUSES, labels):
         body.extend([rect(x, 493, 12, 12, key, 3), text(x + 19, 504, label)])
     body.extend([text(47, 525, tr("Matches include expected compiler rejections.",
                                  "一致には、期待どおりコンパイル時に拒否されたテストも含みます。")),
+                 text(47, 546, tr("Contested = verified alternative reading; N/A = tool-specific expectation. Totals include both.",
+                                  "解釈保留＝別解釈と一致、適用対象外＝他ツール固有。総数には両方を含みます。")),
                  "</svg>"])
     return "\n".join(body) + "\n"
 
