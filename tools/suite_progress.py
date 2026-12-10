@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Render bilingual README progress charts from one published Nightly."""
+# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
+import argparse
+import datetime as dt
+import html
+import json
+from pathlib import Path
+
+SIMULATORS = {
+    "icarus": "Icarus Verilog", "verilator": "Verilator",
+    "kirimasim": "kirimasim", "lyra": "Lyra", "ghost": "Ghost",
+}
+STATUSES = ("pass", "fail", "known", "unsupported")
+LABELS = {
+    "en": ("Match", "Differ", "Known", "Unsupported"),
+    "ja": ("一致", "不一致", "既知の差異", "未対応"),
+}
+
+
+def snapshot(history, run_url, simulators):
+    """Select only simulators with artifacts in this attempt, not older results."""
+    runs = json.loads((history / "history.json").read_text(encoding="utf-8"))["runs"]
+    matches = [run for run in runs if run.get("run_url") == run_url]
+    if len(matches) != 1:
+        raise ValueError("Nightly run must identify exactly one history entry")
+    run = matches[0]
+    coverage = json.loads((history / "behavior-summary.json").read_text(encoding="utf-8"))
+    if (not (coverage.get("source_url") or "").endswith("/blob/" + run["suite_commit"])
+            or coverage["test_mapping"]["suite_test_files"] != run["tests"]):
+        raise ValueError("Coverage and Nightly suite snapshot do not match")
+    if not simulators or not simulators <= run["simulators"].keys():
+        raise ValueError("Nightly artifacts do not match history")
+    rows = {sim: run["simulators"][sim]["counts"] for sim in simulators
+            if sim in SIMULATORS}
+    for counts in rows.values():
+        if (set(counts) != set(STATUSES)
+                or any(type(n) is not int or n < 0 for n in counts.values())
+                or not sum(counts.values())):
+            raise ValueError("Invalid simulator result counts")
+    registered, mapped, executed = (coverage[key] for key in ("registered", "mapped", "executed"))
+    if not 0 <= executed <= mapped <= registered:
+        raise ValueError("Invalid requirement coverage counts")
+    return run, coverage, rows
+
+
+def render(run, coverage, rows, language):
+    ja = language == "ja"
+
+    def tr(en, jp):
+        return jp if ja else en
+
+    def text(x, y, value, cls="sub", anchor="start"):
+        return (f'<text x="{x}" y="{y}" class="{cls}" text-anchor="{anchor}">'
+                f'{html.escape(str(value))}</text>')
+
+    def percent(part, whole):
+        return f"{100 * part / whole:.2f}%" if whole else "—"
+
+    def rect(x, y, w, h, cls, rx=0):
+        return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" class="{cls}"/>'
+
+    registered = coverage["registered"]
+    title = tr("SystemVerilog conformance progress", "SystemVerilog 適合性テストの進捗")
+    time = dt.datetime.fromisoformat(run["time"].replace("Z", "+00:00"))
+    if time.tzinfo is None:
+        time = time.replace(tzinfo=dt.timezone.utc)
+    jst = time.astimezone(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")
+    stamp = f'{jst} JST · {tr("suite", "スイート")} {run["suite_commit"][:8]}'
+    run_id = run["run_url"].rstrip("/").rsplit("/", 1)[-1]
+    cards = [
+        (tr("Suite inventory", "収録テスト"), f'{run["tests"]:,}',
+         tr(f'{len(run["chapters"])} chapters', f'{len(run["chapters"])}章')),
+        (tr("Requirements with tests", "テストを対応付けた要求"),
+         percent(coverage["mapped"], registered), f'{coverage["mapped"]:,} / {registered:,}'),
+        (tr("Requirements confirmed (Nightly)", "今回の実行証跡で確認した要求"),
+         percent(coverage["executed"], registered), f'{coverage["executed"]:,} / {registered:,}'),
+    ]
+    labels = LABELS[language]
+    descriptions = [f"{label}: {value} ({detail})" for label, value, detail in cards]
+    for sim, name in SIMULATORS.items():
+        counts = rows.get(sim)
+        descriptions.append(name + ": " + (tr("No result", "欠測") if counts is None else
+                            " / ".join(f"{counts[k]:,} {label}" for k, label in zip(STATUSES, labels))))
+    desc = html.escape(stamp + " · Run " + run_id + ". " + ". ".join(descriptions))
+    body = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<!-- SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception -->',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="565" viewBox="0 0 880 565" role="img" aria-labelledby="title desc" xml:lang="{language}">',
+        f'<title id="title">{html.escape(title)}</title>', f'<desc id="desc">{desc}</desc>',
+        """<style>
+text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
+.title { font-size: 27px; font-weight: 700; }
+.section { font-size: 21px; font-weight: 700; }
+.value { font-size: 31px; font-weight: 700; fill: #156a60; }
+.label, .row { font-size: 15px; font-weight: 650; }
+.summary { font-size: 13px; font-weight: 600; }
+.sub { font-size: 14px; fill: #405871; }
+.card { fill: #fff; stroke: #cad8e8; }
+.track { fill: #e1e7ef; }
+.pass { fill: #18796b; } .fail { fill: #ae442d; }
+.known { fill: #c7832e; } .unsupported { fill: #5869a5; }
+</style>""",
+        '<rect x="1" y="1" width="878" height="563" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>',
+        text(28, 44, title, "title"), text(28, 67, "kirimasim-tests · IEEE 1800-2023"),
+    ]
+    for i, (label, value, detail) in enumerate(cards):
+        x = 28 + 280 * i
+        body.extend([rect(x, 87, 264, 104, "card", 11), text(x + 16, 113, label, "label"),
+                     text(x + 16, 151, value, "value"), text(x + 16, 175, detail)])
+    body.extend([rect(28, 209, 824, 332, "card", 11),
+                 text(47, 240, tr("Nightly simulation results", "Nightly のシミュレーション結果"), "section"),
+                 text(47, 263, stamp + " · Run " + run_id)])
+    for i, (sim, name) in enumerate(SIMULATORS.items()):
+        y = 287 + 41 * i
+        counts = rows.get(sim)
+        body.extend([text(47, y, name, "row"), rect(47, y + 6, 786, 9, "track", 4)])
+        if counts is None:
+            body.append(text(833, y, tr("No result in this run", "今回の結果なし（欠測）"), "summary", "end"))
+            continue
+        total = sum(counts.values())
+        summary = f'{counts["pass"]:,}/{total:,} {labels[0]} ({percent(counts["pass"], total)})'
+        summary += " · " + " · ".join(f"{counts[k]:,} {label}" for k, label in zip(STATUSES[1:], labels[1:]))
+        body.append(text(833, y, summary, "summary", "end"))
+        x = 47.0
+        for key in STATUSES:
+            w = 786 * counts[key] / total
+            if w:
+                body.append(rect(f"{x:.4f}", y + 6, f"{w:.4f}", 9, key))
+            x += w
+    for x, key, label in zip((47, 206, 365, 567), STATUSES, labels):
+        body.extend([rect(x, 493, 12, 12, key, 3), text(x + 19, 504, label)])
+    body.extend([text(47, 525, tr("Matches include expected compiler rejections.",
+                                 "一致には、期待どおりコンパイル時に拒否されたテストも含みます。")),
+                 "</svg>"])
+    return "\n".join(body) + "\n"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--history", type=Path, required=True)
+    parser.add_argument("--run-url", required=True)
+    parser.add_argument("--results", type=Path, nargs="+", required=True)
+    args = parser.parse_args()
+    simulators = [json.loads(path.read_text(encoding="utf-8"))["simulator"]
+                  for path in args.results]
+    if len(simulators) != len(set(simulators)):
+        raise ValueError("Duplicate simulator artifacts")
+    run, coverage, rows = snapshot(args.history, args.run_url, set(simulators))
+    charts = args.history / "charts"
+    charts.mkdir(parents=True, exist_ok=True)
+    for language in ("en", "ja"):
+        (charts / f"suite-progress.{language}.svg").write_text(
+            render(run, coverage, rows, language), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

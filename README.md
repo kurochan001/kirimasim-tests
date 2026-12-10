@@ -16,9 +16,9 @@ SystemVerilog.
 
 ## Test progress
 
-![Requirements with tests and confirmed execution evidence, plus Nightly verdicts for five simulators](docs/diagrams/suite-progress.en.svg)
+[![Requirements with tests and Nightly execution evidence, plus simulator verdicts](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
 
-The top cards use the requirement ledger and saved execution evidence. The bars show the same 22,827 simulation tests from the December 6 JST Nightly. [Requirement coverage](docs/behavior-coverage-summary.en.md) · [Nightly snapshot](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)
+This chart is regenerated on every published Nightly from that run's suite inventory, requirement coverage and simulator results. Missing simulator results are marked explicitly; older runs are not substituted. The date and suite commit in the chart identify the snapshot. [Nightly requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.en.md) · [Nightly results and workflow link](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [Saved execution evidence](docs/behavior-coverage-summary.en.md)
 
 This README describes the suite as it is now; records of earlier work and
 measurements are in the [history](docs/history.md).

@@ -802,6 +802,14 @@ jobs:
             echo "::warning::The list of review candidates was not written."
           fi
 
+      - name: Render README Test progress
+        run: |
+          shopt -s nullglob
+          files=(results/*.json)
+          python3 tools/suite_progress.py --history history \
+            --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --results "${files[@]}"
+
       - name: Push the results branch
         working-directory: history
         run: |
