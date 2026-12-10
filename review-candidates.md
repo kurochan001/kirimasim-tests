@@ -8,11 +8,11 @@ Tests and clauses whose expected results rest least on anything but the reading 
 
 | Simulator | Version | Time | Suite commit |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1444-g560a2894)` | 2026-12-09T06:27:18Z | `c1bfecce` |
-| Verilator | `Verilator 5.055 devel rev v5.054-581-gfe8c5b00` | 2026-12-09T06:27:18Z | `c1bfecce` |
-| kirimasim | `kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0` | 2026-12-09T06:27:18Z | `c1bfecce` |
-| Lyra | `Lyra (commit 9e5402cb5158)` | 2026-12-09T06:27:18Z | `c1bfecce` |
-| Ghost | `private build deb8a9ba200d` | 2026-12-09T06:27:18Z | `c1bfecce` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1478-g7a93fe4a)` | 2026-12-10T10:51:15Z | `c1bfecce` |
+| Verilator | `Verilator 5.055 devel rev v5.054-588-ga4fe5428` | 2026-12-10T10:51:15Z | `c1bfecce` |
+| kirimasim | `kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0` | 2026-12-10T10:51:15Z | `c1bfecce` |
+| Lyra | `Lyra (commit 2c25f65a358b)` | 2026-12-10T10:51:15Z | `c1bfecce` |
+| Ghost | `private build 03491499452e` | 2026-12-10T10:51:15Z | `c1bfecce` |
 
 ## Counts
 

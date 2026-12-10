@@ -6,8 +6,8 @@
 
 | シミュレータ | 実行した版 | 実行（UTC） | スイート | 挙げられたテスト | まだ異なる | 一致した | 未実行 |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1444-g560a2894) | 2026-12-09 06:27 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 254 | 208 | 46 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-581-gfe8c5b00 | 2026-12-09 06:27 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 652 | 557 | 95 | 0 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1478-g7a93fe4a) | 2026-12-10 10:51 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 254 | 208 | 46 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-588-ga4fe5428 | 2026-12-10 10:51 | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 652 | 557 | 95 | 0 |
 
 挙げられたテストは、シミュレータごとに各テストを1回数えます。パターンと「一覧で確かめること」の項目は、この数に含みません。
 

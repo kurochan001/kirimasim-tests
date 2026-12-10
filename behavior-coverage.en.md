@@ -32,11 +32,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `ghost.json`: `private build deb8a9ba200d` / `2026-12-09T05:15:03.600053+00:00` / 10001/12332 execution checked; 0 entries refer to older inputs.
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1444-g560a2894)` / `2026-12-09T04:37:36.319215+00:00` / 2736/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim.json`: `kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0` / `2026-12-09T04:47:28.619319+00:00` / 4463/12332 execution checked; 0 entries refer to older inputs.
-- `lyra.json`: `Lyra (commit 9e5402cb5158)` / `2026-12-09T06:26:42.880640+00:00` / 4041/12332 execution checked; 0 entries refer to older inputs.
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-581-gfe8c5b00` / `2026-12-09T05:38:42.225424+00:00` / 3894/12332 execution checked; 0 entries refer to older inputs.
+- `ghost.json`: `private build 03491499452e` / `2026-12-10T09:02:10.668681+00:00` / 10001/12332 execution checked; 0 entries refer to older inputs.
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1478-g7a93fe4a)` / `2026-12-10T08:37:11.422132+00:00` / 2737/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim.json`: `kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0` / `2026-12-10T09:09:58.067132+00:00` / 4463/12332 execution checked; 0 entries refer to older inputs.
+- `lyra.json`: `Lyra (commit 2c25f65a358b)` / `2026-12-10T10:50:47.533681+00:00` / 4073/12332 execution checked; 0 entries refer to older inputs.
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-588-ga4fe5428` / `2026-12-10T09:20:28.557240+00:00` / 3894/12332 execution checked; 0 entries refer to older inputs.
 
 <a id="章附属書別の調査状態"></a>
 
