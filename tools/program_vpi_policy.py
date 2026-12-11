@@ -169,7 +169,11 @@ def scope(result, entries=None, tests_inventory=None):
     relevant = set(tests_inventory) - set(interpretation) - set(na)
     counts = {s: 0 for s in suite_results.STATUSES}
     for case in relevant & tests.keys():
-        counts[tests[case]["status"]] += 1
+        row = tests[case]
+        status = normative_checks.get(case, row["status"])
+        if row.get("inputs_changed"):
+            status = "fail"
+        counts[status] += 1
     return {"schema": 1, "interpretation": interpretation,
             "normative_checks": normative_checks, "not_applicable": na,
             "excluded_counts": excluded, "normative_counts": counts,

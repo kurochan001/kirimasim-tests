@@ -21,6 +21,7 @@ from pathlib import Path
 
 import run_config_precompiled_cells
 import run_ghost as generic
+import program_vpi_policy as program_policy
 import run_stacktrace
 import suite_results
 from run_ghost import (ANSI, COMPILER_ERROR, NAME, ROOT, SIMULATION_TIMEOUT_OVERRIDES,
@@ -329,10 +330,10 @@ def run(test: Path, simulator: str, include: Path | None,
     if ("should_fail_because" not in fields and suite_results.EXPECTED not in fields
             and any(field in fields for field in suite_results.EXPECTED_FIELDS[1:])):
         return "unsupported", NOT_APPLICABLE
-    if case not in CONTESTED_CASES:
+    if case not in program_policy.policy() and case not in program_policy.companions():
         return generic.run(test, simulator, include, profile, negative_timing)
-    # Only the two unresolved VPI probes require inspecting the actual
-    # normalized output for the explicitly recorded alternative.
+    # The observation probes and independent normative companions require
+    # exact output and normal exit checks, without publishing private text.
     options = ()
     if fields.get("negative_timing") == "enabled":
         if not negative_timing:
@@ -391,6 +392,8 @@ def run(test: Path, simulator: str, include: Path | None,
     if want is None:
         return "fail", "no :expected_stdout:"
     got = normalize(result.stdout, profile)
+    if case in program_policy.policy() or case in program_policy.companions():
+        return program_policy.result_for_probe(test, got, result.returncode, messages)
     if case in run_stacktrace.CASES:
         if run_stacktrace.simulation_failed(result):
             return "fail", "simulation emitted an error or exited unsuccessfully"
@@ -411,7 +414,7 @@ def nightly_digest() -> str:
     """Fingerprint the extension and every additional interpretation/setup input."""
     digest = hashlib.sha256()
     for name in ("tools/run_ghost_nightly.py", "tools/run_config_precompiled_cells.py",
-                 "coverage/interpretation-splits.json"):
+                 "tools/program_vpi_policy.py", "coverage/interpretation-splits.json"):
         digest.update(name.encode() + b"\0")
         digest.update((ROOT / name).read_bytes())
     return digest.hexdigest()

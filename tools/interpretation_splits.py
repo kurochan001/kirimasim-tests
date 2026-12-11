@@ -121,6 +121,19 @@ def validate(ledger: dict, root: Path = ROOT) -> list[str]:
                 errors.append(f"{test}: the source document {path} does not exist")
             elif f'<a id="{anchor}"></a>' not in (root / path).read_text(encoding="utf-8"):
                 errors.append(f"{test}: {path} has no anchor {anchor!r}")
+        scoring = entry.get("scoring")
+        if scoring is not None:
+            if scoring != "interpretation_only" or entry.get("kind") != "contested":
+                errors.append(f"{test}: invalid interpretation-only policy")
+            observations = entry.get("observations", {})
+            if (set(observations) != {"D", "O"}
+                    or not all(isinstance(v, list) and v and all(isinstance(line, str) for line in v)
+                               for v in observations.values())
+                    or observations.get("D") == observations.get("O")):
+                errors.append(f"{test}: distinct D/O observations required")
+            companion = entry.get("normative_test", "")
+            if not companion or companion == test or not (root / "tests" / (companion + ".sv")).is_file():
+                errors.append(f"{test}: missing independent normative companion")
         resolution = entry.get("resolution")
         if entry.get("status") == "resolved":
             if not resolution or not re.fullmatch(r"[0-9a-f]{7,40}", str(resolution.get("commit", ""))) \

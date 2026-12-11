@@ -89,7 +89,7 @@ jobs:
         run: |
           mkdir -p results
           status=0
-          python3 tools/run_icarus.py --iverilog-bin "$HOME/icarus/bin" -j "$(nproc)" \
+          python3 tools/run_program_vpi_nightly.py icarus --iverilog-bin "$HOME/icarus/bin" -j "$(nproc)" \
             --json results/icarus.json > results/icarus.log || status=$?
           cat results/icarus.log
           tail -n 1 results/icarus.log >> "$GITHUB_STEP_SUMMARY"
@@ -201,7 +201,7 @@ jobs:
           ccache -z
           ulimit -v 6291456
           status=0
-          python3 tools/run_verilator.py --verilator "$HOME/verilator/bin/verilator" --all \
+          python3 tools/run_program_vpi_nightly.py verilator --verilator "$HOME/verilator/bin/verilator" --all \
             -j "$(nproc)" --json results/verilator.json > results/verilator.log || status=$?
           cat results/verilator.log
           tail -n 1 results/verilator.log >> "$GITHUB_STEP_SUMMARY"
