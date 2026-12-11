@@ -8,6 +8,8 @@ import html
 import json
 from pathlib import Path
 
+from program_vpi_scope import metrics
+
 SIMULATORS = {
     "icarus": "Icarus Verilog", "verilator": "Verilator",
     "kirimasim": "kirimasim", "lyra": "Lyra", "ghost": "Ghost",
@@ -96,11 +98,19 @@ def render(run, coverage, rows, language):
         counts = rows.get(sim)
         descriptions.append(name + ": " + (tr("No result", "欠測") if counts is None else
                             " / ".join(f"{counts[k]:,} {label}" for k, label in zip(DISPLAY_STATUSES, labels))))
+    scoped = any("normative_scope" in run["simulators"][sim] for sim in rows)
+    height = 845 if scoped else 585
+    for sim in rows:
+        s = run["simulators"][sim].get("normative_scope")
+        if s:
+            descriptions.append(f"{SIMULATORS[sim]}: normative {s['numerator']}/{s['denominator']}, "
+                                f"D/O/error/unsupported/missing={metrics(s)}, N/A={len(s['not_applicable'])}"
+                                + ("; incomplete" if not s["complete"] else ""))
     desc = html.escape(stamp + " · Run " + run_id + ". " + ". ".join(descriptions))
     body = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<!-- SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception -->',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="585" viewBox="0 0 880 585" role="img" aria-labelledby="title desc" xml:lang="{language}">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" viewBox="0 0 880 {height}" role="img" aria-labelledby="title desc" xml:lang="{language}">',
         f'<title id="title">{html.escape(title)}</title>', f'<desc id="desc">{desc}</desc>',
         """<style>
 text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
@@ -116,7 +126,7 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 .known { fill: #c7832e; } .unsupported { fill: #5869a5; }
 .contested { fill: #a97a29; } .not_applicable { fill: #a1a8b2; }
 </style>""",
-        '<rect x="1" y="1" width="878" height="583" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>',
+        f'<rect x="1" y="1" width="878" height="{height - 2}" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>',
         text(28, 44, title, "title"), text(28, 67, "kirimasim-tests · IEEE 1800-2023"),
     ]
     for i, (label, value, detail) in enumerate(cards):
@@ -150,7 +160,29 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
                                  "一致には、期待どおりコンパイル時に拒否されたテストも含みます。")),
                  text(47, 546, tr("Contested = verified alternative reading; N/A = tool-specific expectation. Totals include both.",
                                   "解釈保留＝別解釈と一致、適用対象外＝他ツール固有。総数には両方を含みます。")),
-                 "</svg>"])
+                 ])
+    if scoped:
+        body.extend([rect(28, 574, 824, 247, "card", 11),
+                     text(47, 604, tr("Normative test match rate", "規格適合テスト一致率"), "section"),
+                     text(47, 625, tr("Applicable core + 2 independent probes; real unsupported stays in denominator.",
+                                      "適用可能な既存テスト＋独立2件。規格機能の未対応も分母に含みます。")),
+                     text(833, 647, tr("D / O / error / unsupported / missing · N/A",
+                                        "D / O / 異常 / 未対応 / 欠測 · N/A"), "summary", "end")])
+        for i, (sim, name) in enumerate(SIMULATORS.items()):
+            y = 670 + i * 25
+            body.append(text(47, y, name, "row"))
+            s = run["simulators"].get(sim, {}).get("normative_scope") if sim in rows else None
+            if s is None:
+                body.append(text(833, y, tr("No scoped result", "集計なし"), "summary", "end"))
+                continue
+            rate = percent(s["numerator"], s["denominator"]) if s["complete"] else "—"
+            label = f"{s['numerator']:,}/{s['denominator']:,} ({rate})"
+            body.append(text(425, y, label, "summary", "end"))
+            obs = " / ".join(map(str, metrics(s)))
+            body.append(text(833, y, f"{obs} · {len(s['not_applicable'])}", "summary", "end"))
+        body.append(text(47, 809, tr("D/O are interpretation observations, not passes. — = incomplete scope.",
+                                     "D/Oは解釈の観測であり合格ではありません。— は欠測。")))
+    body.append("</svg>")
     return "\n".join(body) + "\n"
 
 

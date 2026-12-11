@@ -45,6 +45,8 @@ import unicodedata
 from pathlib import Path
 
 import suite_stats
+import suite_results
+import program_vpi_scope
 
 ROOT = Path(__file__).resolve().parent.parent
 REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "kurochan001/kirimasim-tests")
@@ -222,8 +224,12 @@ def suite_commit() -> str:
 
 
 def update(directory: Path, results: list[Path], commit: str, run_url: str, time: str,
-           source: str = "nightly") -> dict:
+           source: str = "nightly", scope_dir: Path | None = None) -> dict:
     stats = suite_stats.collect()
+    chosen = program_vpi_scope.policy() if scope_dir is not None else {}
+    core_ids = ({suite_results.test_id(t) for t in suite_results.find_tests()
+                 if suite_results.header(t).get("type") != "formal"}
+                if scope_dir is not None else set())
     run = {
         "time": time,
         "suite_commit": commit,
@@ -240,6 +246,11 @@ def update(directory: Path, results: list[Path], commit: str, run_url: str, time
             print(f"results_history: {path.name}: no runner for this simulator; left out",
                   file=sys.stderr)
             continue
+        scoped = {}
+        if scope_dir is not None and sim in program_vpi_scope.SIMULATORS:
+            observations = program_vpi_scope.read_sidecar(
+                scope_dir / f"{sim}.json", path, result, commit, chosen)
+            scoped = {"normative_scope": program_vpi_scope.score(result, chosen, core_ids, observations)}
         latest = directory / "latest" / f"{sim}.json"
         previous = directory / "latest" / "previous" / f"{sim}.json"
         newest = json.loads(latest.read_text(encoding="utf-8")) if latest.is_file() else None
@@ -257,9 +268,9 @@ def update(directory: Path, results: list[Path], commit: str, run_url: str, time
             print(f"results_history: {path.name}: {time} is before the latest recorded run "
                   f"of {sim} ({newest['time']}); added in the order of time, not compared, "
                   f"and latest/{sim}.json is kept", file=sys.stderr)
-            run["simulators"][sim] = {**summarize(result, None), "earlier_than_latest": True}
+            run["simulators"][sim] = {**summarize(result, None), **scoped, "earlier_than_latest": True}
             continue
-        run["simulators"][sim] = summarize(result, base["tests"] if base else None)
+        run["simulators"][sim] = {**summarize(result, base["tests"] if base else None), **scoped}
         if newest and not again:
             save_json(previous, newest)
         save_json(latest, {"name": result["name"], "version": result["version"], "time": time,
@@ -267,6 +278,7 @@ def update(directory: Path, results: list[Path], commit: str, run_url: str, time
                            **({"run_url": run_url} if run_url else {}),
                            **({"source": source} if source != "nightly" else {}),
                            "tests": {t: r["status"] for t, r in result["tests"].items()},
+                           **scoped,
                            **({"special_results": special_results(result)}
                               if special_results(result) else {})})
     runs = prune(directory)
@@ -739,6 +751,46 @@ def scope_note(info: dict, language: str) -> str:
         "履歴の総数・分母は維持し、READMEの進捗図では別区分で表示します。")
 
 
+def normative_table(infos: list[dict], language: str) -> str:
+    """A separately labelled applicable test-count rate, not requirement coverage."""
+    if not any("normative_scope" in info for info in infos):
+        return ""
+    tr = lambda en, ja: localized(language, en, ja)
+    lines = [tr("### Normative test match rate (separate from historical totals)",
+                "### 規格適合テスト一致率（従来集計とは別）"), "",
+             tr("The denominator includes applicable core tests and the independent scalar/array "
+                "VPI probes; unsupported normative tests remain applicable. Only explicitly "
+                "designated interpretation probes and tool-specific N/A are excluded. "
+                "Missing evidence withholds the rate. Historical Match above is unchanged. "
+                "D/O are observations, not normative passes. See the "
+                "[interpretation ledger](https://github.com/kurochan001/kirimasim-tests/blob/main/coverage/interpretation-splits.json).",
+                "分母には適用可能な既存テストと独立した scalar/array VPI 検証を含み、"
+                "規格機能の未対応は除きません。指定された解釈保留テストと他ツール固有 N/A "
+                "のみ除外します。欠測時は率を表示しません。従来の一致数・率は変更しません。"
+                "D/O は観測であり規格上の合格ではありません。"
+                "[解釈台帳](https://github.com/kurochan001/kirimasim-tests/blob/main/coverage/interpretation-splits.json)参照。"), "",
+             tr("| Simulator | Normative match | Normative differ / known / unsupported / missing | D / O / error / unsupported / missing | N/A |",
+                "| シミュレータ | 規格適合一致 | 不一致 / 既知 / 未対応 / 欠測 | D / O / 異常 / 未対応 / 欠測 | N/A |"),
+             "| --- | ---: | --- | --- | ---: |"]
+    for info in infos:
+        s = info.get("normative_scope")
+        if s is None:
+            lines.append(f"| {info['name']} | — | — | — | — |")
+            continue
+        count = s["counts"]
+        rate = (percent(s["numerator"], s["denominator"])
+                if s["complete"] and s["denominator"] else "—")
+        values = " / ".join(str(count[k]) for k in ("fail", "known", "unsupported", "not_run"))
+        obs = " / ".join(map(str, program_vpi_scope.metrics(s)))
+        lines.append(f"| {info['name']} | {s['numerator']}/{s['denominator']} ({rate}) | "
+                     f"{values} | {obs} | {len(s['not_applicable'])} |")
+    lines += ["", tr("D = diagram-oriented observation; O = actual-owner-oriented observation. "
+                      "Per-probe verdicts and fingerprints are in history.json and latest/*.json.",
+                      "D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。"
+                      "個別の判定と指紋は history.json と latest/*.json にあります。")]
+    return "\n".join(lines)
+
+
 def latest_table(run: dict, language: str = "en") -> str:
     lines = [localized(language,
              "| Simulator | Version | Match | Differ | Known differences | Unsupported | Since the previous run |",
@@ -751,7 +803,8 @@ def latest_table(run: dict, language: str = "en") -> str:
                      f"{c['unsupported']} | "
                      f"{change_text(info['changes'], language, info.get('earlier_than_latest', False))} |")
     note = scope_note(run["simulators"].get("ghost", {}), language)
-    return "\n".join(lines) + ("\n\n" + note if note else "")
+    scoped = normative_table(list(run["simulators"].values()), language)
+    return "\n".join(lines) + ("\n\n" + note if note else "") + ("\n\n" + scoped if scoped else "")
 
 
 def latest_results_table(runs: list[dict], language: str = "en") -> str:
@@ -767,9 +820,11 @@ def latest_results_table(runs: list[dict], language: str = "en") -> str:
             f"| {commit_link(run['suite_commit'])} | {run.get('source', 'nightly')} "
             f"| {counts['pass']} ({percent(counts['pass'], ran(info))}) | {counts['fail']} "
             f"| {counts['known']} | {counts['unsupported']} |")
-    ghost = latest_snapshots(runs).get("ghost")
+    latest = latest_snapshots(runs)
+    ghost = latest.get("ghost")
     note = scope_note(ghost[1], language) if ghost else ""
-    return "\n".join(lines) + ("\n\n" + note if note else "")
+    scoped = normative_table([info for _, info in latest.values()], language)
+    return "\n".join(lines) + ("\n\n" + note if note else "") + ("\n\n" + scoped if scoped else "")
 
 
 def changes_section(run: dict, language: str = "en") -> str:
@@ -983,6 +1038,7 @@ def main() -> int:
                          "(default: now)")
     up.add_argument("--source", choices=("nightly", "local"), default="nightly",
                     help="origin of this run (default: nightly)")
+    up.add_argument("--scope-dir", type=Path, help="current-attempt program VPI receipts")
     up.add_argument("results", nargs="+", type=Path, help="--json files of the runners")
     rd = sub.add_parser("render", help="draw the charts and the report again")
     rd.add_argument("--history", type=Path, required=True, help="directory of the history")
@@ -993,7 +1049,7 @@ def main() -> int:
         return 0
     time = args.time or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     run = update(args.history, args.results, args.suite_commit or suite_commit(),
-                 args.run_url, time, args.source)
+                 args.run_url, time, args.source, args.scope_dir)
     sys.stdout.write(summary(run))
     sys.stdout.write("\n<details>\n<summary>日本語</summary>\n\n" + summary(run, "ja")
                      + "\n</details>\n")

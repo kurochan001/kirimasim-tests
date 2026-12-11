@@ -98,6 +98,15 @@ jobs:
             exit 1
           fi
 
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f results/icarus.json ]; then
+            python3 tools/run_program_vpi.py --simulator icarus \
+              --primary results/icarus.json --output results/program-vpi/icarus.json \
+              --suite-commit "$GITHUB_SHA" --bin "$HOME/icarus/bin"
+          fi
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}
         with:
@@ -218,6 +227,15 @@ jobs:
           path: ~/.ccache
           key: ccache-verilator-master-ubuntu-24.04-${{ github.run_id }}-${{ github.run_attempt }}
 
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f results/verilator.json ]; then
+            python3 tools/run_program_vpi.py --simulator verilator \
+              --primary results/verilator.json --output results/program-vpi/verilator.json \
+              --suite-commit "$GITHUB_SHA" --exe "$HOME/verilator/bin/verilator"
+          fi
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}
         with:
@@ -317,6 +335,15 @@ jobs:
             random-results/
             random-cross.log
           if-no-files-found: warn
+
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f results/kirimasim.json ]; then
+            python3 tools/run_program_vpi.py --simulator kirimasim \
+              --primary results/kirimasim.json --output results/program-vpi/kirimasim.json \
+              --suite-commit "$GITHUB_SHA"
+          fi
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}
@@ -526,6 +553,15 @@ jobs:
             --json results/lyra.json | tee -a "$GITHUB_STEP_SUMMARY"
           cp shards/*.log results/
 
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f results/lyra.json ]; then
+            python3 tools/run_program_vpi.py --simulator lyra \
+              --primary results/lyra.json --output results/program-vpi/lyra.json \
+              --suite-commit "$GITHUB_SHA"
+          fi
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: results-lyra
@@ -697,6 +733,24 @@ jobs:
             exit 1
           fi
 
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_EXECUTABLE: ${{ secrets.GHOST_EXECUTABLE }}
+        run: |
+          if [ -f results/ghost.json ]; then
+            status=0
+            python3 tools/run_program_vpi.py --simulator ghost \
+              --primary results/ghost.json --output results/program-vpi/ghost.json \
+              --suite-commit "$GITHUB_SHA" --exe "simulator/$PRIVATE_EXECUTABLE" \
+              --profile "$RUNNER_TEMP/ghost-profile.json" --include simulator/include \
+              > "$RUNNER_TEMP/ghost-program-vpi.log" 2>&1 || status=$?
+            if [ "$status" -ne 0 ]; then
+              echo "::error::The program VPI receipt was not produced; raw diagnostics stay private."
+              exit 1
+            fi
+          fi
+
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}
         with:
@@ -739,7 +793,7 @@ jobs:
             echo "::error::No simulator produced results."
             exit 1
           fi
-          python3 tools/results_history.py update --history history \
+          python3 tools/results_history.py update --history history --scope-dir results/program-vpi \
             --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             "${files[@]}" >> "$GITHUB_STEP_SUMMARY"
 

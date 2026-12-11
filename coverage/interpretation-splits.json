@@ -2111,7 +2111,13 @@
         "en": "Keep the four requirements unmapped pending clarification of the diagram’s application to connected ports."
       },
       "status": "unresolved",
-      "resolution": null
+      "resolution": null,
+      "scoring": {
+        "policy": "interpretation_only",
+        "normative_probe": "ch37/program_vpi/scalar",
+        "diagram_profile": "D",
+        "ownership_profile": "O"
+      }
     },
     {
       "test": "ch37/test_vpi_program_array_interface_port_relation",
@@ -2142,7 +2148,13 @@
         "en": "Keep the four requirements unmapped pending clarification of the diagram’s application to connected ports."
       },
       "status": "unresolved",
-      "resolution": null
+      "resolution": null,
+      "scoring": {
+        "policy": "interpretation_only",
+        "normative_probe": "ch37/program_vpi/array",
+        "diagram_profile": "D",
+        "ownership_profile": "O"
+      }
     }
   ]
 }

@@ -1,0 +1,15 @@
+HDL 01 01 10
+physical lookup=1
+interface port type=1
+io declarations=1
+lowconn ref obj=1
+iodecl expr ref obj=1
+port actual type=1
+iodecl actual type=1
+port actual identity=1
+iodecl actual identity=1
+both paths same actual=1
+shared actual same=1
+distinct actual unequal=1
+actual owner is module=1
+array elements identity and owner=1
