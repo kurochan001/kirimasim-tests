@@ -7,6 +7,7 @@ import datetime as dt
 import html
 import json
 from pathlib import Path
+import re
 
 from program_vpi_scope import metrics
 
@@ -16,6 +17,13 @@ SIMULATORS = {
 }
 STATUSES = ("pass", "fail", "known", "unsupported")
 DISPLAY_STATUSES = (*STATUSES, "contested", "not_applicable")
+# Each simulator row is this many pixels high: the name and counts, the bar
+# and a line with the version, commit and time of the results.
+ROW = 58
+JST = dt.timezone(dt.timedelta(hours=9))
+RELEASE = re.compile(r"(\d+(?:\.\d+)+)(?: (\(devel\)|devel))?")
+COMMIT = re.compile(r"\(commit ([0-9a-f]{7,40})\)|-g([0-9a-f]{7,40})\b")
+BUILD = re.compile(r"^private build ([0-9a-f]{7,64})$")
 LABELS = {
     "en": ("Match", "Differ", "Known", "Unsupported", "Contested", "N/A"),
     "ja": ("一致", "不一致", "既知の差異", "未対応", "解釈保留", "適用対象外"),
@@ -31,6 +39,57 @@ def display_counts(run, sim, counts):
     return {**counts, "known": counts["known"] - contested,
             "unsupported": counts["unsupported"] - na,
             "contested": contested, "not_applicable": na}
+
+
+def jst(value):
+    """Return an ISO 8601 time as `YYYY-MM-DD HH:MM JST`, or None."""
+    try:
+        time = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if time.tzinfo is None:
+        time = time.replace(tzinfo=dt.timezone.utc)
+    return time.astimezone(JST).strftime("%Y-%m-%d %H:%M") + " JST"
+
+
+def describe(version, updated, language):
+    """One line naming a simulator's release, commit or build and results time.
+
+    The release is the first dotted number of the version string (with
+    `devel`), the commit the hash after `commit` or a `git describe` `-g`,
+    cut to 12 digits. Ghost records only the hash of its private build. A
+    version in another form is shown as it is."""
+    ja = language == "ja"
+    version = " ".join(str(version or "").split())
+    parts = []
+    build = BUILD.match(version)
+    if build:
+        parts.append(("非公開ビルド " if ja else "private build ") + build.group(1)[:12])
+    else:
+        release, commit = RELEASE.search(version), COMMIT.search(version)
+        if release:
+            parts.append(" ".join(filter(None, release.groups())))
+        if commit:
+            parts.append(("コミット " if ja else "commit ") + (commit.group(1) or commit.group(2))[:12])
+        if not parts and version:
+            parts.append(version if len(version) <= 60 else version[:59] + "…")
+    if updated:
+        parts.append(("結果の更新 " if ja else "results updated ") + updated)
+    return " · ".join(parts)
+
+
+def details(paths, run):
+    """Version and results time of each simulator from this run's artifacts."""
+    found = {}
+    for path in paths:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        found[data["simulator"]] = {"version": data.get("version"),
+                                    "updated": jst(data.get("generated_at"))}
+    for sim, entry in run["simulators"].items():
+        item = found.setdefault(sim, {"version": None, "updated": None})
+        item["version"] = item["version"] or entry.get("version")
+        item["updated"] = item["updated"] or jst(run["time"])
+    return found
 
 
 def snapshot(history, run_url, simulators):
@@ -59,8 +118,9 @@ def snapshot(history, run_url, simulators):
     return run, coverage, rows
 
 
-def render(run, coverage, rows, language):
+def render(run, coverage, rows, language, info=None):
     ja = language == "ja"
+    info = info or {}
 
     def tr(en, jp):
         return jp if ja else en
@@ -77,11 +137,7 @@ def render(run, coverage, rows, language):
 
     registered = coverage["registered"]
     title = tr("SystemVerilog conformance progress", "SystemVerilog 適合性テストの進捗")
-    time = dt.datetime.fromisoformat(run["time"].replace("Z", "+00:00"))
-    if time.tzinfo is None:
-        time = time.replace(tzinfo=dt.timezone.utc)
-    jst = time.astimezone(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")
-    stamp = f'{jst} JST · {tr("suite", "スイート")} {run["suite_commit"][:8]}'
+    stamp = f'{tr("published", "公開")} {jst(run["time"])} · {tr("suite", "スイート")} {run["suite_commit"][:8]}'
     run_id = run["run_url"].rstrip("/").rsplit("/", 1)[-1]
     cards = [
         (tr("Suite inventory", "収録テスト"), f'{run["tests"]:,}',
@@ -94,14 +150,18 @@ def render(run, coverage, rows, language):
     labels = LABELS[language]
     rows = {sim: display_counts(run, sim, counts) for sim, counts in rows.items()}
     descriptions = [f"{label}: {value} ({detail})" for label, value, detail in cards]
+    lines = {sim: describe(info[sim]["version"], info[sim]["updated"], language)
+             for sim in rows if sim in info}
     for sim, name in SIMULATORS.items():
         counts = rows.get(sim)
-        descriptions.append(name + ": " + (tr("No result", "欠測") if counts is None else
-                            " / ".join(f"{counts[k]:,} {label}" for k, label in zip(DISPLAY_STATUSES, labels))))
+        descriptions.append(name + (f" ({lines[sim]})" if lines.get(sim) else "") + ": "
+                            + (tr("No result", "欠測") if counts is None else
+                               " / ".join(f"{counts[k]:,} {label}" for k, label in zip(DISPLAY_STATUSES, labels))))
     scoped = any("normative_scope" in run["simulators"][sim] for sim in rows)
-    # The layout was drawn for five simulators; each further one adds a row
-    # of 41 pixels to the results and one of 25 to the normative rates.
-    extra = 41 * (len(SIMULATORS) - 5)
+    # The layout was drawn for five simulator rows of 41 pixels; the rows are
+    # now ROW pixels high, and each further simulator adds one of them to the
+    # results and a row of 25 pixels to the normative rates.
+    extra = ROW * len(SIMULATORS) - 41 * 5
     scope_extra = 25 * (len(SIMULATORS) - 5)
     height = (845 + extra + scope_extra) if scoped else (585 + extra)
     for sim in rows:
@@ -124,6 +184,8 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 .label, .row { font-size: 15px; font-weight: 650; }
 .summary { font-size: 13px; font-weight: 600; }
 .sub { font-size: 14px; fill: #405871; }
+.meta { font-size: 12.5px; fill: #52677f; }
+.rule { stroke: #e3e9f1; stroke-width: 1; }
 .card { fill: #fff; stroke: #cad8e8; }
 .track { fill: #e1e7ef; }
 .pass { fill: #18796b; } .fail { fill: #ae442d; }
@@ -141,9 +203,15 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
                  text(47, 240, tr("Nightly simulation results", "Nightly のシミュレーション結果"), "section"),
                  text(47, 263, stamp + " · Run " + run_id)])
     for i, (sim, name) in enumerate(SIMULATORS.items()):
-        y = 287 + 41 * i
+        y = 287 + ROW * i
         counts = rows.get(sim)
+        if i:
+            # A thin rule between rows, halfway between the previous row's
+            # version line and this row's name.
+            body.append(f'<line x1="47" y1="{y - 17}" x2="833" y2="{y - 17}" class="rule"/>')
         body.extend([text(47, y, name, "row"), rect(47, y + 6, 786, 9, "track", 4)])
+        if lines.get(sim):
+            body.append(text(47, y + 31, lines[sim], "meta"))
         if counts is None:
             body.append(text(833, y, tr("No result in this run", "今回の結果なし（欠測）"), "summary", "end"))
             continue
@@ -201,11 +269,12 @@ def main():
     if len(simulators) != len(set(simulators)):
         raise ValueError("Duplicate simulator artifacts")
     run, coverage, rows = snapshot(args.history, args.run_url, set(simulators))
+    info = details(args.results, run)
     charts = args.history / "charts"
     charts.mkdir(parents=True, exist_ok=True)
     for language in ("en", "ja"):
         (charts / f"suite-progress.{language}.svg").write_text(
-            render(run, coverage, rows, language), encoding="utf-8")
+            render(run, coverage, rows, language, info), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -18,7 +18,7 @@ SystemVerilog.
 
 [![Requirements with tests and Nightly execution evidence, plus simulator verdicts](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
 
-This chart is regenerated on every published Nightly from that run's suite inventory, requirement coverage and simulator results. Missing simulator results are marked explicitly; older runs are not substituted. The date and suite commit in the chart identify the snapshot. [Nightly requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.en.md) · [Nightly results and workflow link](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [Saved execution evidence](docs/behavior-coverage-summary.en.md)
+This chart is regenerated on every published Nightly from that run's suite inventory, requirement coverage and simulator results. Missing simulator results are marked explicitly; older runs are not substituted. The publication time and suite commit in the chart identify the snapshot. Under each simulator's bar are its version, the commit it was built from (for Ghost, the hash of its private build) and the time its job wrote the results. [Nightly requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.en.md) · [Nightly results and workflow link](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [Saved execution evidence](docs/behavior-coverage-summary.en.md)
 
 This README describes the suite as it is now; records of earlier work and
 measurements are in the [history](docs/history.md).

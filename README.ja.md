@@ -16,7 +16,7 @@ IEEE 1800-2023 SystemVerilogのシミュレーションの意味論を確認す�
 
 [![テストを対応付けた要求とNightlyの実行証跡、各シミュレータの結果](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.ja.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
 
-Nightlyの公開ごとに、その回のテスト収録数・要求カバレッジ・シミュレータ結果から図を自動生成します。欠測は明示し、過去の結果で補いません。図の日付とスイートのコミットで測定回を識別できます。[Nightlyの要求カバレッジ](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.md) · [Nightlyの結果と実行リンク](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [保存済みの実行証跡](docs/behavior-coverage-summary.md)
+Nightlyの公開ごとに、その回のテスト収録数・要求カバレッジ・シミュレータ結果から図を自動生成します。欠測は明示し、過去の結果で補いません。図の公開日時とスイートのコミットで測定回を識別できます。各シミュレータの棒の下には、その版、ビルドしたコミット（Ghostは非公開ビルドのハッシュ）、ジョブが結果を書いた日時を示します。[Nightlyの要求カバレッジ](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.md) · [Nightlyの結果と実行リンク](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [保存済みの実行証跡](docs/behavior-coverage-summary.md)
 
 このREADMEには現時点の情報だけを載せます。以前の作業の記録や測定は[履歴](docs/history.ja.md)にあります。
 [資料一覧](docs/README.ja.md)から、ガイド・生成レポート・過去の記録の日英両版を辿れます。

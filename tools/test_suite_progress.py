@@ -77,6 +77,44 @@ class SuiteProgressTests(unittest.TestCase):
         self.assertIn("6/10", svg)
         self.assertIn("9/9", svg)
 
+    def test_versions_commits_and_results_times(self):
+        cases = {
+            "Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38)":
+                "14.0 (devel) · commit a784aa38",
+            "Verilator 5.055 devel rev v5.054-597-gd1a2eb2c": "5.055 devel · commit d1a2eb2c",
+            "kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0":
+                "0.6.1 · commit da750929b696",
+            "Lyra (commit e24a87f628dd)": "commit e24a87f628dd",
+            "private build f369fbcfe717461037662fcee853d64e772348a8a6147df3eaff503bb651ee16":
+                "private build f369fbcfe717",
+            "xezim version 0.11.7 (commit d79a26a4fd0f)": "0.11.7 · commit d79a26a4fd0f",
+            "Some Simulator build 7": "Some Simulator build 7",
+        }
+        for version, line in cases.items():
+            with self.subTest(version=version):
+                self.assertEqual(suite_progress.describe(version, None, "en"), line)
+        self.assertEqual(
+            suite_progress.describe("Lyra (commit e24a87f628dd)", "2026-12-11 19:32 JST", "ja"),
+            "コミット e24a87f628dd · 結果の更新 2026-12-11 19:32 JST")
+
+    def test_rows_show_each_artifacts_version_and_time(self):
+        self.run["simulators"]["kirimasim"]["version"] = "kirimasim 0.6.1 (commit da750929b696)"
+        self.write()
+        artifact = self.history / "kirimasim.json"
+        artifact.write_text(json.dumps({
+            "simulator": "kirimasim", "version": "kirimasim 0.6.2 (commit 0123456789ab)",
+            "generated_at": "2026-12-10T10:55:18.288897+00:00", "tests": {}}), encoding="utf-8")
+        run, coverage, rows = suite_progress.snapshot(self.history, self.url, {"kirimasim"})
+        info = suite_progress.details([artifact], run)
+        svg = suite_progress.render(run, coverage, rows, "en", info)
+        ET.fromstring(svg)
+        self.assertIn("0.6.2 · commit 0123456789ab · results updated 2026-12-10 19:55 JST", svg)
+        self.assertNotIn("da750929b696", svg)
+        # Without the artifact's time, the run's time stands in for it.
+        info = suite_progress.details([], run)
+        svg = suite_progress.render(run, coverage, rows, "ja", info)
+        self.assertIn("0.6.1 · コミット da750929b696 · 結果の更新 2026-12-11 04:30 JST", svg)
+
 
 if __name__ == "__main__":
     unittest.main()
