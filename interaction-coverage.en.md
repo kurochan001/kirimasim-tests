@@ -6,9 +6,9 @@
 
 This report is only for registered finite models. The coverage of the requirements and the combination of all languages is not the same. The coverage on the plan and the confirmation of the pass based on the execution result are divided. The existing test is not reduced. A reduction in selected case count is not a measured reduction in runtime.
 
-For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/interaction-verification.en.md).
+For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/interaction-verification.en.md).
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/c1bfecce95a5f86a33f96e29dafc633d0670cded/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build 03491499452e.
-- Execution timestamp: 2026-12-10T09:02:10.668681+00:00.
+- Environment: private build f369fbcfe717.
+- Execution timestamp: 2026-12-11T11:09:16.855451+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1478-g7a93fe4a).
-- Execution timestamp: 2026-12-10T08:37:11.422132+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38).
+- Execution timestamp: 2026-12-11T10:32:03.553438+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-10T09:09:58.067132+00:00.
+- Environment: kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-11T10:55:18.288897+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -4087,8 +4087,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit 2c25f65a358b).
-- Execution timestamp: 2026-12-10T10:50:47.533681+00:00.
+- Environment: Lyra (commit e24a87f628dd).
+- Execution timestamp: 2026-12-11T11:48:46.931570+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4343,7 +4343,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=25, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=25, stale=0, not_run=0.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
@@ -4545,10 +4545,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 7/8.
   - Case statuses: pass=65, fail=1, known=0, unsupported=0, stale=0, not_run=0.
 - gate_array_connection:
-  - The confirmed combination of the 2 factor: 0/278.
-  - The confirmed combination of the 3 factor: 0/135.
-  - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=51, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 254/278.
+  - The confirmed combination of the 3 factor: 106/135.
+  - Mandatory case: 5/6.
+  - Case statuses: pass=39, fail=0, known=0, unsupported=12, stale=0, not_run=0.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 463/463.
   - Mandatory case: 9/9.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-588-ga4fe5428.
-- Execution timestamp: 2026-12-10T09:20:28.557240+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-597-gd1a2eb2c.
+- Execution timestamp: 2026-12-11T12:42:31.032613+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5155,10 +5155,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 3/7.
   - Case statuses: pass=21, fail=0, known=11, unsupported=0, stale=0, not_run=0.
 - assertion_control:
-  - The confirmed combination of the 2 factor: 210/221.
-  - The confirmed combination of the 3 factor: 28/31.
-  - Mandatory case: 5/8.
-  - Case statuses: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 116/221.
+  - The confirmed combination of the 3 factor: 14/31.
+  - Mandatory case: 1/8.
+  - Case statuses: pass=14, fail=0, known=17, unsupported=0, stale=0, not_run=0.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 99/99.
   - The confirmed combination of the 3 factor: 70/70.

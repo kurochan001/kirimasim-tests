@@ -66245,8 +66245,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build 03491499452e",
-      "generated_at": "2026-12-10T09:02:10.668681+00:00",
+      "version": "private build f369fbcfe717",
+      "generated_at": "2026-12-11T11:09:16.855451+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -69865,8 +69865,8 @@
     {
       "source": "results/icarus.json",
       "simulator": "icarus",
-      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1478-g7a93fe4a)",
-      "generated_at": "2026-12-10T08:37:11.422132+00:00",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38)",
+      "generated_at": "2026-12-11T10:32:03.553438+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -73485,8 +73485,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.6.1 (commit 2fc029a533d9), built with GNU 13.3.0",
-      "generated_at": "2026-12-10T09:09:58.067132+00:00",
+      "version": "kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0",
+      "generated_at": "2026-12-11T10:55:18.288897+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -77105,8 +77105,8 @@
     {
       "source": "results/lyra.json",
       "simulator": "lyra",
-      "version": "Lyra (commit 2c25f65a358b)",
-      "generated_at": "2026-12-10T10:50:47.533681+00:00",
+      "version": "Lyra (commit e24a87f628dd)",
+      "generated_at": "2026-12-11T11:48:46.931570+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -78647,9 +78647,9 @@
         "udp_array_strength": {
           "case_statuses": {
             "pass": 0,
-            "fail": 25,
+            "fail": 0,
             "known": 0,
-            "unsupported": 0,
+            "unsupported": 25,
             "stale": 0,
             "not_run": 0
           },
@@ -78666,12 +78666,12 @@
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "fail",
-            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "fail"
+            "tests/gen/ch29/test_gen_cross_udp_1_andnot_default_strong_down_down_scalar.sv": "unsupported",
+            "tests/gen/ch29/test_gen_cross_udp_129_ornot_weak_strong_pull_up_up_vector.sv": "unsupported",
+            "tests/gen/ch29/test_gen_cross_udp_65_andnot_strong_weak_pull_down_up_vector.sv": "unsupported",
+            "tests/gen/ch29/test_gen_cross_udp_33_ornot_pull_strong_up_down_scalar.sv": "unsupported",
+            "tests/gen/ch29/test_gen_cross_udp_32_andnot_pull_weak_up_up_scalar.sv": "unsupported",
+            "tests/gen/ch29/test_gen_cross_udp_64_ornot_default_weak_down_down_vector.sv": "unsupported"
           },
           "provenance_problem": "",
           "complete": false
@@ -79950,32 +79950,32 @@
         },
         "gate_array_connection": {
           "case_statuses": {
-            "pass": 0,
-            "fail": 51,
+            "pass": 39,
+            "fail": 0,
             "known": 0,
-            "unsupported": 0,
+            "unsupported": 12,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 254,
               "total": 278,
-              "missing": 278
+              "missing": 24
             },
             "3": {
-              "passed": 0,
+              "passed": 106,
               "total": 135,
-              "missing": 135
+              "missing": 29
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch28/test_gen_cross_gatearray_and_down_whole_down_whole_down_scalar_none_known.sv": "fail",
-            "tests/gen/ch28/test_gen_cross_gatearray_bufif1_up_whole_up_concat_vector_three_x.sv": "fail",
-            "tests/gen/ch28/test_gen_cross_gatearray_nmos_offset_part_scalar_vector_three_z.sv": "fail",
-            "tests/gen/ch28/test_gen_cross_gatearray_not_up_concat_whole_up_none_two_x.sv": "fail",
-            "tests/gen/ch28/test_gen_cross_gatearray_xnor_offset_concat_concat_vector_one_z.sv": "fail",
-            "tests/gen/ch28/test_gen_cross_gatearray_and_up_part_scalar_vector_two_known.sv": "fail"
+            "tests/gen/ch28/test_gen_cross_gatearray_and_down_whole_down_whole_down_scalar_none_known.sv": "pass",
+            "tests/gen/ch28/test_gen_cross_gatearray_bufif1_up_whole_up_concat_vector_three_x.sv": "pass",
+            "tests/gen/ch28/test_gen_cross_gatearray_nmos_offset_part_scalar_vector_three_z.sv": "unsupported",
+            "tests/gen/ch28/test_gen_cross_gatearray_not_up_concat_whole_up_none_two_x.sv": "pass",
+            "tests/gen/ch28/test_gen_cross_gatearray_xnor_offset_concat_concat_vector_one_z.sv": "pass",
+            "tests/gen/ch28/test_gen_cross_gatearray_and_up_part_scalar_vector_two_known.sv": "pass"
           },
           "provenance_problem": "",
           "complete": false
@@ -80725,8 +80725,8 @@
     {
       "source": "results/verilator.json",
       "simulator": "verilator",
-      "version": "Verilator 5.055 devel rev v5.054-588-ga4fe5428",
-      "generated_at": "2026-12-10T09:20:28.557240+00:00",
+      "version": "Verilator 5.055 devel rev v5.054-597-gd1a2eb2c",
+      "generated_at": "2026-12-11T12:42:31.032613+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -83864,34 +83864,34 @@
         },
         "assertion_control": {
           "case_statuses": {
-            "pass": 28,
+            "pass": 14,
             "fail": 0,
-            "known": 3,
+            "known": 17,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 210,
+              "passed": 116,
               "total": 221,
-              "missing": 11
+              "missing": 105
             },
             "3": {
-              "passed": 28,
+              "passed": 14,
               "total": 31,
-              "missing": 3
+              "missing": 17
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv": "pass",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail.sv": "known",
             "tests/gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail.sv": "known",
             "tests/gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass.sv": "known",
             "tests/gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail.sv": "pass",
-            "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv": "pass",
+            "tests/gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail.sv": "known",
             "tests/gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass.sv": "known",
-            "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "pass",
-            "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "pass"
+            "tests/gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail.sv": "known",
+            "tests/gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass.sv": "known"
           },
           "provenance_problem": "",
           "complete": false
