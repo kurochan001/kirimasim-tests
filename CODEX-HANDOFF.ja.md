@@ -2,6 +2,28 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
+## 2026-12-11 — program/interface の VPI 検証（最優先でここから再開）
+
+所有者の指示により [#135](https://github.com/kurochan001/kirimasim-tests/issues/135) と [#136](https://github.com/kurochan001/kirimasim-tests/issues/136) を実装し、[#137](https://github.com/kurochan001/kirimasim-tests/issues/137) の規格団体への正式提出は将来課題として保留します。新たな指示なしに IEEE／Accellera への連絡や Mantis への起票を行わないでください。実装は main に push 済みの [`7850faa3`](https://github.com/kurochan001/kirimasim-tests/commit/7850faa37f7562281d2752f1292a1e0cf730fb5a) です。この引き継ぎの記録時点では [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/48734891334) が実行中です。新規プローブの実機結果と新 Nightly の結果はまだ確認していません。
+
+### 実装内容
+
+- 元の scalar/array 関係図テスト2本と期待値を維持します。未解決の解釈台帳に解釈専用の集計方針と独立した対照プローブを追加しました。D は関係図に沿った完全一致の観測、O は実体の所有関係に沿った完全一致の観測です。どちらも規格上の合格とはしません。誤った HDL 値・所有関係・クラッシュ・時間切れ・その他の予期しない出力は異常として残し、未対応を合格にしません。
+- [`tests/ch37/program_vpi/scalar.sv`](tests/ch37/program_vpi/scalar.sv)、[`array.sv`](tests/ch37/program_vpi/array.sv)、期待値と[共有Cプローブ](tests/ch37/program_vpi/probe.c)を追加しました。program の名前付き Port／IODecl、interface-port の型、LowConn／Expr → RefObj → Actual、`vpi_compare_objects` による同一性、共有実体と別実体の区別、実体の module 所有、配列要素を独立に確認します。HDL 値で実体とデコイを区別し、program の最後の initial が終了する前に観測します。既存の直接インスタンス化の拒否テストと実体所有のテストは変更していません。
+- [`tools/run_program_vpi.py`](tools/run_program_vpi.py) が各 Nightly ジョブの同一ビルドで4件の専用プローブを検証します。証跡は `results/program-vpi/<simulator>.json` に分け、従来の JSON の glob には混ぜません。元の JSON、スイートのコミット、チェッカーと入力の指紋を照合し、Ghost では非公開バイナリとプロファイルのハッシュも確認します。生の非公開診断、パス、識別情報は公開しません。現行の kirimasim／Lyra ランナーは C VPI を明示的に実行対象外とするため、同じ実行の元の2件のスキップ記録から対応可否を判定し、実行したとは報告しません。
+- [`tools/program_vpi_scope.py`](tools/program_vpi_scope.py)、`results_history.py`、`suite_progress.py` で、従来の履歴・一致率と別に適用可能な規格適合テストの一致率を日英レポートと README SVG に出します。新しい分母は指定の解釈専用2件と他ツール固有の Icarus `$simtime()` を適用対象外とし、独立プローブ2件を含めます。規格機能の未対応は分母に残し、欠測があれば率は表示しません。要求カバレッジとは別の指標です。他の未解決の解釈と §37.9 の4要求は変更しません。
+- 独立プローブは現時点で `test_*.sv` の自動収集対象外に置き、Nightly の専用チェッカーから明示的に実行します。既存のカタログ・汎用ランナーのハッシュ・保存済みの証跡を壊さず、未レビューの要求対応付けを追加しないためです。従来のスイート総数は 23,130 本のままです。自動収集対象への昇格は所有者の集計方針に沿い、必要な生成物と指紋をすべて更新したうえで行います。未実行のテストを要求確認済みにしないでください。
+
+### 次に行うこと（#135／#136 をクローズする前に必要）
+
+1. main の現在のコミットと最新 Check を確認します。`python3 -m unittest discover -s tools -p 'test_program_vpi_scope.py' -v` と全 Check を実行し、VPI のセレクターを IEEE 1800-2023 の公開規格の定義と照合します。特定ツールの挙動だけを規範とはしません。
+2. 固定した同じビルドと主実行 JSON で専用チェッカーを動かします。Icarus の例: `python3 tools/run_program_vpi.py --simulator icarus --bin /path/to/iverilog/bin --primary results/icarus.json --output results/program-vpi/icarus.json --suite-commit "$(git rev-parse HEAD)"`。Verilator は `--simulator verilator --exe /path/to/verilator --seed 1`、Ghost は `--simulator ghost --exe <private executable> --profile <private profile> --include <private include directory>` を指定します。主実行 JSON は同じチェックアウト・ビルド・プロファイルのものを使います。匿名化済み判定と実際の指紋を保存し、未対応・不一致・時間切れを調査します。スコア改善だけを理由に期待値を変更しません。
+3. 次の全 Nightly でシミュレータ別証跡、D/O/異常/未対応/欠測、独立した規格適合検証、従来の件数と新しい日英の一致率を確かめます。SVG の妥当性と視認性、欠測の維持、古い履歴の不変も確認します。対応するシミュレータでは失敗したチェック名を確認し、共有／別実体・配列要素の正常／異常対照を実測してください。別ビルドの証跡や古い実行結果を混ぜません。
+4. 独立プローブが確認する正確な要求 ID をレビューした後に対応付けます。§37.9 の4要求は未解決のままです。#135／#136 に実測記録・CI/Nightly リンクを追加し、受入条件を満たしてからクローズします。シミュレータの不具合 Issue は、独立した規格上の違反を固定ビルドで再現できた場合に限り発行します。program 内の列挙が空であることだけでは起票しません。商用シミュレータとの比較は任意で、ここでは未実測です。
+5. #137 は保留を維持します。公開の資料や Issue に Ghost の非公開識別情報を新たに記載しないでください。
+
+以下は12月6日時点の既存の引き継ぎを履歴として保持したものです。
+
 ## 作業の再開
 
 このリポジトリのルートを Codex で開き、`CODEX-HANDOFF.ja.md` の「次に行うこと」から再開します。
