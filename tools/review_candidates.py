@@ -6,8 +6,8 @@ Usage:
     python3 tools/review_candidates.py --results DIR --output DIR [--source-url URL]
 
 DIR of --results holds latest/<simulator>.json of the results branch, which
-the nightly workflow writes; only icarus, verilator, kirimasim, lyra and ghost
-are read, and a file that does not exist leaves that simulator out. The
+the nightly workflow writes; only icarus, verilator, kirimasim, lyra, ghost and
+xezim are read, and a file that does not exist leaves that simulator out. The
 report, DIR/review-candidates.md in English, DIR/review-candidates.ja.md in
 Japanese and DIR/review-candidates.json, gives the version, the time and the
 suite commit of each result, and these candidates:
@@ -49,9 +49,9 @@ import suite_stats
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_URL = "https://github.com/kurochan001/kirimasim-tests/blob/main"
-SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost")
+SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim")
 NAMES = {"icarus": "Icarus Verilog", "verilator": "Verilator", "kirimasim": "kirimasim",
-         "lyra": "Lyra", "ghost": "Ghost"}
+         "lyra": "Lyra", "ghost": "Ghost", "xezim": "Xezim"}
 # Verilator counts as a release in either token of the interim pin (see
 # suite_stats.VERILATOR_ORACLES): 5.052 for the older tests, 5.054 for the
 # tests added while the pin moves.
@@ -153,7 +153,7 @@ TEXT = {
         "kind": "Kind", "status": "Status",
         "test": "Test", "results": "Results", "clause": "Clause", "tests": "Citing tests",
         "none": "None.",
-        "legend": "Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, G Ghost; "
+        "legend": "Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, G Ghost, X Xezim; "
                   "p pass, f fail, u unsupported, k known, - not run.",
     },
     "ja": {
@@ -176,12 +176,13 @@ TEXT = {
         "kind": "区分", "status": "状態",
         "test": "テスト", "results": "結果", "clause": "条項", "tests": "引用するテスト",
         "none": "なし。",
-        "legend": "結果: I Icarus Verilog、V Verilator、K kirimasim、L Lyra、G Ghost。"
+        "legend": "結果: I Icarus Verilog、V Verilator、K kirimasim、L Lyra、G Ghost、X Xezim。"
                   "p pass、f fail、u unsupported、k known、- 未実行。",
     },
 }
 MARK = {"pass": "p", "fail": "f", "unsupported": "u", "known": "k"}
-LETTER = {"icarus": "I", "verilator": "V", "kirimasim": "K", "lyra": "L", "ghost": "G"}
+LETTER = {"icarus": "I", "verilator": "V", "kirimasim": "K", "lyra": "L", "ghost": "G",
+          "xezim": "X"}
 
 
 def render(language: str, runs: dict, found: dict, clauses: list[dict], source_url: str,

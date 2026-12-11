@@ -15,7 +15,7 @@ import suite_results
 
 ROOT = suite_results.ROOT
 LEDGER = ROOT / "coverage/interpretation-splits.json"
-SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost")
+SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim")
 STATUSES = ("pass", "fail", "known", "unsupported")
 NOT_APPLICABLE = {"ch5/test_tool_system_function_raw_simulation_time": {"icarus"}}
 D_MARKER = "associated interface objects=1 with program owner=1"
@@ -54,6 +54,7 @@ def checker_digest():
     h = hashlib.sha256()
     for name in ("tools/program_vpi_scope.py", "tools/run_program_vpi.py",
                  "tools/run_icarus.py", "tools/run_verilator.py", "tools/run_ghost.py",
+                 "tools/run_xezim.py",
                  "tools/suite_results.py", "tools/normalize_output.py",
                  "coverage/interpretation-splits.json"):
         h.update(name.encode() + b"\0")

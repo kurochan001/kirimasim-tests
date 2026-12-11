@@ -568,6 +568,128 @@ jobs:
           path: results/
           if-no-files-found: error
 
+  # Resolve the latest main of Xezim for each run and record that exact
+  # commit. Xezim's Cargo.toml pins the commit of its xezim-core dependency,
+  # so the commit names the source of the whole build. A build is reused only
+  # for the same commit and is kept in the cache with the C headers of
+  # include/, which the runner builds the VPI applications with. As Lyra's,
+  # the build has a job of its own, so that the tests get the whole time limit
+  # of theirs, and a rerun of the xezim job alone runs the same commit. The
+  # build follows Xezim's own CI: Clang and the LLVM archive tools from
+  # Ubuntu, and the stable Rust toolchain (Xezim needs 1.100 or newer).
+  xezim-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    outputs:
+      sha: ${{ steps.head.outputs.sha }}
+    steps:
+      - name: Find the latest commit of Xezim
+        id: head
+        run: |
+          set -euo pipefail
+          sha=$(git ls-remote --exit-code https://github.com/aionhw/xezim.git refs/heads/main |
+            cut -f1)
+          if [[ ! "$sha" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Could not resolve the latest Xezim main commit."
+            exit 1
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          printf 'Xezim main commit: [%s](https://github.com/aionhw/xezim/commit/%s)\n' \
+            "$sha" "$sha" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Look up a build of the commit
+        id: cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/xezim
+          key: xezim-${{ steps.head.outputs.sha }}-ubuntu-24.04
+          lookup-only: true
+
+      # Cloned with its history, so that the version that xezim -V prints
+      # names the commit and its tag.
+      - name: Build Xezim
+        if: steps.cache.outputs.cache-hit != 'true'
+        env:
+          SHA: ${{ steps.head.outputs.sha }}
+          CC: clang
+          CXX: clang++
+          AR: llvm-ar
+          RANLIB: llvm-ranlib
+        run: |
+          set -euo pipefail
+          sudo apt-get update || echo "::warning::apt-get update failed for some sources"
+          sudo apt-get install -y --no-install-recommends clang llvm
+          rustup toolchain install stable --profile minimal --no-self-update
+          git clone -q --filter=blob:none https://github.com/aionhw/xezim.git "$RUNNER_TEMP/xezim"
+          cd "$RUNNER_TEMP/xezim"
+          git checkout -q --detach "$SHA"
+          cargo +stable build --release --bin xezim
+          mkdir -p "$HOME/xezim/bin"
+          cp target/release/xezim "$HOME/xezim/bin/xezim"
+          cp -r include "$HOME/xezim/include"
+          "$HOME/xezim/bin/xezim" -V
+
+      - name: Save Xezim
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/xezim
+          key: xezim-${{ steps.head.outputs.sha }}-ubuntu-24.04
+
+  # Xezim builds the C file of a DPI test itself, with the first clang on
+  # PATH, which on this runner is clang 18. As in the Verilator job, every
+  # process of the run gets at most 6 GB of address space, so that a test that
+  # takes all the memory fails alone instead of stopping the runner, and the
+  # step stops 15 minutes before the job's limit, so that the upload still
+  # keeps the partial log.
+  xezim:
+    needs: xezim-build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      XEZIM_COMMIT: ${{ needs.xezim-build.outputs.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Restore Xezim
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/xezim
+          key: xezim-${{ env.XEZIM_COMMIT }}-ubuntu-24.04
+          fail-on-cache-miss: true
+
+      - name: Run the suite
+        timeout-minutes: 165
+        run: |
+          mkdir -p results
+          ulimit -v 6291456
+          python3 tools/run_xezim.py --xezim "$HOME/xezim/bin/xezim" \
+            --include "$HOME/xezim/include" --commit "$XEZIM_COMMIT" -j "$(nproc)" \
+            --json results/xezim.json | tee results/xezim.log
+          status=${PIPESTATUS[0]}
+          tail -n 1 results/xezim.log >> "$GITHUB_STEP_SUMMARY"
+          if [ "$status" -gt 1 ] || [ ! -f results/xezim.json ]; then
+            echo "::error::The runner of Xezim ended with status $status and no valid results."
+            exit 1
+          fi
+
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f results/xezim.json ]; then
+            python3 tools/run_program_vpi.py --simulator xezim \
+              --exe "$HOME/xezim/bin/xezim" --include "$HOME/xezim/include" \
+              --primary results/xezim.json --output results/program-vpi/xezim.json \
+              --suite-commit "$GITHUB_SHA"
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() }}
+        with:
+          name: results-xezim
+          path: results/
+          if-no-files-found: warn
+
   # An unreleased guest joins under an alias until its public debut. Private
   # checkout locations, runtime options and credentials are repository secrets.
   # Build output stays on the runner; artifacts contain only public verdicts.
@@ -762,7 +884,7 @@ jobs:
   # branch, draws the charts and the report there, and pushes it. Only a run
   # of main publishes; a run started by hand on another branch only reports.
   publish:
-    needs: [icarus, verilator, kirimasim, lyra, ghost]
+    needs: [icarus, verilator, kirimasim, lyra, ghost, xezim]
     if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15

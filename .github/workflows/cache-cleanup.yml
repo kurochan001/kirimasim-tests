@@ -61,6 +61,8 @@ jobs:
                   return "icarus-commit"
               if re.match(r"^verilator-[0-9a-f]{40}-", key):
                   return "verilator-commit"
+              if re.match(r"^xezim-[0-9a-f]{40}-", key):
+                  return "xezim-commit"
               if key.startswith("kirimasim-fetchcontent"):
                   return "fetch-content"
               if key.startswith("benchmark-"):

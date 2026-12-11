@@ -29,7 +29,7 @@ For each feature added by 1800-2023, the number of tests that exercise it and wh
 | [Tolerance ranges [A +/- B] and [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 2 | 3 | 7 | 10/10 | the 18 DVCon items |
 | [function/task :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 19 | 22 | 25 | 24/24 | the 18 DVCon items |
 
-Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost. p when a result saved for the current input of the test passes, - otherwise. For an illegal design a rejection caused by unsupported syntax can also look like a pass.
+Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost, X Xezim. p when a result saved for the current input of the test passes, - otherwise. For an illegal design a rejection caused by unsupported syntax can also look like a pass.
 
 <a id="type-this"></a>
 

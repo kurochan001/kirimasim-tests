@@ -21,6 +21,7 @@ import suite_results
 import run_ghost
 import run_icarus
 import run_verilator
+import run_xezim
 
 # Only explicit unsupported diagnostics establish a capability gap. Ordinary
 # syntax errors, arbitrary C build errors, crashes and timeouts remain failures.
@@ -103,6 +104,19 @@ def run_case(case, args, profile, interpreted):
                                   *(["-top", top] if top else []), test], tmp,
                                  env={**os.environ, **profile["environment"]})
                 output = run_ghost.normalize(result.stdout, profile)
+            elif args.simulator == "xezim":
+                shared = work / "vpi_app.so"
+                undefined = ["-Wl,-undefined,dynamic_lookup"] if sys.platform == "darwin" else []
+                build = execute([os.environ.get("CC", "cc"), "-shared", "-fPIC", *undefined,
+                                 f"-I{args.include}", "-o", shared, source], tmp,
+                                timeout=run_xezim.VPI_BUILD_TIMEOUT)
+                if build.returncode:
+                    return failure(build, "VPI build")
+                result = run_xezim.execute([str(args.exe), *run_xezim.OPTIONS, "--vpi-lib", str(shared),
+                                            *(["-s", top] if top else []), str(test)],
+                                           run_xezim.RUN_TIMEOUT, tmp,
+                                           {**os.environ, "XEZIM_CACHE_DIR": tmp})
+                output = normalized(run_xezim.design_output(result.stdout))
             else:
                 raise ValueError("no VPI execution path")
         except subprocess.TimeoutExpired:
@@ -159,7 +173,7 @@ def main():
                         for name in ("iverilog", "vvp", "iverilog-vpi")}
         if suite_results.tool_version([str(args.bin / "iverilog"), "-V"]) != primary["version"]:
             p.error("primary Icarus version mismatch")
-    elif args.simulator in ("verilator", "ghost"):
+    elif args.simulator in ("verilator", "ghost", "xezim"):
         if args.exe is None:
             p.error("--exe required")
         args.exe = args.exe.resolve()
@@ -171,6 +185,14 @@ def main():
             if (suite_results.tool_version([str(args.exe), "--version"]) != primary["version"]
                     or primary.get("configuration", {}).get("seed") != args.seed):
                 p.error("primary Verilator version/seed mismatch")
+        elif args.simulator == "xezim":
+            if args.include is None:
+                p.error("--include required for Xezim")
+            args.include = args.include.resolve()
+            version = suite_results.tool_version([str(args.exe), "-V"])
+            if not version or not (primary["version"] == version
+                                   or primary["version"].startswith(version + " (commit ")):
+                p.error("primary Xezim version mismatch")
         else:
             if args.profile is None or args.include is None:
                 p.error("--profile and --include required for Ghost")

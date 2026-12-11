@@ -33,8 +33,9 @@ exit-code and diagnostic checks succeed. An illegal design passes when it is
 rejected with the required diagnostic (see [how a test is judged](#how-a-test-is-judged)).
 The tests are written for the
 [kirimasim](https://github.com/kurochan001/kirimasim) simulator. Runners for
-Icarus Verilog, Verilator, kirimasim and
-[Lyra](https://github.com/hankhsu1996/lyra) are included. An unreleased guest,
+Icarus Verilog, Verilator, kirimasim,
+[Lyra](https://github.com/hankhsu1996/lyra) and
+[Xezim](https://github.com/aionhw/xezim) are included. An unreleased guest,
 **Ghost**, is also taking part under an alias for now. The metadata
 format is that of
 [sv-tests](https://github.com/chipsalliance/sv-tests).
@@ -361,7 +362,7 @@ allows and how the results of the coverage functions relate.
 Every night, a [GitHub Actions workflow](.github/workflows/nightly.yml) runs
 the applicable tests of `main` with the latest development version of each simulator:
 the `master` branches of Icarus Verilog and Verilator and the `main` branches
-of kirimasim and Lyra, resolved anew in each run. Builds are reused
+of kirimasim, Lyra and Xezim, resolved anew in each run. Builds are reused
 only for the same resolved commit. Ghost joins from a private build. It adds the results to the
 history on the
 [`results`](https://github.com/kurochan001/kirimasim-tests/tree/results)
@@ -397,8 +398,8 @@ Before reading the chart, see [why a green Nightly can still contain Differ](doc
 ![Tests that match their expected results](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/overview.svg)
 
 Each simulator has its own marker: a circle for Icarus Verilog, a square for
-Verilator, a diamond for kirimasim, a downward triangle for Lyra and an orange
-upward triangle for Ghost. The
+Verilator, a diamond for kirimasim, a downward triangle for Lyra, an orange
+upward triangle for Ghost and a teal cross for Xezim. The
 markers
 are drawn as outlines that fit inside each other, so simulators with the same
 or close counts stay visible together, and the legend gives each one's count
@@ -430,7 +431,7 @@ Each test of a run gets one of these statuses:
 | match | The output and any specified exit-code and runtime-diagnostic checks match, or an illegal design is rejected with the required diagnostic. |
 | differ | A result does not match, a required diagnostic is missing, an illegal design is accepted, or a build or run fails without being classified otherwise. |
 | known difference | An Icarus mismatch without `iverilog@13.0`, or a Verilator mismatch without `verilator@5.052` (including a test tagged only with `verilator@5.054`). Also used by kirimasim when a test has only another simulator's expectation and no common or kirimasim-specific expectation. |
-| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; kirimasim has no negative timing check option for tests with `:negative_timing: enabled`). |
+| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; kirimasim and Xezim have no negative timing check option for tests with `:negative_timing: enabled`; Xezim reads all files as one compilation unit, and its runner does not run a test that has only another simulator's expected output). |
 
 Nightly uses `iverilog@13.0` and `verilator@5.052` respectively to classify a mismatch as differ. Check separately compares the `verilator@5.054` tests with that release.
 An untagged test that now matches is a candidate for review, including the
@@ -501,7 +502,11 @@ tools/run_icarus.py             runs the suite with Icarus Verilog
 tools/run_verilator.py          runs the suite with Verilator
 tools/run_kirimasim.py          runs the suite with kirimasim
 tools/run_lyra.py               runs the suite with Lyra
+tools/run_xezim.py              runs the suite with Xezim
 tools/run_ghost.py              runs the unreleased guest under its public alias
+tools/run_ghost_nightly.py      runs Ghost in Nightly, including the fixtures that need special setup
+tools/run_program_vpi.py        runs the program/interface VPI probes with each simulator's Nightly build
+tools/suite_progress.py         draws the README's test progress chart from each published Nightly
 tools/run_slang.py              runs the pinned slang as a reference that is not counted
 tools/normalize_output.py       normalizes a simulator's output before it is compared
 tools/suite_results.py          the JSON form of a runner's results (--json)
@@ -615,8 +620,8 @@ runners), is exactly the expected output. On lines containing text, spaces are p
 the tool (20.10), are removed as well, since Icarus Verilog and Verilator
 print them on standard output. The exit code and runtime messages are checked
 only when the test asks for it with `:expected_exit:` or
-`:expected_stderr_regex:`. For runtime checks, Icarus, Verilator, Lyra and Ghost
-match standard output plus standard error before those messages are
+`:expected_stderr_regex:`. For runtime checks, Icarus, Verilator, Lyra, Ghost
+and Xezim match standard output plus standard error before those messages are
 removed; the kirimasim runner matches standard error only.
 The new associative-array diagnostic tests therefore detect a missing warning,
 or an unwanted warning, even when the normalized standard output matches.
@@ -635,13 +640,14 @@ output first. A compiler that a signal ends fails as well: it did not reject
 an illegal design. Every step has a time limit: with Icarus Verilog, 300
 seconds for the compilation and for the VPI build and 60 seconds for the run;
 with Verilator, 900 seconds for the build and 60 seconds for the run; with
-kirimasim, 120 seconds; with Lyra, 300 seconds. Ghost allows 90 seconds per
+kirimasim, 120 seconds; with Lyra, 300 seconds; with Xezim, 120 seconds for the
+VPI build and 120 seconds for the run. Ghost allows 90 seconds per
 simulation, or 180 seconds for the [33-bit unsigned dynamic array product constraint test](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv),
 which can exceed 90 seconds during parallel runs. A step that takes longer
-fails as "timed out". The Icarus, Verilator, kirimasim and Lyra runners catch unexpected per-test exceptions and continue. An unexpected exception in the Ghost runner can stop the run. The reasons that the runners record name no directory of the machine: a
+fails as "timed out". The Icarus, Verilator, kirimasim, Lyra and Xezim runners catch unexpected per-test exceptions and continue. An unexpected exception in the Ghost runner can stop the run. The reasons that the runners record name no directory of the machine: a
 file of the repository is named relative to it, and the temporary directory,
 the directory of the simulator and the home directory appear as `<tmp>`,
-`<icarus>` (or `<verilator>`, `<kirimasim>`, `<lyra>`) and `<home>`. A
+`<icarus>` (or `<verilator>`, `<kirimasim>`, `<lyra>`, `<xezim>`) and `<home>`. A
 directory name that a simulator cut short in a message appears as `<path>`.
 
 A test whose output depends on the time unit or precision (a nonzero time
@@ -804,20 +810,20 @@ The simulation runners need Python 3.10 or later, and have these options in comm
 
 | Option | Meaning |
 | --- | --- |
-| `TEST ...` | Run only these test files. Every simulation runner excludes `:type: formal`, even when explicitly named. Verilator defaults to tests tagged `verilator@5.052`; `--all` selects all non-formal tests. Icarus, kirimasim, Lyra and Ghost default to all non-formal tests |
+| `TEST ...` | Run only these test files. Every simulation runner excludes `:type: formal`, even when explicitly named. Verilator defaults to tests tagged `verilator@5.052`; `--all` selects all non-formal tests. Icarus, kirimasim, Lyra, Ghost and Xezim default to all non-formal tests |
 | `-j N`, `--jobs N` | Run N tests at once (default: 1) |
 | `--json FILE` | Also write the result of every test to FILE (see `tools/suite_results.py`) |
 
-The four runners below pass setup metadata using these options. The [Ghost runner](#ghost) also reads its private runtime profile.
+The five runners below pass setup metadata using these options. The [Ghost runner](#ghost) also reads its private runtime profile.
 
-| Field | Icarus Verilog | Verilator | kirimasim | Lyra |
-| --- | --- | --- | --- | --- |
-| `:files:` (sources) | before the test | before the test | before the test | before the test |
-| `:files:` (include files) and `:incdirs:` | `-I` | `-I` | `+incdir+` | `-I` |
-| `:defines:` | `-D` | `-D` | `+define+` | `-D` |
-| `:top_module:` | `-s` | `--top-module` | `--top=` | `--top` |
-| `:compilation_unit: single` | the default | the default | `--single-unit` | not selected |
-| `:args:` | to `vvp` | to the model | after the test | after `--` |
+| Field | Icarus Verilog | Verilator | kirimasim | Lyra | Xezim |
+| --- | --- | --- | --- | --- | --- |
+| `:files:` (sources) | before the test | before the test | before the test | before the test | before the test |
+| `:files:` (include files) and `:incdirs:` | `-I` | `-I` | `+incdir+` | `-I` | `-I` |
+| `:defines:` | `-D` | `-D` | `+define+` | `-D` | `-D` |
+| `:top_module:` | `-s` | `--top-module` | `--top=` | `--top` | `-s` |
+| `:compilation_unit: single` | the default | the default | `--single-unit` | not selected | the default |
+| `:args:` | to `vvp` | to the model | after the test | after `--` | after the test |
 
 Icarus Verilog and Verilator take use model a) of 3.12.1 by default, so their
 runners honour `:compilation_unit: single` without an option. The kirimasim runner
@@ -825,7 +831,7 @@ also maps `--compilation-unit=single` and `--compilation-unit=per-file` in
 `:args:` to its single-unit option and its per-file default, respectively.
 
 A runner prints one line for each test that does not match (`FAIL`, or
-`KNOWN` for a known difference, `UNSUPPORTED` for kirimasim and Lyra), and
+`KNOWN` for a known difference, `UNSUPPORTED` for kirimasim, Lyra and Xezim), and
 `tools/run_icarus.py` one for each known difference that matches (`NOW
 MATCHES`), then a summary line, and exits with 1 if a test it counts does not
 match.
@@ -951,6 +957,34 @@ is checked with `lyra check`. Lyra has no VPI, so the tests with `:vpi_c:`
 are unsupported. No expected output was recorded with Lyra, so every non-formal test
 counts.
 
+### Xezim
+
+```sh
+python3 tools/run_xezim.py --xezim /path/to/xezim --include /path/to/xezim/include \
+  --commit SHA -j 8 --json out/xezim.json
+```
+
+[Xezim](https://github.com/aionhw/xezim) is an open-source SystemVerilog
+simulator written in Rust, with its own front end (it does not use slang). It
+preprocesses, elaborates and simulates in one command. The results record the
+first line of `xezim -V` and the commit that was built (`--commit`, or else the
+one that `xezim -V` names). Each test runs in its own temporary directory,
+which is also Xezim's cache directory. Without a limit Xezim stops at 100 ms
+of simulated time, so the runner gives the limit of Xezim's own `run -all`;
+a design that calls `$dumpfile` or `$dumpvars` gets `--wave`, without which
+Xezim compiles no waveform support. Xezim builds the C file of `:dpi_c:`
+itself; the runner builds the C file of `:vpi_c:` against the headers of the
+`include` directory of Xezim's source (`--include`) and loads it with
+`--vpi-lib`. In `:args:`, kirimasim's `--logfile FILE` becomes `--tee FILE`
+and `--compilation-unit=single` is dropped; a test that needs one compilation
+unit per file is unsupported, as is one with only another simulator's
+expected output or with `:negative_timing: enabled`. The two lines with which
+Xezim opens a simulation, the line with which it ends one, its own `[xezim]`
+messages and the severity messages are removed from standard output before
+comparing; an error saying that a construct "is not supported" makes the test
+unsupported. No expected output was recorded with Xezim, so every non-formal
+test counts.
+
 ### Ghost
 
 Use a private profile with strict LRM checking enabled for every Ghost run,
@@ -1011,8 +1045,8 @@ Check [bounded, proof and cover PASS versus expected FAIL](docs/faq.en.md#q21-do
 
 The suite includes 272 tests with `:type: formal`. They name a `:formal_case:`
 and are run by `tools/run_sby.py`, which compares the reference evaluator with
-an independent RTL model. The Icarus, Verilator, kirimasim, Lyra and Ghost
-runners exclude them.
+an independent RTL model. The Icarus, Verilator, kirimasim, Lyra, Ghost and
+Xezim runners exclude them.
 
 ```sh
 python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
@@ -1154,10 +1188,25 @@ as additional gates. It has these jobs:
   assignment and input/runner fingerprints, and requires the same version and compiler
   configuration. Missing, duplicate, partial or stale shards fail before a combined
   result is written. Publication receives one complete `lyra.json`.
-- **ghost** privately builds the unreleased guest and runs every non-formal test. Its
-  checkout locations and runtime profile come from secrets. Only the public
-  alias, build hash and test verdicts are uploaded; source, checkout and build output
-  stay on the runner.
+- **xezim-build** resolves the latest `main` commit of Xezim in every run and
+  passes that SHA to the xezim job. Xezim's `Cargo.toml` pins the commit of its
+  `xezim-core` dependency, so the SHA names the whole source. An uncached commit
+  is built with `cargo build --release` (Clang, the LLVM archive tools and the
+  stable Rust toolchain), and the executable and the C headers of `include/`
+  are saved in the cache.
+- **xezim** restores that build and runs every non-formal test, with each
+  process limited to 6 GB of address space as in the Verilator job. The test
+  step stops 15 minutes before the job's limit, so the partial log is kept.
+- **ghost** privately builds the unreleased guest and runs every non-formal test
+  with `tools/run_ghost_nightly.py`. It hands the ordinary tests to the generic
+  runner and runs the fixtures that need special setup itself: library maps,
+  precompiled cells, an interactive resume, staged standard include paths and a
+  selected default keyword set. A contested ch37 program VPI test whose output
+  is the verified alternative reading is recorded as a known difference, and a
+  test with only another simulator's expected output as not applicable (an
+  unsupported test in the counts). Its checkout locations and runtime profile come from secrets. Only
+  the public alias, build hash and test verdicts are uploaded; source, checkout
+  and build output stay on the runner.
 - **publish** collects the `--json` results of the jobs that finished, adds
   them to the history on the `results` branch with
   `tools/results_history.py update`, measures behavioral coverage using only
@@ -1168,10 +1217,20 @@ as additional gates. It has these jobs:
   `review-candidates.md`, `review-candidates.ja.md` and `review-candidates.json`
   (`tools/review_candidates.py`), and pushes the branch. The summary of the run
   lists each simulator's counts, tests whose result changed and behavioral
-  coverage. Publishing waits for all five simulator jobs to finish, including
+  coverage. Publishing waits for all six simulator jobs to finish, including
   failed jobs; a successful publish is what updates the chart and report.
   Only a run of `main` publishes: a run started by hand on another branch
   runs the simulators and uploads their results without publishing them.
+
+After the suite, each simulator job runs `tools/run_program_vpi.py` with the
+same build: it observes the two contested
+[program/interface VPI tests](coverage/interpretation-splits.json) and runs
+two independent probes ([tests/ch37/program_vpi/](tests/ch37/program_vpi/)),
+which are not collected as suite tests. The report on the `results` branch and
+the progress chart show, apart from the historical counts, a **normative test
+match rate**: the applicable tests plus the two probes, without the contested
+tests and tool-specific expectations. Unsupported features stay in its
+denominator, and a missing result withholds the rate.
 
 A simulator whose nightly job fails before it has results is left out of
 that night's entry, and its next run is compared with its last results.
@@ -1286,7 +1345,7 @@ against the standard.
 
 ## The kirimasim series
 
-This repository is part of the kirimasim series. [kirimasim's README](https://github.com/kurochan001/kirimasim#related-repositories) shows how the repositories relate, and [Revisions run together](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.md) lists the revisions that have been run with each other.
+This repository is part of the kirimasim series. [kirimasim's README](https://github.com/kurochan001/kirimasim#related-repositories) shows how the repositories relate, and [Revisions run together](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.md) lists the revisions that have been run with each other. [kirima-meta](https://github.com/kurochan001/kirima-meta) records a revision of every repository of the series in its [lock](https://github.com/kurochan001/kirima-meta/blob/main/manifest.lock.json); its suite `2026.12.0` is a baseline that has not been verified together yet.
 
 | Repository | What it is |
 | --- | --- |
@@ -1298,6 +1357,7 @@ This repository is part of the kirimasim series. [kirimasim's README](https://gi
 | [kirimaspice](https://github.com/kurochan001/kirimaspice) | The sister project: a SPICE circuit simulator |
 | [kirimasim-ams](https://github.com/kurochan001/kirimasim-ams) | The VPI bridge for mixed-signal simulation with kirimaspice |
 | [kirimasim-fmi](https://github.com/kurochan001/kirimasim-fmi) | An FMI 3 co-simulation master |
+| [kirima-meta](https://github.com/kurochan001/kirima-meta) | Cross-repository management of the series: it records the revisions of the repositories, this one included, builds them in dependency order and runs read-only reviews |
 | [lsi-verification-handbook](https://github.com/kurochan001/lsi-verification-handbook) | A handbook of LSI verification whose runnable examples also check kirimasim |
 | [kurochan001/slang](https://github.com/kurochan001/slang) | The fork of slang that kirimasim builds its front end from |
 

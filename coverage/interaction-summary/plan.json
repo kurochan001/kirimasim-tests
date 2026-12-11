@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "71bfa5fdffcea39992de72e78c0e36a94c91c3569872958a715714167a7da05f",
+  "source_sha256": "527996e2c79872a220de02758492e181367beec086b9fa2ecbe35ec9c59474c4",
   "models": [
     {
       "id": "scheduling_visibility",

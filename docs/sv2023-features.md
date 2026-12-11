@@ -29,7 +29,7 @@
 | [許容誤差範囲 [A +/- B] と [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 2 | 3 | 7 | 10/10 | DVConの18項目 |
 | [function / task の :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 19 | 22 | 25 | 24/24 | DVConの18項目 |
 
-保存済みの結果：I Icarus Verilog 13.0、V Verilator、K kirimasim、L Lyra、G Ghost。テストの今の入力と同じ入力で保存された結果のどれかがpassならp、なければ-。規格違反のテストでは、未対応の構文による拒否もpassに見えることがあります。
+保存済みの結果：I Icarus Verilog 13.0、V Verilator、K kirimasim、L Lyra、G Ghost、X Xezim。テストの今の入力と同じ入力で保存された結果のどれかがpassならp、なければ-。規格違反のテストでは、未対応の構文による拒否もpassに見えることがあります。
 
 <a id="type-this"></a>
 

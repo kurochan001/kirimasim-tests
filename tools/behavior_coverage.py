@@ -145,11 +145,11 @@ METRIC_POLICY_VERSION = 3
 OUTCOME_PRIORITY = ("pass", "fail", "known", "unsupported", "unreviewed_oracle", "stale", "not_run")
 REVIEWS = {"unreviewed", "in_progress", "complete", "no_behavior"}
 KINDS = {"normal", "boundary", "error"}
-SIMULATORS = {"icarus", "verilator", "kirimasim", "lyra", "ghost", "sby"}
+SIMULATORS = {"icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim", "sby"}
 # The tools whose saved results anyone can reproduce: Icarus Verilog,
-# Verilator and SymbiYosys. Ghost is a private build, and kirimasim and Lyra
-# are the simulators being compared, so the second execution figure leaves
-# them out; the first one is the union over every environment.
+# Verilator and SymbiYosys. Ghost is a private build, and kirimasim, Lyra and
+# Xezim are the simulators being compared, so the second execution figure
+# leaves them out; the first one is the union over every environment.
 REPRODUCIBLE_SIMULATORS = ("icarus", "verilator", "sby")
 FORMAL_TOOLS = ("sby",)
 EVIDENCE_PROFILES = {

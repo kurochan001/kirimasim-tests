@@ -62,8 +62,9 @@ SIMULATORS = {
     "kirimasim": ("#1a7f37", "#3fb950"),
     "lyra": ("#bf3989", "#db61a2"),
     "ghost": ("#bc4c00", "#f0883e"),
+    "xezim": ("#1b7c83", "#39c5cf"),
 }
-OTHER_COLORS = [("#1b7c83", "#39c5cf"), ("#953800", "#db6d28"), ("#6e7781", "#8c959f")]
+OTHER_COLORS = [("#953800", "#db6d28"), ("#6e7781", "#8c959f")]
 # Simulators the nightly ran before and no longer does, whose results stay in
 # the history (nvc until 2026-10-25). The history keeps no other simulator
 # without a runner: update and render drop its results from history.json and
@@ -72,7 +73,7 @@ RETIRED = ("nvc",)
 # The shape of each simulator's markers in the line charts. They are drawn as
 # outlines, so that markers of equal or close values stay visible together.
 MARKERS = {"icarus": "circle", "verilator": "square", "kirimasim": "diamond",
-           "lyra": "triangle-down", "ghost": "triangle"}
+           "lyra": "triangle-down", "ghost": "triangle", "xezim": "cross"}
 OTHER_MARKERS = ["triangle", "circle", "square", "diamond"]
 # Shown in the report under the table of the latest run, for the simulators in
 # that run.
@@ -465,10 +466,13 @@ def plot_frame(axis: TimeAxis, top: float, bottom: float, y_max: float, y_suffix
 
 def marker(shape: str, cls: str, x: float, y: float) -> str:
     """The outline of a marker of the given shape centered at (x, y); "dot" is a
-    small filled circle. The circle holds the square and the square the diamond
-    and the triangles, so markers at the same point stay visible."""
+    small filled circle. The circle holds the square and the square the diamond,
+    the triangles and the cross, so markers at the same point stay visible."""
     if shape == "dot":
         return f'<circle class="c-{cls}" cx="{x:.1f}" cy="{y:.1f}" r="2.5"/>'
+    if shape == "cross":
+        return (f'<path class="mk c-{cls}" d="M{x - 3:.1f},{y - 3:.1f}L{x + 3:.1f},{y + 3:.1f}'
+                f'M{x - 3:.1f},{y + 3:.1f}L{x + 3:.1f},{y - 3:.1f}"/>')
     if shape == "square":
         return (f'<rect class="mk c-{cls}" x="{x - 4.5:.1f}" y="{y - 4.5:.1f}" width="9" '
                 f'height="9"/>')

@@ -1162,3 +1162,19 @@ The README describes only the current state, so the following text of README.md 
 - Cycle delays and synchronous drives run on the same build, so the cross model `cycle_delay_drive@1` (31 cases from 240 legal rows) was added. The rows whose first drive runs between events with `##` on its right side accept both readings of §14.16. The cross selection now has 115 models, 4,583 cases and 197 chapter pairs, and records 4,343 pass, 232 unsupported and 8 fail on kirimasim `683c3126d60d` ([follow-up record](cross-verification-followup.en.md#cycle-delay-drive-20261206)).
 - Locally the audited simulator fails four of the 31 new cases: it rejects an automatic variable in `##(k)` on the right side of a synchronous drive, and `##0` between edges inside fork-join does not wait. Both were filed as private issues #4138 and #4139.
 - The documents were reviewed: the README progress diagram shows the Nightly of December 6, the formal test count is 272, and the Nightly, chapter matrix, FAQ and method guides carry the current figures. The slang reference ran again at kirimasim's pin `1340a98f`: of the tests whose inputs are unchanged since 2026-11-14, 47 verdicts moved to the expected one and two away from it ([results](slang-reference.en.md#results-of-2026-12-06)).
+
+## 2026-12-12
+
+- [Xezim](https://github.com/aionhw/xezim), an open-source simulator in Rust
+  with its own front end, joined the comparison (`tools/run_xezim.py`). Like
+  Lyra it counts in behavioral and interaction coverage, and Nightly builds
+  the latest `main` in each run. A local run of `d79a26a4` (0.11.7, macOS)
+  matched 16,834 of the 22,858 non-formal tests, with 29 unsupported. Among
+  the others, 3,784 printed different output, 1,164 illegal designs were
+  accepted, 282 errors named no `file:line`, 282 VPI applications did not
+  build against Xezim's headers (constants such as `vpiAttribute` are
+  missing), 123 DPI tests did not build (`SV_CANONICAL_SIZE` is missing from
+  its `svdpi.h`) and 4 runs timed out. All four program VPI checks fail as
+  well.
+- The README's series table lists [kirima-meta](https://github.com/kurochan001/kirima-meta),
+  which records the revisions of the series' repositories, this one included.

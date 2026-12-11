@@ -21,7 +21,8 @@
 
 ![Nightlyはmainで実行する。シミュレータ別のジョブと、Lyraのビルド・4分割テスト・統合から得られた結果JSONを公開ジョブが集約する。](diagrams/nightly-flow.ja.svg)
 
-Nightlyは毎晩`main`で、icarus・verilator・kirimasim・lyra-build・lyra-shards（4分割）・lyra（統合）・ghost・publishを実行します。
+Nightlyは毎晩`main`で、icarus・verilator・kirimasim・lyra-build・lyra-shards（4分割）・lyra（統合）・xezim-build・xezim・ghost・publishを実行します。
+xezim-buildとxezimは2026-12-12に追加し、まだNightlyでは実行していません。
 最新の実行の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
 
 [2026-12-06（JST）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)は手動でスイート `9bf0dd389` に対して起動し、全ジョブが成功しました。スイートには23,099本が収録され、各シミュレータは形式検証専用272本を除く同じ22,827本を集計しました。厳格モードのGhostは22,796本が一致、27本が未対応、4本が不一致でした。kirimasim `214df8c530d0` は18,761本が一致、235本が不一致、3,830本が未対応、既知の差異が1本でした。Lyraは19,432本が一致、1,185本が不一致、2,210本が未対応でした。
@@ -167,12 +168,13 @@ kirimasim `d73d8922dfa2`の固定suiteは7,863 pass・2,408 unsupported・133 fa
 **日本時間では翌日04:23に開始予定**です。結果の更新時刻は固定ではありません。
 GitHub側の開始遅延、待機中の実行、シミュレータのビルド・テスト時間によって遅くなることがあります。
 
-Icarus、Verilator、kirimasim、Lyra、Ghostの5ジョブが終了してから、`publish`が実行されます。
+Icarus、Verilator、kirimasim、Lyra、Ghost、Xezimの6ジョブが終了してから、`publish`が実行されます。
 Ghostは、公開前の正体不明なシミュレータが仮名で参加する枠です。
 毎晩、他の参加者と同じテストを実行し、正体やソースを伏せたまま結果を公開します。
 ビルドの識別には実行ファイルのハッシュを使い、取得先・内部の診断・ビルドログは公開しません。
 nvcは2026年10月24日に比較対象へ加えましたが、SystemVerilogへの対応が少ないため、10月25日に外しました。それまでのnvcの結果は`history.json`に残りますが、推移図とレポートには描きません。
 Lyraはビルド用のジョブ（`lyra-build`）で実行ごとに`main`先端のコミットを取得し、テストを実行する`lyra-shards`ジョブへ渡します。そのSHAをソース取得・キャッシュキー・結果記録で共通に使い、同じコミットのビルドだけを再利用します。未キャッシュのコミットは`lyra-build`で再ビルドするので、テストのジョブはビルドの時間を使いません（[履歴](history.ja.md#2026-11-09-lyra-build-job)を参照）。`lyra-shards`は4つの並列ジョブで、テストIDのSHA-256で分けた互いに重ならない部分を実行し、各テストステップは345分で止まります。`lyra`ジョブは4つの分割がすべて成功したときだけ、担当テスト・入力とランナーの指紋・版・コンパイラ設定を確かめて1つの`lyra.json`に統合します。過去のGitHubランナーでのビルドには40〜90分かかりました。Lyraは各テストをランナーのGCC（`--cxx c++`）でビルドします。Lyra `4872d420`からはランナーのclang 18ではLyraのランタイムをコンパイルできず、2026-11-07と11-08のLyraのジョブが止まりました（[履歴](history.ja.md#2026-11-08-lyra-host-compiler)を参照）。
+Xezimも同じく、ビルド用のジョブ（`xezim-build`）で実行ごとに`main`先端のコミットを取得し、そのSHAをソース取得・キャッシュキー・結果記録に使って`xezim`ジョブへ渡します。未キャッシュのコミットは`xezim-build`で`cargo build --release`し、実行ファイルとVPIのビルドに使う`include/`のCヘッダをキャッシュに保存します。
 `publish`は`main`の実行だけが行います。ほかのブランチで手動実行した場合、結果はartifactとして残るだけで、公開はされません。
 `publish`が結果を集計して`results`ブランチへpushすると、READMEから参照しているグラフと結果レポートが更新されます。
 `main`へのpushと、Nightly結果の公開は別の処理です。
@@ -207,6 +209,7 @@ GitHubの[Re-runは元の実行と同じコミット・refを使います](https
 `workflow_dispatch`で`main`を選ぶと、起動時の`main`先端のスイートと設定が対象になります。
 Lyraはその実行の`lyra-build`ジョブで上流の`main`先端を取得し、実行に使ったSHAを結果へ記録します。
 `lyra-shards`のジョブだけを再実行した場合も、その実行で`lyra-build`が取得したSHAを使います。
+Xezimも同じで、`xezim`ジョブだけを再実行した場合は、その実行で`xezim-build`が取得したSHAを使います。
 
 <a id="random-comparisons"></a>
 
@@ -317,7 +320,7 @@ Lyraが各テストをGCCでビルドするようになってから最初の[202
 [2026年11月19日の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/44540686011)では、ビルドを分けてもLyraのテストステップが345分の上限に達しました。
 これ以降、Lyraのテストは4分割で実行します。最初に検証した4分割の実行（suite `03b2e107`）では、テストステップの最長は91.8分でした（[上記](#latest-verified-checkpoint)）。
 
-Verilatorのジョブでは、各プロセスのアドレス空間を6GBに制限しています（`ulimit -v`）。Lyraの各分割とGhostのジョブにも同じ制限があります。
+Verilatorのジョブでは、各プロセスのアドレス空間を6GBに制限しています（`ulimit -v`）。Lyraの各分割、Ghost、Xezimのジョブにも同じ制限があります。
 名前付きシーケンスが互いを参照する規格違反のコード（`tests/ch16/test_illegal_sequence_cycle_through_bodies.sv`）で、Verilatorが再帰を止めずにランナーのメモリ（16GB）を使い切り、GitHubがジョブを止めたためです。
 制限の下では、そのテストだけが失敗します。
 

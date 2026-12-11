@@ -52,7 +52,7 @@ def load_summary(root: Path = ROOT) -> dict:
     return {**plan, "runs": runs}
 REPORT = ROOT / "docs" / "interaction-coverage.md"
 RESULTS = ROOT / "coverage" / "interaction-results"
-SIMULATORS = {"icarus", "verilator", "kirimasim", "lyra", "ghost"}
+SIMULATORS = {"icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim"}
 STATES = ("pass", "fail", "known", "unsupported", "stale", "not_run")
 
 

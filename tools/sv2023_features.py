@@ -36,8 +36,9 @@ ROOT = Path(__file__).resolve().parent.parent
 LEDGER = Path("coverage/sv2023-features.json")
 REPORTS = {"ja": Path("docs/sv2023-features.md"), "en": Path("docs/sv2023-features.en.md")}
 SOURCE_URL = "https://github.com/kurochan001/kirimasim-tests/blob/main"
-SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost")
-LETTER = {"icarus": "I", "verilator": "V", "kirimasim": "K", "lyra": "L", "ghost": "G"}
+SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim")
+LETTER = {"icarus": "I", "verilator": "V", "kirimasim": "K", "lyra": "L", "ghost": "G",
+          "xezim": "X"}
 RELEASES = {"iverilog@13.0", *suite_stats.VERILATOR_ORACLES}
 SOURCES = ("dvcon", "instruction")
 
@@ -56,7 +57,7 @@ TEXT = {
         "pass": "保存済みの結果でpass", "requirements": "要求（対応済み／行数）",
         "illegal_forms": "規格が定める不正な形", "none": "なし。", "test": "テスト", "kind": "種類",
         "oracle": "`:oracle:`", "results": "保存済みの結果",
-        "legend": ("保存済みの結果：I Icarus Verilog 13.0、V Verilator、K kirimasim、L Lyra、G Ghost。"
+        "legend": ("保存済みの結果：I Icarus Verilog 13.0、V Verilator、K kirimasim、L Lyra、G Ghost、X Xezim。"
                    "テストの今の入力と同じ入力で保存された結果のどれかがpassならp、なければ-。"
                    "規格違反のテストでは、未対応の構文による拒否もpassに見えることがあります。"),
         "source_dvcon": "DVConの18項目", "source_instruction": "追加の3項目", "listed": "一覧の出典",
@@ -78,7 +79,7 @@ TEXT = {
         "spec": "Standard only", "pass": "Pass in a saved result",
         "requirements": "Requirements (mapped / rows)", "illegal_forms": "Illegal forms the standard defines",
         "none": "None.", "test": "Test", "kind": "Kind", "oracle": "`:oracle:`", "results": "Saved results",
-        "legend": ("Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost. p when a "
+        "legend": ("Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost, X Xezim. p when a "
                    "result saved for the current input of the test passes, - otherwise. For an illegal design "
                    "a rejection caused by unsupported syntax can also look like a pass."),
         "source_dvcon": "the 18 DVCon items", "source_instruction": "the three added items",

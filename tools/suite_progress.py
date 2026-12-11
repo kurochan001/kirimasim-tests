@@ -12,7 +12,7 @@ from program_vpi_scope import metrics
 
 SIMULATORS = {
     "icarus": "Icarus Verilog", "verilator": "Verilator",
-    "kirimasim": "kirimasim", "lyra": "Lyra", "ghost": "Ghost",
+    "kirimasim": "kirimasim", "lyra": "Lyra", "ghost": "Ghost", "xezim": "Xezim",
 }
 STATUSES = ("pass", "fail", "known", "unsupported")
 DISPLAY_STATUSES = (*STATUSES, "contested", "not_applicable")
@@ -99,7 +99,11 @@ def render(run, coverage, rows, language):
         descriptions.append(name + ": " + (tr("No result", "欠測") if counts is None else
                             " / ".join(f"{counts[k]:,} {label}" for k, label in zip(DISPLAY_STATUSES, labels))))
     scoped = any("normative_scope" in run["simulators"][sim] for sim in rows)
-    height = 845 if scoped else 585
+    # The layout was drawn for five simulators; each further one adds a row
+    # of 41 pixels to the results and one of 25 to the normative rates.
+    extra = 41 * (len(SIMULATORS) - 5)
+    scope_extra = 25 * (len(SIMULATORS) - 5)
+    height = (845 + extra + scope_extra) if scoped else (585 + extra)
     for sim in rows:
         s = run["simulators"][sim].get("normative_scope")
         if s:
@@ -133,7 +137,7 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
         x = 28 + 280 * i
         body.extend([rect(x, 87, 264, 104, "card", 11), text(x + 16, 113, label, "label"),
                      text(x + 16, 151, value, "value"), text(x + 16, 175, detail)])
-    body.extend([rect(28, 209, 824, 352, "card", 11),
+    body.extend([rect(28, 209, 824, 352 + extra, "card", 11),
                  text(47, 240, tr("Nightly simulation results", "Nightly のシミュレーション結果"), "section"),
                  text(47, 263, stamp + " · Run " + run_id)])
     for i, (sim, name) in enumerate(SIMULATORS.items()):
@@ -155,21 +159,21 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
                 body.append(rect(f"{x:.4f}", y + 6, f"{w:.4f}", 9, key))
             x += w
     for x, key, label in zip((47, 155, 258, 415, 570, 705), DISPLAY_STATUSES, labels):
-        body.extend([rect(x, 493, 12, 12, key, 3), text(x + 19, 504, label)])
-    body.extend([text(47, 525, tr("Matches include expected compiler rejections.",
+        body.extend([rect(x, 493 + extra, 12, 12, key, 3), text(x + 19, 504 + extra, label)])
+    body.extend([text(47, 525 + extra, tr("Matches include expected compiler rejections.",
                                  "一致には、期待どおりコンパイル時に拒否されたテストも含みます。")),
-                 text(47, 546, tr("Contested = verified alternative reading; N/A = tool-specific expectation. Totals include both.",
+                 text(47, 546 + extra, tr("Contested = verified alternative reading; N/A = tool-specific expectation. Totals include both.",
                                   "解釈保留＝別解釈と一致、適用対象外＝他ツール固有。総数には両方を含みます。")),
                  ])
     if scoped:
-        body.extend([rect(28, 574, 824, 247, "card", 11),
-                     text(47, 604, tr("Normative test match rate", "規格適合テスト一致率"), "section"),
-                     text(47, 625, tr("Applicable core + 2 independent probes; real unsupported stays in denominator.",
+        body.extend([rect(28, 574 + extra, 824, 247 + scope_extra, "card", 11),
+                     text(47, 604 + extra, tr("Normative test match rate", "規格適合テスト一致率"), "section"),
+                     text(47, 625 + extra, tr("Applicable core + 2 independent probes; real unsupported stays in denominator.",
                                       "適用可能な既存テスト＋独立2件。規格機能の未対応も分母に含みます。")),
-                     text(833, 647, tr("D / O / error / unsupported / missing · N/A",
+                     text(833, 647 + extra, tr("D / O / error / unsupported / missing · N/A",
                                         "D / O / 異常 / 未対応 / 欠測 · N/A"), "summary", "end")])
         for i, (sim, name) in enumerate(SIMULATORS.items()):
-            y = 670 + i * 25
+            y = 670 + extra + i * 25
             body.append(text(47, y, name, "row"))
             s = run["simulators"].get(sim, {}).get("normative_scope") if sim in rows else None
             if s is None:
@@ -180,7 +184,7 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
             body.append(text(425, y, label, "summary", "end"))
             obs = " / ".join(map(str, metrics(s)))
             body.append(text(833, y, f"{obs} · {len(s['not_applicable'])}", "summary", "end"))
-        body.append(text(47, 809, tr("D/O are interpretation observations, not passes. — = incomplete scope.",
+        body.append(text(47, 809 + extra + scope_extra, tr("D/O are interpretation observations, not passes. — = incomplete scope.",
                                      "D/Oは解釈の観測であり合格ではありません。— は欠測。")))
     body.append("</svg>")
     return "\n".join(body) + "\n"

@@ -30,7 +30,7 @@ Nightlyは毎晩`main`でシミュレータ・ビルド・公開の全ジョブ�
 （[合否の判定方法](#合否の判定方法)を参照）。
 このスイートは[kirimasim](https://github.com/kurochan001/kirimasim)向けに作っています。
 Icarus Verilog、Verilator、kirimasim、
-[Lyra](https://github.com/hankhsu1996/lyra)用の実行スクリプトがあります。
+[Lyra](https://github.com/hankhsu1996/lyra)、[Xezim](https://github.com/aionhw/xezim)用の実行スクリプトがあります。
 当面は公開前のゲスト**Ghost**も仮名で参加します。メタデータは
 [sv-tests](https://github.com/chipsalliance/sv-tests)の形式に従っています。
 
@@ -316,7 +316,7 @@ Icarus Verilog・Verilator・SymbiYosysの結果で**52.38%（6,460/12,332）**�
 
 毎晩、[GitHub Actionsワークフロー](.github/workflows/nightly.yml)が、各シミュレータで
 `main`の各ランナーの対象テストを実行します。Icarus VerilogとVerilatorは`master`、kirimasimは`main`の
-最新開発版を使います。Lyraも実行ごとに`main`先端のコミットを取得し、
+最新開発版を使います。LyraとXezimも実行ごとに`main`先端のコミットを取得し、
 同じコミットのビルドだけをキャッシュから再利用します。
 Ghostは非公開のビルドで参加します。
 結果は[`results`](https://github.com/kurochan001/kirimasim-tests/tree/results)ブランチの履歴に追加します。
@@ -345,7 +345,7 @@ Ghostは非公開のビルドで参加します。
 ![期待結果に一致するテスト数](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/overview.svg)
 
 シミュレータごとに、Icarus Verilogは丸、Verilatorは四角、kirimasimはひし形、
-Lyraは下向き三角、Ghostはオレンジの上向き三角を使います。
+Lyraは下向き三角、Ghostはオレンジの上向き三角、Xezimは青緑の×印を使います。
 一致数が同じ、または近い場合も見えるように、マーカーは互いに重ねて収まる輪郭で描きます。
 凡例には、最新の実行の件数も示します。
 
@@ -373,7 +373,7 @@ Lyraは下向き三角、Ghostはオレンジの上向き三角を使います�
 | match（一致） | 出力と、指定された終了コード・実行時診断の検査が一致した、または不正な設計が必要な診断付きで拒否された |
 | differ（不一致） | 結果が一致しない、必要な診断がない、不正な設計が受理された、または他の分類に当たらないビルド・実行の失敗 |
 | known difference（既知の差異） | Icarusで不一致かつ`iverilog@13.0`がない場合、またはVerilatorで不一致かつ`verilator@5.052`がない場合。`verilator@5.054`だけのテストの不一致も含む。kirimasimでは、他ツール専用の期待出力しかない場合もこの区分 |
-| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない。kirimasimには `:negative_timing: enabled` のテストに要る負のタイミングチェックのオプションがない |
+| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない。kirimasimとXezimには `:negative_timing: enabled` のテストに要る負のタイミングチェックのオプションがない。Xezimはすべてのファイルを一つのコンパイル単位として読み、そのランナーは他のシミュレータ専用の期待出力しかないテストを実行しない |
 
 Nightlyは、Icarusでは`iverilog@13.0`、Verilatorでは`verilator@5.052`が付いたテストの不一致をdifferに分類します。Checkは`verilator@5.054`のテストを5.054で別途照合します。
 oracleのないテストが一致するようになった場合は、
@@ -438,7 +438,11 @@ tools/run_icarus.py             Icarus Verilogでの実行
 tools/run_verilator.py          Verilatorでの実行
 tools/run_kirimasim.py          kirimasimでの実行
 tools/run_lyra.py               Lyraでの実行
+tools/run_xezim.py              Xezimでの実行
 tools/run_ghost.py              公開前のゲストを仮名で実行
+tools/run_ghost_nightly.py      NightlyでのGhostの実行（特別な準備が要るテストを含む）
+tools/run_program_vpi.py        各シミュレータのNightlyのビルドでprogram/interfaceのVPIプローブを実行
+tools/suite_progress.py         公開したNightlyからREADMEのテスト進捗図を描く
 tools/run_slang.py              固定版slangでの参考判定（どこにも数えない）
 tools/normalize_output.py       比較前の出力正規化
 tools/suite_results.py          実行結果のJSON形式（--json）
@@ -542,7 +546,7 @@ X/Z・bit/logic・幅と符号で観測が変わる理由は[SVの小さな具�
 `$info`・`$warning`・`$error`・`$fatal`のメッセージは、形式がツールに委ねられ（20.10）、
 Icarus VerilogとVerilatorが標準出力に出すため、取り除きます。
 終了コードや実行時のメッセージは、`:expected_exit:`や`:expected_stderr_regex:`で
-要求された場合だけ確認します。実行時診断の正規表現は、Icarus・Verilator・Lyra・Ghostでは
+要求された場合だけ確認します。実行時診断の正規表現は、Icarus・Verilator・Lyra・Ghost・Xezimでは
 除去前の標準出力と標準エラーの両方、kirimasimでは標準エラーだけを対象にします。
 連想配列の診断テストは、正規化後の出力が一致していても、警告の欠落や余計な警告を検出できます。
 警告の重大度を示す印を使い、全文の言い回しやソース位置を固定しません。
@@ -555,12 +559,12 @@ Icarus VerilogとVerilatorが標準出力に出すため、取り除きます。
 シグナルで終わった実行（クラッシュ）は、期待出力を出した後でも不合格です。
 シグナルで終わったコンパイラも不合格です。不正な設計を拒否したことにはなりません。
 各段階には制限時間があります。Icarus VerilogはコンパイルとVPIのビルドが300秒、実行が60秒、
-Verilatorはビルドが900秒、実行が60秒、kirimasimは120秒、Lyraは300秒です。
+Verilatorはビルドが900秒、実行が60秒、kirimasimは120秒、Lyraは300秒、XezimはVPIのビルドと実行がそれぞれ120秒です。
 Ghostは通常90秒です。[33ビット符号なし動的配列の積制約テスト](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv)は並列実行時に90秒を超えることがあるため、180秒に設定しています。
-超えた段階は「timed out」として不合格です。Icarus・Verilator・kirimasim・Lyraは、テスト処理中の予期しない例外をそのテストの失敗として記録し、次へ進みます。Ghostでは予期しない例外が起きると実行全体が止まることがあります。実行スクリプトが記録する理由には、
+超えた段階は「timed out」として不合格です。Icarus・Verilator・kirimasim・Lyra・Xezimは、テスト処理中の予期しない例外をそのテストの失敗として記録し、次へ進みます。Ghostでは予期しない例外が起きると実行全体が止まることがあります。実行スクリプトが記録する理由には、
 実行した機械のディレクトリ名を残しません。リポジトリのファイルは相対パスで示し、
 一時ディレクトリ、シミュレータのディレクトリ、ホームディレクトリは`<tmp>`、
-`<icarus>`（または`<verilator>`、`<kirimasim>`、`<lyra>`）、`<home>`と表します。
+`<icarus>`（または`<verilator>`、`<kirimasim>`、`<lyra>`、`<xezim>`）、`<home>`と表します。
 シミュレータがメッセージの中で途中まで切ったディレクトリ名は`<path>`と表します。
 
 時間単位や精度に結果が依存するテスト（`%t`の非ゼロ時刻、`$timeformat`、`$printtimescale`、
@@ -694,27 +698,27 @@ Verilator の合否は結果 JSON のケース別 `status` で確認します。
 
 | オプション | 意味 |
 | --- | --- |
-| `TEST ...` | 指定したテストだけを実行。どのシミュレーションランナーも明示指定でも`:type: formal`を除外する。Verilatorの既定は`verilator@5.052`があるテスト、`--all`はformal以外の全テスト。Icarus・kirimasim・Lyra・Ghostの既定もformal以外の全テスト |
+| `TEST ...` | 指定したテストだけを実行。どのシミュレーションランナーも明示指定でも`:type: formal`を除外する。Verilatorの既定は`verilator@5.052`があるテスト、`--all`はformal以外の全テスト。Icarus・kirimasim・Lyra・Ghost・Xezimの既定もformal以外の全テスト |
 | `-j N`、`--jobs N` | 同時にN本を実行（既定：1） |
 | `--json FILE` | 各テストの結果をFILEにも保存（`tools/suite_results.py`） |
 
-以下の4つのランナーは、実行条件のメタデータを表の形式で渡します。[Ghostランナー](#ghost)は非公開の実行プロファイルも読み込みます。
+以下の5つのランナーは、実行条件のメタデータを表の形式で渡します。[Ghostランナー](#ghost)は非公開の実行プロファイルも読み込みます。
 
-| フィールド | Icarus Verilog | Verilator | kirimasim | Lyra |
-| --- | --- | --- | --- | --- |
-| `:files:`（ソース） | テストより先 | テストより先 | テストより先 | テストより先 |
-| `:files:`（インクルード）と`:incdirs:` | `-I` | `-I` | `+incdir+` | `-I` |
-| `:defines:` | `-D` | `-D` | `+define+` | `-D` |
-| `:top_module:` | `-s` | `--top-module` | `--top=` | `--top` |
-| `:compilation_unit: single` | 既定 | 既定 | `--single-unit` | 選択しない |
-| `:args:` | `vvp`へ | 実行モデルへ | テストの後 | `--`の後 |
+| フィールド | Icarus Verilog | Verilator | kirimasim | Lyra | Xezim |
+| --- | --- | --- | --- | --- | --- |
+| `:files:`（ソース） | テストより先 | テストより先 | テストより先 | テストより先 | テストより先 |
+| `:files:`（インクルード）と`:incdirs:` | `-I` | `-I` | `+incdir+` | `-I` | `-I` |
+| `:defines:` | `-D` | `-D` | `+define+` | `-D` | `-D` |
+| `:top_module:` | `-s` | `--top-module` | `--top=` | `--top` | `-s` |
+| `:compilation_unit: single` | 既定 | 既定 | `--single-unit` | 選択しない | 既定 |
+| `:args:` | `vvp`へ | 実行モデルへ | テストの後 | `--`の後 | テストの後 |
 
 Icarus VerilogとVerilatorは既定で3.12.1のa)の使い方をとるので、そのランナーはオプションなしで
 `:compilation_unit: single`に従います。kirimasim ランナーは `:args:` の
 `--compilation-unit=single` と `--compilation-unit=per-file` も解釈し、
 それぞれ `--single-unit` と既定のファイル別コンパイル単位を選びます。
 
-不一致のテストごとに1行（`FAIL`、既知の差異は`KNOWN`、kirimasimとLyraの未対応は
+不一致のテストごとに1行（`FAIL`、既知の差異は`KNOWN`、kirimasim・Lyra・Xezimの未対応は
 `UNSUPPORTED`）を表示します。`tools/run_icarus.py`は、一致するようになった既知の差異も
 `NOW MATCHES`と表示します。最後に要約を出し、集計対象に不一致があれば終了コード1になります。
 
@@ -811,6 +815,29 @@ Lyraは標準エラーに診断を出し、未対応の機能を"is not yet supp
 テストが出した行を残して比較します。不正な設計は`lyra check`で確認します。
 VPIがないため`:vpi_c:`は未対応です。Lyraを根拠に記録した期待出力はなく、formal以外の全テストを集計対象にします。
 
+### Xezim
+
+```sh
+python3 tools/run_xezim.py --xezim /path/to/xezim --include /path/to/xezim/include \
+  --commit SHA -j 8 --json out/xezim.json
+```
+
+[Xezim](https://github.com/aionhw/xezim)はRustで書かれたオープンソースのSystemVerilogシミュレータで、
+slangを使わない独自のフロントエンドを持ちます。前処理・エラボレーション・シミュレーションを1回のコマンドで行います。
+結果には`xezim -V`の1行目と、ビルドしたコミット（`--commit`、なければ`xezim -V`が示すもの）を記録します。
+各テストは一時ディレクトリで実行し、そこをXezimのキャッシュディレクトリにもします。
+Xezimは上限を指定しないとシミュレーション時刻100 msで止まるため、Xezim自身の`run -all`と同じ上限を渡します。
+`$dumpfile`や`$dumpvars`を呼ぶ設計には`--wave`を付けます。付けないとXezimは波形出力の機能を組み込みません。
+`:dpi_c:`のCファイルはXezimが自分でビルドします。`:vpi_c:`のCファイルはランナーが
+Xezimのソースの`include`ディレクトリ（`--include`）のヘッダでビルドし、`--vpi-lib`で読み込みます。
+`:args:`のうちkirimasimのオプションは、`--logfile FILE`を`--tee FILE`に置き換え、`--compilation-unit=single`は外します。
+ファイルごとのコンパイル単位が要るテスト、他のシミュレータ専用の期待出力しかないテスト、
+`:negative_timing: enabled`のテストは未対応です。
+Xezimがシミュレーションの最初に出す2行と最後に出す1行、`[xezim]`で始まるXezim自身のメッセージ、
+severityメッセージは、比較の前に標準出力から除きます。
+構文などが"is not supported"というエラーは未対応に分類します。
+Xezimを根拠に記録した期待出力はなく、formal以外の全テストを集計対象にします。
+
 ### Ghost
 
 Ghost のテストは、1件だけの再現実行も含め、毎回 LRM の厳格モードを有効にした非公開プロファイルで実行します。
@@ -865,7 +892,7 @@ NightlyはリポジトリのSecretsから`GHOST_REPOSITORY`、`GHOST_DEPLOY_KEY`
 
 スイートには`:type: formal`のテストが272本あります。`:formal_case:`に検証ケース名を
 指定し、`tools/run_sby.py`が参照評価器と独立したRTLモデルを比較します。
-Icarus・Verilator・kirimasim・Lyra・Ghostのランナーはこれらを除外します。
+Icarus・Verilator・kirimasim・Lyra・Ghost・Xezimのランナーはこれらを除外します。
 
 ```sh
 python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
@@ -973,7 +1000,17 @@ GitHubが混雑していると数時間遅れることがあります。実行�
 - **lyra**：4つの分割がすべて成功してから統合します。担当テストの過不足と入力・ランナーの指紋を照合し、版とコンパイラ設定の一致を求めます。
   分割の欠落・重複・途中の結果・古い証跡は統合結果を書く前に拒否します。
   公開側へ渡すのは、全テストを含む1つの`lyra.json`です。
-- **ghost**：公開前のゲストを非公開でビルドし、formal以外の全テストを実行します。
+- **xezim-build**：実行ごとにXezimの`main`の最新コミットを取得し、そのSHAをxezimジョブへ渡します。
+  Xezimの`Cargo.toml`が依存先`xezim-core`のコミットを固定しているので、このSHAでソース全体が決まります。
+  未キャッシュのコミットはClang、LLVMのアーカイブツール、Rustのstableツールチェーンで`cargo build --release`し、
+  実行ファイルと`include/`のCヘッダをキャッシュに保存します。
+- **xezim**：そのビルドを復元してformal以外の全テストを実行します。Verilatorのジョブと同じく、
+  各プロセスのアドレス空間を最大6 GBに制限します。テストのステップはジョブの制限時間の15分前に止まり、途中までのログを残します。
+- **ghost**：公開前のゲストを非公開でビルドし、`tools/run_ghost_nightly.py`でformal以外の全テストを実行します。
+  通常のテストは汎用ランナーに任せ、特別な準備が要るテスト（ライブラリマップ、事前コンパイル済みセル、
+  対話的な再開、標準インクルード専用の検索パス、既定のキーワード集合の選択）は自分で実行します。
+  第37章のprogramのVPIテストのうち解釈が分かれるものは、確認済みの別解釈の出力と一致すれば既知の差異とし、
+  他のシミュレータ専用の期待出力しかないテストは適用対象外（件数では未対応）とします。
   取得先と実行プロファイルはSecretsから読みます。公開するのは仮名・ビルドのハッシュ・テスト結果で、
   ソースや取得・ビルドの出力はランナー内に留めます。
 - **publish**：完了したジョブの`--json`結果を集め、`tools/results_history.py update`で
@@ -983,9 +1020,16 @@ GitHubが混雑していると数時間遅れることがあります。実行�
   `review-candidates.md`・`review-candidates.ja.md`・`review-candidates.json`に書いて
   （`tools/review_candidates.py`）、pushします。
   実行の要約には、各シミュレータの件数、結果が変わったテスト、要求カバレッジを載せます。
-  失敗したものも含めて5シミュレータすべての完了を待ち、publish成功時にグラフとレポートが更新されます。
+  失敗したものも含めて6シミュレータすべての完了を待ち、publish成功時にグラフとレポートが更新されます。
   公開するのは`main`の実行だけです。別ブランチでの手動実行は、シミュレータを動かして結果を
   アップロードしますが、公開はしません。
+
+各シミュレータのジョブは、テストの後に同じビルドで`tools/run_program_vpi.py`を実行します。
+[解釈が分かれるprogram/interfaceのVPIテスト](coverage/interpretation-splits.json)2本の観測と、
+スイートのテストとしては集めない独立したプローブ2本（[tests/ch37/program_vpi/](tests/ch37/program_vpi/)）の実行です。
+`results`ブランチのレポートと進捗図は、従来の件数とは別に**規格適合テスト一致率**を示します。
+適用できるテストとプローブ2本が分母で、解釈が分かれるテストと他ツール固有の期待出力を除きます。
+規格機能の未対応は分母に残し、結果が欠けていれば率を示しません。
 
 結果を作る前にNightlyジョブが失敗したシミュレータは、その晩の履歴から除きます。
 次の実行では最後に保存できた結果と比較します。
@@ -1077,7 +1121,7 @@ python3 tools/lint_metadata.py
 
 ## kirimasim シリーズ
 
-このリポジトリは kirimasim シリーズの一つです。リポジトリどうしの関係は [kirimasim の README](https://github.com/kurochan001/kirimasim/blob/main/README.ja.md#関連リポジトリ)に、互いにどの版で動かしたかは[一緒に動かした版](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.ja.md)にあります。
+このリポジトリは kirimasim シリーズの一つです。リポジトリどうしの関係は [kirimasim の README](https://github.com/kurochan001/kirimasim/blob/main/README.ja.md#関連リポジトリ)に、互いにどの版で動かしたかは[一緒に動かした版](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.ja.md)にあります。[kirima-meta](https://github.com/kurochan001/kirima-meta) は、シリーズの各リポジトリの版を[ロック](https://github.com/kurochan001/kirima-meta/blob/main/manifest.lock.json)に記録しています。そのスイート `2026.12.0` は、まだ一緒に検証していない基準構成です。
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -1089,6 +1133,7 @@ python3 tools/lint_metadata.py
 | [kirimaspice](https://github.com/kurochan001/kirimaspice) | 姉妹プロジェクトの SPICE 回路シミュレータ |
 | [kirimasim-ams](https://github.com/kurochan001/kirimasim-ams) | kirimaspice とのミックスドシグナル・シミュレーションの VPI ブリッジ |
 | [kirimasim-fmi](https://github.com/kurochan001/kirimasim-fmi) | FMI 3 の連成シミュレーションのマスター |
+| [kirima-meta](https://github.com/kurochan001/kirima-meta) | シリーズの横断管理：このリポジトリを含む各リポジトリの版を記録し、依存の順にビルドし、読み取り専用のレビューを行う |
 | [lsi-verification-handbook](https://github.com/kurochan001/lsi-verification-handbook) | 実行できる例で kirimasim も確かめる LSI 検証のハンドブック |
 | [kurochan001/slang](https://github.com/kurochan001/slang) | kirimasim がフロントエンドに使う slang のフォーク |
 

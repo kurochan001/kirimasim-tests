@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-labelledby="title desc" xml:lang="en">
   <title id="title">How Nightly publishes simulator results</title>
-  <desc id="desc">Nightly runs the main branch on a schedule or manually. Icarus, Verilator, kirimasim and Ghost run independently. Lyra builds, runs four shards and merges them. The publish job writes available result JSON to the results branch.</desc>
+  <desc id="desc">Nightly runs the main branch on a schedule or manually. Icarus, Verilator, kirimasim, Ghost and Xezim run independently; Xezim builds in a job of its own first. Lyra builds, runs four shards and merges them. The publish job writes available result JSON to the results branch.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 Z" fill="#5b7088"/>
@@ -16,9 +16,10 @@
     <text x="440" y="56" font-size="24" font-weight="700" fill="#172d46">Nightly on main</text>
     <text x="440" y="81" font-size="18" font-weight="400" fill="#314b65">Scheduled or manual run</text>
     <rect x="40" y="151" width="368" height="107" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
-    <text x="224" y="187" font-size="24" font-weight="700" fill="#172d46">Independent jobs</text>
-    <text x="224" y="212" font-size="18" font-weight="400" fill="#314b65">Icarus, Verilator, kirimasim, Ghost</text>
-    <text x="224" y="237" font-size="18" font-weight="400" fill="#314b65">Prepare the build, then run tests</text>
+    <text x="224" y="181" font-size="24" font-weight="700" fill="#172d46">Independent jobs</text>
+    <text x="224" y="205" font-size="18" font-weight="400" fill="#314b65">Icarus, Verilator, kirimasim,</text>
+    <text x="224" y="227" font-size="18" font-weight="400" fill="#314b65">Ghost, Xezim</text>
+    <text x="224" y="249" font-size="18" font-weight="400" fill="#314b65">Prepare the build, then run tests</text>
     <rect x="472" y="151" width="368" height="107" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
     <text x="656" y="200" font-size="24" font-weight="700" fill="#172d46">Lyra jobs</text>
     <text x="656" y="225" font-size="18" font-weight="400" fill="#314b65">Build → run four shards → merge</text>
