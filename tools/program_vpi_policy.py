@@ -95,6 +95,16 @@ def result_for_probe(test, stdout, returncode, messages):
             and not suite_results.judge_run(test, returncode, messages)
             and stdout == suite_results.expected_output(test)):
         return "pass", ""
+    if case in companions() and returncode == 0 and not diagnostic_error(messages):
+        want = suite_results.expected_output(test).splitlines()
+        got = stdout.splitlines()
+        # Report only public assertion labels, never raw private stdout.
+        bad = [expected.rsplit("=", 1)[0] for expected, actual in zip(want, got)
+               if expected != actual]
+        if len(want) != len(got):
+            bad.append("line count")
+        if bad:
+            return "fail", FAILURE + "assertions differ: " + ", ".join(bad[:8])
     return "fail", FAILURE + ("nonzero exit or runtime error" if returncode or diagnostic_error(messages)
                              else "unexpected output")
 

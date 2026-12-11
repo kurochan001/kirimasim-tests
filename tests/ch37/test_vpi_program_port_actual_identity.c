@@ -20,7 +20,8 @@ extern "C" {
 
 #if defined(vpiProgram) && defined(vpiInterface) && defined(vpiInterfaceArray) && \
     defined(vpiIODecl) && defined(vpiPortType) && defined(vpiInterfacePort) && \
-    defined(vpiRefObj) && defined(vpiActual) && defined(vpiInstance)
+    defined(vpiRefObj) && defined(vpiActual) && defined(vpiInstance) && \
+    defined(vpiExpr) && defined(vpiLowConn) && defined(vpiPortIndex)
 
 static int is_type(vpiHandle object, PLI_INT32 kind)
 {

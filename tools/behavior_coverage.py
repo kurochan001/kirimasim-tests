@@ -66,6 +66,7 @@ import run_ghost_vpi_valid_observation
 import run_ghost_library_cells
 import run_ghost_nightly
 import run_program_vpi_nightly
+import program_vpi_policy
 import run_ghost_pulse_options
 import run_ghost_timing_options
 import run_icarus_control
@@ -648,6 +649,10 @@ def execution(rows: list, result_paths: list[Path]) -> tuple[dict, list]:
                 test = ROOT / c["test"]
                 if c["test"] not in test_ids:
                     test_ids[c["test"]] = suite_results.test_id(test)
+                # A designated observation cannot certify a normative requirement.
+                if test_ids[c["test"]] in program_vpi_policy.policy():
+                    by_test[c["test"]] = "known"
+                    continue
                 result = data.get("tests", {}).get(test_ids[c["test"]], {})
                 if not result:
                     by_test[c["test"]] = "not_run"

@@ -739,7 +739,7 @@ jobs:
             echo "::error::No simulator produced results."
             exit 1
           fi
-          python3 tools/results_history.py update --history history \
+          python3 tools/results_history.py update --history history --normative-scope \
             --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             "${files[@]}" >> "$GITHUB_STEP_SUMMARY"
 

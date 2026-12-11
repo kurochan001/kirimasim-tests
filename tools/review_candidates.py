@@ -247,9 +247,12 @@ def main() -> int:
         print("review_candidates: no results to read", file=sys.stderr)
         return 1
     entries = tests_of(args.root)
-    found = classify(entries, runs)
-    clauses = spec_only_clauses(entries, args.root)
     splits = splits_of(args.root)
+    interpretation_only = {e["test"] for e in splits
+                           if e.get("scoring") == "interpretation_only" and e["status"] == "unresolved"}
+    normative_entries = [e for e in entries if e["id"] not in interpretation_only]
+    found = classify(normative_entries, runs)
+    clauses = spec_only_clauses(normative_entries, args.root)
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "review-candidates.md").write_text(
         render("en", runs, found, clauses, args.source_url, splits), encoding="utf-8")
