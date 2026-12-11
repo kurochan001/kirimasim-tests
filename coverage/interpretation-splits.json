@@ -2107,11 +2107,25 @@
         "anchor": "program-interface-port-ownership"
       },
       "proposal": {
-        "ja": "ポート接続と関係図の対応が明確になるまで四要件を未対応とします。",
-        "en": "Keep the four requirements unmapped pending clarification of the diagram’s application to connected ports."
+        "ja": "四要件の解釈保留を維持し、この観測用テストを規格適合率から除外します。別のテストでポート参照と実体の同一性・所有関係を検査します。",
+        "en": "Keep the four requirements interpretation-pending and exclude this observation probe from the normative rate. Check port references, actual identity and ownership independently."
       },
       "status": "unresolved",
-      "resolution": null
+      "resolution": null,
+      "scoring": "interpretation_only",
+      "observations": {
+        "D": [
+          "scalar interface data=1",
+          "associated interface objects=1 with program owner=1",
+          "physical interface has module owner=1"
+        ],
+        "O": [
+          "scalar interface data=1",
+          "associated interface objects=0 with program owner=0",
+          "physical interface has module owner=1"
+        ]
+      },
+      "normative_test": "ch37/test_vpi_program_scalar_interface_port_actual_identity"
     },
     {
       "test": "ch37/test_vpi_program_array_interface_port_relation",
@@ -2138,11 +2152,25 @@
         "anchor": "program-interface-port-ownership"
       },
       "proposal": {
-        "ja": "ポート接続と関係図の対応が明確になるまで四要件を未対応とします。",
-        "en": "Keep the four requirements unmapped pending clarification of the diagram’s application to connected ports."
+        "ja": "四要件の解釈保留を維持し、この観測用テストを規格適合率から除外します。別のテストでポート参照と実体の同一性・所有関係を検査します。",
+        "en": "Keep the four requirements interpretation-pending and exclude this observation probe from the normative rate. Check port references, actual identity and ownership independently."
       },
       "status": "unresolved",
-      "resolution": null
+      "resolution": null,
+      "scoring": "interpretation_only",
+      "observations": {
+        "D": [
+          "array interface data=01",
+          "associated interface objects=1 with program owner=1",
+          "physical interface has module owner=1"
+        ],
+        "O": [
+          "array interface data=01",
+          "associated interface objects=0 with program owner=0",
+          "physical interface has module owner=1"
+        ]
+      },
+      "normative_test": "ch37/test_vpi_program_array_interface_port_actual_identity"
     }
   ]
 }

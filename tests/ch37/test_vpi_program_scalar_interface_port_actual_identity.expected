@@ -1,0 +1,25 @@
+scalar data=1 alias=1 decoy=0
+program scope=1
+port_link port kind=1
+port_link lowconn ref=1
+port_link iodecl expr ref=1
+port_link actual types=1
+port_link both actuals physical=1
+port_link both paths same=1
+port_link actual owners=1
+alias_link port kind=1
+alias_link lowconn ref=1
+alias_link iodecl expr ref=1
+alias_link actual types=1
+alias_link both actuals physical=1
+alias_link both paths same=1
+alias_link actual owners=1
+decoy_link port kind=1
+decoy_link lowconn ref=1
+decoy_link iodecl expr ref=1
+decoy_link actual types=1
+decoy_link both actuals physical=1
+decoy_link both paths same=1
+decoy_link actual owners=1
+shared actual same=1
+decoy actual distinct=1
