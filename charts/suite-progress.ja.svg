@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception -->
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="845" viewBox="0 0 880 845" role="img" aria-labelledby="title desc" xml:lang="ja">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1013" viewBox="0 0 880 1013" role="img" aria-labelledby="title desc" xml:lang="ja">
 <title id="title">SystemVerilog 適合性テストの進捗</title>
-<desc id="desc">2026-12-11 21:43 JST · スイート 875355f5 · Run 48757303393. 収録テスト: 23,130 (38章). テストを対応付けた要求: 100.00% (12,332 / 12,332). 今回の実行証跡で確認した要求: 81.11% (10,002 / 12,332). Icarus Verilog: 12,495 一致 / 21 不一致 / 10,342 既知の差異 / 0 未対応 / 0 解釈保留 / 0 適用対象外. Verilator: 11,795 一致 / 30 不一致 / 11,033 既知の差異 / 0 未対応 / 0 解釈保留 / 0 適用対象外. kirimasim: 18,905 一致 / 238 不一致 / 1 既知の差異 / 3,714 未対応 / 0 解釈保留 / 0 適用対象外. Lyra: 19,659 一致 / 1,086 不一致 / 0 既知の差異 / 2,113 未対応 / 0 解釈保留 / 0 適用対象外. Ghost: 22,853 一致 / 2 不一致 / 0 既知の差異 / 0 未対応 / 2 解釈保留 / 1 適用対象外. Ghost: normative 22854/22857, D/O/error/unsupported/missing=(0, 2, 0, 0, 0), N/A=1. Lyra: normative 19659/22857, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=1. Icarus Verilog: normative 12495/22858, D/O/error/unsupported/missing=(0, 0, 1, 1, 0), N/A=0. kirimasim: normative 18905/22857, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=1. Verilator: normative 11795/22857, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1</desc>
+<desc id="desc">公開 2026-12-13 00:31 JST · スイート d7299b08 · Run 48961672846. 収録テスト: 23,130 (38章). テストを対応付けた要求: 100.00% (12,332 / 12,332). 今回の実行証跡で確認した要求: 81.11% (10,002 / 12,332). Icarus Verilog (14.0 (devel) · コミット 61b856fe · 結果の更新 2026-12-12 20:06 JST): 12,494 一致 / 21 不一致 / 10,343 既知の差異 / 0 未対応 / 0 解釈保留 / 0 適用対象外. Verilator (5.055 devel · コミット e8d4dfa6 · 結果の更新 2026-12-12 22:47 JST): 11,803 一致 / 30 不一致 / 11,025 既知の差異 / 0 未対応 / 0 解釈保留 / 0 適用対象外. kirimasim (0.6.1 · コミット 29098508a262 · 結果の更新 2026-12-12 20:09 JST): 18,906 一致 / 238 不一致 / 1 既知の差異 / 3,713 未対応 / 0 解釈保留 / 0 適用対象外. Lyra (コミット 010d5212551a · 結果の更新 2026-12-13 00:24 JST): 19,687 一致 / 1,079 不一致 / 0 既知の差異 / 2,092 未対応 / 0 解釈保留 / 0 適用対象外. Ghost (非公開ビルド 08a61c6a5f96 · 結果の更新 2026-12-12 20:33 JST): 22,853 一致 / 2 不一致 / 0 既知の差異 / 0 未対応 / 2 解釈保留 / 1 適用対象外. Xezim (0.11.7 · コミット 22a8ad2f6ca8 · 結果の更新 2026-12-12 22:48 JST): 16,835 一致 / 5,994 不一致 / 0 既知の差異 / 29 未対応 / 0 解釈保留 / 0 適用対象外. Icarus Verilog: normative 12494/22858, D/O/error/unsupported/missing=(0, 0, 1, 1, 0), N/A=0. Lyra: normative 19687/22857, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=1. Xezim: normative 16835/22857, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1. Ghost: normative 22854/22857, D/O/error/unsupported/missing=(0, 2, 0, 0, 0), N/A=1. Verilator: normative 11803/22857, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1. kirimasim: normative 18906/22857, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=1</desc>
 <style>
 text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
 .title { font-size: 27px; font-weight: 700; }
@@ -11,13 +11,15 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 .label, .row { font-size: 15px; font-weight: 650; }
 .summary { font-size: 13px; font-weight: 600; }
 .sub { font-size: 14px; fill: #405871; }
+.meta { font-size: 12.5px; fill: #52677f; }
+.rule { stroke: #e3e9f1; stroke-width: 1; }
 .card { fill: #fff; stroke: #cad8e8; }
 .track { fill: #e1e7ef; }
 .pass { fill: #18796b; } .fail { fill: #ae442d; }
 .known { fill: #c7832e; } .unsupported { fill: #5869a5; }
 .contested { fill: #a97a29; } .not_applicable { fill: #a1a8b2; }
 </style>
-<rect x="1" y="1" width="878" height="843" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>
+<rect x="1" y="1" width="878" height="1011" rx="20" fill="#f3f6fb" stroke="#d5e0ee"/>
 <text x="28" y="44" class="title" text-anchor="start">SystemVerilog 適合性テストの進捗</text>
 <text x="28" y="67" class="sub" text-anchor="start">kirimasim-tests · IEEE 1800-2023</text>
 <rect x="28" y="87" width="264" height="104" rx="11" class="card"/>
@@ -32,73 +34,93 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 <text x="604" y="113" class="label" text-anchor="start">今回の実行証跡で確認した要求</text>
 <text x="604" y="151" class="value" text-anchor="start">81.11%</text>
 <text x="604" y="175" class="sub" text-anchor="start">10,002 / 12,332</text>
-<rect x="28" y="209" width="824" height="352" rx="11" class="card"/>
+<rect x="28" y="209" width="824" height="495" rx="11" class="card"/>
 <text x="47" y="240" class="section" text-anchor="start">Nightly のシミュレーション結果</text>
-<text x="47" y="263" class="sub" text-anchor="start">2026-12-11 21:43 JST · スイート 875355f5 · Run 48757303393</text>
+<text x="47" y="263" class="sub" text-anchor="start">公開 2026-12-13 00:31 JST · スイート d7299b08 · Run 48961672846</text>
 <text x="47" y="287" class="row" text-anchor="start">Icarus Verilog</text>
 <rect x="47" y="293" width="786" height="9" rx="4" class="track"/>
-<text x="833" y="287" class="summary" text-anchor="end">12,495/22,858 一致 (54.66%) · 21 不一致 · 10,342 既知の差異 · 0 未対応</text>
-<rect x="47.0000" y="293" width="429.6557" height="9" rx="0" class="pass"/>
-<rect x="476.6557" y="293" width="0.7221" height="9" rx="0" class="fail"/>
-<rect x="477.3778" y="293" width="355.6222" height="9" rx="0" class="known"/>
-<text x="47" y="328" class="row" text-anchor="start">Verilator</text>
-<rect x="47" y="334" width="786" height="9" rx="4" class="track"/>
-<text x="833" y="328" class="summary" text-anchor="end">11,795/22,858 一致 (51.60%) · 30 不一致 · 11,033 既知の差異 · 0 未対応</text>
-<rect x="47.0000" y="334" width="405.5854" height="9" rx="0" class="pass"/>
-<rect x="452.5854" y="334" width="1.0316" height="9" rx="0" class="fail"/>
-<rect x="453.6169" y="334" width="379.3831" height="9" rx="0" class="known"/>
-<text x="47" y="369" class="row" text-anchor="start">kirimasim</text>
-<rect x="47" y="375" width="786" height="9" rx="4" class="track"/>
-<text x="833" y="369" class="summary" text-anchor="end">18,905/22,858 一致 (82.71%) · 238 不一致 · 1 既知の差異 · 3,714 未対応</text>
-<rect x="47.0000" y="375" width="650.0713" height="9" rx="0" class="pass"/>
-<rect x="697.0713" y="375" width="8.1839" height="9" rx="0" class="fail"/>
-<rect x="705.2552" y="375" width="0.0344" height="9" rx="0" class="known"/>
-<rect x="705.2896" y="375" width="127.7104" height="9" rx="0" class="unsupported"/>
-<text x="47" y="410" class="row" text-anchor="start">Lyra</text>
-<rect x="47" y="416" width="786" height="9" rx="4" class="track"/>
-<text x="833" y="410" class="summary" text-anchor="end">19,659/22,858 一致 (86.00%) · 1,086 不一致 · 0 既知の差異 · 2,113 未対応</text>
-<rect x="47.0000" y="416" width="675.9985" height="9" rx="0" class="pass"/>
-<rect x="722.9985" y="416" width="37.3434" height="9" rx="0" class="fail"/>
-<rect x="760.3419" y="416" width="72.6581" height="9" rx="0" class="unsupported"/>
-<text x="47" y="451" class="row" text-anchor="start">Ghost</text>
-<rect x="47" y="457" width="786" height="9" rx="4" class="track"/>
-<text x="833" y="451" class="summary" text-anchor="end">22,853/22,858 一致 (99.98%) · 2 不一致 · 0 既知の差異 · 0 未対応 · 2 解釈保留 · 1 適用対象外</text>
-<rect x="47.0000" y="457" width="785.8281" height="9" rx="0" class="pass"/>
-<rect x="832.8281" y="457" width="0.0688" height="9" rx="0" class="fail"/>
-<rect x="832.8968" y="457" width="0.0688" height="9" rx="0" class="contested"/>
-<rect x="832.9656" y="457" width="0.0344" height="9" rx="0" class="not_applicable"/>
-<rect x="47" y="493" width="12" height="12" rx="3" class="pass"/>
-<text x="66" y="504" class="sub" text-anchor="start">一致</text>
-<rect x="155" y="493" width="12" height="12" rx="3" class="fail"/>
-<text x="174" y="504" class="sub" text-anchor="start">不一致</text>
-<rect x="258" y="493" width="12" height="12" rx="3" class="known"/>
-<text x="277" y="504" class="sub" text-anchor="start">既知の差異</text>
-<rect x="415" y="493" width="12" height="12" rx="3" class="unsupported"/>
-<text x="434" y="504" class="sub" text-anchor="start">未対応</text>
-<rect x="570" y="493" width="12" height="12" rx="3" class="contested"/>
-<text x="589" y="504" class="sub" text-anchor="start">解釈保留</text>
-<rect x="705" y="493" width="12" height="12" rx="3" class="not_applicable"/>
-<text x="724" y="504" class="sub" text-anchor="start">適用対象外</text>
-<text x="47" y="525" class="sub" text-anchor="start">一致には、期待どおりコンパイル時に拒否されたテストも含みます。</text>
-<text x="47" y="546" class="sub" text-anchor="start">解釈保留＝別解釈と一致、適用対象外＝他ツール固有。総数には両方を含みます。</text>
-<rect x="28" y="574" width="824" height="247" rx="11" class="card"/>
-<text x="47" y="604" class="section" text-anchor="start">規格適合テスト一致率</text>
-<text x="47" y="625" class="sub" text-anchor="start">適用可能な既存テスト＋独立2件。規格機能の未対応も分母に含みます。</text>
-<text x="833" y="647" class="summary" text-anchor="end">D / O / 異常 / 未対応 / 欠測 · N/A</text>
-<text x="47" y="670" class="row" text-anchor="start">Icarus Verilog</text>
-<text x="425" y="670" class="summary" text-anchor="end">12,495/22,858 (54.66%)</text>
-<text x="833" y="670" class="summary" text-anchor="end">0 / 0 / 1 / 1 / 0 · 0</text>
-<text x="47" y="695" class="row" text-anchor="start">Verilator</text>
-<text x="425" y="695" class="summary" text-anchor="end">11,795/22,857 (51.60%)</text>
-<text x="833" y="695" class="summary" text-anchor="end">0 / 0 / 2 / 0 / 0 · 1</text>
-<text x="47" y="720" class="row" text-anchor="start">kirimasim</text>
-<text x="425" y="720" class="summary" text-anchor="end">18,905/22,857 (82.71%)</text>
-<text x="833" y="720" class="summary" text-anchor="end">0 / 0 / 0 / 2 / 0 · 1</text>
-<text x="47" y="745" class="row" text-anchor="start">Lyra</text>
-<text x="425" y="745" class="summary" text-anchor="end">19,659/22,857 (86.01%)</text>
-<text x="833" y="745" class="summary" text-anchor="end">0 / 0 / 0 / 2 / 0 · 1</text>
-<text x="47" y="770" class="row" text-anchor="start">Ghost</text>
-<text x="425" y="770" class="summary" text-anchor="end">22,854/22,857 (99.99%)</text>
-<text x="833" y="770" class="summary" text-anchor="end">0 / 2 / 0 / 0 / 0 · 1</text>
-<text x="47" y="809" class="sub" text-anchor="start">D/Oは解釈の観測であり合格ではありません。— は欠測。</text>
+<text x="47" y="318" class="meta" text-anchor="start">14.0 (devel) · コミット 61b856fe · 結果の更新 2026-12-12 20:06 JST</text>
+<text x="833" y="287" class="summary" text-anchor="end">12,494/22,858 一致 (54.66%) · 21 不一致 · 10,343 既知の差異 · 0 未対応</text>
+<rect x="47.0000" y="293" width="429.6213" height="9" rx="0" class="pass"/>
+<rect x="476.6213" y="293" width="0.7221" height="9" rx="0" class="fail"/>
+<rect x="477.3434" y="293" width="355.6566" height="9" rx="0" class="known"/>
+<line x1="47" y1="328" x2="833" y2="328" class="rule"/>
+<text x="47" y="345" class="row" text-anchor="start">Verilator</text>
+<rect x="47" y="351" width="786" height="9" rx="4" class="track"/>
+<text x="47" y="376" class="meta" text-anchor="start">5.055 devel · コミット e8d4dfa6 · 結果の更新 2026-12-12 22:47 JST</text>
+<text x="833" y="345" class="summary" text-anchor="end">11,803/22,858 一致 (51.64%) · 30 不一致 · 11,025 既知の差異 · 0 未対応</text>
+<rect x="47.0000" y="351" width="405.8604" height="9" rx="0" class="pass"/>
+<rect x="452.8604" y="351" width="1.0316" height="9" rx="0" class="fail"/>
+<rect x="453.8920" y="351" width="379.1080" height="9" rx="0" class="known"/>
+<line x1="47" y1="386" x2="833" y2="386" class="rule"/>
+<text x="47" y="403" class="row" text-anchor="start">kirimasim</text>
+<rect x="47" y="409" width="786" height="9" rx="4" class="track"/>
+<text x="47" y="434" class="meta" text-anchor="start">0.6.1 · コミット 29098508a262 · 結果の更新 2026-12-12 20:09 JST</text>
+<text x="833" y="403" class="summary" text-anchor="end">18,906/22,858 一致 (82.71%) · 238 不一致 · 1 既知の差異 · 3,713 未対応</text>
+<rect x="47.0000" y="409" width="650.1057" height="9" rx="0" class="pass"/>
+<rect x="697.1057" y="409" width="8.1839" height="9" rx="0" class="fail"/>
+<rect x="705.2896" y="409" width="0.0344" height="9" rx="0" class="known"/>
+<rect x="705.3240" y="409" width="127.6760" height="9" rx="0" class="unsupported"/>
+<line x1="47" y1="444" x2="833" y2="444" class="rule"/>
+<text x="47" y="461" class="row" text-anchor="start">Lyra</text>
+<rect x="47" y="467" width="786" height="9" rx="4" class="track"/>
+<text x="47" y="492" class="meta" text-anchor="start">コミット 010d5212551a · 結果の更新 2026-12-13 00:24 JST</text>
+<text x="833" y="461" class="summary" text-anchor="end">19,687/22,858 一致 (86.13%) · 1,079 不一致 · 0 既知の差異 · 2,092 未対応</text>
+<rect x="47.0000" y="467" width="676.9613" height="9" rx="0" class="pass"/>
+<rect x="723.9613" y="467" width="37.1027" height="9" rx="0" class="fail"/>
+<rect x="761.0640" y="467" width="71.9360" height="9" rx="0" class="unsupported"/>
+<line x1="47" y1="502" x2="833" y2="502" class="rule"/>
+<text x="47" y="519" class="row" text-anchor="start">Ghost</text>
+<rect x="47" y="525" width="786" height="9" rx="4" class="track"/>
+<text x="47" y="550" class="meta" text-anchor="start">非公開ビルド 08a61c6a5f96 · 結果の更新 2026-12-12 20:33 JST</text>
+<text x="833" y="519" class="summary" text-anchor="end">22,853/22,858 一致 (99.98%) · 2 不一致 · 0 既知の差異 · 0 未対応 · 2 解釈保留 · 1 適用対象外</text>
+<rect x="47.0000" y="525" width="785.8281" height="9" rx="0" class="pass"/>
+<rect x="832.8281" y="525" width="0.0688" height="9" rx="0" class="fail"/>
+<rect x="832.8968" y="525" width="0.0688" height="9" rx="0" class="contested"/>
+<rect x="832.9656" y="525" width="0.0344" height="9" rx="0" class="not_applicable"/>
+<line x1="47" y1="560" x2="833" y2="560" class="rule"/>
+<text x="47" y="577" class="row" text-anchor="start">Xezim</text>
+<rect x="47" y="583" width="786" height="9" rx="4" class="track"/>
+<text x="47" y="608" class="meta" text-anchor="start">0.11.7 · コミット 22a8ad2f6ca8 · 結果の更新 2026-12-12 22:48 JST</text>
+<text x="833" y="577" class="summary" text-anchor="end">16,835/22,858 一致 (73.65%) · 5,994 不一致 · 0 既知の差異 · 29 未対応</text>
+<rect x="47.0000" y="583" width="578.8919" height="9" rx="0" class="pass"/>
+<rect x="625.8919" y="583" width="206.1109" height="9" rx="0" class="fail"/>
+<rect x="832.0028" y="583" width="0.9972" height="9" rx="0" class="unsupported"/>
+<rect x="47" y="636" width="12" height="12" rx="3" class="pass"/>
+<text x="66" y="647" class="sub" text-anchor="start">一致</text>
+<rect x="155" y="636" width="12" height="12" rx="3" class="fail"/>
+<text x="174" y="647" class="sub" text-anchor="start">不一致</text>
+<rect x="258" y="636" width="12" height="12" rx="3" class="known"/>
+<text x="277" y="647" class="sub" text-anchor="start">既知の差異</text>
+<rect x="415" y="636" width="12" height="12" rx="3" class="unsupported"/>
+<text x="434" y="647" class="sub" text-anchor="start">未対応</text>
+<rect x="570" y="636" width="12" height="12" rx="3" class="contested"/>
+<text x="589" y="647" class="sub" text-anchor="start">解釈保留</text>
+<rect x="705" y="636" width="12" height="12" rx="3" class="not_applicable"/>
+<text x="724" y="647" class="sub" text-anchor="start">適用対象外</text>
+<text x="47" y="668" class="sub" text-anchor="start">一致には、期待どおりコンパイル時に拒否されたテストも含みます。</text>
+<text x="47" y="689" class="sub" text-anchor="start">解釈保留＝別解釈と一致、適用対象外＝他ツール固有。総数には両方を含みます。</text>
+<rect x="28" y="717" width="824" height="272" rx="11" class="card"/>
+<text x="47" y="747" class="section" text-anchor="start">規格適合テスト一致率</text>
+<text x="47" y="768" class="sub" text-anchor="start">適用可能な既存テスト＋独立2件。規格機能の未対応も分母に含みます。</text>
+<text x="833" y="790" class="summary" text-anchor="end">D / O / 異常 / 未対応 / 欠測 · N/A</text>
+<text x="47" y="813" class="row" text-anchor="start">Icarus Verilog</text>
+<text x="425" y="813" class="summary" text-anchor="end">12,494/22,858 (54.66%)</text>
+<text x="833" y="813" class="summary" text-anchor="end">0 / 0 / 1 / 1 / 0 · 0</text>
+<text x="47" y="838" class="row" text-anchor="start">Verilator</text>
+<text x="425" y="838" class="summary" text-anchor="end">11,803/22,857 (51.64%)</text>
+<text x="833" y="838" class="summary" text-anchor="end">0 / 0 / 2 / 0 / 0 · 1</text>
+<text x="47" y="863" class="row" text-anchor="start">kirimasim</text>
+<text x="425" y="863" class="summary" text-anchor="end">18,906/22,857 (82.71%)</text>
+<text x="833" y="863" class="summary" text-anchor="end">0 / 0 / 0 / 2 / 0 · 1</text>
+<text x="47" y="888" class="row" text-anchor="start">Lyra</text>
+<text x="425" y="888" class="summary" text-anchor="end">19,687/22,857 (86.13%)</text>
+<text x="833" y="888" class="summary" text-anchor="end">0 / 0 / 0 / 2 / 0 · 1</text>
+<text x="47" y="913" class="row" text-anchor="start">Ghost</text>
+<text x="425" y="913" class="summary" text-anchor="end">22,854/22,857 (99.99%)</text>
+<text x="833" y="913" class="summary" text-anchor="end">0 / 2 / 0 / 0 / 0 · 1</text>
+<text x="47" y="938" class="row" text-anchor="start">Xezim</text>
+<text x="425" y="938" class="summary" text-anchor="end">16,835/22,857 (73.65%)</text>
+<text x="833" y="938" class="summary" text-anchor="end">0 / 0 / 2 / 0 / 0 · 1</text>
+<text x="47" y="977" class="sub" text-anchor="start">D/Oは解釈の観測であり合格ではありません。— は欠測。</text>
 </svg>

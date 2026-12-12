@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-588-ga4fe5428",
- "time": "2026-12-10T10:51:15Z",
- "suite_commit": "c1bfecce95a5f86a33f96e29dafc633d0670cded",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48503787624",
+ "version": "Verilator 5.055 devel rev v5.054-597-gd1a2eb2c",
+ "time": "2026-12-11T12:43:08Z",
+ "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48757303393",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -7293,7 +7293,7 @@
   "ch8/test_weak_reference_type_argument_resolves_after_class_forward_declaration": "known",
   "ch8/test_weak_reference_wait_cleared": "known",
   "ch8/test_weak_references_pass_through_subroutines_and_object_fields": "known",
-  "ch9/test_A_extra_event_expressions": "fail",
+  "ch9/test_A_extra_event_expressions": "pass",
   "ch9/test_a6_4_statement_label_attributes_null": "pass",
   "ch9/test_a6_5_event_trigger_forms": "pass",
   "ch9/test_a6_5_procedural_timing_control_statement": "pass",
@@ -7534,7 +7534,7 @@
   "ch9/test_syntax_sequential_and_parallel_block_forms": "pass",
   "ch9/test_syntax_star_event_controls": "known",
   "ch9/test_syntax_structured_procedure_forms": "pass",
-  "ch9/test_syntax_timing_control_and_event_expressions": "fail",
+  "ch9/test_syntax_timing_control_and_event_expressions": "pass",
   "ch9/test_task_disable": "pass",
   "ch9/test_task_disable_2": "pass",
   "ch9/test_time_literals_preserve_fraction_until_used_as_delays": "known",
@@ -13554,36 +13554,36 @@
   "gen/ch20/test_gen_cross_arrayloop_queue_var_for_lowhigh": "pass",
   "gen/ch20/test_gen_cross_arrayloop_queue_var_repeat_leftright": "pass",
   "gen/ch20/test_gen_cross_arrayloop_queue_var_while_highlow": "pass",
-  "gen/ch20/test_gen_cross_assertctl_failoff_all_types_observed_top_scope1_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_failoff_other_type_simple_top_scope0_queued_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail": "pass",
+  "gen/ch20/test_gen_cross_assertctl_failoff_all_types_observed_top_scope1_before_pass": "known",
+  "gen/ch20/test_gen_cross_assertctl_failoff_other_type_simple_top_scope0_queued_pass": "known",
+  "gen/ch20/test_gen_cross_assertctl_failoff_own_type_concurrent_child_name_before_fail": "known",
   "gen/ch20/test_gen_cross_assertctl_failoff_task_final_top_all_before_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_failoff_task_simple_top_all_before_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_kill_all_types_concurrent_top_all_before_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_kill_all_types_final_child_scope0_queued_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_kill_other_type_observed_top_all_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_kill_other_type_simple_child_name_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_kill_own_type_simple_top_scope1_queued_pass": "pass",
+  "gen/ch20/test_gen_cross_assertctl_kill_other_type_simple_child_name_before_pass": "known",
+  "gen/ch20/test_gen_cross_assertctl_kill_own_type_simple_top_scope1_queued_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_kill_task_final_top_all_before_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_kill_task_observed_top_name_queued_fail": "known",
-  "gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail": "pass",
-  "gen/ch20/test_gen_cross_assertctl_locked_other_type_simple_top_scope1_before_pass": "pass",
+  "gen/ch20/test_gen_cross_assertctl_locked_all_types_observed_top_scope0_before_fail": "known",
+  "gen/ch20/test_gen_cross_assertctl_locked_other_type_simple_top_scope1_before_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_locked_own_type_observed_child_all_queued_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_locked_task_concurrent_top_all_before_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_locked_task_final_top_all_queued_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_locked_task_final_top_name_before_pass": "pass",
+  "gen/ch20/test_gen_cross_assertctl_locked_task_final_top_name_before_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_locked_task_simple_top_all_queued_pass": "pass",
   "gen/ch20/test_gen_cross_assertctl_off_all_types_observed_top_all_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_off_own_type_final_top_scope1_queued_fail": "pass",
-  "gen/ch20/test_gen_cross_assertctl_off_own_type_simple_child_scope0_before_pass": "pass",
+  "gen/ch20/test_gen_cross_assertctl_off_other_type_concurrent_top_scope1_before_pass": "known",
+  "gen/ch20/test_gen_cross_assertctl_off_own_type_final_top_scope1_queued_fail": "known",
+  "gen/ch20/test_gen_cross_assertctl_off_own_type_simple_child_scope0_before_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_off_task_final_top_all_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail": "pass",
+  "gen/ch20/test_gen_cross_assertctl_off_task_observed_top_name_queued_fail": "known",
   "gen/ch20/test_gen_cross_assertctl_off_task_simple_top_all_queued_fail": "pass",
-  "gen/ch20/test_gen_cross_assertctl_passoff_all_types_simple_top_name_queued_pass": "pass",
+  "gen/ch20/test_gen_cross_assertctl_passoff_all_types_simple_top_name_queued_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_passoff_other_type_final_top_all_before_fail": "pass",
   "gen/ch20/test_gen_cross_assertctl_passoff_own_type_observed_top_all_before_pass": "pass",
-  "gen/ch20/test_gen_cross_assertctl_passoff_task_concurrent_top_scope0_before_pass": "pass",
+  "gen/ch20/test_gen_cross_assertctl_passoff_task_concurrent_top_scope0_before_pass": "known",
   "gen/ch20/test_gen_cross_assertctl_passoff_task_simple_child_scope1_before_pass": "known",
   "gen/ch20/test_gen_cross_assocquery_33_signed_compact_descending_low_explicit": "known",
   "gen/ch20/test_gen_cross_assocquery_33_signed_extreme_ascending_high_implicit": "known",
@@ -22863,5 +22863,49 @@
   "imported/ch6/test_package_call_matrix": "pass",
   "imported/ch9/test_edge_matrix": "known",
   "imported/ch9/test_intra_assignment_timing": "known"
+ },
+ "normative_scope": {
+  "counts": {
+   "pass": 11795,
+   "fail": 32,
+   "known": 11030,
+   "unsupported": 0,
+   "not_run": 0
+  },
+  "numerator": 11795,
+  "denominator": 22857,
+  "complete": true,
+  "interpretation": {
+   "ch37/test_vpi_program_scalar_interface_port_relation": {
+    "status": "fail",
+    "reason": "compile failed",
+    "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+    "primary_status": "known"
+   },
+   "ch37/test_vpi_program_array_interface_port_relation": {
+    "status": "fail",
+    "reason": "compile failed",
+    "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+    "primary_status": "known"
+   }
+  },
+  "supplementary": {
+   "ch37/program_vpi/scalar": {
+    "status": "fail",
+    "reason": "compile failed",
+    "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+   },
+   "ch37/program_vpi/array": {
+    "status": "fail",
+    "reason": "compile failed",
+    "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+   }
+  },
+  "not_applicable": [
+   "ch5/test_tool_system_function_raw_simulation_time"
+  ],
+  "raw_not_applicable_present": 1,
+  "recorded_core": 22858,
+  "expected_core": 22858
  }
 }

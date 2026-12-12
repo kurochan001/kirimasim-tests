@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build f369fbcfe717。
-- 実行日時: 2026-12-11T11:09:16.855451+00:00。
+- 環境: private build 08a61c6a5f96。
+- 実行日時: 2026-12-12T11:33:12.018202+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2947,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38)。
-- 実行日時: 2026-12-11T10:32:03.553438+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1507-g61b856fe)。
+- 実行日時: 2026-12-12T11:06:38.047190+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3517,8 +3517,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0。
-- 実行日時: 2026-12-11T10:55:18.288897+00:00。
+- 環境: kirimasim 0.6.1 (commit 29098508a262), built with GNU 13.3.0。
+- 実行日時: 2026-12-12T11:09:12.345069+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4087,8 +4087,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit e24a87f628dd)。
-- 実行日時: 2026-12-11T11:48:46.931570+00:00。
+- 環境: Lyra (commit 010d5212551a)。
+- 実行日時: 2026-12-12T15:24:16.739103+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4657,8 +4657,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-597-gd1a2eb2c。
-- 実行日時: 2026-12-11T12:42:31.032613+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-611-ge8d4dfa6。
+- 実行日時: 2026-12-12T13:47:10.554889+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -5224,3 +5224,573 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 2因子の合格確認済み組合せ: 46/104。
   - 必須ケース: 3/7。
   - ケース状態: pass=19, fail=0, known=29, unsupported=0, stale=0, not_run=0。
+
+### results/xezim.json
+
+- 環境: xezim version 0.11.7 (commit 22a8ad2f6ca8)。
+- 実行日時: 2026-12-12T13:48:42.028086+00:00。
+
+- scheduling_visibility:
+  - 2因子の合格確認済み組合せ: 126/126。
+  - 3因子の合格確認済み組合せ: 51/51。
+  - 個別の必須ケース: 対象なし。
+  - ケース状態: pass=325, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- nba_capture:
+  - 2因子の合格確認済み組合せ: 162/162。
+  - 3因子の合格確認済み組合せ: 44/44。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- expression_context:
+  - 2因子の合格確認済み組合せ: 143/143。
+  - 3因子の合格確認済み組合せ: 63/63。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- packed_part_select:
+  - 2因子の合格確認済み組合せ: 162/162。
+  - 3因子の合格確認済み組合せ: 48/48。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- conditional_merge:
+  - 2因子の合格確認済み組合せ: 182/185。
+  - 3因子の合格確認済み組合せ: 73/76。
+  - 必須ケース: 2/3。
+  - ケース状態: pass=31, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+- shift_context:
+  - 2因子の合格確認済み組合せ: 291/298。
+  - 3因子の合格確認済み組合せ: 88/92。
+  - 必須ケース: 3/4。
+  - ケース状態: pass=54, fail=2, known=0, unsupported=0, stale=0, not_run=0。
+- cast_pipeline:
+  - 2因子の合格確認済み組合せ: 208/214。
+  - 3因子の合格確認済み組合せ: 70/76。
+  - 必須ケース: 2/3。
+  - ケース状態: pass=30, fail=2, known=0, unsupported=0, stale=0, not_run=0。
+- task_argument_visibility:
+  - 2因子の合格確認済み組合せ: 144/144。
+  - 3因子の合格確認済み組合せ: 52/52。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- argument_binding_index:
+  - 2因子の合格確認済み組合せ: 162/162。
+  - 3因子の合格確認済み組合せ: 63/63。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- packed_structure:
+  - 2因子の合格確認済み組合せ: 186/186。
+  - 3因子の合格確認済み組合せ: 52/52。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- case_matching:
+  - 2因子の合格確認済み組合せ: 220/220。
+  - 3因子の合格確認済み組合せ: 82/82。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- port_connection:
+  - 2因子の合格確認済み組合せ: 204/204。
+  - 3因子の合格確認済み組合せ: 56/56。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- unpacked_array_copy:
+  - 2因子の合格確認済み組合せ: 148/148。
+  - 3因子の合格確認済み組合せ: 52/52。
+  - 必須ケース: 3/3。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- bit_vector_queries:
+  - 2因子の合格確認済み組合せ: 285/285。
+  - 3因子の合格確認済み組合せ: 108/108。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=60, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- streaming_permutation:
+  - 2因子の合格確認済み組合せ: 178/182。
+  - 3因子の合格確認済み組合せ: 62/68。
+  - 必須ケース: 2/4。
+  - ケース状態: pass=34, fail=2, known=0, unsupported=0, stale=0, not_run=0。
+- comparison_context:
+  - 2因子の合格確認済み組合せ: 302/302。
+  - 3因子の合格確認済み組合せ: 174/174。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=100, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- array_reduction_pipeline:
+  - 2因子の合格確認済み組合せ: 261/261。
+  - 3因子の合格確認済み組合せ: 162/162。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- variable_bit_index:
+  - 2因子の合格確認済み組合せ: 234/253。
+  - 3因子の合格確認済み組合せ: 83/106。
+  - 必須ケース: 3/4。
+  - ケース状態: pass=31, fail=13, known=0, unsupported=0, stale=0, not_run=0。
+- queue_update_capacity:
+  - 2因子の合格確認済み組合せ: 258/258。
+  - 3因子の合格確認済み組合せ: 120/120。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- queue_element_reference:
+  - 2因子の合格確認済み組合せ: 221/257。
+  - 3因子の合格確認済み組合せ: 74/96。
+  - 必須ケース: 3/5。
+  - ケース状態: pass=46, fail=14, known=0, unsupported=0, stale=0, not_run=0。
+- division_context:
+  - 2因子の合格確認済み組合せ: 283/283。
+  - 3因子の合格確認済み組合せ: 98/98。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- dynamic_array_resize:
+  - 2因子の合格確認済み組合せ: 219/219。
+  - 3因子の合格確認済み組合せ: 96/96。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=38, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- concatenated_assignment:
+  - 2因子の合格確認済み組合せ: 265/265。
+  - 3因子の合格確認済み組合せ: 126/126。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- packed_logical_reduction:
+  - 2因子の合格確認済み組合せ: 218/218。
+  - 3因子の合格確認済み組合せ: 142/142。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=70, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- logical_short_circuit:
+  - 2因子の合格確認済み組合せ: 82/214。
+  - 3因子の合格確認済み組合せ: 32/236。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=10, fail=82, known=0, unsupported=0, stale=0, not_run=0。
+- edge_event_expression:
+  - 2因子の合格確認済み組合せ: 259/259。
+  - 3因子の合格確認済み組合せ: 152/152。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=64, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- event_or_iff:
+  - 2因子の合格確認済み組合せ: 104/104。
+  - 3因子の合格確認済み組合せ: 59/59。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- heap_file_monitor_context:
+  - 2因子の合格確認済み組合せ: 0/40。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0。
+- compound_shift_target:
+  - 2因子の合格確認済み組合せ: 308/308。
+  - 3因子の合格確認済み組合せ: 90/90。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- membership_container:
+  - 2因子の合格確認済み組合せ: 305/305。
+  - 3因子の合格確認済み組合せ: 174/174。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=46, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- membership_range:
+  - 2因子の合格確認済み組合せ: 303/303。
+  - 3因子の合格確認済み組合せ: 174/178。
+  - 必須ケース: 5/6。
+  - ケース状態: pass=45, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+- case_inside_selection:
+  - 2因子の合格確認済み組合せ: 315/315。
+  - 3因子の合格確認済み組合せ: 154/154。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=34, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- clocking_input_sampling:
+  - 2因子の合格確認済み組合せ: 165/165。
+  - 3因子の合格確認済み組合せ: 72/72。
+  - 必須ケース: 5/5。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- assertion_sample_visibility:
+  - 2因子の合格確認済み組合せ: 208/225。
+  - 3因子の合格確認済み組合せ: 82/96。
+  - 必須ケース: 6/7。
+  - ケース状態: pass=32, fail=4, known=0, unsupported=0, stale=0, not_run=0。
+- container_wait_visibility:
+  - 2因子の合格確認済み組合せ: 214/214。
+  - 3因子の合格確認済み組合せ: 88/88。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- class_method_reference:
+  - 2因子の合格確認済み組合せ: 202/202。
+  - 3因子の合格確認済み組合せ: 99/99。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- function_loop_return:
+  - 2因子の合格確認済み組合せ: 161/161。
+  - 3因子の合格確認済み組合せ: 120/120。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- loop_assignment_order:
+  - 2因子の合格確認済み組合せ: 246/246。
+  - 3因子の合格確認済み組合せ: 111/111。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- implicit_process_visibility:
+  - 2因子の合格確認済み組合せ: 242/242。
+  - 3因子の合格確認済み組合せ: 96/96。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- generate_scope_lookup:
+  - 2因子の合格確認済み組合せ: 125/148。
+  - 3因子の合格確認済み組合せ: 46/68。
+  - 必須ケース: 4/6。
+  - ケース状態: pass=30, fail=6, known=0, unsupported=0, stale=0, not_run=0。
+- default_argument_scope:
+  - 2因子の合格確認済み組合せ: 159/159。
+  - 3因子の合格確認済み組合せ: 128/128。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- event_task_scope:
+  - 2因子の合格確認済み組合せ: 109/109。
+  - 3因子の合格確認済み組合せ: 52/52。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- continuous_delay_inertial:
+  - 2因子の合格確認済み組合せ: 141/141。
+  - 3因子の合格確認済み組合せ: 129/129。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=63, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- port_import_scope:
+  - 2因子の合格確認済み組合せ: 0/158。
+  - 3因子の合格確認済み組合せ: 0/141。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=39, known=0, unsupported=0, stale=0, not_run=0。
+- typed_memory_file:
+  - 2因子の合格確認済み組合せ: 0/248。
+  - 3因子の合格確認済み組合せ: 0/82。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+- program_descendant_shutdown:
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/38。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0。
+- implicit_port_nettype:
+  - 2因子の合格確認済み組合せ: 156/156。
+  - 3因子の合格確認済み組合せ: 72/72。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- generated_interface_binding:
+  - 2因子の合格確認済み組合せ: 165/165。
+  - 3因子の合格確認済み組合せ: 74/74。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- program_reactive_handoff:
+  - 2因子の合格確認済み組合せ: 148/183。
+  - 3因子の合格確認済み組合せ: 45/84。
+  - 必須ケース: 4/6。
+  - ケース状態: pass=13, fail=23, known=0, unsupported=0, stale=0, not_run=0。
+- configuration_generated_shape:
+  - 2因子の合格確認済み組合せ: 77/213。
+  - 3因子の合格確認済み組合せ: 23/80。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=11, fail=30, known=0, unsupported=0, stale=0, not_run=0。
+- udp_array_strength:
+  - 2因子の合格確認済み組合せ: 70/182。
+  - 3因子の合格確認済み組合せ: 16/80。
+  - 必須ケース: 1/6。
+  - ケース状態: pass=4, fail=21, known=0, unsupported=0, stale=0, not_run=0。
+- generated_udp_state:
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+- interface_header_import:
+  - 2因子の合格確認済み組合せ: 183/183。
+  - 3因子の合格確認済み組合せ: 78/78。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- mailbox_class_alias:
+  - 2因子の合格確認済み組合せ: 245/245。
+  - 3因子の合格確認済み組合せ: 92/92。
+  - 必須ケース: 9/9。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- distribution_expression_binding:
+  - 2因子の合格確認済み組合せ: 154/154。
+  - 3因子の合格確認済み組合せ: 81/81。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- generate_default_disable:
+  - 2因子の合格確認済み組合せ: 93/93。
+  - 3因子の合格確認済み組合せ: 60/60。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- array_reduction_constraint:
+  - 2因子の合格確認済み組合せ: 88/96。
+  - 3因子の合格確認済み組合せ: 29/40。
+  - 必須ケース: 2/4。
+  - ケース状態: pass=8, fail=5, known=0, unsupported=0, stale=0, not_run=0。
+- associative_array_queries:
+  - 2因子の合格確認済み組合せ: 89/93。
+  - 3因子の合格確認済み組合せ: 46/54。
+  - 必須ケース: 3/4。
+  - ケース状態: pass=16, fail=2, known=0, unsupported=0, stale=0, not_run=0。
+- clocking_event_iff:
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/44。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=12, known=0, unsupported=0, stale=0, not_run=0。
+- class_virtual_interface:
+  - 2因子の合格確認済み組合せ: 63/96。
+  - 3因子の合格確認済み組合せ: 21/48。
+  - 必須ケース: 1/4。
+  - ケース状態: pass=5, fail=8, known=0, unsupported=0, stale=0, not_run=0。
+- resolved_strength_format:
+  - 2因子の合格確認済み組合せ: 87/87。
+  - 3因子の合格確認済み組合せ: 78/78。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- class_array_shallow_copy:
+  - 2因子の合格確認済み組合せ: 108/108。
+  - 3因子の合格確認済み組合せ: 60/60。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- dpi_openarray_shape:
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=30, known=0, unsupported=0, stale=0, not_run=0。
+- clocking_assertion_sampling:
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/50。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0。
+- constraint_inheritance:
+  - 2因子の合格確認済み組合せ: 70/70。
+  - 3因子の合格確認済み組合せ: 40/40。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- dpi_nba_capture:
+  - 2因子の合格確認済み組合せ: 80/81。
+  - 3因子の合格確認済み組合せ: 42/48。
+  - 必須ケース: 3/4。
+  - ケース状態: pass=16, fail=2, known=0, unsupported=0, stale=0, not_run=0。
+- aggregate_event_lifetime:
+  - 2因子の合格確認済み組合せ: 83/123。
+  - 3因子の合格確認済み組合せ: 23/54。
+  - 必須ケース: 2/6。
+  - ケース状態: pass=6, fail=12, known=0, unsupported=0, stale=0, not_run=0。
+- sv_dpi_array_queries:
+  - 2因子の合格確認済み組合せ: 0/176。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=16, known=0, unsupported=0, stale=0, not_run=0。
+- sdf_conditional_paths:
+  - 2因子の合格確認済み組合せ: 109/109。
+  - 3因子の合格確認済み組合せ: 46/46。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- checker_assertion_sampling:
+  - 2因子の合格確認済み組合せ: 83/174。
+  - 3因子の合格確認済み組合せ: 15/63。
+  - 必須ケース: 1/6。
+  - ケース状態: pass=7, fail=20, known=0, unsupported=0, stale=0, not_run=0。
+- program_assertion_attempts:
+  - 2因子の合格確認済み組合せ: 94/138。
+  - 3因子の合格確認済み組合せ: 27/75。
+  - 必須ケース: 2/6。
+  - ケース状態: pass=9, fail=18, known=0, unsupported=0, stale=0, not_run=0。
+- container_coverage_sampling:
+  - 2因子の合格確認済み組合せ: 172/172。
+  - 3因子の合格確認済み組合せ: 79/79。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- deferred_disable_reports:
+  - 2因子の合格確認済み組合せ: 129/151。
+  - 3因子の合格確認済み組合せ: 62/92。
+  - 必須ケース: 7/10。
+  - ケース状態: pass=20, fail=11, known=0, unsupported=0, stale=0, not_run=0。
+- event_rebinding:
+  - 2因子の合格確認済み組合せ: 138/138。
+  - 3因子の合格確認済み組合せ: 69/69。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- clocking_named_event:
+  - 2因子の合格確認済み組合せ: 100/100。
+  - 3因子の合格確認済み組合せ: 40/40。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- deferred_argument_capture:
+  - 2因子の合格確認済み組合せ: 125/145。
+  - 3因子の合格確認済み組合せ: 43/71。
+  - 必須ケース: 5/7。
+  - ケース状態: pass=17, fail=12, known=0, unsupported=0, stale=0, not_run=0。
+- generated_enum_navigation:
+  - 2因子の合格確認済み組合せ: 95/181。
+  - 3因子の合格確認済み組合せ: 30/110。
+  - 必須ケース: 2/6。
+  - ケース状態: pass=8, fail=28, known=0, unsupported=0, stale=0, not_run=0。
+- package_nba_capture:
+  - 2因子の合格確認済み組合せ: 162/183。
+  - 3因子の合格確認済み組合せ: 83/126。
+  - 必須ケース: 3/6。
+  - ケース状態: pass=25, fail=11, known=0, unsupported=0, stale=0, not_run=0。
+- package_change_observers:
+  - 2因子の合格確認済み組合せ: 196/225。
+  - 3因子の合格確認済み組合せ: 88/122。
+  - 必須ケース: 4/6。
+  - ケース状態: pass=26, fail=10, known=0, unsupported=0, stale=0, not_run=0。
+- class_method_package_lookup:
+  - 2因子の合格確認済み組合せ: 141/244。
+  - 3因子の合格確認済み組合せ: 34/110。
+  - 必須ケース: 1/6。
+  - ケース状態: pass=8, fail=26, known=0, unsupported=0, stale=0, not_run=0。
+- generated_subroutine_binding:
+  - 2因子の合格確認済み組合せ: 0/228。
+  - 3因子の合格確認済み組合せ: 0/112。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+- class_conditional_return:
+  - 2因子の合格確認済み組合せ: 183/183。
+  - 3因子の合格確認済み組合せ: 135/135。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- generated_process_loop_transfer:
+  - 2因子の合格確認済み組合せ: 0/293。
+  - 3因子の合格確認済み組合せ: 0/160。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+- interface_array_query_walk:
+  - 2因子の合格確認済み組合せ: 274/274。
+  - 3因子の合格確認済み組合せ: 96/96。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- generated_constant_expression_shape:
+  - 2因子の合格確認済み組合せ: 297/297。
+  - 3因子の合格確認済み組合せ: 132/132。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- formatted_scan_partial_write:
+  - 2因子の合格確認済み組合せ: 266/292。
+  - 3因子の合格確認済み組合せ: 117/142。
+  - 必須ケース: 5/6。
+  - ケース状態: pass=29, fail=7, known=0, unsupported=0, stale=0, not_run=0。
+- program_task_frame_lifetime:
+  - 2因子の合格確認済み組合せ: 0/249。
+  - 3因子の合格確認済み組合せ: 0/100。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+- package_array_query_scope:
+  - 2因子の合格確認済み組合せ: 95/249。
+  - 3因子の合格確認済み組合せ: 18/118。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=5, fail=31, known=0, unsupported=0, stale=0, not_run=0。
+- named_event_loop_transfer:
+  - 2因子の合格確認済み組合せ: 223/223。
+  - 3因子の合格確認済み組合せ: 140/140。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- time_scope_delay:
+  - 2因子の合格確認済み組合せ: 264/291。
+  - 3因子の合格確認済み組合せ: 113/136。
+  - 必須ケース: 2/6。
+  - ケース状態: pass=41, fail=7, known=0, unsupported=0, stale=0, not_run=0。
+- literal_context_extension:
+  - 2因子の合格確認済み組合せ: 299/303。
+  - 3因子の合格確認済み組合せ: 139/148。
+  - 必須ケース: 6/8。
+  - ケース状態: pass=63, fail=3, known=0, unsupported=0, stale=0, not_run=0。
+- gate_array_connection:
+  - 2因子の合格確認済み組合せ: 183/278。
+  - 3因子の合格確認済み組合せ: 44/135。
+  - 必須ケース: 1/6。
+  - ケース状態: pass=15, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+- macro_expansion_context:
+  - 2因子の合格確認済み組合せ: 463/463。
+  - 必須ケース: 9/9。
+  - ケース状態: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- force_release_visibility:
+  - 2因子の合格確認済み組合せ: 186/228。
+  - 3因子の合格確認済み組合せ: 50/72。
+  - 必須ケース: 5/8。
+  - ケース状態: pass=50, fail=22, known=0, unsupported=0, stale=0, not_run=0。
+- implicit_sensitivity_update:
+  - 2因子の合格確認済み組合せ: 168/177。
+  - 必須ケース: 20/25。
+  - ケース状態: pass=56, fail=5, known=0, unsupported=0, stale=0, not_run=0。
+- interface_member_expression:
+  - 2因子の合格確認済み組合せ: 264/264。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- loop_control_scheduling:
+  - 2因子の合格確認済み組合せ: 82/82。
+  - 3因子の合格確認済み組合せ: 55/55。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=55, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- literal_format_display:
+  - 2因子の合格確認済み組合せ: 301/301。
+  - 必須ケース: 9/9。
+  - ケース状態: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- parameter_override_type:
+  - 2因子の合格確認済み組合せ: 120/120。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- assertion_vector_query:
+  - 2因子の合格確認済み組合せ: 152/152。
+  - 3因子の合格確認済み組合せ: 17/17。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- assertion_control:
+  - 2因子の合格確認済み組合せ: 213/221。
+  - 3因子の合格確認済み組合せ: 27/31。
+  - 必須ケース: 7/8。
+  - ケース状態: pass=27, fail=4, known=0, unsupported=0, stale=0, not_run=0。
+- cycle_delay_drive:
+  - 2因子の合格確認済み組合せ: 97/99。
+  - 3因子の合格確認済み組合せ: 66/70。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=29, fail=2, known=0, unsupported=0, stale=0, not_run=0。
+- literal_argument_conversion:
+  - 2因子の合格確認済み組合せ: 169/169。
+  - 必須ケース: 8/8。
+  - ケース状態: pass=62, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- hierarchical_process_control:
+  - 2因子の合格確認済み組合せ: 111/113。
+  - 3因子の合格確認済み組合せ: 35/36。
+  - 必須ケース: 6/7。
+  - ケース状態: pass=41, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+- hierarchical_name_display:
+  - 2因子の合格確認済み組合せ: 143/143。
+  - 3因子の合格確認済み組合せ: 27/27。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=65, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- array_query_loop:
+  - 2因子の合格確認済み組合せ: 151/151。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- delay_value_form:
+  - 2因子の合格確認済み組合せ: 124/126。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=59, fail=1, known=0, unsupported=0, stale=0, not_run=0。
+- package_name_lookup:
+  - 2因子の合格確認済み組合せ: 68/88。
+  - 3因子の合格確認済み組合せ: 24/37。
+  - 必須ケース: 2/7。
+  - ケース状態: pass=24, fail=13, known=0, unsupported=0, stale=0, not_run=0。
+- escaped_name_binding:
+  - 2因子の合格確認済み組合せ: 100/100。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=29, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- scoped_class_declaration:
+  - 2因子の合格確認済み組合せ: 93/100。
+  - 3因子の合格確認済み組合せ: 41/48。
+  - 必須ケース: 5/7。
+  - ケース状態: pass=41, fail=7, known=0, unsupported=0, stale=0, not_run=0。
+- case_literal_wildcard:
+  - 2因子の合格確認済み組合せ: 112/112。
+  - 3因子の合格確認済み組合せ: 24/24。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- program_hierarchy_instances:
+  - 2因子の合格確認済み組合せ: 49/90。
+  - 3因子の合格確認済み組合せ: 21/52。
+  - 必須ケース: 2/6。
+  - ケース状態: pass=7, fail=17, known=0, unsupported=0, stale=0, not_run=0。
+- program_interface_regions:
+  - 2因子の合格確認済み組合せ: 113/146。
+  - 3因子の合格確認済み組合せ: 46/92。
+  - 必須ケース: 6/12。
+  - ケース状態: pass=20, fail=20, known=0, unsupported=0, stale=0, not_run=0。
+- simulation_end_sources:
+  - 2因子の合格確認済み組合せ: 110/110。
+  - 3因子の合格確認済み組合せ: 95/95。
+  - 必須ケース: 10/10。
+  - ケース状態: pass=42, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+- aggregate_literal_key:
+  - 2因子の合格確認済み組合せ: 82/104。
+  - 必須ケース: 7/7。
+  - ケース状態: pass=40, fail=8, known=0, unsupported=0, stale=0, not_run=0。

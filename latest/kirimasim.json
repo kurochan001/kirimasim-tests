@@ -1,9 +1,9 @@
 {
  "name": "kirimasim",
- "version": "kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0",
- "time": "2026-12-11T12:43:08Z",
- "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48757303393",
+ "version": "kirimasim 0.6.1 (commit 29098508a262), built with GNU 13.3.0",
+ "time": "2026-12-12T15:31:22Z",
+ "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -6463,7 +6463,7 @@
   "ch7/test_assign_struct": "pass",
   "ch7/test_assignment_forms": "pass",
   "ch7/test_assoc_allocate_on_write": "unsupported",
-  "ch7/test_assoc_allocate_on_write_types": "unsupported",
+  "ch7/test_assoc_allocate_on_write_types": "pass",
   "ch7/test_assoc_array": "pass",
   "ch7/test_assoc_array_2": "pass",
   "ch7/test_assoc_array_assign": "unsupported",
@@ -22866,13 +22866,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 18905,
+   "pass": 18906,
    "fail": 238,
    "known": 0,
-   "unsupported": 3714,
+   "unsupported": 3713,
    "not_run": 0
   },
-  "numerator": 18905,
+  "numerator": 18906,
   "denominator": 22857,
   "complete": true,
   "interpretation": {

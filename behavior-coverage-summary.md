@@ -4,16 +4,16 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/requirement-extraction-notes.md)
+[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/requirement-extraction-notes.md)
 
-割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
+割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
 
 <a id="value-for-all-standards-in-the-required-table"></a>
 
 ## 全規格の要求台帳に対する値
 
 - 要求カバレッジ（テスト設計）: **100.00%** (12332/12332)。
-- Ghostを除く実行確認率: **44.00%** (5426/12332)。第三者が再現できるIcarus Verilog・Verilator・SymbiYosysの成功の和集合。うちシミュレータで確認した要求は5426行、formalだけで確認した要求は0行です。
+- Ghostを除く実行確認率: **44.04%** (5431/12332)。第三者が再現できるIcarus Verilog・Verilator・SymbiYosysの成功の和集合。うちシミュレータで確認した要求は5431行、formalだけで確認した要求は0行です。
 - 実行確認率: **81.11%** (10002/12332)。複数環境の成功の和集合。うちシミュレータで確認した要求は10002行、formalだけで確認した要求は0行です。
 - 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。
 - 登録単位は要求の出現箇所・条件・観測ケースであり、分母のレビューで意味の重複を統合しています。 全プログラム・全入力の組み合わせを試した割合や、単一シミュレータの規格適合率ではありません。
@@ -33,7 +33,7 @@
 ## 確定値
 
 - 要求カバレッジ（テスト設計）: 100.00%。
-- 規格要求の実行確認率: Ghostを除いて 44.00%、Ghostとkirimasimを含めて 81.11%。
+- 規格要求の実行確認率: Ghostを除いて 44.04%、Ghostとkirimasimを含めて 81.11%。
 - 分母の承認: 承認済み。計測状態: `confirmed`。
 - 資料確認、保留解釈の解決、要求単位の重複整理、分母のレビューを経て確定しました。
 
@@ -52,13 +52,14 @@
 
 ## シミュレータ別の実行確認率
 
-各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
+各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
 
-- `ghost` / `private build f369fbcfe717`: 10001/12332 (81.10%)。 計測元: `2026-12-11T11:09:16.855451+00:00` / `ghost.json`。 失敗 0、既知不一致 0、未対応 1、未実行 771、古い証跡 0、規格違反テストの判定根拠が未承認 1559 行。
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38)`: 2737/12332 (22.19%)。 計測元: `2026-12-11T10:32:03.553438+00:00` / `icarus.json`。 失敗 22、既知不一致 7645、未対応 0、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1159 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0`: 4463/12332 (36.19%)。 計測元: `2026-12-11T10:55:18.288897+00:00` / `kirimasim.json`。 失敗 237、既知不一致 1、未対応 5413、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1449 行。
-- `lyra` / `Lyra (commit e24a87f628dd)`: 4270/12332 (34.63%)。 計測元: `2026-12-11T11:48:46.931570+00:00` / `lyra.json`。 失敗 525、既知不一致 0、未対応 5360、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1408 行。
-- `verilator` / `Verilator 5.055 devel rev v5.054-597-gd1a2eb2c`: 3897/12332 (31.60%)。 計測元: `2026-12-11T12:42:31.032613+00:00` / `verilator.json`。 失敗 20、既知不一致 6597、未対応 0、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1049 行。
+- `ghost` / `private build 08a61c6a5f96`: 10001/12332 (81.10%)。 計測元: `2026-12-12T11:33:12.018202+00:00` / `ghost.json`。 失敗 0、既知不一致 0、未対応 1、未実行 771、古い証跡 0、規格違反テストの判定根拠が未承認 1559 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1507-g61b856fe)`: 2737/12332 (22.19%)。 計測元: `2026-12-12T11:06:38.047190+00:00` / `icarus.json`。 失敗 22、既知不一致 7647、未対応 0、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1157 行。
+- `kirimasim` / `kirimasim 0.6.1 (commit 29098508a262), built with GNU 13.3.0`: 4463/12332 (36.19%)。 計測元: `2026-12-12T11:09:12.345069+00:00` / `kirimasim.json`。 失敗 237、既知不一致 1、未対応 5413、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1449 行。
+- `lyra` / `Lyra (commit 010d5212551a)`: 4302/12332 (34.88%)。 計測元: `2026-12-12T15:24:16.739103+00:00` / `lyra.json`。 失敗 516、既知不一致 0、未対応 5336、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1409 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-611-ge8d4dfa6`: 3902/12332 (31.64%)。 計測元: `2026-12-12T13:47:10.554889+00:00` / `verilator.json`。 失敗 20、既知不一致 6587、未対応 0、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1054 行。
+- `xezim` / `xezim version 0.11.7 (commit 22a8ad2f6ca8)`: 4353/12332 (35.30%)。 計測元: `2026-12-12T13:48:42.028086+00:00` / `xezim.json`。 失敗 6466、既知不一致 0、未対応 33、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 711 行。
 - 不採用の結果ファイル: 0 件。
 
 <a id="by-chapter-and-appendix-percentage-of-registered-items"></a>
@@ -80,7 +81,7 @@
 - 13 Tasks and functions (subroutines): テスト対応 124/124 (100.00%)、実行確認 79/124 (63.71%)、Ghostを除く実行確認 64/124 (51.61%)、解釈保留 0 行。
 - 14 Clocking blocks: テスト対応 87/87 (100.00%)、実行確認 67/87 (77.01%)、Ghostを除く実行確認 52/87 (59.77%)、解釈保留 0 行。
 - 15 Interprocess synchronization and communication: テスト対応 88/88 (100.00%)、実行確認 78/88 (88.64%)、Ghostを除く実行確認 49/88 (55.68%)、解釈保留 0 行。
-- 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 406/557 (72.89%)、Ghostを除く実行確認 70/557 (12.57%)、解釈保留 0 行。
+- 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 406/557 (72.89%)、Ghostを除く実行確認 75/557 (13.46%)、解釈保留 0 行。
 - 17 Checkers: テスト対応 81/81 (100.00%)、実行確認 50/81 (61.73%)、Ghostを除く実行確認 9/81 (11.11%)、解釈保留 0 行。
 - 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 257/323 (79.57%)、Ghostを除く実行確認 139/323 (43.03%)、解釈保留 0 行。
 - 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 215/276 (77.90%)、Ghostを除く実行確認 36/276 (13.04%)、解釈保留 0 行。

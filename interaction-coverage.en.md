@@ -6,9 +6,9 @@
 
 This report is only for registered finite models. The coverage of the requirements and the combination of all languages is not the same. The coverage on the plan and the confirmation of the pass based on the execution result are divided. The existing test is not reduced. A reduction in selected case count is not a measured reduction in runtime.
 
-For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/interaction-verification.en.md).
+For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/interaction-verification.en.md).
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/875355f57f2628651ff519d5206acc60fce98ff9/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/d7299b087cd634ea68c62b5ae4c32361c9a92b3c/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build f369fbcfe717.
-- Execution timestamp: 2026-12-11T11:09:16.855451+00:00.
+- Environment: private build 08a61c6a5f96.
+- Execution timestamp: 2026-12-12T11:33:12.018202+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38).
-- Execution timestamp: 2026-12-11T10:32:03.553438+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1507-g61b856fe).
+- Execution timestamp: 2026-12-12T11:06:38.047190+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-11T10:55:18.288897+00:00.
+- Environment: kirimasim 0.6.1 (commit 29098508a262), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-12T11:09:12.345069+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -4087,8 +4087,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit e24a87f628dd).
-- Execution timestamp: 2026-12-11T11:48:46.931570+00:00.
+- Environment: Lyra (commit 010d5212551a).
+- Execution timestamp: 2026-12-12T15:24:16.739103+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-597-gd1a2eb2c.
-- Execution timestamp: 2026-12-11T12:42:31.032613+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-611-ge8d4dfa6.
+- Execution timestamp: 2026-12-12T13:47:10.554889+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5224,3 +5224,573 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 2 factor: 46/104.
   - Mandatory case: 3/7.
   - Case statuses: pass=19, fail=0, known=29, unsupported=0, stale=0, not_run=0.
+
+### results/xezim.json
+
+- Environment: xezim version 0.11.7 (commit 22a8ad2f6ca8).
+- Execution timestamp: 2026-12-12T13:48:42.028086+00:00.
+
+- scheduling_visibility:
+  - The confirmed combination of the 2 factor: 126/126.
+  - The confirmed combination of the 3 factor: 51/51.
+  - Individual mandatory cases: No objects.
+  - Case statuses: pass=325, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- nba_capture:
+  - The confirmed combination of the 2 factor: 162/162.
+  - The confirmed combination of the 3 factor: 44/44.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- expression_context:
+  - The confirmed combination of the 2 factor: 143/143.
+  - The confirmed combination of the 3 factor: 63/63.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- packed_part_select:
+  - The confirmed combination of the 2 factor: 162/162.
+  - The confirmed combination of the 3 factor: 48/48.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- conditional_merge:
+  - The confirmed combination of the 2 factor: 182/185.
+  - The confirmed combination of the 3 factor: 73/76.
+  - Mandatory case: 2/3.
+  - Case statuses: pass=31, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+- shift_context:
+  - The confirmed combination of the 2 factor: 291/298.
+  - The confirmed combination of the 3 factor: 88/92.
+  - Mandatory case: 3/4.
+  - Case statuses: pass=54, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+- cast_pipeline:
+  - The confirmed combination of the 2 factor: 208/214.
+  - The confirmed combination of the 3 factor: 70/76.
+  - Mandatory case: 2/3.
+  - Case statuses: pass=30, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+- task_argument_visibility:
+  - The confirmed combination of the 2 factor: 144/144.
+  - The confirmed combination of the 3 factor: 52/52.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- argument_binding_index:
+  - The confirmed combination of the 2 factor: 162/162.
+  - The confirmed combination of the 3 factor: 63/63.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- packed_structure:
+  - The confirmed combination of the 2 factor: 186/186.
+  - The confirmed combination of the 3 factor: 52/52.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- case_matching:
+  - The confirmed combination of the 2 factor: 220/220.
+  - The confirmed combination of the 3 factor: 82/82.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- port_connection:
+  - The confirmed combination of the 2 factor: 204/204.
+  - The confirmed combination of the 3 factor: 56/56.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- unpacked_array_copy:
+  - The confirmed combination of the 2 factor: 148/148.
+  - The confirmed combination of the 3 factor: 52/52.
+  - Mandatory case: 3/3.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- bit_vector_queries:
+  - The confirmed combination of the 2 factor: 285/285.
+  - The confirmed combination of the 3 factor: 108/108.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=60, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- streaming_permutation:
+  - The confirmed combination of the 2 factor: 178/182.
+  - The confirmed combination of the 3 factor: 62/68.
+  - Mandatory case: 2/4.
+  - Case statuses: pass=34, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+- comparison_context:
+  - The confirmed combination of the 2 factor: 302/302.
+  - The confirmed combination of the 3 factor: 174/174.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=100, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- array_reduction_pipeline:
+  - The confirmed combination of the 2 factor: 261/261.
+  - The confirmed combination of the 3 factor: 162/162.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- variable_bit_index:
+  - The confirmed combination of the 2 factor: 234/253.
+  - The confirmed combination of the 3 factor: 83/106.
+  - Mandatory case: 3/4.
+  - Case statuses: pass=31, fail=13, known=0, unsupported=0, stale=0, not_run=0.
+- queue_update_capacity:
+  - The confirmed combination of the 2 factor: 258/258.
+  - The confirmed combination of the 3 factor: 120/120.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- queue_element_reference:
+  - The confirmed combination of the 2 factor: 221/257.
+  - The confirmed combination of the 3 factor: 74/96.
+  - Mandatory case: 3/5.
+  - Case statuses: pass=46, fail=14, known=0, unsupported=0, stale=0, not_run=0.
+- division_context:
+  - The confirmed combination of the 2 factor: 283/283.
+  - The confirmed combination of the 3 factor: 98/98.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- dynamic_array_resize:
+  - The confirmed combination of the 2 factor: 219/219.
+  - The confirmed combination of the 3 factor: 96/96.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=38, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- concatenated_assignment:
+  - The confirmed combination of the 2 factor: 265/265.
+  - The confirmed combination of the 3 factor: 126/126.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- packed_logical_reduction:
+  - The confirmed combination of the 2 factor: 218/218.
+  - The confirmed combination of the 3 factor: 142/142.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=70, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- logical_short_circuit:
+  - The confirmed combination of the 2 factor: 82/214.
+  - The confirmed combination of the 3 factor: 32/236.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=10, fail=82, known=0, unsupported=0, stale=0, not_run=0.
+- edge_event_expression:
+  - The confirmed combination of the 2 factor: 259/259.
+  - The confirmed combination of the 3 factor: 152/152.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=64, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- event_or_iff:
+  - The confirmed combination of the 2 factor: 104/104.
+  - The confirmed combination of the 3 factor: 59/59.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- heap_file_monitor_context:
+  - The confirmed combination of the 2 factor: 0/40.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+- compound_shift_target:
+  - The confirmed combination of the 2 factor: 308/308.
+  - The confirmed combination of the 3 factor: 90/90.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- membership_container:
+  - The confirmed combination of the 2 factor: 305/305.
+  - The confirmed combination of the 3 factor: 174/174.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=46, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- membership_range:
+  - The confirmed combination of the 2 factor: 303/303.
+  - The confirmed combination of the 3 factor: 174/178.
+  - Mandatory case: 5/6.
+  - Case statuses: pass=45, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+- case_inside_selection:
+  - The confirmed combination of the 2 factor: 315/315.
+  - The confirmed combination of the 3 factor: 154/154.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=34, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- clocking_input_sampling:
+  - The confirmed combination of the 2 factor: 165/165.
+  - The confirmed combination of the 3 factor: 72/72.
+  - Mandatory case: 5/5.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- assertion_sample_visibility:
+  - The confirmed combination of the 2 factor: 208/225.
+  - The confirmed combination of the 3 factor: 82/96.
+  - Mandatory case: 6/7.
+  - Case statuses: pass=32, fail=4, known=0, unsupported=0, stale=0, not_run=0.
+- container_wait_visibility:
+  - The confirmed combination of the 2 factor: 214/214.
+  - The confirmed combination of the 3 factor: 88/88.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- class_method_reference:
+  - The confirmed combination of the 2 factor: 202/202.
+  - The confirmed combination of the 3 factor: 99/99.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- function_loop_return:
+  - The confirmed combination of the 2 factor: 161/161.
+  - The confirmed combination of the 3 factor: 120/120.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- loop_assignment_order:
+  - The confirmed combination of the 2 factor: 246/246.
+  - The confirmed combination of the 3 factor: 111/111.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- implicit_process_visibility:
+  - The confirmed combination of the 2 factor: 242/242.
+  - The confirmed combination of the 3 factor: 96/96.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- generate_scope_lookup:
+  - The confirmed combination of the 2 factor: 125/148.
+  - The confirmed combination of the 3 factor: 46/68.
+  - Mandatory case: 4/6.
+  - Case statuses: pass=30, fail=6, known=0, unsupported=0, stale=0, not_run=0.
+- default_argument_scope:
+  - The confirmed combination of the 2 factor: 159/159.
+  - The confirmed combination of the 3 factor: 128/128.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- event_task_scope:
+  - The confirmed combination of the 2 factor: 109/109.
+  - The confirmed combination of the 3 factor: 52/52.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- continuous_delay_inertial:
+  - The confirmed combination of the 2 factor: 141/141.
+  - The confirmed combination of the 3 factor: 129/129.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=63, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- port_import_scope:
+  - The confirmed combination of the 2 factor: 0/158.
+  - The confirmed combination of the 3 factor: 0/141.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=39, known=0, unsupported=0, stale=0, not_run=0.
+- typed_memory_file:
+  - The confirmed combination of the 2 factor: 0/248.
+  - The confirmed combination of the 3 factor: 0/82.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+- program_descendant_shutdown:
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/38.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+- implicit_port_nettype:
+  - The confirmed combination of the 2 factor: 156/156.
+  - The confirmed combination of the 3 factor: 72/72.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- generated_interface_binding:
+  - The confirmed combination of the 2 factor: 165/165.
+  - The confirmed combination of the 3 factor: 74/74.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- program_reactive_handoff:
+  - The confirmed combination of the 2 factor: 148/183.
+  - The confirmed combination of the 3 factor: 45/84.
+  - Mandatory case: 4/6.
+  - Case statuses: pass=13, fail=23, known=0, unsupported=0, stale=0, not_run=0.
+- configuration_generated_shape:
+  - The confirmed combination of the 2 factor: 77/213.
+  - The confirmed combination of the 3 factor: 23/80.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=11, fail=30, known=0, unsupported=0, stale=0, not_run=0.
+- udp_array_strength:
+  - The confirmed combination of the 2 factor: 70/182.
+  - The confirmed combination of the 3 factor: 16/80.
+  - Mandatory case: 1/6.
+  - Case statuses: pass=4, fail=21, known=0, unsupported=0, stale=0, not_run=0.
+- generated_udp_state:
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+- interface_header_import:
+  - The confirmed combination of the 2 factor: 183/183.
+  - The confirmed combination of the 3 factor: 78/78.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- mailbox_class_alias:
+  - The confirmed combination of the 2 factor: 245/245.
+  - The confirmed combination of the 3 factor: 92/92.
+  - Mandatory case: 9/9.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- distribution_expression_binding:
+  - The confirmed combination of the 2 factor: 154/154.
+  - The confirmed combination of the 3 factor: 81/81.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- generate_default_disable:
+  - The confirmed combination of the 2 factor: 93/93.
+  - The confirmed combination of the 3 factor: 60/60.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- array_reduction_constraint:
+  - The confirmed combination of the 2 factor: 88/96.
+  - The confirmed combination of the 3 factor: 29/40.
+  - Mandatory case: 2/4.
+  - Case statuses: pass=8, fail=5, known=0, unsupported=0, stale=0, not_run=0.
+- associative_array_queries:
+  - The confirmed combination of the 2 factor: 89/93.
+  - The confirmed combination of the 3 factor: 46/54.
+  - Mandatory case: 3/4.
+  - Case statuses: pass=16, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+- clocking_event_iff:
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/44.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=12, known=0, unsupported=0, stale=0, not_run=0.
+- class_virtual_interface:
+  - The confirmed combination of the 2 factor: 63/96.
+  - The confirmed combination of the 3 factor: 21/48.
+  - Mandatory case: 1/4.
+  - Case statuses: pass=5, fail=8, known=0, unsupported=0, stale=0, not_run=0.
+- resolved_strength_format:
+  - The confirmed combination of the 2 factor: 87/87.
+  - The confirmed combination of the 3 factor: 78/78.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- class_array_shallow_copy:
+  - The confirmed combination of the 2 factor: 108/108.
+  - The confirmed combination of the 3 factor: 60/60.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- dpi_openarray_shape:
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=30, known=0, unsupported=0, stale=0, not_run=0.
+- clocking_assertion_sampling:
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/50.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+- constraint_inheritance:
+  - The confirmed combination of the 2 factor: 70/70.
+  - The confirmed combination of the 3 factor: 40/40.
+  - Mandatory case: 4/4.
+  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- dpi_nba_capture:
+  - The confirmed combination of the 2 factor: 80/81.
+  - The confirmed combination of the 3 factor: 42/48.
+  - Mandatory case: 3/4.
+  - Case statuses: pass=16, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+- aggregate_event_lifetime:
+  - The confirmed combination of the 2 factor: 83/123.
+  - The confirmed combination of the 3 factor: 23/54.
+  - Mandatory case: 2/6.
+  - Case statuses: pass=6, fail=12, known=0, unsupported=0, stale=0, not_run=0.
+- sv_dpi_array_queries:
+  - The confirmed combination of the 2 factor: 0/176.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=16, known=0, unsupported=0, stale=0, not_run=0.
+- sdf_conditional_paths:
+  - The confirmed combination of the 2 factor: 109/109.
+  - The confirmed combination of the 3 factor: 46/46.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- checker_assertion_sampling:
+  - The confirmed combination of the 2 factor: 83/174.
+  - The confirmed combination of the 3 factor: 15/63.
+  - Mandatory case: 1/6.
+  - Case statuses: pass=7, fail=20, known=0, unsupported=0, stale=0, not_run=0.
+- program_assertion_attempts:
+  - The confirmed combination of the 2 factor: 94/138.
+  - The confirmed combination of the 3 factor: 27/75.
+  - Mandatory case: 2/6.
+  - Case statuses: pass=9, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+- container_coverage_sampling:
+  - The confirmed combination of the 2 factor: 172/172.
+  - The confirmed combination of the 3 factor: 79/79.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- deferred_disable_reports:
+  - The confirmed combination of the 2 factor: 129/151.
+  - The confirmed combination of the 3 factor: 62/92.
+  - Mandatory case: 7/10.
+  - Case statuses: pass=20, fail=11, known=0, unsupported=0, stale=0, not_run=0.
+- event_rebinding:
+  - The confirmed combination of the 2 factor: 138/138.
+  - The confirmed combination of the 3 factor: 69/69.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- clocking_named_event:
+  - The confirmed combination of the 2 factor: 100/100.
+  - The confirmed combination of the 3 factor: 40/40.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- deferred_argument_capture:
+  - The confirmed combination of the 2 factor: 125/145.
+  - The confirmed combination of the 3 factor: 43/71.
+  - Mandatory case: 5/7.
+  - Case statuses: pass=17, fail=12, known=0, unsupported=0, stale=0, not_run=0.
+- generated_enum_navigation:
+  - The confirmed combination of the 2 factor: 95/181.
+  - The confirmed combination of the 3 factor: 30/110.
+  - Mandatory case: 2/6.
+  - Case statuses: pass=8, fail=28, known=0, unsupported=0, stale=0, not_run=0.
+- package_nba_capture:
+  - The confirmed combination of the 2 factor: 162/183.
+  - The confirmed combination of the 3 factor: 83/126.
+  - Mandatory case: 3/6.
+  - Case statuses: pass=25, fail=11, known=0, unsupported=0, stale=0, not_run=0.
+- package_change_observers:
+  - The confirmed combination of the 2 factor: 196/225.
+  - The confirmed combination of the 3 factor: 88/122.
+  - Mandatory case: 4/6.
+  - Case statuses: pass=26, fail=10, known=0, unsupported=0, stale=0, not_run=0.
+- class_method_package_lookup:
+  - The confirmed combination of the 2 factor: 141/244.
+  - The confirmed combination of the 3 factor: 34/110.
+  - Mandatory case: 1/6.
+  - Case statuses: pass=8, fail=26, known=0, unsupported=0, stale=0, not_run=0.
+- generated_subroutine_binding:
+  - The confirmed combination of the 2 factor: 0/228.
+  - The confirmed combination of the 3 factor: 0/112.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+- class_conditional_return:
+  - The confirmed combination of the 2 factor: 183/183.
+  - The confirmed combination of the 3 factor: 135/135.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- generated_process_loop_transfer:
+  - The confirmed combination of the 2 factor: 0/293.
+  - The confirmed combination of the 3 factor: 0/160.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+- interface_array_query_walk:
+  - The confirmed combination of the 2 factor: 274/274.
+  - The confirmed combination of the 3 factor: 96/96.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- generated_constant_expression_shape:
+  - The confirmed combination of the 2 factor: 297/297.
+  - The confirmed combination of the 3 factor: 132/132.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- formatted_scan_partial_write:
+  - The confirmed combination of the 2 factor: 266/292.
+  - The confirmed combination of the 3 factor: 117/142.
+  - Mandatory case: 5/6.
+  - Case statuses: pass=29, fail=7, known=0, unsupported=0, stale=0, not_run=0.
+- program_task_frame_lifetime:
+  - The confirmed combination of the 2 factor: 0/249.
+  - The confirmed combination of the 3 factor: 0/100.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+- package_array_query_scope:
+  - The confirmed combination of the 2 factor: 95/249.
+  - The confirmed combination of the 3 factor: 18/118.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=5, fail=31, known=0, unsupported=0, stale=0, not_run=0.
+- named_event_loop_transfer:
+  - The confirmed combination of the 2 factor: 223/223.
+  - The confirmed combination of the 3 factor: 140/140.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- time_scope_delay:
+  - The confirmed combination of the 2 factor: 264/291.
+  - The confirmed combination of the 3 factor: 113/136.
+  - Mandatory case: 2/6.
+  - Case statuses: pass=41, fail=7, known=0, unsupported=0, stale=0, not_run=0.
+- literal_context_extension:
+  - The confirmed combination of the 2 factor: 299/303.
+  - The confirmed combination of the 3 factor: 139/148.
+  - Mandatory case: 6/8.
+  - Case statuses: pass=63, fail=3, known=0, unsupported=0, stale=0, not_run=0.
+- gate_array_connection:
+  - The confirmed combination of the 2 factor: 183/278.
+  - The confirmed combination of the 3 factor: 44/135.
+  - Mandatory case: 1/6.
+  - Case statuses: pass=15, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+- macro_expansion_context:
+  - The confirmed combination of the 2 factor: 463/463.
+  - Mandatory case: 9/9.
+  - Case statuses: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- force_release_visibility:
+  - The confirmed combination of the 2 factor: 186/228.
+  - The confirmed combination of the 3 factor: 50/72.
+  - Mandatory case: 5/8.
+  - Case statuses: pass=50, fail=22, known=0, unsupported=0, stale=0, not_run=0.
+- implicit_sensitivity_update:
+  - The confirmed combination of the 2 factor: 168/177.
+  - Mandatory case: 20/25.
+  - Case statuses: pass=56, fail=5, known=0, unsupported=0, stale=0, not_run=0.
+- interface_member_expression:
+  - The confirmed combination of the 2 factor: 264/264.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- loop_control_scheduling:
+  - The confirmed combination of the 2 factor: 82/82.
+  - The confirmed combination of the 3 factor: 55/55.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=55, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- literal_format_display:
+  - The confirmed combination of the 2 factor: 301/301.
+  - Mandatory case: 9/9.
+  - Case statuses: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- parameter_override_type:
+  - The confirmed combination of the 2 factor: 120/120.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- assertion_vector_query:
+  - The confirmed combination of the 2 factor: 152/152.
+  - The confirmed combination of the 3 factor: 17/17.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- assertion_control:
+  - The confirmed combination of the 2 factor: 213/221.
+  - The confirmed combination of the 3 factor: 27/31.
+  - Mandatory case: 7/8.
+  - Case statuses: pass=27, fail=4, known=0, unsupported=0, stale=0, not_run=0.
+- cycle_delay_drive:
+  - The confirmed combination of the 2 factor: 97/99.
+  - The confirmed combination of the 3 factor: 66/70.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=29, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+- literal_argument_conversion:
+  - The confirmed combination of the 2 factor: 169/169.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=62, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- hierarchical_process_control:
+  - The confirmed combination of the 2 factor: 111/113.
+  - The confirmed combination of the 3 factor: 35/36.
+  - Mandatory case: 6/7.
+  - Case statuses: pass=41, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+- hierarchical_name_display:
+  - The confirmed combination of the 2 factor: 143/143.
+  - The confirmed combination of the 3 factor: 27/27.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=65, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- array_query_loop:
+  - The confirmed combination of the 2 factor: 151/151.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- delay_value_form:
+  - The confirmed combination of the 2 factor: 124/126.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=59, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+- package_name_lookup:
+  - The confirmed combination of the 2 factor: 68/88.
+  - The confirmed combination of the 3 factor: 24/37.
+  - Mandatory case: 2/7.
+  - Case statuses: pass=24, fail=13, known=0, unsupported=0, stale=0, not_run=0.
+- escaped_name_binding:
+  - The confirmed combination of the 2 factor: 100/100.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=29, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- scoped_class_declaration:
+  - The confirmed combination of the 2 factor: 93/100.
+  - The confirmed combination of the 3 factor: 41/48.
+  - Mandatory case: 5/7.
+  - Case statuses: pass=41, fail=7, known=0, unsupported=0, stale=0, not_run=0.
+- case_literal_wildcard:
+  - The confirmed combination of the 2 factor: 112/112.
+  - The confirmed combination of the 3 factor: 24/24.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- program_hierarchy_instances:
+  - The confirmed combination of the 2 factor: 49/90.
+  - The confirmed combination of the 3 factor: 21/52.
+  - Mandatory case: 2/6.
+  - Case statuses: pass=7, fail=17, known=0, unsupported=0, stale=0, not_run=0.
+- program_interface_regions:
+  - The confirmed combination of the 2 factor: 113/146.
+  - The confirmed combination of the 3 factor: 46/92.
+  - Mandatory case: 6/12.
+  - Case statuses: pass=20, fail=20, known=0, unsupported=0, stale=0, not_run=0.
+- simulation_end_sources:
+  - The confirmed combination of the 2 factor: 110/110.
+  - The confirmed combination of the 3 factor: 95/95.
+  - Mandatory case: 10/10.
+  - Case statuses: pass=42, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+- aggregate_literal_key:
+  - The confirmed combination of the 2 factor: 82/104.
+  - Mandatory case: 7/7.
+  - Case statuses: pass=40, fail=8, known=0, unsupported=0, stale=0, not_run=0.

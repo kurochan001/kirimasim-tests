@@ -1,29 +1,34 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1493-ga784aa38)",
-   "time": "2026-12-11T12:43:08Z",
-   "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1507-g61b856fe)",
+   "time": "2026-12-12T15:31:22Z",
+   "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-597-gd1a2eb2c",
-   "time": "2026-12-11T12:43:08Z",
-   "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9"
+   "version": "Verilator 5.055 devel rev v5.054-611-ge8d4dfa6",
+   "time": "2026-12-12T15:31:22Z",
+   "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c"
   },
   "kirimasim": {
-   "version": "kirimasim 0.6.1 (commit da750929b696), built with GNU 13.3.0",
-   "time": "2026-12-11T12:43:08Z",
-   "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9"
+   "version": "kirimasim 0.6.1 (commit 29098508a262), built with GNU 13.3.0",
+   "time": "2026-12-12T15:31:22Z",
+   "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c"
   },
   "lyra": {
-   "version": "Lyra (commit e24a87f628dd)",
-   "time": "2026-12-11T12:43:08Z",
-   "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9"
+   "version": "Lyra (commit 010d5212551a)",
+   "time": "2026-12-12T15:31:22Z",
+   "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c"
   },
   "ghost": {
-   "version": "private build f369fbcfe717",
-   "time": "2026-12-11T12:43:08Z",
-   "suite_commit": "875355f57f2628651ff519d5206acc60fce98ff9"
+   "version": "private build 08a61c6a5f96",
+   "time": "2026-12-12T15:31:22Z",
+   "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c"
+  },
+  "xezim": {
+   "version": "xezim version 0.11.7 (commit 22a8ad2f6ca8)",
+   "time": "2026-12-12T15:31:22Z",
+   "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c"
   }
  },
  "candidates": {
@@ -1069,7 +1074,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1081,7 +1087,8 @@
     "verilator": "pass",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1093,7 +1100,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1105,7 +1113,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1117,7 +1126,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1129,7 +1139,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1141,7 +1152,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1153,7 +1165,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1165,7 +1178,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "pass",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1177,7 +1191,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "pass",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1189,7 +1204,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "pass",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1201,7 +1217,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1213,7 +1230,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "pass",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1225,7 +1243,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1237,7 +1256,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1248,8 +1268,9 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "unsupported",
-    "lyra": "unsupported",
-    "ghost": "pass"
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1261,7 +1282,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1273,7 +1295,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1285,7 +1308,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1297,7 +1321,8 @@
     "verilator": "pass",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1309,7 +1334,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1321,7 +1347,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1333,7 +1360,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1345,7 +1373,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1357,7 +1386,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1369,7 +1399,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1381,7 +1412,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1393,7 +1425,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1405,7 +1438,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1417,7 +1451,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1429,7 +1464,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1441,7 +1477,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1453,7 +1490,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1465,7 +1503,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1477,7 +1516,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1489,7 +1529,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1501,7 +1542,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1513,7 +1555,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1525,7 +1568,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1537,7 +1581,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1549,7 +1594,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1561,7 +1607,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1573,7 +1620,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1585,7 +1633,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1597,7 +1646,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1609,7 +1659,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1621,7 +1672,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1633,7 +1685,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "known"
+    "ghost": "known",
+    "xezim": "fail"
    }
   },
   {
@@ -1645,7 +1698,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1657,7 +1711,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "known"
+    "ghost": "known",
+    "xezim": "fail"
    }
   },
   {
@@ -1669,7 +1724,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1681,7 +1737,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1693,7 +1750,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1705,7 +1763,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1717,7 +1776,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1729,7 +1789,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1741,7 +1802,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1753,7 +1815,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1765,7 +1828,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1777,7 +1841,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1789,7 +1854,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1801,7 +1867,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1813,7 +1880,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1825,7 +1893,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1837,7 +1906,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1849,7 +1919,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1861,7 +1932,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "unsupported",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1873,7 +1945,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1885,7 +1958,8 @@
     "verilator": "known",
     "kirimasim": "pass",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1897,7 +1971,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1909,7 +1984,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1921,7 +1997,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1933,7 +2010,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1945,7 +2023,8 @@
     "verilator": "known",
     "kirimasim": "unsupported",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1957,7 +2036,8 @@
     "verilator": "pass",
     "kirimasim": "pass",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   },
   {
@@ -1969,7 +2049,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1981,7 +2062,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -1993,7 +2075,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -2005,7 +2088,8 @@
     "verilator": "known",
     "kirimasim": "fail",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "fail"
    }
   },
   {
@@ -2017,7 +2101,8 @@
     "verilator": "pass",
     "kirimasim": "pass",
     "lyra": "fail",
-    "ghost": "pass"
+    "ghost": "pass",
+    "xezim": "pass"
    }
   }
  ]
