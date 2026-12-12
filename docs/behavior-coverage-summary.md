@@ -216,7 +216,7 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 150/12332 (1.22%)。 計測元: `2026-11-15T02:46:05.877247+00:00` / `keywords-inherited-20261115-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12182、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 1/12332 (0.01%)。 計測元: `2026-11-15T02:46:27.050750+00:00` / `keywords-inherited-20261115-verilator5.054-seed1.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12182、古い証跡 0、規格違反テストの判定根拠が未承認 146 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 1/12332 (0.01%)。 計測元: `2026-11-15T02:46:49.835333+00:00` / `keywords-inherited-20261115-verilator5.054-seed73.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12182、古い証跡 0、規格違反テストの判定根拠が未承認 146 行。
-- `kirimasim` / `kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401`: 4281/12332 (34.71%)。 計測元: `2026-12-05T18:46:49.776927+00:00` / `kirimasim-mapped-witnesses-683c3126-20261206.json`。 失敗 207、既知不一致 1、未対応 5628、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1446 行。
+- `kirimasim` / `kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401`: 4281/12332 (34.71%)。 計測元: `2026-12-12T13:41:18.156389+00:00` / `kirimasim-mapped-witnesses-683c3126-20261212.json`。 失敗 207、既知不一致 1、未対応 5628、未実行 769、古い証跡 0、規格違反テストの判定根拠が未承認 1446 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T05:58:36.145560+00:00` / `language-boundaries-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12331、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-25T05:58:49.526127+00:00` / `language-boundaries-20261125-verilator5.054.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12331、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 1/12332 (0.01%)。 計測元: `2026-11-24T23:57:06.446378+00:00` / `language-defaults-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12331、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -872,7 +872,7 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:15:07.588812+00:00` / `wide-values-20261119m-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12332、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:26:23.848418+00:00` / `wide-values-20261119m-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12332、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:36:16.019749+00:00` / `wide-values-20261119m-verilator5.054-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12332、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- 不採用の結果ファイル: 878 件。
+- 不採用の結果ファイル: 879 件。
 
 <a id="by-chapter-and-appendix-percentage-of-registered-items"></a>
 

@@ -431,7 +431,7 @@ Each test of a run gets one of these statuses:
 | match | The output and any specified exit-code and runtime-diagnostic checks match, or an illegal design is rejected with the required diagnostic. |
 | differ | A result does not match, a required diagnostic is missing, an illegal design is accepted, or a build or run fails without being classified otherwise. |
 | known difference | An Icarus mismatch without `iverilog@13.0`, or a Verilator mismatch without `verilator@5.052` (including a test tagged only with `verilator@5.054`). Also used by kirimasim when a test has only another simulator's expectation and no common or kirimasim-specific expectation. |
-| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; kirimasim and Xezim have no negative timing check option for tests with `:negative_timing: enabled`; Xezim reads all files as one compilation unit, and its runner does not run a test that has only another simulator's expected output). |
+| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; kirimasim and Xezim have no negative timing check option for tests with `:negative_timing: enabled`, and kirimasim has no option for the setup that 21 other tests need; Xezim reads all files as one compilation unit, and its runner does not run a test that has only another simulator's expected output). |
 
 Nightly uses `iverilog@13.0` and `verilator@5.052` respectively to classify a mismatch as differ. Check separately compares the `verilator@5.054` tests with that release.
 An untagged test that now matches is a candidate for review, including the
@@ -920,6 +920,11 @@ A legal test that reaches a randomization error tagged
 A test with `:negative_timing: enabled` is unsupported without running it:
 kirimasim has no negative timing check option (§31.9) and uses a negative
 limit as 0.
+The 21 tests in `DEDICATED_SETUP` of the runner are also unsupported without
+running them. They need a setup that kirimasim has no option for: library maps,
+cells compiled separately, a resume after `$stop`, the standard include
+location or a selected default keyword set. These are requested as kirimasim
+[#231](https://github.com/kurochan001/kirimasim/issues/231), [#232](https://github.com/kurochan001/kirimasim/issues/232) and [#233](https://github.com/kurochan001/kirimasim/issues/233).
 When a test has only another simulator's expectation and neither a common
 nor a kirimasim-specific expectation, it is `known` and excluded from the
 terminal match-rate denominator. Its status is still recorded in JSON.

@@ -26,6 +26,12 @@ A test with `:negative_timing: enabled` needs the negative timing check
 option of 31.9. kirimasim has no such option (it uses a negative limit as 0
 and warns), so the test is unsupported without running it, as in
 tools/run_ghost.py without a qualified option.
+The tests of DEDICATED_SETUP need a setup that this runner does not give
+kirimasim and that kirimasim has no option for, so they are unsupported
+without running them, as in tools/run_ghost.py: library maps, which no runner
+passes (they are not sources, see suite_results.files), cells compiled
+separately and bound by a configuration, a resume after an interactive $stop,
+staged standard include paths and a selected default keyword set.
 
 A test with `:should_fail_because:` is an illegal design, which matches when
 kirimasim rejects it (exit code 2) with an error at the place
@@ -68,6 +74,33 @@ import suite_results
 
 ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
+# The library map tests that pass without the maps (the annex grammar tests)
+# are not listed: their output does not depend on the maps.
+_LIBRARY_MAPS = "requires ordered library maps"
+_PRECOMPILED = "requires separate library compilation and binding"
+DEDICATED_SETUP = {
+    "ch20/test_stop_suspends_each_call_and_resumes_same_tick": "requires interactive resume",
+    "ch22/test_angle_include_search_uses_only_standard_files": "requires staged standard include paths",
+    "ch22/test_selected_default_keyword_set_controls_bit": "requires a selected default keyword set",
+    "ch33/test_config_precompiled_cells": _PRECOMPILED,
+    "ch33/test_config_precompiled_transitive_cells": _PRECOMPILED,
+    "ch3/test_library_contains_all_seven_cell_categories": _LIBRARY_MAPS,
+    "ch33/test_illegal_library_map_contains_a_module_declaration": _LIBRARY_MAPS,
+    "ch33/test_illegal_library_map_same_priority_file_match": _LIBRARY_MAPS,
+    "ch33/test_library_map_dot_and_parent_are_relative_to_the_map": _LIBRARY_MAPS,
+    "ch33/test_library_map_grammar_binds_config_and_local_include_lists": _LIBRARY_MAPS,
+    "ch33/test_library_map_hierarchical_wildcard_matches_zero_and_nested_directories": _LIBRARY_MAPS,
+    "ch33/test_library_map_include_preserves_its_own_relative_paths": _LIBRARY_MAPS,
+    "ch33/test_library_map_order_selects_first_matching_cell": _LIBRARY_MAPS,
+    "ch33/test_library_map_question_matches_exactly_one_character": _LIBRARY_MAPS,
+    "ch33/test_library_map_relative_directory_path_aliases": _LIBRARY_MAPS,
+    "ch33/test_library_map_reversed_order_changes_selected_cell": _LIBRARY_MAPS,
+    "ch33/test_library_map_star_stays_within_a_path_component": _LIBRARY_MAPS,
+    "ch33/test_library_maps_prefer_explicit_then_wildcard_then_directory": _LIBRARY_MAPS,
+    "ch33/test_library_search_option_follows_two_names_in_order": _LIBRARY_MAPS,
+    "ch33/test_library_search_option_overrides_map_default_order": _LIBRARY_MAPS,
+    "ch33/test_nested_library_map_includes_restore_the_containing_directory": _LIBRARY_MAPS,
+}
 UNSUPPORTED = re.compile(r"error: unsupported: (.*)")
 MISSING_SOLVER = re.compile(
     r"^(?:[^\n]*: )?error: ([^\n]*) \[kirima-randomize-no-solver\](?:[ \t]|$)",
@@ -184,6 +217,12 @@ def judge(test: Path, kirimasim: str, tmp: str,
         return "unsupported", "kirimasim cannot load C code yet"
     if header_field(test, "negative_timing") == "enabled":
         return "unsupported", "requires a negative timing check option"
+    try:
+        case = suite_results.test_id(test)
+    except ValueError:
+        case = None
+    if case in DEDICATED_SETUP:
+        return "unsupported", DEDICATED_SETUP[case]
     sources, include_dirs = suite_results.files(test)
     top = suite_results.top_module(test)
     fields = suite_results.header(test)

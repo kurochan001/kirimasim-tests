@@ -1178,3 +1178,15 @@ The README describes only the current state, so the following text of README.md 
   well.
 - The README's series table lists [kirima-meta](https://github.com/kurochan001/kirima-meta),
   which records the revisions of the series' repositories, this one included.
+- The kirimasim runner reports 21 tests as unsupported without running them
+  (`DEDICATED_SETUP` in `tools/run_kirimasim.py`), because they need a setup
+  that kirimasim has no option for: 17 library map tests, 2 tests of cells
+  compiled separately, and one test each for a resume after `$stop`, the
+  standard include location and a selected default keyword set. They were 21
+  of kirimasim's 238 failures in the Nightly of December 11. The options were
+  requested as kirimasim [#231](https://github.com/kurochan001/kirimasim/issues/231), [#232](https://github.com/kurochan001/kirimasim/issues/232) and [#233](https://github.com/kurochan001/kirimasim/issues/233).
+  Because the runner changed, the 7,179 tests mapped to requirements and the
+  4,583 cross tests ran again on the same build, `683c3126d60d`
+  ([record](../coverage/results/kirimasim-mapped-witnesses-683c3126-20261212.json),
+  [cross tests](../coverage/interaction-results/full-20261212-kirimasim-683c3126-dedicated-setup.json)).
+  Only those 21 tests changed, from fail to unsupported.

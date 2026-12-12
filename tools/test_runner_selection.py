@@ -178,6 +178,23 @@ class KirimasimClassificationTests(unittest.TestCase):
         self.assertFalse(marker.exists())
         self.assertEqual(self.run_test(plain, stdout="value\n")[0], "pass")
 
+    def test_dedicated_setup_tests_are_unsupported_without_running(self):
+        self.assertEqual(len(run_kirimasim.DEDICATED_SETUP), 21)
+        for case, explanation in run_kirimasim.DEDICATED_SETUP.items():
+            test = run_kirimasim.ROOT / "tests" / (case + ".sv")
+            self.assertTrue(test.is_file(), case)
+            with (self.subTest(test=case),
+                  mock.patch.object(run_kirimasim.subprocess, "run") as simulation):
+                self.assertEqual(run_kirimasim.run(test, "kirimasim"), ("unsupported", explanation))
+                simulation.assert_not_called()
+
+    def test_library_map_tests_that_do_not_depend_on_the_maps_still_run(self):
+        for case in ("ch33/test_annex_library_map_path_lists",
+                     "ch33/test_annex_library_map_source_boundary"):
+            test = run_kirimasim.ROOT / "tests" / (case + ".sv")
+            self.assertIn(".map", run_kirimasim.suite_results.header(test)["files"])
+            self.assertNotIn(case, run_kirimasim.DEDICATED_SETUP)
+
     def test_legal_run_reports_a_missing_randomization_solver(self):
         test = self.make_test("test_wide_randomize", ":expected_stdout: value")
         marker = "[kirima-randomize-no-solver]"

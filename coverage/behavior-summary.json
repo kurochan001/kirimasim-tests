@@ -25508,10 +25508,10 @@
         }
       },
       {
-        "file": "kirimasim-mapped-witnesses-683c3126-20261206.json",
+        "file": "kirimasim-mapped-witnesses-683c3126-20261212.json",
         "simulator": "kirimasim",
         "version": "kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-05T18:46:49.776927+00:00",
+        "generated_at": "2026-12-12T13:41:18.156389+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10.3-EXTRACT-TYPED-PATTERN-AS-CONCAT-ITEM",
@@ -50863,6 +50863,7 @@
     "keyword-tests-20261024-verilator-seed1.json: legacy, unknown, or stale runner provenance",
     "keyword-tests-20261024-verilator-seed73.json: legacy, unknown, or stale runner provenance",
     "keywords-inherited-20261115-kirimasim-d1d8a178.json: legacy, unknown, or stale runner provenance",
+    "kirimasim-mapped-witnesses-683c3126-20261206.json: legacy, unknown, or stale runner provenance",
     "kirimasim-runner-revalidation-20261203.json: legacy, unknown, or stale runner provenance",
     "kirimasim-solver-setup-e8812898-20261203.json: legacy, unknown, or stale runner provenance",
     "kirimasim-stacktrace-revalidation-20261203.json: legacy, unknown, or stale runner provenance",
