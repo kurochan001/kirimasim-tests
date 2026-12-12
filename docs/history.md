@@ -1216,3 +1216,24 @@ The README describes only the current state, so the following text of README.md 
   `683c3126d60d`, which has no such option. The results did not change
   ([record](../coverage/results/kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json),
   [cross tests](../coverage/interaction-results/full-20261212-kirimasim-683c3126-negative-timing.json)).
+
+## 2026-12-13
+
+- The kirimasim reading of the output rule of 31.9.1, under which a module
+  path output waits for a longer delayed timing check signal only when the
+  model reads that signal, was reported as
+  [kirimasim #235](https://github.com/kurochan001/kirimasim/issues/235). The
+  test stays as it is.
+- `test_inconsistent_negative_timing_recalculates_after_each_relaxation`
+  relaxed the inconsistent limits in an order that only one reading of 31.9.1
+  gives. It set to 0 the smallest negative limit among the checks that still
+  conflict (-7, then -2), while kirimasim takes the smallest negative limit of
+  all the checks (-7, -4, then -2). The limits are now -7, -2 / -5, -3. With
+  them, both readings relax -7 and then -5 and delay `y` by 3. The precision
+  is now 100 ps, as in the seven tests of December 12. Ghost still matches all
+  20 negative timing tests. kirimasim `883908cef85f` still matches 13 of its
+  19; this test stays unsupported there because its terminals are variables,
+  and a copy with nets as terminals matches. The two records of December 12
+  were written again
+  ([Ghost](../coverage/results/ghost-negative-timing-qualified-20261212.json),
+  [kirimasim](../coverage/results/kirimasim-negative-timing-883908ce-20261212.json)).

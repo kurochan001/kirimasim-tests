@@ -13,7 +13,7 @@
   },
   "ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation": {
    "status": "pass",
-   "inputs_sha256": "d8c0fa45f5aa60e38a7990088ac0ff80ead342952061678a0ee369da77dfb63c"
+   "inputs_sha256": "caea0e8a38849e411088a2de82731b4fa79d0377adf0d38a4e8feba5a8d9ef52"
   },
   "ch31/test_negative_recrem_delayed_condition_roles": {
    "status": "pass",
@@ -84,7 +84,7 @@
    "inputs_sha256": "c7c8841c83b630a44ad88c276cde40148ff17176388a821d4fb13918c7853d8d"
   }
  },
- "generated_at": "2026-12-12T15:28:08.953124+00:00",
+ "generated_at": "2026-12-12T20:58:00.847033+00:00",
  "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
  "runner_changed": false,
  "configuration": {

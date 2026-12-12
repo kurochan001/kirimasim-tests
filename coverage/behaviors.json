@@ -352603,10 +352603,10 @@
         },
         {
           "test": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
-          "observation": "共通の y を持つ二組の矛盾を -7 と -2 の順に解除すると、y だけが4単位遅れ、警告と二時点の信号値で確認できる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "d8c0fa45f5aa60e38a7990088ac0ff80ead342952061678a0ee369da77dfb63c",
+          "observation": "共通の y を持つ二組の矛盾を -7 と -5 の順に解除すると、y だけが3単位遅れ、警告と二時点の信号値で確認できる。",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "caea0e8a38849e411088a2de82731b4fa79d0377adf0d38a4e8feba5a8d9ef52",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
@@ -352614,15 +352614,15 @@
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
-              "contains": "posedge y, -2, 6"
+              "contains": "posedge y, -5, 9"
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
-              "contains": "posedge x, -4, 8"
+              "contains": "posedge x, -2, 8"
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
-              "contains": "posedge z, -1, 5"
+              "contains": "posedge z, -3, 7"
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
@@ -352634,7 +352634,7 @@
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.expected",
-              "contains": "late x/y/z=111 y_rise=24"
+              "contains": "late x/y/z=111 y_rise=23"
             }
           ]
         }

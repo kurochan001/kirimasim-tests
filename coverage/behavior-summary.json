@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "93efb0abb5d0638f391a08304f18bf55d807f99d813090e0c9e75f60c388bf94",
+  "registry_sha256": "a5f354a28e1df7c23279c4d3ed26beb3b68583a23886052585e43f3c37697408",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -24565,7 +24565,7 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 27,
+        "stale_links": 28,
         "status_counts": {
           "pass": 9975,
           "fail": 1,
@@ -24597,7 +24597,7 @@
           "SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME",
           "SV2023-31.9.4-EXTRACT-NEGATIVE-OPTION-DISABLED"
         ],
-        "stale_links": 6,
+        "stale_links": 7,
         "status_counts": {
           "pass": 12,
           "fail": 0,
@@ -24614,7 +24614,7 @@
         "file": "ghost-negative-timing-qualified-20261212.json",
         "simulator": "ghost",
         "version": "private build d6a13b60e2a3",
-        "generated_at": "2026-12-12T15:28:08.953124+00:00",
+        "generated_at": "2026-12-12T20:58:00.847033+00:00",
         "executed": [
           "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
           "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",
@@ -29821,7 +29821,7 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 4281,
           "fail": 207,
@@ -29838,7 +29838,7 @@
         "file": "kirimasim-negative-timing-883908ce-20261212.json",
         "simulator": "kirimasim",
         "version": "kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-12T15:28:09.867416+00:00",
+        "generated_at": "2026-12-12T20:58:04.949692+00:00",
         "executed": [
           "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
           "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",

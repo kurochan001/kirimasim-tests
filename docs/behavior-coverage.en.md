@@ -159,9 +159,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9975/12332 execution checked; 27 entries refer to older inputs.
-- `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 12/12332 execution checked; 6 entries refer to older inputs.
-- `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T15:28:08.953124+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9975/12332 execution checked; 28 entries refer to older inputs.
+- `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 12/12332 execution checked; 7 entries refer to older inputs.
+- `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-stacktrace-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.209496+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-waveform-sections-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:23.947378+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -195,8 +195,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json`: `kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401` / `2026-12-12T15:28:44.450344+00:00` / 4281/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-negative-timing-883908ce-20261212.json`: `kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401` / `2026-12-12T15:28:09.867416+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json`: `kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401` / `2026-12-12T15:28:44.450344+00:00` / 4281/12332 execution checked; 1 entries refer to older inputs.
+- `kirimasim-negative-timing-883908ce-20261212.json`: `kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401` / `2026-12-12T20:58:04.949692+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -82730,7 +82730,7 @@ Acceptance criterion: If negative limits have no consistent delayed-signal solut
 Normative role: `mandatory`。
 
 - [test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv](../tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv): After warning about the opposed constraints of -4 and -2, the solution removes -4 and delays only the right signal by 2 units.
-- [test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv](../tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv): The two cycles share y, so removing -7 and then -2 leaves a 4-unit shift on y alone, checked by the warning and the delayed signal trace.
+- [test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv](../tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv): The two cycles share y, so removing -7 and then -5 leaves a 3-unit shift on y alone, checked by the warning and the delayed signal trace.
 
 ### SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES
 

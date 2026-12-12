@@ -13,7 +13,16 @@
 :expected_stderr_regex: (?im)^(?=[^\n]*warning)(?=[^\n]*(?:negative|timing|limit))(?=[^\n]*(?:inconsisten|no[^\n]*solution|unsatisfiable|contradic))[^\n]+
 */
 // The expected results require negative timing checks to be enabled.
-`timescale 1ns/1ns
+// 31.9.1 says that a setup limit of -7 creates a delay of 7 for the reference,
+// while the delays of Figure 31-6 in 31.9.2 keep the delayed reference a unit
+// of precision inside the windows (10.01 for a setup limit of -10). The
+// precision is finer than the time unit, so $time gives the same times under
+// either reading.
+// 31.9.1 sets "the smallest negative limit value" to 0 and recalculates. At
+// each step the smallest negative limit of all the checks is also the smallest
+// of the checks that still conflict: -7 first, then -5. Either reading leaves
+// y delayed by 3.
+`timescale 1ns/100ps
 module test_inconsistent_negative_timing_recalculates_after_each_relaxation;
   bit x, y, z;
   wire delayed_x, delayed_y, delayed_z;
@@ -21,9 +30,9 @@ module test_inconsistent_negative_timing_recalculates_after_each_relaxation;
   always @(posedge delayed_y) y_rise = $time;
   specify
     $setuphold(posedge x, posedge y, -7, 12, , , , delayed_x, delayed_y);
-    $setuphold(posedge y, posedge x, -4, 8, , , , delayed_y, delayed_x);
-    $setuphold(posedge z, posedge y, -2, 6, , , , delayed_z, delayed_y);
-    $setuphold(posedge y, posedge z, -1, 5, , , , delayed_y, delayed_z);
+    $setuphold(posedge y, posedge x, -2, 8, , , , delayed_y, delayed_x);
+    $setuphold(posedge z, posedge y, -5, 9, , , , delayed_z, delayed_y);
+    $setuphold(posedge y, posedge z, -3, 7, , , , delayed_y, delayed_z);
   endspecify
   initial begin
     #20 x = 1;
