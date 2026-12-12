@@ -5,12 +5,13 @@ but the reading of the standard, for a person to check against the standard.
 Usage:
     python3 tools/review_candidates.py --results DIR --output DIR [--source-url URL]
 
-DIR of --results holds latest/<simulator>.json of the results branch, which
-the nightly workflow writes; only icarus, verilator, kirimasim, lyra, ghost and
-xezim are read, and a file that does not exist leaves that simulator out. The
-report, DIR/review-candidates.md in English, DIR/review-candidates.ja.md in
-Japanese and DIR/review-candidates.json, gives the version, the time and the
-suite commit of each result, and these candidates:
+DIR of --results is the latest/ directory of the results branch, whose
+<simulator>.json files the nightly workflow writes; only icarus, verilator,
+kirimasim, lyra, ghost and xezim are read, and a file that does not exist
+leaves that simulator out. The report in DIR of --output, review-candidates.md
+in English, review-candidates.ja.md in Japanese and review-candidates.json,
+gives the version, the time and the suite commit of each result, and these
+candidates:
 
   spec_fail_all     a test whose :oracle: names neither iverilog@13.0 nor
                     verilator@5.052 (spec only), that passes on no simulator
@@ -238,7 +239,7 @@ def render(language: str, runs: dict, found: dict, clauses: list[dict], source_u
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--results", type=Path, required=True, help="directory of latest/<simulator>.json")
+    ap.add_argument("--results", type=Path, required=True, help="latest/ directory of the results branch")
     ap.add_argument("--output", type=Path, required=True, help="directory of the report")
     ap.add_argument("--source-url", default=SOURCE_URL, help="repository blob URL for the links")
     ap.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)

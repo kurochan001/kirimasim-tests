@@ -10,11 +10,12 @@ Usage:
     python3 tools/review_sample.py report [--chapter N ...] [--json FILE]
     python3 tools/review_sample.py check
 
-DIR of --results holds latest/<simulator>.json of the results branch, the
-files tools/review_candidates.py reads; icarus, verilator, kirimasim, lyra and
-ghost are read and a missing file leaves that simulator out. A status counts
-only when the run recorded the same input digest as the test has now, so a
-test changed after the run is classified by the runs that saw it as it is.
+DIR of --results is the latest/ directory of the results branch, with the
+<simulator>.json files that tools/review_candidates.py reads; icarus,
+verilator, kirimasim, lyra and ghost are read and a missing file leaves that
+simulator out. A status counts only when the run recorded the same input
+digest as the test has now, so a test changed after the run is classified by
+the runs that saw it as it is.
 
 Formal tests and tests without a current result are left out. A test has a
 fixed-release oracle when :oracle: names iverilog@13.0, verilator@5.052 or
@@ -431,7 +432,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="command", required=True)
     s = sub.add_parser("sample", help="draw a sample and write a review sheet")
-    s.add_argument("--results", type=Path, required=True, help="directory of latest/<simulator>.json")
+    s.add_argument("--results", type=Path, required=True, help="latest/ directory of the results branch")
     s.add_argument("--output", type=Path, required=True, help="directory of the sheet")
     s.add_argument("--seed", type=int, required=True)
     s.add_argument("--count", action="append", default=[], metavar="STRATUM=N")
