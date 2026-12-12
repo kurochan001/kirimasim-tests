@@ -28832,7 +28832,7 @@
     "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM": "6cb08669fb9e98aaceea8084191b0c1f69eb41d38ad8e4f9ca8b27ea78800308",
     "SV2023-31.4-EXTRACT-CLOCK-CONTROL-CHECK": "cc83a77287b11001f8dd563d5669d3f1b1c68d848679f69752999a9c37d6db14",
     "SV2023-31.6-EXTRACT-NOTIFIER-POSITION-TEXT": "bb55e943285b4d162a70449d5174d803c52b9cb93f1bd4758e2ef635b1494a35",
-    "SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS": "a0853110561bc2b2f03c82e97207693c2c0c9d0b2af32a11a18458b0811364e5",
+    "SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS": "6b1746307dc9bd9e3c6b16cbbc3cb3d6db7423b7c24ff963eaa8688134b7fff7",
     "SV2023-32.4.1-EXTRACT-DEVICE-ALL": "f4df9978d31ad06c70cdbb01bf9377881ba4a0f2100af91ea5b0c3a68a398cec",
     "SV2023-32.4.1-EXTRACT-SDF-MATCHING": "1559a64c82df7219d43ae6e28a4da027e3be027c079f93a89873ba24f89b8fa4",
     "SV2023-32.4.4-EXTRACT-INTERCONNECT-DIRECTIONS": "33f62ac6c85e5c32890f28f812378d40e9a38705d140c0b4d7b00d11fe9dce3a",
@@ -44816,5 +44816,5 @@
     "P",
     "Q"
   ],
-  "reason": "Monotonic additions of requirements, mappings or completed investigations, recorded by --update"
+  "reason": "Seven ch31 negative timing tests now use a precision of 100 ps, finer than their 1 ns time unit, so that $time gives the same times whether a delayed signal is delayed by the size of the negative limit (the example in 31.9.1) or a unit of precision more (Figure 31-6 in 31.9.2). Their twelve reviewed mappings were re-reviewed; the observations and anchors still hold. This changes the collective witness of SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS; its members and groups are unchanged."
 }

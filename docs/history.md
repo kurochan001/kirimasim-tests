@@ -1190,3 +1190,29 @@ The README describes only the current state, so the following text of README.md 
   ([record](../coverage/results/kirimasim-mapped-witnesses-683c3126-20261212.json),
   [cross tests](../coverage/interaction-results/full-20261212-kirimasim-683c3126-dedicated-setup.json)).
   Only those 21 tests changed, from fail to unsupported.
+- kirimasim 0.6.0 added `--negative-timing-checks=on` (§31.9). The kirimasim
+  runner now runs the 19 tests with `:negative_timing: enabled` with it, once
+  a control shows that the build has the option and that only the option
+  delays the references of negative limits. The control is that of the Ghost
+  runner with nets as the timing check terminals, which kirimasim requires.
+  Builds without the option still report these tests as unsupported. The
+  example in 31.9.1 delays the reference by the size of the limit, while the
+  delays of Figure 31-6 in 31.9.2 keep the delayed reference a unit of
+  precision inside the windows, as kirimasim does. Seven tests whose expected
+  times depended on this now use a precision of 100 ps, finer than their time
+  unit of 1 ns, so that `$time` gives the same times under either reading.
+  Ghost, which delays by the size of the limit, still matches all 20 of its
+  negative timing tests on the same build and profile
+  ([record](../coverage/results/ghost-negative-timing-qualified-20261212.json)).
+  On `883908cef85f`, 13 of the 19 match, 4 are unsupported (a timing check
+  terminal that is not a net) and 2 fail
+  ([record](../coverage/results/kirimasim-negative-timing-883908ce-20261212.json)).
+  One stops with an internal error when a timing check terminal is connected to
+  a net ([kirimasim #234](https://github.com/kurochan001/kirimasim/issues/234)).
+  In the other, a module path output does not wait for the longer delay of the
+  clock, because kirimasim reads that rule of 31.9.1 as met only when the
+  model reads the delayed signal. Because the runner changed
+  again, the tests mapped to requirements and the cross tests ran again on
+  `683c3126d60d`, which has no such option. The results did not change
+  ([record](../coverage/results/kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json),
+  [cross tests](../coverage/interaction-results/full-20261212-kirimasim-683c3126-negative-timing.json)).

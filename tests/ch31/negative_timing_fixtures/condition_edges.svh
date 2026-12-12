@@ -1,4 +1,9 @@
-`timescale 1ns/1ns
+// 31.9.1 says that a setup limit of -7 creates a delay of 7 for the reference,
+// while the delays of Figure 31-6 in 31.9.2 keep the delayed reference a unit
+// of precision inside the windows (10.01 for a setup limit of -10). The
+// precision is finer than the time unit, so $time gives the same times under
+// either reading.
+`timescale 1ns/100ps
 module timing_conditions_cell #(parameter int FIRST = -2, SECOND = 6)
     (input wire clock, data, stamp, check_now);
   wire shifted_clock, shifted_data;

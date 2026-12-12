@@ -178,6 +178,34 @@ class KirimasimClassificationTests(unittest.TestCase):
         self.assertFalse(marker.exists())
         self.assertEqual(self.run_test(plain, stdout="value\n")[0], "pass")
 
+    def test_negative_timing_tests_run_with_a_qualified_option(self):
+        enabled = self.make_test("test_negative", ":expected_stdout: value\n"
+                                 ":negative_timing: enabled")
+        plain = self.make_test("test_plain", ":expected_stdout: value")
+        option = run_kirimasim.NEGATIVE_TIMING_OPTION
+        simulator = self.simulator(stdout="value\n", before=(
+            f"Path({str(self.root / 'args')!r}).open('a').write(repr(sys.argv[1:]) + '\\n')"))
+        for test in (enabled, plain):
+            self.assertEqual(run_kirimasim.run(test, simulator, negative_timing=(option,))[0], "pass")
+        enabled_args, plain_args = map(eval, (self.root / "args").read_text().splitlines())
+        self.assertIn(option, enabled_args)
+        self.assertNotIn(option, plain_args)
+
+    def test_negative_timing_option_is_qualified_by_both_controls(self):
+        option = run_kirimasim.NEGATIVE_TIMING_OPTION
+        for default, delayed, qualified in (
+                ("setup=10 recovery=10", "setup=13 recovery=14", True),   # kirimasim
+                ("setup=10 recovery=10", "setup=12 recovery=13", True),   # one unit less
+                ("setup=10 recovery=10", "setup=10 recovery=10", False),  # option ignored
+                ("setup=13 recovery=14", "setup=13 recovery=14", False),  # delays by default
+                ("setup=10 recovery=10", "setup=14 recovery=13", False),  # wrong order
+                ("setup=10 recovery=10", "", False)):                     # option rejected
+            with self.subTest(default=default, delayed=delayed):
+                simulator = fake_tool(self.root / f"kirimasim_{len(delayed)}_{qualified}", before=(
+                    f"print({delayed!r} if {option!r} in sys.argv else {default!r}); "
+                    f"sys.exit(0 if {delayed!r} or {option!r} not in sys.argv else 2)"))
+                self.assertEqual(run_kirimasim.qualify_negative_timing(simulator), qualified)
+
     def test_dedicated_setup_tests_are_unsupported_without_running(self):
         self.assertEqual(len(run_kirimasim.DEDICATED_SETUP), 21)
         for case, explanation in run_kirimasim.DEDICATED_SETUP.items():

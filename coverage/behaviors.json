@@ -352180,10 +352180,10 @@
       "checks": [
         {
           "test": "tests/ch31/test_negative_setuphold_delayed_condition_roles.sv",
-          "reviewed_on": "2026-11-27",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0",
+          "inputs_sha256": "81ad1bbc2bdd3f3461d7a74667941a2c64b2fc94615ba77aa44305a8e1713229",
           "observation": "負の第一と第二の制限値を使い、参照手順の有効時の遅延と違反範囲を照合し、全検査を無効にすると遅延信号が元信号のコピーになることを確認する。",
           "evidence": [
             {
@@ -352242,10 +352242,10 @@
         },
         {
           "test": "tests/ch31/test_negative_recrem_delayed_condition_roles.sv",
-          "reviewed_on": "2026-11-27",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333",
+          "inputs_sha256": "e31b1a35c9c580d6361c90ecfadeb66a9d0580e7f3673f599c59f1c5e23d6554",
           "observation": "負の第一と第二の制限値を使い、参照手順の有効時の遅延と違反範囲を照合し、全検査を無効にすると遅延信号が元信号のコピーになることを確認する。",
           "evidence": [
             {
@@ -352526,9 +352526,9 @@
         {
           "test": "tests/ch31/test_specify_output_waits_for_longer_negative_timing_delay.sv",
           "observation": "データの各エッジで異なる setup 限界を与え、正の対照側は伝搬遅延3で時刻23に、負の側は遅延クロックと同じ時刻25に出力が変わることを比較する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "0b045672dda64d540b108eada682d44c284b1b349c78b47c710e1dbcb704a9ab",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "7301558d407721ac1f54596d848d8c517282884a764aa79b89f03e71d38783d1",
           "evidence": [
             {
               "file": "tests/ch31/test_specify_output_waits_for_longer_negative_timing_delay.sv",
@@ -352575,9 +352575,9 @@
         {
           "test": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
           "observation": "互いに逆向きの遅延を要求する -4 と -2 のうち -4 の制約を解除し、右側だけが2単位遅れて立ち上がることを警告とともに確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "3e2f5a32b158efc942599808319625dcfd9eafbc6da7cf501a483c78d07018c9",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "inputs_sha256": "2b72fa26bafb860f4e9b042cdeef1d240688bdc4e73f66ac6279e4f72f5e512d",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
@@ -352672,9 +352672,9 @@
         {
           "test": "tests/ch31/test_negative_timing_copies_align_setup_and_hold.sv",
           "observation": "セットアップが負の場合とホールドが負の場合で基準とデータのコピー時刻を比較し、ずれたウィンドウの内側だけで最後に到着する遅延エッジに通知が出ることを照合する。",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "3ce5df3ce8b2428badf2f87afcaf46b890e132ddd348d4083aa053d5e788d8a5",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "reviewed_on": "2026-12-13",
+          "inputs_sha256": "e0fc963ab28426891f1a1efb7236bf292f865eb897455f0ef0c7ec415f63f8ed",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_timing_copies_align_setup_and_hold.sv",
@@ -352821,9 +352821,9 @@
         {
           "test": "tests/ch31/test_negative_setuphold_explicit_and_implicit_latches.sv",
           "observation": "同じ負のセットアップ指定を明示コピー付きと省略形で実行し、同じ時刻に違反を通知しつつ、明示コピーをクロックに使うモデルと元のクロックを使うモデルでラッチ値が異なることを確認する。",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "5fada6711b9a494b407250c39c4ed74b4f82d902a0f7e36b355ea50618ea25c4",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "reviewed_on": "2026-12-13",
+          "inputs_sha256": "2e1d588bdc61ffc0f1cf74a925d33b4cc0456c8ed2f2b996c5d5cf51d993195c",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setuphold_explicit_and_implicit_latches.sv",
@@ -352874,9 +352874,9 @@
         {
           "test": "tests/ch31/test_negative_setuphold_explicit_and_implicit_latches.sv",
           "observation": "元のクロックの後で負の違反ウィンドウの前にデータを変え、遅延クロックでラッチした値がウィンドウ内で安定している値となることを確認する。",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "5fada6711b9a494b407250c39c4ed74b4f82d902a0f7e36b355ea50618ea25c4",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "reviewed_on": "2026-12-13",
+          "inputs_sha256": "2e1d588bdc61ffc0f1cf74a925d33b4cc0456c8ed2f2b996c5d5cf51d993195c",
           "evidence": [
             {
               "file": "tests/ch31/test_negative_setuphold_explicit_and_implicit_latches.sv",
@@ -352971,9 +352971,9 @@
         {
           "test": "tests/ch31/test_skew_checks_use_undelayed_timing_inputs.sv",
           "observation": "負のセットアップで遅延基準とデータの到着順が逆になることを確認した上で、三種類のスキュー通知が対照と同じ元のエッジ時刻に出ることを照合する。",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "0dfc58e2ef153ec147b2186bcb75bab27d74d77c3217946ad961ea0f152e0245",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "reviewed_on": "2026-12-13",
+          "inputs_sha256": "75161aba3f2024d5bfc4c81ef554fbf861f7a12df26c9219e092f86815f07bc3",
           "evidence": [
             {
               "file": "tests/ch31/test_skew_checks_use_undelayed_timing_inputs.sv",
@@ -353103,10 +353103,10 @@
       "checks": [
         {
           "test": "tests/ch31/test_negative_setuphold_delayed_condition_roles.sv",
-          "reviewed_on": "2026-11-27",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0",
+          "inputs_sha256": "81ad1bbc2bdd3f3461d7a74667941a2c64b2fc94615ba77aa44305a8e1713229",
           "observation": "遅延後の先着がデータとクロックになる両方の場合で条件を切り替え、条件を逆にしたときには違反を通知しないことを確認する。",
           "evidence": [
             {
@@ -353165,10 +353165,10 @@
         },
         {
           "test": "tests/ch31/test_negative_recrem_delayed_condition_roles.sv",
-          "reviewed_on": "2026-11-27",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333",
+          "inputs_sha256": "e31b1a35c9c580d6361c90ecfadeb66a9d0580e7f3673f599c59f1c5e23d6554",
           "observation": "遅延後の先着がデータとクロックになる両方の場合で条件を切り替え、条件を逆にしたときには違反を通知しないことを確認する。",
           "evidence": [
             {
@@ -353246,10 +353246,10 @@
       "checks": [
         {
           "test": "tests/ch31/test_negative_setuphold_delayed_condition_roles.sv",
-          "reviewed_on": "2026-11-27",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "66ddd8201fbc25db0528609f842905f341465497485cb73373142417d9d772a0",
+          "inputs_sha256": "81ad1bbc2bdd3f3461d7a74667941a2c64b2fc94615ba77aa44305a8e1713229",
           "observation": "条件を暗黙に遅らせると判定が変わることと、明示的な遅延信号から求めた条件は元信号から求めた条件と異なる判定になることを確認する。",
           "evidence": [
             {
@@ -353300,10 +353300,10 @@
         },
         {
           "test": "tests/ch31/test_negative_recrem_delayed_condition_roles.sv",
-          "reviewed_on": "2026-11-27",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-13",
+          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
           "evidence_profile": "timing-option-reference",
-          "inputs_sha256": "0da53c2cf3dc95831fe63a75c5fcb15331f39919b6b3e113f955e5dc599e7333",
+          "inputs_sha256": "e31b1a35c9c580d6361c90ecfadeb66a9d0580e7f3673f599c59f1c5e23d6554",
           "observation": "条件を暗黙に遅らせると判定が変わることと、明示的な遅延信号から求めた条件は元信号から求めた条件と異なる判定になることを確認する。",
           "evidence": [
             {

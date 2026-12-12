@@ -373,7 +373,7 @@ Lyraは下向き三角、Ghostはオレンジの上向き三角、Xezimは青緑
 | match（一致） | 出力と、指定された終了コード・実行時診断の検査が一致した、または不正な設計が必要な診断付きで拒否された |
 | differ（不一致） | 結果が一致しない、必要な診断がない、不正な設計が受理された、または他の分類に当たらないビルド・実行の失敗 |
 | known difference（既知の差異） | Icarusで不一致かつ`iverilog@13.0`がない場合、またはVerilatorで不一致かつ`verilator@5.052`がない場合。`verilator@5.054`だけのテストの不一致も含む。kirimasimでは、他ツール専用の期待出力しかない場合もこの区分 |
-| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない。kirimasimとXezimには `:negative_timing: enabled` のテストに要る負のタイミングチェックのオプションがなく、kirimasimには別の21本に要る準備のオプションもない。Xezimはすべてのファイルを一つのコンパイル単位として読み、そのランナーは他のシミュレータ専用の期待出力しかないテストを実行しない |
+| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない。Xezimと0.6.0より前のkirimasimには `:negative_timing: enabled` のテストに要る負のタイミングチェックのオプションがなく、kirimasimには別の21本に要る準備のオプションもない。Xezimはすべてのファイルを一つのコンパイル単位として読み、そのランナーは他のシミュレータ専用の期待出力しかないテストを実行しない |
 
 Nightlyは、Icarusでは`iverilog@13.0`、Verilatorでは`verilator@5.052`が付いたテストの不一致をdifferに分類します。Checkは`verilator@5.054`のテストを5.054で別途照合します。
 oracleのないテストが一致するようになった場合は、
@@ -787,8 +787,9 @@ python3 tools/run_kirimasim.py --kirimasim /path/to/kirimasim -j 8
 Cコードをまだ読み込めないため、Cコード付きのテストも未対応です。
 kirimasimを根拠に記録したoracleはなく、formal以外を実行対象にします。
 合法なテストの実行で `kirima-randomize-no-solver` が出た場合は、そのビルドで未対応と記録します。
-`:negative_timing: enabled` のテストは、実行せずに未対応とします。kirimasimには負のタイミングチェックの
-オプション（§31.9）がなく、負の制限値を0として使うためです。
+`:negative_timing: enabled` のテストは、`--negative-timing-checks=on`（§31.9）を付けて実行します。その前に、
+ビルドにこのオプションがあり、オプションを付けたときだけ負の制限値の基準が遅れることを、確認用の設計で調べます。
+0.6.0より前のkirimasimにはこのオプションがなく、負の制限値を0として使うので、そのビルドではテストを実行せずに未対応とします。
 ランナーの `DEDICATED_SETUP` にある21本も、実行せずに未対応とします。ライブラリマップ、別々にコンパイルしたセル、
 `$stop` 後の再開、標準インクルードの場所、既定のキーワード集合の選択のいずれかが必要で、kirimasimにはそのオプションがないためです。
 これらはkirimasimの[#231](https://github.com/kurochan001/kirimasim/issues/231)、[#232](https://github.com/kurochan001/kirimasim/issues/232)、[#233](https://github.com/kurochan001/kirimasim/issues/233)で要望しています。

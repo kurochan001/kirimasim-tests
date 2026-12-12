@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "248069a5a6aba64e6bd68d8b6b7bda00984c76821f8fedba9b852c2823981dce",
+  "registry_sha256": "93efb0abb5d0638f391a08304f18bf55d807f99d813090e0c9e75f60c388bf94",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -18191,14 +18191,8 @@
           "SV2023-31.8-EXTRACT-VECTOR-SINGLE-CHECK",
           "SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES",
           "SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP",
-          "SV2023-31.9.1-EXTRACT-DELAYED-PROPAGATION-FLOOR",
-          "SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS",
-          "SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES",
           "SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW",
-          "SV2023-31.9.1-EXTRACT-NEGATIVE-IMPLICIT-COPIES",
-          "SV2023-31.9.1-EXTRACT-NEGATIVE-LATCHED-DATA",
           "SV2023-31.9.1-EXTRACT-NEGATIVE-SHARED-COPY",
-          "SV2023-31.9.1-EXTRACT-SKEW-NOT-DELAYED",
           "SV2023-31.9.2-EXTRACT-NEGATIVE-CONDITION-ARGUMENTS",
           "SV2023-31.9.2-EXTRACT-NEGATIVE-CONDITION-MODELING",
           "SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME",
@@ -24571,14 +24565,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 21,
+        "stale_links": 27,
         "status_counts": {
-          "pass": 9981,
+          "pass": 9975,
           "fail": 1,
           "known": 0,
           "unsupported": 1,
           "unreviewed_oracle": 1558,
-          "stale": 16,
+          "stale": 22,
           "not_run": 775,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -24589,6 +24583,38 @@
         "simulator": "ghost",
         "version": "private build d6a13b60e2a3",
         "generated_at": "2026-12-03T23:05:32.554567+00:00",
+        "executed": [
+          "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.9-EXTRACT-NEGATIVE-WINDOW-SHIFT",
+          "SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES",
+          "SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-SHARED-COPY",
+          "SV2023-31.9.2-EXTRACT-NEGATIVE-CONDITION-MODELING",
+          "SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME",
+          "SV2023-31.9.4-EXTRACT-NEGATIVE-OPTION-DISABLED"
+        ],
+        "stale_links": 6,
+        "status_counts": {
+          "pass": 12,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 6,
+          "not_run": 12314,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-negative-timing-qualified-20261212.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-12T15:28:08.953124+00:00",
         "executed": [
           "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
           "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",
@@ -25508,10 +25534,10 @@
         }
       },
       {
-        "file": "kirimasim-mapped-witnesses-683c3126-20261212.json",
+        "file": "kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json",
         "simulator": "kirimasim",
         "version": "kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-12T13:41:18.156389+00:00",
+        "generated_at": "2026-12-12T15:28:44.450344+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10.3-EXTRACT-TYPED-PATTERN-AS-CONCAT-ITEM",
@@ -29804,6 +29830,38 @@
           "unreviewed_oracle": 1446,
           "stale": 0,
           "not_run": 769,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "kirimasim-negative-timing-883908ce-20261212.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-12T15:28:09.867416+00:00",
+        "executed": [
+          "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.9-EXTRACT-NEGATIVE-WINDOW-SHIFT",
+          "SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-IMPLICIT-COPIES",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-LATCHED-DATA",
+          "SV2023-31.9.1-EXTRACT-SKEW-NOT-DELAYED",
+          "SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 12,
+          "fail": 2,
+          "known": 0,
+          "unsupported": 3,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12315,
           "unmapped": 0,
           "interpretation_pending": 0
         }
@@ -50864,6 +50922,7 @@
     "keyword-tests-20261024-verilator-seed73.json: legacy, unknown, or stale runner provenance",
     "keywords-inherited-20261115-kirimasim-d1d8a178.json: legacy, unknown, or stale runner provenance",
     "kirimasim-mapped-witnesses-683c3126-20261206.json: legacy, unknown, or stale runner provenance",
+    "kirimasim-mapped-witnesses-683c3126-20261212.json: legacy, unknown, or stale runner provenance",
     "kirimasim-runner-revalidation-20261203.json: legacy, unknown, or stale runner provenance",
     "kirimasim-solver-setup-e8812898-20261203.json: legacy, unknown, or stale runner provenance",
     "kirimasim-stacktrace-revalidation-20261203.json: legacy, unknown, or stale runner provenance",

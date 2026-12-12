@@ -12,7 +12,12 @@
 :expected_stdout: @test_negative_setuphold_explicit_and_implicit_latches.expected
 */
 // Enable negative timing checks as specified in §31.9.4.
-`timescale 1ns/1ns
+// 31.9.1 says that a setup limit of -7 creates a delay of 7 for the reference,
+// while the delays of Figure 31-6 in 31.9.2 keep the delayed reference a unit
+// of precision inside the windows (10.01 for a setup limit of -10). The
+// precision is finer than the time unit, so $time gives the same times under
+// either reading.
+`timescale 1ns/100ps
 module negative_latch_explicit(input wire clock, data);
   wire delayed_clock, delayed_data;
   reg notice = 0, latched = 0;

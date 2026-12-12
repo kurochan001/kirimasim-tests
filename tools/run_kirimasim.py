@@ -23,9 +23,13 @@ unsupported without running them.
 A legal simulation that requires a solver absent from the build is also
 unsupported when kirimasim reports `kirima-randomize-no-solver`.
 A test with `:negative_timing: enabled` needs the negative timing check
-option of 31.9. kirimasim has no such option (it uses a negative limit as 0
-and warns), so the test is unsupported without running it, as in
-tools/run_ghost.py without a qualified option.
+option of 31.9. kirimasim uses a negative limit as 0 unless
+--negative-timing-checks=on is given, an option that older builds do not
+have. Before such a test runs, a control (NEGATIVE_TIMING_PROBE) checks that
+the build has the option and that the option, and only the option, delays
+the references of negative limits; the test then runs with it. Without a
+qualified option the test is unsupported without running it, as in
+tools/run_ghost.py.
 The tests of DEDICATED_SETUP need a setup that this runner does not give
 kirimasim and that kirimasim has no option for, so they are unsupported
 without running them, as in tools/run_ghost.py: library maps, which no runner
@@ -74,6 +78,37 @@ import suite_results
 
 ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
+NEGATIVE_TIMING_OPTION = "--negative-timing-checks=on"
+# The control of tools/run_ghost.py with nets as the timing check terminals,
+# which kirimasim requires. Without the option the delayed copies follow their
+# inputs at 10; with it they come later, the recovery reference (limit -3)
+# later than the setup one (-2). How much later is left to the simulator: the
+# delay is at least the size of the negative limit (31.9).
+NEGATIVE_TIMING_PROBE = """`timescale 1ns/1ns
+module negative_timing_mode;
+  reg setup_clk_r = 0, setup_data_r = 0, recovery_clk_r = 0, recovery_reset_r = 0;
+  wire setup_clk = setup_clk_r, setup_data = setup_data_r;
+  wire recovery_clk = recovery_clk_r, recovery_reset = recovery_reset_r;
+  wire delayed_setup_clk, delayed_setup_data;
+  wire delayed_recovery_clk, delayed_recovery_reset;
+  time setup_edge, recovery_edge;
+  specify
+    $setuphold(posedge setup_clk, posedge setup_data, -2, 6, , , ,
+               delayed_setup_clk, delayed_setup_data);
+    $recrem(posedge recovery_reset, posedge recovery_clk, -3, 7, , , ,
+            delayed_recovery_reset, delayed_recovery_clk);
+  endspecify
+  always @(posedge delayed_setup_clk) setup_edge = $time;
+  always @(posedge delayed_recovery_clk) recovery_edge = $time;
+  initial begin
+    #10;
+    setup_clk_r = 1;
+    recovery_clk_r = 1;
+    #10 $display("setup=%0d recovery=%0d", setup_edge, recovery_edge);
+  end
+endmodule
+"""
+NEGATIVE_TIMING_LINE = re.compile(r"setup=(\d+) recovery=(\d+)")
 # The library map tests that pass without the maps (the annex grammar tests)
 # are not listed: their output does not depend on the maps.
 _LIBRARY_MAPS = "requires ordered library maps"
@@ -112,6 +147,27 @@ STACKTRACE_FRAME = re.compile(r"([\w$]+(?:\.[\w$]+)*) \((?:.+:\d+|\?)\)")
 RUN_TIMEOUT = 120
 # The shortest beginning of a directory that neutral() takes for a cut path.
 CUT = 8
+
+
+def qualify_negative_timing(kirimasim: str) -> bool:
+    """Whether NEGATIVE_TIMING_PROBE leaves the delayed references at 10
+    without NEGATIVE_TIMING_OPTION and delays them with it."""
+    edges = []
+    with tempfile.TemporaryDirectory() as tmp:
+        source = Path(tmp) / "negative_timing_mode.sv"
+        source.write_text(NEGATIVE_TIMING_PROBE, encoding="utf-8")
+        for options in ((), (NEGATIVE_TIMING_OPTION,)):
+            try:
+                r = subprocess.run([kirimasim, *options, source.name], cwd=tmp,
+                                   capture_output=True, text=True, errors="replace", timeout=25)
+            except (OSError, subprocess.TimeoutExpired):
+                return False
+            line = NEGATIVE_TIMING_LINE.fullmatch(r.stdout.strip())
+            if r.returncode or line is None:
+                return False
+            edges.append((int(line[1]), int(line[2])))
+    (setup, recovery), (delayed_setup, delayed_recovery) = edges
+    return (setup, recovery) == (10, 10) and 10 < delayed_setup < delayed_recovery
 
 
 def header_field(test: Path, name: str) -> str | None:
@@ -199,23 +255,25 @@ def stacktrace_frames(module: str, lines: list[str]) -> str:
     return ",".join(scope.rsplit(".", 1)[-1] for scope in scopes[:-1]) or "top level"
 
 
-def run(test: Path, kirimasim: str, prefix: Path | None = None) -> tuple[str, str]:
+def run(test: Path, kirimasim: str, prefix: Path | None = None,
+        negative_timing: tuple[str, ...] = ()) -> tuple[str, str]:
     """The status of the test (pass, fail, known or unsupported) and the
     reason. Whatever goes wrong with one test, such as an error of this
     script, is a failure of that test and does not end the run of the others."""
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         try:
-            status, why = judge(test, kirimasim, tmp, prefix)
+            status, why = judge(test, kirimasim, tmp, prefix, negative_timing)
         except Exception as error:   # one test must not end the run
             status, why = "fail", f"runner error: {type(error).__name__}: {error}"
         return status, neutral(why, tmp, prefix)
 
 
-def judge(test: Path, kirimasim: str, tmp: str,
-          prefix: Path | None = None) -> tuple[str, str]:
+def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
+          negative_timing: tuple[str, ...] = ()) -> tuple[str, str]:
     if header_field(test, "dpi_c") is not None or header_field(test, "vpi_c") is not None:
         return "unsupported", "kirimasim cannot load C code yet"
-    if header_field(test, "negative_timing") == "enabled":
+    negative = header_field(test, "negative_timing") == "enabled"
+    if negative and not negative_timing:
         return "unsupported", "requires a negative timing check option"
     try:
         case = suite_results.test_id(test)
@@ -237,6 +295,8 @@ def judge(test: Path, kirimasim: str, tmp: str,
     options = ["--single-unit"] if compilation_unit == "single" else []
     if fst_file := fields.get("fst_file"):
         options.append(f"--wave={fst_file}")
+    if negative:
+        options.extend(negative_timing)
     path = test.resolve()
     try:
         r = subprocess.run([kirimasim, *[f"+incdir+{d}" for d in include_dirs],
@@ -319,10 +379,14 @@ def main() -> int:
     inputs = suite_results.fingerprints(tests) if args.json else None
     runner_hash = suite_results.runner_digest("kirimasim") if args.json else None
     prefix = install_prefix(exe)
+    negative_timing = ()
+    if (any(header_field(t, "negative_timing") == "enabled" for t in tests)
+            and qualify_negative_timing(exe)):
+        negative_timing = (NEGATIVE_TIMING_OPTION,)
     failed = unsupported = known = 0
     statuses = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        results = pool.map(lambda t: run(t, exe, prefix), tests)
+        results = pool.map(lambda t: run(t, exe, prefix, negative_timing), tests)
         for t, (status, why) in zip(tests, results):
             name = t.relative_to(ROOT) if t.is_absolute() else t
             if status == "unsupported":
@@ -341,7 +405,8 @@ def main() -> int:
     if args.json:
         suite_results.write(args.json, "kirimasim", "kirimasim",
                             suite_results.tool_version([exe, "--version"]), statuses,
-                            inputs=inputs, runner_sha256=runner_hash)
+                            inputs=inputs, runner_sha256=runner_hash,
+                            configuration={"negative_timing_qualified": bool(negative_timing)})
     return 1 if failed or unsupported else 0
 
 

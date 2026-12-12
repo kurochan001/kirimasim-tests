@@ -431,7 +431,7 @@ Each test of a run gets one of these statuses:
 | match | The output and any specified exit-code and runtime-diagnostic checks match, or an illegal design is rejected with the required diagnostic. |
 | differ | A result does not match, a required diagnostic is missing, an illegal design is accepted, or a build or run fails without being classified otherwise. |
 | known difference | An Icarus mismatch without `iverilog@13.0`, or a Verilator mismatch without `verilator@5.052` (including a test tagged only with `verilator@5.054`). Also used by kirimasim when a test has only another simulator's expectation and no common or kirimasim-specific expectation. |
-| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; kirimasim and Xezim have no negative timing check option for tests with `:negative_timing: enabled`, and kirimasim has no option for the setup that 21 other tests need; Xezim reads all files as one compilation unit, and its runner does not run a test that has only another simulator's expected output). |
+| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; Xezim, and kirimasim before 0.6.0, have no negative timing check option for tests with `:negative_timing: enabled`, and kirimasim has no option for the setup that 21 other tests need; Xezim reads all files as one compilation unit, and its runner does not run a test that has only another simulator's expected output). |
 
 Nightly uses `iverilog@13.0` and `verilator@5.052` respectively to classify a mismatch as differ. Check separately compares the `verilator@5.054` tests with that release.
 An untagged test that now matches is a candidate for review, including the
@@ -917,9 +917,11 @@ unsupported, and so are the tests with C code, which kirimasim cannot load
 yet. No kirimasim oracle is recorded; non-formal tests are selected.
 A legal test that reaches a randomization error tagged
 `kirima-randomize-no-solver` is unsupported on that build.
-A test with `:negative_timing: enabled` is unsupported without running it:
-kirimasim has no negative timing check option (§31.9) and uses a negative
-limit as 0.
+A test with `:negative_timing: enabled` runs with
+`--negative-timing-checks=on` (§31.9) once a control shows that the build has
+the option and that the option, and only the option, delays the references of
+negative limits. kirimasim before 0.6.0 has no such option and uses a negative
+limit as 0, so on those builds the test is unsupported without running it.
 The 21 tests in `DEDICATED_SETUP` of the runner are also unsupported without
 running them. They need a setup that kirimasim has no option for: library maps,
 cells compiled separately, a resume after `$stop`, the standard include
