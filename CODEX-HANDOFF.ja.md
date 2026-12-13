@@ -2,7 +2,65 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
-## 2026-12-11 — program/interface の VPI 検証（最優先でここから再開）
+## 2026-12-12〜13 — Xezim、kirimasim の準備の除外、負のタイミングチェック（最優先でここから再開）
+
+Claude Code が main の `875355f57` から `ddb90754d` まで作業し、そのあとにこの引き継ぎを書きました。コミットはすべて push 済みで、`9732ccaf4` 以降の Check はすべて成功しています。12月11日の #135・#136 の作業は進めていません。下の12月11日の節の「次に行うこと」は今も有効です。
+
+### 行ったこと
+
+- **Xezim**（`ec1a98d14`）: Rust で書かれ、独自のフロントエンドを持つオープンソースのシミュレータ [Xezim](https://github.com/aionhw/xezim) を比較対象に加えました（`tools/run_xezim.py`）。Lyra と同じく要求カバレッジと機能間クロスに数え、Nightly は実行ごとに最新の `main` をビルドします。Xezim の上流には何も起票しません。
+- **進捗図**（`9732ccaf4`）: 各シミュレータの行に版・コミット・結果の時刻を出し、行の間に区切り線を入れました。`d7299b087` では、レビュー用ツールの `--results` が `latest/` ディレクトリそのものであることを説明に書きました。
+- **Nightly [48961672846](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)**（12月12日、`d7299b087`）: publish を含む全ジョブが成功しました。一致したテストの数は次のとおりです。
+  - Icarus 12,494、Verilator 11,803、Lyra 19,687、Ghost 22,853
+  - kirimasim 0.6.1 `29098508a262` は 18,906 です（不一致 238。下の2つの変更より前のランナーで実行）。
+  - Xezim 0.11.7 `22a8ad2f6ca8` は初回で 16,835 です（不一致 5,994、未対応 29）。
+- **準備の除外**（`7b14dedcd`）: `tools/run_kirimasim.py` は、21 本を実行せずに未対応と報告します（`DEDICATED_SETUP`）。内訳は、ライブラリマップのテストが 17 本、別々にコンパイルしたセルのテストが 2 本、`$stop` 後の再開、標準インクルードの場所、既定のキーワード集合の選択のテストが 1 本ずつです。kirimasim の不一致 238 本のうちの 21 本でした。必要なオプションは kirimasim の [#231](https://github.com/kurochan001/kirimasim/issues/231)、[#232](https://github.com/kurochan001/kirimasim/issues/232)、[#233](https://github.com/kurochan001/kirimasim/issues/233) で要望しました。
+- **負のタイミングチェック**（`59e06cdf1`）: kirimasim 0.6.0 に `--negative-timing-checks=on`（§31.9）が加わりました。
+  - **確認用の設計:** ランナーはまず、端子をネットにした確認用の設計（`NEGATIVE_TIMING_PROBE`）を流します。オプションなしでは2つの遅延がどちらも 10 のままであること、オプションありでは setup の遅延が 10 より大きく recovery の遅延より小さいことを確かめます。
+  - **実行:** 確かめられたビルドでは、`:negative_timing: enabled` の 19 本をこのオプション付きで実行します。オプションのないビルドでは未対応と報告します。
+  - **遅延の2つの読み方:** kirimasim は、制限値の大きさに精度の 1 単位を足して遅らせます（31.9.2 の図 31-6、kirimasim の O14）。テストは、制限値の大きさだけ遅らせる 31.9.1 の例に従っていました。所有者は両方の読みを受け入れることを選びました。そこで ch31 の 8 本を `timescale 1ns/100ps` にし、両方の文を挙げたコメントを付けました。
+  - **`883908cef85f` での結果:** 13 本が一致し、4 本はタイミングチェックの端子が変数なので未対応です（「not implemented yet」）。不一致は 2 本です。
+    - `test_negative_timing_adjusts_all_check_categories` は、端子のポートを親のネットにつなぐと内部エラーで止まります。kirimasim [#234](https://github.com/kurochan001/kirimasim/issues/234) です。
+    - `test_specify_output_waits_for_longer_negative_timing_delay` では、モデルが遅延信号を読まない限り、出力が長い遅延信号を待ちません。kirimasim の P6 の提案は 31.9.1 をそのように読んでいます。所有者はテストをそのままにし、kirimasim [#235](https://github.com/kurochan001/kirimasim/issues/235) で報告しました。
+- **解除の順**（`484d4b36b`）: 31.9.1 は「最も小さい負の制限値」を 0 にして計算し直すと書いています。
+  - `test_inconsistent_negative_timing_recalculates_after_each_relaxation` は、まだ矛盾しているチェックの中で最も小さいものを選んでいました。kirimasim は、すべてのチェックの中で最も小さいものを選びます。
+  - 所有者の承認を得て、制限値を -7、-2 / -5、-3 にしました。どちらの読み方でも -7、次に -5 を解除するので、`y_rise=23` になります。
+- **警告の正規表現**（`ddb90754d`）: 矛盾する制限値を扱う 2 本の `:expected_stderr_regex:` は、どの警告に出てくるモジュール名 `test_inconsistent_...` にも合っていました。語を単語として照合するようにし、kirimasim の言い方（「have no delays that meet them」）も受け付けるようにしました。
+- **証跡:**
+  - **ランナーを変えるたびに:** 要求に対応付けたテスト 7,179 本と機能間クロスのテスト 4,583 本を、`683c3126d60d` で実行し直しました（[対応付けたテスト](coverage/results/kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json)、[クロスのテスト](coverage/interaction-results/full-20261212-kirimasim-683c3126-negative-timing.json)）。
+  - **負のタイミングの記録:** [Ghost](coverage/results/ghost-negative-timing-qualified-20261213.json) は 20 本すべてに一致します。[kirimasim の記録](coverage/results/kirimasim-negative-timing-883908ce-20261213.json)は、上の `883908cef85f` の結果です。
+  - **カバレッジ:** 要求カバレッジは変わっていません。設計で 100.00%、実行で確認できたものが 91.71%、Ghost を除くと 52.38% です。
+  - **単体テスト:** ローカルで 1,979 件すべて成功しました（うち 89 件はスキップ）。
+
+### 次に行うこと
+
+1. **次の Nightly を確かめる。** 準備の除外と負のタイミングのオプションを含む最初の Nightly です。
+   - **kirimasim:** 21 本が不一致から未対応に移るはずです。ビルドが確認を通れば、負のタイミングのテストは `883908cef85f` と同じく、一致 13・未対応 4・不一致 2（#234、#235）になるはずです。
+   - **Ghost:** 20 本すべての一致が続くはずです。
+   - **Xezim:** 2回目の結果を見ます。
+2. **kirimasim の次の `main` で確かめる。** #231〜#235 と、#206〜#216 などの以前から開いている Issue を確かめ直します。
+   - **変数の端子:** kirimasim がタイミングチェックの端子に変数を受け付けるようになると、未対応の負のタイミングのテスト 4 本が実行されます。そのとき、矛盾する制限値の 2 本は警告も確かめます。
+   - **準備のオプション:** #231〜#233 のオプションが入ったら、そのテストを `DEDICATED_SETUP` から外し、ランナーでオプションを渡します。
+3. **#135 と #136:** 下の12月11日の節の「次に行うこと」に従います。12月12日の Nightly は各ジョブで専用チェッカーを実行しましたが、その証跡（Nightly の成果物）はまだ誰も見ていません。
+4. **#138**（SDF のテスト用ファイル）はまだ開いています。
+
+### 得た注意点
+
+- **精度の 1 単位だけ違う読み方:** テストの精度を時間単位より細かくして `$time` を表示し、両方の文をコメントに挙げます。それぞれの読み方のシミュレータで流して確かめます。
+- **テストを変えるとき:** 次をすべて行います。
+  - そのテストを含む日付付きの記録を、実行した日付の名前の新しいファイルとして取り直します。
+  - 対応付けを見直します。日付、レビュー者、`inputs_sha256`、根拠の行です。
+  - 集合としての証拠が変わったら `tools/behavior_coverage.py --update --write-baseline --reason "..."` を流します。
+  - `tools/requirement_matching.py --update` を流します。
+- **stderr の正規表現:** 実際の実行のメッセージ全体で、テストに要るオプションの有無の両方を試します。語がテスト名やモジュール名に合ってしまうことがあります。
+
+### ローカルの資料
+
+- `../kirimasim-tests-work/kirimasim-main-883908ce-20261212/build/release/src/driver/kirimasim`: kirimasim 0.6.1 `883908cef85f` です。`--negative-timing-checks=on` で初めて流したビルドです。
+- `../kirimasim-tests-work/kirimasim-683c3126-rebuild-20261212/build/release/src/driver/kirimasim`: ランナーの変更の後に流し直すのに使った `683c3126d60d` の再ビルドです。
+- `out/issue-continuation-20261204/candidate-simulator` と `candidate-negative-profile.json`: 負のタイミングの記録に使った Ghost のビルド（`d6a13b60`）とプロファイルです（非公開）。
+
+## 2026-12-11 — program/interface の VPI 検証
 
 所有者の指示により [#135](https://github.com/kurochan001/kirimasim-tests/issues/135) と [#136](https://github.com/kurochan001/kirimasim-tests/issues/136) を実装し、[#137](https://github.com/kurochan001/kirimasim-tests/issues/137) の規格団体への正式提出は将来課題として保留します。新たな指示なしに IEEE／Accellera への連絡や Mantis への起票を行わないでください。実装は main に push 済みの [`7850faa3`](https://github.com/kurochan001/kirimasim-tests/commit/7850faa37f7562281d2752f1292a1e0cf730fb5a) です。この引き継ぎの記録時点では [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/48734891334) が実行中です。新規プローブの実機結果と新 Nightly の結果はまだ確認していません。
 

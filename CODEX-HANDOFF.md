@@ -2,7 +2,62 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
-## December 11, 2026 — program/interface VPI follow-up (resume here first)
+## December 12–13, 2026 — Xezim, the kirimasim setup gate and negative timing checks (resume here first)
+
+Claude Code worked on main from `875355f57` to `ddb90754d`, followed by this handoff. Every commit is pushed, and every Check from `9732ccaf4` on succeeded. The December 11 work on #135 and #136 was not continued; the next steps of that section still apply.
+
+### Done
+
+- **Xezim** (`ec1a98d14`): [Xezim](https://github.com/aionhw/xezim), an open-source simulator written in Rust with its own front end, is now a comparison simulator (`tools/run_xezim.py`). Like Lyra, it counts for requirement coverage and the cross tests, and the Nightly builds its latest `main` on every run. Nothing is filed upstream for Xezim.
+- **Progress chart** (`9732ccaf4`): each simulator's row shows its version, commit and results time, with rules between the rows. `d7299b087` says that `--results` of the review tools is the `latest/` directory itself.
+- **Nightly [48961672846](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)** on `d7299b087` (December 12): every job passed, including publish. Passing tests: Icarus 12,494, Verilator 11,803, Lyra 19,687, Ghost 22,853, kirimasim 0.6.1 `29098508a262` 18,906 (238 fail, with the runner before the two changes below) and Xezim 0.11.7 `22a8ad2f6ca8` 16,835 on its first run (5,994 fail, 29 unsupported).
+- **Setup gate** (`7b14dedcd`): `tools/run_kirimasim.py` reports 21 tests as unsupported without running them (`DEDICATED_SETUP`). They are 17 library map tests, 2 tests of separately compiled cells, and one test each for resuming after `$stop`, the standard include location and selecting a default keyword set. They were 21 of the 238 kirimasim failures. The options were requested as kirimasim [#231](https://github.com/kurochan001/kirimasim/issues/231), [#232](https://github.com/kurochan001/kirimasim/issues/232) and [#233](https://github.com/kurochan001/kirimasim/issues/233).
+- **Negative timing checks** (`59e06cdf1`): kirimasim 0.6.0 added `--negative-timing-checks=on` (§31.9).
+  - **Qualification:** the runner first runs a control with nets as terminals (`NEGATIVE_TIMING_PROBE`). By default both delays must stay at 10. With the option, the setup delay must be above 10 and below the recovery delay.
+  - **Runs:** a qualified build runs the 19 `:negative_timing: enabled` tests with the option. Builds without the option report them as unsupported.
+  - **Two readings of the delay:** kirimasim delays by the size of the limit plus one unit of precision (Figure 31-6 in 31.9.2; kirimasim's O14). The tests followed the example in 31.9.1, which delays by the size of the limit. The owner chose to accept both readings, so eight ch31 tests now use `timescale 1ns/100ps`, with a comment that cites both texts.
+  - **Results on `883908cef85f`:** 13 pass, and 4 are unsupported because their timing check terminals are variables ("not implemented yet"). Two fail:
+    - `test_negative_timing_adjusts_all_check_categories` stops with an internal error when a terminal port is connected to a net of the parent: kirimasim [#234](https://github.com/kurochan001/kirimasim/issues/234).
+    - In `test_specify_output_waits_for_longer_negative_timing_delay`, the output does not wait for a longer delayed timing check signal unless the model reads that signal. kirimasim's P6 proposal reads 31.9.1 that way. The owner kept the test and had the difference reported as kirimasim [#235](https://github.com/kurochan001/kirimasim/issues/235).
+- **Relaxation order** (`484d4b36b`): 31.9.1 sets "the smallest negative limit value" to 0 and recalculates.
+  - `test_inconsistent_negative_timing_recalculates_after_each_relaxation` took the smallest limit among the checks that still conflict. kirimasim takes it among all the checks.
+  - With the owner's approval, the limits are now -7, -2 / -5, -3. Under both readings this relaxes -7 and then -5, so `y_rise=23`.
+- **Warning regex** (`ddb90754d`): the `:expected_stderr_regex:` of the two inconsistent limit tests also matched the module name `test_inconsistent_...` in any warning. Its words are now matched whole, and it accepts kirimasim's wording ("have no delays that meet them").
+- **Evidence:**
+  - **After each runner change:** the 7,179 mapped tests and the 4,583 cross tests ran again on `683c3126d60d` ([mapped tests](coverage/results/kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json), [cross tests](coverage/interaction-results/full-20261212-kirimasim-683c3126-negative-timing.json)).
+  - **Negative timing records:** [Ghost](coverage/results/ghost-negative-timing-qualified-20261213.json) passes 20 of 20. The [kirimasim record](coverage/results/kirimasim-negative-timing-883908ce-20261213.json) holds the `883908cef85f` results above.
+  - **Coverage:** requirement coverage is unchanged: 100.00% by design, 91.71% confirmed by runs and 52.38% without Ghost.
+  - **Unit tests:** all 1,979 pass locally; 89 of them are skipped.
+
+### Next steps
+
+1. **Check the next Nightly.** It is the first with the setup gate and the negative timing option.
+   - **kirimasim:** the 21 tests should move from fail to unsupported. If the build qualifies, the negative timing tests should give 13 pass, 4 unsupported and 2 fail (#234, #235), as on `883908cef85f`.
+   - **Ghost:** it should keep 20 of 20.
+   - **Xezim:** look at its second run.
+2. **Check the next kirimasim `main`.** Recheck #231 to #235 and the older open issues, such as #206 to #216.
+   - **Variable terminals:** when kirimasim accepts variables as timing check terminals, the four unsupported negative timing tests will run. The two inconsistent limit tests will then also check the warning.
+   - **Setup options:** when an option of #231 to #233 arrives, take its tests out of `DEDICATED_SETUP` and pass the option in the runner.
+3. **#135 and #136:** follow the next steps of the December 11 section below. The December 12 Nightly ran the focused checker in its jobs, but nobody has inspected its receipts (Nightly artifacts) yet.
+4. **#138** (SDF fixtures) is still open.
+
+### Cautions learned
+
+- **Readings that differ by a unit of precision:** give the test a precision finer than its time unit and print `$time`, cite both texts in a comment, and run a simulator of each reading.
+- **Changing a test:** do all of the following.
+  - Run the dated records that contain the test again, as new files named with the date of the run.
+  - Re-review its mappings: date, reviewer, `inputs_sha256` and anchors.
+  - If a collective witness changes, run `tools/behavior_coverage.py --update --write-baseline --reason "..."`.
+  - Run `tools/requirement_matching.py --update`.
+- **A stderr regex:** try it on the whole message stream of real runs, with and without the option the test needs. Its words can also match test or module names.
+
+### Local materials
+
+- `../kirimasim-tests-work/kirimasim-main-883908ce-20261212/build/release/src/driver/kirimasim`: kirimasim 0.6.1 `883908cef85f`, the first build run with `--negative-timing-checks=on`.
+- `../kirimasim-tests-work/kirimasim-683c3126-rebuild-20261212/build/release/src/driver/kirimasim`: the rebuild of `683c3126d60d` used for the reruns after the runner changes.
+- `out/issue-continuation-20261204/candidate-simulator` with `candidate-negative-profile.json`: the Ghost build (`d6a13b60`) and profile of the negative timing records (private).
+
+## December 11, 2026 — program/interface VPI follow-up
 
 The owner approved implementing [#135](https://github.com/kurochan001/kirimasim-tests/issues/135) and [#136](https://github.com/kurochan001/kirimasim-tests/issues/136), and explicitly deferred the external standards submission in [#137](https://github.com/kurochan001/kirimasim-tests/issues/137). Keep #137 open as a future task; do not contact IEEE/Accellera or submit a Mantis issue without a new instruction. The implementation is [`7850faa3`](https://github.com/kurochan001/kirimasim-tests/commit/7850faa37f7562281d2752f1292a1e0cf730fb5a), pushed to main. [Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/48734891334) was running when this handoff was written. No real simulator run of the new probes or new Nightly has been confirmed here.
 
