@@ -1237,3 +1237,14 @@ The README describes only the current state, so the following text of README.md 
   were written again
   ([Ghost](../coverage/results/ghost-negative-timing-qualified-20261212.json),
   [kirimasim](../coverage/results/kirimasim-negative-timing-883908ce-20261212.json)).
+- The two inconsistent negative limit tests check the warning of 31.9.1 with
+  `:expected_stderr_regex:`. The words of that regex also matched the name of
+  the test module, `test_inconsistent_...`, so any warning that named the
+  module counted, even a timing violation in a run without negative timing
+  checks. The words are now matched whole, and the regex also takes
+  kirimasim's wording ("have no delays that meet them"). The warnings of
+  Ghost and of kirimasim with `--negative-timing-checks=on` match; runs
+  without the option no longer do. The results did not change: Ghost matches
+  all 20 negative timing tests and kirimasim `883908cef85f` 13 of its 19
+  ([Ghost](../coverage/results/ghost-negative-timing-qualified-20261213.json),
+  [kirimasim](../coverage/results/kirimasim-negative-timing-883908ce-20261213.json)).

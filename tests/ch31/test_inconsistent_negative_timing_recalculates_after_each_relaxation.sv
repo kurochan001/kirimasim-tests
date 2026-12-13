@@ -10,9 +10,12 @@
 :nondeterministic: no
 :negative_timing: enabled
 :expected_stdout: @test_inconsistent_negative_timing_recalculates_after_each_relaxation.expected
-:expected_stderr_regex: (?im)^(?=[^\n]*warning)(?=[^\n]*(?:negative|timing|limit))(?=[^\n]*(?:inconsisten|no[^\n]*solution|unsatisfiable|contradic))[^\n]+
+:expected_stderr_regex: (?im)^(?=[^\n]*warning)(?=[^\n]*(?:negative|timing|limit))(?=[^\n]*(?:\binconsisten|\bno\b[^\n]*(?:solution|delays[^\n]*meet)|\bunsatisfiable|\bcontradic))[^\n]+
 */
 // The expected results require negative timing checks to be enabled.
+// 31.9.1 asks for a warning but not for its words. The words of the regex are
+// matched whole, so that the name of this module in other messages does not
+// count as the warning.
 // 31.9.1 says that a setup limit of -7 creates a delay of 7 for the reference,
 // while the delays of Figure 31-6 in 31.9.2 keep the delayed reference a unit
 // of precision inside the windows (10.01 for a setup limit of -10). The

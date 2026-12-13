@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "a5f354a28e1df7c23279c4d3ed26beb3b68583a23886052585e43f3c37697408",
+  "registry_sha256": "9a2b2b440eaa91a26b3bcb0970e34937179b27dd67e227f64b46c3210e96e897",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -24624,6 +24624,43 @@
           "SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES",
           "SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP",
           "SV2023-31.9.1-EXTRACT-DELAYED-PROPAGATION-FLOOR",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-IMPLICIT-COPIES",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-LATCHED-DATA",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-SHARED-COPY",
+          "SV2023-31.9.1-EXTRACT-SKEW-NOT-DELAYED",
+          "SV2023-31.9.2-EXTRACT-NEGATIVE-CONDITION-MODELING",
+          "SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME",
+          "SV2023-31.9.4-EXTRACT-NEGATIVE-OPTION-DISABLED"
+        ],
+        "stale_links": 2,
+        "status_counts": {
+          "pass": 17,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 1,
+          "not_run": 12314,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "ghost-negative-timing-qualified-20261213.json",
+        "simulator": "ghost",
+        "version": "private build d6a13b60e2a3",
+        "generated_at": "2026-12-13T00:36:53.883953+00:00",
+        "executed": [
+          "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.9-EXTRACT-NEGATIVE-WINDOW-SHIFT",
+          "SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES",
+          "SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP",
+          "SV2023-31.9.1-EXTRACT-DELAYED-PROPAGATION-FLOOR",
           "SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS",
           "SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES",
           "SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW",
@@ -29821,14 +29858,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 1,
+        "stale_links": 2,
         "status_counts": {
           "pass": 4281,
           "fail": 207,
           "known": 1,
-          "unsupported": 5628,
+          "unsupported": 5627,
           "unreviewed_oracle": 1446,
-          "stale": 0,
+          "stale": 1,
           "not_run": 769,
           "unmapped": 0,
           "interpretation_pending": 0
@@ -29839,6 +29876,38 @@
         "simulator": "kirimasim",
         "version": "kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401",
         "generated_at": "2026-12-12T20:58:04.949692+00:00",
+        "executed": [
+          "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMECHECK-CONDITION",
+          "SV2023-31.3.6-EXTRACT-TIMESTAMP-CONDITION",
+          "SV2023-31.9-EXTRACT-NEGATIVE-WINDOW-SHIFT",
+          "SV2023-31.9.1-EXTRACT-ADJUSTED-LIMIT-CLAMP",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-DELAYED-COPIES",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-EXCLUSIVE-WINDOW",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-IMPLICIT-COPIES",
+          "SV2023-31.9.1-EXTRACT-NEGATIVE-LATCHED-DATA",
+          "SV2023-31.9.1-EXTRACT-SKEW-NOT-DELAYED",
+          "SV2023-31.9.3-EXTRACT-NEGATIVE-NOTIFIER-TIME"
+        ],
+        "stale_links": 2,
+        "status_counts": {
+          "pass": 12,
+          "fail": 2,
+          "known": 0,
+          "unsupported": 2,
+          "unreviewed_oracle": 0,
+          "stale": 1,
+          "not_run": 12315,
+          "unmapped": 0,
+          "interpretation_pending": 0
+        }
+      },
+      {
+        "file": "kirimasim-negative-timing-883908ce-20261213.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-13T00:36:54.856352+00:00",
         "executed": [
           "SV2023-31.3.3-EXTRACT-TIMECHECK-CONDITION",
           "SV2023-31.3.3-EXTRACT-TIMESTAMP-CONDITION",

@@ -352577,7 +352577,7 @@
           "observation": "互いに逆向きの遅延を要求する -4 と -2 のうち -4 の制約を解除し、右側だけが2単位遅れて立ち上がることを警告とともに確認する。",
           "reviewed_on": "2026-12-13",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "2b72fa26bafb860f4e9b042cdeef1d240688bdc4e73f66ac6279e4f72f5e512d",
+          "inputs_sha256": "5ebc9566ce148803b92cb6b0fba3281970479c1b839f3baa7e6bee62562e62a2",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
@@ -352589,7 +352589,7 @@
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*warning)(?=[^\\n]*(?:negative|timing|limit))(?=[^\\n]*(?:inconsisten|no[^\\n]*solution|unsatisfiable|contradic))[^\\n]+"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*warning)(?=[^\\n]*(?:negative|timing|limit))(?=[^\\n]*(?:\\binconsisten|\\bno\\b[^\\n]*(?:solution|delays[^\\n]*meet)|\\bunsatisfiable|\\bcontradic))[^\\n]+"
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.expected",
@@ -352606,7 +352606,7 @@
           "observation": "共通の y を持つ二組の矛盾を -7 と -5 の順に解除すると、y だけが3単位遅れ、警告と二時点の信号値で確認できる。",
           "reviewed_on": "2026-12-13",
           "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "caea0e8a38849e411088a2de82731b4fa79d0377adf0d38a4e8feba5a8d9ef52",
+          "inputs_sha256": "242d1397ea47ea580118d76128c5f6d3aa57e19270721f573a097972fcfdb6a5",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
@@ -352626,7 +352626,7 @@
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*warning)(?=[^\\n]*(?:negative|timing|limit))(?=[^\\n]*(?:inconsisten|no[^\\n]*solution|unsatisfiable|contradic))[^\\n]+"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*warning)(?=[^\\n]*(?:negative|timing|limit))(?=[^\\n]*(?:\\binconsisten|\\bno\\b[^\\n]*(?:solution|delays[^\\n]*meet)|\\bunsatisfiable|\\bcontradic))[^\\n]+"
             },
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.expected",

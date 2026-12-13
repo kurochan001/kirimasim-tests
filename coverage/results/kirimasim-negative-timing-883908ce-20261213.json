@@ -1,0 +1,95 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit": {
+   "status": "unsupported",
+   "reason": "timing-check terminal other than a net or a constant select of one (not implemented yet)",
+   "inputs_sha256": "5ebc9566ce148803b92cb6b0fba3281970479c1b839f3baa7e6bee62562e62a2"
+  },
+  "ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation": {
+   "status": "unsupported",
+   "reason": "timing-check terminal other than a net or a constant select of one (not implemented yet)",
+   "inputs_sha256": "242d1397ea47ea580118d76128c5f6d3aa57e19270721f573a097972fcfdb6a5"
+  },
+  "ch31/test_negative_recrem_delayed_condition_roles": {
+   "status": "pass",
+   "inputs_sha256": "e31b1a35c9c580d6361c90ecfadeb66a9d0580e7f3673f599c59f1c5e23d6554"
+  },
+  "ch31/test_negative_setup_shift_clamps_adjusted_hold_and_warns": {
+   "status": "pass",
+   "inputs_sha256": "2a0fd8df58499406bbb20c8ef0c45871d6a5ce9c2463b74bf36c6407a9ca75f3"
+  },
+  "ch31/test_negative_setuphold_delayed_condition_roles": {
+   "status": "pass",
+   "inputs_sha256": "81ad1bbc2bdd3f3461d7a74667941a2c64b2fc94615ba77aa44305a8e1713229"
+  },
+  "ch31/test_negative_setuphold_explicit_and_implicit_latches": {
+   "status": "pass",
+   "inputs_sha256": "2e1d588bdc61ffc0f1cf74a925d33b4cc0456c8ed2f2b996c5d5cf51d993195c"
+  },
+  "ch31/test_negative_setuphold_has_exclusive_window_endpoints": {
+   "status": "pass",
+   "inputs_sha256": "ef8b85ac9b61e12f23ee8a18b66ff08acce8e03e9d9236526891561ed1e08cdb"
+  },
+  "ch31/test_negative_setuphold_notifier_tracks_repeated_delayed_edges": {
+   "status": "pass",
+   "inputs_sha256": "e04ab1776d9166157fb219f79d794ef51bb5d0ae7ccc880e8c61e3451acd9c55"
+  },
+  "ch31/test_negative_timing_adjusts_all_check_categories": {
+   "status": "fail",
+   "reason": "output differs (exit 3): line 1 is missing, expected 'native 17 first=28,22 setup=28 hold=0 setuphold=28 recove...'",
+   "inputs_sha256": "e120399ad0f1b695bd3316f422a5ace91dfe841bf2f85b2f89114e7f7af66b9f"
+  },
+  "ch31/test_negative_timing_condition_compares_undelayed_input_at_delayed_edge": {
+   "status": "pass",
+   "inputs_sha256": "539463f3bd7fdf75f6025d05c7ada3ff501a04c34a9b348861d8ce9b7d176b43"
+  },
+  "ch31/test_negative_timing_copies_align_setup_and_hold": {
+   "status": "pass",
+   "inputs_sha256": "e0fc963ab28426891f1a1efb7236bf292f865eb897455f0ef0c7ec415f63f8ed"
+  },
+  "ch31/test_negative_timing_notifiers_follow_delayed_violating_edges": {
+   "status": "pass",
+   "inputs_sha256": "2af3398f6b9f8eeabf92339f471f023c87463dfaeca979ebac56f97c2e502e93"
+  },
+  "ch31/test_recrem_negative_limits_apply_timestamp_and_timecheck_conditions": {
+   "status": "pass",
+   "inputs_sha256": "c0913e7b4e7e7c58e56fbf162d25c3487b14fa3d65bd64abaee7d3fce6a67038"
+  },
+  "ch31/test_setuphold_and_recrem_shift_the_same_violation_window": {
+   "status": "pass",
+   "inputs_sha256": "7886f108199a1528c8be69e8ca55561cd81713602f055f510e5d300734a4b7fd"
+  },
+  "ch31/test_setuphold_negative_limits_event_roles_and_conditions": {
+   "status": "pass",
+   "inputs_sha256": "83e6b0d253ee3503aec5be52fddd0de16e0a71238c3a123fc14dc218e17b7840"
+  },
+  "ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks": {
+   "status": "unsupported",
+   "reason": "timing-check terminal other than a net or a constant select of one (not implemented yet)",
+   "inputs_sha256": "d3eb4621d39a1df1837c059203675fd2d3fc412cddbc7d270b20158bc66f38fd"
+  },
+  "ch31/test_skew_checks_use_undelayed_timing_inputs": {
+   "status": "pass",
+   "inputs_sha256": "75161aba3f2024d5bfc4c81ef554fbf861f7a12df26c9219e092f86815f07bc3"
+  },
+  "ch31/test_specify_output_waits_for_longer_negative_timing_delay": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'at24 shifted=01 control=11', expected 'at24 shifted=00 control=11'",
+   "inputs_sha256": "7301558d407721ac1f54596d848d8c517282884a764aa79b89f03e71d38783d1"
+  },
+  "ch31/test_timing_condition_can_use_explicit_delayed_reference_value": {
+   "status": "unsupported",
+   "reason": "timing-check terminal other than a net or a constant select of one (not implemented yet)",
+   "inputs_sha256": "c7c8841c83b630a44ad88c276cde40148ff17176388a821d4fb13918c7853d8d"
+  }
+ },
+ "generated_at": "2026-12-13T00:36:54.856352+00:00",
+ "runner_sha256": "14094a23f1551ee28b2302be622c7d4638e7acbef03a5eae46f38346c3cf42da",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": true
+ }
+}
