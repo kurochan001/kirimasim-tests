@@ -1,9 +1,9 @@
 {
  "name": "Xezim",
  "version": "xezim version 0.11.7 (commit 22a8ad2f6ca8)",
- "time": "2026-12-12T15:31:22Z",
- "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846",
+ "time": "2026-12-13T09:53:37Z",
+ "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49084652752",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5291,7 +5291,7 @@
   "ch38/test_vpi_net_array_deposit_works_from_system_task_and_timing_callback": "pass",
   "ch38/test_vpi_path_delay_counts": "pass",
   "ch38/test_vpi_pli_error_callback_counts_failed_calls": "fail",
-  "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": "pass",
+  "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": "fail",
   "ch38/test_vpi_printf_return_counts": "pass",
   "ch38/test_vpi_protected_access_controls": "fail",
   "ch38/test_vpi_protected_statement_callbacks": "fail",
@@ -22866,13 +22866,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 16835,
-   "fail": 5994,
+   "pass": 16834,
+   "fail": 5995,
    "known": 0,
    "unsupported": 28,
    "not_run": 0
   },
-  "numerator": 16835,
+  "numerator": 16834,
   "denominator": 22857,
   "complete": true,
   "interpretation": {
