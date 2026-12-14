@@ -7808,6 +7808,72 @@
         }
       ],
       "profile": "daily"
+    },
+    {
+      "id": "actions-49270734670-1",
+      "started_at": "2026-12-14T12:21:08.510409+00:00",
+      "completed_at": "2026-12-14T12:53:51.014223+00:00",
+      "series": "a5ac9f27ac2e1d4a0ad2a50f53437d928c68cbc213d14f760b99a3fdf3af4ad6",
+      "status": "complete",
+      "groups": [
+        {
+          "name": "weekly-regression",
+          "peer": "baseline",
+          "cases": [
+            "large_hierarchy",
+            "large_memory",
+            "stream_pipeline"
+          ],
+          "expected_count": 3,
+          "available_count": 3,
+          "ratio": 0.4592464730837243,
+          "warning": false,
+          "reason": null
+        },
+        {
+          "name": "weekly-icarus",
+          "peer": "icarus",
+          "cases": [
+            "large_hierarchy",
+            "large_memory",
+            "stream_pipeline"
+          ],
+          "expected_count": 3,
+          "available_count": 3,
+          "ratio": 0.21540046999560572,
+          "warning": false,
+          "reason": null
+        },
+        {
+          "name": "weekly-verilator",
+          "peer": "verilator",
+          "cases": [
+            "large_hierarchy",
+            "large_memory",
+            "stream_pipeline"
+          ],
+          "expected_count": 3,
+          "available_count": 3,
+          "ratio": 173.42846908141044,
+          "warning": false,
+          "reason": null
+        },
+        {
+          "name": "weekly-icarus14-common",
+          "peer": "icarus_devel",
+          "cases": [
+            "large_hierarchy",
+            "large_memory",
+            "stream_pipeline"
+          ],
+          "expected_count": 3,
+          "available_count": 3,
+          "ratio": 0.49119628032282414,
+          "warning": false,
+          "reason": null
+        }
+      ],
+      "profile": "weekly"
     }
   ]
 }
