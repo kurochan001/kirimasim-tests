@@ -32,12 +32,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `ghost.json`: `private build bc1fdad78f04` / `2026-12-13T08:44:50.574185+00:00` / 10001/12332 execution checked; 0 entries refer to older inputs.
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1548-gda458dc9)` / `2026-12-13T08:05:42.530654+00:00` / 2742/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim.json`: `kirimasim 0.6.1 (commit 121dfc3f8136), built with GNU 13.3.0` / `2026-12-13T08:36:04.800437+00:00` / 4477/12332 execution checked; 0 entries refer to older inputs.
-- `lyra.json`: `Lyra (commit 010d5212551a)` / `2026-12-13T09:50:28.712266+00:00` / 4302/12332 execution checked; 0 entries refer to older inputs.
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-614-g0207a719` / `2026-12-13T08:41:46.718660+00:00` / 3904/12332 execution checked; 0 entries refer to older inputs.
-- `xezim.json`: `xezim version 0.11.7 (commit 22a8ad2f6ca8)` / `2026-12-13T09:10:31.317596+00:00` / 4352/12332 execution checked; 0 entries refer to older inputs.
+- `ghost.json`: `private build 9ab607056fe2` / `2026-12-14T09:41:01.002923+00:00` / 10000/12332 execution checked; 0 entries refer to older inputs.
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61)` / `2026-12-14T10:00:46.038668+00:00` / 2742/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim.json`: `kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0` / `2026-12-14T09:52:05.438922+00:00` / 4477/12332 execution checked; 0 entries refer to older inputs.
+- `lyra.json`: `Lyra (commit 63fb744d397f)` / `2026-12-14T12:15:28.926576+00:00` / 4303/12332 execution checked; 0 entries refer to older inputs.
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-617-g27b0a2dc` / `2026-12-14T10:05:57.543218+00:00` / 3904/12332 execution checked; 0 entries refer to older inputs.
+- `xezim.json`: `xezim version 0.11.7 (commit 207f8d1f24f1)` / `2026-12-14T10:07:08.008620+00:00` / 4352/12332 execution checked; 0 entries refer to older inputs.
 
 <a id="章附属書別の調査状態"></a>
 

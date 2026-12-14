@@ -1,9 +1,9 @@
 {
  "name": "Ghost",
- "version": "private build bc1fdad78f04",
- "time": "2026-12-13T09:53:37Z",
+ "version": "private build 9ab607056fe2",
+ "time": "2026-12-14T12:32:19Z",
  "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49084652752",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49246022098",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -2020,7 +2020,7 @@
   "ch18/test_array_reduction_element_type": "pass",
   "ch18/test_array_reduction_with_size": "pass",
   "ch18/test_constraint_bidirectional_solver": "pass",
-  "ch18/test_constraint_block_all_forms": "pass",
+  "ch18/test_constraint_block_all_forms": "fail",
   "ch18/test_constraint_final_constraint_mode_inline": "pass",
   "ch18/test_constraint_foreach_scope_dimensions": "pass",
   "ch18/test_constraint_foreach_sum": "pass",
@@ -22866,13 +22866,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 22853,
-   "fail": 4,
+   "pass": 22852,
+   "fail": 5,
    "known": 0,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 22853,
+  "numerator": 22852,
   "denominator": 22857,
   "complete": true,
   "interpretation": {

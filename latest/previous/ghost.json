@@ -1,9 +1,9 @@
 {
  "name": "Ghost",
- "version": "private build 08a61c6a5f96",
- "time": "2026-12-12T15:31:22Z",
- "suite_commit": "d7299b087cd634ea68c62b5ae4c32361c9a92b3c",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846",
+ "version": "private build bc1fdad78f04",
+ "time": "2026-12-13T09:53:37Z",
+ "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49084652752",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -13142,7 +13142,7 @@
   "gen/ch18/test_gen_cross_randreduce_4_unsigned_fixed_product_element_2_sat_fail_sat": "pass",
   "gen/ch18/test_gen_cross_randreduce_4_unsigned_fixed_sum_element_2_sat_fail_sat": "pass",
   "gen/ch18/test_gen_cross_randreduce_4_unsigned_fixed_sum_wide_3_sat_fail_sat": "pass",
-  "gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail": "pass",
+  "gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail": "fail",
   "gen/ch18/test_gen_cross_randreduce_8_signed_fixed_product_element_3_fail_sat_fail": "pass",
   "gen/ch18/test_gen_cross_randreduce_8_unsigned_dynamic_sum_element_3_sat_fail_sat": "pass",
   "gen/ch18/test_gen_cross_randreduce_8_unsigned_fixed_product_wide_2_sat_fail_sat": "pass",
@@ -22866,13 +22866,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 22854,
-   "fail": 3,
+   "pass": 22853,
+   "fail": 4,
    "known": 0,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 22854,
+  "numerator": 22853,
   "denominator": 22857,
   "complete": true,
   "interpretation": {

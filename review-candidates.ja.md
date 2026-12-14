@@ -8,12 +8,12 @@
 
 | シミュレータ | 版 | 時刻 | スイートのコミット |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1548-gda458dc9)` | 2026-12-13T09:53:37Z | `edd2ecc5` |
-| Verilator | `Verilator 5.055 devel rev v5.054-614-g0207a719` | 2026-12-13T09:53:37Z | `edd2ecc5` |
-| kirimasim | `kirimasim 0.6.1 (commit 121dfc3f8136), built with GNU 13.3.0` | 2026-12-13T09:53:37Z | `edd2ecc5` |
-| Lyra | `Lyra (commit 010d5212551a)` | 2026-12-13T09:53:37Z | `edd2ecc5` |
-| Ghost | `private build bc1fdad78f04` | 2026-12-13T09:53:37Z | `edd2ecc5` |
-| Xezim | `xezim version 0.11.7 (commit 22a8ad2f6ca8)` | 2026-12-13T09:53:37Z | `edd2ecc5` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61)` | 2026-12-14T12:32:19Z | `edd2ecc5` |
+| Verilator | `Verilator 5.055 devel rev v5.054-617-g27b0a2dc` | 2026-12-14T12:32:19Z | `edd2ecc5` |
+| kirimasim | `kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0` | 2026-12-14T12:32:19Z | `edd2ecc5` |
+| Lyra | `Lyra (commit 63fb744d397f)` | 2026-12-14T12:32:19Z | `edd2ecc5` |
+| Ghost | `private build 9ab607056fe2` | 2026-12-14T12:32:19Z | `edd2ecc5` |
+| Xezim | `xezim version 0.11.7 (commit 207f8d1f24f1)` | 2026-12-14T12:32:19Z | `edd2ecc5` |
 
 ## 件数
 

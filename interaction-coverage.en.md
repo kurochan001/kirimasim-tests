@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build bc1fdad78f04.
-- Execution timestamp: 2026-12-13T08:44:50.574185+00:00.
+- Environment: private build 9ab607056fe2.
+- Execution timestamp: 2026-12-14T09:41:01.002923+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1548-gda458dc9).
-- Execution timestamp: 2026-12-13T08:05:42.530654+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61).
+- Execution timestamp: 2026-12-14T10:00:46.038668+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.6.1 (commit 121dfc3f8136), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-13T08:36:04.800437+00:00.
+- Environment: kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-14T09:52:05.438922+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -4087,8 +4087,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit 010d5212551a).
-- Execution timestamp: 2026-12-13T09:50:28.712266+00:00.
+- Environment: Lyra (commit 63fb744d397f).
+- Execution timestamp: 2026-12-14T12:15:28.926576+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-614-g0207a719.
-- Execution timestamp: 2026-12-13T08:41:46.718660+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-617-g27b0a2dc.
+- Execution timestamp: 2026-12-14T10:05:57.543218+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5227,8 +5227,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/xezim.json
 
-- Environment: xezim version 0.11.7 (commit 22a8ad2f6ca8).
-- Execution timestamp: 2026-12-13T09:10:31.317596+00:00.
+- Environment: xezim version 0.11.7 (commit 207f8d1f24f1).
+- Execution timestamp: 2026-12-14T10:07:08.008620+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
