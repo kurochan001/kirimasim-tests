@@ -234358,10 +234358,10 @@
       "checks": [
         {
           "test": "tests/ch20/test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv",
-          "observation": "非同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、その呼び出しを変数が必要という診断で拒否する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "aa9b1e5cce1c44d40395ed83cfdd9e5b4174c6be4e561a80bdf346baf277c873",
+          "observation": "非同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、呼び出し行で変数を要求する診断、または手続きからネットに代入できないという診断を出して拒否する。",
+          "reviewed_on": "2026-12-15",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "7decc96a3a22675c8ab93afd09708e48b89b4c2345ebc3c0585d5a314058e37f",
           "evidence": [
             {
               "file": "tests/ch20/test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv",
@@ -234373,16 +234373,16 @@
             },
             {
               "file": "tests/ch20/test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv",
-              "contains": ":expected_stderr_regex: test_illegal_pla_async_rejects_net_member_in_output_concatenation\\.sv:24:(?:\\d+:)?[^\\n]*(?i:(?:outputs?|argument|lvalue)[^\\n]*(?:variable|net|not assignable)|net[^\\n]*output)"
+              "contains": ":expected_stderr_regex: ^(?![^\\n]*(?i:unsupported|not supported|not implemented|syntax error))[^\\n]*test_illegal_pla_async_rejects_net_member_in_output_concatenation\\.sv:24:(?:\\d+:)?[^\\n]*(?i:(?:outputs?|argument|lvalue)[^\\n]*(?:variable|net|not assignable)|net[^\\n]*output|\\bnet\\b[^\\n]*\\bprocedural\\b)"
             }
           ]
         },
         {
           "test": "tests/ch20/test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv",
-          "observation": "同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、その呼び出しを変数が必要という診断で拒否する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "581d3ed50e61c514e7cdb694fd04d1e05916e42e1b9c39cba3b4c89694278590",
+          "observation": "同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、呼び出し行で変数を要求する診断、または手続きからネットに代入できないという診断を出して拒否する。",
+          "reviewed_on": "2026-12-15",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "ea9ed2689934669ff71a458d42ef599528e8722864af43b87e5abf0da500aa6d",
           "evidence": [
             {
               "file": "tests/ch20/test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv",
@@ -234394,7 +234394,7 @@
             },
             {
               "file": "tests/ch20/test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv",
-              "contains": ":expected_stderr_regex: test_illegal_pla_sync_rejects_net_member_in_output_concatenation\\.sv:24:(?:\\d+:)?[^\\n]*(?i:(?:outputs?|argument|lvalue)[^\\n]*(?:variable|net|not assignable)|net[^\\n]*output)"
+              "contains": ":expected_stderr_regex: ^(?![^\\n]*(?i:unsupported|not supported|not implemented|syntax error))[^\\n]*test_illegal_pla_sync_rejects_net_member_in_output_concatenation\\.sv:24:(?:\\d+:)?[^\\n]*(?i:(?:outputs?|argument|lvalue)[^\\n]*(?:variable|net|not assignable)|net[^\\n]*output|\\bnet\\b[^\\n]*\\bprocedural\\b)"
             }
           ]
         }
@@ -234411,8 +234411,8 @@
         {
           "id": "net-in-sync-and-async-output-concatenations",
           "observation": "同期と非同期、plane と array の呼び出しで出力連結に含まれるネットを拒否する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-15",
+          "reviewer": "Codex (AI); not an independent human review",
           "tests": [
             "tests/ch20/test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv",
             "tests/ch20/test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv"
@@ -305564,10 +305564,10 @@
         },
         {
           "test": "tests/ch25/test_illegal_modport_prototype_formal_name_differs.sv",
-          "observation": "宣言の仮引数名 a, b に対し、modport ok は a, b、modport anon は名前なし（どちらも合法）、modport bad は x, y と書く。呼び出しはすべて位置結合。エラーは bad の行（31行）か bad 経由の呼び出し行（43行）。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "7ee428259ed3e755eb721e41337fe4bdb5b544e42057ebbdf4b2594b24c24b38",
+          "observation": "宣言の仮引数名 a, b に対し、modport ok は a, b、modport anon は名前なし（どちらも合法）、modport bad は x, y と書く。呼び出しはすべて位置結合。診断は宣言（26行）、プロトタイプ（31行）、または呼び出し（43行）で受け付ける。",
+          "reviewed_on": "2026-12-15",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "ba5b7dffbce191710aff5d815839f273326f020b359a3add3ebd2b5d495e2b27",
           "evidence": [
             {
               "file": "tests/ch25/test_illegal_modport_prototype_formal_name_differs.sv",
@@ -305579,7 +305579,7 @@
             },
             {
               "file": "tests/ch25/test_illegal_modport_prototype_formal_name_differs.sv",
-              "contains": ":expected_stderr_regex: test_illegal_modport_prototype_formal_name_differs\\.sv:(31|43):"
+              "contains": ":expected_stderr_regex: test_illegal_modport_prototype_formal_name_differs\\.sv:(26|31|43):"
             }
           ]
         },

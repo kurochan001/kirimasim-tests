@@ -92,7 +92,7 @@ The suite has **23130 tests** in 38 chapters. 15289 of them are generated. The [
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3639 |
 | The standard only, with no fixed-release simulator oracle recorded | 8921 |
 
-6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3157 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 185 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 186 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |

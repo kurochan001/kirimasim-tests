@@ -28620,7 +28620,7 @@
     "SV2023-20.14.2-EXTRACT-DIST-MEAN": "5010800af00a3e7048a4969e0f5553a382b724c7e16a5e059a8e4961c2af62d2",
     "SV2023-20.14.2-EXTRACT-DIST-SEED-INOUT": "ba0310827ce8ec90a5bdf19b1f61d3ab489cb8b20f6aaa1380cab7e84415a202",
     "SV2023-20.14.2-EXTRACT-POSITIVE-PARAMETERS": "f1ddcda5b93c47da215c5ae5040abdf85589af053fa953655f0f80d000e439e3",
-    "SV2023-20.16-EXTRACT-PLA-OUTPUT-VARIABLE": "7aba1325621d7f92ca21aa1f17aeca685e0e96cf7fbfb35a105d4164369382f3",
+    "SV2023-20.16-EXTRACT-PLA-OUTPUT-VARIABLE": "32a8f7cce70ccd5e1e479c80a79e376c06ca24b26f75bd32991ac328893ac073",
     "SV2023-20.16.3-EXTRACT-ASCENDING-ORDER": "d07fd2a2743b0cb8ef1756e3c4bfb11e229d4754d4837af5f6a3d3e157aa9ea6",
     "SV2023-20.17.1-EXTRACT-SYSTEM-CALL": "9282ae29fb21d449451c1ab1e5ebfbe43dbe1c2d437698e76fc49afcd7c3b163",
     "SV2023-21.2.1.1-EXTRACT-DEFAULT-STRING": "74872cc681b81273577d442353102e820497f9018b82dc78cdb3dd032406ffdc",
@@ -28738,7 +28738,7 @@
     "SV2023-25.5.4-EXTRACT-MODPORT-EXPRESSION": "e0144a5665ba11e529533818e7c892619a564b2d9395e3a057e039f51f948795",
     "SV2023-25.6-EXTRACT-INTERFACE-SPECIFY-TERMINALS": "b456746c20fe68dd8a819582e8223071912e13e41e5bbf055145f6a1b43ccaff",
     "SV2023-25.7-EXTRACT-MISSING-MISMATCHED-EXPORT": "c4825ad8d0224799e8b5f2ac266e94fec3764875dcae61288c5350da57d7bd43",
-    "SV2023-25.7-EXTRACT-MODPORT-PROTOTYPE-MATCH": "a21e94870a6da66efa445c357116be180dd8fd0a55f2d71d9ab3293421637de5",
+    "SV2023-25.7-EXTRACT-MODPORT-PROTOTYPE-MATCH": "e5ba83584dbe787f0c54e7abd433128a9af92a0d5cac901f63f58fa57b654aaa",
     "SV2023-25.7-EXTRACT-MODPORT-PROTOTYPE-REQUIRED": "7a281e75c0f0d5b2e504d254089465b5dc3accdb691f2d67f82c1ae7dac30f86",
     "SV2023-25.9-EXTRACT-VARIABLE-DECLARATION-FOOTNOTE": "1677a02378f30fd583e2e858afe7c1bea1f49f5da580bb904223d4779425f25d",
     "SV2023-25.9-EXTRACT-VIRTUAL-ASSIGNMENT": "7e8719a02e8d1fb1151265271b63b6d6c3a7310779a3543c6bbcfea406e57c1e",
@@ -44816,5 +44816,5 @@
     "P",
     "Q"
   ],
-  "reason": "The two inconsistent negative limit tests now match the words of their :expected_stderr_regex: whole, because the old words also matched the test module name test_inconsistent_... in any warning, and they take kirimasim's wording (have no delays that meet them). The warnings of both simulators that run them still match; runs without negative timing checks no longer do. Their two reviewed mappings were re-reviewed with the new regex anchor. This changes the collective witness of SV2023-31.9.1-EXTRACT-INCONSISTENT-NEGATIVE-LIMITS; its members and groups are unchanged."
+  "reason": "Revalidated the PLA output and modport prototype diagnostics and refreshed matching evidence. The mapped requirements and collective group members are unchanged."
 }

@@ -56120,9 +56120,9 @@
     },
     {
       "test": "tests/ch20/test_elaboration_fatal_selected_scope_observation.sv",
-      "inputs_sha256": "dd7b47a22b830fb03ffac00ec1e48d023663da94a4f107a03a2b11c592653c6b",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
+      "inputs_sha256": "27a1c95479713904fd112fae836b72cbb84a253faf251a167e3e64e376426e7d",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
         {
@@ -56130,9 +56130,9 @@
             "SV2023-20.10.1-EXTRACT-ELABORATION-FATAL"
           ],
           "disposition": "partial_observation",
-          "explanation": "生成条件が真の位置で致命的診断を求める。他のタスクの打ち切り方法や終了番号の扱いは検証しない。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "explanation": "選ばれた生成分岐の位置と致命的診断、非ゼロ終了、初期手続きの出力がないことを確認する。他の重大度タスクと終了番号の値はこのテストでは検証しない。",
+          "reviewed_on": "2026-12-15",
+          "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch20/test_elaboration_fatal_selected_scope_observation.sv",

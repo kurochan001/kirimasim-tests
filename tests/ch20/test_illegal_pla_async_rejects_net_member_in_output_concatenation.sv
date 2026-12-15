@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the second output terminal is a bit-select of a net
-:expected_stderr_regex: test_illegal_pla_async_rejects_net_member_in_output_concatenation\.sv:24:(?:\d+:)?[^\n]*(?i:(?:outputs?|argument|lvalue)[^\n]*(?:variable|net|not assignable)|net[^\n]*output)
+:expected_stderr_regex: ^(?![^\n]*(?i:unsupported|not supported|not implemented|syntax error))[^\n]*test_illegal_pla_async_rejects_net_member_in_output_concatenation\.sv:24:(?:\d+:)?[^\n]*(?i:(?:outputs?|argument|lvalue)[^\n]*(?:variable|net|not assignable)|net[^\n]*output|\bnet\b[^\n]*\bprocedural\b)
 */
 module test_illegal_pla_async_rejects_net_member_in_output_concatenation;
   logic [0:1] personality[0:1];

@@ -106,6 +106,8 @@
 - `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.538304+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `default-times-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.585599+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
+- `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `diagnostic-oracles-20261215-kirimasim.json`: `kirimasim 0.6.1 (commit 7f3c9c0f67f8), built with AppleClang 21.0.0.21000401` / `2026-12-15T14:50:06.921866+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:45:30.445544+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:47:58.657268+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -159,7 +161,7 @@
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9975/12332 動作確認、古い入力との対応 28 件。
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9975/12332 動作確認、古い入力との対応 31 件。
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 12/12332 動作確認、古い入力との対応 7 件。
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 17/12332 動作確認、古い入力との対応 2 件。
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 18/12332 動作確認、古い入力との対応 0 件。
@@ -196,7 +198,7 @@
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json`: `kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401` / `2026-12-12T15:28:44.450344+00:00` / 4281/12332 動作確認、古い入力との対応 2 件。
+- `kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json`: `kirimasim 0.5.0 (commit 683c3126d60d), built with AppleClang 21.0.0.21000401` / `2026-12-12T15:28:44.450344+00:00` / 4281/12332 動作確認、古い入力との対応 5 件。
 - `kirimasim-negative-timing-883908ce-20261212.json`: `kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401` / `2026-12-12T20:58:04.949692+00:00` / 12/12332 動作確認、古い入力との対応 2 件。
 - `kirimasim-negative-timing-883908ce-20261213.json`: `kirimasim 0.6.1 (commit 883908cef85f), built with AppleClang 21.0.0.21000401` / `2026-12-13T00:36:54.856352+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -239,9 +241,9 @@
 - `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
+- `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
+- `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-al-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.754843+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-al-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.755368+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -590,9 +592,9 @@
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:01.564353+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:02.208022+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 動作確認、古い入力との対応 14 件。
-- `oracle-tokens-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:04.286693+00:00` / 0/12332 動作確認、古い入力との対応 14 件。
-- `oracle-tokens-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:22.924843+00:00` / 0/12332 動作確認、古い入力との対応 14 件。
+- `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 動作確認、古い入力との対応 15 件。
+- `oracle-tokens-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:04.286693+00:00` / 0/12332 動作確認、古い入力との対応 15 件。
+- `oracle-tokens-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:22.924843+00:00` / 0/12332 動作確認、古い入力との対応 15 件。
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-3-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:01.978891+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-3-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:03.804411+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -57531,8 +57533,8 @@ PLA モデリングのシステムタスクの出力項は変数でなければ�
 
 規定の性質: `mandatory`。
 
-- [test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv](../tests/ch20/test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv): 非同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、その呼び出しを変数が必要という診断で拒否する。
-- [test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv](../tests/ch20/test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv): 同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、その呼び出しを変数が必要という診断で拒否する。
+- [test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv](../tests/ch20/test_illegal_pla_async_rejects_net_member_in_output_concatenation.sv): 非同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、呼び出し行で変数を要求する診断、または手続きからネットに代入できないという診断を出して拒否する。
+- [test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv](../tests/ch20/test_illegal_pla_sync_rejects_net_member_in_output_concatenation.sv): 同期のモデリングタスクに変数とネットのビット選択を連結した出力を渡すと、呼び出し行で変数を要求する診断、または手続きからネットに代入できないという診断を出して拒否する。
 
 ### SV2023-20.16-EXTRACT-PLA-SIGNATURE
 
@@ -71971,7 +71973,7 @@ modport表現は自己決定的であり，代入のようなものではなく�
 
 - [test_illegal_modport_prototype_type_not_matching.sv](../tests/ch25/test_illegal_modport_prototype_type_not_matching.sv): 宣言 twice(input int v) に対し、modport ok は bit signed \[31:0\]（6.22.1 e で int と一致）、modport bad は bit signed \[0:31\]（int と等価だが範囲が \[31:0\] でないので不一致）でプロトタイプを書く。bad に接続する mpt_bad_user は呼び出しをしない。エラーは bad の行（31行）。
 - [test_illegal_modport_prototype_argument_count.sv](../tests/ch25/test_illegal_modport_prototype_argument_count.sv): 2引数の宣言 sum(a, b) に対し、modport ok は2引数、modport bad は1引数のプロトタイプで import する。bad に接続するモジュールは呼び出しをせず、呼び出し側の引数不足ではなくプロトタイプ自体の不一致だけがエラーになる。エラーは bad の行（30行）。
-- [test_illegal_modport_prototype_formal_name_differs.sv](../tests/ch25/test_illegal_modport_prototype_formal_name_differs.sv): 宣言の仮引数名 a, b に対し、modport ok は a, b、modport anon は名前なし（どちらも合法）、modport bad は x, y と書く。呼び出しはすべて位置結合。エラーは bad の行（31行）か bad 経由の呼び出し行（43行）。
+- [test_illegal_modport_prototype_formal_name_differs.sv](../tests/ch25/test_illegal_modport_prototype_formal_name_differs.sv): 宣言の仮引数名 a, b に対し、modport ok は a, b、modport anon は名前なし（どちらも合法）、modport bad は x, y と書く。呼び出しはすべて位置結合。診断は宣言（26行）、プロトタイプ（31行）、または呼び出し（43行）で受け付ける。
 - [test_illegal_modport_prototype_unnamed_named_binding.sv](../tests/ch25/test_illegal_modport_prototype_unnamed_named_binding.sv): 名前付きプロトタイプの modport named 経由で sum(.a(1), .b(2))、名前なしプロトタイプの modport anon 経由で位置結合の sum(3, 4) を呼ぶ（合法）。anon 経由で sum(.a(5), .b(6)) と名前結合する呼び出し（43行）がエラー。
 - [test_illegal_modport_prototype_default_without_name.sv](../tests/ch25/test_illegal_modport_prototype_default_without_name.sv): modport ok は b に名前を付けてデフォルト 2 を与える（合法）。modport bad は2番目の引数に名前なしでデフォルト 5 を与える。エラーは bad の行（31行）。
 - [test_illegal_modport_prototype_unpacked_dimension_without_name.sv](../tests/ch25/test_illegal_modport_prototype_unpacked_dimension_without_name.sv): 宣言 first(input int v\[2\]) に対し、modport ok は v\[2\] と名前付きで次元を宣言（合法）、modport bad は名前なしで \[2\] を書く。エラーは bad の行（31行）。

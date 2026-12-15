@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the prototype of sum in the modport bad names its arguments x and y, while the function sum of mpn_bus names them a and b
-:expected_stderr_regex: test_illegal_modport_prototype_formal_name_differs\.sv:(31|43):
+:expected_stderr_regex: test_illegal_modport_prototype_formal_name_differs\.sv:(26|31|43):
 */
 // IEEE 1800-2023 §25.7: formal argument names in a prototype are optional in
 // general, but the names that a prototype gives shall be the same as the

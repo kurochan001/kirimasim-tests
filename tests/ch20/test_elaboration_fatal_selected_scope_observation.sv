@@ -2,17 +2,17 @@
 :name: test_elaboration_fatal_selected_scope_observation
 :description: A selected elaboration fatal prevents the initial block from running
 :tags: ch20
-:type: elaboration
+:type: simulation
 :lrm: 1800-2023 20.10.1
 :oracle: spec
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
-:should_fail_because: a selected generate branch issues an elaboration fatal
+:expected_exit: nonzero
+:expected_stdout: @test_elaboration_fatal_reports_logical_location_and_blocks_simulation.expected
 :expected_stderr_regex: test_elaboration_fatal_selected_scope_observation\.sv:18:(?:\d+:)?[^\n]*(?i:fatal)[^\n]*ELAB_FATAL_LIMIT
 */
-// The selected branch reports at elaboration. The dormant branch contains
-// a fatal task, so choosing it erroneously cannot satisfy the oracle.
+// Require the selected branch's fatal before any simulation output.
 module severity_fatal_cell #(parameter bit ENABLED = 1);
   if (ENABLED) begin : selected
     $fatal(0, "ELAB_FATAL_LIMIT");
