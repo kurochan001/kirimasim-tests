@@ -83,9 +83,74 @@ class SpecialSetupTests(unittest.TestCase):
         expected = suite_results.expected_output(fixture(case)).splitlines()
         output = "\n".join(expected).replace("7 ticks", "Simulation time: 7ns").replace(
             "11 ticks", "Simulation time: 11ns").replace("** Continue **", "Continuing simulation")
-        self.assertEqual(run_ghost.control_events(output, expected), expected)
-        self.assertNotEqual(run_ghost.control_events(output.replace("Continuing simulation", "", 1),
-                                                     expected), expected)
+
+        def events(text):
+            return run_ghost.control_events(text, expected, "/bin/debugger")
+
+        self.assertEqual(events(output), expected)
+        self.assertEqual(events("debugger> " + output), expected)
+        self.assertEqual(events("\x1b[32mdebugger> \x1b[0m" + output), expected)
+        self.assertNotEqual(events("other> " + output), expected)
+        self.assertNotEqual(events("prefix debugger> " + output), expected)
+        self.assertNotEqual(events(output.replace("Continuing simulation", "", 1)), expected)
+
+    def test_second_stop_must_suspend_even_if_full_run_matches(self):
+        case = "ch20/test_stop_suspends_each_call_and_resumes_same_tick"
+        text = "debugger> " + suite_results.expected_output(fixture(case))
+        full = subprocess.CompletedProcess([], 0, text, "")
+        partial = subprocess.CompletedProcess([], 0, "\n".join(text.splitlines()[:6]), "")
+        for second, status in ((partial, "pass"), (full, "fail")):
+            with mock.patch.object(run_ghost, "invoke", side_effect=[full, second]) as invoke:
+                self.assertEqual(run_ghost.run(fixture(case), "debugger", None, PROFILE)[0], status)
+            self.assertTrue(invoke.call_args.args[-1].endswith("quit\n"))
+
+    def test_control_notices_match_the_executed_call_and_diagnostic_level(self):
+        case = "ch20/test_control_diagnostic_argument_defaults_to_one"
+        test = fixture(case)
+        memory = "Peak resident memory: 1 MB\n"
+        cpu = "CPU time: 0.1 s\n"
+
+        def signature(level, line, stats="", time=17):
+            notice = f"$stop called at time {time} in top ({test.name}:{line})\n" if line else ""
+            result = subprocess.CompletedProcess([], 0, "", notice + stats)
+            return run_ghost.diagnostic_signature(result, "stop", test, level)
+
+        self.assertTrue(signature(None, 26)[0])
+        self.assertEqual(signature(None, 26), signature(1, 25))
+        self.assertFalse(signature(None, 25)[0])
+        self.assertFalse(signature(1, 26)[0])
+        self.assertFalse(signature(1, 25, time=18)[0])
+        self.assertTrue(signature(0, None)[0])
+        self.assertFalse(signature(0, 25)[0])
+        self.assertFalse(signature(1, 25, memory)[0])
+        self.assertFalse(signature(2, 25, cpu)[0])
+        self.assertTrue(signature(2, 25, memory + cpu)[0])
+
+    def test_control_diagnostics_run_without_suppressing_default_finish(self):
+        case = "ch20/test_control_diagnostic_argument_defaults_to_one"
+        test = fixture(case)
+        expected = suite_results.expected_output(test).splitlines()
+        profile = {**PROFILE, "arguments": ["--quiet-all", "--quiet"]}
+
+        def invoke(sim, settings, work, args, commands=None):
+            self.assertEqual(settings["arguments"], ["--quiet"])
+            self.assertNotIn("--quiet-all", args)
+            task = "stop" if commands else "finish"
+            output = ["debugger> " + expected[0], "Simulation time: 17 ns",
+                      "Continuing simulation", *expected[1:]] if commands else expected[:1]
+            line = 25 if commands else 22
+            level = next((a[-1] for a in args if a.startswith("+level=")), None)
+            if level is None:
+                line += 1
+            notice = "" if level == "0" else f"${task} called at time 17 ({test.name}:{line})\n"
+            if level == "2":
+                notice += "Peak resident memory: 1 MB\nCPU time: 0.1 s\n"
+            return subprocess.CompletedProcess([], 0, "\n".join(output), notice)
+
+        with mock.patch.object(run_ghost, "invoke", side_effect=invoke) as run:
+            self.assertEqual(run_ghost.run(test, "debugger", None, profile), ("pass", ""))
+        self.assertEqual(run.call_count, 8)
+        self.assertIn("--quiet-all", profile["arguments"])
 
     def test_other_simulator_expectation_is_not_applicable(self):
         case = "ch5/test_tool_system_function_raw_simulation_time"

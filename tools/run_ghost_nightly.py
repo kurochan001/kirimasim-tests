@@ -197,10 +197,13 @@ def run_precompiled(test, case, simulator, profile, work):
     return "pass", ""
 
 
-def control_events(stdout, expected):
+def control_events(stdout, expected, simulator):
     """Map debugger-specific markers to the public fixture's abstract records."""
     events = []
+    # With piped commands the prompt can share a line with the first $display.
+    prompt = Path(simulator).name + "> "
     for line in ANSI.sub("", stdout).splitlines():
+        line = line.removeprefix(prompt)
         if line.strip() in expected:
             events.append(line.strip())
         elif re.search(r"Simulation time:\s*(?:7|11|17)\s*ns\b", line):
@@ -215,35 +218,43 @@ def diagnostic_signature(result, task, test, level):
     """Check time, source location and level-two statistics, without publishing them."""
     raw = ANSI.sub("", result.stdout + "\n" + result.stderr)
     notices = [line for line in raw.splitlines() if re.search(r"\$" + task + r"\s+called", line)]
+    memory = bool(re.search(r"(?im)^\s*Peak resident memory:", raw))
+    cpu = bool(re.search(r"(?im)^\s*CPU time:", raw))
+    if memory != (level == 2) or cpu != (level == 2):
+        return False, None
     if level == 0:
-        return not notices and not re.search(r"(?im)^\s*(?:Peak resident memory|CPU time):", raw), None
+        return not notices, None
     if len(notices) != 1:
         return False, None
     notice = notices[0]
-    location = re.search(re.escape(test.name) + r":\d+\b", notice)
-    if not re.search(r"\b17\b", notice) or not location:
+    # Default and explicit level one must report their own, distinct call sites.
+    call = f"${task}" + (";" if level is None else "(level);")
+    sites = [i for i, line in enumerate(test.read_text(encoding="utf-8").splitlines(), 1)
+             if line.rstrip().endswith(call)]
+    location = re.search(r"(?<![\w.])" + re.escape(test.name) + r":(\d+)\b", notice)
+    if (not re.search(r"\btime\s+17\b", notice) or not location
+            or sites != [int(location[1])]):
         return False, None
-    stats = bool(re.search(r"(?im)^\s*Peak resident memory:", raw)
-                 and re.search(r"(?im)^\s*CPU time:", raw))
-    if stats != (level == 2):
-        return False, None
-    return True, notice.strip()
+    return True, (notice[:location.start(1)] + notice[location.end(1):]).strip()
 
 
 def run_control(test, case, simulator, profile, work):
     expected = expected_output(test).splitlines()
-    base = ["--quiet-all", str(test.resolve())]
+    base = [str(test.resolve())]
     if case.endswith("test_stop_suspends_each_call_and_resumes_same_tick"):
-        result = invoke(simulator, profile, work, ["--interactive", *base],
+        options = ["--interactive", "--quiet-all", *base]
+        result = invoke(simulator, profile, work, options,
                         "run 100ns\ntime\ncontinue\ntime\ncontinue\n")
-        if result.returncode or control_events(result.stdout, expected) != expected:
+        if result.returncode or control_events(result.stdout, expected, simulator) != expected:
             return "fail", "interactive stop/resume sequence differs"
         # Stop the debugger after the second pause without continuing.
-        partial = invoke(simulator, profile, work, ["--interactive", *base],
+        partial = invoke(simulator, profile, work, options,
                          "run 100ns\ntime\ncontinue\ntime\nquit\n")
-        if partial.returncode != 0 or control_events(partial.stdout, expected) != expected[:6]:
+        if partial.returncode != 0 or control_events(partial.stdout, expected, simulator) != expected[:6]:
             return "fail", "second stop did not suspend independently"
         return "pass", ""
+    # --quiet-all suppresses the default $finish notice we need to measure.
+    profile = {**profile, "arguments": [a for a in profile["arguments"] if a != "--quiet-all"]}
     for task in ("stop", "finish"):
         notices = {}
         for level in (None, 0, 1, 2):
@@ -255,7 +266,7 @@ def run_control(test, case, simulator, profile, work):
             result = invoke(simulator, profile, work, options, commands)
             want = ([expected[0], "17 ticks", "** Continue **", *expected[1:]]
                     if task == "stop" else expected[:1])
-            if result.returncode or control_events(result.stdout, expected) != want:
+            if result.returncode or control_events(result.stdout, expected, simulator) != want:
                 return "fail", "control diagnostic execution sequence differs"
             valid, notice = diagnostic_signature(result, task, test, level)
             if not valid:
