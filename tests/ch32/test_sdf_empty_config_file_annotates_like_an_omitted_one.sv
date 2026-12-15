@@ -1,6 +1,6 @@
 /*
 :name: test_sdf_empty_config_file_annotates_like_an_omitted_one
-:description: the config_file argument of $sdf_annotate is optional, and naming a configuration file that holds no directive annotates the same delays as leaving the argument out, for the default and each explicit mtm_spec, with and without scale arguments (IEEE 1800-2023 Section 32.9)
+:description: For a simulator that accepts an empty annotation configuration file, naming a configuration file that holds no directive annotates the same delays as leaving the argument out, for the default and each explicit mtm_spec, with and without scale arguments (IEEE 1800-2023 Section 32.9)
 :tags: ch32
 :type: simulation
 :lrm: 1800-2023 32.9 32.6
@@ -13,8 +13,8 @@
 // IEEE 1800-2023 §32.9: config_file is an optional character string argument
 // that names a configuration file, whose information can give detailed
 // control over the annotation. The standard does not define the grammar of
-// that file, so a portable test can name only a file without any directive;
-// the file then selects no control, and annotation follows the SDF file and
+// that file. This probe requires a simulator that accepts an empty file.
+// There are no directives, so annotation follows the SDF file and
 // the explicit arguments as when config_file is left out. The test pairs
 // each call that leaves config_file out with the same call naming an empty
 // file, each annotating its own wrapper (32.6). The SDF file gives the path
@@ -25,7 +25,9 @@
 // and FROM_MINIMUM gives 2*4; MAXIMUM with a log file gives 5. a rises at
 // 100, and the test prints how long each output took to follow. The
 // override of directives that a configuration file holds is not tested
-// here, because the standard leaves the file's grammar to the tool. Icarus
+// here, because the standard leaves the file's grammar to the tool.
+// test_sdf_explicit_arguments_without_config tests the same explicit
+// arguments with config_file omitted. Icarus
 // Verilog 13.0 uses only the first two arguments of $sdf_annotate, and
 // $sdf_annotate has no effect in Verilator.
 `timescale 1ns/1ns

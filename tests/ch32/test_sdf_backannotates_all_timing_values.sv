@@ -65,7 +65,7 @@ module test_sdf_backannotates_all_timing_values;
     $fdisplay(f, "(DELAYFILE (SDFVERSION \"3.0\") (TIMESCALE 1ns)");
     $fdisplay(f, "  (CELL (CELLTYPE \"sdf_map_cell\") (INSTANCE u)");
     $fdisplay(f, "    (DELAY (ABSOLUTE (IOPATH a y (7))))");
-    $fdisplay(f, "    (LABEL (ABSOLUTE (t 9)))");
+    $fdisplay(f, "    (LABEL (ABSOLUTE (t (9))))");
     $fdisplay(f, "    (TIMINGCHECK (SETUP d (posedge clk) (5))))");
     $fdisplay(f, "  (CELL (CELLTYPE \"test_sdf_backannotates_all_timing_values\") (INSTANCE)");
     $fdisplay(f, "    (DELAY (ABSOLUTE (INTERCONNECT src.o dst.i (6))))))");

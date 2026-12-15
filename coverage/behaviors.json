@@ -48476,9 +48476,9 @@
         {
           "test": "tests/ch6/test_parameter_and_specparam_override_mechanisms.sv",
           "observation": "ポートリストの無いセル（本体に parameter P=1, Q=2 と specparam S=3、初期に q=0、#20 の後 #S で q=1）を、順序リスト #(10)(u1)、名前 #(.Q(20))(u2)、defparam u3.P = 30(u3) で上書きし、u1 だけに時刻0で書いて読む SDF の LABEL (S 7) を注釈する。時刻1の 'u1: P=10 Q=2'、'u2: P=1 Q=20'、'u3: P=30 Q=2' と、specparam を使う手続き遅延の結果として q2 が 23、q1 が 20+7=27 で立ち上がる '23: q2 rises' と '27: q1 rises' を比べる。 区別: インスタンスのパラメータ値（順序・名前）や defparam で通常のパラメータを上書きしない実装では u1/u2/u3 の P/Q の行が既定値に変わる。SDF の LABEL で specparam を注釈しない（またはそれを使う式を再評価しない）実装では q1 も 23 で立ち上がり、'27: q1 rises' が '23: q1 rises' に変わる（Icarus Verilog 13.0 と 5.054 版 Verilator がそうなる）。",
-          "reviewed_on": "2026-11-14",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "416f0cee234f0ed55adee8076ff0ba021049f99bd74ad40fba2bc23f9c9c8212",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d8dd7e443b8f04b3a3e590fe08c0709a2b3be6df60c4093f0906d6fd5011db42",
           "evidence": [
             {
               "file": "tests/ch6/test_parameter_and_specparam_override_mechanisms.sv",
@@ -48490,7 +48490,7 @@
             },
             {
               "file": "tests/ch6/test_parameter_and_specparam_override_mechanisms.sv",
-              "contains": "$fdisplay(f, \"    (LABEL (ABSOLUTE (S 7)))))\");"
+              "contains": "$fdisplay(f, \"    (LABEL (ABSOLUTE (S (7))))))\");"
             },
             {
               "file": "tests/ch6/test_parameter_and_specparam_override_mechanisms.expected",
@@ -324669,9 +324669,9 @@
         {
           "test": "tests/ch28/test_illegal_resistive_pass_switch_vector_terminals.sv",
           "observation": "抵抗性スイッチのビット選択の対照側を置き、ベクトル全体を単一端子に渡した箇所で拒否されることを確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "76de5a388623902ce987d9b16972fa478f1ed1a89777e944f247868df2a03c24",
+          "inputs_sha256": "5762ecf685ac3827021ccfc5bfa3c11a8d4662551511af70c127b369bad62250",
           "evidence": [
             {
               "file": "tests/ch28/test_illegal_resistive_pass_switch_vector_terminals.sv",
@@ -324683,7 +324683,7 @@
             },
             {
               "file": "tests/ch28/test_illegal_resistive_pass_switch_vector_terminals.sv",
-              "contains": ":expected_stderr_regex: test_illegal_resistive_pass_switch_vector_terminals\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:width|scalar|bits|cannot connect|expects))"
+              "contains": ":expected_stderr_regex: test_illegal_resistive_pass_switch_vector_terminals\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:width|scalar|bits|\\bone bit\\b|cannot connect|expects))"
             }
           ]
         }
@@ -343916,9 +343916,9 @@
       "checks": [
         {
           "test": "tests/ch30/test_global_pulse_limit_sources.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "4f183b542c9c639f1a94a295ef43a7fcfb046474f05942b3a8704fff15a3ec2b",
+          "inputs_sha256": "13ef41a803f0b09810ee9f216c0375c6d660f0891356e470c534a3307f9a2bba",
           "evidence_profile": "ghost-pulse-option-reference",
           "observation": "既定の遅延、全体設定から求めた割合、パスのPATHPULSE指定、個別のSDF注釈でそれぞれ異なる遷移波形になることを照合する。",
           "evidence": [
@@ -344467,9 +344467,9 @@
       "checks": [
         {
           "test": "tests/ch30/test_global_pulse_limit_sources.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "4f183b542c9c639f1a94a295ef43a7fcfb046474f05942b3a8704fff15a3ec2b",
+          "inputs_sha256": "13ef41a803f0b09810ee9f216c0375c6d660f0891356e470c534a3307f9a2bba",
           "evidence_profile": "ghost-pulse-option-reference",
           "observation": "エラー率を棄却率より低くした入力で診断を確認し、補正した同率の限界値が二つの遅延パスの実測波形に反映されることを照合する。",
           "evidence": [
@@ -344532,9 +344532,9 @@
       "checks": [
         {
           "test": "tests/ch30/test_global_pulse_limit_sources.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "4f183b542c9c639f1a94a295ef43a7fcfb046474f05942b3a8704fff15a3ec2b",
+          "inputs_sha256": "13ef41a803f0b09810ee9f216c0375c6d660f0891356e470c534a3307f9a2bba",
           "evidence_profile": "ghost-pulse-option-reference",
           "observation": "両オプションで0と100を含む整数を受理し範囲外や小数を拒否することと、異なる上昇・下降遅延ごとに割合を適用した波形を照合する。",
           "evidence": [
@@ -344605,9 +344605,9 @@
       "checks": [
         {
           "test": "tests/ch30/test_global_pulse_limit_sources.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "4f183b542c9c639f1a94a295ef43a7fcfb046474f05942b3a8704fff15a3ec2b",
+          "inputs_sha256": "13ef41a803f0b09810ee9f216c0375c6d660f0891356e470c534a3307f9a2bba",
           "evidence_profile": "ghost-pulse-option-reference",
           "observation": "全体設定とパス個別の限界値が競合した場合に個別指定の波形が保たれ、全体設定を誤って優先した対照では波形が変わることを確認する。",
           "evidence": [
@@ -344663,9 +344663,9 @@
         {
           "test": "tests/ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions.sv",
           "observation": "既定値だけのパス、局所指定のみのパス、局所値を上下に上書きした二つのパスを同じ四つのパルスで駆動し、消失、不定、通過の区間を比較する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "551a9013da2eb6dfa913e1fc5fabc7ae54f3e047a2942bffea101a1982756507",
+          "inputs_sha256": "a53b9c280886f28c3cd775a64252358e0036a43d07ffa63a5222cc098ab647f5",
           "evidence": [
             {
               "file": "tests/ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions.sv",
@@ -352379,9 +352379,13 @@
           "test": "tests/ch31/test_negative_timing_adjusts_all_check_categories.sv",
           "observation": "二つの負のセットアップ限界で別々の信号に遅延を与え、九種類のチェックの通知時刻を、遅延と調整済み限界を明示した対照と四種類の刺激で比較する。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "e120399ad0f1b695bd3316f422a5ace91dfe841bf2f85b2f89114e7f7af66b9f",
+          "reviewed_on": "2026-12-16",
+          "inputs_sha256": "6b060ede012b700f73c6cbc249389f396fffa7a31915af64234a3cc48176bcd0",
           "evidence": [
+            {
+              "file": "tests/ch31/test_negative_timing_adjusts_all_check_categories.sv",
+              "contains": "phase_offset = lanes[0].native_check.first_reference == 29 ? 1 : 0;"
+            },
             {
               "file": "tests/ch31/test_negative_timing_adjusts_all_check_categories.sv",
               "contains": "$setup(posedge sample, posedge reference, BEFORE, n_setup);"
@@ -353495,9 +353499,9 @@
         {
           "test": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
           "observation": "SDF annotation of cell u writes an IOPATH delay of 7 for a to y, a LABEL value of 9 for specparam t, a SETUP limit of 5, and an INTERCONNECT delay of 6 from src.o to dst.i. The output shows u.t=9, u.y still 0 at 15 while v.y is 1, u.notif toggled while v.notif stays 0, and dst.i changing at 46. 区別: If any of the four annotated values were not replaced, the output would change: t would print 3, u.y would rise at 14 and be 1 at 15, u.notif would stay 0, or dst.i would change at 40.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "7a88049ee29b9e36238bd178bb64d868cd6a21e5786d3bc8f4fd6287d9dbd18a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "c456adfa928187190e865f35b54799226da0010821f2bba41dec346182ceba6f",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
@@ -353505,7 +353509,7 @@
             },
             {
               "file": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
-              "contains": "$fdisplay(f, \"    (LABEL (ABSOLUTE (t 9)))\");"
+              "contains": "$fdisplay(f, \"    (LABEL (ABSOLUTE (t (9))))\");"
             },
             {
               "file": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
@@ -353675,9 +353679,9 @@
         {
           "test": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
           "observation": "The SDF CELL has DELAY, LABEL and TIMINGCHECK sections. The output shows the DELAY value 7 in u.y, the LABEL value 9 in u.t, the TIMINGCHECK limit 5 in u.notif, and the DELAY INTERCONNECT value 6 in dst.i, while the unannotated cell v keeps 4, 3 and 2. 区別: If DELAY, LABEL or TIMINGCHECK mapped to the wrong declaration kind, the printed value would be v's source value (4, 3 or the setup limit 2), changing the corresponding line.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "7a88049ee29b9e36238bd178bb64d868cd6a21e5786d3bc8f4fd6287d9dbd18a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "c456adfa928187190e865f35b54799226da0010821f2bba41dec346182ceba6f",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
@@ -353689,7 +353693,7 @@
             },
             {
               "file": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
-              "contains": "$fdisplay(f, \"    (LABEL (ABSOLUTE (t 9)))\");"
+              "contains": "$fdisplay(f, \"    (LABEL (ABSOLUTE (t (9))))\");"
             },
             {
               "file": "tests/ch32/test_sdf_backannotates_all_timing_values.sv",
@@ -354216,9 +354220,9 @@
         {
           "test": "tests/ch32/test_sdf_pathpulse_constructs.sv",
           "observation": "条件付きパス if (s)/if (!s) (a => y) と無条件パス (a => z)（遅延10）を持つセルの u1 (s=1) と u0 (s=0) に SDF (PATHPULSE a y (2) (5)) と (PATHPULSE a z (2) (5)) を注釈。幅1除去、幅2〜4が x（50:x 52:0 など）、幅5・6通過となることを u1 y/z・u0 y/z の4行で比較している。 区別: PATHPULSE を条件付きパスへ適用しない誤実装では u1 y または u0 y が既定限界10のまま全パルスを除去し、無条件パスへ適用しない誤実装では u1 z・u0 z が同様に変わる。遅延を変えてしまう誤実装では時刻 50 などがずれる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "acdaaa4575cc23191f46c756d3f4f3292642dec4962d8a128e7b9fe99c11d63d",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7a1aaf9c7f2c023f8b9acda0e4efbbd09b1287350e80dbf13f367379e068c8bd",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
@@ -354230,7 +354234,7 @@
             },
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
-              "contains": "$fdisplay(f, \"    (DELAY (ABSOLUTE (PATHPULSE a y (2) (5)) (PATHPULSE a z (2) (5)))))\");"
+              "contains": "$fdisplay(f, \"    (DELAY (PATHPULSE a y (2) (5)) (PATHPULSE a z (2) (5))))\");"
             },
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
@@ -354272,17 +354276,17 @@
         {
           "test": "tests/ch32/test_sdf_pathpulse_constructs.sv",
           "observation": "同じセルの v1 (s=1) と v0 (s=0) に (PATHPULSEPERCENT a y (20) (50)) と a z を注釈し、遅延10の20%=2・50%=5 が限界になって、幅1除去、幅2〜4が x、幅5・6が通過することを v1 y/z・v0 y/z の4行で比較している。 区別: PATHPULSEPERCENT を無視する、条件付き/無条件のどちらかのパスに適用しない、あるいは百分率でなく絶対値 20/50 として扱う誤実装では、該当行が全パルス除去などに変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "acdaaa4575cc23191f46c756d3f4f3292642dec4962d8a128e7b9fe99c11d63d",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7a1aaf9c7f2c023f8b9acda0e4efbbd09b1287350e80dbf13f367379e068c8bd",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
-              "contains": "$fdisplay(f, \"    (DELAY (ABSOLUTE (PATHPULSEPERCENT a y (20) (50))\");"
+              "contains": "$fdisplay(f, \"    (DELAY (PATHPULSEPERCENT a y (20) (50))\");"
             },
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
-              "contains": "$fdisplay(f, \"      (PATHPULSEPERCENT a z (20) (50)))))\");"
+              "contains": "$fdisplay(f, \"      (PATHPULSEPERCENT a z (20) (50))))\");"
             },
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
@@ -354933,9 +354937,9 @@
         {
           "test": "tests/ch32/test_sdf_tchk_edge_condition_match.sv",
           "observation": "同じセルに修飾付き HOLD を注釈: (posedge c) は posedge のチェックだけ（qb: 12 / 空）、(COND en (posedge c)) も posedge だけ（qc）、(negedge c) は negedge だけ（qd: 空 / 22）、(COND en (negedge c)) は条件のない negedge チェックと一致せずどちらにも注釈されない（qe: 空 / 空）、(COND en c) は条件 en を持つ posedge チェックだけ（qf: 12 / 空）。 区別: SDF 側のエッジや条件を照合しない誤実装では qb〜qf のすべてが qa と同じ '12 / 22' になる。SDF にない修飾まで一致を求める誤実装では qb・qf の 12 が消え、条件の照合を誤ると qe に報告が現れる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "2c85ca930b8b6f90fe189d9bdc2739b2ef4539111b337716a4d52cd0ee7ae4a8",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dcb31a00ba9b96577682a9be423e4c79a937906389c2387ec3d1f33b0fdea4e1",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_tchk_edge_condition_match.sv",
@@ -354989,9 +354993,9 @@
         {
           "test": "tests/ch32/test_sdf_tchk_edge_condition_match.sv",
           "observation": "条件付き $hold(posedge c &&& en, d, 1, n_p) と条件なし $hold(negedge c, d, 1, n_n) を持つ qa に、エッジも条件もない (HOLD d c (4)) を注釈。両方の限界が4になり、立ち上がりの2後の d 変化で 12、立ち下がりの2後で 22 を報告する（'qa: posedge: 12 negedge: 22'）。 区別: 修飾のない SDF チェックを条件付き（またはエッジ付き）のチェックへ注釈しない誤実装では qa の posedge 欄（12）か negedge 欄（22）が空になる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "2c85ca930b8b6f90fe189d9bdc2739b2ef4539111b337716a4d52cd0ee7ae4a8",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dcb31a00ba9b96577682a9be423e4c79a937906389c2387ec3d1f33b0fdea4e1",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_tchk_edge_condition_match.sv",
@@ -355033,13 +355037,13 @@
         {
           "test": "tests/ch32/test_sdf_label_specparam.sv",
           "observation": "LABELがdqを2→7、dyを1→4とし、依存するprocedural delayとspecify pathの両方を実時刻27/14で検査する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "259ec7df6c72a3970f0b666e130e9fc4bf6461dc118c21e72f4c34d4e5e02366",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "32247faeb3d0e03bd70d47fd53e329969af8af4774f015e5bdb460aaabeb787d",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_label_specparam.sv",
-              "contains": "(dy 4)"
+              "contains": "(dy (4))"
             },
             {
               "file": "tests/ch32/test_sdf_label_specparam.expected",
@@ -355954,13 +355958,13 @@
         {
           "test": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
           "observation": "qe は PATHPULSE (2)(4) の後に IOPATH ((8) () ()) を受け、遅延は8になるが限界は 2/4 のまま: 幅1除去、幅2・3が 48:x 50:0 / 68:x 71:0、幅4以上が通過。qz は仕様遅延0（限界0）に IOPATH ((6) () ()) を受け、遅延6・限界0のまま全パルスが通過する。qe y / qz y 行で比較している。 区別: 空の括弧を省略値として扱い限界を新しい遅延の100%で上書きする誤実装では、qe が限界8で幅6以下をすべて除去し、qz が限界6で幅5以下を除去するので、両行とも変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd38fc4524270e2f06e7ab01d3b3eab1a03f62d0d90db65e9ce01336ae0c2178",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "0161c865181c019f83a4f6954e46a80600fd5c73e35e4308323bd8d99fc146aa",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
-              "contains": "$fdisplay(f, \"    (DELAY (ABSOLUTE (PATHPULSE a y (2) (4)) (IOPATH a y ((8) () ())))))\");"
+              "contains": "$fdisplay(f, \"    (DELAY (PATHPULSE a y (2) (4)) (ABSOLUTE (IOPATH a y ((8) () ())))))\");"
             },
             {
               "file": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
@@ -356115,9 +356119,9 @@
         {
           "test": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
           "observation": "遅延6の qi に SDF で PATHPULSE (3)(3) を与えた後、INCREMENT (() (-4) (-5)) で限界を負（-1, -2）にし、さらに INCREMENT (() (2) (3)) を加える。負の限界が0に補正されていれば最終限界は 2/3 で、幅1は除去、幅2は 46:x 48:0、幅3以上は通過することを qi y 行で比較している。 区別: 負の限界を0に補正しない誤実装では最終限界が 1/1 となり、幅1が 26:1 27:0、幅2が 46:1 48:0 として通過するので qi y 行が変わる。空の遅延 () により遅延が6のまま（出力が入力の6後）であることも同じ行で見える。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd38fc4524270e2f06e7ab01d3b3eab1a03f62d0d90db65e9ce01336ae0c2178",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "0161c865181c019f83a4f6954e46a80600fd5c73e35e4308323bd8d99fc146aa",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
@@ -356163,9 +356167,9 @@
         {
           "test": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
           "observation": "仕様遅延0のパスに SDF (IOPATH a y (6)) を注釈した qd に幅1〜6のパルスを入れ、幅5以下は除去（x も出ない）、幅6だけが 126:1 132:0 で通ることを qd y 行で比較している。注釈された遅延6の100%が reject・error の両限界になることを境界の両側で見ている。 区別: 注釈時に限界を更新しない（元の遅延0の限界0のまま）誤実装では全パルスが通過し、reject を100%未満にする誤実装では幅5以下の一部が x になり、error を100%超にする誤実装では幅6が x になる。いずれも qd y 行が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd38fc4524270e2f06e7ab01d3b3eab1a03f62d0d90db65e9ce01336ae0c2178",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "0161c865181c019f83a4f6954e46a80600fd5c73e35e4308323bd8d99fc146aa",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv",
@@ -356207,13 +356211,13 @@
         {
           "test": "tests/ch32/test_sdf_pathpulse_constructs.sv",
           "observation": "PATHPULSE・PATHPULSEPERCENT を注釈した u1/u0/v1/v0 の全出力で、パルスの出力時刻が仕様遅延10のまま（50, 70, 90, 110, 130）であることと、遅延6の ub に遅延より大きい (PATHPULSE a y (9) (10)) を与えても限界6と同じく幅5以下を除去し幅6（遅延と等しい）を 126:1 132:0 で通すことを比較している。 区別: PATHPULSE/PATHPULSEPERCENT で遅延まで変える誤実装（例: 限界値を遅延に入れる）では u/v 各行の時刻がずれる。遅延を超える限界をそのまま使う誤実装では、ub で 126 の入力変化を未成熟の出力予定と同時刻のパルスとして扱うと幅6が除去され、ub y 行が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "acdaaa4575cc23191f46c756d3f4f3292642dec4962d8a128e7b9fe99c11d63d",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7a1aaf9c7f2c023f8b9acda0e4efbbd09b1287350e80dbf13f367379e068c8bd",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
-              "contains": "$fdisplay(f, \"    (DELAY (ABSOLUTE (PATHPULSE a y (9) (10))))))\");"
+              "contains": "$fdisplay(f, \"    (DELAY (PATHPULSE a y (9) (10)))))\");"
             },
             {
               "file": "tests/ch32/test_sdf_pathpulse_constructs.sv",
@@ -359394,10 +359398,10 @@
       "checks": [
         {
           "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
-          "observation": "config_file を省略した呼出しと、指定を一つも書かない空の設定ファイルを名指した同じ呼出しを、既定の mtm_spec、MINIMUM、倍率付きの TYPICAL、FROM_MINIMUM 付きの MAXIMUM、ログファイル付きの MAXIMUM の5組で比べ、同じ遅延になることを確かめる。既定の TOOL_CONTROL の組は、値が三つ組のいずれかで、二つが等しいことだけを見る。§32.9 は設定ファイルの書式を定めていないため、設定ファイルが詳細な制御を選ぶ部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 設定ファイルの引数を位置として扱わない実装や、空の設定ファイルで注釈を変える実装では、組の値が食い違う。",
-          "reviewed_on": "2026-12-05",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48",
+          "observation": "config_file を省略した呼出しと、指定を一つも書かない空の設定ファイルを名指した同じ呼出しを、既定の mtm_spec、MINIMUM、倍率付きの TYPICAL、FROM_MINIMUM 付きの MAXIMUM、ログファイル付きの MAXIMUM の5組で比べ、同じ遅延になることを確かめる。既定の TOOL_CONTROL の組は、値が三つ組のいずれかで、二つが等しいことだけを見る。§32.9 は設定ファイルの書式を定めていないため、設定ファイルが詳細な制御を選ぶ部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 設定ファイルの引数を位置として扱わない実装や、空の設定ファイルで注釈を変える実装では、組の値が食い違う。 空の設定ファイルを受け付けるシミュレータを対象とする。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dcf38e626a4d08c7d1fbd7013e85678231d3c5ad420f66f08ccc790ae2ad2202",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
@@ -359656,10 +359660,10 @@
         },
         {
           "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
-          "observation": "空の設定ファイルを名指した呼出しでも、引数の倍率 2.0:3.0:4.0 が TYPICAL の 3 に掛かって 9 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の引数を捨てる実装では、9 と 3 が並ぶ。",
-          "reviewed_on": "2026-12-05",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48",
+          "observation": "空の設定ファイルを名指した呼出しでも、引数の倍率 2.0:3.0:4.0 が TYPICAL の 3 に掛かって 9 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の引数を捨てる実装では、9 と 3 が並ぶ。 空の設定ファイルを受け付けるシミュレータを対象とする。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dcf38e626a4d08c7d1fbd7013e85678231d3c5ad420f66f08ccc790ae2ad2202",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
@@ -359688,9 +359692,9 @@
             "tests/ch32/test_sdf_mtm_spec.sv",
             "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv"
           ],
-          "reviewed_on": "2026-12-05",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "observation": "三つの倍率を最小・標準・最大の各値に独立に掛けること、倍率を省略すると 1.0:1.0:1.0 として元の遅延が残ること、空の設定ファイルを名指しても引数の倍率が使われることを、三つのテストで確かめる。§32.9 は設定ファイルの書式を定めていないため、設定ファイルに書いた指定を引数が上書きする部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 倍率を一つだけ全値に掛ける、省略時に倍率を変える、または設定ファイルを名指すと引数を捨てる実装は、いずれかのテストで不合格になる。"
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "observation": "三つの倍率を最小・標準・最大の各値に独立に掛けること、倍率を省略すると 1.0:1.0:1.0 として元の遅延が残ること、空の設定ファイルを名指しても引数の倍率が使われることを、三つのテストで確かめる。§32.9 は設定ファイルの書式を定めていないため、設定ファイルに書いた指定を引数が上書きする部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 倍率を一つだけ全値に掛ける、省略時に倍率を変える、または設定ファイルを名指すと引数を捨てる実装は、いずれかのテストで不合格になる。 空のファイルを使う観測は、そのファイルを受け付ける処理系に限る。明示引数だけの対照は test_sdf_explicit_arguments_without_config で別に確認する。"
         }
       ]
     },
@@ -359738,10 +359742,10 @@
         },
         {
           "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
-          "observation": "空の設定ファイルを名指した呼出しでも、引数の FROM_MINIMUM が最小値 2 に MAXIMUM の倍率 4 を掛けて 8 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の種類の引数を捨てる実装では、8 と 20 が並ぶ。",
-          "reviewed_on": "2026-12-05",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "8f1cd5986af673281fd9b0a2e39edb9bd31c2f6ef5ec5897cd20fdbbcb544a48",
+          "observation": "空の設定ファイルを名指した呼出しでも、引数の FROM_MINIMUM が最小値 2 に MAXIMUM の倍率 4 を掛けて 8 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の種類の引数を捨てる実装では、8 と 20 が並ぶ。 空の設定ファイルを受け付けるシミュレータを対象とする。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dcf38e626a4d08c7d1fbd7013e85678231d3c5ad420f66f08ccc790ae2ad2202",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
@@ -359769,9 +359773,9 @@
             "tests/ch32/test_sdf_scale_type_members.sv",
             "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv"
           ],
-          "reviewed_on": "2026-12-05",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "observation": "FROM_MTM・FROM_MINIMUM・FROM_TYPICAL・FROM_MAXIMUM のすべての選択を最小・標準・最大の注釈と組み合わせ、空の設定ファイルを名指しても引数の選択が使われることを、二つのテストで確かめる。§32.9 は設定ファイルの書式を定めていないため、設定ファイルの SCALE_TYPEを引数が上書きする部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 倍率の種類を無視する、または設定ファイルを名指すと引数を捨てる実装は、どちらかのテストで不合格になる。"
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "observation": "FROM_MTM・FROM_MINIMUM・FROM_TYPICAL・FROM_MAXIMUM のすべての選択を最小・標準・最大の注釈と組み合わせ、空の設定ファイルを名指しても引数の選択が使われることを、二つのテストで確かめる。§32.9 は設定ファイルの書式を定めていないため、設定ファイルの SCALE_TYPEを引数が上書きする部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 倍率の種類を無視する、または設定ファイルを名指すと引数を捨てる実装は、どちらかのテストで不合格になる。 空のファイルを使う観測は、そのファイルを受け付ける処理系に限る。明示引数だけの対照は test_sdf_explicit_arguments_without_config で別に確認する。"
         }
       ]
     },
@@ -406017,58 +406021,7 @@
       "acceptance": "37.9 defines a one-to-many relation from program to interface, using the untagged interface access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.",
       "source_note": "IEEE 1800-2023 37.9; complete own-body source review, blocks B002, B003, B004, B005, B006, B007, B008. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
-      "checks": [
-        {
-          "test": "tests/ch37/test_vpi_interface_ownership.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "c54fc276eab5105540eff9bdaa6f48e6247cf9ae255b58951990ed368885b887",
-          "observation": "二つのプログラムでそれぞれの単体インターフェースだけを列挙し、もう一方の単体と接続した物理インターフェースを含まないことを照合する。",
-          "evidence": [
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_program left_program(physical), right_program(physical);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_link left_scalar(a, b), right_scalar(a, control_b), physical(a, b);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.expected",
-              "contains": "left scalar children=0 match=0 owner=0 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "left scalar children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "right scalar children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "show_children(\"left\", vpiInterface"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "vpi_iterate(kind, program)"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "controls += same(object, physical);"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seed.cpp",
-              "contains": "program->addChild(object);"
-            },
-            {
-              "file": "tools/run_vpi_interface_ownership.py",
-              "contains": "\"seeded\": trace(model)"
-            }
-          ],
-          "evidence_profile": "ghost-interface-ownership-reference"
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "37.9",
@@ -406082,7 +406035,8 @@
             "B008"
           ]
         }
-      ]
+      ],
+      "interpretation_issue": "kirimasim-tests#137"
     },
     {
       "id": "SV2023-37.9-EXTRACT-DIAGRAM-011",
@@ -406092,58 +406046,7 @@
       "acceptance": "37.9 defines a one-to-one relation from interface to program, using tag vpiInstance; traverse with vpi_handle and the stated special-case constraints.",
       "source_note": "IEEE 1800-2023 37.9; complete own-body source review, blocks B002, B003, B004, B005, B006, B007, B008. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
-      "checks": [
-        {
-          "test": "tests/ch37/test_vpi_interface_ownership.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "c54fc276eab5105540eff9bdaa6f48e6247cf9ae255b58951990ed368885b887",
-          "observation": "各単体インターフェースから元のプログラムへ戻り、接続された対照用の物理インターフェースはモジュールを返すことを照合する。",
-          "evidence": [
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_program left_program(physical), right_program(physical);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_link left_scalar(a, b), right_scalar(a, control_b), physical(a, b);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.expected",
-              "contains": "left scalar children=0 match=0 owner=0 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "left scalar children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "right scalar children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "phase seeded controls module=1/1 members=1/1 path-parents=1/1"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "owner += same(from(vpiInstance, object), program);"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "same(from(vpiInstance, d->physical), d->top)"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seed.cpp",
-              "contains": "program->addChild(object);"
-            },
-            {
-              "file": "tools/run_vpi_interface_ownership.py",
-              "contains": "\"seeded\": trace(model)"
-            }
-          ],
-          "evidence_profile": "ghost-interface-ownership-reference"
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "37.9",
@@ -406157,7 +406060,8 @@
             "B008"
           ]
         }
-      ]
+      ],
+      "interpretation_issue": "kirimasim-tests#137"
     },
     {
       "id": "SV2023-37.9-EXTRACT-DIAGRAM-012",
@@ -406167,62 +406071,7 @@
       "acceptance": "37.9 defines a one-to-many relation from program to interface array, using the untagged interface array access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.",
       "source_note": "IEEE 1800-2023 37.9; complete own-body source review, blocks B002, B003, B004, B005, B006, B007, B008. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
-      "checks": [
-        {
-          "test": "tests/ch37/test_vpi_interface_ownership.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "c54fc276eab5105540eff9bdaa6f48e6247cf9ae255b58951990ed368885b887",
-          "observation": "各プログラムに属するインターフェース配列を列挙し、別の配列を混ぜず、添字から同じ二要素を取得できることを照合する。",
-          "evidence": [
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_program left_program(physical), right_program(physical);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_link left_array[2](a, b), right_array[2](a, control_b), physical_array[2](a, b);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.expected",
-              "contains": "left array children=0 match=0 owner=0 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "left array children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "right array children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "phase seeded controls module=1/1 members=1/1 path-parents=1/1"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "show_children(\"left\", vpiInterfaceArray"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "vpi_iterate(kind, program)"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "same(second, before[1])"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seed.cpp",
-              "contains": "object->setFullName(elaborated_name);"
-            },
-            {
-              "file": "tools/run_vpi_interface_ownership.py",
-              "contains": "\"seeded\": trace(model)"
-            }
-          ],
-          "evidence_profile": "ghost-interface-ownership-reference"
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "37.9",
@@ -406236,7 +406085,8 @@
             "B008"
           ]
         }
-      ]
+      ],
+      "interpretation_issue": "kirimasim-tests#137"
     },
     {
       "id": "SV2023-37.9-EXTRACT-DIAGRAM-013",
@@ -406246,62 +406096,7 @@
       "acceptance": "37.9 defines a one-to-one relation from interface array to program, using tag vpiInstance; traverse with vpi_handle and the stated special-case constraints.",
       "source_note": "IEEE 1800-2023 37.9; complete own-body source review, blocks B002, B003, B004, B005, B006, B007, B008. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
-      "checks": [
-        {
-          "test": "tests/ch37/test_vpi_interface_ownership.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "c54fc276eab5105540eff9bdaa6f48e6247cf9ae255b58951990ed368885b887",
-          "observation": "各インターフェース配列から実際に割り当てたプログラムへ戻り、対照用の配列からはモジュールへ戻ることを照合する。",
-          "evidence": [
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_program left_program(physical), right_program(physical);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.sv",
-              "contains": "owner_link left_array[2](a, b), right_array[2](a, control_b), physical_array[2](a, b);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_interface_ownership.expected",
-              "contains": "left array children=0 match=0 owner=0 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "left array children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "right array children=1 match=1 owner=1 sibling=0 physical=0"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seeded.expected",
-              "contains": "phase seeded controls module=1/1 members=1/1 path-parents=1/1"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "show_children(\"right\", vpiInterfaceArray"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "owner += same(from(vpiInstance, object), program);"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/client.c",
-              "contains": "same(from(vpiInstance, d->physical_array), d->top)"
-            },
-            {
-              "file": "tests/ch37/vpi_interface_ownership/seed.cpp",
-              "contains": "program->addChild(object);"
-            },
-            {
-              "file": "tools/run_vpi_interface_ownership.py",
-              "contains": "\"seeded\": trace(model)"
-            }
-          ],
-          "evidence_profile": "ghost-interface-ownership-reference"
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "37.9",
@@ -406315,7 +406110,8 @@
             "B008"
           ]
         }
-      ]
+      ],
+      "interpretation_issue": "kirimasim-tests#137"
     },
     {
       "id": "SV2023-37.9-EXTRACT-DIAGRAM-014",

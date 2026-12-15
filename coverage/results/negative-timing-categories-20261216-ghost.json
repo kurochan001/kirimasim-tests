@@ -1,0 +1,19 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build f0160ea38840",
+ "tests": {
+  "ch31/test_negative_timing_adjusts_all_check_categories": {
+   "status": "pass",
+   "inputs_sha256": "6b060ede012b700f73c6cbc249389f396fffa7a31915af64234a3cc48176bcd0"
+  }
+ },
+ "generated_at": "2026-12-15T15:21:01.325345+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "f0160ea38840a73c15436cb4789e2e2bede4ea8a41effe54ac3979fb4f9686d0",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": true
+ }
+}

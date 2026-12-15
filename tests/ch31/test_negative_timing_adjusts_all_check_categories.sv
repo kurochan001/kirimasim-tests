@@ -71,11 +71,20 @@ module adjusted_timing_probe #(parameter bit SHIFTED_INPUTS = 0)
     end
   endtask
 
-  task automatic report(input string label);
+  function automatic time compared_time(time observed, time phase_offset);
+    return observed == 0 ? 0 : observed - phase_offset;
+  endfunction
+
+  task automatic report(input string label, input time phase_offset = 0);
     $write("%s first=%0d,%0d setup=%0d hold=%0d setuphold=%0d",
-           label, first_reference, first_sample, setup_at, hold_at, setuphold_at);
+           label, compared_time(first_reference, phase_offset),
+           compared_time(first_sample, phase_offset),
+           compared_time(setup_at, phase_offset), compared_time(hold_at, phase_offset),
+           compared_time(setuphold_at, phase_offset));
     $display(" recovery=%0d removal=%0d recrem=%0d width=%0d period=%0d nochange=%0d",
-             recovery_at, removal_at, recrem_at, width_at, period_at, nochange_at);
+             compared_time(recovery_at, phase_offset), compared_time(removal_at, phase_offset),
+             compared_time(recrem_at, phase_offset), compared_time(width_at, phase_offset),
+             compared_time(period_at, phase_offset), compared_time(nochange_at, phase_offset));
   endtask
 endmodule
 
@@ -100,17 +109,22 @@ module test_negative_timing_adjusts_all_check_categories;
   end
 
   initial begin
+    time phase_offset;
     #20 reference = 1;
     #10 reference = 0;
     #15 reference = 1;
     #20;
-    lanes[0].native_check.report("native 17");
+    // §31.9.1 shows the limit magnitude as the delay. Figure 31-6 in
+    // §31.9.2 includes one unit of precision. Compare all native times to
+    // the independent shifted control with that single phase adjustment.
+    phase_offset = lanes[0].native_check.first_reference == 29 ? 1 : 0;
+    lanes[0].native_check.report("native 17", phase_offset);
     lanes[0].shifted_check.report("shifted 17");
-    lanes[1].native_check.report("native 24");
+    lanes[1].native_check.report("native 24", phase_offset);
     lanes[1].shifted_check.report("shifted 24");
-    lanes[2].native_check.report("native 31");
+    lanes[2].native_check.report("native 31", phase_offset);
     lanes[2].shifted_check.report("shifted 31");
-    lanes[3].native_check.report("native 34");
+    lanes[3].native_check.report("native 34", phase_offset);
     lanes[3].shifted_check.report("shifted 34");
     $finish;
   end

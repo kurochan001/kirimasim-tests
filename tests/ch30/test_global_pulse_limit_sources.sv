@@ -61,7 +61,7 @@ module test_global_pulse_limit_sources;
     if (!fd) $fatal(1, "cannot create pulse annotation");
     $fdisplay(fd, "(DELAYFILE (SDFVERSION \"3.0\") (TIMESCALE 1ns)");
     $fdisplay(fd, "(CELL (CELLTYPE \"global_pulse_fast\") (INSTANCE sdf_limits)");
-    $fdisplay(fd, "(DELAY (ABSOLUTE (PATHPULSE a y (1) (5))))))");
+    $fdisplay(fd, "(DELAY (PATHPULSE a y (1) (5)))))");
     $fclose(fd);
     $sdf_annotate("individual_pulse.sdf");
 

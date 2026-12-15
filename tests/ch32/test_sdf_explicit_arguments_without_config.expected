@@ -1,0 +1,5 @@
+default mtm_spec: member of the triple 1
+MINIMUM: 2
+TYPICAL, factors: 9
+MAXIMUM, FROM_MINIMUM: 8
+MAXIMUM, log file: 5

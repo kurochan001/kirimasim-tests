@@ -58,6 +58,7 @@
 | メタモルフィック検査 | [日本語](metamorphic.md) | [English](metamorphic.en.md) |
 | インターフェース内の specify と VPI | [日本語](vpi-interface-specify-interpretation.md) | [English](vpi-interface-specify-interpretation.en.md) |
 | program のインターフェースポートと VPI | [日本語](vpi-program-interface-port-interpretation.md) | [English](vpi-program-interface-port-interpretation.en.md) |
+| 注釈テストが使う SDF の文法 | [日本語](sdf-annotation-grammar.md) | [English](sdf-annotation-grammar.en.md) |
 | コントリビューター行動規範 | [日本語](../CODE_OF_CONDUCT.ja.md) | [English](../CODE_OF_CONDUCT.md) |
 | セキュリティポリシー | [日本語](../SECURITY.ja.md) | [English](../SECURITY.md) |
 | 2026-12-07 のハンドオフ：docs/ の整理 | [日本語](notes/claude-code-handoff-2026-12-07.ja.md) | [English](notes/claude-code-handoff-2026-12-07.md) |

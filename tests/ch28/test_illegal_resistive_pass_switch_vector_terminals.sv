@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the bad switch connects whole vectors to single bidirectional terminals
-:expected_stderr_regex: test_illegal_resistive_pass_switch_vector_terminals\.sv:18:(?:\d+:)?[^\n]*(?i:(?:width|scalar|bits|cannot connect|expects))
+:expected_stderr_regex: test_illegal_resistive_pass_switch_vector_terminals\.sv:18:(?:\d+:)?[^\n]*(?i:(?:width|scalar|bits|\bone bit\b|cannot connect|expects))
 */
 module test_illegal_resistive_pass_switch_vector_terminals;
   wire [1:0] left, right;

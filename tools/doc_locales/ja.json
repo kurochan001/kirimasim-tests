@@ -26814,6 +26814,11 @@
     "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is weak in assert property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがassert propertyでは弱いことを、独立したZXQPH1QXZの参照と比較して確かめる",
     "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is weak in assume property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがassume propertyでは弱いことを、独立したZXQPH1QXZの参照と比較して確かめる",
     "ZXQPH0QXZ checks that a sequence used as a property without strong or weak is strong in cover property, against an independent ZXQPH1QXZ reference": "ZXQPH0QXZで、strongもweakも付けずにプロパティとして使うシーケンスがcover propertyでは強いことを、独立したZXQPH1QXZの参照と比較して確かめる",
-    "Cycle delays and synchronous drives inside procedural statements, started at and between clocking events": "手続き文の中のサイクル遅延と同期ドライブを、クロッキングブロックのイベントの後とエッジの間から始める"
+    "Cycle delays and synchronous drives inside procedural statements, started at and between clocking events": "手続き文の中のサイクル遅延と同期ドライブを、クロッキングブロックのイベントの後とエッジの間から始める",
+    "A ZXQPH0QXZ entry delays a net-to-net input connection without delaying its driver or another load": "ZXQPH0QXZ はネット間の入力ポート接続に遅延を注釈し、駆動元や他の負荷の遅延は変えない",
+    "A ZXQPH0QXZ entry of an ZXQPH1QXZ file annotates an interconnect delay to an input port, so the port and what follows it see the change later than the variable that drives it": "ZXQPH1QXZ ファイルの ZXQPH0QXZ は入力ポートへの接続遅延を注釈する。ポートとその先の信号は、駆動元の変数より遅れて変化する",
+    "An ZXQPH0QXZ parser diagnoses a ZXQPH1QXZ entry nested inside ZXQPH2QXZ ( ZXQPH3QXZ ZXQPH4QXZ Annex ZXQPH5QXZ )": "ZXQPH0QXZ パーサーは ZXQPH2QXZ に入れ子にした ZXQPH1QXZ を診断する（ZXQPH3QXZ ZXQPH4QXZ 附属書 ZXQPH5QXZ）",
+    "For a simulator that accepts an empty annotation configuration file, naming a configuration file that holds no directive annotates the same delays as leaving the argument out, for the default and each explicit ZXQPH0QXZ , with and without scale arguments": "空の注釈設定ファイルを受け付ける処理系では、既定または明示した ZXQPH0QXZ と倍率の指定の有無にかかわらず、空ファイルの指定と設定ファイルの省略で同じ遅延が注釈される",
+    "With ZXQPH0QXZ omitted, ZXQPH1QXZ applies default and explicit ZXQPH2QXZ choices, scale factors and scale type, including a call with a log file": "ZXQPH0QXZ を省略した ZXQPH1QXZ は、ログファイルを指定する呼び出しも含め、既定または明示した ZXQPH2QXZ、倍率、倍率の種類を適用する"
   }
 }

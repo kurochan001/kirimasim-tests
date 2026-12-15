@@ -25576,6 +25576,17 @@
     "automaticなtaskの引数をサイクル遅延と同期ドライブの右辺の##(式)に使い、呼出しごとの値で待つことを確かめる。": "Use an argument of an automatic task in a cycle delay and in ##(expression) on the right side of a synchronous drive, and check that each call waits by its own value.",
     "begin-endとfork-joinの中のサイクル遅延が、エッジの間では## ZXQPH0QXZ でも次のイベントまで待ち、イベントの後では待たないことを確かめる。": "Check that a cycle delay inside begin-end and fork-join waits until the next event between edges, even ## ZXQPH0QXZ , and does not wait after the event.",
     "forとrepeatの繰返しの中で、ループ変数か繰返しで更新する変数を##(式)と同期ドライブの右辺の##(式)に使い、待つサイクル数と成熟時刻を確かめる。": "Inside for and repeat loops, use the loop variable or a variable updated in each iteration in ##(expression) and in ##(expression) on the right side of a synchronous drive, and check the cycles waited and the maturing times.",
-    "同期ドライブがRe- ZXQPH0QXZ 領域で更新し、同じ領域で成熟した ZXQPH1QXZ つのドライブは最後の値だけを駆動することと、出力スキューで後の時刻に更新することを確かめる。": "Check that a synchronous drive updates in the Re- ZXQPH0QXZ region, that of ZXQPH1QXZ drives maturing in the same region only the last value is driven, and that an output skew moves the update to a later time."
+    "同期ドライブがRe- ZXQPH0QXZ 領域で更新し、同じ領域で成熟した ZXQPH1QXZ つのドライブは最後の値だけを駆動することと、出力スキューで後の時刻に更新することを確かめる。": "Check that a synchronous drive updates in the Re- ZXQPH0QXZ region, that of ZXQPH1QXZ drives maturing in the same region only the last value is driven, and that an output skew moves the update to a later time.",
+    "全規格の要求台帳に対する暫定値": "Provisional values for the full standard requirement registry",
+    "意味の重複整理前の値で、以下の確定値とは区別します。": "These provisional figures precede the review for semantic duplicates.",
+    "未解決の解釈: ZXQPH0QXZ （対応承認・節完了を保留）。": "Unresolved interpretation: ZXQPH0QXZ (mapping approval and section completion are on hold).",
+    "登録件数は、意味的に重複のない全規格要求数を確定した値ではありません。": "The registry count is provisional until the full set of semantically distinct requirements is established.",
+    "登録単位は要求の出現箇所・条件・初期の観測ケースであり、意味の重複整理前の暫定値です。": "Entries represent occurrences, conditions, and initial observations. The figures remain provisional until semantic duplicates are reviewed.",
+    "空の設定ファイルを受け付けるシミュレータを対象とする。": "Applies to simulators that accept an empty configuration file.",
+    "要求カバレッジ（テスト設計）: 未確定。": "Requirement coverage (test design): pending.",
+    "要求カバレッジ（テスト設計）: 未確定（資料確認済み。": "Requirement coverage (test design): pending (source reviewed.",
+    "規格要求の実行確認率: 未確定。": "Execution coverage of standard requirements: pending.",
+    "解釈保留と要求の重複整理が残る）。": "Interpretation questions and semantic duplicate review remain open).",
+    "資料確認、保留解釈の解決、要求単位の重複整理、分母のレビューを経て確定します。": "Final figures require source review, resolution of interpretation questions, semantic duplicate review, and approval of the denominator."
   }
 }

@@ -1,0 +1,17 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch31/test_negative_timing_adjusts_all_check_categories": {
+   "status": "pass",
+   "inputs_sha256": "6b060ede012b700f73c6cbc249389f396fffa7a31915af64234a3cc48176bcd0"
+  }
+ },
+ "generated_at": "2026-12-15T15:34:43.344807+00:00",
+ "runner_sha256": "4cd95f5d0f8fd8a866d71c0a2d4bf6004f9434ac3acf745166449e634b8d5c56",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": true
+ }
+}

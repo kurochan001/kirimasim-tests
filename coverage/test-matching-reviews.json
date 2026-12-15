@@ -29532,9 +29532,9 @@
     },
     {
       "test": "tests/ch32/test_sdf_label_specparam.sv",
-      "inputs_sha256": "259ec7df6c72a3970f0b666e130e9fc4bf6461dc118c21e72f4c34d4e5e02366",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "32247faeb3d0e03bd70d47fd53e329969af8af4774f015e5bdb460aaabeb787d",
+      "reviewed_on": "2026-12-16",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -29543,8 +29543,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "SDF の LABEL が dq=7/dy=4 を注釈して遅延が変わることは観測するが、defparam やインスタンスのパラメータ値で specparam を変更しようとして拒否されることは観測していない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_label_specparam.sv",
@@ -56148,8 +56148,8 @@
     },
     {
       "test": "tests/ch28/test_illegal_resistive_pass_switch_vector_terminals.sv",
-      "inputs_sha256": "76de5a388623902ce987d9b16972fa478f1ed1a89777e944f247868df2a03c24",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "5762ecf685ac3827021ccfc5bfa3c11a8d4662551511af70c127b369bad62250",
+      "reviewed_on": "2026-12-16",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -56159,7 +56159,7 @@
           ],
           "disposition": "partial_observation",
           "explanation": "抵抗性端子に同じ幅のベクトル全体をつなぐと拒否される。ユーザー定義ネット型どうしの互換性はこのテストでは検証しない。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
           "evidence": [
             {
@@ -56172,7 +56172,7 @@
             },
             {
               "file": "tests/ch28/test_illegal_resistive_pass_switch_vector_terminals.sv",
-              "contains": ":expected_stderr_regex: test_illegal_resistive_pass_switch_vector_terminals\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:width|scalar|bits|cannot connect|expects))"
+              "contains": ":expected_stderr_regex: test_illegal_resistive_pass_switch_vector_terminals\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:width|scalar|bits|\\bone bit\\b|cannot connect|expects))"
             }
           ]
         }

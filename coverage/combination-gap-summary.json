@@ -954,6 +954,243 @@
       "source": "coverage/combination-results/issue21-20261112-verilator5.052-seed73.json"
     },
     {
+      "simulator": "kirimasim",
+      "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
+      "generated_at": "2026-12-15T15:34:43.344807+00:00",
+      "provenance_problem": "",
+      "statuses": {
+        "pass": 70,
+        "fail": 0,
+        "known": 0,
+        "unsupported": 18,
+        "stale": 0,
+        "not_run": 0
+      },
+      "groups": {
+        "E01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 2,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E02": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 2,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E03": {
+          "statuses": {
+            "pass": 1,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "E04": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 2,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E05": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 2,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E06": {
+          "statuses": {
+            "pass": 2,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "N01": {
+          "statuses": {
+            "pass": 2,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "N02": {
+          "statuses": {
+            "pass": 4,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "N03": {
+          "statuses": {
+            "pass": 4,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "N04": {
+          "statuses": {
+            "pass": 2,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "A01": {
+          "statuses": {
+            "pass": 1,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "A02": {
+          "statuses": {
+            "pass": 3,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "A03": {
+          "statuses": {
+            "pass": 1,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "A04": {
+          "statuses": {
+            "pass": 4,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "S01": {
+          "statuses": {
+            "pass": 8,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "S02": {
+          "statuses": {
+            "pass": 5,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 2,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "F01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 3,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "F02": {
+          "statuses": {
+            "pass": 2,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        },
+        "H01": {
+          "statuses": {
+            "pass": 4,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 4,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "U01": {
+          "statuses": {
+            "pass": 18,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 0,
+            "not_run": 0
+          },
+          "complete": true
+        }
+      },
+      "source": "coverage/combination-results/issue21-20261216-kirimasim-1980a56b.json"
+    },
+    {
       "simulator": "icarus",
       "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
       "generated_at": "2026-10-30T00:40:13.297515+00:00",

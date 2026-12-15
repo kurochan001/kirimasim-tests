@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "fa408170e01bcf6393aa9b01960f1be8ffcb09110724aa9b67caf52eeadca89d",
-        "ja": "cf9ac0c3d639b0079ac3667be18471965a6c6fa0fd54993b075d825ea2e1b447"
+        "en": "1a4a047c4acd133bbd653b3ee158137c40693643ad67d4de1f33333f4e606719",
+        "ja": "f56406c62a08ba919013cf2087268b48339f0d93edf401d9d833de04cef45c38"
       }
     },
     {
@@ -374,8 +374,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "74664d214c08e03590e12b0f7cd897c08541d9c381e27ff41a3279ac174b8669",
-        "ja": "560fcb3617406703b857beafdf686a90d3ae51bc8d9741130b86b1381f08c624"
+        "en": "7f9c814657f20895f9caf6f0927ad48f9722e7407c5e4dc622d91eecd8afbb88",
+        "ja": "24749f369493485c0fbbfe23962141fb7b08fede7e02dbf4ca13028c519260ed"
       }
     },
     {
@@ -659,8 +659,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "b4d2c2b5e3dbfcee7fa51d43240851908137f54b1b8fe0e6664d2e894a6aee81",
-        "ja": "15f83073517e4f022e3d1533f9d6bef6772e9f06a929fde27858d1a8941ae806"
+        "en": "741f9fcd0a4aa25a158247de3850c8a9e26cfd51264ab43da4dd607ca5a28c60",
+        "ja": "f0cb3d8878cdd438c5f003233de3bee7be5268b4c4fdae273967fe6da8b614ed"
       }
     },
     {
@@ -1476,8 +1476,19 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "f4270b8280b568e4879c164e47ceb998dda481e5e75e40f7c97cd391c588c801",
-        "ja": "1a8e47bcd095f1083cc7a7375eb2f10d7c092a1d0691df9c4bd460ec34a290cc"
+        "en": "91972f32601b338c84c0a3c20c063d4966f119d58e6f33296ebfc5fd45c25f25",
+        "ja": "398e82e50b6e5b8a04de06b579e818fd03f4fe63ddb9c00b5a09e220592084c7"
+      }
+    },
+    {
+      "ja": "docs/sdf-annotation-grammar.md",
+      "en": "docs/sdf-annotation-grammar.en.md",
+      "source": "docs/sdf-annotation-grammar.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "8f360eaa8c01c4900c7c95a92931837bb625a2d2961c34a10028b349e47b2382",
+        "ja": "7df5978fd41c8ad3933e009e2af2ad62dd1d89a3e26828952ed1f4f2bc19ea16"
       }
     },
     {

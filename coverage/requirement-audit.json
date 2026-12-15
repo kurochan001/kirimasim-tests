@@ -83422,7 +83422,7 @@
       }
     },
     "37.9": {
-      "state": "complete",
+      "state": "in_progress",
       "source_sha256": "16eb3f90fa6725d37ef7c321b1e9f70ce63b4c606947b562ed90621eb128a742",
       "reviewer": "Codex (AI); source reviewed, no independent human approval implied",
       "reviewed_on": "2026-10-22",

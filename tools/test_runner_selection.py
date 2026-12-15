@@ -167,6 +167,33 @@ class KirimasimClassificationTests(unittest.TestCase):
                                        stderr="error: unsupported: later\n", code=2),
                          ("unsupported", "later"))
 
+    def test_sdf_capability_diagnostics_are_scoped_to_the_probe(self):
+        label_warning = ("label.sdf:3:18: warning: LABEL D: specparams are not annotated "
+                         "(IEEE 1800-2023 32.4.3) [test @ 0ns]\n")
+        parse_error = "label.sdf:3:18: error: expected a delay value\n"
+        config_error = ('{test}:1: error: $sdf_annotate: config_file "empty_config.cfg": '
+                        'kirimasim reads no configuration file '
+                        '[test_sdf_empty_config_file_annotates_like_an_omitted_one @ 0ns]\n')
+        port_warning = ("test_sdf_port_delay.sdf:4:7: warning: PORT u2.i: "
+                        "test_sdf_port_delay.u2 has no load point i: only an input port between nets "
+                        "with no driver inside is one (IEEE 1800-2023 32.4.4); not annotated\n")
+        for case, code, stderr, status in (
+                ("ch32/test_sdf_label_specparam", 0, label_warning, "unsupported"),
+                ("ch32/test_sdf_label_specparam", 2, label_warning + parse_error, "fail"),
+                ("ch32/test_sdf_label_specparam", 2, parse_error, "fail"),
+                ("ch32/test_sdf_iopath_absolute", 0, label_warning, "fail"),
+                ("ch32/test_sdf_port_delay", 0, port_warning, "unsupported"),
+                ("ch32/test_sdf_port_delay", 0,
+                 port_warning.replace("input port", "input or inout port"), "unsupported"),
+                ("ch32/test_sdf_port_delay_net_to_net", 0, port_warning, "fail"),
+                ("ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one",
+                 2, config_error, "unsupported"),
+                ("ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one",
+                 2, config_error + parse_error, "fail")):
+            with self.subTest(case=case, stderr=stderr):
+                test = run_kirimasim.ROOT / "tests" / (case + ".sv")
+                self.assertEqual(self.run_test(test, code=code, stderr=stderr)[0], status)
+
     def test_negative_timing_tests_are_unsupported_without_running(self):
         enabled = self.make_test("test_negative", ":expected_stdout: value\n"
                                  ":negative_timing: enabled")

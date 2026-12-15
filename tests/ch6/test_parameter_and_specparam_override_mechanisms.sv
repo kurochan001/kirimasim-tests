@@ -55,7 +55,7 @@ module test_parameter_and_specparam_override_mechanisms;
     $fdisplay(f, "(DELAYFILE (SDFVERSION \"3.0\") (TIMESCALE 1ns)");
     $fdisplay(f, "  (CELL (CELLTYPE \"test_parameter_and_specparam_override_mechanisms_cell\")");
     $fdisplay(f, "    (INSTANCE u1)");
-    $fdisplay(f, "    (LABEL (ABSOLUTE (S 7)))))");
+    $fdisplay(f, "    (LABEL (ABSOLUTE (S (7))))))");
     $fclose(f);
     $sdf_annotate("test_parameter_and_specparam_override_mechanisms.sdf");
     #1;

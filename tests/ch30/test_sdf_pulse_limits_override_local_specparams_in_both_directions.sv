@@ -51,9 +51,9 @@ module test_sdf_pulse_limits_override_local_specparams_in_both_directions;
     if (!fd) $fatal(1, "cannot create SDF fixture");
     $fdisplay(fd, "(DELAYFILE (SDFVERSION \"3.0\") (TIMESCALE 1ns)");
     $fdisplay(fd, "  (CELL (CELLTYPE \"local_pulse_cell\") (INSTANCE annotated_low)");
-    $fdisplay(fd, "    (DELAY (ABSOLUTE (PATHPULSE a y (2) (5)))))");
+    $fdisplay(fd, "    (DELAY (PATHPULSE a y (2) (5))))");
     $fdisplay(fd, "  (CELL (CELLTYPE \"local_pulse_cell\") (INSTANCE annotated_high)");
-    $fdisplay(fd, "    (DELAY (ABSOLUTE (PATHPULSEPERCENT a y (60) (90))))))");
+    $fdisplay(fd, "    (DELAY (PATHPULSEPERCENT a y (60) (90)))))");
     $fclose(fd);
     $sdf_annotate("pulse_override.sdf");
 

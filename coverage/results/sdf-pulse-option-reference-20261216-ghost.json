@@ -1,0 +1,27 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost (pulse option reference)",
+ "version": "private build f0160ea38840",
+ "tests": {
+  "ch30/test_global_pulse_limit_sources": {
+   "status": "fail",
+   "reason": "The standard SDF pulse limit projection differs from the expected trace",
+   "inputs_sha256": "13ef41a803f0b09810ee9f216c0375c6d660f0891356e470c534a3307f9a2bba"
+  },
+  "ch30/test_showcancelled_negative_pulse_x": {
+   "status": "pass",
+   "inputs_sha256": "4628adaa25d0b534d33441391a1a0eeb75ef6b557c7fde90dd1f086cfcdbe870"
+  },
+  "ch30/test_specify_pulsestyle_ondetect": {
+   "status": "pass",
+   "inputs_sha256": "909ce6784ac26442b0f50fc72b95192b57cd3ab7edfcf5a5ee0d82656b79ec00"
+  }
+ },
+ "generated_at": "2026-12-15T15:16:54.326923+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-pulse-option-reference",
+  "checker_sha256": "9ec43eeb7a2adb2169ae7046f21bd300e939bea4e9603975448081518e08b597"
+ }
+}

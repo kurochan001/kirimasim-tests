@@ -67,7 +67,7 @@ def projected_sdf(source: str, reject: int, error: int, *, ignore_priority: bool
             continue
         selected.append(instance)
         cells.append(f'(CELL (CELLTYPE "{cell}") (INSTANCE {instance})\n'
-                     f' (DELAY (ABSOLUTE (PATHPULSEPERCENT a y ({reject}) ({error})))))')
+                     f' (DELAY (PATHPULSEPERCENT a y ({reject}) ({error}))))')
     return '\n'.join(['(DELAYFILE (SDFVERSION "3.0") (TIMESCALE 1ns)', *cells, ')', '']), selected
 
 

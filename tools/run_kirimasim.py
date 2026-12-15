@@ -22,6 +22,9 @@ load C code yet, so the tests with `:dpi_c:` or `:vpi_c:` are reported as
 unsupported without running them.
 A legal simulation that requires a solver absent from the build is also
 unsupported when kirimasim reports `kirima-randomize-no-solver`.
+The SDF capability probes recognize kirimasim's specific diagnostics for
+unimplemented LABEL annotation, PORT loads driven by a variable, and named
+configuration files. Other SDF errors still fail the probes.
 A test with `:negative_timing: enabled` needs the negative timing check
 option of 31.9. kirimasim uses a negative limit as 0 unless
 --negative-timing-checks=on is given, an option that older builds do not
@@ -140,6 +143,26 @@ UNSUPPORTED = re.compile(r"error: unsupported: (.*)")
 MISSING_SOLVER = re.compile(
     r"^(?:[^\n]*: )?error: ([^\n]*) \[kirima-randomize-no-solver\](?:[ \t]|$)",
     re.MULTILINE,
+)
+SDF_LABEL_PROBES = {
+    "ch6/test_parameter_and_specparam_override_mechanisms",
+    "ch32/test_sdf_backannotates_all_timing_values",
+    "ch32/test_sdf_label_recomputes_delay_expression",
+    "ch32/test_sdf_label_specparam",
+}
+SDF_LABEL_WARNING = re.compile(
+    r"^.*: warning: LABEL \w+: specparams are not annotated \(IEEE 1800-2023 32\.4\.3\)",
+    re.MULTILINE,
+)
+SDF_PORT_WARNING = re.compile(
+    r"^.*: warning: PORT u2\.i: test_sdf_port_delay\.u2 has no load point i: "
+    r"only an input(?: or inout)? port between nets with no driver inside is one "
+    r"\(IEEE 1800-2023 32\.4\.4\); not annotated",
+    re.MULTILINE,
+)
+SDF_CONFIG_ERROR = re.compile(
+    r'\$sdf_annotate: config_file "empty_config\.cfg": kirimasim reads no configuration file'
+    r' \[test_sdf_empty_config_file_annotates_like_an_omitted_one @ 0ns\]',
 )
 STACKTRACE_TESTS = {ROOT / "tests" / (case + ".sv"): case for case in run_stacktrace.CASES}
 STACKTRACE_FRAME = re.compile(r"([\w$]+(?:\.[\w$]+)*) \((?:.+:\d+|\?)\)")
@@ -335,18 +358,27 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
         if errors and all(error.strip() == "bit-selects and part-selects of vectored nets are disallowed"
                           for error in errors):
             return "unsupported", "simulator restricts selection on vectored nets"
+    errors = re.findall(r"(?m)^(?:[^\n]*: )?(?:error|fatal): ([^\n]+)", r.stderr)
+    if r.returncode == 0 and not errors:
+        if case in SDF_LABEL_PROBES and SDF_LABEL_WARNING.search(r.stderr):
+            return "unsupported", "SDF LABEL annotation of specparams"
+        if case == "ch32/test_sdf_port_delay" and SDF_PORT_WARNING.search(r.stderr):
+            return "unsupported", "SDF PORT annotation to a load driven by a variable"
+    if (case == "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one"
+            and r.returncode == 2 and len(errors) == 1 and SDF_CONFIG_ERROR.fullmatch(errors[0])):
+        return "unsupported", "SDF annotation with a named configuration file"
     want = expected_output(test)
     if want is None:
         other = expectation_of_other_simulator(test)
         if other is not None:
             return "known", f"the expected output is recorded with {other}"
         return "fail", "no :expected_stdout:"
-    if case := STACKTRACE_TESTS.get(path):
+    if stacktrace_case := STACKTRACE_TESTS.get(path):
         if r.returncode != 0 or re.search(r": (?:error|fatal): ", r.stderr):
             return "fail", "stacktrace simulation emitted an error or exited unsuccessfully"
         try:
             observations = run_stacktrace.observe(
-                case, norm, decode_frames=functools.partial(stacktrace_frames, test.stem))
+                stacktrace_case, norm, decode_frames=functools.partial(stacktrace_frames, test.stem))
         except ValueError as error:
             return "fail", str(error)
         norm = "\n".join(observations) + "\n"

@@ -58,18 +58,19 @@ module test_sdf_tchk_edge_condition_match;
   sdf_q_cell qe (c, d, en);
   sdf_q_cell qf (c, d, en);
 
-  always @(qa.n_p) s[0] = {s[0], $sformatf(" %0d", $time)};
-  always @(qa.n_n) s[1] = {s[1], $sformatf(" %0d", $time)};
-  always @(qb.n_p) s[2] = {s[2], $sformatf(" %0d", $time)};
-  always @(qb.n_n) s[3] = {s[3], $sformatf(" %0d", $time)};
-  always @(qc.n_p) s[4] = {s[4], $sformatf(" %0d", $time)};
-  always @(qc.n_n) s[5] = {s[5], $sformatf(" %0d", $time)};
-  always @(qd.n_p) s[6] = {s[6], $sformatf(" %0d", $time)};
-  always @(qd.n_n) s[7] = {s[7], $sformatf(" %0d", $time)};
-  always @(qe.n_p) s[8] = {s[8], $sformatf(" %0d", $time)};
-  always @(qe.n_n) s[9] = {s[9], $sformatf(" %0d", $time)};
-  always @(qf.n_p) s[10] = {s[10], $sformatf(" %0d", $time)};
-  always @(qf.n_n) s[11] = {s[11], $sformatf(" %0d", $time)};
+  // Record stimulus violations after the time-zero initialization.
+  always @(qa.n_p) if ($time > 0) s[0] = {s[0], $sformatf(" %0d", $time)};
+  always @(qa.n_n) if ($time > 0) s[1] = {s[1], $sformatf(" %0d", $time)};
+  always @(qb.n_p) if ($time > 0) s[2] = {s[2], $sformatf(" %0d", $time)};
+  always @(qb.n_n) if ($time > 0) s[3] = {s[3], $sformatf(" %0d", $time)};
+  always @(qc.n_p) if ($time > 0) s[4] = {s[4], $sformatf(" %0d", $time)};
+  always @(qc.n_n) if ($time > 0) s[5] = {s[5], $sformatf(" %0d", $time)};
+  always @(qd.n_p) if ($time > 0) s[6] = {s[6], $sformatf(" %0d", $time)};
+  always @(qd.n_n) if ($time > 0) s[7] = {s[7], $sformatf(" %0d", $time)};
+  always @(qe.n_p) if ($time > 0) s[8] = {s[8], $sformatf(" %0d", $time)};
+  always @(qe.n_n) if ($time > 0) s[9] = {s[9], $sformatf(" %0d", $time)};
+  always @(qf.n_p) if ($time > 0) s[10] = {s[10], $sformatf(" %0d", $time)};
+  always @(qf.n_n) if ($time > 0) s[11] = {s[11], $sformatf(" %0d", $time)};
 
   initial begin
     f = $fopen("test_sdf_tchk_edge_condition_match.sdf", "w");

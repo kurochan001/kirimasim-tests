@@ -411,6 +411,32 @@ queue/動的配列とalways_comb、always @*、連続代入、always_latchを交
 - H01: 主観測すべて合格。pass=8。
 - U01: 主観測に未達あり。known=18。
 
+### coverage/combination-results/issue21-20261216-kirimasim-1980a56b.json
+
+- 版: kirimasim 0.6.1（コミット1980a56b8da3）、AppleClang21.0.0.21000401で構築した。
+- 実行日時: 2026-12-15T15:34:43.344807+00:00。
+- 対象全件: pass=70, fail=0, known=0, unsupported=18, stale=0, not_run=0。
+- E01: 主観測に未達あり。unsupported=2。
+- E02: 主観測に未達あり。unsupported=2。
+- E03: 主観測すべて合格。pass=1。
+- E04: 主観測に未達あり。unsupported=2。
+- E05: 主観測に未達あり。unsupported=2。
+- E06: 主観測すべて合格。pass=2。
+- N01: 主観測すべて合格。pass=2。
+- N02: 主観測すべて合格。pass=4。
+- N03: 主観測すべて合格。pass=4。
+- N04: 主観測すべて合格。pass=2。
+- A01: 主観測すべて合格。pass=1。
+- A02: 主観測すべて合格。pass=3。
+- A03: 主観測すべて合格。pass=1。
+- A04: 主観測すべて合格。pass=4。
+- S01: 主観測すべて合格。pass=8。
+- S02: 主観測に未達あり。pass=5, unsupported=2。
+- F01: 主観測に未達あり。unsupported=3。
+- F02: 主観測すべて合格。pass=2。
+- H01: 主観測に未達あり。pass=4, unsupported=4。
+- U01: 主観測すべて合格。pass=18。
+
 ### coverage/combination-results/issue21-icarus-13.json
 
 - 版: Icarus Verilog バージョン 13.0 (安定版) (v13_0 -dirty)。

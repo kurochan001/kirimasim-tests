@@ -84,15 +84,15 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23130 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23133 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10570 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3639 |
-| The standard only, with no fixed-release simulator oracle recorded | 8921 |
+| The standard only, with no fixed-release simulator oracle recorded | 8924 |
 
-6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 186 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3156 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 248 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -125,7 +125,7 @@ The suite has **23130 tests** in 38 chapters. 15289 of them are generated. The [
 | 29 | User-defined primitives | 148 | 97 | 14 | 37 |
 | 30 | Specify blocks | 74 | 38 | 1 | 35 |
 | 31 | Timing checks | 92 | 18 | 1 | 73 |
-| 32 | Backannotation using the standard delay format | 80 | 19 |  | 61 |
+| 32 | Backannotation using the standard delay format | 83 | 19 |  | 64 |
 | 33 | Configuring the contents of a design | 112 | 7 | 9 | 96 |
 | 34 | Protected envelopes | 59 | 31 | 2 | 26 |
 | 35 | Direct programming interface | 488 |  | 142 | 346 |
@@ -315,16 +315,13 @@ The requirement denominator is **12,332 requirements**: those that the
 [denominator review](docs/denominator-review-20261028.en.md) approved after
 merging duplicate rows, with 34 rows that mixed an accepted and a rejected form
 each split in two with the owner's approval. The [history](docs/history.md)
-records how the denominator changed. The reviewer was an AI, not an independent human.
-Design coverage is **100.00% (12,332/12,332)**.
-Execution coverage from the saved `coverage/results/` evidence of the tools
-anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is
-**52.38% (6,460/12,332)**.
-Of these rows, 6,167 are confirmed by a simulator and 293 by formal checks alone, which run no simulator.
-With the results of Ghost, an unreleased simulator, and of kirimasim added, it is 91.71% (11,310/12,332).
-Clauses 1 to 40 have 100.00% (9,499/9,499) design coverage.
-See the [generated behavior summary](docs/behavior-coverage-summary.en.md) for the
-measurement inputs and denominator.
+records how the denominator changed. An AI reviewed the requirements.
+Four requirements in clause 37.9 are on interpretation hold while the
+program/interface ownership diagram is reviewed. The generated summary
+reports provisional design coverage and execution coverage, including the
+scope of the results reproducible with Icarus Verilog, Verilator and SymbiYosys.
+[Behavior summary](docs/behavior-coverage-summary.en.md) ·
+[Clause 37.9 interpretation](docs/vpi-program-interface-port-interpretation.en.md)
 The full existing-test semantic review is still incomplete.
 The reports of each extraction, matching and test-addition step are linked
 from the [history](docs/history.md); they record the observations,

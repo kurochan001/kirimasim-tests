@@ -11490,7 +11490,7 @@
       "title": "Program",
       "pdf_page": 1011,
       "kind": "normative",
-      "review": "complete",
+      "review": "in_progress",
       "reviewed_on": "2026-10-22",
       "review_note": "Complete diagram membership, property types, directed relationship cardinalities and all numbered semantic details reviewed."
     },

@@ -11,7 +11,7 @@
 | [type(this)](#type-this) | 6.23, 8.11 | 5 | 4 | 1 | 4 | 1 | 1 | 4 | 1 | 1 | 2/2 | DVConの18項目 |
 | [ifdef系の指令の論理式](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 2 | 2 | 3 | 5/5 | DVConの18項目 |
 | [配列メソッド呼び出しの index_argument](#array-method-index-argument) | 7.12, 7.12.4 | 5 | 5 | 0 | 0 | 5 | 0 | 0 | 0 | 1 | 3/3 | DVConの18項目 |
-| [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 2 | 3 | 2/2 | DVConの18項目 |
+| [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 3 | 3 | 2/2 | DVConの18項目 |
 | [dist の default 項目](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 3 | 5 | 3/3 | DVConの18項目 |
 | [real 型の coverpoint・real の bins と type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 0 | 8 | 17 | 26/26 | 追加の3項目 |
 | [$stacktrace](#stacktrace) | 20.17.2, 11.2.1 | 6 | 3 | 3 | 6 | 0 | 2 | 6 | 0 | 0 | 2/2 | DVConの18項目 |
@@ -27,7 +27,7 @@
 | [covergroup extends（派生クラスの埋め込み covergroup）](#covergroup-inheritance) | 19.3, 19.4, 19.4.1, A.2.11 | 13 | 6 | 7 | 0 | 13 | 7 | 6 | 3 | 7 | 12/12 | DVConの18項目 |
 | [ref static 引数](#ref-static) | 13.5.2, 13.3, 13.4, A.2.7 | 22 | 18 | 4 | 0 | 22 | 0 | 0 | 9 | 10 | 8/8 | 追加の3項目 |
 | [許容誤差範囲 [A +/- B] と [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 2 | 3 | 7 | 10/10 | DVConの18項目 |
-| [function / task の :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 19 | 22 | 25 | 24/24 | DVConの18項目 |
+| [function / task の :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 19 | 23 | 25 | 24/24 | DVConの18項目 |
 
 保存済みの結果：I Icarus Verilog 13.0、V Verilator、K kirimasim、L Lyra、G Ghost、X Xezim。テストの今の入力と同じ入力で保存された結果のどれかがpassならp、なければ-。規格違反のテストでは、未対応の構文による拒否もpassに見えることがあります。
 
@@ -89,7 +89,7 @@
 | テスト | 種類 | `:oracle:` | 保存済みの結果 |
 | --- | --- | --- | --- |
 | [`ch6/test_type_param_restricted_abstract_final_scoped`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_abstract_final_scoped.sv) | 正常系 | `spec verilator@5.054` | `I- Vp K- G-` |
-| [`ch8/test_class_declaration_grammar_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_declaration_grammar_forms.sv) | 正常系 | `spec verilator@5.052` | `I- Vp K- Gp` |
+| [`ch8/test_class_declaration_grammar_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_declaration_grammar_forms.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch8/test_constructor_default_through_implicit_constructor`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_constructor_default_through_implicit_constructor.sv) | 正常系 | `spec` | `I- V- K- G-` |
 | [`ch8/test_final_class_and_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_and_method.sv) | 正常系 | `spec verilator@5.052` | `I- Vp K- G-` |
 | [`ch8/test_final_class_parameterized_implements`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_parameterized_implements.sv) | 正常系 | `spec verilator@5.054` | `I- Vp K- G-` |
@@ -473,7 +473,7 @@
 | [`ch13/test_a2_7_dynamic_override_specifiers`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_a2_7_dynamic_override_specifiers.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch13/test_function_declaration_scoped_and_override_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_function_declaration_scoped_and_override_forms.sv) | 正常系 | `spec verilator@5.054` | `I- Vp K- Gp` |
 | [`ch13/test_task_declaration_grammar_and_nesting`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_task_declaration_grammar_and_nesting.sv) | 正常系 | `spec` | `I- Vp Kp Gp` |
-| [`ch8/test_class_declaration_grammar_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_declaration_grammar_forms.sv) | 正常系 | `spec verilator@5.052` | `I- Vp K- Gp` |
+| [`ch8/test_class_declaration_grammar_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_declaration_grammar_forms.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch8/test_class_virtual_dispatch_and_initial`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_virtual_dispatch_and_initial.sv) | 正常系 | `spec` | `I- V- Kp Gp` |
 | [`ch8/test_class_virtual_override_of_nonvirtual_and_initial`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_virtual_override_of_nonvirtual_and_initial.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch8/test_extern_method_prototype_qualifiers`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_extern_method_prototype_qualifiers.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |

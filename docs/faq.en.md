@@ -185,7 +185,7 @@ They satisfy a direct-citation count. A clause can contain many conditions, bran
 
 Finishing source review does not approve a denominator. Interpretation holds, duplicate meanings and requirement units must be reconciled and approved. Provisional 100% concerns registered units, not all programs and input combinations. Inspect denominator status, unmapped/held requirements, stale evidence and detection scope. See [measurement rules](../coverage/README.en.md#計測の意味).
 
-The current denominator is 12,332 requirements. AI review approved 12,298 on 2026-10-28, and later, with the owner's approval, rows that mixed an accepted and a rejected form were split (7 on 2026-11-14 and 27 on 2026-11-15). Zero interpretation holds does not mean independent human approval or complete semantic review of every test. The [denominator review](denominator-review-20261028.en.md) records the basis and limitations.
+The registry has 12,332 requirements. AI review approved 12,298 on 2026-10-28, and later, with the owner's approval, rows that mixed an accepted and a rejected form were split (7 on 2026-11-14 and 27 on 2026-11-15). Four registry rows are on interpretation hold over program/interface ownership. [Denominator review](denominator-review-20261028.en.md) · [Clause 37.9 interpretation](vpi-program-interface-port-interpretation.en.md)
 
 The requirement registry and the test interpretation ledger count different things. On 2026-12-06 the registry had zero rows on hold. The test ledger had 79 unresolved entries and one resolved entry. [Test interpretation ledger](interpretation-splits.en.md)
 

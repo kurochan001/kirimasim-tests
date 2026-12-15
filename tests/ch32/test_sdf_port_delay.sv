@@ -1,6 +1,6 @@
 /*
 :name: test_sdf_port_delay
-:description: A PORT entry of an SDF file annotates an interconnect delay to an input port, so the port and what follows it see the change later than the net that drives it (IEEE 1800-2023 Section 32.4.4)
+:description: A PORT entry of an SDF file annotates an interconnect delay to an input port, so the port and what follows it see the change later than the variable that drives it (IEEE 1800-2023 Section 32.4.4)
 :tags: ch32
 :type: simulation
 :lrm: 1800-2023 32.4.4 32.3
@@ -12,9 +12,9 @@
 */
 // IEEE 1800-2023 §32.4.4, Table 32-3: (PORT u2.i (4)) annotates to the port i
 // of u2 an interconnect delay from all sources of its net. A reference to the
-// source gives the undelayed value and a reference to the load, or to what is
-// after it, the delayed value: n changes at 10, u2.i and the output of u2 at
-// 14, and the other load u3.i, which the entry does not name, at 10. The test
+// source (a variable here) gives the undelayed value; a reference to the
+// load or a signal it drives gives the delayed value. n changes at 10,
+// u2.i and o2 at 14, and the unnamed load u3.i at 10. The test
 // prints the values at 12 and 16. The entry belongs to the cell of this
 // module, named by an empty INSTANCE.
 // Icarus Verilog 13.0 does not read PORT entries.

@@ -30,7 +30,7 @@ module test_sdf_label_recomputes_delay_expression;
     if (fd == 0) $fatal(1, "open failed");
     $fdisplay(fd, "(DELAYFILE (SDFVERSION \"3.0\") (TIMESCALE 1ns)");
     $fdisplay(fd, "(CELL (CELLTYPE \"expression_label_leaf\") (INSTANCE u)");
-    $fdisplay(fd, "(LABEL (ABSOLUTE (D 5)))))");
+    $fdisplay(fd, "(LABEL (ABSOLUTE (D (5))))))");
     $fclose(fd); $sdf_annotate("label.sdf");
     #17 $display("during=%b", pulse);
     #4 $display("after=%b", pulse);
