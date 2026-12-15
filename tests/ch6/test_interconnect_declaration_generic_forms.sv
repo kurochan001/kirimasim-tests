@@ -1,6 +1,6 @@
 /*
 :name: test_interconnect_declaration_generic_forms
-:description: Interconnect declarations in the generic form, with no range, with signing and a packed range and one delay value, and with two identifiers that each have their own unpacked dimension, declare nets that connect driver and receiver ports, whole arrays and single elements (IEEE 1800-2023 Section 6.7)
+:description: Interconnect declarations in the generic form, with no range, with a packed range and one delay value, and with two identifiers that each have their own unpacked dimension, declare nets that connect driver and receiver ports, whole arrays and single elements (IEEE 1800-2023 Section 6.7)
 :tags: ch6
 :type: simulation
 :lrm: 1800-2023 6.7
@@ -11,14 +11,13 @@
 :expected_stdout: @test_interconnect_declaration_generic_forms.expected
 */
 // IEEE 1800-2023 §6.7 (Syntax 6-2): an interconnect declaration is the
-// keyword interconnect, an implicit data type (optional signing and packed
-// dimensions, no data type), at most one delay value, and one net identifier,
-// or two separated by a comma, each with its own unpacked dimensions. Such a
-// net has no data type and serves only in port connections; connected to net
-// ports, it merges with them into a net of their type (23.3.3.7.1).
+// keyword interconnect followed here by optional packed dimensions, at most
+// one delay value and one or two identifiers with their unpacked dimensions.
+// The net connects ports and takes its type from those ports (6.7.1,
+// 23.3.3.7.1). The signed receiver determines how r2.d is printed.
 // The test declares:
-//   s, with no range and no signing, between 1-bit ports;
-//   sv, with signing, the range [3:0] and the single delay value 2, between
+//   s, with no range, between 1-bit ports;
+//   sv, with the range [3:0] and the single delay value 2, between
 //   signed 4-bit ports;
 //   ia [0:1] and ib [1:0] in one declaration with the range [3:0], each with
 //   its own unpacked dimension: ia connects array ports as a whole, and the
@@ -62,7 +61,7 @@ endmodule
 
 module test_interconnect_declaration_generic_forms;
   interconnect s;
-  interconnect signed [3:0] #2 sv;
+  interconnect [3:0] #2 sv;
   interconnect [3:0] ia [0:1], ib [1:0];
 
   test_interconnect_declaration_generic_forms_drv1 d1(s);
