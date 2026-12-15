@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "8e3aa976614fc7993834029130c048abf49332c217599b05fd628c71af69b516",
-  "source_url": "https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad",
+  "registry_sha256": "644fe69a079870b21d2a06b51cec4fac0b290910e48fb37d10b70a7b7198426c",
+  "source_url": "https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e",
   "source_audit": {
     "audited": 1740,
     "classified_blocks": 15846,
@@ -12,57 +12,58 @@
     "source_review_percent": 100.0,
     "normative_reviewed": 1703,
     "normative_source_review_percent": 100.0,
-    "interpretation_issues": 1,
-    "interpretation_issue_rows": 4,
+    "interpretation_issues": 2,
+    "interpretation_issue_rows": 5,
     "interpretation_sections": [
+      "33.3.1.1",
       "37.9"
     ],
     "source_index_sha256": "15a9aed7738bec626841dbdf20c4c8da3488bbd80b07f0d0328b9492026f5eaa"
   },
   "sections": 1740,
   "normative_sections": 1703,
-  "audited_sections": 1702,
+  "audited_sections": 1701,
   "registered": 12332,
-  "mapped": 12328,
+  "mapped": 12327,
   "denominator_reviewed": true,
-  "extraction_progress_percent": 99.94128009395185,
-  "unmapped": 4,
-  "executed": 9998,
-  "executed_reproducible": 5434,
-  "executed_simulated": 9998,
-  "executed_reproducible_simulated": 5434,
+  "extraction_progress_percent": 99.88256018790369,
+  "unmapped": 5,
+  "executed": 10000,
+  "executed_reproducible": 5436,
+  "executed_simulated": 10000,
+  "executed_reproducible_simulated": 5436,
   "whole_standard_percent": null,
   "whole_standard_executed_percent": null,
-  "registered_percent": 99.96756406097957,
+  "registered_percent": 99.95945507622446,
   "metric_policy_version": 3,
   "whole_standard_status": "provisional",
-  "provisional_design_percent": 99.96756406097957,
-  "provisional_execution_percent": 81.07362958157638,
+  "provisional_design_percent": 99.95945507622446,
+  "provisional_execution_percent": 81.0898475510866,
   "reproducible_simulators": [
     "icarus",
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 44.06422315926046,
+  "provisional_execution_reproducible_percent": 44.08044112877068,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
-    "sha256": "0ceada6618f4a028cfca6d4a1ec0509b794c3d91f62a57a0b58c000254b7af4e",
+    "sha256": "b1c44b76d232b315ae8ef20862e76f25c60a767ff8f5cc43edb366d94c279a6f",
     "reviewed": true,
     "source_review_complete": true,
-    "interpretation_pending": 4
+    "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23133,
-    "linked_test_files": 7449,
-    "unlinked_test_files": 15684
+    "suite_test_files": 23135,
+    "linked_test_files": 7447,
+    "unlinked_test_files": 15688
   },
   "collective_requirement_count": 879,
   "requirement_status_counts": {
-    "pass": 9998,
-    "mapped_without_pass": 2330,
+    "pass": 10000,
+    "mapped_without_pass": 2327,
     "unmapped": 0,
-    "interpretation_pending": 4
+    "interpretation_pending": 5
   },
   "chapters": [
     {
@@ -178,11 +179,11 @@
       "title": "Assignment statements",
       "registered": 156,
       "mapped": 156,
-      "executed": 113,
-      "executed_reproducible": 69,
+      "executed": 114,
+      "executed_reproducible": 70,
       "design_percent": 100.0,
-      "execution_percent": 72.43589743589743,
-      "execution_reproducible_percent": 44.23076923076923,
+      "execution_percent": 73.07692307692308,
+      "execution_reproducible_percent": 44.87179487179487,
       "interpretation_pending": 0
     },
     {
@@ -323,10 +324,10 @@
       "registered": 363,
       "mapped": 363,
       "executed": 77,
-      "executed_reproducible": 73,
+      "executed_reproducible": 74,
       "design_percent": 100.0,
       "execution_percent": 21.21212121212121,
-      "execution_reproducible_percent": 20.110192837465565,
+      "execution_reproducible_percent": 20.385674931129476,
       "interpretation_pending": 0
     },
     {
@@ -430,10 +431,10 @@
       "title": "Timing checks",
       "registered": 180,
       "mapped": 180,
-      "executed": 161,
+      "executed": 163,
       "executed_reproducible": 11,
       "design_percent": 100.0,
-      "execution_percent": 89.44444444444444,
+      "execution_percent": 90.55555555555556,
       "execution_reproducible_percent": 6.111111111111111,
       "interpretation_pending": 0
     },
@@ -453,13 +454,13 @@
       "clause": "33",
       "title": "Configuring the contents of a design",
       "registered": 63,
-      "mapped": 63,
-      "executed": 28,
+      "mapped": 62,
+      "executed": 27,
       "executed_reproducible": 7,
-      "design_percent": 100.0,
-      "execution_percent": 44.44444444444444,
+      "design_percent": 98.41269841269842,
+      "execution_percent": 42.857142857142854,
       "execution_reproducible_percent": 11.11111111111111,
-      "interpretation_pending": 0
+      "interpretation_pending": 1
     },
     {
       "clause": "34",
@@ -767,8 +768,8 @@
       {
         "file": "ghost.json",
         "simulator": "ghost",
-        "version": "private build 78f9b593fb59",
-        "generated_at": "2026-12-15T18:29:31.430590+00:00",
+        "version": "private build 269ec4c56cc0",
+        "generated_at": "2026-12-15T21:37:12.621561+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-ARRAY-ITEM-FLATTEN",
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
@@ -2173,7 +2174,6 @@
           "SV2023-18.4.2-EXTRACT-RANDC-LIMIT",
           "SV2023-18.4.2-EXTRACT-RECOMPUTE-CYCLE",
           "SV2023-18.4.2-EXTRACT-STATIC-CYCLE",
-          "SV2023-18.5-EXTRACT-BLOCK-GRAMMAR",
           "SV2023-18.5-EXTRACT-BLOCK-MODE",
           "SV2023-18.5.1-EXTRACT-EXTERNAL-PROTOTYPE",
           "SV2023-18.5.1-EXTRACT-IMPLICIT-EMPTY",
@@ -4268,6 +4268,7 @@
           "SV2023-31.3.3-EXTRACT-DELAYED-REFERENCE",
           "SV2023-31.3.3-EXTRACT-FIRST-LIMIT",
           "SV2023-31.3.3-EXTRACT-NEGATIVE-LIMITS",
+          "SV2023-31.3.3-EXTRACT-NEGATIVE-SUM",
           "SV2023-31.3.3-EXTRACT-NONNEGATIVE-EQUIVALENCE",
           "SV2023-31.3.3-EXTRACT-NOTIFIER",
           "SV2023-31.3.3-EXTRACT-POSITIVE-EVENT-ORDER",
@@ -4296,6 +4297,7 @@
           "SV2023-31.3.6-EXTRACT-DELAYED-REFERENCE",
           "SV2023-31.3.6-EXTRACT-FIRST-LIMIT",
           "SV2023-31.3.6-EXTRACT-NEGATIVE-LIMITS",
+          "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM",
           "SV2023-31.3.6-EXTRACT-NONNEGATIVE-EQUIVALENCE",
           "SV2023-31.3.6-EXTRACT-NOTIFIER",
           "SV2023-31.3.6-EXTRACT-POSITIVE-EVENT-ORDER",
@@ -4529,7 +4531,6 @@
           "SV2023-33.2.1-EXTRACT-LIBRARY-CELL",
           "SV2023-33.3-EXTRACT-SYMBOLIC-LIBRARY-NAMES",
           "SV2023-33.3.1-EXTRACT-DEFAULT-WORK-LIBRARY",
-          "SV2023-33.3.1.1-EXTRACT-DUPLICATE-CELL-LAST",
           "SV2023-33.4.1-EXTRACT-CONFIG-GRAMMAR",
           "SV2023-33.4.1.1-EXTRACT-DESIGN-BEFORE-RULES",
           "SV2023-33.4.1.1-EXTRACT-DESIGN-DEFAULT-LIBRARY",
@@ -10765,21 +10766,21 @@
         "stale_links": 0,
         "status_counts": {
           "pass": 9991,
-          "fail": 10,
+          "fail": 12,
           "known": 0,
           "unsupported": 1,
-          "unreviewed_oracle": 1559,
+          "unreviewed_oracle": 1556,
           "stale": 0,
           "not_run": 767,
           "unmapped": 0,
-          "interpretation_pending": 4
+          "interpretation_pending": 5
         }
       },
       {
         "file": "icarus.json",
         "simulator": "icarus",
-        "version": "Icarus Verilog version 14.0 (devel) (s20260301-1598-gdd2c9952)",
-        "generated_at": "2026-12-15T18:07:20.248950+00:00",
+        "version": "Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)",
+        "generated_at": "2026-12-15T21:07:54.448718+00:00",
         "executed": [
           "SV2023-10.2-EXTRACT-ASSIGNMENT-KINDS",
           "SV2023-10.2-EXTRACT-ASSIGNMENT-OPERATORS",
@@ -10796,6 +10797,7 @@
           "SV2023-10.3.3-EXTRACT-INERTIAL-REEVALUATE",
           "SV2023-10.3.4-EXTRACT-DEFAULT-STRONG",
           "SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS",
+          "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE",
           "SV2023-10.3.4-EXTRACT-TWO-STRENGTHS",
           "SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS",
           "SV2023-10.4-EXTRACT-PROCEDURAL-FORMS",
@@ -13526,22 +13528,22 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 2742,
+          "pass": 2743,
           "fail": 22,
-          "known": 7644,
+          "known": 7642,
           "unsupported": 0,
           "unreviewed_oracle": 1155,
           "stale": 0,
           "not_run": 765,
           "unmapped": 0,
-          "interpretation_pending": 4
+          "interpretation_pending": 5
         }
       },
       {
         "file": "kirimasim.json",
         "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 0bc8842219e2), built with GNU 13.3.0",
-        "generated_at": "2026-12-15T18:32:31.941774+00:00",
+        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with GNU 13.3.0",
+        "generated_at": "2026-12-15T21:36:20.463757+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10.3-EXTRACT-TYPED-PATTERN-AS-CONCAT-ITEM",
@@ -13575,6 +13577,7 @@
           "SV2023-10.3.4-EXTRACT-DEFAULT-STRONG",
           "SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS",
           "SV2023-10.3.4-EXTRACT-STRENGTH-POSITION",
+          "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE",
           "SV2023-10.3.4-EXTRACT-TWO-STRENGTHS",
           "SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS",
           "SV2023-10.4-EXTRACT-PROCEDURAL-FLOW-TRIGGER",
@@ -14129,6 +14132,7 @@
           "SV2023-13.4.2-EXTRACT-FUNCTION-AUTOMATIC-DEFAULT",
           "SV2023-13.4.2-EXTRACT-FUNCTION-LOCAL-LIFETIME-OVERRIDE",
           "SV2023-13.4.2-EXTRACT-FUNCTION-STATIC-DEFAULT",
+          "SV2023-13.4.3-EXTRACT-CONSTANT-CALL-ISOLATION",
           "SV2023-13.4.3-EXTRACT-CONSTANT-CALL-LOCALITY",
           "SV2023-13.4.3-EXTRACT-CONSTANT-DEFAULT-ARGUMENT",
           "SV2023-13.4.3-EXTRACT-IGNORE-SYSTEM-TASKS",
@@ -15285,6 +15289,7 @@
           "SV2023-22.6-EXTRACT-CONDITIONAL-PLACEMENT",
           "SV2023-22.6-EXTRACT-CONDITIONAL-TERMINATION",
           "SV2023-22.6-EXTRACT-CONDITIONAL-WHITESPACE",
+          "SV2023-22.6-EXTRACT-DIRECTIVES-NOT-DEFINED",
           "SV2023-22.6-EXTRACT-FIRST-SUCCESS",
           "SV2023-22.6-EXTRACT-IFNDEF-NEGATION",
           "SV2023-22.7-EXTRACT-TIMESCALE-DEFAULT",
@@ -16185,6 +16190,7 @@
           "SV2023-31.3.3-EXTRACT-DELAYED-REFERENCE",
           "SV2023-31.3.3-EXTRACT-FIRST-LIMIT",
           "SV2023-31.3.3-EXTRACT-NEGATIVE-LIMITS",
+          "SV2023-31.3.3-EXTRACT-NEGATIVE-SUM",
           "SV2023-31.3.3-EXTRACT-NONNEGATIVE-EQUIVALENCE",
           "SV2023-31.3.3-EXTRACT-NOTIFIER",
           "SV2023-31.3.3-EXTRACT-POSITIVE-EVENT-ORDER",
@@ -16213,6 +16219,7 @@
           "SV2023-31.3.6-EXTRACT-DELAYED-REFERENCE",
           "SV2023-31.3.6-EXTRACT-FIRST-LIMIT",
           "SV2023-31.3.6-EXTRACT-NEGATIVE-LIMITS",
+          "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM",
           "SV2023-31.3.6-EXTRACT-NONNEGATIVE-EQUIVALENCE",
           "SV2023-31.3.6-EXTRACT-NOTIFIER",
           "SV2023-31.3.6-EXTRACT-POSITIVE-EVENT-ORDER",
@@ -18020,6 +18027,7 @@
           "SV2023-A.8.3-EXTRACT-EXPRESSION-UNARY",
           "SV2023-A.8.3-EXTRACT-INC-DEC",
           "SV2023-A.8.3-EXTRACT-MINTYPMAX",
+          "SV2023-A.8.3-EXTRACT-MODULE-PATH",
           "SV2023-A.8.3-EXTRACT-PARAMETER",
           "SV2023-A.8.3-EXTRACT-PART-SELECT",
           "SV2023-A.8.4-EXTRACT-CAST",
@@ -18037,6 +18045,7 @@
           "SV2023-A.8.4-EXTRACT-CONSTANT-PRIMARY-42",
           "SV2023-A.8.4-EXTRACT-IMPLICIT-HANDLE",
           "SV2023-A.8.4-EXTRACT-LITERAL",
+          "SV2023-A.8.4-EXTRACT-MODULE-PRIMARY",
           "SV2023-A.8.4-EXTRACT-PRIMARY-46",
           "SV2023-A.8.4-EXTRACT-PRIMARY-47",
           "SV2023-A.8.4-EXTRACT-PRIMARY-48",
@@ -18196,22 +18205,22 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 4650,
-          "fail": 94,
+          "pass": 4657,
+          "fail": 48,
           "known": 1,
-          "unsupported": 5337,
-          "unreviewed_oracle": 1481,
+          "unsupported": 5347,
+          "unreviewed_oracle": 1509,
           "stale": 0,
           "not_run": 765,
           "unmapped": 0,
-          "interpretation_pending": 4
+          "interpretation_pending": 5
         }
       },
       {
         "file": "lyra.json",
         "simulator": "lyra",
         "version": "Lyra (commit fb43c14f14e4)",
-        "generated_at": "2026-12-15T18:19:34.668240+00:00",
+        "generated_at": "2026-12-15T21:23:03.690953+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-ARRAY-ITEM-FLATTEN",
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
@@ -19992,6 +20001,7 @@
           "SV2023-22.6-EXTRACT-CONDITIONAL-PLACEMENT",
           "SV2023-22.6-EXTRACT-CONDITIONAL-TERMINATION",
           "SV2023-22.6-EXTRACT-CONDITIONAL-WHITESPACE",
+          "SV2023-22.6-EXTRACT-DIRECTIVES-NOT-DEFINED",
           "SV2023-22.6-EXTRACT-FIRST-SUCCESS",
           "SV2023-22.6-EXTRACT-IFNDEF-NEGATION",
           "SV2023-22.7-EXTRACT-TIMESCALE-DEFAULT",
@@ -22525,22 +22535,22 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 4309,
-          "fail": 509,
+          "pass": 4310,
+          "fail": 503,
           "known": 0,
-          "unsupported": 5336,
+          "unsupported": 5340,
           "unreviewed_oracle": 1409,
           "stale": 0,
           "not_run": 765,
           "unmapped": 0,
-          "interpretation_pending": 4
+          "interpretation_pending": 5
         }
       },
       {
         "file": "verilator.json",
         "simulator": "verilator",
-        "version": "Verilator 5.055 devel rev v5.054-632-gb692d26c",
-        "generated_at": "2026-12-15T18:56:07.762900+00:00",
+        "version": "Verilator 5.055 devel rev v5.054-636-gd5b8baa1",
+        "generated_at": "2026-12-15T21:47:53.275408+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-CONCAT-LEFT-TO-RIGHT",
           "SV2023-10.11-EXTRACT-ALIAS-PLACEMENT",
@@ -23492,6 +23502,7 @@
           "SV2023-22.6-EXTRACT-CONDITIONAL-PLACEMENT",
           "SV2023-22.6-EXTRACT-CONDITIONAL-TERMINATION",
           "SV2023-22.6-EXTRACT-CONDITIONAL-WHITESPACE",
+          "SV2023-22.6-EXTRACT-DIRECTIVES-NOT-DEFINED",
           "SV2023-22.6-EXTRACT-FIRST-SUCCESS",
           "SV2023-22.6-EXTRACT-IFNDEF-NEGATION",
           "SV2023-23.10-EXTRACT-PARAMETER-LOCATIONS",
@@ -26447,22 +26458,22 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 3902,
+          "pass": 3903,
           "fail": 20,
-          "known": 6588,
+          "known": 6586,
           "unsupported": 0,
           "unreviewed_oracle": 1053,
           "stale": 0,
           "not_run": 765,
           "unmapped": 0,
-          "interpretation_pending": 4
+          "interpretation_pending": 5
         }
       },
       {
         "file": "xezim.json",
         "simulator": "xezim",
         "version": "xezim version 0.11.7 (commit 8621a14fadd8)",
-        "generated_at": "2026-12-15T18:09:00.932441+00:00",
+        "generated_at": "2026-12-15T21:07:50.078978+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10-EXTRACT-CONCAT-LEFT-TO-RIGHT",
@@ -28608,7 +28619,6 @@
           "SV2023-32.9-EXTRACT-MTM-MINIMUM",
           "SV2023-32.9-EXTRACT-MTM-TOOL-CONTROL",
           "SV2023-32.9-EXTRACT-SDF-FILENAME-TYPE",
-          "SV2023-33.3.1.1-EXTRACT-DUPLICATE-CELL-LAST",
           "SV2023-34.2-EXTRACT-DECRYPTION-ENVELOPE",
           "SV2023-34.4-EXTRACT-PROTECT-LEXICAL-SCOPE",
           "SV2023-34.5.15.2-EXTRACT-DATA-OUTPUT",
@@ -28874,6 +28884,7 @@
           "SV2023-38.27-EXTRACT-MCD-OPEN-SIGNATURE",
           "SV2023-38.28-EXTRACT-MCD-PRINTF-SIGNATURE",
           "SV2023-38.3-EXTRACT-COMPARE-SIGNATURE",
+          "SV2023-38.30-EXTRACT-PRINTF-OUTPUT",
           "SV2023-38.30-EXTRACT-PRINTF-SIGNATURE",
           "SV2023-38.32-EXTRACT-PUT-DELAY-STRUCTURE",
           "SV2023-38.32-EXTRACT-PUT-DELAY-TIME-STRUCTURE",
@@ -30879,14 +30890,14 @@
         "stale_links": 0,
         "status_counts": {
           "pass": 4411,
-          "fail": 6404,
+          "fail": 6401,
           "known": 0,
-          "unsupported": 33,
+          "unsupported": 35,
           "unreviewed_oracle": 715,
           "stale": 0,
           "not_run": 765,
           "unmapped": 0,
-          "interpretation_pending": 4
+          "interpretation_pending": 5
         }
       }
     ]

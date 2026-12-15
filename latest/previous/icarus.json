@@ -1,9 +1,9 @@
 {
  "name": "Icarus Verilog",
- "version": "Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7)",
- "time": "2026-12-15T17:59:10Z",
- "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49566313446",
+ "version": "Icarus Verilog version 14.0 (devel) (s20260301-1598-gdd2c9952)",
+ "time": "2026-12-15T18:56:47Z",
+ "suite_commit": "1c8777e35e68403d451d1b9c12545e5bee10cbad",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49579811230",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "known",
   "ch10/test_adder_edge_cases": "pass",
@@ -4411,6 +4411,7 @@
   "ch32/test_sdf_device_port_instance": "known",
   "ch32/test_sdf_device_primitive_without_paths": "known",
   "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": "known",
+  "ch32/test_sdf_explicit_arguments_without_config": "known",
   "ch32/test_sdf_filename_types": "pass",
   "ch32/test_sdf_increment_absolute": "known",
   "ch32/test_sdf_instance_array_index": "known",
@@ -4445,10 +4446,12 @@
   "ch32/test_sdf_netdelay_port_interconnect": "known",
   "ch32/test_sdf_pathpulse_constructs": "known",
   "ch32/test_sdf_port_delay": "known",
+  "ch32/test_sdf_port_delay_net_to_net": "known",
   "ch32/test_sdf_pulse_limit_defaults_and_preserve": "known",
   "ch32/test_sdf_pulse_limit_near_delay_boundary": "pass",
   "ch32/test_sdf_pulse_limits": "pass",
   "ch32/test_sdf_recrem_limits": "known",
+  "ch32/test_sdf_rejects_pathpulse_inside_absolute": "known",
   "ch32/test_sdf_scale_factors": "known",
   "ch32/test_sdf_scale_type_members": "known",
   "ch32/test_sdf_scope_argument": "pass",
@@ -22868,12 +22871,12 @@
   "counts": {
    "pass": 12575,
    "fail": 22,
-   "known": 10260,
+   "known": 10263,
    "unsupported": 1,
    "not_run": 0
   },
   "numerator": 12575,
-  "denominator": 22858,
+  "denominator": 22861,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22903,7 +22906,7 @@
   },
   "not_applicable": [],
   "raw_not_applicable_present": 0,
-  "recorded_core": 22858,
-  "expected_core": 22858
+  "recorded_core": 22861,
+  "expected_core": 22861
  }
 }
