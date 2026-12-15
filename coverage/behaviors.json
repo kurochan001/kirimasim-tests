@@ -30053,29 +30053,33 @@
       "id": "SV2023-6.7-EXTRACT-INTERCONNECT-DECLARATION-FORM",
       "clause": "6.7",
       "kind": "normal",
-      "behavior": "An interconnect declaration uses its generic declaration form with implicit range/signing syntax where permitted, individual unpacked dimensions and at most one delay value.",
-      "acceptance": "An interconnect declaration uses its generic declaration form with implicit range/signing syntax where permitted, individual unpacked dimensions and at most one delay value.",
+      "behavior": "An interconnect declaration permits optional packed dimensions, a single delay value and individual unpacked dimensions on each identifier.",
+      "acceptance": "An interconnect declaration permits optional packed dimensions, a single delay value and individual unpacked dimensions on each identifier.",
       "source_note": "IEEE 1800-2023 6.7; complete own-body source review, blocks B003. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "definition",
       "checks": [
         {
           "test": "tests/ch6/test_interconnect_declaration_generic_forms.sv",
-          "observation": "interconnect 宣言を汎用形で3つ書く: 範囲も符号も無い s、符号と範囲 [3:0] と遅延値1つ #2 の sv、範囲 [3:0] で2つの識別子 ia [0:1], ib [1:0] にそれぞれ別の unpacked 次元を付けた宣言。これらでドライバと受け手のネットポートを接続し（ia は配列ポート同士を丸ごと、ib は2つのドライバから要素ごとに受けて配列ポートへ）、時刻10に受け手側のポートの値を 's=1 sv=-3 ia=1 2 ib[1]=5 ib[0]=6' で比べる。 区別: 暗黙のデータ型（範囲なし・符号付き範囲）、遅延値1つ、識別子ごとの unpacked 次元、2つ目の識別子のいずれかの形を受け付けない実装はコンパイルで拒否して出力が無くなる。宣言を受け付けても接続先のネットと併合しない、あるいは unpacked 次元を識別子ごとに付けずに配列や要素の対応を誤る実装では、受け手の値（sv=-3 や ia/ib の各要素）が変わる。",
-          "reviewed_on": "2026-11-14",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "9cc1ad252a9bf97e635e1f36b1333409878a1cb64acadb957ceffc7c7676e65c",
+          "observation": "範囲なし、範囲と遅延値1つ、識別子ごとに異なる配列次元を持つ3種類の interconnect を接続する。時刻10に符号付きの受信ポートで -3 を読み、配列全体と要素別の接続順を比較する。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "f64c7b8866048a747a7f01494fc62a145b8bf96c8a0c0f9f5dae78eb71d3ae95",
           "evidence": [
             {
               "file": "tests/ch6/test_interconnect_declaration_generic_forms.sv",
-              "contains": "  interconnect s;"
+              "contains": "interconnect s;"
             },
             {
               "file": "tests/ch6/test_interconnect_declaration_generic_forms.sv",
-              "contains": "  interconnect signed [3:0] #2 sv;"
+              "contains": "interconnect [3:0] #2 sv;"
             },
             {
               "file": "tests/ch6/test_interconnect_declaration_generic_forms.sv",
-              "contains": "  interconnect [3:0] ia [0:1], ib [1:0];"
+              "contains": "interconnect [3:0] ia [0:1], ib [1:0];"
+            },
+            {
+              "file": "tests/ch6/test_interconnect_declaration_generic_forms.sv",
+              "contains": "input wire logic signed [3:0] d"
             },
             {
               "file": "tests/ch6/test_interconnect_declaration_generic_forms.expected",
@@ -102478,9 +102482,9 @@
     {
       "id": "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE",
       "clause": "10.3.4",
-      "kind": "error",
+      "kind": "normal",
       "behavior": "User-specified continuous drive strengths apply to scalar nets other than supply0/supply1 under this clause.",
-      "acceptance": "User-specified continuous drive strengths apply to scalar nets other than supply0/supply1 under this clause.",
+      "acceptance": "Observe scalar strength resolution, independent strengths on single-bit targets and unchanged supply strengths on the source rails.",
       "source_note": "IEEE 1800-2023 10.3.4; complete own-body source review, blocks B002. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
       "checks": [
@@ -102510,44 +102514,60 @@
           ]
         },
         {
-          "test": "tests/ch10/test_illegal_user_drive_strength_on_full_vector_net.sv",
-          "observation": "駆動強度を持つ代入の左辺をベクター全体にしたとき、スカラーという制約に反する箇所を診断する。",
-          "reviewed_on": "2026-11-24",
+          "test": "tests/ch10/test_continuous_strength_on_individual_net_bits.sv",
+          "observation": "ビットごとに別の強度で駆動し、入力の変化に伴って上位と下位の強度が St0 と We0 から We1 と Pu1 に変わることを確認する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "8f18ccdf4be4e70b7691e54a5b9e4b411b3486de57d156516b0be1f4cd673422",
+          "inputs_sha256": "1c866cc5653e45c1c49f582f835da472f3453aaed45528805a75897659f812e2",
           "evidence": [
             {
-              "file": "tests/ch10/test_illegal_user_drive_strength_on_full_vector_net.sv",
-              "contains": "wire [2:0] bus;"
+              "file": "tests/ch10/test_continuous_strength_on_individual_net_bits.sv",
+              "contains": "assign (weak0, pull1) bus[0] = source;"
             },
             {
-              "file": "tests/ch10/test_illegal_user_drive_strength_on_full_vector_net.sv",
-              "contains": "assign (weak0, pull1) bus = source;"
+              "file": "tests/ch10/test_continuous_strength_on_individual_net_bits.sv",
+              "contains": "assign (strong0, weak1) bus[1] = source;"
             },
             {
-              "file": "tests/ch10/test_illegal_user_drive_strength_on_full_vector_net.sv",
-              "contains": ":expected_stderr_regex: test_illegal_user_drive_strength_on_full_vector_net\\.sv:17:(?:\\d+:)?[^\\n]*(?i:(?:strength|assign)[^\\n]*(?:vector|scalar)|(?:vector|scalar)[^\\n]*(?:strength|assign))"
+              "file": "tests/ch10/test_continuous_strength_on_individual_net_bits.sv",
+              "contains": "bus, bus[1], bus[0]"
+            },
+            {
+              "file": "tests/ch10/test_continuous_strength_on_individual_net_bits.expected",
+              "contains": "low bits=00 strengths=St0 We0"
+            },
+            {
+              "file": "tests/ch10/test_continuous_strength_on_individual_net_bits.expected",
+              "contains": "high bits=11 strengths=We1 Pu1"
             }
           ]
         },
         {
-          "test": "tests/ch10/test_illegal_user_drive_strength_on_supply_net.sv",
-          "observation": "電源ネットの連続駆動にユーザー指定の強度を付けた行で診断を要求する。",
-          "reviewed_on": "2026-11-24",
+          "test": "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",
+          "observation": "電源ネットを入力にだけ使い、電源の強度が Su0 と Su1 のまま、スカラー出力の強度が We0 から Pu1 に変わることを確認する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "a0626bf3f6fcfa126bb14e854be64afbde9f67f43f6478ffba3bdd8db3d8b054",
+          "inputs_sha256": "5d6d01869afe150d807e3a05f6923c0144a301f39ed9cce7652cdafd5c5d0cd0",
           "evidence": [
             {
-              "file": "tests/ch10/test_illegal_user_drive_strength_on_supply_net.sv",
-              "contains": "supply1 supply_rail;"
+              "file": "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",
+              "contains": "supply0 ground;"
             },
             {
-              "file": "tests/ch10/test_illegal_user_drive_strength_on_supply_net.sv",
-              "contains": "assign (weak0, pull1) supply_rail = source;"
+              "file": "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",
+              "contains": "supply1 power;"
             },
             {
-              "file": "tests/ch10/test_illegal_user_drive_strength_on_supply_net.sv",
-              "contains": ":expected_stderr_regex: test_illegal_user_drive_strength_on_supply_net\\.sv:17:(?:\\d+:)?[^\\n]*(?i:(?:strength|assign)[^\\n]*(?:supply|rail)|(?:supply|rail)[^\\n]*(?:strength|assign))"
+              "file": "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",
+              "contains": "assign (weak0, pull1) sample = select_high ? power : ground;"
+            },
+            {
+              "file": "tests/ch10/test_scalar_drive_strength_from_supply_sources.expected",
+              "contains": "ground=Su0 sample=We0"
+            },
+            {
+              "file": "tests/ch10/test_scalar_drive_strength_from_supply_sources.expected",
+              "contains": "power=Su1 sample=Pu1"
             }
           ]
         }
@@ -102563,13 +102583,13 @@
       "check_groups": [
         {
           "id": "continuous_user_strength_scalar_vector_supply",
-          "observation": "許可されたスカラー代入で強度が解決に効き、ベクター全体と電源ネットへの代入では明示強度が拒否される。",
+          "observation": "同じ実行で、プル駆動との競合、独立したビットへの駆動、電源入力からのスカラー駆動の3通りを確認する。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "tests": [
             "tests/ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver.sv",
-            "tests/ch10/test_illegal_user_drive_strength_on_full_vector_net.sv",
-            "tests/ch10/test_illegal_user_drive_strength_on_supply_net.sv"
+            "tests/ch10/test_continuous_strength_on_individual_net_bits.sv",
+            "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv"
           ]
         }
       ]
@@ -253720,9 +253740,9 @@
         {
           "test": "tests/ch22/test_directive_macro_expansion_not_in_comments_or_strings.sv",
           "observation": "`include のファイル名をマクロ LEX_INCLUDE_FILE で与えて LEX_FROM_INCLUDE=7 を読み込み、`timescale の単位と精度をマクロ LEX_UNIT/LEX_PREC（10ns/1ns）で与えて #1 が 10 ns になることを表示する。ブロックコメント内の `define、行コメント内の `undef、文字列リテラル内の `undef がどれも処理されないことを `ifdef で表示し、文字列は `undef LEX_KEEP_S のまま印字する。 区別: 指令の中でマクロを展開しない実装は `include や `timescale でエラーになるか 10 ns の行が変わる。コメントや文字列の中の指令を認識する実装では block comment/line comment/string の行が processed になり、文字列の印字内容も変わる。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_directive_macro_expansion_not_in_comments_or_strings.sv",
@@ -253860,9 +253880,9 @@
         {
           "test": "tests/ch22/test_directive_scope_across_include_until_superseded.sv",
           "observation": "` で始まる `timescale と `define の効果を、定義位置の異なる 3 つのモジュールの #1 の長さと SCOPE_VALUE で観測する。1ns/1 の後の scope_first は 1 ns・1、include したファイルの中の `timescale 1us と再定義 2 はそのファイルの終わりの後の scope_included にも効いて 1000 ns・2、後の `timescale 100ns と再定義 3 がそれを置き換えて scope_superseded は 100 ns・3。 区別: 指令の効果を include したファイルの中だけに限る実装では scope_included の行が 1 ns・1 になる。後の指令で置き換えない実装では scope_superseded の行が 1000 ns・2 になり、表示の順序も変わる。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_directive_scope_across_include_until_superseded.sv",
@@ -253961,9 +253981,9 @@
         {
           "test": "tests/ch22/test_resetall_restores_defaults_keeps_macros.sv",
           "observation": "`resetall の前に `default_nettype tri0、`unconnected_drive pull1、`celldefine を置き、`define と `include でマクロを定義する。`resetall の前に定義したモジュールは開放入力が 1、暗黙ネットが z だけで 0、インスタンスが cell（vpiCellInstance 1）、後に定義したモジュールは開放入力 z、暗黙ネット z、cell でない（0）。マクロ 2 つは値を保ち、`undef したものは未定義のまま。 区別: 既定値を持つ指令を戻さない実装では after の行が 1/0/cell instance 1 のままになる。既定値を持たない `define を `resetall で消す実装では width 4 や 9 の行がエラーになり、`undef したマクロを戻す実装では undefined の行が defined になる。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_resetall_restores_defaults_keeps_macros.sv",
@@ -254079,9 +254099,9 @@
         {
           "test": "tests/ch22/test_illegal_include_absolute_path_not_searched.sv",
           "observation": "`include \"include_absolute_only_helper.svh\" は合法、`include \"/kirimasim_no_such_dir/include_absolute_only_helper.svh\"（30 行目）が誤り。:expected_stderr_regex: が 30 行目を照合する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_illegal_include_absolute_path_not_searched.sv",
@@ -254196,9 +254216,9 @@
         {
           "test": "tests/ch22/test_illegal_include_line_trailing_code.sv",
           "observation": "1 つ目の `include の後には行コメントだけを置き（合法）、2 つ目の `include の後の同じ行に localparam 宣言を置く（25 行目）。インクルードファイルはガードで 2 回目に何も宣言しないので、他の誤りは無い。:expected_stderr_regex: は 25 行目を照合する。 区別: `include の行に空白とコメント以外を許す実装は宣言を受け付けて設計を受理する（Verilator 5.052）のでテストが失敗する。コメントまで拒む実装は 23 行目でもエラーを出すが、25 行目の照合は変わらない。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_illegal_include_line_trailing_code.sv",
@@ -254351,9 +254371,9 @@
         {
           "test": "tests/ch22/test_include_file_declarations.sv",
           "observation": "include先のtypedefとfunctionを宣言位置へ挿入し、両memberと関数結果を確認する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_include_file_declarations.sv",
@@ -254385,9 +254405,9 @@
         {
           "test": "tests/ch22/test_include_guard_twice.sv",
           "observation": "同じincludeを2回読み、guardによりparameterが重複せずdepth6とguard定義を観測する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_include_guard_twice.sv",
@@ -254402,9 +254422,9 @@
         {
           "test": "tests/ch22/test_include_guard_two_files.sv",
           "observation": "main/helperの両ファイルで同じinclude由来macro7が使え、3倍21を両方で観測する。compilation unitの構成は固定しない。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_include_guard_two_files.sv",
@@ -254419,9 +254439,9 @@
         {
           "test": "tests/ch22/test_include_nested.sv",
           "observation": "outerがincludeするinnerのparameter5とouterの計算値10を両方確認する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_include_nested.sv",
@@ -254543,9 +254563,9 @@
         {
           "test": "tests/ch22/test_resetall_restores_defaults_keeps_macros.sv",
           "observation": "`resetall の前に `define RESETALL_KEEP_WIDTH 4、`define と `undef の RESETALL_GONE、include したファイルの `define RESETALL_FROM_INCLUDE 9 を置き、`resetall の後のモジュールで $bits を 4、RESETALL_GONE を undefined、RESETALL_FROM_INCLUDE を 9 と表示する。 区別: `resetall でテキストマクロを消す実装では `RESETALL_KEEP_WIDTH と `RESETALL_FROM_INCLUDE が未定義になりエラーになる。マクロの状態を戻す実装（undef を取り消す）では undefined の行が defined に変わる。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/test_resetall_restores_defaults_keeps_macros.sv",
@@ -257127,10 +257147,10 @@
       "checks": [
         {
           "test": "tests/ch22/test_ifdef_directive_names_not_defined.sv",
-          "observation": "`ifdef define と `elsif include はどちらも不成立で `else(3)、`ifndef undef は成立(1)、式 (timescale || resetall) は不成立(0)、(resetall || A) は A によってのみ成立(1)となることを表示する。 区別: 指令名を定義済みとみなす実装(Icarus 13.0 は timescale を定義済みとする)では define/include=1 や expr=1、undef=0 になり、`elsif の後の指令名を扱えない実装(Verilator 5.052)はコンパイルできない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd389a12e1993b1c1e54eb455135ad86159365660fc5fd58ecc18f9213da81d0",
+          "observation": "define と celldefine はどちらも未定義で第3分岐に進む。undef も未定義で、timescale と resetall の論理和は偽になる。定義した A を含む式だけが真になる。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7476abd95b66c24e17b0f6c9165cf1917874c5e6e78eca5d98a0ec322f6afe09",
           "evidence": [
             {
               "file": "tests/ch22/test_ifdef_directive_names_not_defined.sv",
@@ -257138,15 +257158,23 @@
             },
             {
               "file": "tests/ch22/test_ifdef_directive_names_not_defined.sv",
-              "contains": "`elsif include"
+              "contains": "`elsif celldefine"
+            },
+            {
+              "file": "tests/ch22/test_ifdef_directive_names_not_defined.sv",
+              "contains": "`ifndef undef"
             },
             {
               "file": "tests/ch22/test_ifdef_directive_names_not_defined.sv",
               "contains": "`ifdef (timescale || resetall)"
             },
             {
+              "file": "tests/ch22/test_ifdef_directive_names_not_defined.sv",
+              "contains": "`ifdef (resetall || A)"
+            },
+            {
               "file": "tests/ch22/test_ifdef_directive_names_not_defined.expected",
-              "contains": "define/include=3 undef=1 expr=0 expr_a=1"
+              "contains": "define/celldefine=3 undef=1 expr=0 expr_a=1"
             }
           ]
         }
@@ -259336,9 +259364,9 @@
         {
           "test": "tests/ch22/test_illegal_begin_keywords_spans_include_boundary.sv",
           "observation": "インクルードファイルに `begin_keywords \"1364-2005\" だけがあり、インクルード後のモジュールの logic x;（31 行目）が誤り。対の `end_keywords はこのファイルにある。:expected_stderr_regex: が 31 行目を照合する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
           "evidence": [
             {
               "file": "tests/ch22/begin_keywords_1364_2005_helper.svh",
@@ -346680,43 +346708,50 @@
     {
       "id": "SV2023-31.3.3-EXTRACT-NEGATIVE-SUM",
       "clause": "31.3.3",
-      "kind": "error",
-      "behavior": "If either setuphold limit is negative, setup_limit plus hold_limit shall exceed one simulation precision unit.",
-      "acceptance": "If either setuphold limit is negative, setup_limit plus hold_limit shall exceed one simulation precision unit.",
+      "kind": "normal",
+      "behavior": "With a negative setuphold limit, the sum of the limits must exceed one precision unit to admit an interior violation tick.",
+      "acceptance": "For setup 5 and hold -3 at unit precision, a transition strictly inside the two-tick window triggers the notifier. Neither endpoint triggers it.",
       "source_note": "IEEE 1800-2023 31.3.3; complete own-body source review, blocks B020, B021. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
       "checks": [
         {
-          "test": "tests/ch31/test_illegal_setuphold_negative_sum_at_one_precision_unit.sv",
-          "observation": "負のホールド限界で和がちょうど精度の1単位になる境界を拒否し、和と精度を指す診断を確認する。",
-          "reviewed_on": "2026-11-24",
+          "test": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+          "observation": "負のホールド時間を有効にし、時刻20のクロックに対してデータを15、16、17で別々に変化させる。精度2単位の窓の内部にある16だけで通知が反転する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "e6b141bd7e0e19e44009b2c8db49a785c529bc3d84f23544cbd69f53ebfd10a3",
+          "inputs_sha256": "e51ca5cb2022a9caa8f2531e679b283158e6a3a4bb009fe1b277885d040d531c",
           "evidence": [
             {
-              "file": "tests/ch31/test_illegal_setuphold_negative_sum_at_one_precision_unit.sv",
-              "contains": "$setuphold(posedge clk, posedge data, 4, -3)"
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": ":negative_timing: enabled"
             },
             {
-              "file": "tests/ch31/test_illegal_setuphold_negative_sum_at_one_precision_unit.sv",
-              "contains": ":expected_stderr_regex: test_illegal_setuphold_negative_sum_at_one_precision_unit\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:sum|setup_limit\\s*\\+\\s*hold_limit|setup[^\\n]*hold)[^\\n]*(?:precision|greater|positive))"
-            }
-          ]
-        },
-        {
-          "test": "tests/ch31/test_illegal_setuphold_negative_sum.sv",
-          "observation": "セットアップ限界を負にして和が精度を下回る既存ケースで、該当する和の制約の診断を確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "fec6bba1ec33e5d8b4907bb60bb50be882d40caf088f22034d8f76ff1176ef81",
-          "evidence": [
-            {
-              "file": "tests/ch31/test_illegal_setuphold_negative_sum.sv",
-              "contains": "$setuphold(posedge clk, d, -5, 2)"
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "`timescale 1ns/1ns"
             },
             {
-              "file": "tests/ch31/test_illegal_setuphold_negative_sum.sv",
-              "contains": ":expected_stderr_regex: test_illegal_setuphold_negative_sum\\.sv:22:(?:\\d+:)?[^\\n]*(?i:(?:sum|setup_limit\\s*\\+\\s*hold_limit|setup[^\\n]*hold)[^\\n]*(?:precision|greater|positive))"
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "$setuphold(posedge clk, posedge data, 5, -3, notifier);"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#15 early = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#1 middle = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#1 late = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#3 clk = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.expected",
+              "contains": "start=0 interior=1 end=0"
             }
           ]
         }
@@ -348058,51 +348093,99 @@
     {
       "id": "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM",
       "clause": "31.3.6",
-      "kind": "error",
-      "behavior": "If either recrem limit is negative, recovery_limit plus removal_limit shall exceed one simulation precision unit.",
-      "acceptance": "If either recrem limit is negative, recovery_limit plus removal_limit shall exceed one simulation precision unit.",
+      "kind": "normal",
+      "behavior": "With a negative recrem limit, the sum of the limits must exceed one precision unit to admit an interior violation tick.",
+      "acceptance": "For each choice of negative limit, an event gap of four ticks triggers the notifier. Gaps of three and five ticks do not.",
       "source_note": "IEEE 1800-2023 31.3.6; complete own-body source review, blocks B019, B020. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
       "checks": [
         {
-          "test": "tests/ch31/test_illegal_recrem_negative_recovery_sum_at_precision.sv",
-          "observation": "負の recovery 限界ともう一方の和がシミュレーション精度と同じ場合に宣言を拒否することを確認する。",
-          "reviewed_on": "2026-11-24",
+          "test": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+          "observation": "負の recovery ではクロックを先に変化させる。精度2単位の窓で、イベントの間隔が3、4、5のうち4のときだけ通知が反転する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "cd146b06602b661f8a13fe5485c3417603f3a130ca554db198529b31a6cdb994",
+          "inputs_sha256": "5f1d191f258db7d1284387e3f5d0db2cd6a7eb74d22e422c73e0dc82c1f952f3",
           "evidence": [
             {
-              "file": "tests/ch31/test_illegal_recrem_negative_recovery_sum_at_precision.sv",
-              "contains": "posedge clk, -3, 4"
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": ":negative_timing: enabled"
             },
             {
-              "file": "tests/ch31/test_illegal_recrem_negative_recovery_sum_at_precision.sv",
-              "contains": "1ns/1ns"
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "`timescale 1ns/1ns"
             },
             {
-              "file": "tests/ch31/test_illegal_recrem_negative_recovery_sum_at_precision.sv",
-              "contains": ":expected_stderr_regex: test_illegal_recrem_negative_recovery_sum_at_precision\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:sum|recovery_limit\\s*\\+\\s*removal_limit|recrem)[^\\n]*(?:precision|greater|positive))"
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "wire clk = reference, rst_n = at_time;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "$recrem(posedge rst_n, posedge clk, -3, 5, notifier);"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "#10 first = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "#3 early = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "#1 middle = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+              "contains": "#1 late = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.expected",
+              "contains": "start=0 interior=1 end=0"
             }
           ]
         },
         {
-          "test": "tests/ch31/test_illegal_recrem_negative_removal_sum_at_precision.sv",
-          "observation": "負の removal 限界ともう一方の和がシミュレーション精度と同じ場合に宣言を拒否することを確認する。",
-          "reviewed_on": "2026-11-24",
+          "test": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+          "observation": "負の removal ではリセットを先に解除する。精度2単位の窓で、イベントの間隔が3、4、5のうち4のときだけ通知が反転する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "8bceee9cb749c5cd3c16e51f8a861289e2b4d77cb95aaed43346cfab147e9d06",
+          "inputs_sha256": "100b11ad7557c2dd3fd08a84e8a9dedbffcbd1b0db244a3aaa8af0c90818ca49",
           "evidence": [
             {
-              "file": "tests/ch31/test_illegal_recrem_negative_removal_sum_at_precision.sv",
-              "contains": "posedge clk, 4, -3"
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": ":negative_timing: enabled"
             },
             {
-              "file": "tests/ch31/test_illegal_recrem_negative_removal_sum_at_precision.sv",
-              "contains": "1ns/1ns"
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "`timescale 1ns/1ns"
             },
             {
-              "file": "tests/ch31/test_illegal_recrem_negative_removal_sum_at_precision.sv",
-              "contains": ":expected_stderr_regex: test_illegal_recrem_negative_removal_sum_at_precision\\.sv:18:(?:\\d+:)?[^\\n]*(?i:(?:sum|recovery_limit\\s*\\+\\s*removal_limit|recrem)[^\\n]*(?:precision|greater|positive))"
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "wire rst_n = reference, clk = at_time;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "$recrem(posedge rst_n, posedge clk, 5, -3, notifier);"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "#10 first = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "#3 early = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "#1 middle = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
+              "contains": "#1 late = 1;"
+            },
+            {
+              "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.expected",
+              "contains": "start=0 interior=1 end=0"
             }
           ]
         }
@@ -348119,12 +348202,12 @@
       "check_groups": [
         {
           "id": "negative-recovery-and-negative-removal",
-          "observation": "recovery と removal のそれぞれを負にして、精度と等しい和の拒否を検査する。",
-          "reviewed_on": "2026-11-24",
+          "observation": "負の recovery と負の removal のそれぞれで、精度2単位の窓の両端と内部を同じ実行で比較する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
           "tests": [
-            "tests/ch31/test_illegal_recrem_negative_recovery_sum_at_precision.sv",
-            "tests/ch31/test_illegal_recrem_negative_removal_sum_at_precision.sv"
+            "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
+            "tests/ch31/test_recrem_negative_removal_two_tick_window.sv"
           ]
         }
       ]
@@ -360607,29 +360690,7 @@
       "acceptance": "For same-named cells mapped to one library the last encountered definition replaces the earlier one; multiple same-named modules in one compiler invocation require a warning.",
       "source_note": "IEEE 1800-2023 33.3.1.1; complete own-body source review, blocks B005. The rule is paraphrased; conditions and referenced rules remain applicable.",
       "modality": "mandatory",
-      "checks": [
-        {
-          "test": "tests/ch33/test_duplicate_cell_last_definition_wins.sv",
-          "observation": "The module dcl is defined twice in one source file, so both cells map to the same library work. The instance u runs the last definition and prints second, and the test requires a warning for the two definitions in one invocation. 区別: If the first definition stayed in the library, u would print first; if the duplicate were neither replaced nor warned about, the output or the required warning would be missing.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "69e196d055c6863dbf4dee3b6a552499b49f156bf60dbd66ab4a2a773c9f3546",
-          "evidence": [
-            {
-              "file": "tests/ch33/test_duplicate_cell_last_definition_wins.sv",
-              "contains": "module dcl;\n  initial $display(\"first\");\nendmodule\n\nmodule dcl;\n  initial $display(\"second\");\nendmodule"
-            },
-            {
-              "file": "tests/ch33/test_duplicate_cell_last_definition_wins.sv",
-              "contains": ":expected_stderr_regex: (?i)warn"
-            },
-            {
-              "file": "tests/ch33/test_duplicate_cell_last_definition_wins.expected",
-              "contains": "second"
-            }
-          ]
-        }
-      ],
+      "checks": [],
       "source_spans": [
         {
           "section": "33.3.1.1",
@@ -360637,7 +360698,8 @@
             "B005"
           ]
         }
-      ]
+      ],
+      "interpretation_issue": "kirimasim-tests#144"
     },
     {
       "id": "SV2023-33.3.1.1-EXTRACT-MAP-CELLS-AVAILABLE",
@@ -544800,14 +544862,22 @@
       "checks": [
         {
           "test": "tests/ch30/test_A_extra_module_path.sv",
-          "observation": "実行でA.8.3-EXTRACT-MODULE-PATHを観測する。The state-dependent path conditions write the conditional form with an attribute after ?, the binary form with an attribute, the unary form with an attribute, and module path primaries. 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cb7cb0b10213825d623d7804f0d2f7c2650750ca2dbbcd145e2f76e8bf539468",
+          "observation": "属性を演算子の直後に付けた条件式、二項式、単項式を状態依存パスに使い、すべて受理されて done が出ることを確認する。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "df00d3dac871be23919618a8791ccbc4e5e08d5123beabf56c388df5069824cf",
           "evidence": [
             {
               "file": "tests/ch30/test_A_extra_module_path.sv",
-              "contains": ":name: test_A_extra_module_path"
+              "contains": "if (sel ?(* c1 *) en : 1)"
+            },
+            {
+              "file": "tests/ch30/test_A_extra_module_path.sv",
+              "contains": "if (sel &(* c2 *) en)"
+            },
+            {
+              "file": "tests/ch30/test_A_extra_module_path.sv",
+              "contains": "if (~(* c3 *) sel)"
             },
             {
               "file": "tests/ch30/test_A_extra_module_path.expected",
@@ -545753,14 +545823,22 @@
       "checks": [
         {
           "test": "tests/ch30/test_A_extra_module_path.sv",
-          "observation": "実行でA.8.4-EXTRACT-MODULE-PRIMARYを観測する。The state-dependent path conditions write the conditional form with an attribute after ?, the binary form with an attribute, the unary form with an attribute, and module path primaries. 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cb7cb0b10213825d623d7804f0d2f7c2650750ca2dbbcd145e2f76e8bf539468",
+          "observation": "状態依存パスの条件で単純連結、反復連結、括弧付きの最小・標準・最大値の式を受理すると done が出る。設計内の関数呼び出しは対象外とする。",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "df00d3dac871be23919618a8791ccbc4e5e08d5123beabf56c388df5069824cf",
           "evidence": [
             {
               "file": "tests/ch30/test_A_extra_module_path.sv",
-              "contains": ":name: test_A_extra_module_path"
+              "contains": "if ({sel, en})"
+            },
+            {
+              "file": "tests/ch30/test_A_extra_module_path.sv",
+              "contains": "if ({2{sel}})"
+            },
+            {
+              "file": "tests/ch30/test_A_extra_module_path.sv",
+              "contains": "if ((1:2:3))"
             },
             {
               "file": "tests/ch30/test_A_extra_module_path.expected",

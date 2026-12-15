@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.97%、Ghostを除く実行 52.38%、Ghostとkirimasimを含む実行 91.66%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Ghostを除く実行 52.39%、Ghostとkirimasimを含む実行 91.67%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -14,11 +14,11 @@
 - 規格棚卸し: 本文1–41章と附属書A–Q、計 1740 見出し。
 - 全資料の確認・要求抽出: 1740/1740 節 (100.00%)、15846/15846 出典ブロックを分類済み。
 - 規定部分の資料確認: 1703/1703 節 (100.00%)。
-- 解釈保留: 1 論点、1 節、4 登録行。保留を完了・テスト対応済みに数えません。
-- 規定部分の解釈保留なし: 1702/1703 見出し (99.94%)。資料確認率・動作網羅率とは別です。
-- 登録済み動作に対する要求カバレッジ（テスト設計）: 12328/12332 (99.97%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11303/12332 (91.66%)。
-- 登録済みだがテスト未対応: 4 動作。
+- 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
+- 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
+- 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11305/12332 (91.67%)。
+- 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
 
@@ -150,9 +150,9 @@
 - `fourstate-boundaries-20261119d-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:28:09.101257+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3082/12332 動作確認、古い入力との対応 454 件。
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3879/12332 動作確認、古い入力との対応 454 件。
-- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3590/12332 動作確認、古い入力との対応 37 件。
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3080/12332 動作確認、古い入力との対応 456 件。
+- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3877/12332 動作確認、古い入力との対応 456 件。
+- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3588/12332 動作確認、古い入力との対応 39 件。
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -161,7 +161,7 @@
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9962/12332 動作確認、古い入力との対応 46 件。
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9953/12332 動作確認、古い入力との対応 61 件。
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 動作確認、古い入力との対応 8 件。
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 動作確認、古い入力との対応 3 件。
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 動作確認、古い入力との対応 1 件。
@@ -198,7 +198,7 @@
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:34:43.344807+00:00` / 4634/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:34:43.344807+00:00` / 4632/12332 動作確認、古い入力との対応 15 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -521,9 +521,9 @@
 - `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
-- `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -613,19 +613,23 @@
 - `packed-read-controls-20261119w-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:33:32.423404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:24:44.663674+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3597/12332 動作確認、古い入力との対応 15 件。
-- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3597/12332 動作確認、古い入力との対応 15 件。
+- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3595/12332 動作確認、古い入力との対応 17 件。
+- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3595/12332 動作確認、古い入力との対応 17 件。
+- `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
+- `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
+- `portable-fixtures-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T20:55:20.494163+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
+- `portable-fixtures-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:55:53.123614+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `power-boundaries-20261119f-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:09:59.513731+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `power-boundaries-20261119f-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:13:51.962818+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pragma-reset-controls-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:48:24.171246+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pragma-reset-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:48:24.319606+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `preprocessor-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:40:54.993218+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
+- `preprocessor-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:40:54.993218+00:00` / 0/12332 動作確認、古い入力との対応 11 件。
 - `preprocessor-effects-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:24.040211+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `preprocessor-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:31.905991+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 動作確認、古い入力との対応 11 件。
-- `preprocessor-refresh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.833556+00:00` / 57/12332 動作確認、古い入力との対応 11 件。
-- `preprocessor-refresh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.867445+00:00` / 57/12332 動作確認、古い入力との対応 11 件。
+- `preprocessor-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:31.905991+00:00` / 0/12332 動作確認、古い入力との対応 11 件。
+- `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 動作確認、古い入力との対応 12 件。
+- `preprocessor-refresh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.833556+00:00` / 57/12332 動作確認、古い入力との対応 12 件。
+- `preprocessor-refresh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.867445+00:00` / 57/12332 動作確認、古い入力との対応 12 件。
 - `primitives-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T03:51:52.714029+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `primitives-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:51:59.846146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `primitives-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:52:06.790486+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -662,13 +666,17 @@
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `recrem-boundary-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T20:56:08.581343+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `recrem-boundary-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:56:21.347228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
 - `reqgap-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:04.150898+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
 - `reqgap-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:42.524351+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
-- `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 動作確認、古い入力との対応 1 件。
-- `reqgap2-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:18.982868+00:00` / 6/12332 動作確認、古い入力との対応 1 件。
-- `reqgap2-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:46.782913+00:00` / 6/12332 動作確認、古い入力との対応 1 件。
+- `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 動作確認、古い入力との対応 2 件。
+- `reqgap2-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:18.982868+00:00` / 6/12332 動作確認、古い入力との対応 2 件。
+- `reqgap2-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:46.782913+00:00` / 6/12332 動作確認、古い入力との対応 2 件。
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `reqgap3-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:09:50.844161+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `reqgap3-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:10:24.715784+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
@@ -1783,7 +1791,7 @@
 - 30 Specify blocks: 解釈保留なし 31/31、登録 157、テスト対応 157。
 - 31 Timing checks: 解釈保留なし 26/26、登録 180、テスト対応 180。
 - 32 Backannotation using the standard delay format: 解釈保留なし 14/14、登録 131、テスト対応 131。
-- 33 Configuring the contents of a design: 解釈保留なし 36/36、登録 63、テスト対応 63。
+- 33 Configuring the contents of a design: 解釈保留なし 35/36、登録 63、テスト対応 62。
 - 34 Protected envelopes: 解釈保留なし 104/104、登録 214、テスト対応 214。
 - 35 Direct programming interface: 解釈保留なし 31/31、登録 143、テスト対応 143。
 - 36 Programming language interface (PLI/VPI) overview: 解釈保留なし 29/29、登録 163、テスト対応 163。
@@ -9145,13 +9153,13 @@ net_alias 文は，接続／エイリアスルールの下で相互接続のネ�
 
 `6.7` / `normal` / 実行確認あり
 
-interconnect宣言は汎用の宣言形式を用い、許される箇所では暗黙の範囲／符号指定構文、個別のunpacked次元、および最大1つの遅延値を指定できる。
+interconnect 宣言には任意の packed 次元、1つの遅延値、識別子ごとに異なる unpacked 次元を指定できる。
 
-合格基準: interconnect宣言は汎用の宣言形式を用い、許される箇所では暗黙の範囲／符号指定構文、個別のunpacked次元、および最大1つの遅延値を指定できる。
+合格基準: interconnect 宣言には任意の packed 次元、1つの遅延値、識別子ごとに異なる unpacked 次元を指定できる。
 
 規定の性質: `definition`。
 
-- [test_interconnect_declaration_generic_forms.sv](../tests/ch6/test_interconnect_declaration_generic_forms.sv): interconnect 宣言を汎用形で3つ書く: 範囲も符号も無い s、符号と範囲 \[3:0\] と遅延値1つ #2 の sv、範囲 \[3:0\] で2つの識別子 ia \[0:1\], ib \[1:0\] にそれぞれ別の unpacked 次元を付けた宣言。これらでドライバと受け手のネットポートを接続し（ia は配列ポート同士を丸ごと、ib は2つのドライバから要素ごとに受けて配列ポートへ）、時刻10に受け手側のポートの値を 's=1 sv=-3 ia=1 2 ib\[1\]=5 ib\[0\]=6' で比べる。 区別: 暗黙のデータ型（範囲なし・符号付き範囲）、遅延値1つ、識別子ごとの unpacked 次元、2つ目の識別子のいずれかの形を受け付けない実装はコンパイルで拒否して出力が無くなる。宣言を受け付けても接続先のネットと併合しない、あるいは unpacked 次元を識別子ごとに付けずに配列や要素の対応を誤る実装では、受け手の値（sv=-3 や ia/ib の各要素）が変わる。
+- [test_interconnect_declaration_generic_forms.sv](../tests/ch6/test_interconnect_declaration_generic_forms.sv): 範囲なし、範囲と遅延値1つ、識別子ごとに異なる配列次元を持つ3種類の interconnect を接続する。時刻10に符号付きの受信ポートで -3 を読み、配列全体と要素別の接続順を比較する。
 
 ### SV2023-6.7-EXTRACT-NET-DECLARATION-LIST
 
@@ -26156,17 +26164,17 @@ supply1 / strong1 / pull1 / weak1 / highz1 は1値強度である。
 
 ### SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE
 
-`10.3.4` / `error` / テスト対応あり・実行未確認
+`10.3.4` / `normal` / 実行確認あり
 
 supply0 / supply1以外のスカラーネットに対して，ユーザ指定の連続駆動強度を適用した。
 
-合格基準: supply0 / supply1以外のスカラーネットに対して，ユーザ指定の連続駆動強度を適用した。
+合格基準: スカラーの強度解決、単一 bit の代入先ごとの独立した強度、電源入力の強度が変化しないことを観測する。
 
 規定の性質: `mandatory`。
 
 - [test_scalar_continuous_drive_strength_resolves_against_pull_driver.sv](../tests/ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver.sv): 同じ入力に強い駆動と弱い駆動を指定し、他のプル駆動に対して選ばれるスカラー値が異なることを検査する。
-- [test_illegal_user_drive_strength_on_full_vector_net.sv](../tests/ch10/test_illegal_user_drive_strength_on_full_vector_net.sv): 駆動強度を持つ代入の左辺をベクター全体にしたとき、スカラーという制約に反する箇所を診断する。
-- [test_illegal_user_drive_strength_on_supply_net.sv](../tests/ch10/test_illegal_user_drive_strength_on_supply_net.sv): 電源ネットの連続駆動にユーザー指定の強度を付けた行で診断を要求する。
+- [test_continuous_strength_on_individual_net_bits.sv](../tests/ch10/test_continuous_strength_on_individual_net_bits.sv): ビットごとに別の強度で駆動し、入力の変化に伴って上位と下位の強度が St0 と We0 から We1 と Pu1 に変わることを確認する。
+- [test_scalar_drive_strength_from_supply_sources.sv](../tests/ch10/test_scalar_drive_strength_from_supply_sources.sv): 電源ネットを入力にだけ使い、電源の強度が Su0 と Su1 のまま、スカラー出力の強度が We0 から Pu1 に変わることを確認する。
 
 ### SV2023-10.3.4-EXTRACT-TWO-STRENGTHS
 
@@ -63247,7 +63255,7 @@ undef はコンパイルユニット内で定義された名前付けマクロ�
 
 規定の性質: `mandatory`。
 
-- [test_ifdef_directive_names_not_defined.sv](../tests/ch22/test_ifdef_directive_names_not_defined.sv): \`ifdef define と \`elsif include はどちらも不成立で `else(3)、`ifndef undef は成立(1)、式 (timescale || resetall) は不成立(0)、(resetall || A) は A によってのみ成立(1)となることを表示する。 区別: 指令名を定義済みとみなす実装(Icarus 13.0 は timescale を定義済みとする)では define/include=1 や expr=1、undef=0 になり、\`elsif の後の指令名を扱えない実装(Verilator 5.052)はコンパイルできない。
+- [test_ifdef_directive_names_not_defined.sv](../tests/ch22/test_ifdef_directive_names_not_defined.sv): define と celldefine はどちらも未定義で第3分岐に進む。undef も未定義で、timescale と resetall の論理和は偽になる。定義した A を含む式だけが真になる。
 
 ### SV2023-22.6-EXTRACT-FIRST-SUCCESS
 
@@ -81108,16 +81116,15 @@ pulsestyle_onevent / pulsestyle_ondetect宣言はパス出力をリストする�
 
 ### SV2023-31.3.3-EXTRACT-NEGATIVE-SUM
 
-`31.3.3` / `error` / テスト対応あり・実行未確認
+`31.3.3` / `normal` / 実行確認あり
 
-setup_limithold_limitはシミュレーション精度の1単位を超えなければならない。
+setuphold の制限値が負の場合、違反が起こり得る時刻が窓の内部にあるためには制限値の和が精度1単位を超える必要がある。
 
-合格基準: setup_limithold_limitはシミュレーション精度の1単位を超えなければならない。
+合格基準: 精度1単位でセットアップ時間 5、ホールド時間 -3 の場合、精度2単位の窓の内部での変化により通知が反転する。両端での変化では通知は反転しない。
 
 規定の性質: `mandatory`。
 
-- [test_illegal_setuphold_negative_sum_at_one_precision_unit.sv](../tests/ch31/test_illegal_setuphold_negative_sum_at_one_precision_unit.sv): 負のホールド限界で和がちょうど精度の1単位になる境界を拒否し、和と精度を指す診断を確認する。
-- [test_illegal_setuphold_negative_sum.sv](../tests/ch31/test_illegal_setuphold_negative_sum.sv): セットアップ限界を負にして和が精度を下回る既存ケースで、該当する和の制約の診断を確認する。
+- [test_setuphold_negative_sum_two_precision_units.sv](../tests/ch31/test_setuphold_negative_sum_two_precision_units.sv): 負のホールド時間を有効にし、時刻20のクロックに対してデータを15、16、17で別々に変化させる。精度2単位の窓の内部にある16だけで通知が反転する。
 
 ### SV2023-31.3.3-EXTRACT-NONNEGATIVE-EQUIVALENCE
 
@@ -81485,16 +81492,16 @@ recremは 31.9 のルールで負の限界を受け入れます
 
 ### SV2023-31.3.6-EXTRACT-NEGATIVE-SUM
 
-`31.3.6` / `error` / テスト対応あり・実行未確認
+`31.3.6` / `normal` / 実行確認あり
 
-recovery_limit＋removal_limitが負ならば，1シミュレーション精度単位を超えなければならない。
+recrem の制限値が負の場合、違反が起こり得る時刻が窓の内部にあるためには制限値の和が精度1単位を超える必要がある。
 
-合格基準: recovery_limit＋removal_limitが負ならば，1シミュレーション精度単位を超えなければならない。
+合格基準: どちらの制限値を負にしても、イベント間隔が4単位のときに通知が反転する。間隔が3単位と5単位のときには反転しない。
 
 規定の性質: `mandatory`。
 
-- [test_illegal_recrem_negative_recovery_sum_at_precision.sv](../tests/ch31/test_illegal_recrem_negative_recovery_sum_at_precision.sv): 負の recovery 限界ともう一方の和がシミュレーション精度と同じ場合に宣言を拒否することを確認する。
-- [test_illegal_recrem_negative_removal_sum_at_precision.sv](../tests/ch31/test_illegal_recrem_negative_removal_sum_at_precision.sv): 負の removal 限界ともう一方の和がシミュレーション精度と同じ場合に宣言を拒否することを確認する。
+- [test_recrem_negative_recovery_two_tick_window.sv](../tests/ch31/test_recrem_negative_recovery_two_tick_window.sv): 負の recovery ではクロックを先に変化させる。精度2単位の窓で、イベントの間隔が3、4、5のうち4のときだけ通知が反転する。
+- [test_recrem_negative_removal_two_tick_window.sv](../tests/ch31/test_recrem_negative_removal_two_tick_window.sv): 負の removal ではリセットを先に解除する。精度2単位の窓で、イベントの間隔が3、4、5のうち4のときだけ通知が反転する。
 
 ### SV2023-31.3.6-EXTRACT-NONNEGATIVE-EQUIVALENCE
 
@@ -84649,7 +84656,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.1.1-EXTRACT-DUPLICATE-CELL-LAST
 
-`33.3.1.1` / `normal` / 実行確認あり
+`33.3.1.1` / `normal` / テスト未対応
 
 ライブラリにマッピングされた同名セルの場合は，最後に出会った定義が最初の定義を置き換える。複数の同名モジュールが 1 つのコンパイラ呼び出しで使用される場合は、警告が必要です。
 
@@ -84657,7 +84664,8 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 規定の性質: `mandatory`。
 
-- [test_duplicate_cell_last_definition_wins.sv](../tests/ch33/test_duplicate_cell_last_definition_wins.sv)：モジュール dcl は1つのソースファイルに2回定義され，両セルが同じライブラリにマッピングされる。インスタンスuは最後の定義を実行してsecondを出力し、テストは1回の実行に2つの定義があることへの警告を要求する。区別: ライブラリに最初の定義が残っていれば、uはfirstを出力する。重複した場合 置き換えも警告もされず 出力も警告も欠ける
+未解決の解釈: `kirimasim-tests#144`（対応承認・節完了を保留）。
+
 
 ### SV2023-33.3.1.1-EXTRACT-MAP-CELLS-AVAILABLE
 
@@ -127206,7 +127214,7 @@ Mintypmax表現は1つの表現または3つのコロンで区切られた表現
 
 規定の性質: `definition`。
 
-- [test_A_extra_module_path.sv](../tests/ch30/test_A_extra_module_path.sv) : 実行で A.8.3 - EXTRACT-MODULE-PATH を観測する。状態依存パスの条件では、?の後に属性を付けた条件形式、属性付きの二項形式、属性付きの単項形式、およびモジュールパスの一次式を記述する。区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。
+- [test_A_extra_module_path.sv](../tests/ch30/test_A_extra_module_path.sv): 属性を演算子の直後に付けた条件式、二項式、単項式を状態依存パスに使い、すべて受理されて done が出ることを確認する。
 
 ### SV2023-A.8.3-EXTRACT-PARAMETER
 
@@ -127475,7 +127483,7 @@ this.superは46の明確化によって制約されている。
 
 規定の性質: `definition`。
 
-- [test_A_extra_module_path.sv](../tests/ch30/test_A_extra_module_path.sv) : 実行で A.8.4 - EXTRACT-MODULE-PRIMARY を観測する。状態依存パスの条件では、?の後に属性を付けた条件形式、属性付きの二項形式、属性付きの単項形式、およびモジュールパスの一次式を記述する。区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。
+- [test_A_extra_module_path.sv](../tests/ch30/test_A_extra_module_path.sv): 状態依存パスの条件で単純連結、反復連結、括弧付きの最小・標準・最大値の式を受理すると done が出る。設計内の関数呼び出しは対象外とする。
 
 ### SV2023-A.8.4-EXTRACT-PRIMARY-46
 

@@ -25587,6 +25587,21 @@
     "要求カバレッジ（テスト設計）: 未確定（資料確認済み。": "Requirement coverage (test design): pending (source reviewed.",
     "規格要求の実行確認率: 未確定。": "Execution coverage of standard requirements: pending.",
     "解釈保留と要求の重複整理が残る）。": "Interpretation questions and semantic duplicate review remain open).",
-    "資料確認、保留解釈の解決、要求単位の重複整理、分母のレビューを経て確定します。": "Final figures require source review, resolution of interpretation questions, semantic duplicate review, and approval of the denominator."
+    "資料確認、保留解釈の解決、要求単位の重複整理、分母のレビューを経て確定します。": "Final figures require source review, resolution of interpretation questions, semantic duplicate review, and approval of the denominator.",
+    "ZXQPH0QXZ : define と celldefine はどちらも未定義で第 ZXQPH1QXZ 分岐に進む。": "ZXQPH0QXZ — Both define and celldefine are undefined, selecting branch ZXQPH1QXZ.",
+    "ZXQPH0QXZ : ビットごとに別の強度で駆動し、入力の変化に伴って上位と下位の強度が ZXQPH1QXZ と ZXQPH2QXZ から ZXQPH3QXZ と ZXQPH4QXZ に変わることを確認する。": "ZXQPH0QXZ — Drive the bits independently. As the input changes, the high and low bit strengths change from ZXQPH1QXZ and ZXQPH2QXZ to ZXQPH3QXZ and ZXQPH4QXZ.",
+    "ZXQPH0QXZ : 属性を演算子の直後に付けた条件式、二項式、単項式を状態依存パスに使い、すべて受理されて done が出ることを確認する。": "ZXQPH0QXZ — Check that state-dependent paths accept conditional, binary and unary expressions with attributes immediately after their operators and reach the done message.",
+    "ZXQPH0QXZ : 状態依存パスの条件で単純連結、反復連結、括弧付きの最小・標準・最大値の式を受理すると done が出る。": "ZXQPH0QXZ — The test prints done after accepting simple and repeated concatenations and a parenthesized mintypmax expression in state-dependent path conditions.",
+    "ZXQPH0QXZ : 範囲なし、範囲と遅延値 ZXQPH1QXZ つ、識別子ごとに異なる配列次元を持つ ZXQPH2QXZ 種類の interconnect を接続する。": "ZXQPH0QXZ — Connect ZXQPH2QXZ interconnect forms covering a scalar without a range, a range with ZXQPH1QXZ delay value and different array dimensions per identifier.",
+    "ZXQPH0QXZ : 負のホールド時間を有効にし、時刻 ZXQPH1QXZ のクロックに対してデータを ZXQPH2QXZ 、 ZXQPH3QXZ 、 ZXQPH4QXZ で別々に変化させる。": "ZXQPH0QXZ — Enable negative hold timing and change the data independently at times ZXQPH2QXZ, ZXQPH3QXZ and ZXQPH4QXZ relative to the clock at ZXQPH1QXZ.",
+    "ZXQPH0QXZ : 電源ネットを入力にだけ使い、電源の強度が ZXQPH1QXZ と ZXQPH2QXZ のまま、スカラー出力の強度が ZXQPH3QXZ から ZXQPH4QXZ に変わることを確認する。": "ZXQPH0QXZ — Use the supply nets only as inputs. Their strengths stay at ZXQPH1QXZ and ZXQPH2QXZ while the scalar output changes from ZXQPH3QXZ to ZXQPH4QXZ.",
+    "undef も未定義で、timescale と resetall の論理和は偽になる。": "The name undef is also undefined, and the logical OR of timescale and resetall is false.",
+    "定義した A を含む式だけが真になる。": "Only the expression containing the defined macro A is true.",
+    "時刻 ZXQPH0QXZ に符号付きの受信ポートで ZXQPH1QXZ を読み、配列全体と要素別の接続順を比較する。": "At time ZXQPH0QXZ, read ZXQPH1QXZ at the signed receiver and check the ordering of whole-array and individual element connections.",
+    "精度 ZXQPH0QXZ 単位の窓の内部にある ZXQPH1QXZ だけで通知が反転する。": "In the window of ZXQPH0QXZ precision units, only the interior transition at ZXQPH1QXZ toggles the notifier.",
+    "設計内の関数呼び出しは対象外とする。": "Design function calls are outside the scope of this test.",
+    "ZXQPH0QXZ : 負の recovery ではクロックを先に変化させる。": "ZXQPH0QXZ — For negative recovery the clock edge comes first.",
+    "ZXQPH0QXZ : 負の removal ではリセットを先に解除する。": "ZXQPH0QXZ — For negative removal reset release comes first.",
+    "精度 ZXQPH0QXZ 単位の窓で、イベントの間隔が ZXQPH1QXZ 、 ZXQPH2QXZ 、 ZXQPH3QXZ のうち ZXQPH4QXZ のときだけ通知が反転する。": "In the window of ZXQPH0QXZ precision units, compare gaps of ZXQPH1QXZ, ZXQPH2QXZ and ZXQPH3QXZ ticks. Only the gap of ZXQPH4QXZ toggles the notifier."
   }
 }

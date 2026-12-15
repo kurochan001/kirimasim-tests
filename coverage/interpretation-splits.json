@@ -565,7 +565,7 @@
       "resolution": null
     },
     {
-      "test": "ch31/test_illegal_setuphold_negative_sum",
+      "test": "ch31/test_setuphold_negative_sum_below_precision",
       "kind": "contested",
       "clauses": [
         "31.3.3",
@@ -573,22 +573,109 @@
       ],
       "readings": {
         "ja": {
-          "a": "負の制限値があるとき、setupとholdの和は正でなければならず、満たさない設計は拒否されます。",
-          "b": "31.9.1は、そのような値に警告と補正を定めていて、拒否は定めていません。"
+          "a": "31.3.3 の和の制限を静的な制約と読み、精度1単位以下の和を拒否する。",
+          "b": "31.3.3 は拒否を明記していない。31.9.1 の短い窓の規則を考慮し、警告を許して実行開始を求める。"
         },
         "en": {
-          "a": "With a negative limit the sum of setup and hold has to be positive, so a design that breaks this is rejected.",
-          "b": "31.9.1 gives a warning and a repair for such values, not a rejection."
+          "a": "Read the sum restriction in 31.3.3 as a static constraint and reject sums at or below one precision unit.",
+          "b": "Clause 31.3.3 specifies no mandatory rejection. In light of the short-window rule in 31.9.1, allow warnings and expect simulation to start."
         }
       },
-      "expectation_follows": "a",
+      "expectation_follows": "b",
       "source": {
-        "document": "docs/pass-nowhere-review-20261112.md",
-        "anchor": "contested-tests"
+        "document": "docs/portable-fixtures-20261216.md",
+        "anchor": "limits"
       },
       "proposal": {
-        "ja": "テストをやめるか、警告を認めます。",
-        "en": "Drop the test or accept a warning."
+        "ja": "受理の観測は記録に残し、負の制限の要件には精度2単位の対照を使う。",
+        "en": "Track acceptance separately and use the two-tick control for the negative-limit requirement."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch31/test_setuphold_negative_sum_at_one_precision_unit",
+      "kind": "contested",
+      "clauses": [
+        "31.3.3",
+        "31.9.1"
+      ],
+      "readings": {
+        "ja": {
+          "a": "31.3.3 の和の制限を静的な制約と読み、精度1単位以下の和を拒否する。",
+          "b": "31.3.3 は拒否を明記していない。31.9.1 の短い窓の規則を考慮し、警告を許して実行開始を求める。"
+        },
+        "en": {
+          "a": "Read the sum restriction in 31.3.3 as a static constraint and reject sums at or below one precision unit.",
+          "b": "Clause 31.3.3 specifies no mandatory rejection. In light of the short-window rule in 31.9.1, allow warnings and expect simulation to start."
+        }
+      },
+      "expectation_follows": "b",
+      "source": {
+        "document": "docs/portable-fixtures-20261216.md",
+        "anchor": "limits"
+      },
+      "proposal": {
+        "ja": "受理の観測は記録に残し、負の制限の要件には精度2単位の対照を使う。",
+        "en": "Track acceptance separately and use the two-tick control for the negative-limit requirement."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch31/test_recrem_negative_recovery_sum_at_one_precision_unit",
+      "kind": "contested",
+      "clauses": [
+        "31.3.6",
+        "31.9.1"
+      ],
+      "readings": {
+        "ja": {
+          "a": "31.3.6 の和の制限を静的な制約と読み、精度1単位以下の和を拒否する。",
+          "b": "31.3.6 は拒否を明記していない。31.9.1 の短い窓の規則を考慮し、警告を許して実行開始を求める。"
+        },
+        "en": {
+          "a": "Read the sum restriction in 31.3.6 as a static constraint and reject sums at or below one precision unit.",
+          "b": "Clause 31.3.6 specifies no mandatory rejection. In light of the short-window rule in 31.9.1, allow warnings and expect simulation to start."
+        }
+      },
+      "expectation_follows": "b",
+      "source": {
+        "document": "docs/portable-fixtures-20261216.md",
+        "anchor": "recrem"
+      },
+      "proposal": {
+        "ja": "受理の観測は記録に残し、負の制限の要件には精度2単位の対照を使う。",
+        "en": "Track acceptance separately and use the two-tick control for the negative-limit requirement."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch31/test_recrem_negative_removal_sum_at_one_precision_unit",
+      "kind": "contested",
+      "clauses": [
+        "31.3.6",
+        "31.9.1"
+      ],
+      "readings": {
+        "ja": {
+          "a": "31.3.6 の和の制限を静的な制約と読み、精度1単位以下の和を拒否する。",
+          "b": "31.3.6 は拒否を明記していない。31.9.1 の短い窓の規則を考慮し、警告を許して実行開始を求める。"
+        },
+        "en": {
+          "a": "Read the sum restriction in 31.3.6 as a static constraint and reject sums at or below one precision unit.",
+          "b": "Clause 31.3.6 specifies no mandatory rejection. In light of the short-window rule in 31.9.1, allow warnings and expect simulation to start."
+        }
+      },
+      "expectation_follows": "b",
+      "source": {
+        "document": "docs/portable-fixtures-20261216.md",
+        "anchor": "recrem"
+      },
+      "proposal": {
+        "ja": "受理の観測は記録に残し、負の制限の要件には精度2単位の対照を使う。",
+        "en": "Track acceptance separately and use the two-tick control for the negative-limit requirement."
       },
       "status": "unresolved",
       "resolution": null
@@ -700,7 +787,7 @@
       "resolution": null
     },
     {
-      "test": "ch33/test_duplicate_cell_last_definition_wins",
+      "test": "ch33/test_config_swaps_cell_bindings_in_work",
       "kind": "contested",
       "clauses": [
         "33.3.1.1",
@@ -716,14 +803,19 @@
           "b": "3.13 a) forbids the second declaration of the same name."
         }
       },
-      "expectation_follows": "a",
+      "expectation_follows": "both",
       "source": {
-        "document": "docs/ghost-only-review-rest-20261113.md",
-        "anchor": "contested"
+        "document": "docs/portable-fixtures-20261216.md",
+        "anchor": "bindings"
       },
       "proposal": null,
-      "status": "unresolved",
-      "resolution": null
+      "status": "resolved",
+      "resolution": {
+        "commit": "2ad2d548f45a5c773cfde85fa11649c47e692b0c",
+        "date": "2026-12-16",
+        "ja": "別名のセルを構成で明示的に選ぶ。同名定義の要件は解釈保留とする。",
+        "en": "Bind distinctly named cells explicitly. The duplicate-definition requirement remains on hold."
+      }
     },
     {
       "test": "ch36/test_vpi_chk_error_callbacks",

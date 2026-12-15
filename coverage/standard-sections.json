@@ -9537,7 +9537,7 @@
       "title": "File path resolution",
       "pdf_page": 937,
       "kind": "normative",
-      "review": "complete",
+      "review": "in_progress",
       "reviewed_on": "2026-10-22",
       "review_note": "All path specificity levels, unresolved multiple-library error, available cells and repeated compile/duplicate warning semantics extracted; command-line override remains optional informative guidance."
     },

@@ -26819,6 +26819,27 @@
     "A ZXQPH0QXZ entry of an ZXQPH1QXZ file annotates an interconnect delay to an input port, so the port and what follows it see the change later than the variable that drives it": "ZXQPH1QXZ ファイルの ZXQPH0QXZ は入力ポートへの接続遅延を注釈する。ポートとその先の信号は、駆動元の変数より遅れて変化する",
     "An ZXQPH0QXZ parser diagnoses a ZXQPH1QXZ entry nested inside ZXQPH2QXZ ( ZXQPH3QXZ ZXQPH4QXZ Annex ZXQPH5QXZ )": "ZXQPH0QXZ パーサーは ZXQPH2QXZ に入れ子にした ZXQPH1QXZ を診断する（ZXQPH3QXZ ZXQPH4QXZ 附属書 ZXQPH5QXZ）",
     "For a simulator that accepts an empty annotation configuration file, naming a configuration file that holds no directive annotates the same delays as leaving the argument out, for the default and each explicit ZXQPH0QXZ , with and without scale arguments": "空の注釈設定ファイルを受け付ける処理系では、既定または明示した ZXQPH0QXZ と倍率の指定の有無にかかわらず、空ファイルの指定と設定ファイルの省略で同じ遅延が注釈される",
-    "With ZXQPH0QXZ omitted, ZXQPH1QXZ applies default and explicit ZXQPH2QXZ choices, scale factors and scale type, including a call with a log file": "ZXQPH0QXZ を省略した ZXQPH1QXZ は、ログファイルを指定する呼び出しも含め、既定または明示した ZXQPH2QXZ、倍率、倍率の種類を適用する"
+    "With ZXQPH0QXZ omitted, ZXQPH1QXZ applies default and explicit ZXQPH2QXZ choices, scale factors and scale type, including a call with a log file": "ZXQPH0QXZ を省略した ZXQPH1QXZ は、ログファイルを指定する呼び出しも含め、既定または明示した ZXQPH2QXZ、倍率、倍率の種類を適用する",
+    "A configuration binds two instances to opposite cell definitions in the default work library, independently of declaration order": "既定の work ライブラリの2つのインスタンスに、宣言順に依存せず互いのセルを構成で割り当てる",
+    "A scalar assignment selects a supply source and applies its own drive strength while the rails keep supply strength": "スカラー代入で電源を選択し、電源の強度を保ったまま出力に代入独自の駆動強度を適用する",
+    "A setuphold check with a negative setup limit and a sum below one precision unit can reach the initial process": "セットアップ時間が負で和が精度1単位を下回る setuphold 検査があっても初期処理まで進む",
+    "A setuphold check with negative hold and a sum of one precision unit can elaborate and complete": "ホールド時間が負で和が精度1単位に等しい setuphold 検査を含む設計を構築し、実行を完了する",
+    "An interconnect declaration permits optional ZXQPH0QXZ dimensions, a single delay value and individual ZXQPH1QXZ dimensions on each identifier.": "interconnect 宣言には任意の ZXQPH0QXZ 次元、1つの遅延値、識別子ごとに異なる ZXQPH1QXZ 次元を指定できる。",
+    "For setup ZXQPH0QXZ and hold ZXQPH1QXZ at unit precision, a transition strictly inside the two-tick window triggers the notifier.": "精度1単位でセットアップ時間 ZXQPH0QXZ、ホールド時間 ZXQPH1QXZ の場合、精度2単位の窓の内部での変化により通知が反転する。",
+    "Interconnect declarations in the generic form, with no range, with a ZXQPH0QXZ range and one delay value, and with two identifiers that each have their own ZXQPH1QXZ dimension, declare nets that connect driver and receiver ports, whole arrays and single elements": "範囲なし、ZXQPH0QXZ 範囲と遅延値1つ、各識別子に個別の ZXQPH1QXZ 次元を持つ2つの識別子という汎用形の interconnect 宣言で、ポート同士や配列全体、個別の要素を接続する",
+    "Neither endpoint triggers it.": "両端での変化では通知は反転しない。",
+    "Observe scalar strength resolution, independent strengths on single- ZXQPH0QXZ targets and unchanged supply strengths on the source rails.": "スカラーの強度解決、単一 ZXQPH0QXZ の代入先ごとの独立した強度、電源入力の強度が変化しないことを観測する。",
+    "Separate continuous assignments drive two ZXQPH0QXZ selects with opposite asymmetric strengths": "2つの ZXQPH0QXZ 選択にそれぞれ別の連続代入を使い、0と1の強度の大小関係を逆にして駆動する",
+    "State-dependent paths accept conditional, binary and unary expressions with attributes, simple and repeated concatenations and a parenthesized mintypmax expression": "状態依存パスで属性付きの条件式、二項式、単項式、単純連結、反復連結、括弧付きの最小・標準・最大値の式を受理する",
+    "The names of compiler directives, such as define, celldefine, timescale and resetall, count as not defined for ZXQPH0QXZ , ZXQPH1QXZ and ZXQPH2QXZ , also inside a condition expression": "define、celldefine、timescale、resetall などの指示子名は ZXQPH0QXZ、ZXQPH1QXZ、ZXQPH2QXZ で、条件式の中でも未定義として扱う",
+    "With a negative hold limit a two-tick setuphold window triggers only for the interior tick": "ホールド時間が負で精度2単位の setuphold 窓では、内部の時刻でだけ違反が生じる",
+    "With a negative setuphold limit, the sum of the limits must exceed one precision unit to admit an interior violation tick.": "setuphold の制限値が負の場合、違反が起こり得る時刻が窓の内部にあるためには制限値の和が精度1単位を超える必要がある。",
+    "A negative recovery limit with a recrem sum of one precision unit permits simulation to start": "recovery が負で recrem の和が精度1単位でもシミュレーションを開始できる",
+    "A negative removal limit with a recrem sum of one precision unit permits simulation to start": "removal が負で recrem の和が精度1単位でもシミュレーションを開始できる",
+    "For each choice of negative limit, an event gap of four ticks triggers the notifier.": "どちらの制限値を負にしても、イベント間隔が4単位のときに通知が反転する。",
+    "Gaps of three and five ticks do not.": "間隔が3単位と5単位のときには反転しない。",
+    "With a negative recrem limit, the sum of the limits must exceed one precision unit to admit an interior violation tick.": "recrem の制限値が負の場合、違反が起こり得る時刻が窓の内部にあるためには制限値の和が精度1単位を超える必要がある。",
+    "With negative recovery only the interior tick of a two-tick recrem window toggles the notifier": "recovery が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する",
+    "With negative removal only the interior tick of a two-tick recrem window toggles the notifier": "removal が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する"
   }
 }

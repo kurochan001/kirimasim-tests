@@ -194,3 +194,4 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Triage of the requirements without tests (2026-11-20) | [English](unmapped-requirements-20261120.en.md) | [日本語](unmapped-requirements-20261120.md) |
 | Proposed classification of the generated tests (2026-11-20) | [English](generator-classification-20261120.en.md) | [日本語](generator-classification-20261120.md) |
 | Repository review (2026-11-21) | [English](repo-review-20261121.en.md) | [日本語](repo-review-20261121.md) |
+| Test review of December 16, 2026 | [English](portable-fixtures-20261216.en.md) | [日本語](portable-fixtures-20261216.md) |

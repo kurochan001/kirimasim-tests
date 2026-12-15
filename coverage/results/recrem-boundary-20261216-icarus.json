@@ -1,0 +1,33 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch31/test_recrem_allows_both_negative_limit_signs_above_sum_boundary": {
+   "status": "pass",
+   "inputs_sha256": "d71f6bd82eadaa86fc49d5bcb683b6a8cec1c56fd91c1efac99971f7d83fece5"
+  },
+  "ch31/test_recrem_negative_recovery_sum_at_one_precision_unit": {
+   "status": "pass",
+   "inputs_sha256": "b3cb362336ae3d0b1aeb0f87b6f1d9310be07f41a4a464128532b5110d5b5efc"
+  },
+  "ch31/test_recrem_negative_recovery_two_tick_window": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'start=0 interior=0 end=0', expected 'start=0 interior=1 end=0'",
+   "inputs_sha256": "5f1d191f258db7d1284387e3f5d0db2cd6a7eb74d22e422c73e0dc82c1f952f3"
+  },
+  "ch31/test_recrem_negative_removal_sum_at_one_precision_unit": {
+   "status": "pass",
+   "inputs_sha256": "30ae7df12d694b971c5caefff035da70425e92bf9bd21808fd0dffbecee01ccf"
+  },
+  "ch31/test_recrem_negative_removal_two_tick_window": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'start=0 interior=0 end=0', expected 'start=0 interior=1 end=0'",
+   "inputs_sha256": "100b11ad7557c2dd3fd08a84e8a9dedbffcbd1b0db244a3aaa8af0c90818ca49"
+  }
+ },
+ "generated_at": "2026-12-15T20:59:57.040420+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

@@ -40,7 +40,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 28 | [Gate-level and switch-level modeling](ch28.md) | 423 | 287 |
 | 29 | [User-defined primitives](ch29.md) | 148 | 61 |
 | 30 | [Specify blocks](ch30.md) | 74 ||
-| 31 | [Timing checks](ch31.md) | 92 ||
+| 31 | [Timing checks](ch31.md) | 94 ||
 | 32 | [Backannotation using the standard delay format](ch32.md) | 83 | 18 |
 | 33 | [Configuring the contents of a design](ch33.md) | 112 | 41 |
 | 34 | [Protected envelopes](ch34.md) | 59 ||

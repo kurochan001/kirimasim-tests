@@ -9,7 +9,7 @@
 | 機能 | 条項 | テスト | 正常系 | 規格違反 | 固定版の裏付け | 規格のみ | I | V | K | G | 要求（対応済み／行数） | 一覧の出典 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [type(this)](#type-this) | 6.23, 8.11 | 5 | 4 | 1 | 4 | 1 | 1 | 4 | 1 | 1 | 2/2 | DVConの18項目 |
-| [ifdef系の指令の論理式](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 2 | 2 | 3 | 5/5 | DVConの18項目 |
+| [ifdef系の指令の論理式](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 3 | 3 | 3 | 5/5 | DVConの18項目 |
 | [配列メソッド呼び出しの index_argument](#array-method-index-argument) | 7.12, 7.12.4 | 5 | 5 | 0 | 0 | 5 | 0 | 0 | 0 | 1 | 3/3 | DVConの18項目 |
 | [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 3 | 3 | 2/2 | DVConの18項目 |
 | [dist の default 項目](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 3 | 5 | 3/3 | DVConの18項目 |
@@ -58,7 +58,7 @@
 | テスト | 種類 | `:oracle:` | 保存済みの結果 |
 | --- | --- | --- | --- |
 | [`ch22/test_ifdef_branches_and_expressions`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_branches_and_expressions.sv) | 正常系 | `spec` | `I- V- Kp Gp` |
-| [`ch22/test_ifdef_directive_names_not_defined`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_directive_names_not_defined.sv) | 正常系 | `spec` | `I- V- K- Gp` |
+| [`ch22/test_ifdef_directive_names_not_defined`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_directive_names_not_defined.sv) | 正常系 | `spec` | `I- Vp Kp Gp` |
 | [`ch22/test_ifdef_expression`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_expression.sv) | 正常系 | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch22/test_illegal_ifdef_expression_operator`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_illegal_ifdef_expression_operator.sv) | 規格違反 | `spec verilator@5.052` | `Ip Vp K- G-` |
 

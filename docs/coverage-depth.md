@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23133 |
+| Tests | 23135 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -29,7 +29,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | both releases | 1834 |
 | Icarus Verilog 13.0 only | 8736 |
 | Verilator 5.052 or 5.054 only | 3639 |
-| standard only | 8924 |
+| standard only | 8926 |
 
 <a id="章別"></a>
 
@@ -65,7 +65,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 28 | Gate-level and switch-level modeling | 423 | 26 | 16.3 | 0 | 91 |
 | 29 | User-defined primitives | 148 | 14 | 10.6 | 0 | 37 |
 | 30 | Specify blocks | 74 | 23 | 3.2 | 0 | 35 |
-| 31 | Timing checks | 92 | 21 | 4.4 | 0 | 73 |
+| 31 | Timing checks | 94 | 21 | 4.5 | 0 | 75 |
 | 32 | Backannotation using the standard delay format | 83 | 11 | 7.5 | 0 | 64 |
 | 33 | Configuring the contents of a design | 112 | 19 | 5.9 | 0 | 96 |
 | 34 | Protected envelopes | 59 | 68 | 0.9 | 0 | 26 |

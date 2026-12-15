@@ -327,7 +327,7 @@ tests/ch20/test_typename_alias_of_specialized_class.sv",Maintaining the planning
 6,Data types,9,Processes,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,664,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1765,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,Data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1767,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,11,Operators and expressions,M,Modeling licensed,登録済み,14,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,4204,"tests/ch11/test_A_extra_specparam_range.sv
@@ -356,9 +356,9 @@ tests/gen/ch18/test_gen_cross_randreduce_33_signed_dynamic_sum_wide_2_sat_fail_s
 6,Data types,20,Utility system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1925,"tests/ch11/test_const_expr.sv
 tests/ch11/test_real_operand_result_types.sv
 tests/ch11/test_shortreal_result_and_condition_types.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1676,"tests/ch21/test_comb_systask_string_format.sv
-tests/ch21/test_wave_automatic_block_variables_are_not_dumped.sv
-tests/ch21/test_wave_vcd_var_type_of_time_variable.sv",Maintaining the planning and execution evidence of existing models.,,
+6,Data types,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1678,"tests/ch10/test_continuous_strength_on_individual_net_bits.sv
+tests/ch10/test_scalar_drive_strength_from_supply_sources.sv
+tests/ch21/test_comb_systask_string_format.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,22,Compiler directives,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,151,"tests/ch22/test_define_value_in_parameters.sv
 tests/ch22/test_resetall_default_nettype.sv
 tests/ch5/test_literals_macros_specify.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -642,9 +642,9 @@ tests/gen/ch17/test_gen_cross_checksample_1_interface_wildcard_edge_nba_negedge_
 10,Assignment statements,20,Utility system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,447,"tests/ch10/test_contassign_system_function_operand.sv
 tests/ch23/test_module_common_item_kinds.sv
 tests/ch7/test_array_init.sv",Maintaining the planning and execution evidence of existing models.,,
-10,Assignment statements,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,708,"tests/ch10/test_alias_bidirectional_shared_drivers.sv
-tests/ch21/test_format_p_struct.sv
-tests/ch21/test_wave_alias_nets_share_values.sv",Maintaining the planning and execution evidence of existing models.,,
+10,Assignment statements,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,710,"tests/ch10/test_alias_bidirectional_shared_drivers.sv
+tests/ch10/test_continuous_strength_on_individual_net_bits.sv
+tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",Maintaining the planning and execution evidence of existing models.,,
 10,Assignment statements,22,Compiler directives,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,89,"tests/ch37/test_vpi_module_relations.sv
 tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_assign_same.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_brace_assign_unit.sv",Maintaining the planning and execution evidence of existing models.,,

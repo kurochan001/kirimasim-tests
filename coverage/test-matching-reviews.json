@@ -9857,9 +9857,9 @@
     },
     {
       "test": "tests/ch22/test_include_nested.sv",
-      "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
-      "reviewed_on": "2026-10-28",
-      "reviewer": "Codex (AI); not an independent human review",
+      "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
+      "reviewed_on": "2026-12-16",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -9874,8 +9874,8 @@
               "contains": "`include \"include_nested_outer.svh\""
             }
           ],
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review"
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)"
         }
       ]
     },
@@ -9905,9 +9905,9 @@
     },
     {
       "test": "tests/ch22/test_include_guard_two_files.sv",
-      "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
-      "reviewed_on": "2026-10-28",
-      "reviewer": "Codex (AI); not an independent human review",
+      "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
+      "reviewed_on": "2026-12-16",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -9922,8 +9922,8 @@
               "contains": "3 * `INCLUDE_GUARD_TWO_FILES_SCALE"
             }
           ],
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review"
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)"
         }
       ]
     },
@@ -44976,9 +44976,9 @@
     },
     {
       "test": "tests/ch22/test_resetall_restores_defaults_keeps_macros.sv",
-      "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
-      "reviewed_on": "2026-10-28",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
+      "reviewed_on": "2026-12-16",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -44987,8 +44987,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "`celldefine は設計要素の外にだけ置かれ、設計要素の内側でも置けるという許可（推奨は外側）を観測する刺激がない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-16",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch22/test_resetall_restores_defaults_keeps_macros.sv",
@@ -56632,8 +56632,8 @@
     },
     {
       "test": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
-      "inputs_sha256": "915fd4eb28cc4d612950ad99f33f68646002ff325124db7db0a03f03f4c1ccea",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "e51ca5cb2022a9caa8f2531e679b283158e6a3a4bb009fe1b277885d040d531c",
+      "reviewed_on": "2026-12-16",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -56641,18 +56641,42 @@
           "requirement_ids": [
             "SV2023-31.3.3-EXTRACT-NEGATIVE-SUM"
           ],
-          "disposition": "partial_observation",
-          "explanation": "負のホールド限界と精度2単位の和を与え、シミュレーションまで進んで実際に違反時の通知を起こす正常系。精度1単位で拒否するケースは別に検査する。",
-          "reviewed_on": "2026-11-24",
+          "disposition": "citation_refinement",
+          "explanation": "31.3.3 と 31.9.1 に従い、負の制限を有効にして精度2単位の窓の両端と内部を比較する。精度1単位以下での診断は判定に含めない。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
-              "contains": "$setuphold(posedge clk, posedge data, 5, -3, notifier)"
+              "contains": ":negative_timing: enabled"
             },
             {
               "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
-              "contains": "display(\"notifier=%b\""
+              "contains": "`timescale 1ns/1ns"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "$setuphold(posedge clk, posedge data, 5, -3, notifier);"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#15 early = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#1 middle = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#1 late = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.sv",
+              "contains": "#3 clk = 1;"
+            },
+            {
+              "file": "tests/ch31/test_setuphold_negative_sum_two_precision_units.expected",
+              "contains": "start=0 interior=1 end=0"
             }
           ]
         }
@@ -57934,8 +57958,8 @@
     },
     {
       "test": "tests/ch31/test_recrem_allows_both_negative_limit_signs_above_sum_boundary.sv",
-      "inputs_sha256": "7b035ae3eb4cf1d881766b488cc0ac7b7c53ebc33a61033cefb47477cf811480",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "d71f6bd82eadaa86fc49d5bcb683b6a8cec1c56fd91c1efac99971f7d83fece5",
+      "reviewed_on": "2026-12-16",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -57944,8 +57968,8 @@
             "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM"
           ],
           "disposition": "partial_observation",
-          "explanation": "境界のすぐ上で recovery と removal のどちらが負でも実行できる合法ケース。境界の拒否は別の二つのテストで検査する。",
-          "reviewed_on": "2026-11-24",
+          "explanation": "ネット端子を使い、和が精度2単位になる2通りの符号を一緒に指定して実行できることを確認する。負の制限を有効にした窓の内部と両端は別々のテストで検査する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
           "evidence": [
             {
@@ -60536,9 +60560,9 @@
     },
     {
       "test": "tests/ch22/test_22_extra_include_syntax.sv",
-      "inputs_sha256": "872b646a1936fc075c82b14896d6c98891aedd7510b0929c7a82729d639c7d7a",
+      "inputs_sha256": "9f12cd01b23d3da9031978bc2e5b81e25ebb257be07dc88af2cf3248245837a6",
       "scope": "Include syntax witnessed by this fixture.",
-      "reviewed_on": "2026-11-25",
+      "reviewed_on": "2026-12-16",
       "reviewer": "Codex (AI)",
       "decisions": [
         {
@@ -60546,7 +60570,7 @@
             "SV2023-22.4-EXTRACT-INCLUDE-SYNTAX"
           ],
           "disposition": "partial_observation",
-          "reviewed_on": "2026-11-25",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
           "explanation": "三つの include がすべて二重引用符形式なので、このテストは引用符形式とその記述場所を検証する。山括弧形式は両方の構文を使う別のテストで照合する。",
           "evidence": [

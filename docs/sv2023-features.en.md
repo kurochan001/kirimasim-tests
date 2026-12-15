@@ -9,7 +9,7 @@ For each feature added by 1800-2023, the number of tests that exercise it and wh
 | Feature | Clauses | Tests | Legal | Illegal | Fixed-release oracle | Standard only | I | V | K | G | Requirements (mapped / rows) | Listed in |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [type(this)](#type-this) | 6.23, 8.11 | 5 | 4 | 1 | 4 | 1 | 1 | 4 | 1 | 1 | 2/2 | the 18 DVCon items |
-| [Logical expressions in the ifdef directives](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 2 | 2 | 3 | 5/5 | the 18 DVCon items |
+| [Logical expressions in the ifdef directives](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 3 | 3 | 3 | 5/5 | the 18 DVCon items |
 | [Index argument of an array method call](#array-method-index-argument) | 7.12, 7.12.4 | 5 | 5 | 0 | 0 | 5 | 0 | 0 | 0 | 1 | 3/3 | the 18 DVCon items |
 | [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 3 | 3 | 2/2 | the 18 DVCon items |
 | [default item of dist](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 3 | 5 | 3/3 | the 18 DVCon items |
@@ -58,7 +58,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
 | [`ch22/test_ifdef_branches_and_expressions`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_branches_and_expressions.sv) | legal | `spec` | `I- V- Kp Gp` |
-| [`ch22/test_ifdef_directive_names_not_defined`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_directive_names_not_defined.sv) | legal | `spec` | `I- V- K- Gp` |
+| [`ch22/test_ifdef_directive_names_not_defined`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_directive_names_not_defined.sv) | legal | `spec` | `I- Vp Kp Gp` |
 | [`ch22/test_ifdef_expression`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_expression.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch22/test_illegal_ifdef_expression_operator`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_illegal_ifdef_expression_operator.sv) | illegal | `spec verilator@5.052` | `Ip Vp K- G-` |
 

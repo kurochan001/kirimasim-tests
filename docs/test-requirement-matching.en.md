@@ -6,7 +6,7 @@
 
 [Requirement-coverage aggregation](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](../coverage/test-matching/) / [Content check errors](existing-test-matching-review-20261022.en.md)
 
-The reference candidates are listed from the citation section for all 23133 tests. The test which has registered the demand response based on stimulus and expected result is 7449 tests, and the test which is not registered is 15684 tests.
+The reference candidates are listed from the citation section for all 23135 tests. The test which has registered the demand response based on stimulus and expected result is 7447 tests, and the test which is not registered is 15688 tests.
 
 The mapping based on the verification content of all tests is not complete. The list of candidates is an automatic process and does not represent approval of the match. The number of registered units is the number of units that correspond to at least one requirement, and not the number of completed verification of each test. Multiple observations of one test and the response of another test verifying the same requirement are recorded in sequence.
 
@@ -30,10 +30,10 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 
 1493 The range and judgment of the present paper were recorded in [Review judgement table](../coverage/test-matching-reviews.json). This is a record of the scope-limited judgments, not the number of completed reviews of the whole test. This information is not used as information for the corresponding registration or to increase the operation coverage rate. Checks the input hash, the string base, and the request ID, preventing the reuse of the decision after the change.
 
-- `citation_refinement` : 191 item.
+- `citation_refinement` : 192 item.
 - `compound_requirement` : 176 item.
 - `oracle_issue` : 241 item.
-- `partial_observation` : 2292 item.
+- `partial_observation` : 2291 item.
 
 <a id="章別の登録状況"></a>
 
@@ -67,9 +67,9 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch28 : All 423 tests, registered 262 tests, unregistered 161 tests.
 - ch29 : All 148 tests, registered 62 tests, unregistered 86 tests.
 - ch30 : All 74 tests, registered 72 tests, unregistered 2 tests.
-- ch31 : All 92 tests, registered 84 tests, unregistered 8 tests.
+- ch31 : All 94 tests, registered 83 tests, unregistered 11 tests.
 - ch32 : All 83 tests, registered 48 tests, unregistered 35 tests.
-- ch33 : All 112 tests, registered 62 tests, unregistered 50 tests.
+- ch33 : All 112 tests, registered 61 tests, unregistered 51 tests.
 - ch34 : All 59 tests, registered 59 tests, unregistered 0 tests.
 - ch35 : All 488 tests, registered 187 tests, unregistered 301 tests.
 - ch36 : All 105 tests, registered 90 tests, unregistered 15 tests.
