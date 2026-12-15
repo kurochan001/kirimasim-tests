@@ -36,13 +36,13 @@ module test_gen_keyed_pattern_65_down_down_keyed;
     base = 65'h194c25af36712d8e7;
     inside_row = 65'h49e306591ca744a1;
     alternate = 65'h1715c8323c8c1a235;
-    grid = '{3: '{4: alternate, default: inside_row}, default: '{default: base}};
+    grid = '{3: '{4: alternate, default: inside_row}, default: row_t'{default: base}};
     $display("p0");
     show_grid();
     base = 65'h1f813653ca4762d8;
     inside_row = 65'h1afb77a5d15ce2182;
     alternate = 65'h3b4e217525e0a460;
-    grid = '{3: '{4: alternate, default: inside_row}, default: '{default: base}};
+    grid = '{3: '{4: alternate, default: inside_row}, default: row_t'{default: base}};
     $display("p1");
     show_grid();
   end

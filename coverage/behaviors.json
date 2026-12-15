@@ -244492,9 +244492,9 @@
         {
           "test": "tests/ch21/test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds.sv",
           "observation": "先に二語を範囲内へ読み込み、配列内だがタスクの指定範囲外のアドレスでエラーを出し、後続の範囲内アドレスへ移らないことを確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "24d660374899e04de7e373400304c1d986b9531ee2d8426bc8bad2ae0ea947f2",
+          "inputs_sha256": "5b285ccd66cc71c0fe7ef2183d88d6328156dcef357dc07808c2e326c31d979e",
           "evidence": [
             {
               "file": "tests/ch21/test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds.sv",
@@ -244506,7 +244506,7 @@
             },
             {
               "file": "tests/ch21/test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*bad_window\\.mem)(?=[^\\n]*address)(?=[^\\n]*(?:out of range|outside))[^\\n]+"
+              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\baddress\\b)(?=[^\\n]*(?:out of range|outside))[^\\n]*(?:\\bbad_window\\.mem\\b|\\$readmemh\\b[^\\n]*@f\\b)"
             },
             {
               "file": "tests/ch21/test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds.expected",
@@ -294492,9 +294492,9 @@
         {
           "test": "tests/ch23/test_uwire_nonmerge_warns_when_port_width_conversion_is_required.sv",
           "observation": "ポートの内側と外側それぞれの符号付き入力と符号なし出力に幅変換が必要な接続を作り、四つの未統合警告を個別に検査する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "c16e8f389e2799ec5720d687ccb3ae52d7a86cad49a501b662b129a3f9d10b03",
+          "inputs_sha256": "092b13a77b6cfa58d5075fe5447f0f16bc3fa3d279d8808dc67bf534c954cb90",
           "evidence": [
             {
               "file": "tests/ch23/test_uwire_nonmerge_warns_when_port_width_conversion_is_required.sv",
@@ -294510,7 +294510,7 @@
             },
             {
               "file": "tests/ch23/test_uwire_nonmerge_warns_when_port_width_conversion_is_required.sv",
-              "contains": ":expected_stderr_regex: (?ims)\\A(?=.*?^(?=[^\\n]*warning)(?=[^\\n]*(?:ingress_adapted|narrow_actual))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)(?=.*?^(?=[^\\n]*warning)(?=[^\\n]*(?:egress_adapted|wide_actual))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)(?=.*?^(?=[^\\n]*warning)(?=[^\\n]*(?:ingress_external|narrow_uwire))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)(?=.*?^(?=[^\\n]*warning)(?=[^\\n]*(?:egress_external|wide_uwire))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)"
+              "contains": ":expected_stderr_regex: (?ims)\\A(?=.*?^(?=[^\\n]*\\bwarning\\b)(?=[^\\n]*(?:\\b(?:ingress_adapted|narrow_actual)\\b|\\btest_uwire_nonmerge_warns_when_port_width_conversion_is_required\\.sv:36:))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)(?=.*?^(?=[^\\n]*\\bwarning\\b)(?=[^\\n]*(?:\\b(?:egress_adapted|wide_actual)\\b|\\btest_uwire_nonmerge_warns_when_port_width_conversion_is_required\\.sv:37:))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)(?=.*?^(?=[^\\n]*\\bwarning\\b)(?=[^\\n]*(?:\\b(?:ingress_external|narrow_uwire)\\b|\\btest_uwire_nonmerge_warns_when_port_width_conversion_is_required\\.sv:38:))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)(?=.*?^(?=[^\\n]*\\bwarning\\b)(?=[^\\n]*(?:\\b(?:egress_external|wide_uwire)\\b|\\btest_uwire_nonmerge_warns_when_port_width_conversion_is_required\\.sv:40:))(?=[^\\n]*\\buwire\\b)(?=[^\\n]*(?:merg|collaps|unresolved|single.driver))[^\\n]+)"
             },
             {
               "file": "tests/ch23/test_uwire_nonmerge_warns_when_port_width_conversion_is_required.expected",

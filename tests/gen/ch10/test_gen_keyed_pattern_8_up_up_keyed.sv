@@ -36,13 +36,13 @@ module test_gen_keyed_pattern_8_up_up_keyed;
     base = 8'he7;
     inside_row = 8'ha1;
     alternate = 8'h35;
-    grid = '{-1: '{-1: alternate, default: inside_row}, default: '{default: base}};
+    grid = '{-1: '{-1: alternate, default: inside_row}, default: row_t'{default: base}};
     $display("p0");
     show_grid();
     base = 8'hd8;
     inside_row = 8'h82;
     alternate = 8'h60;
-    grid = '{-1: '{-1: alternate, default: inside_row}, default: '{default: base}};
+    grid = '{-1: '{-1: alternate, default: inside_row}, default: row_t'{default: base}};
     $display("p1");
     show_grid();
   end

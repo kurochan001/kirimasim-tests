@@ -1,0 +1,217 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401",
+ "tests": {
+  "ch21/test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds": {
+   "status": "pass",
+   "inputs_sha256": "5b285ccd66cc71c0fe7ef2183d88d6328156dcef357dc07808c2e326c31d979e"
+  },
+  "ch21/test_readmem_stops_at_address_outside_selected_slice_without_resuming": {
+   "status": "pass",
+   "inputs_sha256": "1f9a181445a6cb8b239c1af7cf66bfe7a8426ac73ee51be5e2ed5714cdc8bc77"
+  },
+  "ch23/test_uwire_nonmerge_warns_when_port_width_conversion_is_required": {
+   "status": "pass",
+   "inputs_sha256": "092b13a77b6cfa58d5075fe5447f0f16bc3fa3d279d8808dc67bf534c954cb90"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_down_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "b06a6314098f67e919d525329b60933022b49affc7273a0b0974c4a6b22daa15"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_down_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "aeead405e49aae4c631aa68c26e393c4b8c8c2e2f2c3ebcb5a670414673c1430"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_down_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "8abb410df80cde41740e73e1161158ddfaece960986464469724221f750de52f"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_down_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "2bd2dd65c250ddfa296149d41534eebb2e268078e6c6f6c02970b24b4b4e74fc"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_down_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "e9df12f9ca472026844b97e124e9f7e6099e6b180d02b8ff54fef843aa17dae2"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_down_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "b78510050f93bca927bb5ad88307e6f0d528bb4f8cee1338d343da254dc420c9"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_up_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "140249a93205c8b60c3b28545a470e924f5f2583a47b0c0d2d623f055e56e303"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_up_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "bb415c0d20291acb38fc05a5314985adbdcf429bafd7c43930dc8d69c05c3366"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_up_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "c32e6fba4b7bc7ffbefb3b208149b269299bc703f7dde2499e2f6162735003b5"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_up_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "44bcabaeb4a5183b8a706e17c62f4da38adfe96b64a538e98318ee4871027e08"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_up_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "5b441ccf5bfaef7e076f9cb9dbfbbe270e353417d561c8ed2b5053a6df67c066"
+  },
+  "gen/ch21/test_gen_memory_window_binary_down_up_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "9ed8e3054a2a07887f8827779b294ae58a86866aaa4d7310ef0cb05420cfe35e"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_down_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "bc8205bb94149ffeacfdf20e5576b007dc19f98b585d9f029e90e151235c2d0f"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_down_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "ea970c4b0219cebbe9e55f9c795d317a72e418d0e3ce6200a84ce9808680b8fe"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_down_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "9ef99e8d98aad732533ef1efe47c4448d0e0ae02d9ef02f6652d20e310eac00f"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_down_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "0b8832760b35d1c98ff14e42308950b3d6a4275afa2b53fa44ef96af028bb1da"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_down_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "921c82418e2ea526d25f4ba132e0f32d87b9d6390dfa9a7a220e89278ea4d0e1"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_down_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "dc1b51ec22505a83f7eb729c55656d7df2a6fcc56b0f4dce7a1710eb61f1b586"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_up_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "0bd8696468166756280785fbd99ab85d21be5e6b2268bc12ca62d51d81a5b45a"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_up_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "fbd9995ed7a8aebcdbb5c86737a7f289a03f52f7c86c0cb31b161fe1e5baf37e"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_up_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "b41c6440175a58b63bfe291adad44682948e9a4c3d63181143c3fea95a17751d"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_up_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "a2ff6fd20fc7073544cc8692a5cbf9b659d473bc0d91b5ea1f616bcaec297386"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_up_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "1d00fd68e4523b63fd9e4849c215d3ab16d5f2371df4d1814e889087cb3cb812"
+  },
+  "gen/ch21/test_gen_memory_window_binary_up_up_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "0a1dfca42ec22510f0d5867715111125d8822220aa38a309605ef7c4227f3d9f"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_down_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "d245420f793d49c31279f8054ffb05f4022e7486527f699c0abd31c93599470d"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_down_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "e44bb60dd1d3b963124ca4386f3e8972909bdf99160e6091ad159b81b53b9dc5"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_down_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "b918032e28a37e3c297c849ba04076951e39650d60ceb673418c070b0249fa29"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_down_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "08276d42d861a50889ac4f9d30c6377af9c95d83130920f23c93ed5f3a42d812"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_down_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "1d22ad23c35f25f30bb2527cc36da9fc2ad8efe80912c1af67f4a1e70f9f4cba"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_down_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "f21088d4263c51d654ad0b7efd6ff9f0107fe6e14f9dba43b177cce3e896158c"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_up_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "87d7e24a1b0e3e580e507b03a908d2b2c95bcbd7a7f9cee951c333577c6bfb92"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_up_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "e32976d6e461a94a9403e740ebb8d553666aedcd8531ca0cc8b104997e46d9f0"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_up_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "7e99d6cf446bad371c3015252595fd0e5e6eaa66cbde7aa6d301cde8affec077"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_up_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "c9ec2ba1b5e3ccead589b925ff81415661c25410b6423e4327776fea5b3b3654"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_up_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "c474a7f44b81194fa9847c02a8f68444ff2bf4b9f01d3af1e65eac9711667901"
+  },
+  "gen/ch21/test_gen_memory_window_hex_down_up_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "a56821ef992fbaec999e43a2e3e8b7a9aeed1d13eb5ce7d5cc67fc9ee3b7e9b0"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_down_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "83555c0b9f37129c92e0661ddb888ad738e7cce7d2e75064172f8f328f089987"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_down_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "3cf6c2e8bc197ec27510d42b7d865bf35fff83b596c66767b6e6cb22b4dce9f9"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_down_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "46e8454028435f9a21a4baa318544b55d3a77de7ffccc0bcf9db53baf02ed3a3"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_down_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "51eae361aad60adde41717f09f99bf69368d945137e1ea88802db2f4fddc5f99"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_down_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "1d358a6f40b3882ca0391abbab9845877ecb95e2b77fd2520969979e3921e61b"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_down_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "dff1d745e84d123b2c6d8e801d83c7442e04e720d233a4b07d541e0afc5d58f6"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_up_comments_above": {
+   "status": "pass",
+   "inputs_sha256": "a46780a58b324f073e3dbdbda8d05837f4d53de010ef48f4e1d2c58a7203867c"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_up_comments_below": {
+   "status": "pass",
+   "inputs_sha256": "bb08f22dc1b67439b3a2da4499a2baef37ee8155af5428028333e1797cd47dcc"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_up_comments_rebase": {
+   "status": "pass",
+   "inputs_sha256": "04813d532f3136dddbb852a34c0e92c38889519d1f2e8f9d9f63d4f81a7b91b8"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_up_inline_above": {
+   "status": "pass",
+   "inputs_sha256": "b7d1f0e8144e1b7c1f9ce5ffd48033303785d2f2c27c51e9658234dae0f27bd7"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_up_inline_below": {
+   "status": "pass",
+   "inputs_sha256": "fc18fea53414c3446bc02990399537d692702197cf49fe080ebb98ed5a5c42f5"
+  },
+  "gen/ch21/test_gen_memory_window_hex_up_up_inline_rebase": {
+   "status": "pass",
+   "inputs_sha256": "4cc1750e0f572e9064407bd587e14ea6d9a0354c894a56ae92f3e54f4a6cdeef"
+  }
+ },
+ "generated_at": "2026-12-15T21:06:44.383014+00:00",
+ "runner_sha256": "4cd95f5d0f8fd8a866d71c0a2d4bf6004f9434ac3acf745166449e634b8d5c56",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false
+ }
+}

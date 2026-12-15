@@ -36,13 +36,13 @@ module test_gen_keyed_pattern_64_up_up_keyed;
     base = 64'h94c25af36712d8e7;
     inside_row = 64'h49e306591ca744a1;
     alternate = 64'h715c8323c8c1a235;
-    grid = '{-1: '{-1: alternate, default: inside_row}, default: '{default: base}};
+    grid = '{-1: '{-1: alternate, default: inside_row}, default: row_t'{default: base}};
     $display("p0");
     show_grid();
     base = 64'h1f813653ca4762d8;
     inside_row = 64'hafb77a5d15ce2182;
     alternate = 64'h3b4e217525e0a460;
-    grid = '{-1: '{-1: alternate, default: inside_row}, default: '{default: base}};
+    grid = '{-1: '{-1: alternate, default: inside_row}, default: row_t'{default: base}};
     $display("p1");
     show_grid();
   end

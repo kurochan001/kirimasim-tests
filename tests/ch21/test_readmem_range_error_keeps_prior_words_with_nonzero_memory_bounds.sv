@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds.expected
-:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*bad_window\.mem)(?=[^\n]*address)(?=[^\n]*(?:out of range|outside))[^\n]+
+:expected_stderr_regex: (?im)^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\baddress\b)(?=[^\n]*(?:out of range|outside))[^\n]*(?:\bbad_window\.mem\b|\$readmemh\b[^\n]*@f\b)
 */
 module test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds;
   logic [11:0] words[8:15];

@@ -59027,8 +59027,8 @@
     },
     {
       "test": "tests/ch21/test_readmem_stops_at_address_outside_selected_slice_without_resuming.sv",
-      "inputs_sha256": "5e8e41d04dc1ea2de32578bd0a3ba27e1a6f96908eb955801694d35a139e8751",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "1f9a181445a6cb8b239c1af7cf66bfe7a8426ac73ee51be5e2ed5714cdc8bc77",
+      "reviewed_on": "2026-12-16",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -59038,7 +59038,7 @@
           ],
           "disposition": "partial_observation",
           "explanation": "有効なメモリ添字でありながら要求した範囲から外れるアドレスをファイルに置き、診断と、後の範囲内のワードに読み込みが再開しないことを調べる実行時の検査。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
           "evidence": [
             {
@@ -59059,7 +59059,7 @@
             },
             {
               "file": "tests/ch21/test_readmem_stops_at_address_outside_selected_slice_without_resuming.sv",
-              "contains": ":expected_stderr_regex: \\A(?=[\\s\\S]*(?im:^[^\\n]*ascending_slice\\.mem[^\\n]*address[^\\n]*(?:out of range|outside)))(?=[\\s\\S]*(?im:^[^\\n]*descending_slice\\.mem[^\\n]*address[^\\n]*(?:out of range|outside)))"
+              "contains": ":expected_stderr_regex: (?ims)\\A(?=.*?^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\baddress\\b)(?=[^\\n]*(?:out of range|outside))[^\\n]*(?:\\bascending_slice\\.mem\\b|\\$readmemh\\b[^\\n]*@6\\b))(?=.*?^(?=[^\\n]*\\b(?:error|fatal)\\b)(?=[^\\n]*\\baddress\\b)(?=[^\\n]*(?:out of range|outside))[^\\n]*(?:\\bdescending_slice\\.mem\\b|\\$readmemb\\b[^\\n]*@1\\b))"
             }
           ]
         }

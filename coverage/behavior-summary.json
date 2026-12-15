@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "644fe69a079870b21d2a06b51cec4fac0b290910e48fb37d10b70a7b7198426c",
+  "registry_sha256": "65f0e4dbdfb1b63f570cac05f877412fdad8b760a93def882ce8cebf92a00835",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -2344,6 +2344,71 @@
           "unreviewed_oracle": 0,
           "stale": 7,
           "not_run": 12316,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "diagnostic-locations-20261216-ghost.json",
+        "simulator": "ghost",
+        "version": "private build f0160ea38840",
+        "generated_at": "2026-12-15T21:06:44.915319+00:00",
+        "executed": [
+          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR",
+          "SV2023-23.3.3.6-EXTRACT-UWIRE-NONMERGE-WARNING"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "diagnostic-locations-20261216-icarus.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+        "generated_at": "2026-12-15T21:06:45.565652+00:00",
+        "executed": [
+          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 1,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "diagnostic-locations-20261216-kirimasim.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401",
+        "generated_at": "2026-12-15T21:06:44.383014+00:00",
+        "executed": [
+          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR",
+          "SV2023-23.3.3.6-EXTRACT-UWIRE-NONMERGE-WARNING"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
         }
@@ -16875,7 +16940,6 @@
           "SV2023-21.3.8-EXTRACT-FEOF",
           "SV2023-21.4-EXTRACT-DEFAULT-UPWARD-LOAD",
           "SV2023-21.4-EXTRACT-ENDPOINT-LOAD",
-          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR",
           "SV2023-21.4-EXTRACT-LOAD-ANY-TIME",
           "SV2023-21.4-EXTRACT-MEMORY-ADDRESS-TOKEN",
           "SV2023-21.4-EXTRACT-MEMORY-DIRECTION",
@@ -24578,14 +24642,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 61,
+        "stale_links": 63,
         "status_counts": {
-          "pass": 9953,
+          "pass": 9952,
           "fail": 1,
           "known": 0,
           "unsupported": 1,
           "unreviewed_oracle": 1553,
-          "stale": 45,
+          "stale": 46,
           "not_run": 774,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30219,14 +30283,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 15,
+        "stale_links": 17,
         "status_counts": {
           "pass": 4632,
-          "fail": 109,
+          "fail": 108,
           "known": 1,
           "unsupported": 5331,
           "unreviewed_oracle": 1477,
-          "stale": 9,
+          "stale": 10,
           "not_run": 768,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30918,14 +30982,14 @@
         "executed": [
           "SV2023-6.6.2-EXTRACT-UWIRE-SINGLE-DRIVER"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 1,
           "fail": 0,
-          "known": 1,
+          "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30937,14 +31001,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-24T00:12:35.355240+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 2,
+          "known": 1,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30956,14 +31020,14 @@
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
         "generated_at": "2026-11-24T00:12:35.356687+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 2,
+          "known": 1,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -35191,17 +35255,15 @@
         "simulator": "icarus",
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-24T08:14:05.455504+00:00",
-        "executed": [
-          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR"
-        ],
-        "stale_links": 1,
+        "executed": [],
+        "stale_links": 2,
         "status_counts": {
-          "pass": 1,
+          "pass": 0,
           "fail": 0,
           "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
+          "stale": 2,
           "not_run": 12322,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -35213,14 +35275,14 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T08:14:08.492397+00:00",
         "executed": [],
-        "stale_links": 1,
+        "stale_links": 2,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
+          "stale": 2,
           "not_run": 12322,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -35232,14 +35294,14 @@
         "version": "Verilator 5.052 2026-09-05 rev v5.052",
         "generated_at": "2026-11-24T08:14:08.453211+00:00",
         "executed": [],
-        "stale_links": 1,
+        "stale_links": 2,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 3,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
+          "stale": 2,
           "not_run": 12322,
           "unmapped": 0,
           "interpretation_pending": 5

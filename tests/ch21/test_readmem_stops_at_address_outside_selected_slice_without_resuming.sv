@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_readmem_stops_at_address_outside_selected_slice_without_resuming.expected
-:expected_stderr_regex: \A(?=[\s\S]*(?im:^[^\n]*ascending_slice\.mem[^\n]*address[^\n]*(?:out of range|outside)))(?=[\s\S]*(?im:^[^\n]*descending_slice\.mem[^\n]*address[^\n]*(?:out of range|outside)))
+:expected_stderr_regex: (?ims)\A(?=.*?^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\baddress\b)(?=[^\n]*(?:out of range|outside))[^\n]*(?:\bascending_slice\.mem\b|\$readmemh\b[^\n]*@6\b))(?=.*?^(?=[^\n]*\b(?:error|fatal)\b)(?=[^\n]*\baddress\b)(?=[^\n]*(?:out of range|outside))[^\n]*(?:\bdescending_slice\.mem\b|\$readmemb\b[^\n]*@1\b))
 */
 module test_readmem_stops_at_address_outside_selected_slice_without_resuming;
   logic [7:0] ascending[0:7], descending[7:0], control[0:7], binary_control[7:0];

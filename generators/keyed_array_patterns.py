@@ -22,7 +22,9 @@ def make_case(width, outer_order, inner_order, form):
     override = f"'{{{column_index}: alternate, default: inside_row}}"
     expressions = {
         "replicate": "'{3{'{4{base}}}}",
-        "keyed": f"'{{{row_index}: {override}, default: '{{default: base}}}}",
+        # Match the unpacked row type at the outer default (10.9.1).
+        # An untyped pattern here can descend to the packed word's bits.
+        "keyed": f"'{{{row_index}: {override}, default: row_t'{{default: base}}}}",
         "leaf_type": f"'{{word_t: base, {row_index}: {override}}}",
         "row_type": f"'{{row_t: row_t'{{default: base}}, {row_index}: {override}}}",
     }

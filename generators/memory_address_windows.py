@@ -8,6 +8,7 @@ record distinguishes termination from merely skipping the offending word.
 """
 
 from itertools import product
+import re
 
 from common import Case
 
@@ -63,10 +64,15 @@ def make_case(radix, declaration, direction, layout, scenario):
         text = [f"/* @{low:x} 0 */", f"{tokens[0]} {tokens[1]} // @{high:x} 0",
                 f"{tokens[2]} /* skipped @{low:x} 0 */ {tokens[3]}", " ".join(tokens[4:])]
     task = "$readmemb" if radix == "binary" else "$readmemh"
-    extra = {} if scenario == "rebase" else {
-        "expected_stderr_regex": (r"(?im)^(?=[^\n]*\berror\b)(?=[^\n]*window\.mem)"
-                                  r"(?=[^\n]*address)(?=[^\n]*(?:out of range|outside))[^\n]+")
-    }
+    # Some diagnostics name the memory file, others give the task and
+    # offending hexadecimal address at the call site. Require the range
+    # error on the same line in either case.
+    extra = {}
+    if scenario != "rebase":
+        extra["expected_stderr_regex"] = (
+            r"(?im)^(?=[^\n]*\berror\b)(?=[^\n]*\baddress\b)(?=[^\n]*(?:out of range|outside))"
+            rf"[^\n]*(?:\bwindow\.mem\b|{re.escape(task)}\b[^\n]*@{rebase:x}\b)"
+        )
     lines = [f"module {name};", f"  logic [7:0] memory [{left}:{right}];", "  integer fd;",
              "  initial begin", "    foreach (memory[i]) memory[i] = 8'hee;",
              '    fd = $fopen("window.mem", "w");',
