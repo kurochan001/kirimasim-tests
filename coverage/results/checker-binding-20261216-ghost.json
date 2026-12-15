@@ -1,0 +1,27 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build f0160ea38840",
+ "tests": {
+  "ch17/test_checker_explicit_binding_takes_precedence_over_wildcard": {
+   "status": "pass",
+   "inputs_sha256": "ea967b423e024988cb1e7970162e28448faf39733543ac6ecebbd80b37a9e107"
+  },
+  "ch17/test_checker_instantiation_connection_forms": {
+   "status": "pass",
+   "inputs_sha256": "79a130e316deaa3f2e15486ec0b8a9187af2c2b30c98be9cfd054e7fc7cf4d96"
+  },
+  "ch17/test_checker_port_property_actual_attributes_and_omissions": {
+   "status": "pass",
+   "inputs_sha256": "e71126e0856251c25a1ec99e146df9b3c010af3c57ed6609572bfe868a81b8ca"
+  }
+ },
+ "generated_at": "2026-12-15T21:11:25.780214+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "f0160ea38840a73c15436cb4789e2e2bede4ea8a41effe54ac3979fb4f9686d0",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": false
+ }
+}

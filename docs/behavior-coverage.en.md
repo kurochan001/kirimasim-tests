@@ -74,6 +74,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ch19-tables-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:59.498597+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `checker-binding-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T21:11:25.570978+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -164,7 +166,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9952/12332 execution checked; 63 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9951/12332 execution checked; 63 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
@@ -124996,7 +124998,7 @@ Acceptance criterion: Checker-port list uses either ordered or named entries; or
 
 Normative role: `definition`。
 
-- [test_checker_named_empty_binding_takes_precedence_over_wildcard.sv](../tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv): Compare an attributed empty named connection with a wildcard and an explicit connection to the same signal.
+- [test_checker_explicit_binding_takes_precedence_over_wildcard.sv](../tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv) — Combine an attributed explicit connection with a wildcard. Compare the hit counts with those for a same-named signal and an omitted input.
 - [test_checker_port_property_actual_attributes_and_omissions.sv](../tests/ch17/test_checker_port_property_actual_attributes_and_omissions.sv): Observe an attributed ordered property actual with an omitted intervening actual, and an attributed named property actual with an implicit connection.
 - [test_checker_instantiation_connection_forms.sv](../tests/ch17/test_checker_instantiation_connection_forms.sv): Compare the outputs through all five legal connection forms of the same package-qualified checker.
 

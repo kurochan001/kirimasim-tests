@@ -25602,6 +25602,7 @@
     "設計内の関数呼び出しは対象外とする。": "Design function calls are outside the scope of this test.",
     "ZXQPH0QXZ : 負の recovery ではクロックを先に変化させる。": "ZXQPH0QXZ — For negative recovery the clock edge comes first.",
     "ZXQPH0QXZ : 負の removal ではリセットを先に解除する。": "ZXQPH0QXZ — For negative removal reset release comes first.",
-    "精度 ZXQPH0QXZ 単位の窓で、イベントの間隔が ZXQPH1QXZ 、 ZXQPH2QXZ 、 ZXQPH3QXZ のうち ZXQPH4QXZ のときだけ通知が反転する。": "In the window of ZXQPH0QXZ precision units, compare gaps of ZXQPH1QXZ, ZXQPH2QXZ and ZXQPH3QXZ ticks. Only the gap of ZXQPH4QXZ toggles the notifier."
+    "精度 ZXQPH0QXZ 単位の窓で、イベントの間隔が ZXQPH1QXZ 、 ZXQPH2QXZ 、 ZXQPH3QXZ のうち ZXQPH4QXZ のときだけ通知が反転する。": "In the window of ZXQPH0QXZ precision units, compare gaps of ZXQPH1QXZ, ZXQPH2QXZ and ZXQPH3QXZ ticks. Only the gap of ZXQPH4QXZ toggles the notifier.",
+    "ZXQPH0QXZ : 属性付きの明示指定をワイルドカードと組み合わせ、同名信号を渡す場合と入力を省略する場合の成立回数を比較する。": "ZXQPH0QXZ — Combine an attributed explicit connection with a wildcard. Compare the hit counts with those for a same-named signal and an omitted input."
   }
 }

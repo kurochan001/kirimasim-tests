@@ -959,9 +959,9 @@ tests/ch16/test_concurrent_assertion_names_and_control.sv",Maintaining the plann
 tests/ch21/test_strobe_sampled_value_current_step.sv
 tests/ch5/test_system_call_argument_forms.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 16,Assertions,22,Compiler directives,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch37/test_vpi_module_relations.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-16,Assertions,23,Modules and hierarchy,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,5,"tests/ch16/test_default_disable_iff_nested_module.sv
-tests/ch23/test_bind_assertion_basic.sv
-tests/ch23/test_module_items_nonport_kinds.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
+16,Assertions,23,Modules and hierarchy,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,6,"tests/ch16/test_default_disable_iff_nested_module.sv
+tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv
+tests/ch23/test_bind_assertion_basic.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 16,Assertions,24,Programs,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,42,"tests/ch16/test_assertions_in_interface_and_program.sv
 tests/ch16/test_concurrent_assertion_places_and_kinds.sv
 tests/ch16/test_default_clocking_assertion_clocks.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -1000,7 +1000,8 @@ tests/ch19/test_cg_declaration_contexts.sv","The candidates and sources of the c
 17,Checkers,20,Utility system tasks and system functions,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 17,Checkers,21,Input/output system tasks and system functions,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 17,Checkers,22,Compiler directives,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-17,Checkers,23,Modules and hierarchy,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,2,"tests/ch23/test_bind_instantiation_kinds.sv
+17,Checkers,23,Modules and hierarchy,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,3,"tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv
+tests/ch23/test_bind_instantiation_kinds.sv
 tests/ch3/test_module_instantiates_each_block_kind.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 17,Checkers,24,Programs,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,7,"tests/ch16/test_concurrent_assertion_places_and_kinds.sv
 tests/ch16/test_default_clocking_assertion_clocks.sv

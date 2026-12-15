@@ -28955,7 +28955,7 @@
     "SV2023-A.2.11-EXTRACT-EVENT": "38b00db2a76ad5c32bfc101b47950d1aa841609ba66c94ada31816420390135e",
     "SV2023-A.3.4-EXTRACT-TYPES-CMOS": "e4c30c288eab5b01c9db029e6703070a0f3f0f3f2bc5f93c083a4e44e3a02304",
     "SV2023-A.3.4-EXTRACT-TYPES-MOS": "8e57309ff6a27fa1b4487e653b9b4b5ab1668e8669919c87e54d370fcf23d44a",
-    "SV2023-A.4.1.4-EXTRACT-CHECKER-PORTS": "0b2383e8fd62993b8e42cd229cf923a57370caedde00461c2e3794f46194a471",
+    "SV2023-A.4.1.4-EXTRACT-CHECKER-PORTS": "7bbb73a3e39fef0714dc7a0a1bf58f099d2a0fd4a2364860f67feecb14b6bbc9",
     "SV2023-A.6.5-EXTRACT-EVENT": "f56a1cdcef0fddc6718f973f69d4b705b03dac30c2e22accf33abc3648b71a87",
     "SV2023-A.6.5-EXTRACT-WAIT": "c5d2f5e3053c06677ed78b41a5d8c2247e81922a35e769d45dc4ff40738dc18d",
     "SV2023-A.6.7-EXTRACT-CASE": "ad323d3df7dd57a9fd73d98097f66a59c377f9259f6e0e77ded5f9bd27dca288",
@@ -44809,5 +44809,5 @@
     "P",
     "Q"
   ],
-  "reason": "Issues #143–#149 recheck shared include inputs, scalar strength and both negative timing windows. Hold the duplicate-cell requirement under #144 pending interpretation of 3.13 and 33.3.1.1."
+  "reason": "Issue #153 checks wildcard precedence with an explicit value and observes a default through omission. The empty connection interpretation receives no credit."
 }

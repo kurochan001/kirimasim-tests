@@ -26840,6 +26840,7 @@
     "Gaps of three and five ticks do not.": "間隔が3単位と5単位のときには反転しない。",
     "With a negative recrem limit, the sum of the limits must exceed one precision unit to admit an interior violation tick.": "recrem の制限値が負の場合、違反が起こり得る時刻が窓の内部にあるためには制限値の和が精度1単位を超える必要がある。",
     "With negative recovery only the interior tick of a two-tick recrem window toggles the notifier": "recovery が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する",
-    "With negative removal only the interior tick of a two-tick recrem window toggles the notifier": "removal が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する"
+    "With negative removal only the interior tick of a two-tick recrem window toggles the notifier": "removal が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する",
+    "An explicit checker input overrides a wildcard while an omitted input takes the default": "チェッカ入力の明示指定がワイルドカードに優先し、省略した入力には既定値を使う"
   }
 }

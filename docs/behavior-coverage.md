@@ -74,6 +74,8 @@
 - `ch19-tables-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:59.498597+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `checker-binding-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T21:11:25.570978+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
@@ -164,7 +166,7 @@
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9952/12332 動作確認、古い入力との対応 63 件。
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9951/12332 動作確認、古い入力との対応 63 件。
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 動作確認、古い入力との対応 8 件。
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 動作確認、古い入力との対応 3 件。
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 動作確認、古い入力との対応 1 件。
@@ -124996,7 +124998,7 @@ PASS-ENABLEの原始型はtranif0 , tranif1 , rtranif1 , rtranif0です
 
 規定の性質: `definition`。
 
-- [test_checker_named_empty_binding_takes_precedence_over_wildcard.sv](../tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv): 同名信号があるポートに属性付きの空の名前付き接続を置き、ワイルドカードだけの場合や明示的に信号を渡した場合と評価結果を比較する。
+- [test_checker_explicit_binding_takes_precedence_over_wildcard.sv](../tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv): 属性付きの明示指定をワイルドカードと組み合わせ、同名信号を渡す場合と入力を省略する場合の成立回数を比較する。
 - [test_checker_port_property_actual_attributes_and_omissions.sv](../tests/ch17/test_checker_port_property_actual_attributes_and_omissions.sv): 位置順の属性付きプロパティ実引数と省略実引数を使い、名前付き形式のプロパティ実引数と暗黙の接続を通ったときの評価回数を比較する。
 - [test_checker_instantiation_connection_forms.sv](../tests/ch17/test_checker_instantiation_connection_forms.sv): パッケージ修飾の同じチェッカを位置順、属性付き、すべて名前付き、暗黙の名前付き、ワイルドカードで接続し、各出力を比較する。
 

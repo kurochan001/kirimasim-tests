@@ -537018,27 +537018,39 @@
       "modality": "definition",
       "checks": [
         {
-          "test": "tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv",
-          "observation": "同名信号があるポートに属性付きの空の名前付き接続を置き、ワイルドカードだけの場合や明示的に信号を渡した場合と評価結果を比較する。",
-          "reviewed_on": "2026-11-24",
+          "test": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+          "observation": "属性付きの明示指定をワイルドカードと組み合わせ、同名信号を渡す場合と入力を省略する場合の成立回数を比較する。",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "8ce3b6c75957fd5f91cbab9dca1e9246e6f26af5a450b94549203044a5bf505c",
+          "inputs_sha256": "ea967b423e024988cb1e7970162e28448faf39733543ac6ecebbd80b37a9e107",
           "evidence": [
             {
-              "file": "tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv",
-              "contains": ".*, (* keep = 1 *) .gate(), .slot(0));"
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+              "contains": "input bit gate = 1"
             },
             {
-              "file": "tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv",
-              "contains": "checker_binding_monitor wildcard_binding(.slot(1), .*);"
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+              "contains": ".*, (* keep = 1 *) .gate(!gate), .slot(0)"
             },
             {
-              "file": "tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv",
-              "contains": "checker_binding_monitor written_binding(.clk(clk), .gate(gate), .slot(2));"
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+              "contains": "wildcard_binding(.slot(1), .*)"
             },
             {
-              "file": "tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.expected",
-              "contains": "empty=2 wildcard=1 written=1"
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+              "contains": "written_binding(.clk(clk), .gate(gate), .slot(2))"
+            },
+            {
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+              "contains": "default_binding(.clk(clk), .slot(3))"
+            },
+            {
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
+              "contains": "gate = 1;"
+            },
+            {
+              "file": "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.expected",
+              "contains": "explicit=2 wildcard=1 written=1 default=3"
             }
           ]
         },
@@ -537109,13 +537121,13 @@
         {
           "id": "checker-ordered-named-and-wildcard-connections",
           "tests": [
-            "tests/ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard.sv",
+            "tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv",
             "tests/ch17/test_checker_port_property_actual_attributes_and_omissions.sv",
             "tests/ch17/test_checker_instantiation_connection_forms.sv"
           ],
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-16",
           "reviewer": "Codex (AI)",
-          "observation": "Compare ordered property arguments and omissions, named and wildcard forms, and an explicit empty named override."
+          "observation": "Compare ordered property arguments and omissions, implicit and explicit named inputs, a wildcard with an explicit override and a default for an omitted input."
         }
       ]
     },
