@@ -12,15 +12,16 @@
 */
 `timescale 1ns/1ns
 module test_recrem_allows_both_negative_limit_signs_above_sum_boundary;
-  reg rst_n = 0, clk = 0;
+  reg reset_in = 0, clock_in = 0;
+  wire rst_n = reset_in, clk = clock_in;
   reg negative_recovery = 0, negative_removal = 0;
   specify
     $recrem(posedge rst_n, posedge clk, -3, 5, negative_recovery);
     $recrem(posedge rst_n, posedge clk, 5, -3, negative_removal);
   endspecify
   initial begin
-    #10 rst_n = 1;
-    #10 clk = 1;
+    #10 reset_in = 1;
+    #10 clock_in = 1;
     #5 $display("recovery=%b removal=%b", negative_recovery, negative_removal);
   end
 endmodule
