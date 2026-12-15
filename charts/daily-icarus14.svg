@@ -33,7 +33,7 @@
 <text x="44.0" y="214.0" text-anchor="start">kirimasim INTEL(R) XEON(R) PLATINUM 8573C / 8f4839db (last valid): 0.563</text>
 <line class="line c-ratio8" x1="20" x2="38" y1="230" y2="230"/>
 <circle class="mk c-ratio8" cx="29.0" cy="230.0" r="7.5"/>
-<text x="44.0" y="234.0" text-anchor="start">kirimasim AMD EPYC 7763 64-Core Processor / 3d4202a1 (last valid): 0.613</text>
+<text x="44.0" y="234.0" text-anchor="start">kirimasim AMD EPYC 7763 64-Core Processor / 3d4202a1 (last valid): 0.627</text>
 <line class="line c-ratio9" x1="20" x2="38" y1="250" y2="250"/>
 <circle class="mk c-ratio9" cx="29.0" cy="250.0" r="7.5"/>
 <text x="44.0" y="254.0" text-anchor="start">kirimasim AMD EPYC 9V74 80-Core Processor / 05227818 (last valid): 0.611</text>
@@ -55,42 +55,45 @@
 <line class="axis" x1="64" x2="852" y1="540" y2="540"/>
 <line class="axis" x1="64.0" x2="64.0" y1="540" y2="544"/>
 <text x="64.0" y="558.0" class="muted" text-anchor="middle">11-18</text>
-<line class="axis" x1="276.2" x2="276.2" y1="540" y2="544"/>
-<text x="276.2" y="558.0" class="muted" text-anchor="middle">11-25</text>
-<line class="axis" x1="488.3" x2="488.3" y1="540" y2="544"/>
-<text x="488.3" y="558.0" class="muted" text-anchor="middle">12-02</text>
-<line class="axis" x1="700.5" x2="700.5" y1="540" y2="544"/>
-<text x="700.5" y="558.0" class="muted" text-anchor="middle">12-09</text>
-<polyline class="line dashed c-reference" points="64.0,333.3 94.3,333.3 124.6,333.3 154.9,333.3 185.2,333.3 215.5,333.3 245.8,333.3 276.2,333.3 306.5,333.3 336.8,333.3 367.1,333.3 397.4,333.3 427.7,333.3 458.0,333.3 488.3,333.3 518.6,333.3 548.9,333.3 579.2,333.3 609.5,333.3 639.8,333.3 670.2,333.3 700.5,333.3 730.8,333.3 761.1,333.3 791.4,333.3 821.7,333.3 852.0,333.3"/>
-<polyline class="line c-ratio0" points="64.0,354.6 94.3,354.9 124.6,392.9"/>
-<polyline class="line c-ratio1" points="154.9,433.5 185.2,433.1"/>
-<polyline class="line c-ratio4" points="367.1,428.6 397.4,428.5 427.7,425.7"/>
-<polyline class="line c-ratio6" points="761.1,422.0 791.4,421.6"/>
-<polyline class="line c-ratio7" points="548.9,425.9 579.2,428.6"/>
+<line class="axis" x1="261.0" x2="261.0" y1="540" y2="544"/>
+<text x="261.0" y="558.0" class="muted" text-anchor="middle">11-25</text>
+<line class="axis" x1="458.0" x2="458.0" y1="540" y2="544"/>
+<text x="458.0" y="558.0" class="muted" text-anchor="middle">12-02</text>
+<line class="axis" x1="655.0" x2="655.0" y1="540" y2="544"/>
+<text x="655.0" y="558.0" class="muted" text-anchor="middle">12-09</text>
+<line class="axis" x1="852.0" x2="852.0" y1="540" y2="544"/>
+<text x="852.0" y="558.0" class="muted" text-anchor="middle">12-16</text>
+<polyline class="line dashed c-reference" points="64.0,333.3 92.1,333.3 120.3,333.3 148.4,333.3 176.6,333.3 204.7,333.3 232.9,333.3 261.0,333.3 289.1,333.3 317.3,333.3 345.4,333.3 373.6,333.3 401.7,333.3 429.9,333.3 458.0,333.3 486.1,333.3 514.3,333.3 542.4,333.3 570.6,333.3 598.7,333.3 626.9,333.3 655.0,333.3 683.1,333.3 711.3,333.3 739.4,333.3 767.6,333.3 795.7,333.3 823.9,333.3 852.0,333.3"/>
+<polyline class="line c-ratio0" points="64.0,354.6 92.1,354.9 120.3,392.9"/>
+<polyline class="line c-ratio1" points="148.4,433.5 176.6,433.1"/>
+<polyline class="line c-ratio4" points="345.4,428.6 373.6,428.5 401.7,425.7"/>
+<polyline class="line c-ratio6" points="711.3,422.0 739.4,421.6"/>
+<polyline class="line c-ratio7" points="514.3,425.9 542.4,428.6"/>
 <circle class="mk c-ratio0" cx="64.0" cy="354.6" r="7.5"/>
-<circle class="mk c-ratio0" cx="94.3" cy="354.9" r="7.5"/>
-<circle class="mk c-ratio0" cx="124.6" cy="392.9" r="7.5"/>
-<circle class="mk c-ratio1" cx="154.9" cy="433.5" r="7.5"/>
-<circle class="mk c-ratio1" cx="185.2" cy="433.1" r="7.5"/>
-<circle class="mk c-ratio1" cx="245.8" cy="424.8" r="7.5"/>
-<circle class="mk c-ratio1" cx="336.8" cy="430.0" r="7.5"/>
-<circle class="mk c-ratio2" cx="215.5" cy="414.1" r="7.5"/>
-<circle class="mk c-ratio3" cx="276.2" cy="423.1" r="7.5"/>
-<circle class="mk c-ratio4" cx="306.5" cy="428.2" r="7.5"/>
-<circle class="mk c-ratio4" cx="367.1" cy="428.6" r="7.5"/>
-<circle class="mk c-ratio4" cx="397.4" cy="428.5" r="7.5"/>
-<circle class="mk c-ratio4" cx="427.7" cy="425.7" r="7.5"/>
-<circle class="mk c-ratio5" cx="458.0" cy="414.7" r="7.5"/>
-<circle class="mk c-ratio6" cx="518.6" cy="424.2" r="7.5"/>
-<circle class="mk c-ratio6" cx="639.8" cy="420.0" r="7.5"/>
-<circle class="mk c-ratio6" cx="700.5" cy="420.1" r="7.5"/>
-<circle class="mk c-ratio6" cx="761.1" cy="422.0" r="7.5"/>
-<circle class="mk c-ratio6" cx="791.4" cy="421.6" r="7.5"/>
-<circle class="mk c-ratio7" cx="548.9" cy="425.9" r="7.5"/>
-<circle class="mk c-ratio7" cx="579.2" cy="428.6" r="7.5"/>
-<circle class="mk c-ratio7" cx="670.2" cy="423.7" r="7.5"/>
-<circle class="mk c-ratio8" cx="609.5" cy="413.2" r="7.5"/>
-<circle class="mk c-ratio9" cx="730.8" cy="413.6" r="7.5"/>
-<circle class="mk c-ratio9" cx="852.0" cy="413.8" r="7.5"/>
-<circle class="mk c-ratio10" cx="821.7" cy="420.7" r="7.5"/>
+<circle class="mk c-ratio0" cx="92.1" cy="354.9" r="7.5"/>
+<circle class="mk c-ratio0" cx="120.3" cy="392.9" r="7.5"/>
+<circle class="mk c-ratio1" cx="148.4" cy="433.5" r="7.5"/>
+<circle class="mk c-ratio1" cx="176.6" cy="433.1" r="7.5"/>
+<circle class="mk c-ratio1" cx="232.9" cy="424.8" r="7.5"/>
+<circle class="mk c-ratio1" cx="317.3" cy="430.0" r="7.5"/>
+<circle class="mk c-ratio2" cx="204.7" cy="414.1" r="7.5"/>
+<circle class="mk c-ratio3" cx="261.0" cy="423.1" r="7.5"/>
+<circle class="mk c-ratio4" cx="289.1" cy="428.2" r="7.5"/>
+<circle class="mk c-ratio4" cx="345.4" cy="428.6" r="7.5"/>
+<circle class="mk c-ratio4" cx="373.6" cy="428.5" r="7.5"/>
+<circle class="mk c-ratio4" cx="401.7" cy="425.7" r="7.5"/>
+<circle class="mk c-ratio5" cx="429.9" cy="414.7" r="7.5"/>
+<circle class="mk c-ratio6" cx="486.1" cy="424.2" r="7.5"/>
+<circle class="mk c-ratio6" cx="598.7" cy="420.0" r="7.5"/>
+<circle class="mk c-ratio6" cx="655.0" cy="420.1" r="7.5"/>
+<circle class="mk c-ratio6" cx="711.3" cy="422.0" r="7.5"/>
+<circle class="mk c-ratio6" cx="739.4" cy="421.6" r="7.5"/>
+<circle class="mk c-ratio7" cx="514.3" cy="425.9" r="7.5"/>
+<circle class="mk c-ratio7" cx="542.4" cy="428.6" r="7.5"/>
+<circle class="mk c-ratio7" cx="626.9" cy="423.7" r="7.5"/>
+<circle class="mk c-ratio8" cx="570.6" cy="413.2" r="7.5"/>
+<circle class="mk c-ratio8" cx="852.0" cy="410.5" r="7.5"/>
+<circle class="mk c-ratio9" cx="683.1" cy="413.6" r="7.5"/>
+<circle class="mk c-ratio9" cx="795.7" cy="413.8" r="7.5"/>
+<circle class="mk c-ratio10" cx="767.6" cy="420.7" r="7.5"/>
 </svg>
