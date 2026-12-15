@@ -4,7 +4,7 @@
 
 [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) の[夜間ワークフロー](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)がこのブランチを更新します。毎晩、main ブランチのシミュレーションテストを各シミュレータで実行し、結果を `history.json` に追加して、以下の図を生成します。スイート総数には形式検証専用テストも含みます。各シミュレータの行はシミュレーションテストの集計です。ローカル実行の結果も取り込むことができ、`local` と表示します。出力と指定された検査が期待結果に一致する場合、または不正な設計が必要な診断付きで拒否される場合に、テストを「一致」と数えます。各ステータスの意味はスイートの README を参照してください。
 
-最新の実行: 2026-12-14 12:32 UTC、スイートのコミット [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622)、テスト23130件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49246022098)。
+最新の実行: 2026-12-15 17:59 UTC、スイートのコミット [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622)、テスト23130件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49566313446)。
 
 ## シミュレータごとの最新結果
 
@@ -14,12 +14,12 @@
 
 | シミュレータ | バージョン | 実行 (UTC) | スイート | 取り込み元 | 一致 (pass) | 不一致 (fail) | 既知の差異 (known) | 未対応 (unsupported) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61) | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 12561 (55.0%) | 21 | 10276 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-617-g27b0a2dc | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 11807 (51.7%) | 30 | 11021 | 0 |
-| kirimasim | kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0 | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 18919 (82.8%) | 219 | 1 | 3719 |
-| Lyra | Lyra (commit 63fb744d397f) | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 19672 (86.1%) | 1094 | 0 | 2092 |
-| Ghost | private build 9ab607056fe2 | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 22851 (100.0%) | 4 | 2 | 1 |
-| Xezim | xezim version 0.11.7 (commit 207f8d1f24f1) | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 16834 (73.6%) | 5995 | 0 | 29 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7) | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 12575 (55.0%) | 21 | 10262 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-631-g1147d5aa | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 11806 (51.6%) | 30 | 11022 | 0 |
+| kirimasim | kirimasim 0.6.1 (commit 1980a56b8da3), built with GNU 13.3.0 | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 19012 (83.2%) | 162 | 1 | 3683 |
+| Lyra | Lyra (commit fb43c14f14e4) | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 19694 (86.2%) | 1072 | 0 | 2092 |
+| Ghost | private build 06a1ce5a08d0 | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 22853 (100.0%) | 2 | 2 | 1 |
+| Xezim | xezim version 0.11.7 (commit 8621a14fadd8) | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | nightly | 16937 (74.1%) | 5892 | 0 | 29 |
 
 Ghost：規格の別解釈と一致した 2 件（既知の差異の内数）、他ツール固有で適用対象外の 1 件（未対応の内数）。履歴の総数・分母は維持し、READMEの進捗図では別区分で表示します。
 
@@ -29,74 +29,143 @@ Ghost：規格の別解釈と一致した 2 件（既知の差異の内数）、
 
 | シミュレータ | 規格適合一致 | 不一致 / 既知 / 未対応 / 欠測 | D / O / 異常 / 未対応 / 欠測 | N/A |
 | --- | ---: | --- | --- | ---: |
-| Icarus Verilog | 12561/22858 (55.0%) | 22 / 10274 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
-| Verilator | 11807/22857 (51.7%) | 32 / 11018 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
-| kirimasim | 18919/22857 (82.8%) | 219 / 0 / 3719 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Lyra | 19672/22857 (86.1%) | 1093 / 0 / 2092 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Ghost | 22852/22857 (100.0%) | 5 / 0 / 0 / 0 | 0 / 2 / 0 / 0 / 0 | 1 |
-| Xezim | 16834/22857 (73.6%) | 5995 / 0 / 28 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| Icarus Verilog | 12575/22858 (55.0%) | 22 / 10260 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
+| Verilator | 11806/22857 (51.7%) | 32 / 11019 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| kirimasim | 19012/22857 (83.2%) | 162 / 0 / 3683 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Lyra | 19694/22857 (86.2%) | 1071 / 0 / 2092 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Ghost | 22854/22857 (100.0%) | 3 / 0 / 0 / 0 | 0 / 2 / 0 / 0 / 0 | 1 |
+| Xezim | 16937/22857 (74.1%) | 5892 / 0 / 28 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 
 D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。個別の判定と指紋は history.json と latest/*.json にあります。
 
 Ghost は正式公開前に参加している匿名のシミュレータです。現在公開しているのはテスト結果のみです。名称、ソースコード、ビルドログは非公開で、ビルドIDには実行ファイルのハッシュを使用します。
 
-![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261214T123219)
+![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261215T175910)
 
-![一致したテストの割合](charts/rate.ja.svg?v=20261214T123219)
+![一致したテストの割合](charts/rate.ja.svg?v=20261215T175910)
 
 ## 最新の実行での変化
 
 同じシミュレータの前回実行では一致せず今回は一致したテストと、前回は一致したものの今回は一致しなくなったテストです。スイートに追加されたテストの件数は上の表に示します。
 
-### Lyra
+### Icarus Verilog
 
-新たに一致（2件）: `ch18/test_rand_enum_solver_finds_solution`, `ch8/test_weak_reference_get_id_unique_across_types`
+新たに一致（21件）: `ch25/test_virtual_if_array`, `ch7/test_array_reverse`, `ch7/test_array_rsort`, `ch7/test_array_sort`, `ch7/test_reverse_order`, `gen/ch7/test_gen_array_order_key_33_fixed_up_concat`, `gen/ch7/test_gen_array_order_key_33_fixed_up_signed`, `gen/ch7/test_gen_array_order_key_33_fixed_up_signed_concat`, `gen/ch7/test_gen_array_order_key_33_fixed_up_unsigned`, `gen/ch7/test_gen_array_order_key_64_fixed_up_concat`, `gen/ch7/test_gen_array_order_key_64_fixed_up_signed`, `gen/ch7/test_gen_array_order_key_64_fixed_up_signed_concat`, `gen/ch7/test_gen_array_order_key_64_fixed_up_unsigned`, `gen/ch7/test_gen_array_order_key_65_fixed_up_concat`, `gen/ch7/test_gen_array_order_key_65_fixed_up_signed`, `gen/ch7/test_gen_array_order_key_65_fixed_up_signed_concat`, `gen/ch7/test_gen_array_order_key_65_fixed_up_unsigned`, `gen/ch7/test_gen_array_order_key_8_fixed_up_concat`, `gen/ch7/test_gen_array_order_key_8_fixed_up_signed`, `gen/ch7/test_gen_array_order_key_8_fixed_up_signed_concat`, `gen/ch7/test_gen_array_order_key_8_fixed_up_unsigned`
 
-一致しなくなったテスト（17件）:
+一致しなくなったテスト（7件）:
 
-- `ch13/test_auto_func`: 不一致 (fail) — timed out
-- `ch13/test_automatic_edge_cases`: 不一致 (fail) — timed out
-- `ch13/test_automatic_function_reentrant_hierarchical_call`: 不一致 (fail) — timed out
-- `ch13/test_func_call_ext`: 不一致 (fail) — timed out
-- `ch13/test_func_recursive`: 不一致 (fail) — timed out
-- `ch13/test_func_task`: 不一致 (fail) — timed out
-- `ch13/test_function_call_3`: 不一致 (fail) — timed out
-- `ch13/test_function_call_advanced`: 不一致 (fail) — timed out
-- `ch13/test_function_recursion`: 不一致 (fail) — timed out
-- `ch13/test_function_task_edge_cases`: 不一致 (fail) — timed out
-- `ch13/test_lrm_tasks_functions_advanced`: 不一致 (fail) — timed out
-- `ch13/test_recursive_depth`: 不一致 (fail) — timed out
-- `ch13/test_recursive_func`: 不一致 (fail) — timed out
-- `ch13/test_recursive_func_2`: 不一致 (fail) — timed out
-- `ch13/test_task_recursion`: 不一致 (fail) — timed out
-- `ch23/test_hierarchy_func`: 不一致 (fail) — timed out
-- `ch6/test_automatic_var`: 不一致 (fail) — timed out
+- `ch7/test_illegal_assoc_array_reverse`: 既知の差異 (known) — no error matches 'test_illegal_assoc_array_reverse\\.sv:31:'; the first is: tests/ch7/test_illegal_assoc_array_reverse.sv:25: error: Type names are not valid expressions here.
+- `ch7/test_illegal_assoc_array_rsort`: 既知の差異 (known) — no error matches 'test_illegal_assoc_array_rsort\\.sv:31:'; the first is: tests/ch7/test_illegal_assoc_array_rsort.sv:25: error: Type names are not valid expressions here.
+- `ch7/test_illegal_assoc_array_shuffle`: 既知の差異 (known) — no error matches 'test_illegal_assoc_array_shuffle\\.sv:31:'; the first is: tests/ch7/test_illegal_assoc_array_shuffle.sv:25: error: Type names are not valid expressions here.
+- `ch7/test_illegal_assoc_array_sort`: 既知の差異 (known) — no error matches 'test_illegal_assoc_array_sort\\.sv:31:'; the first is: tests/ch7/test_illegal_assoc_array_sort.sv:25: error: Type names are not valid expressions here.
+- `ch7/test_illegal_rsort_with_struct_expression`: 既知の差異 (known) — no error matches 'test_illegal_rsort_with_struct_expression\\.sv:38:'
+- `ch7/test_illegal_sort_iterator_without_with`: 既知の差異 (known) — the design was accepted, but it is illegal
+- `ch7/test_illegal_sort_with_struct_expression`: 既知の差異 (known) — no error matches 'test_illegal_sort_with_struct_expression\\.sv:37:'
 
-### Ghost
+### Verilator
 
 一致しなくなったテスト（1件）:
 
-- `ch18/test_constraint_block_all_forms`: 不一致 (fail) — timed out
+- `ch38/test_vpi_control_finish_on_return`: 既知の差異 (known) — output differs: line 3 is '- Verilog $finish', expected '5: undefined operation returned 0'
+
+### kirimasim
+
+新たに一致（95件）: `ch10/test_illegal_lhs_assignment_pattern_member_width`, `ch10/test_illegal_lhs_pattern_integral_member_width_only`, `ch10/test_illegal_typed_lhs_assignment_pattern_member_width`, `ch10/test_illegal_typed_lhs_pattern_integral_member_width_only`, `ch10/test_illegal_typed_lhs_pattern_rhs_width_only`, `ch10/test_illegal_user_nettype_assignment_two_delays`, `ch11/test_concatenation_pattern_string_operand_and_replication_once`, `ch11/test_illegal_unsized_constant_in_concatenation`, `ch12/test_illegal_for_type_reference_without_var`, `ch13/test_discarded_function_return_warns_only_without_void_cast`, `ch14/test_clocking_synchronous_events`, `ch15/test_illegal_mailbox_get_unpacked_array`, `ch15/test_illegal_mailbox_peek_unpacked_array`, `ch15/test_illegal_mailbox_put_unpacked_array`, `ch15/test_illegal_mailbox_try_get_unpacked_array`, `ch15/test_illegal_mailbox_try_peek_unpacked_array`, `ch15/test_illegal_mailbox_try_put_unpacked_array`, `ch15/test_semaphore_try_get_negative_count_error`, `ch16/test_illegal_abort_condition_triggered`, `ch16/test_illegal_assertion_clocking_input_not_1step`, `ch16/test_illegal_attached_call_chandle_input`, `ch16/test_illegal_cycle_delay_mintypmax`, `ch16/test_illegal_local_variable_implicit_type`, `ch16/test_illegal_local_variable_unassigned_compound_assignment`, `ch16/test_illegal_sequence_formal_goto_operand`, `ch16/test_sequence_and_or_intersect`, `ch16/test_sequence_first_match`, `ch16/test_triggered_local_is_assigned_by_sequence_before_it_is_observed`, `ch16/test_triggered_local_variable_threads`, `ch17/test_illegal_checker_writes_input`, `ch18/test_constraint_guard_and_table`, `ch18/test_constraint_guard_not_nested`, `ch18/test_constraint_guard_or_table`, `ch18/test_constraint_if_else_equivalence`, `ch18/test_dist_whole_range_and_nonzero`, `ch18/test_foreach_oob_constraints_need_guards`, `ch18/test_illegal_soft_constraint_state_only`, `ch18/test_illegal_solve_parentheses`, `ch18/test_initialization_rng_starts_with_same_default_seed_in_peer_scopes`, `ch18/test_soft_handle_priority`, `ch18/test_soft_priority_layers`, `ch18/test_solve_before_changes_distribution`, `ch18/test_solve_before_partial_latest_set`, `ch18/test_solve_before_partial_order`, `ch19/test_cg_cross_set_function_matches`, `ch19/test_cg_excluded_transitions`, `ch19/test_cg_illegal_transition_error`, `ch19/test_cg_illegal_value_keeps_transition`, `ch19/test_covergroup_cross_and_select_forms`, `ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns`, `ch19/test_default_sequence_catches_first_unmatched_transition`, `ch20/test_assertcontrol_action_controls_ongoing`, `ch20/test_elaboration_fatal_reports_logical_location_and_blocks_simulation`, `ch20/test_elaboration_messages_identify_selected_scope_without_user_formatting`, `ch20/test_elaboration_warning_selected_scope_observation`, `ch20/test_illegal_pla_output_net`, `ch20/test_severity_task_argument_forms`, `ch21/test_illegal_sscanf_decimal_into_unpacked_array`, `ch21/test_illegal_sscanf_hex_into_unpacked_struct`, `ch21/test_illegal_value_plusargs_bad_format`, `ch23/test_illegal_defparam_array_sibling_instance`, `ch23/test_module_common_item_kinds`, `ch23/test_port_collapse_net_delay`, `ch24/test_illegal_anonymous_program_hierarchical_reference`, `ch24/test_illegal_module_calls_program_task`, `ch24/test_program_attributed_and_generate_items`, `ch25/test_illegal_ref_modport_signal_used_as_timing_check_terminal`, `ch25/test_illegal_virtual_interface_component_in_always_comb`, `ch25/test_illegal_virtual_interface_component_in_always_latch`, `ch25/test_inout_interface_signal_serves_both_specify_terminal_directions`, `ch28/test_highz_gate_strength_suppresses_one_logic_value`, `ch28/test_illegal_resistive_pass_switch_vector_terminals`, `ch31/test_specify_output_waits_for_longer_negative_timing_delay`, `ch32/test_sdf_interconnect_delays_unidirectional_and_bidirectional_module_ports`, `ch32/test_sdf_interconnect_down_hierarchy_includes_all_sources_above_the_source_port`, `ch32/test_sdf_interconnect_overlaps_parent_and_child_loads`, `ch32/test_sdf_interconnect_rejects_reversed_port_directions`, `ch33/test_illegal_config_constant_function`, `ch5/test_time_literal_default_and_actual_use_their_own_scope_units`, `ch6/test_illegal_net_type_reg_in_port_declaration`, `ch6/test_uwire_padded_port_connection_warns`, `ch7/test_assoc_array_unknown_index`, `ch7/test_dynamic_array_new_size_converts_xz_bits_to_zero`, `ch8/test_class_declaration_grammar_forms`, `ch8/test_class_enum_and_parameters_via_handle_and_scope`, `ch8/test_class_this_selects_invoking_object_members`, `ch8/test_class_value_parameters_through_handles`, `ch8/test_forward_class_typedef_parameterized`, `ch9/test_always_without_timing_control_never_advances_time`, `ch9/test_event_method_unrelated_member_observation`, `ch9/test_illegal_automatic_variable_as_sequence_event_argument`, `gen/ch24/test_gen_cross_progmod_nested_one_absolute_default_none_none`, `gen/ch24/test_gen_cross_progmod_nested_one_absolute_defparam_none_none`, `gen/ch24/test_gen_cross_progmod_nested_one_upward_default_none_ignored`, `gen/ch24/test_gen_cross_progmod_nested_one_upward_defparam_none_ignored`
+
+一致しなくなったテスト（2件）:
+
+- `ch20/test_elaboration_fatal_selected_scope_observation`: 不一致 (fail) — no error matches 'test_elaboration_fatal_selected_scope_observation\\.sv:18:(?:\\d+:)?[^\\n]*(?i:fatal)[^\\n]*ELAB_FATAL_LIMIT'
+- `ch25/test_illegal_modport_prototype_formal_name_differs`: 不一致 (fail) — no error matches 'test_illegal_modport_prototype_formal_name_differs\\.sv:(31|43):'; the first is: ../..tests/ch25/test_illegal_modport_prototype_formal_name_differs.sv:26:30: error: method argument name 'a' doesn't match 'x' given in its prototype
+
+### Lyra
+
+新たに一致（22件）: `ch13/test_auto_func`, `ch13/test_automatic_edge_cases`, `ch13/test_automatic_function_reentrant_hierarchical_call`, `ch13/test_func_call_ext`, `ch13/test_func_recursive`, `ch13/test_func_task`, `ch13/test_function_call_3`, `ch13/test_function_call_advanced`, `ch13/test_function_recursion`, `ch13/test_function_task_edge_cases`, `ch13/test_lrm_tasks_functions_advanced`, `ch13/test_recursive_depth`, `ch13/test_recursive_func`, `ch13/test_recursive_func_2`, `ch13/test_task_recursion`, `ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle`, `ch18/test_random_array_size_handles`, `ch23/test_hierarchy_func`, `ch6/test_automatic_var`, `gen/ch4/test_gen_sched_assign_wait_always_delay0`, `gen/ch4/test_gen_sched_blocking_wait_always_delay0`, `gen/ch4/test_gen_sched_force_wait_always_delay0`
+
+### Ghost
+
+新たに一致（2件）: `ch18/test_constraint_block_all_forms`, `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`
+
+### Xezim
+
+新たに一致（158件）: `ch10/test_alias_bidirectional_shared_drivers`, `ch10/test_alias_overlapping_statements_accumulate`, `ch10/test_alias_part_select_and_ports`, `ch10/test_alias_undeclared_name_implicit_net`, `ch10/test_assignment_like_contexts`, `ch10/test_force_release_target_forms`, `ch10/test_force_variable_overrides_then_release_restores`, `ch10/test_illegal_force_part_select_of_user_nettype`, `ch10/test_illegal_unpacked_concat_count_differs_from_fixed_target`, `ch10/test_illegal_unpacked_concat_item_without_type`, `ch10/test_illegal_unpacked_concat_nested_in_unpacked_concat`, `ch10/test_illegal_unpacked_concat_to_associative_array`, `ch10/test_illegal_unpacked_concat_with_replication`, `ch10/test_nba_concatenated_slices_keep_rhs_alignment_at_boundaries`, `ch11/test_assignment_expression_returns_converted_value`, `ch11/test_assignment_in_expression`, `ch11/test_part_select_and_constant_range_forms`, `ch16/test_first_match_items_and_boolean_or`, `ch16/test_sequence_event_expression_clock`, `ch16/test_sequence_method_call_and_match_item_forms`, `ch16/test_sequence_operator_and_delay_forms`, `ch17/test_checker_always_ff_sampled`, `ch17/test_checker_port_connections`, `ch20/test_exit_waits_for_programs`, `ch23/test_extern_module`, `ch23/test_extern_module_headers_wildcard_definition`, `ch24/test_program_exit`, `ch24/test_program_exit_from_fork`, `ch28/test_min_typ_max_unordered_delay_values`, `ch6/test_variable_writer_override_order`, `ch7/test_illegal_unpacked_size_variable`, `ch8/test_base_this_hidden_associative_array_on_derived_instance`, `ch9/test_A_extra_event_expressions`, `ch9/test_always_comb_qualified_function_calls`, `ch9/test_disable_automatic_task_all_executions`, `ch9/test_disable_fork_dynamic_vs_named_static`, `ch9/test_disable_task_from_another_process`, `ch9/test_illegal_event_control_on_unpacked_array`, `ch9/test_intraassignment_repeat_counts_active_and_nba_edges_in_one_slot`, `ch9/test_intraassignment_repeat_counts_two_edges_at_one_time`, `ch9/test_process_final_class_enum_values_are_distinct_and_typed`, `ch9/test_process_self_suspend_and_noop_controls`, `ch9/test_process_state_enum_names_and_order`, `ch9/test_sequence_as_event_control`, `ch9/test_sequence_event_nba_visibility`, `ch9/test_timing_control_iff_sequence_cycle_wait_order_forms`, `ch9/test_wait_sequence_same_slot_twice`, `ch9/test_wait_sequence_triggered`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_both_arrays_left_out`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_left_array_left_out`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_packed_high_clip`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_packed_inside`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_packed_left_out`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_packed_low_clip`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_right_array_high_clip`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_right_array_inside`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_right_array_left_out`, `gen/ch10/test_gen_concat_slice_nba_ascending_first_right_array_low_clip`, `gen/ch10/test_gen_concat_slice_nba_descending_first_both_arrays_inside`, `gen/ch10/test_gen_concat_slice_nba_descending_first_both_arrays_left_out`, `gen/ch10/test_gen_concat_slice_nba_descending_first_both_arrays_low_clip`, `gen/ch10/test_gen_concat_slice_nba_descending_first_left_array_high_clip`, `gen/ch10/test_gen_concat_slice_nba_descending_first_left_array_inside`, `gen/ch10/test_gen_concat_slice_nba_descending_first_left_array_left_out`, `gen/ch10/test_gen_concat_slice_nba_descending_first_left_array_low_clip`, `gen/ch10/test_gen_concat_slice_nba_descending_first_packed_high_clip`, `gen/ch10/test_gen_concat_slice_nba_descending_first_packed_inside`, `gen/ch10/test_gen_concat_slice_nba_descending_first_packed_left_out`, `gen/ch10/test_gen_concat_slice_nba_descending_first_packed_low_clip`, `gen/ch10/test_gen_concat_slice_nba_descending_first_right_array_inside`, `gen/ch10/test_gen_concat_slice_nba_descending_first_right_array_left_out`, `gen/ch10/test_gen_concat_slice_nba_descending_first_right_array_low_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_both_arrays_high_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_both_arrays_inside`, `gen/ch10/test_gen_concat_slice_nba_wide_words_both_arrays_left_out`, `gen/ch10/test_gen_concat_slice_nba_wide_words_both_arrays_low_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_left_array_high_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_left_array_inside`, `gen/ch10/test_gen_concat_slice_nba_wide_words_left_array_left_out`, `gen/ch10/test_gen_concat_slice_nba_wide_words_left_array_low_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_packed_inside`, `gen/ch10/test_gen_concat_slice_nba_wide_words_packed_left_out`, `gen/ch10/test_gen_concat_slice_nba_wide_words_packed_low_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_right_array_high_clip`, `gen/ch10/test_gen_concat_slice_nba_wide_words_right_array_inside`, `gen/ch10/test_gen_concat_slice_nba_wide_words_right_array_left_out`, `gen/ch10/test_gen_concat_slice_nba_wide_words_right_array_low_clip`, `gen/ch10/test_gen_cross_force_ncat_const_driver_blocking_display_hier`, `gen/ch10/test_gen_cross_force_ncat_const_hold_blocking_strobe_direct`, `gen/ch10/test_gen_cross_force_ncat_const_source_blocking_query_direct`, `gen/ch10/test_gen_cross_force_ncat_expr_driver_blocking_display_direct`, `gen/ch10/test_gen_cross_force_ncat_expr_hold_blocking_display_direct`, `gen/ch10/test_gen_cross_force_ncat_expr_source_blocking_event_direct`, `gen/ch10/test_gen_cross_force_ncat_unknown_driver_blocking_display_direct`, `gen/ch10/test_gen_cross_force_ncat_unknown_hold_nba_monitor_task`, `gen/ch10/test_gen_cross_force_ncat_unknown_source_blocking_display_direct`, `gen/ch10/test_gen_cross_force_pca_const_driver_nba_strobe_direct`, `gen/ch10/test_gen_cross_force_pca_const_hold_blocking_query_direct`, `gen/ch10/test_gen_cross_force_pca_const_source_blocking_monitor_hier`, `gen/ch10/test_gen_cross_force_pca_expr_driver_blocking_display_direct`、ほか58件
+
+一致しなくなったテスト（55件）:
+
+- `ch16/test_a2_10_assertion_variable_and_sequence_atom`: 不一致 (fail) — output differs: line 1 is 'passes 6 fails 0', expected 'passes 12 fails 0'
+- `ch16/test_property_expression_operands_bind_first`: 不一致 (fail) — output differs: line 4 is 'a || b implies c: FPFPFP', expected 'a || b implies c: PPFPFPFP'
+- `ch20/test_assert_action_control_tasks`: 不一致 (fail) — output differs: line 1 is 'default: passes 1, failures 1', expected 'default: passes 2, failures 1'
+- `gen/ch10/test_gen_comb_heap_sensitivity_dynamic_continuous`: 不一致 (fail) — output differs: line 9 is 'cleared=2', expected 'cleared=0'
+- `gen/ch10/test_gen_comb_heap_sensitivity_queue_continuous`: 不一致 (fail) — output differs: line 9 is 'cleared=2', expected 'cleared=0'
+- `gen/ch10/test_gen_keyed_pattern_33_down_down_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_33_down_down_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_33_down_down_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_33_down_up_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_33_down_up_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_33_down_up_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_64_down_down_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_64_down_down_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_64_down_down_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_64_down_up_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_64_down_up_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_64_down_up_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_65_down_down_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_65_down_down_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_65_down_down_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_65_down_up_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_65_down_up_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_65_down_up_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_8_down_down_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_8_down_down_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_8_down_down_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_8_down_up_keyed`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_8_down_up_leaf_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_keyed_pattern_8_down_up_row_type`: 不一致 (fail) — compile failed: Simulation error: array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2); array assignment pattern index key 3 for 'grid' is out of range [0, 3) (LRM 1800-2023 §10.9.2)
+- `gen/ch10/test_gen_ref_static_nested_packed_event_nba_w65_outside_parent`: 不一致 (fail) — compile failed: Simulation error: tests/gen/ch10/test_gen_ref_static_nested_packed_event_nba_w65_outside_parent.sv:31:5: automatic variable 'target' cannot be written by a nonblocking assignment (IEEE 1800-2017 §6.21)
+- `gen/ch10/test_gen_ref_static_nested_packed_event_nba_w8_outside_parent`: 不一致 (fail) — compile failed: Simulation error: tests/gen/ch10/test_gen_ref_static_nested_packed_event_nba_w8_outside_parent.sv:31:5: automatic variable 'target' cannot be written by a nonblocking assignment (IEEE 1800-2017 §6.21)
+- `gen/ch16/test_gen_cross_gendisable_case_inherit_absent_default_at_start_after`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_case_inherit_absent_zero_between_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_case_inherit_present_explicit_between_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_case_override_absent_explicit_at_end_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_case_override_present_default_at_end_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_case_override_present_explicit_at_start_after`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_if_inherit_absent_explicit_at_start_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_if_inherit_absent_zero_at_end_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_if_inherit_present_default_between_after`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_if_inherit_present_zero_at_start_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_if_override_absent_explicit_between_after`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_if_override_present_zero_at_end_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_loop_inherit_absent_default_at_end_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_loop_inherit_present_explicit_at_end_after`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_loop_override_absent_default_between_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_loop_override_absent_zero_at_start_after`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_loop_override_present_default_at_start_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch16/test_gen_cross_gendisable_loop_override_present_zero_between_before`: 不一致 (fail) — output differs: line 2 is 'root pass=0 fail=1', expected 'root pass=1 fail=1'
+- `gen/ch24/test_gen_cross_progassert_1_next_after_blocking_negedge_named_5`: 不一致 (fail) — output differs: line 2 is 'site0 program pass=0 fail=0 reqsum=0 acksum=0', expected 'site0 program pass=1 fail=0 reqsum=0 acksum=1'
+- `gen/ch24/test_gen_cross_progassert_1_overlap_after_blocking_posedge_wildcard_3`: 不一致 (fail) — output differs: line 2 is 'site0 program pass=0 fail=0 reqsum=0 acksum=0', expected 'site0 program pass=1 fail=0 reqsum=0 acksum=1'
+- `gen/ch24/test_gen_cross_progassert_33_next_after_blocking_posedge_positional_3`: 不一致 (fail) — output differs: line 2 is 'site0 program pass=0 fail=0 reqsum=0 acksum=0', expected 'site0 program pass=1 fail=0 reqsum=0 acksum=8589934591'
+- `gen/ch24/test_gen_cross_progassert_33_overlap_after_blocking_posedge_positional_3`: 不一致 (fail) — output differs: line 2 is 'site0 program pass=0 fail=0 reqsum=0 acksum=0', expected 'site0 program pass=1 fail=0 reqsum=0 acksum=8589934591'
+- `gen/ch24/test_gen_cross_progassert_8_next_after_nba_posedge_wildcard_5`: 不一致 (fail) — output differs: line 2 is 'site0 program pass=0 fail=0 reqsum=0 acksum=0', expected 'site0 program pass=1 fail=0 reqsum=0 acksum=255'
+- `gen/ch24/test_gen_cross_progassert_8_overlap_after_nba_posedge_named_3`: 不一致 (fail) — output differs: line 2 is 'site0 program pass=0 fail=0 reqsum=0 acksum=0', expected 'site0 program pass=1 fail=0 reqsum=0 acksum=255'
 
 ## 章別の結果
 
 各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
 
-![章別の一致テスト数](charts/chapters.ja.svg?v=20261214T123219)
+![章別の一致テスト数](charts/chapters.ja.svg?v=20261215T175910)
 
 ## シミュレータごとの推移
 
-![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261214T123219)
+![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261215T175910)
 
-![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261214T123219)
+![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261215T175910)
 
-![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261214T123219)
+![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261215T175910)
 
-![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261214T123219)
+![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261215T175910)
 
-![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261214T123219)
+![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261215T175910)
 
-![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20261214T123219)
+![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20261215T175910)
 
 ## 最近の実行
 
@@ -104,6 +173,7 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 
 | 実行 (UTC) | スイート | テスト数 | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost | Xezim |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-15 17:59](https://github.com/kurochan001/kirimasim-tests/actions/runs/49566313446) | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 23130 | 12575 (+21 −7) `14.0 devel 57dd3ce` | 11806 (+0 −1) `5.055 devel 1147d5a` | 19012 (+95 −2) `1980a56b8` | 19694 (+22 −0) `fb43c14f1` | 22853 (+2 −0) `private build 06a1ce5a08d0` | 16937 (+158 −55) `8621a14fa` |
 | [2026-12-14 12:32](https://github.com/kurochan001/kirimasim-tests/actions/runs/49246022098) | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 23130 | 12561 `14.0 devel 6cfd0f6` | 11807 `5.055 devel 27b0a2d` | 18919 `5ddda7333` | 19672 (+2 −17) `63fb744d3` | 22851 (+0 −1) `private build 9ab607056fe2` | 16834 `207f8d1f2` |
 | [2026-12-13 09:53](https://github.com/kurochan001/kirimasim-tests/actions/runs/49084652752) | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 23130 | 12561 (+67 −0) `14.0 devel da458dc` | 11807 (+8 −4) `5.055 devel 0207a71` | 18919 (+13 −0) `121dfc3f8` | 19687 | 22852 (+0 −1) `private build bc1fdad78f04` | 16834 (+0 −1) |
 | [2026-12-12 15:31](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846) | [`d7299b0`](https://github.com/kurochan001/kirimasim-tests/commit/d7299b087cd634ea68c62b5ae4c32361c9a92b3c) | 23130 | 12494 (+2 −3) `14.0 devel 61b856f` | 11803 (+8 −0) `5.055 devel e8d4dfa` | 18906 (+1 −0) `29098508a` | 19687 (+28 −0) `010d52125` | 22853 `private build 08a61c6a5f96` | 16835 `22a8ad2f6` |
@@ -133,7 +203,6 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 | [2026-11-20 06:49](https://github.com/kurochan001/kirimasim-tests/actions/runs/44656954132) | [`7e233e9`](https://github.com/kurochan001/kirimasim-tests/commit/7e233e9afefc1a6e975ef85ed0ea7cffddb158de) | 16298 | 10313 (+42 −3) `14.0 devel befc352` | 9128 | 13121 | 13394 | 16013 | — |
 | [2026-11-20 06:26](https://github.com/kurochan001/kirimasim-tests/actions/runs/44656954132) | [`7e233e9`](https://github.com/kurochan001/kirimasim-tests/commit/7e233e9afefc1a6e975ef85ed0ea7cffddb158de) | 16298 | — | 9128 `5.055 devel 53a7271` | 13121 | 13394 | 16013 (+5 −0) `private build da2a4afe0dc9` | — |
 | [2026-11-20 04:35](https://github.com/kurochan001/kirimasim-tests/actions/runs/44652861270) | [`3be3ed0`](https://github.com/kurochan001/kirimasim-tests/commit/3be3ed023e92bd9d8bd8c28f3aaa29cda54acc4d) | 16291 | 10274 (+10 −0) | 9128 (+8 −0) `5.055 devel 8dfa22d` | 13121 (+9 −0) `cb97fc93b` | 13394 (+10 −0) | 16008 (+20 −1) `private build 8afc1893d8a1` | — |
-| [2026-11-20 01:21](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505) | [`03b2e10`](https://github.com/kurochan001/kirimasim-tests/commit/03b2e107c60de3163952376dc1c1944f9d95f781) | 16271 | 10264 (+14 −0) `14.0 devel c717fc3` | 9120 (+11 −0) `5.055 devel 3bdc686` | 13112 (+16 −0) | 13384 (+1849 −0) `9a9813a48` | 15989 (+341 −0) `private build d72b3e26ad6a` | — |
 
 ## ファイル
 

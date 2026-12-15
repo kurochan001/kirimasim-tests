@@ -1,9 +1,9 @@
 {
  "name": "kirimasim",
- "version": "kirimasim 0.6.1 (commit 121dfc3f8136), built with GNU 13.3.0",
- "time": "2026-12-13T09:53:37Z",
+ "version": "kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0",
+ "time": "2026-12-14T12:32:19Z",
  "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49084652752",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49246022098",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",

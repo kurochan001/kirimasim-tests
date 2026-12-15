@@ -6,8 +6,8 @@ The [list of differences](https://github.com/kurochan001/kirimasim-tests/blob/ed
 
 | Simulator | Version of the run | Run (UTC) | Suite | Named tests | Still differ | Now match | Not run |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61) | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 254 | 202 | 52 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-617-g27b0a2dc | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 652 | 554 | 98 | 0 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7) | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 254 | 202 | 52 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-631-g1147d5aa | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 652 | 555 | 97 | 0 |
 
 Named tests counts each test once per simulator. Patterns and the items under "To check in the list" are not in these counts.
 
@@ -299,7 +299,7 @@ The tests whose names match the pattern; the item may narrow them.
 
 ## Verilator
 
-### Now match (98)
+### Now match (97)
 
 | Test | Item of the list |
 | --- | --- |
@@ -352,7 +352,6 @@ The tests whose names match the pattern; the item may narrow them.
 | [`ch3/test_element_and_block_name_spaces`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch3/test_element_and_block_name_spaces.sv) | [Cases added by the 2026-10-24 gap tests › Both releases: results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#both-releases-results) |
 | [`ch3/test_illegal_unit_scope_forward_reference`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch3/test_illegal_unit_scope_forward_reference.sv) | [Cases added by the 2026-10-24 gap tests, second run › Verilator 5.052: illegal designs that it accepts (second run)](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5052-illegal-designs-that-it-accepts-second-run) |
 | [`ch35/test_dpi_wysiwyg_formal_types`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch35/test_dpi_wysiwyg_formal_types.sv) | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#results-1) |
-| [`ch38/test_vpi_control_finish_on_return`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_control_finish_on_return.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5052-results) |
 | [`ch38/test_vpi_mcd_printf_signature_format`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_mcd_printf_signature_format.sv) | [Verilator 5.054 while the pin moves (from 2026-11-14)](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5054-while-the-pin-moves-from-2026-11-14) |
 | [`ch4/test_sched_deferred_action_arguments`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch4/test_sched_deferred_action_arguments.sv) | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#results-1) |
 | [`ch4/test_sched_monitor_once_per_time_step`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch4/test_sched_monitor_once_per_time_step.sv) | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#results-1) |
@@ -418,7 +417,7 @@ The tests whose names match the pattern; the item may narrow them.
 | `gen/ch35/test_gen_cross_dpi_nba_*_65_*` | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#results-1) | 6 | 2 | 4 | 0 |
 | `gen/ch4/test_gen_sched_*_{strobe,monitor}_*` | [Verilator 5.052 › Results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#results-1) | 192 | 192 | 0 | 0 |
 
-### Still differ (554)
+### Still differ (555)
 
 <details>
 <summary>The tests</summary>
@@ -759,6 +758,7 @@ The tests whose names match the pattern; the item may narrow them.
 | [`ch35/test_illegal_dpi_pure_void_function`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch35/test_illegal_dpi_pure_void_function.sv) | [Verilator 5.054 while the pin moves (from 2026-11-14)](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5054-while-the-pin-moves-from-2026-11-14) |
 | [`ch35/test_svdpi_h_sv_mask`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch35/test_svdpi_h_sv_mask.sv) | [Cases added by the 2026-10-23 header and VPI model tests](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#cases-added-by-the-2026-10-23-header-and-vpi-model-tests) |
 | [`ch36/test_vpi_chk_error_pli_error_callback`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch36/test_vpi_chk_error_pli_error_callback.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5052-results) |
+| [`ch38/test_vpi_control_finish_on_return`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_control_finish_on_return.sv) | [Cases added by the 2026-10-24 gap tests › Verilator 5.052: results](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5052-results) |
 | [`ch38/test_vpi_error_callback_runtime_errors`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_error_callback_runtime_errors.sv) | [Cases added by the 2026-10-24 gap tests, second run › Both releases: results (second run)](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#both-releases-results-second-run) |
 | [`ch38/test_vpi_force_release_driver_kinds`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_force_release_driver_kinds.sv) | [Verilator 5.054 while the pin moves (from 2026-11-14)](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5054-while-the-pin-moves-from-2026-11-14) |
 | [`ch38/test_vpi_force_release_net_part_select`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_force_release_net_part_select.sv) | [Verilator 5.054 while the pin moves (from 2026-11-14)](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.md#verilator-5054-while-the-pin-moves-from-2026-11-14) |

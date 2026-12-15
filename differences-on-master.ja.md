@@ -6,8 +6,8 @@
 
 | シミュレータ | 実行した版 | 実行（UTC） | スイート | 挙げられたテスト | まだ異なる | 一致した | 未実行 |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61) | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 254 | 202 | 52 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-617-g27b0a2dc | 2026-12-14 12:32 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 652 | 554 | 98 | 0 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7) | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 254 | 202 | 52 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-631-g1147d5aa | 2026-12-15 17:59 | [`edd2ecc`](https://github.com/kurochan001/kirimasim-tests/commit/edd2ecc5cd16d0f5950498ef074b4684ea331622) | 652 | 555 | 97 | 0 |
 
 挙げられたテストは、シミュレータごとに各テストを1回数えます。パターンと「一覧で確かめること」の項目は、この数に含みません。
 
@@ -299,7 +299,7 @@
 
 ## Verilator
 
-### 一致した (98)
+### 一致した (97)
 
 | テスト | 一覧の項目 |
 | --- | --- |
@@ -352,7 +352,6 @@
 | [`ch3/test_element_and_block_name_spaces`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch3/test_element_and_block_name_spaces.sv) | [2026-10-24 ギャップテストによって追加されたケース › 両リリースとも結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#両リリースとも結果) |
 | [`ch3/test_illegal_unit_scope_forward_reference`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch3/test_illegal_unit_scope_forward_reference.sv) | [2026-10-24ギャップテストによる追加事例，第2回 › Verilator 5.052：受理する違法デザイン（2回目）](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#verilator-5052受理する違法デザイン2回目) |
 | [`ch35/test_dpi_wysiwyg_formal_types`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch35/test_dpi_wysiwyg_formal_types.sv) | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#結果-1) |
-| [`ch38/test_vpi_control_finish_on_return`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_control_finish_on_return.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#verilator-5052-結果) |
 | [`ch38/test_vpi_mcd_printf_signature_format`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_mcd_printf_signature_format.sv) | [固定版をVerilator 5.054へ移す間（2026-11-14から）](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#固定版をverilator-5054へ移す間2026-11-14から) |
 | [`ch4/test_sched_deferred_action_arguments`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch4/test_sched_deferred_action_arguments.sv) | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#結果-1) |
 | [`ch4/test_sched_monitor_once_per_time_step`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch4/test_sched_monitor_once_per_time_step.sv) | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#結果-1) |
@@ -418,7 +417,7 @@
 | `gen/ch35/test_gen_cross_dpi_nba_*_65_*` | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#結果-1) | 6 | 2 | 4 | 0 |
 | `gen/ch4/test_gen_sched_*_{strobe,monitor}_*` | [Verilator 5.052 › 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#結果-1) | 192 | 192 | 0 | 0 |
 
-### まだ異なる (554)
+### まだ異なる (555)
 
 <details>
 <summary>テストの一覧</summary>
@@ -759,6 +758,7 @@
 | [`ch35/test_illegal_dpi_pure_void_function`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch35/test_illegal_dpi_pure_void_function.sv) | [固定版をVerilator 5.054へ移す間（2026-11-14から）](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#固定版をverilator-5054へ移す間2026-11-14から) |
 | [`ch35/test_svdpi_h_sv_mask`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch35/test_svdpi_h_sv_mask.sv) | [2026-10-23のヘッダテストとVPIのモデルテストで追加したケース](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#2026-10-23のヘッダテストとvpiのモデルテストで追加したケース) |
 | [`ch36/test_vpi_chk_error_pli_error_callback`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch36/test_vpi_chk_error_pli_error_callback.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#verilator-5052-結果) |
+| [`ch38/test_vpi_control_finish_on_return`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_control_finish_on_return.sv) | [2026-10-24 ギャップテストによって追加されたケース › Verilator 5.052: 結果](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#verilator-5052-結果) |
 | [`ch38/test_vpi_error_callback_runtime_errors`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_error_callback_runtime_errors.sv) | [2026-10-24ギャップテストによる追加事例，第2回 › 両リリースの結果（2回目）](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#両リリースの結果2回目) |
 | [`ch38/test_vpi_force_release_driver_kinds`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_force_release_driver_kinds.sv) | [固定版をVerilator 5.054へ移す間（2026-11-14から）](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#固定版をverilator-5054へ移す間2026-11-14から) |
 | [`ch38/test_vpi_force_release_net_part_select`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch38/test_vpi_force_release_net_part_select.sv) | [固定版をVerilator 5.054へ移す間（2026-11-14から）](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/simulator-differences.ja.md#固定版をverilator-5054へ移す間2026-11-14から) |

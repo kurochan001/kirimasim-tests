@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build 9ab607056fe2.
-- Execution timestamp: 2026-12-14T09:41:01.002923+00:00.
+- Environment: private build 06a1ce5a08d0.
+- Execution timestamp: 2026-12-15T15:12:00.685211+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2660,10 +2660,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 4/4.
   - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - array_reduction_constraint:
-  - The confirmed combination of the 2 factor: 95/96.
-  - The confirmed combination of the 3 factor: 37/40.
+  - The confirmed combination of the 2 factor: 96/96.
+  - The confirmed combination of the 3 factor: 40/40.
   - Mandatory case: 4/4.
-  - Case statuses: pass=12, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 93/93.
   - The confirmed combination of the 3 factor: 54/54.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61).
-- Execution timestamp: 2026-12-14T10:00:46.038668+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7).
+- Execution timestamp: 2026-12-15T14:58:57.565092+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-14T09:52:05.438922+00:00.
+- Environment: kirimasim 0.6.1 (commit 1980a56b8da3), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-15T15:39:44.804051+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -4066,10 +4066,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 7/7.
   - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_hierarchy_instances:
-  - The confirmed combination of the 2 factor: 82/90.
-  - The confirmed combination of the 3 factor: 43/52.
-  - Mandatory case: 5/6.
-  - Case statuses: pass=20, fail=4, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 90/90.
+  - The confirmed combination of the 3 factor: 52/52.
+  - Mandatory case: 6/6.
+  - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 146/146.
   - The confirmed combination of the 3 factor: 92/92.
@@ -4087,14 +4087,14 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/lyra.json
 
-- Environment: Lyra (commit 63fb744d397f).
-- Execution timestamp: 2026-12-14T12:15:28.926576+00:00.
+- Environment: Lyra (commit fb43c14f14e4).
+- Execution timestamp: 2026-12-15T16:56:32.215038+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
   - The confirmed combination of the 3 factor: 36/51.
   - Individual mandatory cases: No objects.
-  - Case statuses: pass=226, fail=3, known=0, unsupported=96, stale=0, not_run=0.
+  - Case statuses: pass=229, fail=0, known=0, unsupported=96, stale=0, not_run=0.
 - nba_capture:
   - The confirmed combination of the 2 factor: 162/162.
   - The confirmed combination of the 3 factor: 44/44.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-617-g27b0a2dc.
-- Execution timestamp: 2026-12-14T10:05:57.543218+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-631-g1147d5aa.
+- Execution timestamp: 2026-12-15T17:58:24.899312+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5227,8 +5227,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/xezim.json
 
-- Environment: xezim version 0.11.7 (commit 207f8d1f24f1).
-- Execution timestamp: 2026-12-14T10:07:08.008620+00:00.
+- Environment: xezim version 0.11.7 (commit 8621a14fadd8).
+- Execution timestamp: 2026-12-15T15:33:30.585393+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5505,15 +5505,15 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 8/8.
   - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - generate_default_disable:
-  - The confirmed combination of the 2 factor: 93/93.
-  - The confirmed combination of the 3 factor: 60/60.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/93.
+  - The confirmed combination of the 3 factor: 0/60.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0.
 - array_reduction_constraint:
-  - The confirmed combination of the 2 factor: 88/96.
-  - The confirmed combination of the 3 factor: 29/40.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=8, fail=5, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 90/96.
+  - The confirmed combination of the 3 factor: 31/40.
+  - Mandatory case: 3/4.
+  - Case statuses: pass=10, fail=3, known=0, unsupported=0, stale=0, not_run=0.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 89/93.
   - The confirmed combination of the 3 factor: 46/54.
@@ -5580,10 +5580,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 1/6.
   - Case statuses: pass=7, fail=20, known=0, unsupported=0, stale=0, not_run=0.
 - program_assertion_attempts:
-  - The confirmed combination of the 2 factor: 94/138.
-  - The confirmed combination of the 3 factor: 27/75.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=9, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 42/138.
+  - The confirmed combination of the 3 factor: 9/75.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=3, fail=24, known=0, unsupported=0, stale=0, not_run=0.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 172/172.
   - The confirmed combination of the 3 factor: 79/79.
@@ -5694,10 +5694,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 9/9.
   - Case statuses: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - force_release_visibility:
-  - The confirmed combination of the 2 factor: 186/228.
-  - The confirmed combination of the 3 factor: 50/72.
-  - Mandatory case: 5/8.
-  - Case statuses: pass=50, fail=22, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 228/228.
+  - The confirmed combination of the 3 factor: 72/72.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 168/177.
   - Mandatory case: 20/25.
@@ -5725,10 +5725,10 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 7/7.
   - Case statuses: pass=32, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - assertion_control:
-  - The confirmed combination of the 2 factor: 213/221.
-  - The confirmed combination of the 3 factor: 27/31.
-  - Mandatory case: 7/8.
-  - Case statuses: pass=27, fail=4, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 221/221.
+  - The confirmed combination of the 3 factor: 31/31.
+  - Mandatory case: 8/8.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 97/99.
   - The confirmed combination of the 3 factor: 66/70.
@@ -5753,9 +5753,9 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - Mandatory case: 7/7.
   - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - delay_value_form:
-  - The confirmed combination of the 2 factor: 124/126.
+  - The confirmed combination of the 2 factor: 126/126.
   - Mandatory case: 7/7.
-  - Case statuses: pass=59, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=60, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 68/88.
   - The confirmed combination of the 3 factor: 24/37.

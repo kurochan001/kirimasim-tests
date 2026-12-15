@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-617-g27b0a2dc",
- "time": "2026-12-14T12:32:19Z",
+ "version": "Verilator 5.055 devel rev v5.054-631-g1147d5aa",
+ "time": "2026-12-15T17:59:10Z",
  "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49246022098",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49566313446",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5226,7 +5226,7 @@
   "ch38/test_vpi_compare_objects_current_object": "known",
   "ch38/test_vpi_compare_objects_variable_select": "known",
   "ch38/test_vpi_control_finish": "known",
-  "ch38/test_vpi_control_finish_on_return": "pass",
+  "ch38/test_vpi_control_finish_on_return": "known",
   "ch38/test_vpi_control_requires_an_interactive_scope_handle": "known",
   "ch38/test_vpi_control_scope_change_reports_selected_instance": "known",
   "ch38/test_vpi_create_callback_observes_constructed_and_copied_objects": "known",
@@ -22866,13 +22866,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 11807,
+   "pass": 11806,
    "fail": 32,
-   "known": 11018,
+   "known": 11019,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 11807,
+  "numerator": 11806,
   "denominator": 22857,
   "complete": true,
   "interpretation": {

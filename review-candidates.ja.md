@@ -8,12 +8,12 @@
 
 | シミュレータ | 版 | 時刻 | スイートのコミット |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1552-g6cfd0f61)` | 2026-12-14T12:32:19Z | `edd2ecc5` |
-| Verilator | `Verilator 5.055 devel rev v5.054-617-g27b0a2dc` | 2026-12-14T12:32:19Z | `edd2ecc5` |
-| kirimasim | `kirimasim 0.6.1 (commit 5ddda73331a9), built with GNU 13.3.0` | 2026-12-14T12:32:19Z | `edd2ecc5` |
-| Lyra | `Lyra (commit 63fb744d397f)` | 2026-12-14T12:32:19Z | `edd2ecc5` |
-| Ghost | `private build 9ab607056fe2` | 2026-12-14T12:32:19Z | `edd2ecc5` |
-| Xezim | `xezim version 0.11.7 (commit 207f8d1f24f1)` | 2026-12-14T12:32:19Z | `edd2ecc5` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7)` | 2026-12-15T17:59:10Z | `edd2ecc5` |
+| Verilator | `Verilator 5.055 devel rev v5.054-631-g1147d5aa` | 2026-12-15T17:59:10Z | `edd2ecc5` |
+| kirimasim | `kirimasim 0.6.1 (commit 1980a56b8da3), built with GNU 13.3.0` | 2026-12-15T17:59:10Z | `edd2ecc5` |
+| Lyra | `Lyra (commit fb43c14f14e4)` | 2026-12-15T17:59:10Z | `edd2ecc5` |
+| Ghost | `private build 06a1ce5a08d0` | 2026-12-15T17:59:10Z | `edd2ecc5` |
+| Xezim | `xezim version 0.11.7 (commit 8621a14fadd8)` | 2026-12-15T17:59:10Z | `edd2ecc5` |
 
 ## 件数
 
@@ -316,7 +316,7 @@
 | --- | --- | --- | --- |
 | [`ch11/test_equality_class_interface_chandle_handles`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch11/test_equality_class_interface_chandle_handles.sv) | `contested` | `unresolved` | `Ik Vk Ku Lf Gp Xp` |
 | [`ch11/test_illegal_stream_with_on_two_dimensional_array`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch11/test_illegal_stream_with_on_two_dimensional_array.sv) | `contested` | `unresolved` | `Ip Vp Ku Lf Gp Xf` |
-| [`ch16/test_first_match_items_and_boolean_or`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch16/test_first_match_items_and_boolean_or.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp Xf` |
+| [`ch16/test_first_match_items_and_boolean_or`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch16/test_first_match_items_and_boolean_or.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp Xp` |
 | [`ch16/test_sequence_consecutive_repetition`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch16/test_sequence_consecutive_repetition.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Gp Xf` |
 | [`ch16/test_sequence_empty_match_concatenation`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch16/test_sequence_empty_match_concatenation.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Gp Xf` |
 | [`ch16/test_sequence_empty_match_fusion`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch16/test_sequence_empty_match_fusion.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Gp Xf` |
@@ -330,7 +330,7 @@
 | [`ch20/test_pla_all_forms`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch20/test_pla_all_forms.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp Xf` |
 | [`ch20/test_pla_sync_snapshot_versus_async_update`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch20/test_pla_sync_snapshot_versus_async_update.sv) | `contested` | `unresolved` | `Ik Vk Ku Lu Gp Xf` |
 | [`ch21/test_fwrite_unformatted_aggregates`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch21/test_fwrite_unformatted_aggregates.sv) | `contested` | `unresolved` | `Ik Vk Ku Lp Gp Xf` |
-| [`ch21/test_illegal_value_plusargs_bad_format`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch21/test_illegal_value_plusargs_bad_format.sv) | `contested` | `unresolved` | `Ik Vk Ku Lf Gp Xf` |
+| [`ch21/test_illegal_value_plusargs_bad_format`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch21/test_illegal_value_plusargs_bad_format.sv) | `contested` | `unresolved` | `Ik Vk Kp Lf Gp Xf` |
 | [`ch22/test_illegal_include_absolute_path_in_angle_brackets`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch22/test_illegal_include_absolute_path_in_angle_brackets.sv) | `contested` | `unresolved` | `Ip Vk Kf Lf Gp Xf` |
 | [`ch23/test_defparam_block_task_function_parameters`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch23/test_defparam_block_task_function_parameters.sv) | `contested` | `unresolved` | `If Vk Kp Lf Gp Xf` |
 | [`ch23/test_port_collapse_uwire_external_delay`](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/tests/ch23/test_port_collapse_uwire_external_delay.sv) | `contested` | `unresolved` | `Ik Vp Kf Lf Gp Xp` |
