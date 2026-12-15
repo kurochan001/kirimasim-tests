@@ -4,9 +4,9 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/requirement-extraction-notes.md)
+[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/requirement-extraction-notes.md)
 
-割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
+割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
 
 <a id="provisional-values-for-the-full-standard-requirement-registry"></a>
 
@@ -52,14 +52,14 @@
 
 ## シミュレータ別の実行確認率
 
-各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
+各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
 
-- `ghost` / `private build 269ec4c56cc0`: 9991/12332 (81.02%)。 計測元: `2026-12-15T21:37:12.621561+00:00` / `ghost.json`。 失敗 12、既知不一致 0、未対応 1、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1556 行。
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)`: 2743/12332 (22.24%)。 計測元: `2026-12-15T21:07:54.448718+00:00` / `icarus.json`。 失敗 22、既知不一致 7642、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1155 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 44f5b255a96b), built with GNU 13.3.0`: 4657/12332 (37.76%)。 計測元: `2026-12-15T21:36:20.463757+00:00` / `kirimasim.json`。 失敗 48、既知不一致 1、未対応 5347、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1509 行。
-- `lyra` / `Lyra (commit fb43c14f14e4)`: 4310/12332 (34.95%)。 計測元: `2026-12-15T21:23:03.690953+00:00` / `lyra.json`。 失敗 503、既知不一致 0、未対応 5340、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1409 行。
-- `verilator` / `Verilator 5.055 devel rev v5.054-636-gd5b8baa1`: 3903/12332 (31.65%)。 計測元: `2026-12-15T21:47:53.275408+00:00` / `verilator.json`。 失敗 20、既知不一致 6586、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1053 行。
-- `xezim` / `xezim version 0.11.7 (commit 8621a14fadd8)`: 4411/12332 (35.77%)。 計測元: `2026-12-15T21:07:50.078978+00:00` / `xezim.json`。 失敗 6401、既知不一致 0、未対応 35、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 715 行。
+- `ghost` / `private build facfb7a0f1e8`: 9991/12332 (81.02%)。 計測元: `2026-12-15T22:25:03.222232+00:00` / `ghost.json`。 失敗 12、既知不一致 0、未対応 1、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1556 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)`: 2743/12332 (22.24%)。 計測元: `2026-12-15T21:56:20.059297+00:00` / `icarus.json`。 失敗 22、既知不一致 7642、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1155 行。
+- `kirimasim` / `kirimasim 0.6.1 (commit 32537a7f8792), built with GNU 13.3.0`: 4658/12332 (37.77%)。 計測元: `2026-12-15T22:22:05.257748+00:00` / `kirimasim.json`。 失敗 45、既知不一致 1、未対応 5348、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1510 行。
+- `lyra` / `Lyra (commit fb43c14f14e4)`: 4310/12332 (34.95%)。 計測元: `2026-12-15T22:21:10.230513+00:00` / `lyra.json`。 失敗 502、既知不一致 0、未対応 5341、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1409 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-636-gd5b8baa1`: 3903/12332 (31.65%)。 計測元: `2026-12-15T22:21:06.950742+00:00` / `verilator.json`。 失敗 20、既知不一致 6586、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1053 行。
+- `xezim` / `xezim version 0.11.7 (commit 8621a14fadd8)`: 4410/12332 (35.76%)。 計測元: `2026-12-15T21:58:24.829022+00:00` / `xezim.json`。 失敗 6402、既知不一致 0、未対応 35、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 715 行。
 - 不採用の結果ファイル: 0 件。
 
 <a id="by-chapter-and-appendix-percentage-of-registered-items"></a>

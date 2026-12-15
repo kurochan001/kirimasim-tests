@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "644fe69a079870b21d2a06b51cec4fac0b290910e48fb37d10b70a7b7198426c",
-  "source_url": "https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e",
+  "registry_sha256": "e10bc17b65286406131bb6aa0b2257d37c5c2518182e48bb30d430bb6f5d720d",
+  "source_url": "https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2",
   "source_audit": {
     "audited": 1740,
     "classified_blocks": 15846,
@@ -768,8 +768,8 @@
       {
         "file": "ghost.json",
         "simulator": "ghost",
-        "version": "private build 269ec4c56cc0",
-        "generated_at": "2026-12-15T21:37:12.621561+00:00",
+        "version": "private build facfb7a0f1e8",
+        "generated_at": "2026-12-15T22:25:03.222232+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-ARRAY-ITEM-FLATTEN",
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
@@ -10780,7 +10780,7 @@
         "file": "icarus.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)",
-        "generated_at": "2026-12-15T21:07:54.448718+00:00",
+        "generated_at": "2026-12-15T21:56:20.059297+00:00",
         "executed": [
           "SV2023-10.2-EXTRACT-ASSIGNMENT-KINDS",
           "SV2023-10.2-EXTRACT-ASSIGNMENT-OPERATORS",
@@ -13542,8 +13542,8 @@
       {
         "file": "kirimasim.json",
         "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with GNU 13.3.0",
-        "generated_at": "2026-12-15T21:36:20.463757+00:00",
+        "version": "kirimasim 0.6.1 (commit 32537a7f8792), built with GNU 13.3.0",
+        "generated_at": "2026-12-15T22:22:05.257748+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10.3-EXTRACT-TYPED-PATTERN-AS-CONCAT-ITEM",
@@ -15124,6 +15124,7 @@
           "SV2023-21.3.8-EXTRACT-FEOF",
           "SV2023-21.4-EXTRACT-DEFAULT-UPWARD-LOAD",
           "SV2023-21.4-EXTRACT-ENDPOINT-LOAD",
+          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR",
           "SV2023-21.4-EXTRACT-LOAD-ANY-TIME",
           "SV2023-21.4-EXTRACT-MEMORY-ADDRESS-TOKEN",
           "SV2023-21.4-EXTRACT-MEMORY-DIRECTION",
@@ -18205,11 +18206,11 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 4657,
-          "fail": 48,
+          "pass": 4658,
+          "fail": 45,
           "known": 1,
-          "unsupported": 5347,
-          "unreviewed_oracle": 1509,
+          "unsupported": 5348,
+          "unreviewed_oracle": 1510,
           "stale": 0,
           "not_run": 765,
           "unmapped": 0,
@@ -18220,7 +18221,7 @@
         "file": "lyra.json",
         "simulator": "lyra",
         "version": "Lyra (commit fb43c14f14e4)",
-        "generated_at": "2026-12-15T21:23:03.690953+00:00",
+        "generated_at": "2026-12-15T22:21:10.230513+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-ARRAY-ITEM-FLATTEN",
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
@@ -22536,9 +22537,9 @@
         "stale_links": 0,
         "status_counts": {
           "pass": 4310,
-          "fail": 503,
+          "fail": 502,
           "known": 0,
-          "unsupported": 5340,
+          "unsupported": 5341,
           "unreviewed_oracle": 1409,
           "stale": 0,
           "not_run": 765,
@@ -22550,7 +22551,7 @@
         "file": "verilator.json",
         "simulator": "verilator",
         "version": "Verilator 5.055 devel rev v5.054-636-gd5b8baa1",
-        "generated_at": "2026-12-15T21:47:53.275408+00:00",
+        "generated_at": "2026-12-15T22:21:06.950742+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-CONCAT-LEFT-TO-RIGHT",
           "SV2023-10.11-EXTRACT-ALIAS-PLACEMENT",
@@ -26473,7 +26474,7 @@
         "file": "xezim.json",
         "simulator": "xezim",
         "version": "xezim version 0.11.7 (commit 8621a14fadd8)",
-        "generated_at": "2026-12-15T21:07:50.078978+00:00",
+        "generated_at": "2026-12-15T21:58:24.829022+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10-EXTRACT-CONCAT-LEFT-TO-RIGHT",
@@ -28884,7 +28885,6 @@
           "SV2023-38.27-EXTRACT-MCD-OPEN-SIGNATURE",
           "SV2023-38.28-EXTRACT-MCD-PRINTF-SIGNATURE",
           "SV2023-38.3-EXTRACT-COMPARE-SIGNATURE",
-          "SV2023-38.30-EXTRACT-PRINTF-OUTPUT",
           "SV2023-38.30-EXTRACT-PRINTF-SIGNATURE",
           "SV2023-38.32-EXTRACT-PUT-DELAY-STRUCTURE",
           "SV2023-38.32-EXTRACT-PUT-DELAY-TIME-STRUCTURE",
@@ -30889,8 +30889,8 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 4411,
-          "fail": 6401,
+          "pass": 4410,
+          "fail": 6402,
           "known": 0,
           "unsupported": 35,
           "unreviewed_oracle": 715,

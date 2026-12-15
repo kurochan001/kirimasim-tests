@@ -6,9 +6,9 @@
 
 This report is only for registered finite models. The coverage of the requirements and the combination of all languages is not the same. The coverage on the plan and the confirmation of the pass based on the execution result are divided. The existing test is not reduced. A reduction in selected case count is not a measured reduction in runtime.
 
-For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/interaction-verification.en.md).
+For the source, use, and limits of application, see [Import procedure](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/interaction-verification.en.md).
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/ghost.json
 
-- Environment: private build 269ec4c56cc0.
-- Execution timestamp: 2026-12-15T21:37:12.621561+00:00.
+- Environment: private build facfb7a0f1e8.
+- Execution timestamp: 2026-12-15T22:25:03.222232+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -2948,7 +2948,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 ### results/icarus.json
 
 - Environment: Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f).
-- Execution timestamp: 2026-12-15T21:07:54.448718+00:00.
+- Execution timestamp: 2026-12-15T21:56:20.059297+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.6.1 (commit 44f5b255a96b), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-15T21:36:20.463757+00:00.
+- Environment: kirimasim 0.6.1 (commit 32537a7f8792), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-15T22:22:05.257748+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -4088,7 +4088,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 ### results/lyra.json
 
 - Environment: Lyra (commit fb43c14f14e4).
-- Execution timestamp: 2026-12-15T21:23:03.690953+00:00.
+- Execution timestamp: 2026-12-15T22:21:10.230513+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 111/126.
@@ -4658,7 +4658,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 ### results/verilator.json
 
 - Environment: Verilator 5.055 devel rev v5.054-636-gd5b8baa1.
-- Execution timestamp: 2026-12-15T21:47:53.275408+00:00.
+- Execution timestamp: 2026-12-15T22:21:06.950742+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.
@@ -5228,7 +5228,7 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 ### results/xezim.json
 
 - Environment: xezim version 0.11.7 (commit 8621a14fadd8).
-- Execution timestamp: 2026-12-15T21:07:50.078978+00:00.
+- Execution timestamp: 2026-12-15T21:58:24.829022+00:00.
 
 - scheduling_visibility:
   - The confirmed combination of the 2 factor: 126/126.

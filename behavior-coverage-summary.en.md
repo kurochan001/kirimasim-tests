@@ -4,9 +4,9 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[Details of all items](behavior-coverage.en.md) / [Management procedures](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/coverage/README.en.md) / [Interpretation and Re-examination Record](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/requirement-extraction-notes.en.md)
+[Details of all items](behavior-coverage.en.md) / [Management procedures](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/coverage/README.en.md) / [Interpretation and Re-examination Record](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/requirement-extraction-notes.en.md)
 
-The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
+The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
 
 <a id="全規格の要求台帳に対する暫定値"></a>
 
@@ -52,14 +52,14 @@ Unsupported behavior does not mean that no existing test is available.
 
 ## Execution confirmation rate by simulator
 
-Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
+Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/a4bfa4a9164fab3065cd6d406b4725b58adab9d2/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
 
-- `ghost` / `private build 269ec4c56cc0` : 9991/12332 ( 81.02% )。 Measurement source: `2026-12-15T21:37:12.621561+00:00` / `ghost.json` 。 Failures 12; known mismatches 0; unsupported 1; not run 767; stale evidence 0; unapproved judgment evidence for illegal-design tests 1556 rows.
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)` : 2743/12332 ( 22.24% )。 Measurement source: `2026-12-15T21:07:54.448718+00:00` / `icarus.json` 。 Failures 22; known mismatches 7642; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1155 rows.
-- `kirimasim` / `kirimasim 0.6.1 (commit 44f5b255a96b), built with GNU 13.3.0` : 4657/12332 ( 37.76% )。 Measurement source: `2026-12-15T21:36:20.463757+00:00` / `kirimasim.json` 。 Failures 48; known mismatches 1; unsupported 5347; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1509 rows.
-- `lyra` / `Lyra (commit fb43c14f14e4)` : 4310/12332 ( 34.95% )。 Measurement source: `2026-12-15T21:23:03.690953+00:00` / `lyra.json` 。 Failures 503; known mismatches 0; unsupported 5340; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
-- `verilator` / `Verilator 5.055 devel rev v5.054-636-gd5b8baa1` : 3903/12332 ( 31.65% )。 Measurement source: `2026-12-15T21:47:53.275408+00:00` / `verilator.json` 。 Failures 20; known mismatches 6586; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1053 rows.
-- `xezim` / `xezim version 0.11.7 (commit 8621a14fadd8)` : 4411/12332 ( 35.77% )。 Measurement source: `2026-12-15T21:07:50.078978+00:00` / `xezim.json` 。 Failures 6401; known mismatches 0; unsupported 35; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 715 rows.
+- `ghost` / `private build facfb7a0f1e8` : 9991/12332 ( 81.02% )。 Measurement source: `2026-12-15T22:25:03.222232+00:00` / `ghost.json` 。 Failures 12; known mismatches 0; unsupported 1; not run 767; stale evidence 0; unapproved judgment evidence for illegal-design tests 1556 rows.
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)` : 2743/12332 ( 22.24% )。 Measurement source: `2026-12-15T21:56:20.059297+00:00` / `icarus.json` 。 Failures 22; known mismatches 7642; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1155 rows.
+- `kirimasim` / `kirimasim 0.6.1 (commit 32537a7f8792), built with GNU 13.3.0` : 4658/12332 ( 37.77% )。 Measurement source: `2026-12-15T22:22:05.257748+00:00` / `kirimasim.json` 。 Failures 45; known mismatches 1; unsupported 5348; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1510 rows.
+- `lyra` / `Lyra (commit fb43c14f14e4)` : 4310/12332 ( 34.95% )。 Measurement source: `2026-12-15T22:21:10.230513+00:00` / `lyra.json` 。 Failures 502; known mismatches 0; unsupported 5341; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
+- `verilator` / `Verilator 5.055 devel rev v5.054-636-gd5b8baa1` : 3903/12332 ( 31.65% )。 Measurement source: `2026-12-15T22:21:06.950742+00:00` / `verilator.json` 。 Failures 20; known mismatches 6586; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1053 rows.
+- `xezim` / `xezim version 0.11.7 (commit 8621a14fadd8)` : 4410/12332 ( 35.76% )。 Measurement source: `2026-12-15T21:58:24.829022+00:00` / `xezim.json` 。 Failures 6402; known mismatches 0; unsupported 35; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 715 rows.
 - The result file of the rejection: 0.
 
 <a id="章附属書別登録項目に対する割合"></a>
