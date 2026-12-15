@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-631-g1147d5aa",
- "time": "2026-12-15T17:59:10Z",
- "suite_commit": "edd2ecc5cd16d0f5950498ef074b4684ea331622",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49566313446",
+ "version": "Verilator 5.055 devel rev v5.054-632-gb692d26c",
+ "time": "2026-12-15T18:56:47Z",
+ "suite_commit": "1c8777e35e68403d451d1b9c12545e5bee10cbad",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49579811230",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -4411,6 +4411,7 @@
   "ch32/test_sdf_device_port_instance": "known",
   "ch32/test_sdf_device_primitive_without_paths": "known",
   "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": "known",
+  "ch32/test_sdf_explicit_arguments_without_config": "known",
   "ch32/test_sdf_filename_types": "known",
   "ch32/test_sdf_increment_absolute": "known",
   "ch32/test_sdf_instance_array_index": "known",
@@ -4445,10 +4446,12 @@
   "ch32/test_sdf_netdelay_port_interconnect": "known",
   "ch32/test_sdf_pathpulse_constructs": "known",
   "ch32/test_sdf_port_delay": "known",
+  "ch32/test_sdf_port_delay_net_to_net": "known",
   "ch32/test_sdf_pulse_limit_defaults_and_preserve": "known",
   "ch32/test_sdf_pulse_limit_near_delay_boundary": "known",
   "ch32/test_sdf_pulse_limits": "known",
   "ch32/test_sdf_recrem_limits": "known",
+  "ch32/test_sdf_rejects_pathpulse_inside_absolute": "known",
   "ch32/test_sdf_scale_factors": "known",
   "ch32/test_sdf_scale_type_members": "known",
   "ch32/test_sdf_scope_argument": "known",
@@ -22868,12 +22871,12 @@
   "counts": {
    "pass": 11806,
    "fail": 32,
-   "known": 11019,
+   "known": 11022,
    "unsupported": 0,
    "not_run": 0
   },
   "numerator": 11806,
-  "denominator": 22857,
+  "denominator": 22860,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22905,7 +22908,7 @@
    "ch5/test_tool_system_function_raw_simulation_time"
   ],
   "raw_not_applicable_present": 1,
-  "recorded_core": 22858,
-  "expected_core": 22858
+  "recorded_core": 22861,
+  "expected_core": 22861
  }
 }

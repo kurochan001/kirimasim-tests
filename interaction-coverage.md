@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build 06a1ce5a08d0。
-- 実行日時: 2026-12-15T15:12:00.685211+00:00。
+- 環境: private build 78f9b593fb59。
+- 実行日時: 2026-12-15T18:29:31.430590+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2947,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7)。
-- 実行日時: 2026-12-15T14:58:57.565092+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1598-gdd2c9952)。
+- 実行日時: 2026-12-15T18:07:20.248950+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3517,8 +3517,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.6.1 (commit 1980a56b8da3), built with GNU 13.3.0。
-- 実行日時: 2026-12-15T15:39:44.804051+00:00。
+- 環境: kirimasim 0.6.1 (commit 0bc8842219e2), built with GNU 13.3.0。
+- 実行日時: 2026-12-15T18:32:31.941774+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3765,10 +3765,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 6/6。
   - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - configuration_generated_shape:
-  - 2因子の合格確認済み組合せ: 207/213。
-  - 3因子の合格確認済み組合せ: 72/80。
+  - 2因子の合格確認済み組合せ: 213/213。
+  - 3因子の合格確認済み組合せ: 80/80。
   - 必須ケース: 6/6。
-  - ケース状態: pass=37, fail=4, known=0, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=41, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 182/182。
   - 3因子の合格確認済み組合せ: 80/80。
@@ -4088,7 +4088,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/lyra.json
 
 - 環境: Lyra (commit fb43c14f14e4)。
-- 実行日時: 2026-12-15T16:56:32.215038+00:00。
+- 実行日時: 2026-12-15T18:19:34.668240+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4657,8 +4657,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/verilator.json
 
-- 環境: Verilator 5.055 devel rev v5.054-631-g1147d5aa。
-- 実行日時: 2026-12-15T17:58:24.899312+00:00。
+- 環境: Verilator 5.055 devel rev v5.054-632-gb692d26c。
+- 実行日時: 2026-12-15T18:56:07.762900+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -5228,7 +5228,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/xezim.json
 
 - 環境: xezim version 0.11.7 (commit 8621a14fadd8)。
-- 実行日時: 2026-12-15T15:33:30.585393+00:00。
+- 実行日時: 2026-12-15T18:09:00.932441+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。

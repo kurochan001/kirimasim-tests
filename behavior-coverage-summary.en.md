@@ -4,25 +4,25 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[Details of all items](behavior-coverage.en.md) / [Management procedures](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/coverage/README.en.md) / [Interpretation and Re-examination Record](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/requirement-extraction-notes.en.md)
+[Details of all items](behavior-coverage.en.md) / [Management procedures](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/coverage/README.en.md) / [Interpretation and Re-examination Record](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/docs/requirement-extraction-notes.en.md)
 
-The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
+The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
 
-<a id="全規格の要求台帳に対する値"></a>
+<a id="全規格の要求台帳に対する暫定値"></a>
 
-## Value for all standards in the required table
+## Provisional values for the full standard requirement registry
 
-- Requirement coverage (test design): 100.00% ( 12332/12332 ).
+- Requirement coverage (test design): 99.97% ( 12328/12332 ).
 - Execution confirmation rate without Ghost: 44.06% ( 5434/12332 ). Union of successes on Icarus Verilog, Verilator and SymbiYosys, which third parties can reproduce. Of these, 5434 rows are confirmed by a simulator and 0 rows by formal checks alone.
-- The execution confirmation rate is 81.11% ( 10002/12332 ). Union of successes across environments. Of these, 10002 rows are confirmed by a simulator and 0 rows by formal checks alone.
+- The execution confirmation rate is 81.07% ( 9998/12332 ). Union of successes across environments. Of these, 9998 rows are confirmed by a simulator and 0 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. We do not exclude non-implemented and non-supported.
-- The registration unit is the occurrence point, condition, and observation case of the requirement, and the duplication of meaning is integrated by the review of the denominator. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
+- Entries represent occurrences, conditions, and initial observations. The figures remain provisional until semantic duplicates are reviewed. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
 
 <a id="既存テストの集計状況"></a>
 
 ## Aggregation of existing tests
 
-- 7449 of 23130 tests have a registered correspondence with the requirements. 15681 tests remain unregistered.
+- 7449 of 23133 tests have a registered correspondence with the requirements. 15684 tests remain unregistered.
 - The above coverage rate is calculated only for the part which registered the response to the demand by confirming the stimulus and the expected result. Existing tests that are not registered are also useful for verification, but their contribution is not yet reflected in the proportion.
 - The number of registered units is the number of units that correspond to at least one requirement, not the number of completed reviews of the whole test.
 
@@ -32,19 +32,19 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Definite value
 
-- Requirement coverage (test design): 100.00%.
-- Requirement execution-confirmation rate: 44.06% without Ghost, 81.11% with Ghost and kirimasim.
-- Approval of denominator: Approval. The measured state is `confirmed`.
-- The method was confirmed after document verification, resolution of the reservation interpretation, duplication of the requirement unit, and review of the denominator.
+- Requirement coverage (test design): pending.
+- Execution coverage of standard requirements: pending.
+- Approval of denominator: Approval. The measured state is `provisional`.
+- Final figures require source review, resolution of interpretation questions, semantic duplicate review, and approval of the denominator.
 
 <a id="残件"></a>
 
 ## Remains
 
-- There is a record of the path result corresponding to the current input: 10002 line.
+- There is a record of the path result corresponding to the current input: 9998 line.
 - No record of passed/passout results: 2330 line.
 - Test compatibility not confirmed (except for interpretation reservation): 0 line.
-- Interpretation reservation: 0 line.
+- Interpretation reservation: 4 line.
 
 Unsupported behavior does not mean that no existing test is available.
 
@@ -52,14 +52,14 @@ Unsupported behavior does not mean that no existing test is available.
 
 ## Execution confirmation rate by simulator
 
-Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/edd2ecc5cd16d0f5950498ef074b4684ea331622/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
+Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/1c8777e35e68403d451d1b9c12545e5bee10cbad/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
 
-- `ghost` / `private build 06a1ce5a08d0` : 10001/12332 ( 81.10% )。 Measurement source: `2026-12-15T15:12:00.685211+00:00` / `ghost.json` 。 Failures 0; known mismatches 0; unsupported 1; not run 771; stale evidence 0; unapproved judgment evidence for illegal-design tests 1559 rows.
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1590-g57dd3ce7)` : 2742/12332 ( 22.23% )。 Measurement source: `2026-12-15T14:58:57.565092+00:00` / `icarus.json` 。 Failures 22; known mismatches 7644; unsupported 0; not run 769; stale evidence 0; unapproved judgment evidence for illegal-design tests 1155 rows.
-- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with GNU 13.3.0` : 4628/12332 ( 37.53% )。 Measurement source: `2026-12-15T15:39:44.804051+00:00` / `kirimasim.json` 。 Failures 129; known mismatches 1; unsupported 5329; not run 769; stale evidence 0; unapproved judgment evidence for illegal-design tests 1476 rows.
-- `lyra` / `Lyra (commit fb43c14f14e4)` : 4309/12332 ( 34.94% )。 Measurement source: `2026-12-15T16:56:32.215038+00:00` / `lyra.json` 。 Failures 509; known mismatches 0; unsupported 5336; not run 769; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
-- `verilator` / `Verilator 5.055 devel rev v5.054-631-g1147d5aa` : 3902/12332 ( 31.64% )。 Measurement source: `2026-12-15T17:58:24.899312+00:00` / `verilator.json` 。 Failures 20; known mismatches 6588; unsupported 0; not run 769; stale evidence 0; unapproved judgment evidence for illegal-design tests 1053 rows.
-- `xezim` / `xezim version 0.11.7 (commit 8621a14fadd8)` : 4411/12332 ( 35.77% )。 Measurement source: `2026-12-15T15:33:30.585393+00:00` / `xezim.json` 。 Failures 6404; known mismatches 0; unsupported 33; not run 769; stale evidence 0; unapproved judgment evidence for illegal-design tests 715 rows.
+- `ghost` / `private build 78f9b593fb59` : 9991/12332 ( 81.02% )。 Measurement source: `2026-12-15T18:29:31.430590+00:00` / `ghost.json` 。 Failures 10; known mismatches 0; unsupported 1; not run 767; stale evidence 0; unapproved judgment evidence for illegal-design tests 1559 rows.
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1598-gdd2c9952)` : 2742/12332 ( 22.23% )。 Measurement source: `2026-12-15T18:07:20.248950+00:00` / `icarus.json` 。 Failures 22; known mismatches 7644; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1155 rows.
+- `kirimasim` / `kirimasim 0.6.1 (commit 0bc8842219e2), built with GNU 13.3.0` : 4650/12332 ( 37.71% )。 Measurement source: `2026-12-15T18:32:31.941774+00:00` / `kirimasim.json` 。 Failures 94; known mismatches 1; unsupported 5337; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1481 rows.
+- `lyra` / `Lyra (commit fb43c14f14e4)` : 4309/12332 ( 34.94% )。 Measurement source: `2026-12-15T18:19:34.668240+00:00` / `lyra.json` 。 Failures 509; known mismatches 0; unsupported 5336; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
+- `verilator` / `Verilator 5.055 devel rev v5.054-632-gb692d26c` : 3902/12332 ( 31.64% )。 Measurement source: `2026-12-15T18:56:07.762900+00:00` / `verilator.json` 。 Failures 20; known mismatches 6588; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1053 rows.
+- `xezim` / `xezim version 0.11.7 (commit 8621a14fadd8)` : 4411/12332 ( 35.77% )。 Measurement source: `2026-12-15T18:09:00.932441+00:00` / `xezim.json` 。 Failures 6404; known mismatches 0; unsupported 33; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 715 rows.
 - The result file of the rejection: 0.
 
 <a id="章附属書別登録項目に対する割合"></a>
@@ -71,7 +71,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 3 Design and verification building blocks: test mapping 146/146 ( 100.00% ), execution confirmed 120/146 ( 82.19% ), execution confirmed without Ghost 113/146 ( 77.40% ), interpretation pending 0 rows.
 - 4 Scheduling semantics: test mapping 107/107 ( 100.00% ), execution confirmed 91/107 ( 85.05% ), execution confirmed without Ghost 62/107 ( 57.94% ), interpretation pending 0 rows.
 - 5 Lexical conventions: test mapping 155/155 ( 100.00% ), execution confirmed 132/155 ( 85.16% ), execution confirmed without Ghost 123/155 ( 79.35% ), interpretation pending 0 rows.
-- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 585/720 ( 81.25% ), execution confirmed without Ghost 464/720 ( 64.44% ), interpretation pending 0 rows.
+- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 584/720 ( 81.11% ), execution confirmed without Ghost 464/720 ( 64.44% ), interpretation pending 0 rows.
 - 7 Aggregate data types: test mapping 347/347 ( 100.00% ), execution confirmed 273/347 ( 78.67% ), execution confirmed without Ghost 168/347 ( 48.41% ), interpretation pending 0 rows.
 - 8 Classes: test mapping 255/255 ( 100.00% ), execution confirmed 153/255 ( 60.00% ), execution confirmed without Ghost 117/255 ( 45.88% ), interpretation pending 0 rows.
 - 9 Processes: test mapping 192/192 ( 100.00% ), execution confirmed 163/192 ( 84.90% ), execution confirmed without Ghost 112/192 ( 58.33% ), interpretation pending 0 rows.
@@ -97,12 +97,12 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 29 User-defined primitives: test mapping 52/52 ( 100.00% ), execution confirmed 34/52 ( 65.38% ), execution confirmed without Ghost 30/52 ( 57.69% ), interpretation pending 0 rows.
 - 30 Specify blocks: test mapping 157/157 ( 100.00% ), execution confirmed 139/157 ( 88.54% ), execution confirmed without Ghost 110/157 ( 70.06% ), interpretation pending 0 rows.
 - 31 Timing checks: test mapping 180/180 ( 100.00% ), execution confirmed 161/180 ( 89.44% ), execution confirmed without Ghost 11/180 ( 6.11% ), interpretation pending 0 rows.
-- 32 Backannotation using the standard delay format: test mapping 131/131 ( 100.00% ), execution confirmed 131/131 ( 100.00% ), execution confirmed without Ghost 67/131 ( 51.15% ), interpretation pending 0 rows.
+- 32 Backannotation using the standard delay format: test mapping 131/131 ( 100.00% ), execution confirmed 128/131 ( 97.71% ), execution confirmed without Ghost 67/131 ( 51.15% ), interpretation pending 0 rows.
 - 33 Configuring the contents of a design: test mapping 63/63 ( 100.00% ), execution confirmed 28/63 ( 44.44% ), execution confirmed without Ghost 7/63 ( 11.11% ), interpretation pending 0 rows.
 - 34 Protected envelopes: test mapping 214/214 ( 100.00% ), execution confirmed 5/214 ( 2.34% ), execution confirmed without Ghost 5/214 ( 2.34% ), interpretation pending 0 rows.
 - 35 Direct programming interface: test mapping 143/143 ( 100.00% ), execution confirmed 111/143 ( 77.62% ), execution confirmed without Ghost 82/143 ( 57.34% ), interpretation pending 0 rows.
 - 36 Programming language interface ( PLI / VPI ) overview: test mapping 163/163 ( 100.00% ), execution confirmed 147/163 ( 90.18% ), execution confirmed without Ghost 43/163 ( 26.38% ), interpretation pending 0 rows.
-- 37 VPI object model diagrams: test mapping 1757/1757 ( 100.00% ), execution confirmed 1723/1757 ( 98.06% ), execution confirmed without Ghost 74/1757 ( 4.21% ), interpretation pending 0 rows.
+- 37 VPI object model diagrams: test mapping 1753/1757 ( 99.77% ), execution confirmed 1723/1757 ( 98.06% ), execution confirmed without Ghost 74/1757 ( 4.21% ), interpretation pending 4 rows.
 - 38 VPI routine definitions: test mapping 348/348 ( 100.00% ), execution confirmed 326/348 ( 93.68% ), execution confirmed without Ghost 150/348 ( 43.10% ), interpretation pending 0 rows.
 - 39 Assertion API : test mapping 95/95 ( 100.00% ), execution confirmed 95/95 ( 100.00% ), execution confirmed without Ghost 2/95 ( 2.11% ), interpretation pending 0 rows.
 - 40 Code coverage control and API : test mapping 128/128 ( 100.00% ), execution confirmed 126/128 ( 98.44% ), execution confirmed without Ghost 34/128 ( 26.56% ), interpretation pending 0 rows.
