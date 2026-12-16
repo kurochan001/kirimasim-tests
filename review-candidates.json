@@ -1,19 +1,19 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)",
-   "time": "2026-12-15T22:25:35Z",
-   "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1607-g4be3376a)",
+   "time": "2026-12-16T11:11:38Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-636-gd5b8baa1",
-   "time": "2026-12-15T22:25:35Z",
-   "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
+   "version": "Verilator 5.055 devel rev v5.054-641-g4d361d7f",
+   "time": "2026-12-16T11:11:38Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "kirimasim": {
-   "version": "kirimasim 0.6.1 (commit 32537a7f8792), built with GNU 13.3.0",
-   "time": "2026-12-15T22:25:35Z",
-   "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
+   "version": "kirimasim 0.6.2 (commit dd31846ae547), built with GNU 13.3.0",
+   "time": "2026-12-16T11:11:38Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "lyra": {
    "version": "Lyra (commit fb43c14f14e4)",
@@ -26,9 +26,9 @@
    "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
   },
   "xezim": {
-   "version": "xezim version 0.11.7 (commit 8621a14fadd8)",
-   "time": "2026-12-15T22:25:35Z",
-   "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
+   "version": "xezim version 0.11.7 (commit 5138a6c3f5f1)",
+   "time": "2026-12-16T11:11:38Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   }
  },
  "candidates": {
@@ -1327,7 +1327,7 @@
    "results": {
     "icarus": "known",
     "verilator": "pass",
-    "kirimasim": "fail",
+    "kirimasim": "pass",
     "lyra": "fail",
     "ghost": "pass",
     "xezim": "pass"
@@ -1353,7 +1353,7 @@
    "results": {
     "icarus": "pass",
     "verilator": "known",
-    "kirimasim": "fail",
+    "kirimasim": "pass",
     "lyra": "fail",
     "ghost": "pass",
     "xezim": "fail"

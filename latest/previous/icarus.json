@@ -1,9 +1,9 @@
 {
  "name": "Icarus Verilog",
  "version": "Icarus Verilog version 14.0 (devel) (s20260301-1604-g5cbbda7f)",
- "time": "2026-12-15T21:48:52Z",
- "suite_commit": "d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49646559313",
+ "time": "2026-12-15T22:25:35Z",
+ "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49649750964",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "known",
   "ch10/test_adder_edge_cases": "pass",
@@ -1932,6 +1932,7 @@
   "ch17/test_checker_deterministic_random_models": "known",
   "ch17/test_checker_dollar_actual_unbounded_range": "known",
   "ch17/test_checker_empty_assume_set_step": "known",
+  "ch17/test_checker_explicit_binding_takes_precedence_over_wildcard": "known",
   "ch17/test_checker_final_once": "known",
   "ch17/test_checker_free_activity": "known",
   "ch17/test_checker_free_const_stability": "known",
@@ -1945,7 +1946,6 @@
   "ch17/test_checker_in_package": "known",
   "ch17/test_checker_input_expressions": "known",
   "ch17/test_checker_instantiation_connection_forms": "known",
-  "ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard": "known",
   "ch17/test_checker_output_actual": "known",
   "ch17/test_checker_package_context": "known",
   "ch17/test_checker_packed_rand_becomes_inactive_on_bit_assignment": "known",

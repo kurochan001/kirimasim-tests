@@ -1,9 +1,9 @@
 {
  "name": "Xezim",
  "version": "xezim version 0.11.7 (commit 8621a14fadd8)",
- "time": "2026-12-15T21:48:52Z",
- "suite_commit": "d7de4e44b8d3f11e33a2e8866ef47adac6e7c51e",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49646559313",
+ "time": "2026-12-15T22:25:35Z",
+ "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49649750964",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -1932,6 +1932,7 @@
   "ch17/test_checker_deterministic_random_models": "fail",
   "ch17/test_checker_dollar_actual_unbounded_range": "fail",
   "ch17/test_checker_empty_assume_set_step": "fail",
+  "ch17/test_checker_explicit_binding_takes_precedence_over_wildcard": "pass",
   "ch17/test_checker_final_once": "pass",
   "ch17/test_checker_free_activity": "fail",
   "ch17/test_checker_free_const_stability": "fail",
@@ -1945,7 +1946,6 @@
   "ch17/test_checker_in_package": "fail",
   "ch17/test_checker_input_expressions": "pass",
   "ch17/test_checker_instantiation_connection_forms": "fail",
-  "ch17/test_checker_named_empty_binding_takes_precedence_over_wildcard": "pass",
   "ch17/test_checker_output_actual": "pass",
   "ch17/test_checker_package_context": "fail",
   "ch17/test_checker_packed_rand_becomes_inactive_on_bit_assignment": "fail",
@@ -5296,7 +5296,7 @@
   "ch38/test_vpi_net_array_deposit_works_from_system_task_and_timing_callback": "pass",
   "ch38/test_vpi_path_delay_counts": "pass",
   "ch38/test_vpi_pli_error_callback_counts_failed_calls": "fail",
-  "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": "pass",
+  "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": "fail",
   "ch38/test_vpi_printf_return_counts": "pass",
   "ch38/test_vpi_protected_access_controls": "fail",
   "ch38/test_vpi_protected_statement_callbacks": "fail",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 16941,
-   "fail": 5890,
+   "pass": 16940,
+   "fail": 5891,
    "known": 0,
    "unsupported": 31,
    "not_run": 0
   },
-  "numerator": 16941,
+  "numerator": 16940,
   "denominator": 22862,
   "complete": true,
   "interpretation": {
