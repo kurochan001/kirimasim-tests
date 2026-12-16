@@ -34,6 +34,22 @@ class SpecialSetupTests(unittest.TestCase):
         self.assertRegex(run_ghost.nightly_digest(), r"^[0-9a-f]{64}$")
         self.assertNotEqual(run_ghost.nightly_digest(), suite_results.runner_digest("ghost"))
 
+    def test_constraint_timeouts_are_scoped_to_the_runner_and_case(self):
+        cases = (
+            ("ch18/test_constraint_block_all_forms", 90, 180),
+            ("gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail", 90, 180),
+            ("gen/ch18/test_gen_cross_randreduce_33_signed_dynamic_sum_wide_2_sat_fail_sat", 90, 90),
+            ("gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail", 180, 180),
+        )
+        for case, ordinary, nightly in cases:
+            for runner, seconds in ((run_ghost.generic, ordinary), (run_ghost, nightly)):
+                with self.subTest(case=case, runner=runner.__name__), mock.patch.object(
+                        subprocess, "run", side_effect=subprocess.TimeoutExpired("private", seconds)) as execute:
+                    self.assertEqual(runner.run(fixture(case), "private", None, PROFILE),
+                                     ("fail", "timed out"))
+                    execute.assert_called_once()
+                    self.assertEqual(execute.call_args.kwargs["timeout"], seconds)
+
     def test_root_maps_and_order(self):
         for case, expected in run_ghost.MAP_ROOTS.items():
             with self.subTest(case=case):

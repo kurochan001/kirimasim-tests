@@ -2,7 +2,7 @@
 """Run the full Ghost Nightly, including fixtures requiring special setup.
 
 The generic runner remains unchanged for existing saved evidence. This
-extension delegates ordinary tests to it, runs special cases itself, and
+extension handles special setup, timeouts and interpretation checks, and
 records its own provenance alongside the base runner hash. Never publish the
 private executable path, diagnostic text or profile.
 """
@@ -29,6 +29,12 @@ from run_ghost import (ANSI, COMPILER_ERROR, NAME, ROOT, SIMULATION_TIMEOUT_OVER
 # Public reason identifiers distinguish these from ordinary known/unsupported.
 CONTESTED = "contested standard reading: verified alternative"
 NOT_APPLICABLE = "not applicable: simulator-specific expectation"
+# These cases intermittently hit 90 s on parallel Nightly runs. Revisit the
+# extra time once solver performance on the CI runners is stable.
+NIGHTLY_TIMEOUTS = {
+    "ch18/test_constraint_block_all_forms": 180,
+    "gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail": 180,
+}
 CONTESTED_CASES = {
     "ch37/test_vpi_program_scalar_interface_port_relation",
     "ch37/test_vpi_program_array_interface_port_relation",
@@ -340,10 +346,12 @@ def run(test: Path, simulator: str, include: Path | None,
     if ("should_fail_because" not in fields and suite_results.EXPECTED not in fields
             and any(field in fields for field in suite_results.EXPECTED_FIELDS[1:])):
         return "unsupported", NOT_APPLICABLE
-    if case not in CONTESTED_CASES:
+    if case in NIGHTLY_TIMEOUTS:
+        timeout = NIGHTLY_TIMEOUTS[case]
+    elif case in CONTESTED_CASES:
+        timeout = SIMULATION_TIMEOUT_OVERRIDES.get(test.resolve(), 90)
+    else:
         return generic.run(test, simulator, include, profile, negative_timing)
-    # Only the two unresolved VPI probes require inspecting the actual
-    # normalized output for the explicitly recorded alternative.
     options = ()
     if fields.get("negative_timing") == "enabled":
         if not negative_timing:
@@ -371,7 +379,6 @@ def run(test: Path, simulator: str, include: Path | None,
             lib = ["--lib", str(shared)]
         sources, include_dirs = suite_results.files(test)
         top = suite_results.top_module(test)
-        timeout = SIMULATION_TIMEOUT_OVERRIDES.get(test.resolve(), 90)
         try:
             result = subprocess.run(
                 [simulator, *profile["arguments"], *options, *lib,

@@ -559,7 +559,9 @@ Icarus VerilogとVerilatorが標準出力に出すため、取り除きます。
 シグナルで終わったコンパイラも不合格です。不正な設計を拒否したことにはなりません。
 各段階には制限時間があります。Icarus VerilogはコンパイルとVPIのビルドが300秒、実行が60秒、
 Verilatorはビルドが900秒、実行が60秒、kirimasimは120秒、Lyraは300秒、XezimはVPIのビルドと実行がそれぞれ120秒です。
-Ghostは通常90秒です。[33ビット符号なし動的配列の積制約テスト](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv)は並列実行時に90秒を超えることがあるため、180秒に設定しています。
+Ghostの実行時間の上限は通常90秒で、[33ビット符号なし動的配列の積制約テスト](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv)は180秒です。
+Nightlyでは並列実行中に繰り返し時間切れになったため、[制約ブロックの全形式](tests/ch18/test_constraint_block_all_forms.sv)と
+[8ビット符号付き動的配列の和制約](tests/gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail.sv)の2件も暫定的に180秒としています。
 超えた段階は「timed out」として不合格です。Icarus・Verilator・kirimasim・Lyra・Xezimは、テスト処理中の予期しない例外をそのテストの失敗として記録し、次へ進みます。Ghostでは予期しない例外が起きると実行全体が止まることがあります。実行スクリプトが記録する理由には、
 実行した機械のディレクトリ名を残しません。リポジトリのファイルは相対パスで示し、
 一時ディレクトリ、シミュレータのディレクトリ、ホームディレクトリは`<tmp>`、

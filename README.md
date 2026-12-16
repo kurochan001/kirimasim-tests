@@ -639,8 +639,10 @@ seconds for the compilation and for the VPI build and 60 seconds for the run;
 with Verilator, 900 seconds for the build and 60 seconds for the run; with
 kirimasim, 120 seconds; with Lyra, 300 seconds; with Xezim, 120 seconds for the
 VPI build and 120 seconds for the run. Ghost allows 90 seconds per
-simulation, or 180 seconds for the [33-bit unsigned dynamic array product constraint test](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv),
-which can exceed 90 seconds during parallel runs. A step that takes longer
+simulation, or 180 seconds for the [33-bit unsigned dynamic array product constraint test](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv).
+Nightly temporarily allows 180 seconds each for [constraint block forms](tests/ch18/test_constraint_block_all_forms.sv)
+and the [8-bit signed dynamic array sum constraint](tests/gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail.sv)
+because both have repeatedly timed out during parallel runs. A step that takes longer
 fails as "timed out". The Icarus, Verilator, kirimasim, Lyra and Xezim runners catch unexpected per-test exceptions and continue. An unexpected exception in the Ghost runner can stop the run. The reasons that the runners record name no directory of the machine: a
 file of the repository is named relative to it, and the temporary directory,
 the directory of the simulator and the home directory appear as `<tmp>`,
