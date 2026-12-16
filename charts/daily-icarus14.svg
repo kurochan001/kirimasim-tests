@@ -27,13 +27,13 @@
 <text x="44.0" y="174.0" text-anchor="start">kirimasim AMD EPYC 7763 64-Core Processor / 2fb3ee13 (last valid): 0.606</text>
 <line class="line c-ratio6" x1="20" x2="38" y1="190" y2="190"/>
 <circle class="mk c-ratio6" cx="29.0" cy="190.0" r="7.5"/>
-<text x="44.0" y="194.0" text-anchor="start">kirimasim Intel(R) Xeon(R) 6975P-C / d0f82523 (last valid): 0.573</text>
+<text x="44.0" y="194.0" text-anchor="start">kirimasim Intel(R) Xeon(R) 6975P-C / d0f82523 (last valid): 0.559</text>
 <line class="line c-ratio7" x1="20" x2="38" y1="210" y2="210"/>
 <circle class="mk c-ratio7" cx="29.0" cy="210.0" r="7.5"/>
 <text x="44.0" y="214.0" text-anchor="start">kirimasim INTEL(R) XEON(R) PLATINUM 8573C / 8f4839db (last valid): 0.563</text>
 <line class="line c-ratio8" x1="20" x2="38" y1="230" y2="230"/>
 <circle class="mk c-ratio8" cx="29.0" cy="230.0" r="7.5"/>
-<text x="44.0" y="234.0" text-anchor="start">kirimasim AMD EPYC 7763 64-Core Processor / 3d4202a1 (last valid): 0.627</text>
+<text x="44.0" y="234.0" text-anchor="start">kirimasim AMD EPYC 7763 64-Core Processor / 3d4202a1 (last valid): 0.613</text>
 <line class="line c-ratio9" x1="20" x2="38" y1="250" y2="250"/>
 <circle class="mk c-ratio9" cx="29.0" cy="250.0" r="7.5"/>
 <text x="44.0" y="254.0" text-anchor="start">kirimasim AMD EPYC 9V74 80-Core Processor / 05227818 (last valid): 0.611</text>
@@ -88,11 +88,11 @@
 <circle class="mk c-ratio6" cx="655.0" cy="420.1" r="7.5"/>
 <circle class="mk c-ratio6" cx="711.3" cy="422.0" r="7.5"/>
 <circle class="mk c-ratio6" cx="739.4" cy="421.6" r="7.5"/>
+<circle class="mk c-ratio6" cx="852.0" cy="424.5" r="7.5"/>
 <circle class="mk c-ratio7" cx="514.3" cy="425.9" r="7.5"/>
 <circle class="mk c-ratio7" cx="542.4" cy="428.6" r="7.5"/>
 <circle class="mk c-ratio7" cx="626.9" cy="423.7" r="7.5"/>
 <circle class="mk c-ratio8" cx="570.6" cy="413.2" r="7.5"/>
-<circle class="mk c-ratio8" cx="852.0" cy="410.5" r="7.5"/>
 <circle class="mk c-ratio9" cx="683.1" cy="413.6" r="7.5"/>
 <circle class="mk c-ratio9" cx="795.7" cy="413.8" r="7.5"/>
 <circle class="mk c-ratio10" cx="767.6" cy="420.7" r="7.5"/>
