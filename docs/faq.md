@@ -32,7 +32,7 @@
 
 ### Q1. このリポジトリは何を検査するものですか
 
-SystemVerilogのシミュレータがIEEE 1800-2023の規定どおりに動くかを調べるテスト集です。小さな設計に入力を与え、出力や診断・終了条件を期待結果と比較します。名前にkirimasimが付いていますが、Icarus Verilog、Verilator、Lyra、Ghostのランナーと、SymbiYosysによるフォーマル検証のランナーもあります。製品RTLの機能を網羅的に検証するテストベンチや、シミュレータ本体を配布するリポジトリではありません。[全体説明](../README.ja.md)と[実行方法](../README.ja.md#running-the-suite)を参照してください。
+SystemVerilogのシミュレータがIEEE 1800-2023の規定どおりに動くかを調べるテスト集です。小さな設計に入力を与え、出力や診断・終了条件を期待結果と比較します。名前にkirimasimが付いていますが、Icarus Verilog、Verilator、Lyra、Ghost、Xezimのランナーと、SymbiYosysによるフォーマル検証のランナーもあります。製品RTLの機能を網羅的に検証するテストベンチや、シミュレータ本体を配布するリポジトリではありません。[全体説明](../README.ja.md)と[実行方法](../README.ja.md#running-the-suite)を参照してください。
 
 <a id="q2-where-should-i-start"></a>
 
@@ -53,7 +53,7 @@ python3 tools/run_icarus.py --iverilog-bin "$IVERILOG13_BIN" \
 
 ランナーにはPython 3.10以上が必要です。複数本の指定、並列数の`-j N`、記録先の`--json FILE`も使えます。シミュレータやCコードのビルドに必要なものはツールごとに異なります。全件を回す前に[各ランナーの前提条件](../README.ja.md#running-the-suite)を確認してください。
 
-Icarus・Verilator・kirimasim・Lyra・Ghostは、明示指定でも`:type: formal`を除外します。その範囲で、テストを指定しない場合はIcarus・kirimasim・Lyra・Ghostが全件、Verilatorが`:oracle:`に`verilator@5.052`があるテストを選び、Verilatorの`--all`はformal以外の全件を選びます。formalは`:formal_case:`を指定したモデル検査で、`tools/run_sby.py`を使います。[SymbiYosysの実行方法](../README.ja.md#symbiyosys)を参照してください。
+Icarus・Verilator・kirimasim・Lyra・Ghost・[Xezim](../README.ja.md#xezim)は、明示指定した場合も`:type: formal`を除外します。テストを指定しない場合、Verilator以外の5つはformal以外の全件を選びます。Verilatorは通常、`:oracle:`に`verilator@5.052`があるテストを選び、`--all`でformal以外の全件を選びます。formalは`:formal_case:`を指定したモデル検査で、`tools/run_sby.py`を使います。[SymbiYosysの実行方法](../README.ja.md#symbiyosys)を参照してください。
 
 初めてコードを読む場合は、[Q49の実在テストの読み解き](#q49-read-a-real-test)で、入力・観測・期待値の順に確認できます。
 
@@ -165,7 +165,11 @@ mainは現在のテスト・ツールと保存済み証跡、resultsはNightly�
 
 ### Q16. 要求カバレッジ（テスト設計）と実行確認率は何が違いますか
 
-要求カバレッジ（テスト設計）は、要求の観測点を確認してテスト対応を登録できた割合です。実行確認率は、現在の入力・ランナーに対応する、採用可能なパス結果の記録がある割合です。説明用に要求100件のうち60件へ対応し、40件にパス結果の記録があれば、前者60%、後者40%となります。複数環境の成功の和集合は、1つのシミュレータの適合率ではありません。Ghostは非公開のビルドで、その結果は第三者が再現できないので、READMEと集計概要は、Ghostを除くIcarus Verilog・Verilator・SymbiYosysだけの実行確認率を主に示し、Ghostを含む全環境の和集合を並べて示します。SymbiYosysのformal検査は参照モデルとRTLモデルを比べるもので、シミュレータを実行しません。そのためREADMEと集計概要は、実行確認済みの要求のうち、シミュレータで確認した行数と、formalだけで確認した行数を分けて示します。実際の値と分母は[集計概要](behavior-coverage-summary.md)で確認してください。
+要求カバレッジ（テスト設計）は、観測点をレビューしてテストを対応付けた要求の割合です。実行確認率は、現在の入力とランナーに対応する有効な成功記録がある要求の割合です。たとえば100件の要求のうち、60件にテストを対応付け、40件に成功記録があれば、それぞれ60%と40%です。
+
+[集計概要](behavior-coverage-summary.md)には、Icarus Verilog・Verilator・SymbiYosysに限定した実行確認率と、全環境での実行確認率を併記します。前者はkirimasim、Lyra、Xezim、Ghostを含みません。どちらも同じ要求を重複して数えず、分母は共通です。SymbiYosysのformal検査は参照モデルとRTLモデルを比較するため、formalだけで確認した要求はシミュレータで確認した要求と分けて示します。
+
+[READMEの進捗図](../README.ja.md#テストの進捗)は、その回のNightlyで結果を得た全環境の成功を集計します。複数回の保存結果を使う集計概要とは対象期間が異なります。
 
 規格違反テストでは構文未対応を誤って成功扱いする可能性があるため、固定バージョンoracleをレビュー済みのIcarus・Verilatorの結果だけを実行証拠に採用します。NightlyのMatch件数をそのまま実行確認済み要求の件数にはしません。
 
@@ -405,7 +409,7 @@ Nightlyはその回のスイートと各ツールの版・対象範囲を持つ�
 
 ### Q40. 最新コミットでの実行と、保存結果の再確認はどう違いますか
 
-kirimasim・Lyraなどの開発版を新たに実行するときは、実行直前に上流先端を取得・確認し、
+kirimasim・Lyra・Xezimなどの開発版を新たに実行するときは、実行直前に上流先端を取得・確認し、
 そのコミットのビルドと一致させて版を記録します。固定oracleのIcarus 13.0・Verilator 5.052は
 固定したリリースを使います（固定版を5.054へ移す間に追加したテストは、固定したVerilator 5.054を使います）。保存JSONの読み直しはシミュレータの再実行ではなく、上流の将来の版への
 確認済みを意味しません。過去の証跡はそのまま残し、新しい実行を別の保存先へ記録します。
@@ -478,7 +482,7 @@ python3 tools/interaction_coverage.py --model interface_header_import \
 このプロジェクトの運用方針を定めています。
 
 期待結果はIEEE 1800-2023の引用条項と独立した参照モデルに基づいて定め、固定バージョンの
-Icarus Verilog・Verilatorで確認できた範囲を`:oracle:`へ記録します。kirimasim・Lyra・Ghostなどの
+Icarus Verilog・Verilatorで確認できた範囲を`:oracle:`へ記録します。kirimasim・Lyra・Ghost・Xezimなどの
 保存結果も、記録した版と実行条件での結果です。商用シミュレータでの実行可否や期待結果との一致は未確認です。
 確認方法は
 [期待値の決め方](../README.ja.md#where-the-expected-outputs-come-from)と
@@ -493,7 +497,7 @@ Icarus Verilog・Verilatorで確認できた範囲を`:oracle:`へ記録しま�
 転載する形でも持ち込まないでください。報告のために商用シミュレータを実行するよう求めることもありません。
 
 期待する動作は、IEEE 1800-2023の条項番号と自分の言葉による説明、自作の最小再現コードで示します。
-実行結果を添える場合は、本プロジェクトの確認対象であるIcarus Verilog・Verilator・kirimasim・Lyra・SymbiYosys、
+実行結果を添える場合は、本プロジェクトの確認対象であるIcarus Verilog・Verilator・kirimasim・Lyra・Xezim・SymbiYosys、
 または公開用に整えたGhostの結果に限定し、使用した版とスイートのコミットを記録してください。
 規格本文の転載や、Ghostの非公開情報・個人情報の掲載も避けます。
 

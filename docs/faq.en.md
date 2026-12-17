@@ -32,7 +32,7 @@ Its scope is kirimasim-tests. Simulator design and installation, and general LSI
 
 ### Q1. What does this repository test?
 
-It tests whether SystemVerilog simulators follow IEEE 1800-2023. Small designs receive inputs, and their outputs, diagnostics and termination conditions are compared with expectations. Besides kirimasim, the suite provides Icarus Verilog, Verilator, Lyra and Ghost runners, and a SymbiYosys formal runner. It is not a product RTL verification environment or a distribution of the simulator itself. See the [overview](../README.md) and [execution instructions](../README.md#running-the-suite).
+It tests whether SystemVerilog simulators follow IEEE 1800-2023. Small designs receive inputs, and their outputs, diagnostics and termination conditions are compared with expectations. Besides kirimasim, the suite provides Icarus Verilog, Verilator, Lyra, Ghost and Xezim runners, and a SymbiYosys formal runner. It is not a product RTL verification environment or a distribution of the simulator itself. See the [overview](../README.md) and [execution instructions](../README.md#running-the-suite).
 
 <a id="q2-どこから読み始めればよいですか"></a>
 
@@ -53,7 +53,7 @@ python3 tools/run_icarus.py --iverilog-bin "$IVERILOG13_BIN" \
 
 The runners require Python 3.10 or later. They also accept multiple paths, `-j N` for concurrency and `--json FILE` for evidence. Simulator and C build prerequisites vary; check [each runner's requirements](../README.md#running-the-suite) before running the full suite.
 
-Icarus, Verilator, kirimasim, Lyra and Ghost exclude `:type: formal` even when a test is explicitly named. Without paths, Icarus, kirimasim, Lyra and Ghost select all remaining tests, while Verilator selects tests with the `verilator@5.052` oracle. Its `--all` selects every non-formal test. Formal tests name a `:formal_case:` and use `tools/run_sby.py`; see [SymbiYosys](../README.md#symbiyosys).
+Icarus, Verilator, kirimasim, Lyra, Ghost and [Xezim](../README.md#xezim) exclude `:type: formal` even when you explicitly name a test. Without paths, five runners select all non-formal tests. Verilator defaults to tests with the `verilator@5.052` oracle. Use `--all` with Verilator to select every non-formal test. Formal tests name a `:formal_case:` and use `tools/run_sby.py`. See [SymbiYosys](../README.md#symbiyosys).
 
 For a first code reading, [Q49 walks through a real test](#q49-read-a-real-test) in input, observation and expectation order.
 
@@ -165,7 +165,11 @@ This also differs from counts of Chapter 19 covergroup tests. Those tests exerci
 
 ### Q16. How do design and execution coverage differ?
 
-Design coverage counts requirements with reviewed mappings to test observations. Execution coverage counts requirements with admissible pass evidence matching current inputs and runners. For illustration, 60 mapped requirements and 40 with passes out of 100 produce 60% and 40%. A union of environments is not one simulator's conformance rate. Ghost is a private build whose results third parties cannot reproduce, so the README and the summary lead with the execution coverage from Icarus Verilog, Verilator and SymbiYosys alone, without Ghost, and give the union over every environment, Ghost included, beside it. A formal check with SymbiYosys compares a reference model with an RTL model and runs no simulator, so the README and the summary also say how many of the executed rows are confirmed by a simulator and how many by formal checks alone. The [summary](behavior-coverage-summary.en.md) gives actual values and denominators.
+Design coverage counts requirements with reviewed mappings to test observations. Execution coverage counts requirements with valid pass evidence matching current inputs and runners. For example, if 60 of 100 requirements have test mappings and 40 have passing evidence, the two rates are 60% and 40%.
+
+The [summary](behavior-coverage-summary.en.md) reports execution coverage for Icarus Verilog, Verilator and SymbiYosys alongside coverage across all environments. The first figure excludes kirimasim, Lyra, Xezim and Ghost. Both rates use the same denominator and count each requirement at most once. SymbiYosys compares a reference model with an RTL model, so the summary distinguishes requirements confirmed only by formal checks from those confirmed by a simulator.
+
+The [README progress chart](../README.md#test-progress) combines passing evidence from all environments that reported results in that Nightly. The summary draws on multiple saved runs.
 
 Illegal-design tests can falsely pass through unsupported-syntax rejection. Their Icarus/Verilator execution evidence therefore requires reviewed fixed-release oracles. Nightly Match counts do not directly become confirmed requirements.
 
@@ -357,7 +361,7 @@ Generating actual values and operation sequences in [bounded random comparisons]
 
 ### Q40. How does a latest-commit run differ from checking saved results?
 
-Before executing development versions such as kirimasim or Lyra, fetch and verify upstream and match the build to that commit; record the version. Fixed Icarus 13.0 and Verilator 5.052 remain fixed oracle releases (tests added while the pin moves to 5.054 use the fixed Verilator 5.054). Reading saved JSON neither reruns a simulator nor confirms future revisions. Preserve old evidence and write each execution to a new destination.
+Before executing development versions such as kirimasim, Lyra or Xezim, fetch and verify upstream and match the build to that commit; record the version. Fixed Icarus 13.0 and Verilator 5.052 remain fixed oracle releases (tests added while the pin moves to 5.054 use the fixed Verilator 5.054). Reading saved JSON neither reruns a simulator nor confirms future revisions. Preserve old evidence and write each execution to a new destination.
 
 GitHub Actions Re-run also uses the original suite commit. For current main, start a new workflow targeting main and verify its suite commit and simulator versions. See [manual execution](nightly-results.en.md#最新のmainで手動実行する).
 
@@ -400,7 +404,7 @@ As a public example, §§9.3.2, 9.3.5 and 9.3.7 of the [Synopsys Cloud Service A
 
 Conditions depend on product, contract and jurisdiction. This is not a claim that ordinary testing is always prohibited or constitutes reverse engineering. The project's operational policy is separate from interpreting individual contracts.
 
-Expectations come from IEEE 1800-2023 clauses and independent reference models. `:oracle:` records the scope confirmed with fixed Icarus/Verilator releases. Saved kirimasim, Lyra and Ghost results likewise describe recorded versions and conditions. Commercial executability and agreement remain unconfirmed. See [expectations](../README.md#where-the-expected-outputs-come-from) and [saved-run scope](interaction-verification.en.md#保存実行の概要).
+Expectations come from IEEE 1800-2023 clauses and independent reference models. `:oracle:` records the scope confirmed with fixed Icarus/Verilator releases. Saved kirimasim, Lyra, Ghost and Xezim results likewise describe recorded versions and conditions. Commercial executability and agreement remain unconfirmed. See [expectations](../README.md#where-the-expected-outputs-come-from) and [saved-run scope](interaction-verification.en.md#保存実行の概要).
 
 <a id="q45-issueに商用シミュレータの出力診断を載せてもよいですか"></a>
 
@@ -408,7 +412,7 @@ Expectations come from IEEE 1800-2023 clauses and independent reference models. 
 
 This project does not accept them. The policy covers issue bodies/comments, logs, screenshots, waveforms, and links to external pastes or execution environments. Do not submit anonymized excerpts/summaries or republished third-party results either. The project does not ask reporters to run commercial simulators.
 
-Describe expected behavior using IEEE 1800-2023 clause numbers, your own explanation and an independently written minimal reproducer. If supplying execution results, use Icarus Verilog, Verilator, kirimasim, Lyra, SymbiYosys, or Ghost results prepared for publication, and record tool version and suite commit. Exclude copied standard text, private Ghost information and personal data.
+Describe expected behavior using IEEE 1800-2023 clause numbers, your own explanation and an independently written minimal reproducer. If supplying execution results, use Icarus Verilog, Verilator, kirimasim, Lyra, Xezim, SymbiYosys, or Ghost results prepared for publication, and record tool version and suite commit. Exclude copied standard text, private Ghost information and personal data.
 
 The [issue form](../.github/ISSUE_TEMPLATE/report.yml) provides instructions and required confirmations. [Template configuration](../.github/ISSUE_TEMPLATE/config.yml) disables blank issues for ordinary contributors. These do not automatically inspect content or fully prevent privileged blank issues, API/CLI posts, later comments or attachments. See [GitHub's template documentation](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository). If prohibited material appears, do not reproduce, summarize or incorporate it into expectations; request action from its author or a maintainer.
 

@@ -13,8 +13,8 @@
 ## 全規格の要求台帳に対する暫定値
 
 - 要求カバレッジ（テスト設計）: **99.96%** (12327/12332)。
-- Ghostを除く実行確認率: **52.39%** (6461/12332)。第三者が再現できるIcarus Verilog・Verilator・SymbiYosysの成功の和集合。うちシミュレータで確認した要求は6168行、formalだけで確認した要求は293行です。
-- 実行確認率: **91.67%** (11305/12332)。複数環境の成功の和集合。うちシミュレータで確認した要求は11012行、formalだけで確認した要求は293行です。
+- Icarus Verilog・Verilator・SymbiYosysによる実行確認率は **52.39%** (6461/12332)です。いずれかのツールで確認した要求を重複なく数えます。うちシミュレータで確認した要求は6168行、formalだけで確認した要求は293行です。
+- 全環境での実行確認率は **91.67%** (11305/12332)です。うちシミュレータで確認した要求は11012行、formalだけで確認した要求は293行です。
 - 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。
 - 登録単位は要求の出現箇所・条件・初期の観測ケースであり、意味の重複整理前の暫定値です。 全プログラム・全入力の組み合わせを試した割合や、単一シミュレータの規格適合率ではありません。
 
@@ -97,7 +97,6 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T02:09:24.227827+00:00` / `checker-assume-20261125-icarus13.json`。 失敗 0、既知不一致 8、未対応 0、未実行 12319、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-25T02:09:24.446713+00:00` / `checker-assume-20261125-verilator5.054.json`。 失敗 0、既知不一致 8、未対応 0、未実行 12319、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 2/12332 (0.02%)。 計測元: `2026-12-15T21:11:25.780214+00:00` / `checker-binding-20261216-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401`: 0/12332 (0.00%)。 計測元: `2026-12-15T21:11:25.570978+00:00` / `checker-binding-20261216-kirimasim.json`。 失敗 0、既知不一致 0、未対応 2、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 2/12332 (0.02%)。 計測元: `2026-11-24T18:42:38.613262+00:00` / `checkpoint-20261125-icarus13.json`。 失敗 0、既知不一致 14、未対応 0、未実行 12311、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052`: 2/12332 (0.02%)。 計測元: `2026-11-24T18:42:38.574509+00:00` / `checkpoint-20261125-verilator5.052-seed1.json`。 失敗 0、既知不一致 14、未対応 0、未実行 12311、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052`: 2/12332 (0.02%)。 計測元: `2026-11-24T18:42:38.634835+00:00` / `checkpoint-20261125-verilator5.052-seed73.json`。 失敗 0、既知不一致 14、未対応 0、未実行 12311、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -132,9 +131,7 @@
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 1/12332 (0.01%)。 計測元: `2026-11-24T18:56:56.585599+00:00` / `default-times-20261125-verilator5.054-seed73.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12316、古い証跡 7、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 2/12332 (0.02%)。 計測元: `2026-12-15T21:06:44.915319+00:00` / `diagnostic-locations-20261216-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 1/12332 (0.01%)。 計測元: `2026-12-15T21:06:45.565652+00:00` / `diagnostic-locations-20261216-icarus.json`。 失敗 0、既知不一致 1、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401`: 2/12332 (0.02%)。 計測元: `2026-12-15T21:06:44.383014+00:00` / `diagnostic-locations-20261216-kirimasim.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 0/12332 (0.00%)。 計測元: `2026-12-15T14:50:06.957280+00:00` / `diagnostic-oracles-20261215-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 2 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401`: 0/12332 (0.00%)。 計測元: `2026-12-15T15:34:43.344807+00:00` / `diagnostic-oracles-20261216-kirimasim.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 2 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-18T23:42:55.291969+00:00` / `division-boundaries-20261119c-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-18T23:45:30.445544+00:00` / `division-boundaries-20261119c-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-18T23:47:58.657268+00:00` / `division-boundaries-20261119c-verilator5.054-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -225,7 +222,7 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 150/12332 (1.22%)。 計測元: `2026-11-15T02:46:05.877247+00:00` / `keywords-inherited-20261115-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12177、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 1/12332 (0.01%)。 計測元: `2026-11-15T02:46:27.050750+00:00` / `keywords-inherited-20261115-verilator5.054-seed1.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12177、古い証跡 0、規格違反テストの判定根拠が未承認 146 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 1/12332 (0.01%)。 計測元: `2026-11-15T02:46:49.835333+00:00` / `keywords-inherited-20261115-verilator5.054-seed73.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12177、古い証跡 0、規格違反テストの判定根拠が未承認 146 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401`: 4632/12332 (37.56%)。 計測元: `2026-12-15T15:34:43.344807+00:00` / `kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json`。 失敗 107、既知不一致 1、未対応 5332、未実行 768、古い証跡 10、規格違反テストの判定根拠が未承認 1477 行。
+- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401`: 4641/12332 (37.63%)。 計測元: `2026-12-17T16:42:40.449755+00:00` / `kirimasim-mapped-witnesses-1980a56b-20261218.json`。 失敗 108、既知不一致 1、未対応 5335、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1477 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T05:58:36.145560+00:00` / `language-boundaries-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-25T05:58:49.526127+00:00` / `language-boundaries-20261125-verilator5.054.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 1/12332 (0.01%)。 計測元: `2026-11-24T23:57:06.446378+00:00` / `language-defaults-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -609,7 +606,6 @@
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:06:28.618019+00:00` / `negative-power-controls-20261119l-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:07:00.773137+00:00` / `negative-power-controls-20261119l-verilator5.054-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 1/12332 (0.01%)。 計測元: `2026-12-15T15:21:01.325345+00:00` / `negative-timing-categories-20261216-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401`: 1/12332 (0.01%)。 計測元: `2026-12-15T15:34:43.344807+00:00` / `negative-timing-categories-20261216-kirimasim.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T00:47:54.639595+00:00` / `negative-timing-oracles-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12322、古い証跡 5、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-25T00:48:00.391779+00:00` / `negative-timing-oracles-20261125-verilator5.054.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12322、古い証跡 5、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052`: 1/12332 (0.01%)。 計測元: `2026-11-25T07:57:34.104691+00:00` / `null-instance-access-20261125-verilator5.052.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -644,7 +640,6 @@
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052`: 3595/12332 (29.15%)。 計測元: `2026-11-24T01:21:55.573866+00:00` / `pinned-recheck-20261124-verilator5.052-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 8715、古い証跡 17、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 10/12332 (0.08%)。 計測元: `2026-12-15T20:55:21.379001+00:00` / `portable-fixtures-20261216-ghost.json`。 失敗 1、既知不一致 0、未対応 0、未実行 12312、古い証跡 0、規格違反テストの判定根拠が未承認 4 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 8/12332 (0.06%)。 計測元: `2026-12-15T20:59:46.080238+00:00` / `portable-fixtures-20261216-icarus.json`。 失敗 0、既知不一致 5、未対応 0、未実行 12312、古い証跡 0、規格違反テストの判定根拠が未承認 2 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401`: 8/12332 (0.06%)。 計測元: `2026-12-15T20:55:20.494163+00:00` / `portable-fixtures-20261216-kirimasim.json`。 失敗 0、既知不一致 0、未対応 3、未実行 12312、古い証跡 0、規格違反テストの判定根拠が未承認 4 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 6/12332 (0.05%)。 計測元: `2026-12-15T20:55:53.123614+00:00` / `portable-fixtures-20261216-verilator.json`。 失敗 0、既知不一致 8、未対応 0、未実行 12312、古い証跡 0、規格違反テストの判定根拠が未承認 1 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T01:05:47.851676+00:00` / `power-boundaries-20261119f-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T01:09:59.513731+00:00` / `power-boundaries-20261119f-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -695,7 +690,6 @@
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-12-01T00:20:24.386576+00:00` / `real-zero-static-20261201-verilator5.054-seed73.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12324、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 1/12332 (0.01%)。 計測元: `2026-12-15T20:56:08.787985+00:00` / `recrem-boundary-20261216-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-12-15T20:59:57.040420+00:00` / `recrem-boundary-20261216-icarus.json`。 失敗 0、既知不一致 1、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401`: 1/12332 (0.01%)。 計測元: `2026-12-15T20:56:08.581343+00:00` / `recrem-boundary-20261216-kirimasim.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-12-15T20:56:21.347228+00:00` / `recrem-boundary-20261216-verilator.json`。 失敗 0、既知不一致 1、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0-dirty)`: 1/12332 (0.01%)。 計測元: `2026-11-30T13:13:24.480860+00:00` / `regex-order-callback-relations-20261130-icarus13.json`。 失敗 0、既知不一致 2、未対応 0、未実行 12324、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 4/12332 (0.03%)。 計測元: `2026-11-14T02:14:23.703451+00:00` / `reqgap-20261114-icarus13.json`。 失敗 0、既知不一致 25、未対応 0、未実行 12295、古い証跡 1、規格違反テストの判定根拠が未承認 2 行。
@@ -731,8 +725,6 @@
 - `verilator` / `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905`: 1/12332 (0.01%)。 計測元: `2026-11-12T01:03:50.809958+00:00` / `runtime-errors-20261112-verilator5.052-seed73.json`。 失敗 0、既知不一致 7、未対応 0、未実行 12319、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 1/12332 (0.01%)。 計測元: `2026-11-25T11:41:33.723775+00:00` / `scheduler-reference-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 3/12332 (0.02%)。 計測元: `2026-12-15T15:15:07.659517+00:00` / `sdf-fixture-controls-20261216-ghost.json`。 失敗 11、既知不一致 0、未対応 0、未実行 12312、古い証跡 0、規格違反テストの判定根拠が未承認 1 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 2fc029a533d9), built with AppleClang 21.0.0.21000401`: 14/12332 (0.11%)。 計測元: `2026-12-15T15:33:42.060032+00:00` / `sdf-fixture-controls-20261216-kirimasim-2fc029a5.json`。 失敗 3、既知不一致 0、未対応 7、未実行 12302、古い証跡 0、規格違反テストの判定根拠が未承認 1 行。
-- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401`: 14/12332 (0.11%)。 計測元: `2026-12-15T15:34:43.344807+00:00` / `sdf-fixture-controls-20261216-kirimasim.json`。 失敗 3、既知不一致 0、未対応 7、未実行 12302、古い証跡 0、規格違反テストの判定根拠が未承認 1 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T05:08:23.924240+00:00` / `side-effects-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-25T05:08:31.956301+00:00` / `side-effects-20261125-verilator5.054.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 3/12332 (0.02%)。 計測元: `2026-11-25T06:11:48.399564+00:00` / `single-pass-library-20261125-icarus13-qualified.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12324、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -894,70 +886,70 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:15:07.588812+00:00` / `wide-values-20261119m-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:26:23.848418+00:00` / `wide-values-20261119m-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:36:16.019749+00:00` / `wide-values-20261119m-verilator5.054-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- 不採用の結果ファイル: 885 件。
+- 不採用の結果ファイル: 894 件。
 
 <a id="by-chapter-and-appendix-percentage-of-registered-items"></a>
 
 ## 章・附属書別（登録項目に対する割合）
 
-- 1 Overview: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
-- 2 Normative references: テスト対応 2/2 (100.00%)、実行確認 0/2 (0.00%)、Ghostを除く実行確認 0/2 (0.00%)、解釈保留 0 行。
-- 3 Design and verification building blocks: テスト対応 146/146 (100.00%)、実行確認 140/146 (95.89%)、Ghostを除く実行確認 126/146 (86.30%)、解釈保留 0 行。
-- 4 Scheduling semantics: テスト対応 107/107 (100.00%)、実行確認 93/107 (86.92%)、Ghostを除く実行確認 61/107 (57.01%)、解釈保留 0 行。
-- 5 Lexical conventions: テスト対応 155/155 (100.00%)、実行確認 149/155 (96.13%)、Ghostを除く実行確認 137/155 (88.39%)、解釈保留 0 行。
-- 6 Data types: テスト対応 720/720 (100.00%)、実行確認 659/720 (91.53%)、Ghostを除く実行確認 520/720 (72.22%)、解釈保留 0 行。
-- 7 Aggregate data types: テスト対応 347/347 (100.00%)、実行確認 306/347 (88.18%)、Ghostを除く実行確認 186/347 (53.60%)、解釈保留 0 行。
-- 8 Classes: テスト対応 255/255 (100.00%)、実行確認 194/255 (76.08%)、Ghostを除く実行確認 152/255 (59.61%)、解釈保留 0 行。
-- 9 Processes: テスト対応 192/192 (100.00%)、実行確認 178/192 (92.71%)、Ghostを除く実行確認 120/192 (62.50%)、解釈保留 0 行。
-- 10 Assignment statements: テスト対応 156/156 (100.00%)、実行確認 135/156 (86.54%)、Ghostを除く実行確認 86/156 (55.13%)、解釈保留 0 行。
-- 11 Operators and expressions: テスト対応 459/459 (100.00%)、実行確認 438/459 (95.42%)、Ghostを除く実行確認 362/459 (78.87%)、解釈保留 0 行。
-- 12 Procedural programming statements: テスト対応 115/115 (100.00%)、実行確認 106/115 (92.17%)、Ghostを除く実行確認 58/115 (50.43%)、解釈保留 0 行。
-- 13 Tasks and functions (subroutines): テスト対応 124/124 (100.00%)、実行確認 103/124 (83.06%)、Ghostを除く実行確認 85/124 (68.55%)、解釈保留 0 行。
-- 14 Clocking blocks: テスト対応 87/87 (100.00%)、実行確認 79/87 (90.80%)、Ghostを除く実行確認 60/87 (68.97%)、解釈保留 0 行。
-- 15 Interprocess synchronization and communication: テスト対応 88/88 (100.00%)、実行確認 79/88 (89.77%)、Ghostを除く実行確認 47/88 (53.41%)、解釈保留 0 行。
-- 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 454/557 (81.51%)、Ghostを除く実行確認 111/557 (19.93%)、解釈保留 0 行。
-- 17 Checkers: テスト対応 81/81 (100.00%)、実行確認 55/81 (67.90%)、Ghostを除く実行確認 14/81 (17.28%)、解釈保留 0 行。
-- 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 279/323 (86.38%)、Ghostを除く実行確認 142/323 (43.96%)、解釈保留 0 行。
-- 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 224/276 (81.16%)、Ghostを除く実行確認 29/276 (10.51%)、解釈保留 0 行。
-- 20 Utility system tasks and system functions: テスト対応 320/320 (100.00%)、実行確認 306/320 (95.62%)、Ghostを除く実行確認 139/320 (43.44%)、解釈保留 0 行。
-- 21 Input/output system tasks and system functions: テスト対応 383/383 (100.00%)、実行確認 368/383 (96.08%)、Ghostを除く実行確認 229/383 (59.79%)、解釈保留 0 行。
-- 22 Compiler directives: テスト対応 363/363 (100.00%)、実行確認 353/363 (97.25%)、Ghostを除く実行確認 350/363 (96.42%)、解釈保留 0 行。
-- 23 Modules and hierarchy: テスト対応 260/260 (100.00%)、実行確認 230/260 (88.46%)、Ghostを除く実行確認 127/260 (48.85%)、解釈保留 0 行。
-- 24 Programs: テスト対応 29/29 (100.00%)、実行確認 25/29 (86.21%)、Ghostを除く実行確認 6/29 (20.69%)、解釈保留 0 行。
-- 25 Interfaces: テスト対応 63/63 (100.00%)、実行確認 41/63 (65.08%)、Ghostを除く実行確認 26/63 (41.27%)、解釈保留 0 行。
-- 26 Packages: テスト対応 44/44 (100.00%)、実行確認 39/44 (88.64%)、Ghostを除く実行確認 35/44 (79.55%)、解釈保留 0 行。
-- 27 Generate constructs: テスト対応 32/32 (100.00%)、実行確認 28/32 (87.50%)、Ghostを除く実行確認 23/32 (71.88%)、解釈保留 0 行。
-- 28 Gate-level and switch-level modeling: テスト対応 384/384 (100.00%)、実行確認 381/384 (99.22%)、Ghostを除く実行確認 294/384 (76.56%)、解釈保留 0 行。
-- 29 User-defined primitives: テスト対応 52/52 (100.00%)、実行確認 44/52 (84.62%)、Ghostを除く実行確認 40/52 (76.92%)、解釈保留 0 行。
-- 30 Specify blocks: テスト対応 157/157 (100.00%)、実行確認 141/157 (89.81%)、Ghostを除く実行確認 111/157 (70.70%)、解釈保留 0 行。
-- 31 Timing checks: テスト対応 180/180 (100.00%)、実行確認 167/180 (92.78%)、Ghostを除く実行確認 18/180 (10.00%)、解釈保留 0 行。
-- 32 Backannotation using the standard delay format: テスト対応 131/131 (100.00%)、実行確認 123/131 (93.89%)、Ghostを除く実行確認 65/131 (49.62%)、解釈保留 0 行。
-- 33 Configuring the contents of a design: テスト対応 62/63 (98.41%)、実行確認 37/63 (58.73%)、Ghostを除く実行確認 17/63 (26.98%)、解釈保留 1 行。
-- 34 Protected envelopes: テスト対応 214/214 (100.00%)、実行確認 5/214 (2.34%)、Ghostを除く実行確認 5/214 (2.34%)、解釈保留 0 行。
-- 35 Direct programming interface: テスト対応 143/143 (100.00%)、実行確認 126/143 (88.11%)、Ghostを除く実行確認 85/143 (59.44%)、解釈保留 0 行。
-- 36 Programming language interface (PLI/VPI) overview: テスト対応 163/163 (100.00%)、実行確認 150/163 (92.02%)、Ghostを除く実行確認 46/163 (28.22%)、解釈保留 0 行。
-- 37 VPI object model diagrams: テスト対応 1753/1757 (99.77%)、実行確認 1724/1757 (98.12%)、Ghostを除く実行確認 74/1757 (4.21%)、解釈保留 4 行。
-- 38 VPI routine definitions: テスト対応 348/348 (100.00%)、実行確認 330/348 (94.83%)、Ghostを除く実行確認 152/348 (43.68%)、解釈保留 0 行。
-- 39 Assertion API: テスト対応 95/95 (100.00%)、実行確認 95/95 (100.00%)、Ghostを除く実行確認 2/95 (2.11%)、解釈保留 0 行。
-- 40 Code coverage control and API: テスト対応 128/128 (100.00%)、実行確認 126/128 (98.44%)、Ghostを除く実行確認 34/128 (26.56%)、解釈保留 0 行。
-- 41 Data read API: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
-- A Formal syntax: テスト対応 811/811 (100.00%)、実行確認 803/811 (99.01%)、Ghostを除く実行確認 519/811 (64.00%)、解釈保留 0 行。
-- B Keywords: テスト対応 248/248 (100.00%)、実行確認 248/248 (100.00%)、Ghostを除く実行確認 248/248 (100.00%)、解釈保留 0 行。
-- C Deprecation: テスト対応 20/20 (100.00%)、実行確認 17/20 (85.00%)、Ghostを除く実行確認 11/20 (55.00%)、解釈保留 0 行。
-- D Optional system tasks and system functions: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
-- E Optional compiler directives: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
-- F Formal semantics of concurrent assertions: テスト対応 253/253 (100.00%)、実行確認 253/253 (100.00%)、Ghostを除く実行確認 253/253 (100.00%)、解釈保留 0 行。
-- G Std package: テスト対応 32/32 (100.00%)、実行確認 30/32 (93.75%)、Ghostを除く実行確認 20/32 (62.50%)、解釈保留 0 行。
-- H DPI C layer: テスト対応 223/223 (100.00%)、実行確認 215/223 (96.41%)、Ghostを除く実行確認 131/223 (58.74%)、解釈保留 0 行。
-- I svdpi.h: テスト対応 147/147 (100.00%)、実行確認 146/147 (99.32%)、Ghostを除く実行確認 116/147 (78.91%)、解釈保留 0 行。
-- J Inclusion of foreign language code: テスト対応 16/16 (100.00%)、実行確認 5/16 (31.25%)、Ghostを除く実行確認 1/16 (6.25%)、解釈保留 0 行。
-- K vpi_user.h: テスト対応 544/544 (100.00%)、実行確認 543/544 (99.82%)、Ghostを除く実行確認 542/544 (99.63%)、解釈保留 0 行。
-- L vpi_compatibility.h: テスト対応 88/88 (100.00%)、実行確認 86/88 (97.73%)、Ghostを除く実行確認 0/88 (0.00%)、解釈保留 0 行。
-- M sv_vpi_user.h: テスト対応 412/412 (100.00%)、実行確認 412/412 (100.00%)、Ghostを除く実行確認 409/412 (99.27%)、解釈保留 0 行。
-- N Algorithm for probabilistic distribution functions: テスト対応 39/39 (100.00%)、実行確認 37/39 (94.87%)、Ghostを除く実行確認 37/39 (94.87%)、解釈保留 0 行。
-- O Encryption/decryption flow: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
-- P Glossary: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
-- Q Bibliography: テスト対応 対象項目なし、実行確認 対象項目なし、Ghostを除く実行確認 対象項目なし、解釈保留 0 行。
+- 1 Overview: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
+- 2 Normative references: テスト対応 2/2 (100.00%)、実行確認 0/2 (0.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 0/2 (0.00%)、解釈保留 0 行。
+- 3 Design and verification building blocks: テスト対応 146/146 (100.00%)、実行確認 140/146 (95.89%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 126/146 (86.30%)、解釈保留 0 行。
+- 4 Scheduling semantics: テスト対応 107/107 (100.00%)、実行確認 93/107 (86.92%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 61/107 (57.01%)、解釈保留 0 行。
+- 5 Lexical conventions: テスト対応 155/155 (100.00%)、実行確認 149/155 (96.13%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 137/155 (88.39%)、解釈保留 0 行。
+- 6 Data types: テスト対応 720/720 (100.00%)、実行確認 659/720 (91.53%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 520/720 (72.22%)、解釈保留 0 行。
+- 7 Aggregate data types: テスト対応 347/347 (100.00%)、実行確認 306/347 (88.18%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 186/347 (53.60%)、解釈保留 0 行。
+- 8 Classes: テスト対応 255/255 (100.00%)、実行確認 194/255 (76.08%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 152/255 (59.61%)、解釈保留 0 行。
+- 9 Processes: テスト対応 192/192 (100.00%)、実行確認 178/192 (92.71%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 120/192 (62.50%)、解釈保留 0 行。
+- 10 Assignment statements: テスト対応 156/156 (100.00%)、実行確認 135/156 (86.54%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 86/156 (55.13%)、解釈保留 0 行。
+- 11 Operators and expressions: テスト対応 459/459 (100.00%)、実行確認 438/459 (95.42%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 362/459 (78.87%)、解釈保留 0 行。
+- 12 Procedural programming statements: テスト対応 115/115 (100.00%)、実行確認 106/115 (92.17%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 58/115 (50.43%)、解釈保留 0 行。
+- 13 Tasks and functions (subroutines): テスト対応 124/124 (100.00%)、実行確認 103/124 (83.06%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 85/124 (68.55%)、解釈保留 0 行。
+- 14 Clocking blocks: テスト対応 87/87 (100.00%)、実行確認 79/87 (90.80%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 60/87 (68.97%)、解釈保留 0 行。
+- 15 Interprocess synchronization and communication: テスト対応 88/88 (100.00%)、実行確認 79/88 (89.77%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 47/88 (53.41%)、解釈保留 0 行。
+- 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 454/557 (81.51%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 111/557 (19.93%)、解釈保留 0 行。
+- 17 Checkers: テスト対応 81/81 (100.00%)、実行確認 55/81 (67.90%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 14/81 (17.28%)、解釈保留 0 行。
+- 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 279/323 (86.38%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 142/323 (43.96%)、解釈保留 0 行。
+- 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 224/276 (81.16%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 29/276 (10.51%)、解釈保留 0 行。
+- 20 Utility system tasks and system functions: テスト対応 320/320 (100.00%)、実行確認 306/320 (95.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 139/320 (43.44%)、解釈保留 0 行。
+- 21 Input/output system tasks and system functions: テスト対応 383/383 (100.00%)、実行確認 368/383 (96.08%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 229/383 (59.79%)、解釈保留 0 行。
+- 22 Compiler directives: テスト対応 363/363 (100.00%)、実行確認 353/363 (97.25%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 350/363 (96.42%)、解釈保留 0 行。
+- 23 Modules and hierarchy: テスト対応 260/260 (100.00%)、実行確認 230/260 (88.46%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 127/260 (48.85%)、解釈保留 0 行。
+- 24 Programs: テスト対応 29/29 (100.00%)、実行確認 25/29 (86.21%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 6/29 (20.69%)、解釈保留 0 行。
+- 25 Interfaces: テスト対応 63/63 (100.00%)、実行確認 41/63 (65.08%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 26/63 (41.27%)、解釈保留 0 行。
+- 26 Packages: テスト対応 44/44 (100.00%)、実行確認 39/44 (88.64%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 35/44 (79.55%)、解釈保留 0 行。
+- 27 Generate constructs: テスト対応 32/32 (100.00%)、実行確認 28/32 (87.50%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 23/32 (71.88%)、解釈保留 0 行。
+- 28 Gate-level and switch-level modeling: テスト対応 384/384 (100.00%)、実行確認 381/384 (99.22%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 294/384 (76.56%)、解釈保留 0 行。
+- 29 User-defined primitives: テスト対応 52/52 (100.00%)、実行確認 44/52 (84.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 40/52 (76.92%)、解釈保留 0 行。
+- 30 Specify blocks: テスト対応 157/157 (100.00%)、実行確認 141/157 (89.81%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 111/157 (70.70%)、解釈保留 0 行。
+- 31 Timing checks: テスト対応 180/180 (100.00%)、実行確認 167/180 (92.78%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 18/180 (10.00%)、解釈保留 0 行。
+- 32 Backannotation using the standard delay format: テスト対応 131/131 (100.00%)、実行確認 123/131 (93.89%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 65/131 (49.62%)、解釈保留 0 行。
+- 33 Configuring the contents of a design: テスト対応 62/63 (98.41%)、実行確認 37/63 (58.73%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 17/63 (26.98%)、解釈保留 1 行。
+- 34 Protected envelopes: テスト対応 214/214 (100.00%)、実行確認 5/214 (2.34%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 5/214 (2.34%)、解釈保留 0 行。
+- 35 Direct programming interface: テスト対応 143/143 (100.00%)、実行確認 126/143 (88.11%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 85/143 (59.44%)、解釈保留 0 行。
+- 36 Programming language interface (PLI/VPI) overview: テスト対応 163/163 (100.00%)、実行確認 150/163 (92.02%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 46/163 (28.22%)、解釈保留 0 行。
+- 37 VPI object model diagrams: テスト対応 1753/1757 (99.77%)、実行確認 1724/1757 (98.12%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 74/1757 (4.21%)、解釈保留 4 行。
+- 38 VPI routine definitions: テスト対応 348/348 (100.00%)、実行確認 330/348 (94.83%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 152/348 (43.68%)、解釈保留 0 行。
+- 39 Assertion API: テスト対応 95/95 (100.00%)、実行確認 95/95 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 2/95 (2.11%)、解釈保留 0 行。
+- 40 Code coverage control and API: テスト対応 128/128 (100.00%)、実行確認 126/128 (98.44%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 34/128 (26.56%)、解釈保留 0 行。
+- 41 Data read API: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
+- A Formal syntax: テスト対応 811/811 (100.00%)、実行確認 803/811 (99.01%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 519/811 (64.00%)、解釈保留 0 行。
+- B Keywords: テスト対応 248/248 (100.00%)、実行確認 248/248 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 248/248 (100.00%)、解釈保留 0 行。
+- C Deprecation: テスト対応 20/20 (100.00%)、実行確認 17/20 (85.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 11/20 (55.00%)、解釈保留 0 行。
+- D Optional system tasks and system functions: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
+- E Optional compiler directives: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
+- F Formal semantics of concurrent assertions: テスト対応 253/253 (100.00%)、実行確認 253/253 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 253/253 (100.00%)、解釈保留 0 行。
+- G Std package: テスト対応 32/32 (100.00%)、実行確認 30/32 (93.75%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 20/32 (62.50%)、解釈保留 0 行。
+- H DPI C layer: テスト対応 223/223 (100.00%)、実行確認 215/223 (96.41%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 131/223 (58.74%)、解釈保留 0 行。
+- I svdpi.h: テスト対応 147/147 (100.00%)、実行確認 146/147 (99.32%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 116/147 (78.91%)、解釈保留 0 行。
+- J Inclusion of foreign language code: テスト対応 16/16 (100.00%)、実行確認 5/16 (31.25%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 1/16 (6.25%)、解釈保留 0 行。
+- K vpi_user.h: テスト対応 544/544 (100.00%)、実行確認 543/544 (99.82%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 542/544 (99.63%)、解釈保留 0 行。
+- L vpi_compatibility.h: テスト対応 88/88 (100.00%)、実行確認 86/88 (97.73%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 0/88 (0.00%)、解釈保留 0 行。
+- M sv_vpi_user.h: テスト対応 412/412 (100.00%)、実行確認 412/412 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 409/412 (99.27%)、解釈保留 0 行。
+- N Algorithm for probabilistic distribution functions: テスト対応 39/39 (100.00%)、実行確認 37/39 (94.87%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 37/39 (94.87%)、解釈保留 0 行。
+- O Encryption/decryption flow: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
+- P Glossary: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
+- Q Bibliography: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
 
 <a id="denominator-and-history"></a>
 

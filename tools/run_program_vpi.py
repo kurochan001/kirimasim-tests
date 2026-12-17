@@ -20,6 +20,7 @@ import program_vpi_scope as scope
 import suite_results
 import run_ghost
 import run_icarus
+import run_kirimasim
 import run_verilator
 import run_xezim
 
@@ -133,7 +134,7 @@ def skipped_by_base(result, chosen):
     Derive a capability verdict only from both original probes in this very
     artifact; never claim to have executed the supplemental HDL or VPI C code.
     """
-    reason = {"kirimasim": "kirimasim cannot load C code yet",
+    reason = {"kirimasim": run_kirimasim.C_FIXTURE_SKIP,
               "lyra": "Lyra has no VPI"}[result["simulator"]]
     if not all(result["tests"].get(case, {}).get("status") == "unsupported"
                and result["tests"][case].get("reason") == reason for case in chosen):

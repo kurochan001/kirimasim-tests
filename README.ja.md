@@ -20,7 +20,7 @@ Nightlyの公開ごとに、その回のテスト収録数・要求カバレッ�
 
 **進捗図の読み方**　上段には収録本数と要求カバレッジ、中央と下段にはテストの一致率を示します。[2026-12-17 の図](docs/diagrams/suite-progress.ja.svg)で見ると、次のように分母が異なります。
 
-- **要求カバレッジ**は、台帳の12,332件中、テストを対応付けた要求が12,327件（99.96%）、この回の成功結果で確認できた要求が10,004件（81.12%）です。複数の保存実行を使う[集計](docs/behavior-coverage-summary.md)とは証拠の範囲が異なります。
+- **要求カバレッジ**は、台帳の12,332件中、テストを対応付けた要求が12,327件（99.96%）、この回に少なくとも1つの環境で確認できた要求が10,004件（81.12%）です。複数の保存実行を使う[集計](docs/behavior-coverage-summary.md)とは証拠の範囲が異なります。
 - **シミュレーション結果**は、収録23,135本からformal専用272本を除いた22,863本が対象です。kirimasim `00e538d1` は19,174本が一致、10本が不一致、1本が既知の差異、3,678本が未対応でした。
 - **規格適合テスト一致率**は、解釈保留の2本と他ツール専用の期待値しかないテストを除き、独立したVPIプローブ2本を加えます。kirimasimは19,174 / 22,862本です。[この回の結果と内訳](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/README.ja.md)
 
@@ -188,14 +188,16 @@ CIは台帳と生成した要約を検査します。Nightlyは、率、残件�
 スコープ・階層、状態保持、I/Oなどの相互作用を扱います。通常の全件実行では既存テストを
 すべて保持し、規格要求の分母は変更しません。
 
+<a id="interaction-comparison"></a>
+
 **同じ4,583件を使ったkirimasimの比較**　[選択リスト](coverage/interaction-summary/plan.json)のテストIDで各実行を集計しました。右端は選択した全件が一致したモデル数です。
 
 | 実行（2026年、日本時間） | kirimasim | 一致 | 不一致 | 未対応 | 全件一致モデル |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [12月16日の保存実行](coverage/interaction-results/full-20261216-kirimasim-1980a56b-sdf.json)（章間CSVの出典） | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
+| [12月18日の保存実行](coverage/interaction-results/full-20261218-kirimasim-1980a56b.json)（章間CSVの出典） | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
 | [12月17日のNightly](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/latest/kirimasim.json)（スイート `08796c26`） | `00e538d1f030` | 4,369 | 0 | 214 | 100 / 115 |
 
-2026年12月16日に不一致だったconfigのリセット4件は、翌日のNightlyで一致しました。Nightly全体の不一致10件はいずれもこの選択範囲外です。[Nightlyのクロス検証レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.md)は、各モデルで利用できる全ケースを集計するため、短時間実行の選択に含まれないケースも扱います。
+旧版 `1980a56b8da3` で不一致だったconfigのリセット4件は、12月17日のNightlyで使った `00e538d1f030` では一致しました。Nightly全体の不一致10件はいずれもこの選択範囲外です。[Nightlyのクロス検証レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.md)は、各モデルで利用できる全ケースを集計するため、短時間実行の選択に含まれないケースも扱います。
 
 12月17日のNightlyでは、[サイクル遅延と同期ドライブ](docs/interaction-verification.md#cycle-delay-drive)の選択31件もすべて一致しました。モデル追加時の経緯は[12月6日の検討記録](docs/cross-verification-followup.md#cycle-delay-drive-20261206)にあります。
 
@@ -258,7 +260,7 @@ clocking入力と名前付きイベントの待機（第14×15章）は192通り
 - [クロス検証レポート](docs/interaction-coverage.md)：計画上の網羅と、入力・ランナーのハッシュが
   一致した保存実行の合格を分けて集計します。
 - [章間クロス検証マトリクス](docs/chapter-cross-matrix.md)：重複を除く**197章対**を対応付けています。
-  登録モデル数、全選択ケースPASSのモデル数（12月16日の保存実行では**99モデル**）、
+  登録モデル数、全選択ケースPASSのモデル数（12月18日の保存実行では**99モデル**）、
   テスト・実行の明細を41章×41章のCSVから確認できます。
 - [0セルの仕分けと優先候補](docs/chapter-cross-triage.md)：既存検証あり・追加検証候補・対象外・
   要精査を区別し、根拠と次の観測目標を記録しています。0は既存テストがないという意味ではありません。

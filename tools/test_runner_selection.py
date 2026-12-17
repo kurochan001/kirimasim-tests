@@ -20,9 +20,10 @@ import run_icarus
 import run_kirimasim
 import run_lyra
 import run_verilator
+import run_xezim
 
 
-RUNNERS = (run_ghost, run_icarus, run_kirimasim, run_lyra, run_verilator)
+RUNNERS = (run_ghost, run_icarus, run_kirimasim, run_lyra, run_verilator, run_xezim)
 
 
 def fake_tool(path, stdout="", stderr="", code=0, signal=None, sleep=0, before=""):
@@ -75,6 +76,14 @@ class SimulationSelectionTests(unittest.TestCase):
         for runner in RUNNERS:
             with self.subTest(runner=runner.__name__):
                 self.assertEqual(runner.simulation_tests([second, first]), [second, first])
+
+    def test_kirimasim_skips_c_fixtures_before_launch(self):
+        for field in ("dpi_c", "vpi_c"):
+            test = self.make_test("test_" + field, f":{field}: fixture.c")
+            with self.subTest(field=field), mock.patch.object(run_kirimasim.subprocess, "run") as launch:
+                self.assertEqual(run_kirimasim.run(test, "kirimasim"),
+                                 ("unsupported", run_kirimasim.C_FIXTURE_SKIP))
+                launch.assert_not_called()
 
     def test_kirimasim_vectored_selection_restriction_is_scoped(self):
         fields = ":type: simulation\n:expected_stdout: matches"

@@ -4,6 +4,8 @@ import program_vpi_scope as scope
 import suite_results
 import suite_progress
 import results_history
+import run_kirimasim
+import run_program_vpi
 
 
 class ProgramVpiScopeTests(unittest.TestCase):
@@ -15,6 +17,20 @@ class ProgramVpiScopeTests(unittest.TestCase):
         self.other = "ch6/test_other"
         self.na = "ch5/test_tool_system_function_raw_simulation_time"
         self.core = {*self.chosen, self.other, self.na}
+
+    def test_kirimasim_vpi_skip_requires_both_runner_diagnostics(self):
+        primary = {"simulator": "kirimasim", "tests": {}}
+        for case in self.chosen:
+            status, reason = run_kirimasim.run(scope.fixture(case), "unused")
+            self.assertEqual(status, "unsupported")
+            self.assertIn("kirimasim runner", reason)
+            primary["tests"][case] = {"status": status, "reason": reason}
+        rows = run_program_vpi.skipped_by_base(primary, self.chosen)
+        self.assertEqual(set(rows), set(self.chosen) | set(self.chosen.values()))
+        self.assertTrue(all(row["status"] == "unsupported" for row in rows.values()))
+        primary["tests"][self.array]["reason"] = "unrelated diagnostic"
+        with self.assertRaisesRegex(ValueError, "base VPI capability changed"):
+            run_program_vpi.skipped_by_base(primary, self.chosen)
 
     def test_exact_observations_and_failures(self):
         for case in self.chosen:

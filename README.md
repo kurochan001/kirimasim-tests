@@ -22,7 +22,7 @@ This chart is regenerated on every published Nightly from that run's suite inven
 
 **Reading the chart.** The [2026-12-17 snapshot](docs/diagrams/suite-progress.en.svg) illustrates how the three denominators differ.
 
-- **Requirements.** Tests mapped to 12,327 of 12,332 requirements (99.96%). Passing evidence from this run confirmed 10,004 (81.12%). The [saved evidence report](docs/behavior-coverage-summary.en.md) draws on multiple runs.
+- **Requirements.** Tests mapped to 12,327 of 12,332 requirements (99.96%). In this run, 10,004 requirements (81.12%) had passing evidence from at least one environment. The [saved evidence report](docs/behavior-coverage-summary.en.md) draws on multiple runs.
 - **Simulation results.** Removing 272 formal-only tests from the 23,135 entries leaves 22,863. kirimasim `00e538d1` recorded 19,174 matches, 10 differences, one known difference and 3,678 unsupported cases.
 - **Normative test match rate.** Exclude two contested tests and tool-specific cases that do not apply, then add two independent VPI probes. For kirimasim this gives 19,174 / 22,862. [Results and breakdown for this run](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/README.md)
 
@@ -211,14 +211,16 @@ run retains all existing tests. Models cover value/type conversion, scheduling,
 argument and reference binding, scope and hierarchy, state retention and I/O.
 The selection plan does not change the whole-standard requirement denominator.
 
+<a id="interaction-comparison"></a>
+
 **Comparing the same 4,583 cases on kirimasim.** Each row counts test IDs from the [selection plan](coverage/interaction-summary/plan.json) in a single run. The last column counts models for which every selected case matched.
 
 | Run (JST) | kirimasim | Match | Differ | Unsupported | All selected cases passed |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [2026-12-16 local run](coverage/interaction-results/full-20261216-kirimasim-1980a56b-sdf.json) used by the chapter CSVs | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
+| [2026-12-18 local run](coverage/interaction-results/full-20261218-kirimasim-1980a56b.json) used by the chapter CSVs | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
 | [2026-12-17 Nightly](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/latest/kirimasim.json) on suite `08796c26` | `00e538d1f030` | 4,369 | 0 | 214 | 100 / 115 |
 
-The four config reset cases that differed on December 16 matched in the next day's Nightly. All ten differences in that full Nightly were outside this selection. The [Nightly interaction report](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) counts all available cases for each model, including those outside the focused selection.
+The four config reset cases that differed on the older `1980a56b8da3` build matched on `00e538d1f030` in the December 17 Nightly. All ten differences in that full Nightly were outside this selection. The [Nightly interaction report](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) counts all available cases for each model, including those outside the focused selection.
 
 All 31 selected cases for [cycle delays and synchronous drives](docs/interaction-verification.en.md#cycle-delay-drive) matched in the December 17 Nightly. See the [December 6 analysis](docs/cross-verification-followup.en.md#cycle-delay-drive-20261206) for the original test design.
 
@@ -285,7 +287,7 @@ Clocking inputs and named-event waiters (Chapters 14×15) select 24 of 192 combi
   from fingerprint-qualified passes in each saved execution.
 - The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **197 distinct
   chapter pairs**, with separate CSVs for registered models, models whose full selection
-  passed (**99 models** in the December 16 local run), and detailed test/run evidence.
+  passed (**99 models** in the December 18 local run), and detailed test/run evidence.
 - The [zero-cell triage](docs/chapter-cross-triage.en.md) records reviewed existing tests,
   proposed additions, scope exclusions and pairs awaiting review. A zero is not a claim
   that no tests exist for that chapter pair.

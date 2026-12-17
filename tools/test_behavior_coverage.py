@@ -428,10 +428,11 @@ class BehaviorCoverageTests(unittest.TestCase):
                 coverage.append_history(path, {"execution": {"snapshots": []}})
             self.assertEqual(path.read_bytes(), original)
 
-    def test_reproducible_execution_leaves_out_ghost_kirimasim_and_lyra(self):
+    def test_reproducible_execution_counts_only_icarus_verilator_and_sby(self):
         rid = self.reg["requirements"][0]["id"]
         for simulator, counted in (("icarus", True), ("verilator", True), ("sby", True),
-                                   ("ghost", False), ("kirimasim", False), ("lyra", False)):
+                                   ("ghost", False), ("kirimasim", False), ("lyra", False),
+                                   ("xezim", False)):
             with self.subTest(simulator=simulator):
                 execution, ignored = self.execute(self.result(simulator=simulator))
                 self.assertEqual(ignored, [])
@@ -542,6 +543,12 @@ class BehaviorCoverageTests(unittest.TestCase):
                     target = Path(directory) / canonical.name
                     outputs = doc_localization.export_versions(target, text, canonical)
                     self.assertEqual(len(outputs), 2)
+                    if canonical == coverage.SUMMARY_REPORT:
+                        self.assertIn("Icarus Verilog・Verilator・SymbiYosysによる実行確認率", outputs[target])
+                        self.assertIn("Execution coverage for Icarus Verilog, Verilator and SymbiYosys",
+                                      outputs[target.with_suffix(".en.md")])
+                        for output in outputs.values():
+                            self.assertNotRegex(output, "Ghostを除く|without Ghost")
                     for output in outputs.values():
                         self.assertIn(version, output)
                         self.assertIn(timestamp, output)

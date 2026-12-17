@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Against the whole-standard requirement ledger (provisional): design 99.96%, execution without Ghost 52.39%, execution with Ghost and kirimasim 91.67%. The denominator includes the interpretation reservation and non-coordination. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 52.39%, and execution coverage across all environments is 91.67%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -75,7 +75,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `checker-binding-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T21:11:25.570978+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -110,9 +109,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `default-times-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.585599+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `diagnostic-locations-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:06:44.915319+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-locations-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T21:06:45.565652+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `diagnostic-locations-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T21:06:44.383014+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `diagnostic-oracles-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:34:43.344807+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:45:30.445544+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:47:58.657268+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -203,7 +200,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:34:43.344807+00:00` / 4632/12332 execution checked; 17 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -587,7 +584,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `negative-power-controls-20261119l-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:06:28.618019+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:07:00.773137+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `negative-timing-categories-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:34:43.344807+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `null-instance-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:57:34.104691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -622,7 +618,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3595/12332 execution checked; 17 entries refer to older inputs.
 - `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
 - `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
-- `portable-fixtures-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T20:55:20.494163+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `portable-fixtures-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:55:53.123614+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `power-boundaries-20261119f-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:09:59.513731+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -673,7 +668,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `recrem-boundary-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401` / `2026-12-15T20:56:08.581343+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `recrem-boundary-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:56:21.347228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
@@ -709,8 +703,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `runtime-errors-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:50.809958+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `sdf-fixture-controls-20261216-kirimasim-2fc029a5.json`: `kirimasim 0.6.1 (commit 2fc029a533d9), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:33:42.060032+00:00` / 14/12332 execution checked; 0 entries refer to older inputs.
-- `sdf-fixture-controls-20261216-kirimasim.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-15T15:34:43.344807+00:00` / 14/12332 execution checked; 0 entries refer to older inputs.
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `side-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:08:31.956301+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
@@ -980,6 +972,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: checker-assume-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-assume-20261125-kirimasim022.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-assume-20261125-seed73-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: checker-binding-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-initialization-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: checkpoint-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: checkpoint-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
@@ -1027,7 +1020,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: depthfix5-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix5-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix5-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: diagnostic-locations-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: diagnostic-oracles-20261215-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: diagnostic-oracles-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
@@ -1233,6 +1228,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: keyword-tests-20261024-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: keyword-tests-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: keywords-inherited-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261206.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212.json : legacy, unknown, or stale runner provenance.
@@ -1488,6 +1484,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-timing-categories-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-timing-oracles-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-timing-oracles-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -1524,6 +1521,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
 - Not used: pattern-subroutine-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: pattern-subroutine-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: portable-fixtures-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
@@ -1560,6 +1558,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: real-negative-zero-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
 - Not used: real-zero-static-20261201-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: real-zero-static-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
+- Not used: recrem-boundary-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: refresh-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: refresh-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: regex-order-callback-relations-20261130-ghost.json : legacy, unknown, or stale runner provenance.
@@ -1579,6 +1578,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: rng-scheduling-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: rng-scheduling-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
 - Not used: runtime-errors-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: sdf-fixture-controls-20261216-kirimasim-2fc029a5.json : legacy, unknown, or stale runner provenance.
+- Not used: sdf-fixture-controls-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Ignored sdf-pulse-option-reference-20261216-ghost.json because its evidence profile is unknown or stale.
 - Not used: side-effects-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: side-effects-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.

@@ -151,6 +151,7 @@ SIMULATORS = {"icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim", "sby
 # Xezim are the simulators being compared, so the second execution figure
 # leaves them out; the first one is the union over every environment.
 REPRODUCIBLE_SIMULATORS = ("icarus", "verilator", "sby")
+REPRODUCIBLE_LABEL = "Icarus Verilog・Verilator・SymbiYosys"
 FORMAL_TOOLS = ("sby",)
 EVIDENCE_PROFILES = {
     run_coverage_bin_effects.PROFILE: ("verilator", run_coverage_bin_effects, run_coverage_bin_effects.CASES),
@@ -812,7 +813,7 @@ def compact_report(snapshot: dict, source_url: str | None = None,
     scope = snapshot["denominator"]
     test_mapping = snapshot["test_mapping"]
     confirmed = snapshot["whole_standard_status"] == "confirmed"
-    # The whole-standard figure without Ghost exists only with the one with Ghost.
+    # Both execution rates use the same approved denominator.
     whole_reproducible = (None if snapshot["whole_standard_executed_percent"] is None
                           else 100 * snapshot["executed_reproducible"] / total)
     lines = ["# IEEE 1800-2023 要求カバレッジ集計", "",
@@ -823,14 +824,14 @@ def compact_report(snapshot: dict, source_url: str | None = None,
              "## 全規格の要求台帳に対する値" if confirmed else "## 全規格の要求台帳に対する暫定値", "",
              f"- 要求カバレッジ（テスト設計）: **{percent(snapshot['provisional_design_percent'])}** "
              f"({snapshot['mapped']}/{total})。",
-             f"- Ghostを除く実行確認率: **{percent(snapshot['provisional_execution_reproducible_percent'])}** "
-             f"({snapshot['executed_reproducible']}/{total})。"
-             "第三者が再現できるIcarus Verilog・Verilator・SymbiYosysの成功の和集合。"
+             f"- {REPRODUCIBLE_LABEL}による実行確認率は **{percent(snapshot['provisional_execution_reproducible_percent'])}** "
+             f"({snapshot['executed_reproducible']}/{total})です。"
+             "いずれかのツールで確認した要求を重複なく数えます。"
              f"うちシミュレータで確認した要求は{snapshot['executed_reproducible_simulated']}行、"
              f"formalだけで確認した要求は"
              f"{snapshot['executed_reproducible'] - snapshot['executed_reproducible_simulated']}行です。",
-             f"- 実行確認率: **{percent(snapshot['provisional_execution_percent'])}** "
-             f"({snapshot['executed']}/{total})。複数環境の成功の和集合。"
+             f"- 全環境での実行確認率は **{percent(snapshot['provisional_execution_percent'])}** "
+             f"({snapshot['executed']}/{total})です。"
              f"うちシミュレータで確認した要求は{snapshot['executed_simulated']}行、"
              f"formalだけで確認した要求は{snapshot['executed'] - snapshot['executed_simulated']}行です。",
              "- 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。",
@@ -849,8 +850,8 @@ def compact_report(snapshot: dict, source_url: str | None = None,
              "## 確定値", "",
              f"- 要求カバレッジ（テスト設計）: {percent(snapshot['whole_standard_percent'])}。",
              "- 規格要求の実行確認率: " + ("未確定。" if whole_reproducible is None else
-                                   f"Ghostを除いて {percent(whole_reproducible)}、"
-                                   f"Ghostとkirimasimを含めて {percent(snapshot['whole_standard_executed_percent'])}。"),
+                                   f"{REPRODUCIBLE_LABEL}で {percent(whole_reproducible)}、"
+                                   f"全環境で {percent(snapshot['whole_standard_executed_percent'])}。"),
              f"- 分母の承認: {'承認済み' if scope['reviewed'] else '未承認'}。"
              f"計測状態: `{snapshot['whole_standard_status']}`。",
              "- 資料確認、保留解釈の解決、要求単位の重複整理、分母のレビューを経て確定しました。"
@@ -879,7 +880,7 @@ def compact_report(snapshot: dict, source_url: str | None = None,
         lines.append(f"- {chapter['clause']} {chapter['title']}: "
                      f"テスト対応 {ratio(chapter['mapped'], chapter['registered'])}、"
                      f"実行確認 {ratio(chapter['executed'], chapter['registered'])}、"
-                     f"Ghostを除く実行確認 {ratio(chapter['executed_reproducible'], chapter['registered'])}、"
+                     f"{REPRODUCIBLE_LABEL}による実行確認 {ratio(chapter['executed_reproducible'], chapter['registered'])}、"
                      f"解釈保留 {chapter['interpretation_pending']} 行。")
     lines += ["", "## 分母と履歴", "",
               f"- 分母SHA-256: `{scope['sha256']}`。",
@@ -1086,8 +1087,8 @@ def report(inventory: dict, sections: dict, rows: list, runs: dict, ignored: lis
              f"要求行の対応とPASSの証拠を数えています。[設計と実行の違い]({link('docs/faq.md')}#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。", "",
              f"**要求カバレッジ（テスト設計）: {pending if whole is None else f'{whole:.2f}%'}。**",
              "規格要求の実行確認率: " + ("未確定。" if executed_whole is None else
-                                 f"Ghostを除いて {100 * stats['executed_reproducible'] / total:.2f}%、"
-                                 f"Ghostとkirimasimを含めて {executed_whole:.2f}%。"),
+                                 f"{REPRODUCIBLE_LABEL}で {100 * stats['executed_reproducible'] / total:.2f}%、"
+                                 f"全環境で {executed_whole:.2f}%。"),
              "節の引用やテスト本数を、全動作の網羅率に換算しません。", "",
              f"- 規格棚卸し: 本文1–41章と附属書A–Q、計 {stats['sections']} 見出し。",
              f"- 規定部分の解釈保留なし: {stats['audited_sections']}/{stats['normative_sections']} 見出し "
@@ -1116,13 +1117,13 @@ def report(inventory: dict, sections: dict, rows: list, runs: dict, ignored: lis
         display = lambda value: "未確定" if value is None else f"{value:.2f}%"
         if whole is not None:
             lines[6:6] = [f"**全規格の要求台帳ベース（確定）: 設計 {display(provisional)}、"
-                          f"Ghostを除く実行 {display(reproducible_pct)}、"
-                          f"Ghostとkirimasimを含む実行 {display(execution_pct)}。**",
+                          f"{REPRODUCIBLE_LABEL}による実行確認 {display(reproducible_pct)}、"
+                          f"全環境での実行確認 {display(execution_pct)}。**",
                           "解釈保留・未対応を分母に含めます。分母のレビューで意味の重複を統合した値です。", ""]
         else:
             lines[6:6] = [f"**全規格の要求台帳ベース（暫定）: 設計 {display(provisional)}、"
-                          f"Ghostを除く実行 {display(reproducible_pct)}、"
-                          f"Ghostとkirimasimを含む実行 {display(execution_pct)}。**",
+                          f"{REPRODUCIBLE_LABEL}による実行確認 {display(reproducible_pct)}、"
+                          f"全環境での実行確認 {display(execution_pct)}。**",
                           "解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。", ""]
     if source_audit:
         position = lines.index(f"- 規格棚卸し: 本文1–41章と附属書A–Q、計 {stats['sections']} 見出し。") + 1

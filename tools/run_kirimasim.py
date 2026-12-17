@@ -17,9 +17,9 @@ kirimasim writes only what the design prints to standard output and its own
 messages to standard error, so nothing more than what
 tools/normalize_output.py removes is removed. A test that uses a construct
 kirimasim does not support yet, which it reports with exit code 2 and an
-"error: unsupported:" message, is reported as unsupported. kirimasim cannot
-load C code yet, so the tests with `:dpi_c:` or `:vpi_c:` are reported as
-unsupported without running them.
+"error: unsupported:" message, is reported as unsupported. This runner does
+not build or load C fixtures. It records tests with `:dpi_c:` or `:vpi_c:` as
+unsupported before launching kirimasim.
 A legal simulation that requires a solver absent from the build is also
 unsupported when kirimasim reports `kirima-randomize-no-solver`.
 The SDF capability probes recognize kirimasim's specific diagnostics for
@@ -81,6 +81,7 @@ import suite_results
 
 ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
+C_FIXTURE_SKIP = "kirimasim runner does not build or load DPI-C or VPI fixtures"
 NEGATIVE_TIMING_OPTION = "--negative-timing-checks=on"
 # The control of tools/run_ghost.py with nets as the timing check terminals,
 # which kirimasim requires. Without the option the delayed copies follow their
@@ -294,7 +295,7 @@ def run(test: Path, kirimasim: str, prefix: Path | None = None,
 def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
           negative_timing: tuple[str, ...] = ()) -> tuple[str, str]:
     if header_field(test, "dpi_c") is not None or header_field(test, "vpi_c") is not None:
-        return "unsupported", "kirimasim cannot load C code yet"
+        return "unsupported", C_FIXTURE_SKIP
     negative = header_field(test, "negative_timing") == "enabled"
     if negative and not negative_timing:
         return "unsupported", "requires a negative timing check option"
@@ -433,7 +434,7 @@ def main() -> int:
             statuses[suite_results.test_id(t)] = (status, why)
     print(f"{len(tests) - failed - unsupported - known}/{len(tests) - known} tests match"
           + (f"; {known} known differences not counted" if known else "")
-          + (f"; {unsupported} use what kirimasim does not support yet" if unsupported else ""))
+          + (f"; {unsupported} unsupported by the simulator or runner" if unsupported else ""))
     if args.json:
         suite_results.write(args.json, "kirimasim", "kirimasim",
                             suite_results.tool_version([exe, "--version"]), statuses,

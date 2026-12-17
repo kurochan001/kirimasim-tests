@@ -415,6 +415,33 @@ Monitor registration of a queue/dynamic array of static lifetime from a 9 type d
 
 - Edition: kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401。
 - Execution timestamp: 2026-12-15T15:34:43.344807+00:00.
+- All objects: pass = 0 , fail = 0 , known = 0 , unsupported = 0 , stale = 88 , not_run = 0.
+- Evidence problem: runner fingerprint differs.
+- E01: The main observation was not achieved. stale = 2 。
+- E02: The main observation was not achieved. stale = 2 。
+- E03: The main observation was not achieved. stale = 1 。
+- E04: The main observation was not achieved. stale = 2 。
+- E05: The main observation was not achieved. stale = 2 。
+- E06: The main observation was not achieved. stale = 2 。
+- N01: The main observation was not achieved. stale = 2 。
+- N02: The main observation was not achieved. stale = 4 。
+- N03: The main observation was not achieved. stale = 4 。
+- N04: The main observation was not achieved. stale = 2 。
+- A01: The main observation was not achieved. stale = 1 。
+- A02: The main observation was not achieved. stale = 3 。
+- A03: The main observation was not achieved. stale = 1 。
+- A04: The main observation was not achieved. stale = 4 。
+- S01: The main observation was not achieved. stale = 8 。
+- S02: The main observation was not achieved. stale = 7 。
+- F01: The main observation was not achieved. stale = 3 。
+- F02: The main observation was not achieved. stale = 2 。
+- H01: The main observation was not achieved. stale = 8 。
+- U01: The main observation was not achieved. stale = 18 。
+
+### coverage/combination-results/issue21-20261218-kirimasim-1980a56b.json
+
+- Edition: kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401。
+- Execution timestamp: 2026-12-17T16:42:40.449755+00:00.
 - All objects: pass = 70 , fail = 0 , known = 0 , unsupported = 18 , stale = 0 , not_run = 0.
 - E01: The main observation was not achieved. unsupported = 2 。
 - E02: The main observation was not achieved. unsupported = 2 。

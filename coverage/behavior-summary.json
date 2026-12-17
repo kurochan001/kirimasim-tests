@@ -1689,25 +1689,6 @@
         }
       },
       {
-        "file": "checker-binding-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T21:11:25.570978+00:00",
-        "executed": [],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 0,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 2,
-          "unreviewed_oracle": 0,
-          "stale": 0,
-          "not_run": 12325,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
         "file": "checkpoint-20261125-icarus13.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
@@ -2433,51 +2414,10 @@
         }
       },
       {
-        "file": "diagnostic-locations-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T21:06:44.383014+00:00",
-        "executed": [
-          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR",
-          "SV2023-23.3.3.6-EXTRACT-UWIRE-NONMERGE-WARNING"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 2,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 0,
-          "unreviewed_oracle": 0,
-          "stale": 0,
-          "not_run": 12325,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
         "file": "diagnostic-oracles-20261215-ghost.json",
         "simulator": "ghost",
         "version": "private build d6a13b60e2a3",
         "generated_at": "2026-12-15T14:50:06.957280+00:00",
-        "executed": [],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 0,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 0,
-          "unreviewed_oracle": 2,
-          "stale": 0,
-          "not_run": 12325,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
-        "file": "diagnostic-oracles-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T15:34:43.344807+00:00",
         "executed": [],
         "stale_links": 0,
         "status_counts": {
@@ -25685,10 +25625,10 @@
         }
       },
       {
-        "file": "kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json",
+        "file": "kirimasim-mapped-witnesses-1980a56b-20261218.json",
         "simulator": "kirimasim",
         "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T15:34:43.344807+00:00",
+        "generated_at": "2026-12-17T16:42:40.449755+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10.3-EXTRACT-TYPED-PATTERN-AS-CONCAT-ITEM",
@@ -25721,6 +25661,7 @@
           "SV2023-10.3.4-EXTRACT-DEFAULT-STRONG",
           "SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS",
           "SV2023-10.3.4-EXTRACT-STRENGTH-POSITION",
+          "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE",
           "SV2023-10.3.4-EXTRACT-TWO-STRENGTHS",
           "SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS",
           "SV2023-10.4-EXTRACT-PROCEDURAL-FLOW-TRIGGER",
@@ -27261,6 +27202,7 @@
           "SV2023-21.3.8-EXTRACT-FEOF",
           "SV2023-21.4-EXTRACT-DEFAULT-UPWARD-LOAD",
           "SV2023-21.4-EXTRACT-ENDPOINT-LOAD",
+          "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR",
           "SV2023-21.4-EXTRACT-LOAD-ANY-TIME",
           "SV2023-21.4-EXTRACT-MEMORY-ADDRESS-TOKEN",
           "SV2023-21.4-EXTRACT-MEMORY-DIRECTION",
@@ -27385,6 +27327,8 @@
           "SV2023-22.14.4-EXTRACT-EXCLUDE-LIBRARY",
           "SV2023-22.14.4-EXTRACT-EXCLUDE-USE",
           "SV2023-22.14.9-EXTRACT-CURRENT-KEYWORD-SET",
+          "SV2023-22.2-EXTRACT-DIRECTIVE-LEXING",
+          "SV2023-22.2-EXTRACT-DIRECTIVE-PREFIX-SCOPE",
           "SV2023-22.2-EXTRACT-DIRECTIVE-SAME-LINE",
           "SV2023-22.4-EXTRACT-INCLUDE-NESTING",
           "SV2023-22.4-EXTRACT-INCLUDE-QUOTED-SEARCH",
@@ -27424,6 +27368,7 @@
           "SV2023-22.6-EXTRACT-CONDITIONAL-PLACEMENT",
           "SV2023-22.6-EXTRACT-CONDITIONAL-TERMINATION",
           "SV2023-22.6-EXTRACT-CONDITIONAL-WHITESPACE",
+          "SV2023-22.6-EXTRACT-DIRECTIVES-NOT-DEFINED",
           "SV2023-22.6-EXTRACT-FIRST-SUCCESS",
           "SV2023-22.6-EXTRACT-IFNDEF-NEGATION",
           "SV2023-22.7-EXTRACT-TIMESCALE-DEFAULT",
@@ -28323,6 +28268,7 @@
           "SV2023-31.3.3-EXTRACT-DELAYED-REFERENCE",
           "SV2023-31.3.3-EXTRACT-FIRST-LIMIT",
           "SV2023-31.3.3-EXTRACT-NEGATIVE-LIMITS",
+          "SV2023-31.3.3-EXTRACT-NEGATIVE-SUM",
           "SV2023-31.3.3-EXTRACT-NONNEGATIVE-EQUIVALENCE",
           "SV2023-31.3.3-EXTRACT-NOTIFIER",
           "SV2023-31.3.3-EXTRACT-POSITIVE-EVENT-ORDER",
@@ -28351,6 +28297,7 @@
           "SV2023-31.3.6-EXTRACT-DELAYED-REFERENCE",
           "SV2023-31.3.6-EXTRACT-FIRST-LIMIT",
           "SV2023-31.3.6-EXTRACT-NEGATIVE-LIMITS",
+          "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM",
           "SV2023-31.3.6-EXTRACT-NONNEGATIVE-EQUIVALENCE",
           "SV2023-31.3.6-EXTRACT-NOTIFIER",
           "SV2023-31.3.6-EXTRACT-POSITIVE-EVENT-ORDER",
@@ -30149,6 +30096,7 @@
           "SV2023-A.8.3-EXTRACT-EXPRESSION-UNARY",
           "SV2023-A.8.3-EXTRACT-INC-DEC",
           "SV2023-A.8.3-EXTRACT-MINTYPMAX",
+          "SV2023-A.8.3-EXTRACT-MODULE-PATH",
           "SV2023-A.8.3-EXTRACT-PARAMETER",
           "SV2023-A.8.3-EXTRACT-PART-SELECT",
           "SV2023-A.8.4-EXTRACT-CAST",
@@ -30166,6 +30114,7 @@
           "SV2023-A.8.4-EXTRACT-CONSTANT-PRIMARY-42",
           "SV2023-A.8.4-EXTRACT-IMPLICIT-HANDLE",
           "SV2023-A.8.4-EXTRACT-LITERAL",
+          "SV2023-A.8.4-EXTRACT-MODULE-PRIMARY",
           "SV2023-A.8.4-EXTRACT-PRIMARY-46",
           "SV2023-A.8.4-EXTRACT-PRIMARY-47",
           "SV2023-A.8.4-EXTRACT-PRIMARY-48",
@@ -30323,15 +30272,15 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 17,
+        "stale_links": 0,
         "status_counts": {
-          "pass": 4632,
-          "fail": 107,
+          "pass": 4641,
+          "fail": 108,
           "known": 1,
-          "unsupported": 5332,
+          "unsupported": 5335,
           "unreviewed_oracle": 1477,
-          "stale": 10,
-          "not_run": 768,
+          "stale": 0,
+          "not_run": 765,
           "unmapped": 0,
           "interpretation_pending": 5
         }
@@ -38038,27 +37987,6 @@
         "simulator": "ghost",
         "version": "private build f0160ea38840",
         "generated_at": "2026-12-15T15:21:01.325345+00:00",
-        "executed": [
-          "SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 1,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 0,
-          "unreviewed_oracle": 0,
-          "stale": 0,
-          "not_run": 12326,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
-        "file": "negative-timing-categories-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T15:34:43.344807+00:00",
         "executed": [
           "SV2023-31.9.1-EXTRACT-ADJUSTED-CHECK-CATEGORIES"
         ],
@@ -45978,34 +45906,6 @@
         }
       },
       {
-        "file": "portable-fixtures-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T20:55:20.494163+00:00",
-        "executed": [
-          "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE",
-          "SV2023-22.2-EXTRACT-DIRECTIVE-LEXING",
-          "SV2023-22.2-EXTRACT-DIRECTIVE-PREFIX-SCOPE",
-          "SV2023-22.4-EXTRACT-INCLUDE-SUBSTITUTION",
-          "SV2023-22.6-EXTRACT-DIRECTIVES-NOT-DEFINED",
-          "SV2023-31.3.3-EXTRACT-NEGATIVE-SUM",
-          "SV2023-A.8.3-EXTRACT-MODULE-PATH",
-          "SV2023-A.8.4-EXTRACT-MODULE-PRIMARY"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 8,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 3,
-          "unreviewed_oracle": 4,
-          "stale": 0,
-          "not_run": 12312,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
         "file": "portable-fixtures-20261216-verilator.json",
         "simulator": "verilator",
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
@@ -47164,27 +47064,6 @@
         }
       },
       {
-        "file": "recrem-boundary-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 44f5b255a96b), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T20:56:08.581343+00:00",
-        "executed": [
-          "SV2023-31.3.6-EXTRACT-NEGATIVE-SUM"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 1,
-          "fail": 0,
-          "known": 0,
-          "unsupported": 0,
-          "unreviewed_oracle": 0,
-          "stale": 0,
-          "not_run": 12326,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
         "file": "recrem-boundary-20261216-verilator.json",
         "simulator": "verilator",
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
@@ -48021,74 +47900,6 @@
           "unreviewed_oracle": 1,
           "stale": 0,
           "not_run": 12312,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
-        "file": "sdf-fixture-controls-20261216-kirimasim-2fc029a5.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 2fc029a533d9), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T15:33:42.060032+00:00",
-        "executed": [
-          "SV2023-30.7.3-EXTRACT-SDF-PULSE-PRIORITY",
-          "SV2023-32.3-EXTRACT-UNANNOTATED-PRESERVE",
-          "SV2023-32.4.1-EXTRACT-PATHPULSE",
-          "SV2023-32.4.1-EXTRACT-PATHPULSEPERCENT",
-          "SV2023-32.4.2-EXTRACT-SDF-QUALIFIED-CHECK",
-          "SV2023-32.4.2-EXTRACT-SDF-UNQUALIFIED-CHECK",
-          "SV2023-32.7-EXTRACT-PULSE-ONLY-ANNOTATION",
-          "SV2023-32.8-EXTRACT-SDF-01-1",
-          "SV2023-32.8-EXTRACT-SDF-01-2",
-          "SV2023-32.8-EXTRACT-SDF-10-1",
-          "SV2023-32.8-EXTRACT-SDF-10-2",
-          "SV2023-6.20-EXTRACT-OVERRIDE-DEFPARAM",
-          "SV2023-6.20-EXTRACT-OVERRIDE-NAMED",
-          "SV2023-6.20-EXTRACT-OVERRIDE-ORDERED"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 14,
-          "fail": 3,
-          "known": 0,
-          "unsupported": 7,
-          "unreviewed_oracle": 1,
-          "stale": 0,
-          "not_run": 12302,
-          "unmapped": 0,
-          "interpretation_pending": 5
-        }
-      },
-      {
-        "file": "sdf-fixture-controls-20261216-kirimasim.json",
-        "simulator": "kirimasim",
-        "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
-        "generated_at": "2026-12-15T15:34:43.344807+00:00",
-        "executed": [
-          "SV2023-30.7.3-EXTRACT-SDF-PULSE-PRIORITY",
-          "SV2023-32.3-EXTRACT-UNANNOTATED-PRESERVE",
-          "SV2023-32.4.1-EXTRACT-PATHPULSE",
-          "SV2023-32.4.1-EXTRACT-PATHPULSEPERCENT",
-          "SV2023-32.4.2-EXTRACT-SDF-QUALIFIED-CHECK",
-          "SV2023-32.4.2-EXTRACT-SDF-UNQUALIFIED-CHECK",
-          "SV2023-32.7-EXTRACT-PULSE-ONLY-ANNOTATION",
-          "SV2023-32.8-EXTRACT-SDF-01-1",
-          "SV2023-32.8-EXTRACT-SDF-01-2",
-          "SV2023-32.8-EXTRACT-SDF-10-1",
-          "SV2023-32.8-EXTRACT-SDF-10-2",
-          "SV2023-6.20-EXTRACT-OVERRIDE-DEFPARAM",
-          "SV2023-6.20-EXTRACT-OVERRIDE-NAMED",
-          "SV2023-6.20-EXTRACT-OVERRIDE-ORDERED"
-        ],
-        "stale_links": 0,
-        "status_counts": {
-          "pass": 14,
-          "fail": 3,
-          "known": 0,
-          "unsupported": 7,
-          "unreviewed_oracle": 1,
-          "stale": 0,
-          "not_run": 12302,
           "unmapped": 0,
           "interpretation_pending": 5
         }
@@ -51445,6 +51256,7 @@
     "checker-assume-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "checker-assume-20261125-kirimasim022.json: legacy, unknown, or stale runner provenance",
     "checker-assume-20261125-seed73-ghost.json: legacy, unknown, or stale runner provenance",
+    "checker-binding-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "checker-initialization-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "checkpoint-20261125-ghost-strict.json: legacy, unknown, or stale runner provenance",
     "checkpoint-20261125-kirimasim.json: legacy, unknown, or stale runner provenance",
@@ -51492,7 +51304,9 @@
     "depthfix5-20261027-icarus13.json: legacy, unknown, or stale runner provenance",
     "depthfix5-20261027-verilator-seed1.json: legacy, unknown, or stale runner provenance",
     "depthfix5-20261027-verilator-seed73.json: legacy, unknown, or stale runner provenance",
+    "diagnostic-locations-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "diagnostic-oracles-20261215-kirimasim.json: legacy, unknown, or stale runner provenance",
+    "diagnostic-oracles-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "division-boundaries-20261119c-kirimasim-441dddbd0fcd-run1.json: legacy, unknown, or stale runner provenance",
     "division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json: legacy, unknown, or stale runner provenance",
     "division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json: legacy, unknown, or stale runner provenance",
@@ -51698,6 +51512,7 @@
     "keyword-tests-20261024-verilator-seed1.json: legacy, unknown, or stale runner provenance",
     "keyword-tests-20261024-verilator-seed73.json: legacy, unknown, or stale runner provenance",
     "keywords-inherited-20261115-kirimasim-d1d8a178.json: legacy, unknown, or stale runner provenance",
+    "kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json: legacy, unknown, or stale runner provenance",
     "kirimasim-mapped-witnesses-683c3126-20261206.json: legacy, unknown, or stale runner provenance",
     "kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json: legacy, unknown, or stale runner provenance",
     "kirimasim-mapped-witnesses-683c3126-20261212.json: legacy, unknown, or stale runner provenance",
@@ -51953,6 +51768,7 @@
     "negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json: legacy, unknown, or stale runner provenance",
     "negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json: legacy, unknown, or stale runner provenance",
     "negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json: legacy, unknown, or stale runner provenance",
+    "negative-timing-categories-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "negative-timing-oracles-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "negative-timing-oracles-20261125-kirimasim.json: legacy, unknown, or stale runner provenance",
     "nightly-suite-corrections-20261027-icarus13.json: legacy, unknown, or stale runner provenance",
@@ -51989,6 +51805,7 @@
     "packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json: legacy, unknown, or stale runner provenance",
     "pattern-subroutine-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "pattern-subroutine-20261125-kirimasim0.2.1.json: legacy, unknown, or stale runner provenance",
+    "portable-fixtures-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json: legacy, unknown, or stale runner provenance",
     "power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json: legacy, unknown, or stale runner provenance",
     "power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json: legacy, unknown, or stale runner provenance",
@@ -52025,6 +51842,7 @@
     "real-negative-zero-20261201-kirimasim-9d87e712.json: legacy, unknown, or stale runner provenance",
     "real-zero-static-20261201-ghost.json: legacy, unknown, or stale runner provenance",
     "real-zero-static-20261201-kirimasim-9d87e712.json: legacy, unknown, or stale runner provenance",
+    "recrem-boundary-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "refresh-20261027-icarus13.json: legacy, unknown, or stale runner provenance",
     "refresh-20261027-verilator-seed1.json: legacy, unknown, or stale runner provenance",
     "regex-order-callback-relations-20261130-ghost.json: legacy, unknown, or stale runner provenance",
@@ -52044,6 +51862,8 @@
     "rng-scheduling-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "rng-scheduling-20261125-kirimasim0.2.1.json: legacy, unknown, or stale runner provenance",
     "runtime-errors-20261112-kirimasim-7de185f7.json: legacy, unknown, or stale runner provenance",
+    "sdf-fixture-controls-20261216-kirimasim-2fc029a5.json: legacy, unknown, or stale runner provenance",
+    "sdf-fixture-controls-20261216-kirimasim.json: legacy, unknown, or stale runner provenance",
     "sdf-pulse-option-reference-20261216-ghost.json: unknown or stale evidence profile",
     "side-effects-20261125-ghost.json: legacy, unknown, or stale runner provenance",
     "side-effects-20261125-kirimasim0.2.1.json: legacy, unknown, or stale runner provenance",
