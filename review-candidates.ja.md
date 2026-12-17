@@ -8,20 +8,20 @@
 
 | シミュレータ | 版 | 時刻 | スイートのコミット |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1607-g4be3376a)` | 2026-12-16T11:11:38Z | `08796c26` |
-| Verilator | `Verilator 5.055 devel rev v5.054-641-g4d361d7f` | 2026-12-16T11:11:38Z | `08796c26` |
-| kirimasim | `kirimasim 0.6.2 (commit dd31846ae547), built with GNU 13.3.0` | 2026-12-16T11:11:38Z | `08796c26` |
-| Lyra | `Lyra (commit fb43c14f14e4)` | 2026-12-15T22:25:35Z | `a4bfa4a9`（古いコミット） |
-| Ghost | `private build facfb7a0f1e8` | 2026-12-15T22:25:35Z | `a4bfa4a9`（古いコミット） |
-| Xezim | `xezim version 0.11.7 (commit 5138a6c3f5f1)` | 2026-12-16T11:11:38Z | `08796c26` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f)` | 2026-12-17T04:16:37Z | `08796c26` |
+| Verilator | `Verilator 5.055 devel rev v5.054-648-g53dea66a` | 2026-12-17T04:16:37Z | `08796c26` |
+| kirimasim | `kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0` | 2026-12-17T04:16:37Z | `08796c26` |
+| Lyra | `Lyra (commit 08247b1e86b3)` | 2026-12-17T04:16:37Z | `08796c26` |
+| Ghost | `private build 42fc46c84e5e` | 2026-12-17T04:16:37Z | `08796c26` |
+| Xezim | `xezim version 0.11.7 (commit ee0dc470f244)` | 2026-12-17T04:16:37Z | `08796c26` |
 
 ## 件数
 
 | 候補 | 件数 |
 | --- | ---: |
 | specのみで、Ghost・kirimasim・Lyraのすべてでfail | 0 |
-| specのみで、kirimasimだけがpass | 5 |
-| specのみで、どこでもpassしないその他のテスト | 6 |
+| specのみで、kirimasimだけがpass | 1 |
+| specのみで、どこでもpassしないその他のテスト | 2 |
 | 固定版のoracleがあり、GhostとLyraの両方でfail | 0 |
 | 引用するテストがすべてspecのみの条項 | 255 |
 | 読み方が割れるテスト | 83 |
@@ -36,22 +36,14 @@
 
 | テスト | 結果 |
 | --- | --- |
-| [`ch30/test_global_pulse_limit_sources`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch30/test_global_pulse_limit_sources.sv) | `Ik Vk Kp Lu Gf Xf` |
-| [`ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions.sv) | `Ik Vk Kp Lu Gf Xf` |
-| [`ch32/test_sdf_pathpulse_constructs`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch32/test_sdf_pathpulse_constructs.sv) | `Ik Vk Kp Lu Gf Xf` |
-| [`ch32/test_sdf_pulse_limit_defaults_and_preserve`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch32/test_sdf_pulse_limit_defaults_and_preserve.sv) | `Ik Vk Kp Lu Gf Xf` |
 | [`ch32/test_sdf_rejects_pathpulse_inside_absolute`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch32/test_sdf_rejects_pathpulse_inside_absolute.sv) | `Ik Vk Kp Lf Gf Xf` |
 
 ## specのみで、どこでもpassしないその他のテスト
 
 | テスト | 結果 |
 | --- | --- |
-| [`ch32/test_sdf_backannotates_all_timing_values`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch32/test_sdf_backannotates_all_timing_values.sv) | `Ik Vk Ku Lu Gf Xf` |
-| [`ch32/test_sdf_label_recomputes_delay_expression`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch32/test_sdf_label_recomputes_delay_expression.sv) | `Ik Vk Ku Lu Gf Xf` |
-| [`ch32/test_sdf_label_specparam`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch32/test_sdf_label_specparam.sv) | `Ik Vk Ku Lu Gf Xf` |
 | [`ch37/test_vpi_program_array_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch37/test_vpi_program_array_interface_port_relation.sv) | `Ik Vk Ku Lu Gk Xf` |
 | [`ch37/test_vpi_program_scalar_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch37/test_vpi_program_scalar_interface_port_relation.sv) | `Ik Vk Ku Lu Gk Xf` |
-| [`ch6/test_parameter_and_specparam_override_mechanisms`](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/tests/ch6/test_parameter_and_specparam_override_mechanisms.sv) | `Ik Vk Ku Lu Gf Xf` |
 
 ## 固定版のoracleがあり、GhostとLyraの両方でfail
 

@@ -13,8 +13,8 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 ## Provisional values for the full standard requirement registry
 
 - Requirement coverage (test design): 99.96% ( 12327/12332 ).
-- Execution confirmation rate without Ghost: 44.19% ( 5450/12332 ). Union of successes on Icarus Verilog, Verilator and SymbiYosys, which third parties can reproduce. Of these, 5450 rows are confirmed by a simulator and 0 rows by formal checks alone.
-- The execution confirmation rate is 57.39% ( 7077/12332 ). Union of successes across environments. Of these, 7077 rows are confirmed by a simulator and 0 rows by formal checks alone.
+- Execution confirmation rate without Ghost: 44.20% ( 5451/12332 ). Union of successes on Icarus Verilog, Verilator and SymbiYosys, which third parties can reproduce. Of these, 5451 rows are confirmed by a simulator and 0 rows by formal checks alone.
+- The execution confirmation rate is 81.12% ( 10004/12332 ). Union of successes across environments. Of these, 10004 rows are confirmed by a simulator and 0 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. We do not exclude non-implemented and non-supported.
 - Entries represent occurrences, conditions, and initial observations. The figures remain provisional until semantic duplicates are reviewed. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
 
@@ -41,8 +41,8 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Remains
 
-- There is a record of the path result corresponding to the current input: 7077 line.
-- No record of passed/passout results: 5250 line.
+- There is a record of the path result corresponding to the current input: 10004 line.
+- No record of passed/passout results: 2323 line.
 - Test compatibility not confirmed (except for interpretation reservation): 0 line.
 - Interpretation reservation: 5 line.
 
@@ -54,10 +54,12 @@ Unsupported behavior does not mean that no existing test is available.
 
 Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
 
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1607-g4be3376a)` : 2782/12332 ( 22.56% )。 Measurement source: `2026-12-16T10:32:33.530738+00:00` / `icarus.json` 。 Failures 22; known mismatches 7594; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1164 rows.
-- `kirimasim` / `kirimasim 0.6.2 (commit dd31846ae547), built with GNU 13.3.0` : 4679/12332 ( 37.94% )。 Measurement source: `2026-12-16T11:07:24.364611+00:00` / `kirimasim.json` 。 Failures 13; known mismatches 1; unsupported 5341; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1528 rows.
-- `verilator` / `Verilator 5.055 devel rev v5.054-641-g4d361d7f` : 3904/12332 ( 31.66% )。 Measurement source: `2026-12-16T11:10:56.345552+00:00` / `verilator.json` 。 Failures 20; known mismatches 6585; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1053 rows.
-- `xezim` / `xezim version 0.11.7 (commit 5138a6c3f5f1)` : 4425/12332 ( 35.88% )。 Measurement source: `2026-12-16T10:38:10.601159+00:00` / `xezim.json` 。 Failures 6386; known mismatches 0; unsupported 35; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 716 rows.
+- `ghost` / `private build 42fc46c84e5e` : 10003/12332 ( 81.11% )。 Measurement source: `2026-12-17T01:29:08.917778+00:00` / `ghost.json` 。 Failures 0; known mismatches 0; unsupported 1; not run 767; stale evidence 0; unapproved judgment evidence for illegal-design tests 1556 rows.
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f)` : 2782/12332 ( 22.56% )。 Measurement source: `2026-12-17T01:20:15.066622+00:00` / `icarus.json` 。 Failures 22; known mismatches 7593; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1165 rows.
+- `kirimasim` / `kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0` : 4679/12332 ( 37.94% )。 Measurement source: `2026-12-17T01:31:36.438073+00:00` / `kirimasim.json` 。 Failures 13; known mismatches 1; unsupported 5341; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1528 rows.
+- `lyra` / `Lyra (commit 08247b1e86b3)` : 4310/12332 ( 34.95% )。 Measurement source: `2026-12-17T03:23:16.556809+00:00` / `lyra.json` 。 Failures 502; known mismatches 0; unsupported 5341; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
+- `verilator` / `Verilator 5.055 devel rev v5.054-648-g53dea66a` : 3905/12332 ( 31.67% )。 Measurement source: `2026-12-17T04:04:40.323149+00:00` / `verilator.json` 。 Failures 20; known mismatches 6583; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1054 rows.
+- `xezim` / `xezim version 0.11.7 (commit ee0dc470f244)` : 4427/12332 ( 35.90% )。 Measurement source: `2026-12-17T01:40:02.196476+00:00` / `xezim.json` 。 Failures 6384; known mismatches 0; unsupported 35; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 716 rows.
 - The result file of the rejection: 0.
 
 <a id="章附属書別登録項目に対する割合"></a>
@@ -66,58 +68,58 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 
 - 1 Overview: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
 - 2 Normative references: test mapping 2/2 ( 100.00% ), execution confirmed 0/2 ( 0.00% ), execution confirmed without Ghost 0/2 ( 0.00% ), interpretation pending 0 rows.
-- 3 Design and verification building blocks: test mapping 146/146 ( 100.00% ), execution confirmed 118/146 ( 80.82% ), execution confirmed without Ghost 113/146 ( 77.40% ), interpretation pending 0 rows.
-- 4 Scheduling semantics: test mapping 107/107 ( 100.00% ), execution confirmed 83/107 ( 77.57% ), execution confirmed without Ghost 62/107 ( 57.94% ), interpretation pending 0 rows.
-- 5 Lexical conventions: test mapping 155/155 ( 100.00% ), execution confirmed 126/155 ( 81.29% ), execution confirmed without Ghost 123/155 ( 79.35% ), interpretation pending 0 rows.
-- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 526/720 ( 73.06% ), execution confirmed without Ghost 464/720 ( 64.44% ), interpretation pending 0 rows.
-- 7 Aggregate data types: test mapping 347/347 ( 100.00% ), execution confirmed 244/347 ( 70.32% ), execution confirmed without Ghost 181/347 ( 52.16% ), interpretation pending 0 rows.
-- 8 Classes: test mapping 255/255 ( 100.00% ), execution confirmed 148/255 ( 58.04% ), execution confirmed without Ghost 117/255 ( 45.88% ), interpretation pending 0 rows.
-- 9 Processes: test mapping 192/192 ( 100.00% ), execution confirmed 158/192 ( 82.29% ), execution confirmed without Ghost 112/192 ( 58.33% ), interpretation pending 0 rows.
-- 10 Assignment statements: test mapping 156/156 ( 100.00% ), execution confirmed 104/156 ( 66.67% ), execution confirmed without Ghost 70/156 ( 44.87% ), interpretation pending 0 rows.
-- 11 Operators and expressions: test mapping 459/459 ( 100.00% ), execution confirmed 395/459 ( 86.06% ), execution confirmed without Ghost 352/459 ( 76.69% ), interpretation pending 0 rows.
-- 12 Procedural programming statements: test mapping 115/115 ( 100.00% ), execution confirmed 77/115 ( 66.96% ), execution confirmed without Ghost 52/115 ( 45.22% ), interpretation pending 0 rows.
-- 13 Tasks and functions (subroutines): test mapping 124/124 ( 100.00% ), execution confirmed 76/124 ( 61.29% ), execution confirmed without Ghost 64/124 ( 51.61% ), interpretation pending 0 rows.
-- 14 Clocking blocks: test mapping 87/87 ( 100.00% ), execution confirmed 61/87 ( 70.11% ), execution confirmed without Ghost 52/87 ( 59.77% ), interpretation pending 0 rows.
-- 15 Interprocess synchronization and communication: test mapping 88/88 ( 100.00% ), execution confirmed 64/88 ( 72.73% ), execution confirmed without Ghost 49/88 ( 55.68% ), interpretation pending 0 rows.
-- 16 Assertions: test mapping 557/557 ( 100.00% ), execution confirmed 270/557 ( 48.47% ), execution confirmed without Ghost 75/557 ( 13.46% ), interpretation pending 0 rows.
-- 17 Checkers: test mapping 81/81 ( 100.00% ), execution confirmed 9/81 ( 11.11% ), execution confirmed without Ghost 9/81 ( 11.11% ), interpretation pending 0 rows.
-- 18 Constrained random value generation: test mapping 323/323 ( 100.00% ), execution confirmed 231/323 ( 71.52% ), execution confirmed without Ghost 139/323 ( 43.03% ), interpretation pending 0 rows.
-- 19 Functional coverage: test mapping 276/276 ( 100.00% ), execution confirmed 159/276 ( 57.61% ), execution confirmed without Ghost 36/276 ( 13.04% ), interpretation pending 0 rows.
-- 20 Utility system tasks and system functions: test mapping 320/320 ( 100.00% ), execution confirmed 196/320 ( 61.25% ), execution confirmed without Ghost 134/320 ( 41.88% ), interpretation pending 0 rows.
-- 21 Input/output system tasks and system functions: test mapping 383/383 ( 100.00% ), execution confirmed 275/383 ( 71.80% ), execution confirmed without Ghost 230/383 ( 60.05% ), interpretation pending 0 rows.
+- 3 Design and verification building blocks: test mapping 146/146 ( 100.00% ), execution confirmed 120/146 ( 82.19% ), execution confirmed without Ghost 113/146 ( 77.40% ), interpretation pending 0 rows.
+- 4 Scheduling semantics: test mapping 107/107 ( 100.00% ), execution confirmed 91/107 ( 85.05% ), execution confirmed without Ghost 62/107 ( 57.94% ), interpretation pending 0 rows.
+- 5 Lexical conventions: test mapping 155/155 ( 100.00% ), execution confirmed 132/155 ( 85.16% ), execution confirmed without Ghost 123/155 ( 79.35% ), interpretation pending 0 rows.
+- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 585/720 ( 81.25% ), execution confirmed without Ghost 464/720 ( 64.44% ), interpretation pending 0 rows.
+- 7 Aggregate data types: test mapping 347/347 ( 100.00% ), execution confirmed 273/347 ( 78.67% ), execution confirmed without Ghost 182/347 ( 52.45% ), interpretation pending 0 rows.
+- 8 Classes: test mapping 255/255 ( 100.00% ), execution confirmed 153/255 ( 60.00% ), execution confirmed without Ghost 117/255 ( 45.88% ), interpretation pending 0 rows.
+- 9 Processes: test mapping 192/192 ( 100.00% ), execution confirmed 163/192 ( 84.90% ), execution confirmed without Ghost 112/192 ( 58.33% ), interpretation pending 0 rows.
+- 10 Assignment statements: test mapping 156/156 ( 100.00% ), execution confirmed 114/156 ( 73.08% ), execution confirmed without Ghost 70/156 ( 44.87% ), interpretation pending 0 rows.
+- 11 Operators and expressions: test mapping 459/459 ( 100.00% ), execution confirmed 418/459 ( 91.07% ), execution confirmed without Ghost 352/459 ( 76.69% ), interpretation pending 0 rows.
+- 12 Procedural programming statements: test mapping 115/115 ( 100.00% ), execution confirmed 96/115 ( 83.48% ), execution confirmed without Ghost 52/115 ( 45.22% ), interpretation pending 0 rows.
+- 13 Tasks and functions (subroutines): test mapping 124/124 ( 100.00% ), execution confirmed 79/124 ( 63.71% ), execution confirmed without Ghost 64/124 ( 51.61% ), interpretation pending 0 rows.
+- 14 Clocking blocks: test mapping 87/87 ( 100.00% ), execution confirmed 67/87 ( 77.01% ), execution confirmed without Ghost 52/87 ( 59.77% ), interpretation pending 0 rows.
+- 15 Interprocess synchronization and communication: test mapping 88/88 ( 100.00% ), execution confirmed 78/88 ( 88.64% ), execution confirmed without Ghost 49/88 ( 55.68% ), interpretation pending 0 rows.
+- 16 Assertions: test mapping 557/557 ( 100.00% ), execution confirmed 406/557 ( 72.89% ), execution confirmed without Ghost 75/557 ( 13.46% ), interpretation pending 0 rows.
+- 17 Checkers: test mapping 81/81 ( 100.00% ), execution confirmed 50/81 ( 61.73% ), execution confirmed without Ghost 9/81 ( 11.11% ), interpretation pending 0 rows.
+- 18 Constrained random value generation: test mapping 323/323 ( 100.00% ), execution confirmed 257/323 ( 79.57% ), execution confirmed without Ghost 139/323 ( 43.03% ), interpretation pending 0 rows.
+- 19 Functional coverage: test mapping 276/276 ( 100.00% ), execution confirmed 215/276 ( 77.90% ), execution confirmed without Ghost 36/276 ( 13.04% ), interpretation pending 0 rows.
+- 20 Utility system tasks and system functions: test mapping 320/320 ( 100.00% ), execution confirmed 300/320 ( 93.75% ), execution confirmed without Ghost 134/320 ( 41.88% ), interpretation pending 0 rows.
+- 21 Input/output system tasks and system functions: test mapping 383/383 ( 100.00% ), execution confirmed 360/383 ( 93.99% ), execution confirmed without Ghost 230/383 ( 60.05% ), interpretation pending 0 rows.
 - 22 Compiler directives: test mapping 363/363 ( 100.00% ), execution confirmed 77/363 ( 21.21% ), execution confirmed without Ghost 74/363 ( 20.39% ), interpretation pending 0 rows.
-- 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 188/260 ( 72.31% ), execution confirmed without Ghost 102/260 ( 39.23% ), interpretation pending 0 rows.
+- 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 197/260 ( 75.77% ), execution confirmed without Ghost 102/260 ( 39.23% ), interpretation pending 0 rows.
 - 24 Programs: test mapping 29/29 ( 100.00% ), execution confirmed 19/29 ( 65.52% ), execution confirmed without Ghost 6/29 ( 20.69% ), interpretation pending 0 rows.
-- 25 Interfaces: test mapping 63/63 ( 100.00% ), execution confirmed 25/63 ( 39.68% ), execution confirmed without Ghost 22/63 ( 34.92% ), interpretation pending 0 rows.
-- 26 Packages: test mapping 44/44 ( 100.00% ), execution confirmed 25/44 ( 56.82% ), execution confirmed without Ghost 24/44 ( 54.55% ), interpretation pending 0 rows.
-- 27 Generate constructs: test mapping 32/32 ( 100.00% ), execution confirmed 14/32 ( 43.75% ), execution confirmed without Ghost 14/32 ( 43.75% ), interpretation pending 0 rows.
-- 28 Gate-level and switch-level modeling: test mapping 384/384 ( 100.00% ), execution confirmed 364/384 ( 94.79% ), execution confirmed without Ghost 344/384 ( 89.58% ), interpretation pending 0 rows.
-- 29 User-defined primitives: test mapping 52/52 ( 100.00% ), execution confirmed 33/52 ( 63.46% ), execution confirmed without Ghost 30/52 ( 57.69% ), interpretation pending 0 rows.
-- 30 Specify blocks: test mapping 157/157 ( 100.00% ), execution confirmed 137/157 ( 87.26% ), execution confirmed without Ghost 110/157 ( 70.06% ), interpretation pending 0 rows.
-- 31 Timing checks: test mapping 180/180 ( 100.00% ), execution confirmed 148/180 ( 82.22% ), execution confirmed without Ghost 11/180 ( 6.11% ), interpretation pending 0 rows.
-- 32 Backannotation using the standard delay format: test mapping 131/131 ( 100.00% ), execution confirmed 118/131 ( 90.08% ), execution confirmed without Ghost 67/131 ( 51.15% ), interpretation pending 0 rows.
-- 33 Configuring the contents of a design: test mapping 62/63 ( 98.41% ), execution confirmed 24/63 ( 38.10% ), execution confirmed without Ghost 7/63 ( 11.11% ), interpretation pending 1 rows.
+- 25 Interfaces: test mapping 63/63 ( 100.00% ), execution confirmed 33/63 ( 52.38% ), execution confirmed without Ghost 22/63 ( 34.92% ), interpretation pending 0 rows.
+- 26 Packages: test mapping 44/44 ( 100.00% ), execution confirmed 26/44 ( 59.09% ), execution confirmed without Ghost 24/44 ( 54.55% ), interpretation pending 0 rows.
+- 27 Generate constructs: test mapping 32/32 ( 100.00% ), execution confirmed 16/32 ( 50.00% ), execution confirmed without Ghost 14/32 ( 43.75% ), interpretation pending 0 rows.
+- 28 Gate-level and switch-level modeling: test mapping 384/384 ( 100.00% ), execution confirmed 370/384 ( 96.35% ), execution confirmed without Ghost 344/384 ( 89.58% ), interpretation pending 0 rows.
+- 29 User-defined primitives: test mapping 52/52 ( 100.00% ), execution confirmed 34/52 ( 65.38% ), execution confirmed without Ghost 30/52 ( 57.69% ), interpretation pending 0 rows.
+- 30 Specify blocks: test mapping 157/157 ( 100.00% ), execution confirmed 139/157 ( 88.54% ), execution confirmed without Ghost 110/157 ( 70.06% ), interpretation pending 0 rows.
+- 31 Timing checks: test mapping 180/180 ( 100.00% ), execution confirmed 163/180 ( 90.56% ), execution confirmed without Ghost 11/180 ( 6.11% ), interpretation pending 0 rows.
+- 32 Backannotation using the standard delay format: test mapping 131/131 ( 100.00% ), execution confirmed 131/131 ( 100.00% ), execution confirmed without Ghost 67/131 ( 51.15% ), interpretation pending 0 rows.
+- 33 Configuring the contents of a design: test mapping 62/63 ( 98.41% ), execution confirmed 27/63 ( 42.86% ), execution confirmed without Ghost 7/63 ( 11.11% ), interpretation pending 1 rows.
 - 34 Protected envelopes: test mapping 214/214 ( 100.00% ), execution confirmed 5/214 ( 2.34% ), execution confirmed without Ghost 5/214 ( 2.34% ), interpretation pending 0 rows.
-- 35 Direct programming interface: test mapping 143/143 ( 100.00% ), execution confirmed 95/143 ( 66.43% ), execution confirmed without Ghost 82/143 ( 57.34% ), interpretation pending 0 rows.
-- 36 Programming language interface ( PLI / VPI ) overview: test mapping 163/163 ( 100.00% ), execution confirmed 57/163 ( 34.97% ), execution confirmed without Ghost 43/163 ( 26.38% ), interpretation pending 0 rows.
-- 37 VPI object model diagrams: test mapping 1753/1757 ( 99.77% ), execution confirmed 109/1757 ( 6.20% ), execution confirmed without Ghost 74/1757 ( 4.21% ), interpretation pending 4 rows.
-- 38 VPI routine definitions: test mapping 348/348 ( 100.00% ), execution confirmed 197/348 ( 56.61% ), execution confirmed without Ghost 150/348 ( 43.10% ), interpretation pending 0 rows.
-- 39 Assertion API : test mapping 95/95 ( 100.00% ), execution confirmed 6/95 ( 6.32% ), execution confirmed without Ghost 2/95 ( 2.11% ), interpretation pending 0 rows.
-- 40 Code coverage control and API : test mapping 128/128 ( 100.00% ), execution confirmed 62/128 ( 48.44% ), execution confirmed without Ghost 34/128 ( 26.56% ), interpretation pending 0 rows.
+- 35 Direct programming interface: test mapping 143/143 ( 100.00% ), execution confirmed 111/143 ( 77.62% ), execution confirmed without Ghost 82/143 ( 57.34% ), interpretation pending 0 rows.
+- 36 Programming language interface ( PLI / VPI ) overview: test mapping 163/163 ( 100.00% ), execution confirmed 147/163 ( 90.18% ), execution confirmed without Ghost 43/163 ( 26.38% ), interpretation pending 0 rows.
+- 37 VPI object model diagrams: test mapping 1753/1757 ( 99.77% ), execution confirmed 1723/1757 ( 98.06% ), execution confirmed without Ghost 74/1757 ( 4.21% ), interpretation pending 4 rows.
+- 38 VPI routine definitions: test mapping 348/348 ( 100.00% ), execution confirmed 326/348 ( 93.68% ), execution confirmed without Ghost 150/348 ( 43.10% ), interpretation pending 0 rows.
+- 39 Assertion API : test mapping 95/95 ( 100.00% ), execution confirmed 95/95 ( 100.00% ), execution confirmed without Ghost 2/95 ( 2.11% ), interpretation pending 0 rows.
+- 40 Code coverage control and API : test mapping 128/128 ( 100.00% ), execution confirmed 126/128 ( 98.44% ), execution confirmed without Ghost 34/128 ( 26.56% ), interpretation pending 0 rows.
 - 41 Data read API : test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
-- A Formal syntax: test mapping 811/811 ( 100.00% ), execution confirmed 729/811 ( 89.89% ), execution confirmed without Ghost 544/811 ( 67.08% ), interpretation pending 0 rows.
+- A Formal syntax: test mapping 811/811 ( 100.00% ), execution confirmed 803/811 ( 99.01% ), execution confirmed without Ghost 544/811 ( 67.08% ), interpretation pending 0 rows.
 - B Keywords: test mapping 248/248 ( 100.00% ), execution confirmed 0/248 ( 0.00% ), execution confirmed without Ghost 0/248 ( 0.00% ), interpretation pending 0 rows.
-- C Deprecation: test mapping 20/20 ( 100.00% ), execution confirmed 14/20 ( 70.00% ), execution confirmed without Ghost 11/20 ( 55.00% ), interpretation pending 0 rows.
+- C Deprecation: test mapping 20/20 ( 100.00% ), execution confirmed 17/20 ( 85.00% ), execution confirmed without Ghost 11/20 ( 55.00% ), interpretation pending 0 rows.
 - D Optional system tasks and system functions: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
 - E Optional compiler directives: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
 - F Formal semantics of concurrent assertions: test mapping 253/253 ( 100.00% ), execution confirmed 0/253 ( 0.00% ), execution confirmed without Ghost 0/253 ( 0.00% ), interpretation pending 0 rows.
-- G Std package: test mapping 32/32 ( 100.00% ), execution confirmed 25/32 ( 78.12% ), execution confirmed without Ghost 20/32 ( 62.50% ), interpretation pending 0 rows.
-- H DPI C layer: test mapping 223/223 ( 100.00% ), execution confirmed 178/223 ( 79.82% ), execution confirmed without Ghost 137/223 ( 61.43% ), interpretation pending 0 rows.
-- I svdpi.h : test mapping 147/147 ( 100.00% ), execution confirmed 120/147 ( 81.63% ), execution confirmed without Ghost 115/147 ( 78.23% ), interpretation pending 0 rows.
+- G Std package: test mapping 32/32 ( 100.00% ), execution confirmed 30/32 ( 93.75% ), execution confirmed without Ghost 20/32 ( 62.50% ), interpretation pending 0 rows.
+- H DPI C layer: test mapping 223/223 ( 100.00% ), execution confirmed 210/223 ( 94.17% ), execution confirmed without Ghost 137/223 ( 61.43% ), interpretation pending 0 rows.
+- I svdpi.h : test mapping 147/147 ( 100.00% ), execution confirmed 144/147 ( 97.96% ), execution confirmed without Ghost 115/147 ( 78.23% ), interpretation pending 0 rows.
 - J Inclusion of foreign language code: test mapping 16/16 ( 100.00% ), execution confirmed 1/16 ( 6.25% ), execution confirmed without Ghost 1/16 ( 6.25% ), interpretation pending 0 rows.
-- K vpi_user.h : test mapping 544/544 ( 100.00% ), execution confirmed 542/544 ( 99.63% ), execution confirmed without Ghost 542/544 ( 99.63% ), interpretation pending 0 rows.
-- L vpi_compatibility.h : test mapping 88/88 ( 100.00% ), execution confirmed 0/88 ( 0.00% ), execution confirmed without Ghost 0/88 ( 0.00% ), interpretation pending 0 rows.
-- M sv_vpi_user.h : test mapping 412/412 ( 100.00% ), execution confirmed 408/412 ( 99.03% ), execution confirmed without Ghost 408/412 ( 99.03% ), interpretation pending 0 rows.
+- K vpi_user.h : test mapping 544/544 ( 100.00% ), execution confirmed 543/544 ( 99.82% ), execution confirmed without Ghost 542/544 ( 99.63% ), interpretation pending 0 rows.
+- L vpi_compatibility.h : test mapping 88/88 ( 100.00% ), execution confirmed 86/88 ( 97.73% ), execution confirmed without Ghost 0/88 ( 0.00% ), interpretation pending 0 rows.
+- M sv_vpi_user.h : test mapping 412/412 ( 100.00% ), execution confirmed 411/412 ( 99.76% ), execution confirmed without Ghost 408/412 ( 99.03% ), interpretation pending 0 rows.
 - N Algorithm for probabilistic distribution functions: test mapping 39/39 ( 100.00% ), execution confirmed 37/39 ( 94.87% ), execution confirmed without Ghost 37/39 ( 94.87% ), interpretation pending 0 rows.
 - O Encryption/decryption flow: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.
 - P Glossary: test mapping no registered items, execution confirmed no registered items, execution confirmed without Ghost no registered items, interpretation pending 0 rows.

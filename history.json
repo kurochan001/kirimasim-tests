@@ -75302,6 +75302,1823 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-12-17T04:16:37Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230",
+   "tests": 23135,
+   "chapters": {
+    "10": 1350,
+    "11": 3768,
+    "12": 440,
+    "13": 812,
+    "14": 205,
+    "15": 218,
+    "16": 888,
+    "17": 142,
+    "18": 303,
+    "19": 260,
+    "20": 1091,
+    "21": 1294,
+    "22": 1332,
+    "23": 624,
+    "24": 235,
+    "25": 289,
+    "26": 273,
+    "27": 295,
+    "28": 423,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 94,
+    "32": 83,
+    "33": 112,
+    "34": 59,
+    "35": 488,
+    "36": 105,
+    "37": 304,
+    "38": 278,
+    "39": 51,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1877,
+    "7": 2565,
+    "8": 648,
+    "9": 775
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f)",
+     "counts": {
+      "pass": 12813,
+      "fail": 21,
+      "known": 10029,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       447,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       1031,
+       1877
+      ],
+      "7": [
+       866,
+       2565
+      ],
+      "8": [
+       420,
+       648
+      ],
+      "9": [
+       661,
+       775
+      ],
+      "10": [
+       693,
+       1350
+      ],
+      "11": [
+       2636,
+       3768
+      ],
+      "12": [
+       233,
+       440
+      ],
+      "13": [
+       484,
+       812
+      ],
+      "14": [
+       27,
+       205
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       159,
+       616
+      ],
+      "17": [
+       1,
+       142
+      ],
+      "18": [
+       66,
+       303
+      ],
+      "19": [
+       84,
+       260
+      ],
+      "20": [
+       605,
+       1091
+      ],
+      "21": [
+       848,
+       1294
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       396,
+       624
+      ],
+      "24": [
+       47,
+       235
+      ],
+      "25": [
+       144,
+       289
+      ],
+      "26": [
+       104,
+       273
+      ],
+      "27": [
+       245,
+       295
+      ],
+      "28": [
+       339,
+       423
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       40,
+       74
+      ],
+      "31": [
+       28,
+       94
+      ],
+      "32": [
+       28,
+       83
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       488
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       304
+      ],
+      "38": [
+       75,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 82,
+      "failing": 0,
+      "passing_tests": [
+       "ch7/test_assoc_next",
+       "ch7/test_assoc_prev",
+       "ch7/test_illegal_assoc_array_reverse",
+       "ch7/test_illegal_assoc_array_rsort",
+       "ch7/test_illegal_assoc_array_shuffle",
+       "ch7/test_illegal_assoc_array_sort",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_narrow",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_widen",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_widen",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_narrow",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_widen",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_widen",
+       "gen/ch7/test_gen_array_reduce_33_queue_signed_known_narrow",
+       "gen/ch7/test_gen_array_reduce_33_queue_signed_known_widen",
+       "gen/ch7/test_gen_array_reduce_33_queue_signed_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_33_queue_signed_xz_widen",
+       "gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_narrow",
+       "gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_widen",
+       "gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_widen",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_narrow",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_widen",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_widen",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_narrow",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_widen",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_widen",
+       "gen/ch7/test_gen_array_reduce_65_queue_signed_known_narrow",
+       "gen/ch7/test_gen_array_reduce_65_queue_signed_known_widen",
+       "gen/ch7/test_gen_array_reduce_65_queue_signed_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_65_queue_signed_xz_widen",
+       "gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_narrow",
+       "gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_widen",
+       "gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_widen",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_narrow",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_widen",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_widen",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_narrow",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_widen",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_widen",
+       "gen/ch7/test_gen_array_reduce_9_queue_signed_known_narrow",
+       "gen/ch7/test_gen_array_reduce_9_queue_signed_known_widen",
+       "gen/ch7/test_gen_array_reduce_9_queue_signed_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_9_queue_signed_xz_widen",
+       "gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_narrow",
+       "gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_widen",
+       "gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_narrow",
+       "gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_widen",
+       "gen/ch7/test_gen_cross_method_w129_b_u_d_and_widen_known",
+       "gen/ch7/test_gen_cross_method_w129_l_s_q_xor_int_high_z",
+       "gen/ch7/test_gen_cross_method_w1_b_u_d_product_integer_high_z",
+       "gen/ch7/test_gen_cross_method_w1_l_u_d_sum_widen_high_z",
+       "gen/ch7/test_gen_cross_method_w1_l_u_q_sum_widen_known",
+       "gen/ch7/test_gen_cross_method_w32_b_u_d_and_integer_known",
+       "gen/ch7/test_gen_cross_method_w32_b_u_d_or_integer_high_x",
+       "gen/ch7/test_gen_cross_method_w32_b_u_d_or_widen_high_x",
+       "gen/ch7/test_gen_cross_method_w32_b_u_d_xor_widen_high_z",
+       "gen/ch7/test_gen_cross_method_w33_b_s_q_product_int_high_z",
+       "gen/ch7/test_gen_cross_method_w33_b_u_d_and_int_high_x",
+       "gen/ch7/test_gen_cross_method_w33_b_u_d_product_int_known",
+       "gen/ch7/test_gen_cross_method_w33_b_u_d_xor_integer_known",
+       "gen/ch7/test_gen_cross_method_w33_b_u_q_and_widen_high_x",
+       "gen/ch7/test_gen_cross_method_w33_b_u_q_product_widen_known",
+       "gen/ch7/test_gen_cross_method_w33_b_u_q_sum_integer_high_z",
+       "gen/ch7/test_gen_cross_method_w64_b_u_d_xor_int_high_x",
+       "gen/ch7/test_gen_cross_method_w64_b_u_q_and_int_high_z",
+       "gen/ch7/test_gen_cross_method_w64_b_u_q_and_integer_known",
+       "gen/ch7/test_gen_cross_method_w64_b_u_q_or_integer_high_x",
+       "gen/ch7/test_gen_cross_method_w64_b_u_q_or_widen_high_z",
+       "gen/ch7/test_gen_cross_method_w64_l_u_d_or_int_known",
+       "gen/ch7/test_gen_cross_method_w64_l_u_q_product_integer_high_z",
+       "gen/ch7/test_gen_cross_method_w65_b_u_d_product_widen_high_x",
+       "gen/ch7/test_gen_cross_method_w65_b_u_q_or_int_known",
+       "gen/ch7/test_gen_cross_method_w65_b_u_q_sum_int_high_x",
+       "gen/ch7/test_gen_cross_method_w65_b_u_q_xor_integer_high_x",
+       "gen/ch7/test_gen_cross_method_w65_b_u_q_xor_widen_known"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 12813,
+       "fail": 22,
+       "known": 10027,
+       "unsupported": 1,
+       "not_run": 0
+      },
+      "numerator": 12813,
+      "denominator": 22863,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [],
+      "raw_not_applicable_present": 0,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-648-g53dea66a",
+     "counts": {
+      "pass": 11824,
+      "fail": 30,
+      "known": 11009,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       73,
+       166
+      ],
+      "4": [
+       400,
+       487
+      ],
+      "5": [
+       426,
+       533
+      ],
+      "6": [
+       1094,
+       1877
+      ],
+      "7": [
+       1239,
+       2565
+      ],
+      "8": [
+       496,
+       648
+      ],
+      "9": [
+       327,
+       775
+      ],
+      "10": [
+       474,
+       1350
+      ],
+      "11": [
+       1733,
+       3768
+      ],
+      "12": [
+       263,
+       440
+      ],
+      "13": [
+       566,
+       812
+      ],
+      "14": [
+       159,
+       205
+      ],
+      "15": [
+       84,
+       218
+      ],
+      "16": [
+       260,
+       616
+      ],
+      "17": [
+       67,
+       142
+      ],
+      "18": [
+       181,
+       303
+      ],
+      "19": [
+       129,
+       260
+      ],
+      "20": [
+       659,
+       1091
+      ],
+      "21": [
+       605,
+       1294
+      ],
+      "22": [
+       1259,
+       1332
+      ],
+      "23": [
+       258,
+       624
+      ],
+      "24": [
+       89,
+       235
+      ],
+      "25": [
+       180,
+       289
+      ],
+      "26": [
+       155,
+       273
+      ],
+      "27": [
+       162,
+       295
+      ],
+      "28": [
+       90,
+       423
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       19,
+       94
+      ],
+      "32": [
+       0,
+       83
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       231,
+       488
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       304
+      ],
+      "38": [
+       24,
+       278
+      ],
+      "39": [
+       1,
+       51
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 4,
+      "failing": 0,
+      "passing_tests": [
+       "ch24/test_program_exit_in_task",
+       "ch7/test_assoc_integral_index_cast_context",
+       "ch7/test_illegal_integral_index_with_real",
+       "ch7/test_illegal_integral_index_with_shortreal"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 11824,
+       "fail": 32,
+       "known": 11006,
+       "unsupported": 0,
+       "not_run": 0
+      },
+      "numerator": 11824,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0",
+     "counts": {
+      "pass": 19174,
+      "fail": 10,
+      "known": 1,
+      "unsupported": 3678
+     },
+     "chapters": {
+      "3": [
+       150,
+       166
+      ],
+      "4": [
+       470,
+       487
+      ],
+      "5": [
+       519,
+       533
+      ],
+      "6": [
+       1598,
+       1877
+      ],
+      "7": [
+       1969,
+       2565
+      ],
+      "8": [
+       608,
+       648
+      ],
+      "9": [
+       749,
+       775
+      ],
+      "10": [
+       1008,
+       1350
+      ],
+      "11": [
+       3548,
+       3768
+      ],
+      "12": [
+       361,
+       440
+      ],
+      "13": [
+       805,
+       812
+      ],
+      "14": [
+       184,
+       205
+      ],
+      "15": [
+       142,
+       218
+      ],
+      "16": [
+       425,
+       616
+      ],
+      "17": [
+       54,
+       142
+      ],
+      "18": [
+       213,
+       303
+      ],
+      "19": [
+       216,
+       260
+      ],
+      "20": [
+       1015,
+       1091
+      ],
+      "21": [
+       1249,
+       1294
+      ],
+      "22": [
+       1325,
+       1332
+      ],
+      "23": [
+       535,
+       624
+      ],
+      "24": [
+       228,
+       235
+      ],
+      "25": [
+       277,
+       289
+      ],
+      "26": [
+       269,
+       273
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       402,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       72,
+       74
+      ],
+      "31": [
+       86,
+       94
+      ],
+      "32": [
+       76,
+       83
+      ],
+      "33": [
+       92,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       23,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 0,
+      "failing": 0,
+      "passing_tests": [],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 19174,
+       "fail": 10,
+       "known": 0,
+       "unsupported": 3678,
+       "not_run": 0
+      },
+      "numerator": 19174,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "unsupported"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "unsupported"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit 08247b1e86b3)",
+     "counts": {
+      "pass": 19712,
+      "fail": 1047,
+      "known": 0,
+      "unsupported": 2104
+     },
+     "chapters": {
+      "3": [
+       132,
+       166
+      ],
+      "4": [
+       365,
+       487
+      ],
+      "5": [
+       521,
+       533
+      ],
+      "6": [
+       1801,
+       1877
+      ],
+      "7": [
+       2370,
+       2565
+      ],
+      "8": [
+       631,
+       648
+      ],
+      "9": [
+       753,
+       775
+      ],
+      "10": [
+       1320,
+       1350
+      ],
+      "11": [
+       3625,
+       3768
+      ],
+      "12": [
+       429,
+       440
+      ],
+      "13": [
+       805,
+       812
+      ],
+      "14": [
+       189,
+       205
+      ],
+      "15": [
+       208,
+       218
+      ],
+      "16": [
+       389,
+       616
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       254,
+       303
+      ],
+      "19": [
+       217,
+       260
+      ],
+      "20": [
+       1024,
+       1091
+      ],
+      "21": [
+       1074,
+       1294
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       567,
+       624
+      ],
+      "24": [
+       226,
+       235
+      ],
+      "25": [
+       270,
+       289
+      ],
+      "26": [
+       264,
+       273
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       167,
+       423
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       12,
+       94
+      ],
+      "32": [
+       0,
+       83
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       296,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 0,
+      "failing": 0,
+      "passing_tests": [],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 19712,
+       "fail": 1046,
+       "known": 0,
+       "unsupported": 2104,
+       "not_run": 0
+      },
+      "numerator": 19712,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "unsupported"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "unsupported"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "ghost": {
+     "name": "Ghost",
+     "version": "private build 42fc46c84e5e",
+     "counts": {
+      "pass": 22855,
+      "fail": 5,
+      "known": 2,
+      "unsupported": 1
+     },
+     "special_results": {
+      "ch37/test_vpi_program_array_interface_port_relation": "contested",
+      "ch37/test_vpi_program_scalar_interface_port_relation": "contested",
+      "ch5/test_tool_system_function_raw_simulation_time": "not_applicable"
+     },
+     "chapters": {
+      "3": [
+       166,
+       166
+      ],
+      "4": [
+       487,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1877,
+       1877
+      ],
+      "7": [
+       2565,
+       2565
+      ],
+      "8": [
+       648,
+       648
+      ],
+      "9": [
+       775,
+       775
+      ],
+      "10": [
+       1350,
+       1350
+      ],
+      "11": [
+       3768,
+       3768
+      ],
+      "12": [
+       440,
+       440
+      ],
+      "13": [
+       812,
+       812
+      ],
+      "14": [
+       205,
+       205
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       616,
+       616
+      ],
+      "17": [
+       142,
+       142
+      ],
+      "18": [
+       303,
+       303
+      ],
+      "19": [
+       260,
+       260
+      ],
+      "20": [
+       1091,
+       1091
+      ],
+      "21": [
+       1294,
+       1294
+      ],
+      "22": [
+       1332,
+       1332
+      ],
+      "23": [
+       624,
+       624
+      ],
+      "24": [
+       235,
+       235
+      ],
+      "25": [
+       289,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       295,
+       295
+      ],
+      "28": [
+       423,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       74,
+       74
+      ],
+      "31": [
+       90,
+       94
+      ],
+      "32": [
+       82,
+       83
+      ],
+      "33": [
+       112,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       488,
+       488
+      ],
+      "36": [
+       105,
+       105
+      ],
+      "37": [
+       302,
+       304
+      ],
+      "38": [
+       278,
+       278
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       46,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 11,
+      "failing": 0,
+      "passing_tests": [
+       "ch10/test_continuous_strength_on_individual_net_bits",
+       "ch18/test_constraint_block_all_forms",
+       "ch30/test_global_pulse_limit_sources",
+       "ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions",
+       "ch32/test_sdf_backannotates_all_timing_values",
+       "ch32/test_sdf_label_recomputes_delay_expression",
+       "ch32/test_sdf_label_specparam",
+       "ch32/test_sdf_pathpulse_constructs",
+       "ch32/test_sdf_pulse_limit_defaults_and_preserve",
+       "ch6/test_parameter_and_specparam_override_mechanisms",
+       "gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 22857,
+       "fail": 5,
+       "known": 0,
+       "unsupported": 0,
+       "not_run": 0
+      },
+      "numerator": 22857,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "observed",
+        "profile": "O",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "observed",
+        "profile": "O",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "pass",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "pass",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "xezim": {
+     "name": "Xezim",
+     "version": "xezim version 0.11.7 (commit ee0dc470f244)",
+     "counts": {
+      "pass": 17173,
+      "fail": 5658,
+      "known": 0,
+      "unsupported": 32
+     },
+     "chapters": {
+      "3": [
+       109,
+       166
+      ],
+      "4": [
+       460,
+       487
+      ],
+      "5": [
+       498,
+       533
+      ],
+      "6": [
+       1488,
+       1877
+      ],
+      "7": [
+       2360,
+       2565
+      ],
+      "8": [
+       365,
+       648
+      ],
+      "9": [
+       697,
+       775
+      ],
+      "10": [
+       1135,
+       1350
+      ],
+      "11": [
+       3322,
+       3768
+      ],
+      "12": [
+       294,
+       440
+      ],
+      "13": [
+       594,
+       812
+      ],
+      "14": [
+       144,
+       205
+      ],
+      "15": [
+       161,
+       218
+      ],
+      "16": [
+       222,
+       616
+      ],
+      "17": [
+       45,
+       142
+      ],
+      "18": [
+       171,
+       303
+      ],
+      "19": [
+       109,
+       260
+      ],
+      "20": [
+       977,
+       1091
+      ],
+      "21": [
+       859,
+       1294
+      ],
+      "22": [
+       1298,
+       1332
+      ],
+      "23": [
+       357,
+       624
+      ],
+      "24": [
+       72,
+       235
+      ],
+      "25": [
+       206,
+       289
+      ],
+      "26": [
+       149,
+       273
+      ],
+      "27": [
+       194,
+       295
+      ],
+      "28": [
+       248,
+       423
+      ],
+      "29": [
+       48,
+       148
+      ],
+      "30": [
+       29,
+       74
+      ],
+      "31": [
+       44,
+       94
+      ],
+      "32": [
+       46,
+       83
+      ],
+      "33": [
+       18,
+       112
+      ],
+      "34": [
+       53,
+       59
+      ],
+      "35": [
+       120,
+       488
+      ],
+      "36": [
+       37,
+       105
+      ],
+      "37": [
+       35,
+       304
+      ],
+      "38": [
+       181,
+       278
+      ],
+      "39": [
+       8,
+       51
+      ],
+      "40": [
+       20,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 2,
+      "failing": 72,
+      "passing_tests": [
+       "ch16/test_clocking_block_assertions",
+       "ch32/test_sdf_netdelay_port_interconnect"
+      ],
+      "failing_tests": [
+       [
+        "gen/ch27/test_gen_cross_genloop_129_bit_known_while_break_tail_if_up_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=0 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_129_bit_x_for_break_tail_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_129_bit_z_for_continue_head_if_down_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=3 right=3 guard=10101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_129_logic_known_for_break_middle_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_129_logic_x_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_129_logic_z_repeat_continue_miss_case_down_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=3 right=1 guard=10101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_1_bit_known_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_1_bit_x_for_break_tail_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_1_bit_z_while_break_miss_if_up_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=0 guard=1 checksum=0 runs=0 d...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_1_logic_known_repeat_break_middle_if_down_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=3 right=1 guard=1 checksum=0 runs=0 do...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_1_logic_x_while_continue_head_case_down_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=3 right=3 guard=1 checksum=0 runs=0 do...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_1_logic_z_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_32_bit_known_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_32_bit_x_repeat_break_miss_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_32_bit_z_while_break_head_case_up_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=0 guard=10101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_32_logic_known_for_continue_tail_case_down_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=3 right=1 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_32_logic_x_repeat_break_head_if_down_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=3 right=3 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_32_logic_z_for_continue_middle_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_33_bit_known_for_break_miss_if_down_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=3 right=1 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_33_bit_x_while_continue_tail_if_down_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=3 right=3 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_33_bit_z_repeat_break_tail_case_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_33_logic_known_repeat_continue_head_if_up_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=0 guard=10101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_33_logic_x_for_break_middle_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_33_logic_z_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_64_bit_known_while_continue_middle_if_up_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=0 guard=10101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_64_bit_x_while_continue_miss_if_down_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=3 right=1 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_64_bit_z_for_break_middle_case_down_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=3 right=3 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_64_logic_known_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_64_logic_x_repeat_continue_middle_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_64_logic_z_for_break_tail_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_65_bit_known_for_continue_miss_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_65_bit_x_for_break_head_if_up_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=0 guard=10101010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_65_bit_z_repeat_continue_tail_case_down_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=3 right=3 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_65_logic_known_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_65_logic_x_while_break_middle_if_down_3",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=3 right=1 guard=101010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_genloop_65_logic_z_for_break_head_if_up_1",
+        "fail",
+        "output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_129_bit_s_case_explicit_function_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_129_bit_u_if_default_function_forward_known_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=3 right=2 bits=129 tag=1 data=101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_129_bit_u_if_explicit_task_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_129_logic_s_case_default_task_reverse_z_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=3 right=2 bits=129 tag=1 data=101010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_129_logic_u_if_default_function_forward_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_129_logic_u_if_default_function_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_1_bit_s_case_default_task_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_1_bit_s_case_explicit_function_forward_z_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=3 right=2 bits=1 tag=1 data=1 guard=0 ret=00000'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_1_bit_u_if_default_function_forward_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_1_logic_u_if_default_function_forward_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_1_logic_u_if_default_function_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_1_logic_u_if_explicit_function_reverse_z_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=3 right=2 bits=1 tag=1 data=1 guard=0 ret=00000'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_32_bit_s_case_explicit_function_forward_known_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=32 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_32_bit_u_case_default_function_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_32_bit_u_if_explicit_function_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_32_logic_s_if_default_task_reverse_known_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=32 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_32_logic_u_if_default_function_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_32_logic_u_if_default_function_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_33_bit_s_case_default_function_forward_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_33_bit_s_case_explicit_task_forward_z_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=33 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_33_bit_u_if_explicit_function_forward_x_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=33 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_reverse_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_64_bit_s_case_default_function_reverse_x_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=64 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_64_bit_s_if_explicit_function_forward_known_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=64 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_64_bit_u_if_default_task_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_64_logic_u_case_explicit_function_forward_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_64_logic_u_if_default_function_forward_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_64_logic_u_if_default_function_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_65_bit_s_case_default_task_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_65_bit_s_if_explicit_function_reverse_known_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=65 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_65_bit_u_case_default_function_forward_x_down",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=65 tag=1 data=1010101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_65_logic_u_if_default_function_forward_known_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_65_logic_u_if_default_function_forward_z_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'"
+       ],
+       [
+        "gen/ch27/test_gen_cross_gensub_65_logic_u_if_explicit_function_reverse_x_up",
+        "fail",
+        "output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'"
+       ]
+      ],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 17173,
+       "fail": 5658,
+       "known": 0,
+       "unsupported": 31,
+       "not_run": 0
+      },
+      "numerator": 17173,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "fail",
+        "reason": "unexpected interpretation observation",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "fail"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "unexpected interpretation observation",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "fail"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [],
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [],
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    }
+   }
   }
  ]
 }

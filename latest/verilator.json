@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-641-g4d361d7f",
- "time": "2026-12-16T11:11:38Z",
+ "version": "Verilator 5.055 devel rev v5.054-648-g53dea66a",
+ "time": "2026-12-17T04:16:37Z",
  "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49758407983",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -3514,7 +3514,7 @@
   "ch24/test_program_end_kills_descendants": "known",
   "ch24/test_program_exit": "known",
   "ch24/test_program_exit_from_fork": "known",
-  "ch24/test_program_exit_in_task": "known",
+  "ch24/test_program_exit_in_task": "pass",
   "ch24/test_program_final_after_initial_ends": "pass",
   "ch24/test_program_final_procedure": "pass",
   "ch24/test_program_hierarchical_reference_between_programs": "pass",
@@ -6503,7 +6503,7 @@
   "ch7/test_assoc_first_2": "pass",
   "ch7/test_assoc_foreach_struct_key": "pass",
   "ch7/test_assoc_int_key": "pass",
-  "ch7/test_assoc_integral_index_cast_context": "known",
+  "ch7/test_assoc_integral_index_cast_context": "pass",
   "ch7/test_assoc_invalid_keys_with_unknown_dynamic_array_elements": "known",
   "ch7/test_assoc_invalid_write_reports_diagnostic": "known",
   "ch7/test_assoc_key": "pass",
@@ -6646,8 +6646,8 @@
   "ch7/test_illegal_fixed_array_from_associative_array": "pass",
   "ch7/test_illegal_hard_packed_union_sizes": "pass",
   "ch7/test_illegal_int_packed_dimension": "pass",
-  "ch7/test_illegal_integral_index_with_real": "known",
-  "ch7/test_illegal_integral_index_with_shortreal": "known",
+  "ch7/test_illegal_integral_index_with_real": "pass",
+  "ch7/test_illegal_integral_index_with_shortreal": "pass",
   "ch7/test_illegal_iterator_argument_without_with": "pass",
   "ch7/test_illegal_map_assoc_result_to_other_index_type": "known",
   "ch7/test_illegal_map_int_elements_to_string_queue": "known",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 11820,
+   "pass": 11824,
    "fail": 32,
-   "known": 11010,
+   "known": 11006,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 11820,
+  "numerator": 11824,
   "denominator": 22862,
   "complete": true,
   "interpretation": {

@@ -1,52 +1,44 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1607-g4be3376a)",
-   "time": "2026-12-16T11:11:38Z",
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f)",
+   "time": "2026-12-17T04:16:37Z",
    "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-641-g4d361d7f",
-   "time": "2026-12-16T11:11:38Z",
+   "version": "Verilator 5.055 devel rev v5.054-648-g53dea66a",
+   "time": "2026-12-17T04:16:37Z",
    "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "kirimasim": {
-   "version": "kirimasim 0.6.2 (commit dd31846ae547), built with GNU 13.3.0",
-   "time": "2026-12-16T11:11:38Z",
+   "version": "kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0",
+   "time": "2026-12-17T04:16:37Z",
    "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "lyra": {
-   "version": "Lyra (commit fb43c14f14e4)",
-   "time": "2026-12-15T22:25:35Z",
-   "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
+   "version": "Lyra (commit 08247b1e86b3)",
+   "time": "2026-12-17T04:16:37Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "ghost": {
-   "version": "private build facfb7a0f1e8",
-   "time": "2026-12-15T22:25:35Z",
-   "suite_commit": "a4bfa4a9164fab3065cd6d406b4725b58adab9d2"
+   "version": "private build 42fc46c84e5e",
+   "time": "2026-12-17T04:16:37Z",
+   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   },
   "xezim": {
-   "version": "xezim version 0.11.7 (commit 5138a6c3f5f1)",
-   "time": "2026-12-16T11:11:38Z",
+   "version": "xezim version 0.11.7 (commit ee0dc470f244)",
+   "time": "2026-12-17T04:16:37Z",
    "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
   }
  },
  "candidates": {
   "spec_fail_all": [],
   "kirimasim_only": [
-   "ch30/test_global_pulse_limit_sources",
-   "ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions",
-   "ch32/test_sdf_pathpulse_constructs",
-   "ch32/test_sdf_pulse_limit_defaults_and_preserve",
    "ch32/test_sdf_rejects_pathpulse_inside_absolute"
   ],
   "spec_no_pass": [
-   "ch32/test_sdf_backannotates_all_timing_values",
-   "ch32/test_sdf_label_recomputes_delay_expression",
-   "ch32/test_sdf_label_specparam",
    "ch37/test_vpi_program_array_interface_port_relation",
-   "ch37/test_vpi_program_scalar_interface_port_relation",
-   "ch6/test_parameter_and_specparam_override_mechanisms"
+   "ch37/test_vpi_program_scalar_interface_port_relation"
   ],
   "oracle_ghost_lyra": []
  },
