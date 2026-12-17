@@ -16,12 +16,17 @@ SystemVerilog.
 
 ## Test progress
 
-[![Requirements with tests and Nightly execution evidence, plus simulator verdicts](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
+[![Nightly requirement coverage, six simulator results and normative test match rates](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
 
 This chart is regenerated on every published Nightly from that run's suite inventory, requirement coverage and simulator results. Missing simulator results are marked explicitly; older runs are not substituted. The publication time and suite commit in the chart identify the snapshot. Under each simulator's bar are its version, the commit it was built from (for Ghost, the hash of its private build) and the time its job wrote the results. [Nightly requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.en.md) · [Nightly results and workflow link](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [Saved execution evidence](docs/behavior-coverage-summary.en.md)
 
-This README describes the suite as it is now; records of earlier work and
-measurements are in the [history](docs/history.md).
+**Reading the chart.** The [2026-12-17 snapshot](docs/diagrams/suite-progress.en.svg) illustrates how the three denominators differ.
+
+- **Requirements.** Tests mapped to 12,327 of 12,332 requirements (99.96%). Passing evidence from this run confirmed 10,004 (81.12%). The [saved evidence report](docs/behavior-coverage-summary.en.md) draws on multiple runs.
+- **Simulation results.** Removing 272 formal-only tests from the 23,135 entries leaves 22,863. kirimasim `00e538d1` recorded 19,174 matches, 10 differences, one known difference and 3,678 unsupported cases.
+- **Normative test match rate.** Exclude two contested tests and tool-specific cases that do not apply, then add two independent VPI probes. For kirimasim this gives 19,174 / 22,862. [Results and breakdown for this run](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/README.md)
+
+Earlier work and measurements are in the [history](docs/history.md).
 The [document index](docs/README.md) links every guide, generated report and historical record in both languages.
 The Nightly runs all simulator, build and publication jobs on `main` every night. Its latest results are in the
 [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme), and the [Nightly guide](docs/nightly-results.en.md) explains how to read them.
@@ -41,8 +46,8 @@ format is that of
 [sv-tests](https://github.com/chipsalliance/sv-tests).
 
 Most simulation expectations follow simulator-independent standard rules.
-Tests of implementation-defined behavior state the assumed format explicitly;
-the two [FST header tests](docs/fst-tests-20261029.md) expect a design's `$dumpfile("wave.fst")` to select FST. kirimasim selects FST with the explicit `--wave=<file>.fst` option.
+Tests of implementation-defined behavior state the assumed format explicitly.
+The two [FST header tests](docs/fst-tests-20261029.md) call `$dumpfile("wave.fst")`. The kirimasim runner reads `:fst_file: wave.fst` and passes `--wave=wave.fst` to select FST output.
 The thirteen [waveform tests](docs/wave-tests-20261201.md) are also read back as a viewer reads them: `tools/run_wave.py` dumps each design as VCD and as FST and compares both files, read with wellen (the reader of the Surfer viewer), with one expected text.
 
 What sets the suite apart:
@@ -206,11 +211,16 @@ run retains all existing tests. Models cover value/type conversion, scheduling,
 argument and reference binding, scope and hierarchy, state retention and I/O.
 The selection plan does not change the whole-standard requirement denominator.
 
-The latest complete local run on kirimasim **`683c3126d60d`** covers 115 models and 4,583 selected cases.
-It records **4,343 pass, 232 unsupported and 8 fail**. [Saved run](coverage/interaction-results/full-20261206-kirimasim-683c3126.json)
-The Check and the Nightly run the generated cross tests with the rest of the fixed suite; the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) has the latest Nightly results.
-The eight failures are four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). Since this build runs cycle delays and synchronous drives, a new [cycle delay and synchronous drive model](docs/interaction-verification.en.md#cycle-delay-drive) was added; all 31 of its cases pass. [Follow-up record](docs/cross-verification-followup.en.md#cycle-delay-drive-20261206)
-The chapter CSVs use this single complete local run; formal confirmation is recorded separately.
+**Comparing the same 4,583 cases on kirimasim.** Each row counts test IDs from the [selection plan](coverage/interaction-summary/plan.json) in a single run. The last column counts models for which every selected case matched.
+
+| Run (JST) | kirimasim | Match | Differ | Unsupported | All selected cases passed |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [2026-12-16 local run](coverage/interaction-results/full-20261216-kirimasim-1980a56b-sdf.json) used by the chapter CSVs | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
+| [2026-12-17 Nightly](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/latest/kirimasim.json) on suite `08796c26` | `00e538d1f030` | 4,369 | 0 | 214 | 100 / 115 |
+
+The four config reset cases that differed on December 16 matched in the next day's Nightly. All ten differences in that full Nightly were outside this selection. The [Nightly interaction report](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) counts all available cases for each model, including those outside the focused selection.
+
+All 31 selected cases for [cycle delays and synchronous drives](docs/interaction-verification.en.md#cycle-delay-drive) matched in the December 17 Nightly. See the [December 6 analysis](docs/cross-verification-followup.en.md#cycle-delay-drive-20261206) for the original test design.
 
 Named events and loop transfers (Chapters 12×15) select 36 of 2,016 legal representative combinations.
 Check same-slot registration, blocking/NBA triggers and break/continue through received words, retention and loop completion.
@@ -269,13 +279,13 @@ Package variables and NBA (Chapters 10×26) select 36 of 1,296 legal combination
 
 Enums and generate (Chapters 6×27) select 36 of 1,056 legal combinations, checking per-element width/signedness/tables, next/prev navigation and held copies. All 36 pass on kirimasim. Both fixed Verilator seeds record 18 pass and 18 known results; fixed Icarus records 36 known. See [design, independent checks and limits](docs/interaction-verification.en.md#generated-enum-navigation).
 
-Clocking inputs and named-event waiters (Chapters 14×15) select 24 of 192 combinations. Check sample retention, live values, notification counts, fanout and rearming. kirimasim records 12 pass and 12 unsupported `input #0` cases; fixed Verilator seeds each record 12 pass and 12 known nonblocking-notification differences. See [design, controls and limits](docs/interaction-verification.en.md#clocking-named-event).
+Clocking inputs and named-event waiters (Chapters 14×15) select 24 of 192 combinations. Check sample retention, live values, notification counts, fanout and rearming. kirimasim matches all 12 `#1step` and all 12 `#0` cases. Fixed Verilator seeds each record 12 pass and 12 known nonblocking-notification differences. See [design, controls and limits](docs/interaction-verification.en.md#clocking-named-event).
 
 - The [interaction report](docs/interaction-coverage.en.md) separates the selection plan
   from fingerprint-qualified passes in each saved execution.
 - The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **197 distinct
   chapter pairs**, with separate CSVs for registered models, models whose full selection
-  passed (**95 models** in this run), and detailed test/run evidence.
+  passed (**99 models** in the December 16 local run), and detailed test/run evidence.
 - The [zero-cell triage](docs/chapter-cross-triage.en.md) records reviewed existing tests,
   proposed additions, scope exclusions and pairs awaiting review. A zero is not a claim
   that no tests exist for that chapter pair.
@@ -354,8 +364,6 @@ allows and how the results of the coverage functions relate.
 
 ## Nightly results
 
-
-
 Every night, a [GitHub Actions workflow](.github/workflows/nightly.yml) runs
 the applicable tests of `main` with the latest development version of each simulator:
 the `master` branches of Icarus Verilog and Verilator and the `main` branches
@@ -409,9 +417,9 @@ in the latest run.
 Each cell shows **matching tests / tests with recorded results**, followed
 by the match rate for that chapter and simulator. Known differences and
 unsupported tests, including those skipped before execution, remain in the
-denominator. This table updates with the Nightly charts;
-its date and simulator versions are shown at the top. Click it to view the
-full-size image.
+denominator. Each column uses that simulator's latest saved result. Check the date,
+version and suite commit at the top of each column before comparing runs.
+Click the table to view the full-size image.
 
 See [the 8/10 = 80% example](docs/faq.en.md#q12-what-percentage-does-by-chapter-show) for unsupported cases in the denominator, and [Q15](docs/faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage) for the distinction from requirement coverage.
 
@@ -428,7 +436,7 @@ Each test of a run gets one of these statuses:
 | match | The output and any specified exit-code and runtime-diagnostic checks match, or an illegal design is rejected with the required diagnostic. |
 | differ | A result does not match, a required diagnostic is missing, an illegal design is accepted, or a build or run fails without being classified otherwise. |
 | known difference | An Icarus mismatch without `iverilog@13.0`, or a Verilator mismatch without `verilator@5.052` (including a test tagged only with `verilator@5.054`). Also used by kirimasim when a test has only another simulator's expectation and no common or kirimasim-specific expectation. |
-| unsupported | The simulator reported a construct it does not support yet, or it cannot run this kind of test (kirimasim cannot load the C code of DPI and VPI tests yet, and Lyra that of VPI tests; Xezim, and kirimasim before 0.6.0, have no negative timing check option for tests with `:negative_timing: enabled`, and kirimasim has no option for the setup that 21 other tests need; Xezim reads all files as one compilation unit, and its runner does not run a test that has only another simulator's expected output). |
+| unsupported | The simulator reports a missing feature or the runner skips a test that needs setup it does not provide. The [kirimasim runner](#kirimasim) skips DPI-C and VPI fixtures, and the [Lyra runner](#lyra) skips VPI fixtures. See also [Xezim's run conditions](#xezim). |
 
 Nightly uses `iverilog@13.0` and `verilator@5.052` respectively to classify a mismatch as differ. Check separately compares the `verilator@5.054` tests with that release.
 An untagged test that now matches is a candidate for review, including the
@@ -451,12 +459,11 @@ Use [Q9](docs/faq.en.md#q9-what-do-match-differ-known-difference-and-unsupported
 
 ## Simulation speed
 
-Day-to-day speed comparisons of kirimasim and Icarus Verilog come from the
-[daily and weekly speed benchmarks](docs/daily-benchmark.md) above. Dated speed
-measurements, including the latest [2026-11-17 speed-improvement record for 0.1.1](docs/simulation-speed-20261117.md),
-are reached from the [history](docs/history.md) and the
-[measurement archive](docs/readme-records-20261101.md#simulation-speed).
-The simulator repository maintains the [benchmark code and commands](https://github.com/kurochan001/kirimasim/tree/main/bench).
+The [daily and weekly results](https://github.com/kurochan001/kirimasim-tests/tree/benchmark-results#readme) list the environment, simulator revisions and times by case. Each point in the daily chart corresponds to a `ratio` in the [headline JSON](https://github.com/kurochan001/kirimasim-tests/blob/benchmark-results/headline.json). A run marked `incomplete` can still have a ratio if all 25 designs in this comparison have valid results.
+
+[Method](docs/daily-benchmark.md) · [Benchmark definitions](bench/daily.json) · [Simulator benchmarks](https://github.com/kurochan001/kirimasim/tree/main/bench)
+
+For earlier measurements, see the [0.1.1 speed improvements on Mac (2026-11-17)](docs/simulation-speed-20261117.md), the [archived speed comparison](docs/readme-records-20261101.md#simulation-speed) and the [history](docs/history.md).
 
 <a id="ディレクトリ構成"></a>
 
@@ -502,7 +509,7 @@ tools/run_lyra.py               runs the suite with Lyra
 tools/run_xezim.py              runs the suite with Xezim
 tools/run_ghost.py              runs the unreleased guest under its public alias
 tools/run_ghost_nightly.py      runs Ghost in Nightly, including the fixtures that need special setup
-tools/run_program_vpi.py        runs the program/interface VPI probes with each simulator's Nightly build
+tools/run_program_vpi.py        records Nightly program/interface VPI probe results, including unsupported cases
 tools/suite_progress.py         draws the README's test progress chart from each published Nightly
 tools/run_slang.py              runs the pinned slang as a reference that is not counted
 tools/normalize_output.py       normalizes a simulator's output before it is compared
@@ -912,8 +919,10 @@ Each test runs as `kirimasim <test>.sv` in a temporary directory. kirimasim
 prints only what the design prints on standard output, so nothing of its own
 needs to be removed. A test that uses a construct kirimasim does not support
 yet (exit code 2 with an `error: unsupported:` message) is reported as
-unsupported, and so are the tests with C code, which kirimasim cannot load
-yet. No kirimasim oracle is recorded; non-formal tests are selected.
+unsupported. The runner selects non-formal tests. No oracle is based on kirimasim.
+
+**Tests with C code.** [kirimasim](https://github.com/kurochan001/kirimasim#current-status) supports DPI-C and VPI. The [suite runner](tools/run_kirimasim.py) does not build or load the C fixtures. It records tests with `:dpi_c:` or `:vpi_c:` as `unsupported` before launching the simulator. These accounted for 1,306 of the 3,678 unsupported cases in the 2026-12-17 Nightly.
+
 A legal test that reaches a randomization error tagged
 `kirima-randomize-no-solver` is unsupported on that build.
 A test with `:negative_timing: enabled` runs with
@@ -921,6 +930,8 @@ A test with `:negative_timing: enabled` runs with
 the option and that the option, and only the option, delays the references of
 negative limits. kirimasim before 0.6.0 has no such option and uses a negative
 limit as 0, so on those builds the test is unsupported without running it.
+A test marked `:requires_vectored_select: yes` is also unsupported if the only errors prohibit selects on vectored nets. For SDF probes, the runner recognizes specific diagnostics for LABEL annotation of specparams, PORT delays on variable-driven loads and named configuration files. Other SDF errors still fail the probes.
+
 The 21 tests in `DEDICATED_SETUP` of the runner are also unsupported without
 running them. They need a setup that kirimasim has no option for: library maps,
 cells compiled separately, a resume after `$stop`, the standard include
@@ -1228,11 +1239,9 @@ as additional gates. It has these jobs:
   Only a run of `main` publishes: a run started by hand on another branch
   runs the simulators and uploads their results without publishing them.
 
-After the suite, each simulator job runs `tools/run_program_vpi.py` with the
-same build: it observes the two contested
-[program/interface VPI tests](coverage/interpretation-splits.json) and runs
-two independent probes ([tests/ch37/program_vpi/](tests/ch37/program_vpi/)),
-which are not collected as suite tests. The report on the `results` branch and
+The [program/interface VPI checker](tools/run_program_vpi.py) reports observations from the suite’s two [contested tests](coverage/interpretation-splits.json) separately from [two independent probes](tests/ch37/program_vpi/) outside the suite. For kirimasim and Lyra, it verifies that the runner skipped both original tests because it cannot load VPI fixtures. It then records the extra probes as unsupported without running them.
+
+The report on the `results` branch and
 the progress chart show, apart from the historical counts, a **normative test
 match rate**: the applicable tests plus the two probes, without the contested
 tests and tool-specific expectations. Unsupported features stay in its
@@ -1240,8 +1249,7 @@ denominator, and a missing result withholds the rate.
 
 A simulator whose nightly job fails before it has results is left out of
 that night's entry, and its next run is compared with its last results.
-A test that does not match does not fail a simulator's job; a runner that
-stops without writing its results does, so that the missing entry is visible.
+Fixed-suite differences are normally reported without failing the job. A regression from a previous match on kirimasim, a non-pass in the random comparisons or a runner that stops without writing results fails the job.
 
 <a id="変更への参加"></a>
 
@@ -1351,13 +1359,14 @@ against the standard.
 
 ## The kirimasim series
 
-This repository is part of the kirimasim series. [kirimasim's README](https://github.com/kurochan001/kirimasim#related-repositories) shows how the repositories relate, and [Revisions run together](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.md) lists the revisions that have been run with each other. [kirima-meta](https://github.com/kurochan001/kirima-meta) records a revision of every repository of the series in its [lock](https://github.com/kurochan001/kirima-meta/blob/main/manifest.lock.json); its suite `2026.12.0` is a baseline that has not been verified together yet.
+[kirimasim's diagram](https://github.com/kurochan001/kirimasim#related-repositories) shows how the projects relate. [Revisions run together](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.md) lists tested combinations. [kirima-meta](https://github.com/kurochan001/kirima-meta) tracks [11 repositories](https://github.com/kurochan001/kirima-meta/blob/main/manifest.toml), including this suite. [Baseline `2026.12.1`](https://github.com/kurochan001/kirima-meta/blob/b0da79695d9199122cf5a9d8840fe8ccd28cb1c6/manifest.lock.json) awaits integration testing.
 
 | Repository | What it is |
 | --- | --- |
 | [kirimasim](https://github.com/kurochan001/kirimasim) | The SystemVerilog simulator |
 | [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) | Conformance tests of IEEE 1800-2023 for simulators (this repository) |
 | [kirimasim-uvm-tests](https://github.com/kurochan001/kirimasim-uvm-tests) | Conformance tests of IEEE 1800.2-2020 (UVM) for simulators |
+| [kirimasim-unr](https://github.com/kurochan001/kirimasim-unr) | Searches for and replays coverage witnesses and checks proofs of unreachability |
 | [kirimasim-regress](https://github.com/kurochan001/kirimasim-regress) | Regression testing from a verification plan, with Excel reports |
 | [kirimasim-bench](https://github.com/kurochan001/kirimasim-bench) | Speed comparisons of SystemVerilog simulators by one written method |
 | [kirimaspice](https://github.com/kurochan001/kirimaspice) | The sister project: a SPICE circuit simulator |
@@ -1366,6 +1375,8 @@ This repository is part of the kirimasim series. [kirimasim's README](https://gi
 | [kirima-meta](https://github.com/kurochan001/kirima-meta) | Cross-repository management of the series: it records the revisions of the repositories, this one included, builds them in dependency order and runs read-only reviews |
 | [lsi-verification-handbook](https://github.com/kurochan001/lsi-verification-handbook) | A handbook of LSI verification whose runnable examples also check kirimasim |
 | [kurochan001/slang](https://github.com/kurochan001/slang) | The fork of slang that kirimasim builds its front end from |
+
+Outside the manifest, [kirimasim-formal-tests](https://github.com/kurochan001/kirimasim-formal-tests) compares [kirimasim-formal](https://github.com/kurochan001/kirimasim-formal) and [kirimasim-formal-native](https://github.com/kurochan001/kirimasim-formal-native) and replays counterexamples. [kirimasim-vscode](https://github.com/kurochan001/kirimasim-vscode) displays saved verification results.
 
 ## License
 

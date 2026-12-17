@@ -14,14 +14,20 @@ IEEE 1800-2023 SystemVerilogのシミュレーションの意味論を確認す�
 
 ## テストの進捗
 
-[![テストを対応付けた要求とNightlyの実行証跡、各シミュレータの結果](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.ja.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
+[![Nightlyの要求カバレッジ、6シミュレータの結果と規格適合テスト一致率](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.ja.svg)](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)
 
-Nightlyの公開ごとに、その回のテスト収録数・要求カバレッジ・シミュレータ結果から図を自動生成します。欠測は明示し、過去の結果で補いません。図の公開日時とスイートのコミットで測定回を識別できます。各シミュレータの棒の下には、その版、ビルドしたコミット（Ghostは非公開ビルドのハッシュ）、ジョブが結果を書いた日時を示します。[Nightlyの要求カバレッジ](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.md) · [Nightlyの結果と実行リンク](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) · [保存済みの実行証跡](docs/behavior-coverage-summary.md)
+Nightlyの公開ごとに、その回のテスト収録数・要求カバレッジ・シミュレータ結果から図を自動生成します。欠測は明示し、過去の結果で補いません。図の公開日時とスイートのコミットで測定回を識別できます。各シミュレータの棒の下には、その版、ビルドしたコミット（Ghostは非公開ビルドのハッシュ）、ジョブが結果を書いた日時を示します。[Nightlyの要求カバレッジ](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.md) · [Nightlyの結果と実行リンク](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md) · [保存済みの実行証跡](docs/behavior-coverage-summary.md)
 
-このREADMEには現時点の情報だけを載せます。以前の作業の記録や測定は[履歴](docs/history.ja.md)にあります。
+**進捗図の読み方**　上段には収録本数と要求カバレッジ、中央と下段にはテストの一致率を示します。[2026-12-17 の図](docs/diagrams/suite-progress.ja.svg)で見ると、次のように分母が異なります。
+
+- **要求カバレッジ**は、台帳の12,332件中、テストを対応付けた要求が12,327件（99.96%）、この回の成功結果で確認できた要求が10,004件（81.12%）です。複数の保存実行を使う[集計](docs/behavior-coverage-summary.md)とは証拠の範囲が異なります。
+- **シミュレーション結果**は、収録23,135本からformal専用272本を除いた22,863本が対象です。kirimasim `00e538d1` は19,174本が一致、10本が不一致、1本が既知の差異、3,678本が未対応でした。
+- **規格適合テスト一致率**は、解釈保留の2本と他ツール専用の期待値しかないテストを除き、独立したVPIプローブ2本を加えます。kirimasimは19,174 / 22,862本です。[この回の結果と内訳](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/README.ja.md)
+
+以前の作業の記録や測定は[履歴](docs/history.ja.md)にあります。
 [資料一覧](docs/README.ja.md)から、ガイド・生成レポート・過去の記録の日英両版を辿れます。
 Nightlyは毎晩`main`でシミュレータ・ビルド・公開の全ジョブを実行します。最新の結果は
-[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあり、読み方は[Nightlyの説明](docs/nightly-results.md)にあります。
+[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)にあり、読み方は[Nightlyの説明](docs/nightly-results.md)にあります。
 開発を引き継ぐ場合は、ルートの[現在の引き継ぎ](CODEX-HANDOFF.ja.md)を参照してください。
 
 各シミュレーションテストは、期待結果を持つ小さな独立した設計です。規格上正しいコードは、正規化した標準出力が
@@ -36,7 +42,7 @@ Icarus Verilog、Verilator、kirimasim、
 
 通常のシミュレーションの期待値は、シミュレータに依存しない規格の規則に基づきます。
 実装依存の形式を確認するテストでは前提を明記します。
-2本の[FSTヘッダーテスト](docs/fst-tests-20261029.ja.md)は、設計内の`$dumpfile("wave.fst")`でFSTが選ばれることを期待します。kirimasimがFSTを選ぶのは`--wave=<file>.fst`を明示したときです。
+2本の[FSTヘッダーテスト](docs/fst-tests-20261029.ja.md)は、設計内で`$dumpfile("wave.fst")`を呼びます。kirimasim用ランナーは`:fst_file: wave.fst`を読み、`--wave=wave.fst`を渡してFST出力を選びます。
 13本の[波形のテスト](docs/wave-tests-20261201.ja.md)は、ビューアと同じ方法でも読み戻します。`tools/run_wave.py`が各設計をVCDとFSTでダンプし、両方のファイルをwellen（波形ビューアSurferの読み込みライブラリ）で読んで、1つの期待値と比べます。
 
 このスイートには、次の特徴があります。
@@ -59,11 +65,11 @@ Icarus Verilog、Verilator、kirimasim、
 
 **日次の総合所要時間比：Icarus Verilog 14.0 devel 最新版 = 1**
 
-[![日次25種類の総合所要時間比：小さいほど高速](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/benchmark-results/charts/daily-icarus14.svg)](https://github.com/kurochan001/kirimasim-tests/tree/benchmark-results#readme)
+[![日次25種類の総合所要時間比：小さいほど高速](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/benchmark-results/charts/daily-icarus14.svg)](https://github.com/kurochan001/kirimasim-tests/blob/benchmark-results/README.ja.md)
 
 共通22種類＋4値3種類、固定25種類の「kirimasimの差分時間 ÷ Icarus 14 develの差分時間」の等重み幾何平均です。**0.97なら所要時間が3%短い**意味で、小さいほど高速です。JSTの各日の最後の正式測定を表示し、1種類でも無効なら欠測にします。機材・定義ごとに線を分け、GitHub標準ランナーでの参考値として扱います。
 
-独立した[日次・週次速度ベンチマーク](docs/daily-benchmark.ja.md)で**日次25種類・週次の大規模3種類**を実行します。kirimasimとIcarus 14 develの最新コミットを各回の開始時に一度解決して固定します。双方が変化するため、kirimasimの固定基準版・Icarus 13・Verilatorとの比較とケース別結果は[詳細・生データ・推移](https://github.com/kurochan001/kirimasim-tests/tree/benchmark-results#readme)に残します。機能Nightlyとは別のワークフローと履歴です。週に1回、ほかの10条件（クラス、動的配列、interface、real演算、force/release、遅延、specifyのパス、ファイル出力、VCD/FSTの波形）を[別枠](docs/daily-benchmark.ja.md#別枠holdout報告のみ)として測り、報告だけします。kirimasimの調整には使わず、総合グラフにも入れません。
+独立した[日次・週次速度ベンチマーク](docs/daily-benchmark.ja.md)で**日次25種類・週次の大規模3種類**を実行します。kirimasimとIcarus 14 develの最新コミットを各回の開始時に一度解決して固定します。双方が変化するため、kirimasimの固定基準版・Icarus 13・Verilatorとの比較とケース別結果は[詳細・生データ・推移](https://github.com/kurochan001/kirimasim-tests/blob/benchmark-results/README.ja.md)に残します。機能Nightlyとは別のワークフローと履歴です。週に1回、ほかの10条件（クラス、動的配列、interface、real演算、force/release、遅延、specifyのパス、ファイル出力、VCD/FSTの波形）を[別枠](docs/daily-benchmark.ja.md#別枠holdout報告のみ)として測り、報告だけします。kirimasimの調整には使わず、総合グラフにも入れません。
 
 <a id="contents"></a>
 
@@ -182,11 +188,16 @@ CIは台帳と生成した要約を検査します。Nightlyは、率、残件�
 スコープ・階層、状態保持、I/Oなどの相互作用を扱います。通常の全件実行では既存テストを
 すべて保持し、規格要求の分母は変更しません。
 
-最新の全クロス実行は、**kirimasim `683c3126d60d`** で115モデル・選択4,583件を実行しました。
-**4,343 pass・232 unsupported・8 fail**です。 [保存実行](coverage/interaction-results/full-20261206-kirimasim-683c3126.json)
-CheckとNightlyは、生成したクロステストを固定スイートのほかのテストと一緒に実行します。Nightlyの最新の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
-不一致8件は、configのリセットの4件（[kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)）と、パラメータを持つ入れ子のprogramの4件（[kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)）です。このビルドでサイクル遅延と同期ドライブが動いたので、[サイクル遅延と同期ドライブのモデル](docs/interaction-verification.md#cycle-delay-drive)を新しく加えました。その31件はすべて一致します。 [不一致対応と次の優先順位](docs/cross-verification-followup.md#cycle-delay-drive-20261206)
-章間CSVの出典はこの単一の全クロスローカル実行とし、正式実行による確認は別に記録しています。
+**同じ4,583件を使ったkirimasimの比較**　[選択リスト](coverage/interaction-summary/plan.json)のテストIDで各実行を集計しました。右端は選択した全件が一致したモデル数です。
+
+| 実行（2026年、日本時間） | kirimasim | 一致 | 不一致 | 未対応 | 全件一致モデル |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [12月16日の保存実行](coverage/interaction-results/full-20261216-kirimasim-1980a56b-sdf.json)（章間CSVの出典） | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
+| [12月17日のNightly](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/latest/kirimasim.json)（スイート `08796c26`） | `00e538d1f030` | 4,369 | 0 | 214 | 100 / 115 |
+
+2026年12月16日に不一致だったconfigのリセット4件は、翌日のNightlyで一致しました。Nightly全体の不一致10件はいずれもこの選択範囲外です。[Nightlyのクロス検証レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.md)は、各モデルで利用できる全ケースを集計するため、短時間実行の選択に含まれないケースも扱います。
+
+12月17日のNightlyでは、[サイクル遅延と同期ドライブ](docs/interaction-verification.md#cycle-delay-drive)の選択31件もすべて一致しました。モデル追加時の経緯は[12月6日の検討記録](docs/cross-verification-followup.md#cycle-delay-drive-20261206)にあります。
 
 名前付きイベントとループ制御（第12章×第15章）は、代表化後の合法2,016通りから36件を選びます。
 同じタイムスロットでの待機開始、blocking/NBA発火、break/continueによる受信・保持・終了を照合します。
@@ -242,12 +253,12 @@ package変数とNBA（第10章×第26章）は合法1,296通りを36件に絞り
 
 列挙型とgenerate（第6章×第27章）は合法1,056通りを36件に絞り、生成要素ごとの幅・符号・値表、next/prevの巡回と保持コピーを照合します。36件はkirimasimで全PASSです。固定Verilatorは両seedとも18 pass・18 known、固定Icarusは36 knownです。[設計・独立検算・制限](docs/interaction-verification.md#generated-enum-navigation)を参照してください。
 
-clocking入力と名前付きイベントの待機（第14×15章）は192通りから24件を選択し、採取値の保持、生値、通知回数、複数待機者への通知、再待機を確認します。kirimasimは12 pass・`input #0`未対応12件、固定Verilatorの両seedは各12 pass・非ブロッキング通知の既知差12件です。[設計・対照・制限](docs/interaction-verification.md#clocking-named-event)を参照してください。
+clocking入力と名前付きイベントの待機（第14×15章）は192通りから24件を選択し、採取値の保持、生値、通知回数、複数待機者への通知、再待機を確認します。kirimasimでは`#1step`と`#0`の各12件がすべて一致しました。固定Verilatorの両seedは各12 pass・非ブロッキング通知の既知差12件です。[設計・対照・制限](docs/interaction-verification.md#clocking-named-event)を参照してください。
 
 - [クロス検証レポート](docs/interaction-coverage.md)：計画上の網羅と、入力・ランナーのハッシュが
   一致した保存実行の合格を分けて集計します。
 - [章間クロス検証マトリクス](docs/chapter-cross-matrix.md)：重複を除く**197章対**を対応付けています。
-  登録モデル数、全選択ケースPASSのモデル数（上記の実行では**95モデル**）、
+  登録モデル数、全選択ケースPASSのモデル数（12月16日の保存実行では**99モデル**）、
   テスト・実行の明細を41章×41章のCSVから確認できます。
 - [0セルの仕分けと優先候補](docs/chapter-cross-triage.md)：既存検証あり・追加検証候補・対象外・
   要精査を区別し、根拠と次の観測目標を記録しています。0は既存テストがないという意味ではありません。
@@ -311,8 +322,6 @@ Icarus Verilog・Verilator・SymbiYosysで第三者が再現できる結果の�
 
 ## Nightlyの結果
 
-
-
 毎晩、[GitHub Actionsワークフロー](.github/workflows/nightly.yml)が、各シミュレータで
 `main`の各ランナーの対象テストを実行します。Icarus VerilogとVerilatorは`master`、kirimasimは`main`の
 最新開発版を使います。LyraとXezimも実行ごとに`main`先端のコミットを取得し、
@@ -320,7 +329,7 @@ Icarus Verilog・Verilator・SymbiYosysで第三者が再現できる結果の�
 Ghostは非公開のビルドで参加します。
 結果は[`results`](https://github.com/kurochan001/kirimasim-tests/tree/results)ブランチの履歴に追加します。
 下のグラフは実行ごとに更新します。
-[同ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)には、
+[同ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)には、
 一致率、章別の結果、シミュレータごとの推移、前夜から結果が変わったテストも載せています。
 
 **Ghost**は、公開前の正体不明なシミュレータです。毎晩のテストに姿を現し、
@@ -341,7 +350,7 @@ Ghostは非公開のビルドで参加します。
 
 [Nightlyが緑でもDifferが残る理由](docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)を先に確認し、各テストの結果とworkflow全体の成功を分けて読んでください。
 
-![期待結果に一致するテスト数](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/overview.svg)
+![期待結果に一致するテスト数](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/overview.ja.svg)
 
 シミュレータごとに、Icarus Verilogは丸、Verilatorは四角、kirimasimはひし形、
 Lyraは下向き三角、Ghostはオレンジの上向き三角、Xezimは青緑の×印を使います。
@@ -354,12 +363,12 @@ Lyraは下向き三角、Ghostはオレンジの上向き三角、Xezimは青緑
 
 各セルは**一致したテスト数 / 結果が記録されたテスト数**と、その章・シミュレータの一致率です。
 既知の差異と未対応のテストは、実行前にスキップしたものも含めて分母に残します。
-表はNightlyのグラフとともに更新し、上部に日付とシミュレータの版を表示します。
+各列にはそのシミュレータの最新の保存結果を使います。上部の日時・版・スイートのコミットは列ごとに異なる場合があります。
 クリックすると原寸の画像を開けます。
 
 この分母に未対応も残る理由は[8/10＝80%の具体例](docs/faq.md#q12-what-percentage-does-by-chapter-show)、規格要求の割合との違いは[Q15](docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を参照してください。
 
-[![章別の一致テスト数](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/chapters.svg)](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/chapters.svg)
+[![章別の一致テスト数](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/chapters.ja.svg)](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/chapters.ja.svg)
 
 <a id="result-statuses"></a>
 
@@ -372,7 +381,7 @@ Lyraは下向き三角、Ghostはオレンジの上向き三角、Xezimは青緑
 | match（一致） | 出力と、指定された終了コード・実行時診断の検査が一致した、または不正な設計が必要な診断付きで拒否された |
 | differ（不一致） | 結果が一致しない、必要な診断がない、不正な設計が受理された、または他の分類に当たらないビルド・実行の失敗 |
 | known difference（既知の差異） | Icarusで不一致かつ`iverilog@13.0`がない場合、またはVerilatorで不一致かつ`verilator@5.052`がない場合。`verilator@5.054`だけのテストの不一致も含む。kirimasimでは、他ツール専用の期待出力しかない場合もこの区分 |
-| unsupported（未対応） | 使用した構文などが未対応と診断された、またはその種類のテストを実行できない。kirimasimはDPI/VPI、LyraはVPIのCコードをまだ読み込めない。Xezimと0.6.0より前のkirimasimには `:negative_timing: enabled` のテストに要る負のタイミングチェックのオプションがなく、kirimasimには別の21本に要る準備のオプションもない。Xezimはすべてのファイルを一つのコンパイル単位として読み、そのランナーは他のシミュレータ専用の期待出力しかないテストを実行しない |
+| unsupported（未対応） | 使用した機能が未対応と診断された場合と、ランナーが必要な実行環境を用意できずテストを実行しなかった場合を含みます。たとえば、[kirimasim用ランナー](#kirimasim)はDPI-C・VPI付きのテストを、[Lyra用ランナー](#lyra)はVPI付きのテストを実行前にこの区分に入れます。[Xezimの実行条件](#xezim)も参照してください。 |
 
 Nightlyは、Icarusでは`iverilog@13.0`、Verilatorでは`verilator@5.052`が付いたテストの不一致をdifferに分類します。Checkは`verilator@5.054`のテストを5.054で別途照合します。
 oracleのないテストが一致するようになった場合は、
@@ -391,10 +400,11 @@ Icarus Verilog 13.0とVerilator 5.052で記録した期待結果と、固定版�
 
 ## シミュレーション速度
 
-kirimasimとIcarus Verilogの日々の速度比較は、上の[日次・週次速度ベンチマーク](docs/daily-benchmark.ja.md)の結果で確認します。
-日付の入った速度の測定記録は、最新の[0.1.1の速度改善記録（2026-11-17）](docs/simulation-speed-20261117.ja.md)を含めて
-[履歴](docs/history.ja.md)と[測定記録](docs/readme-records-20261101.ja.md#シミュレーション速度)から辿れます。
-実行コードと手順は[シミュレータのベンチマーク](https://github.com/kurochan001/kirimasim/tree/main/bench)を参照してください。
+[日次・週次の測定結果](https://github.com/kurochan001/kirimasim-tests/blob/benchmark-results/README.ja.md)には、実行環境、各シミュレータの版、ケース別の所要時間を記録しています。日次グラフの各点は[集計JSON](https://github.com/kurochan001/kirimasim-tests/blob/benchmark-results/headline.json)の`ratio`に対応します。測定全体が`incomplete`でも、比較対象の25種類がすべて有効なら総合比を表示します。
+
+[測定方法](docs/daily-benchmark.ja.md) · [ベンチマークの定義](bench/daily.json) · [シミュレータ本体のベンチマーク](https://github.com/kurochan001/kirimasim/tree/main/bench)
+
+過去の測定は[Macでの0.1.1の速度改善（2026年11月17日）](docs/simulation-speed-20261117.ja.md)、[旧READMEの速度比較](docs/readme-records-20261101.ja.md#simulation-speed)、[履歴](docs/history.ja.md)を参照してください。
 
 <a id="layout"></a>
 
@@ -440,7 +450,7 @@ tools/run_lyra.py               Lyraでの実行
 tools/run_xezim.py              Xezimでの実行
 tools/run_ghost.py              公開前のゲストを仮名で実行
 tools/run_ghost_nightly.py      NightlyでのGhostの実行（特別な準備が要るテストを含む）
-tools/run_program_vpi.py        各シミュレータのNightlyのビルドでprogram/interfaceのVPIプローブを実行
+tools/run_program_vpi.py        Nightlyのprogram/interfaceのVPIプローブの結果を未対応も含めて記録
 tools/suite_progress.py         公開したNightlyからREADMEのテスト進捗図を描く
 tools/run_slang.py              固定版slangでの参考判定（どこにも数えない）
 tools/normalize_output.py       比較前の出力正規化
@@ -785,12 +795,16 @@ python3 tools/run_kirimasim.py --kirimasim /path/to/kirimasim -j 8
 一時ディレクトリで`kirimasim <test>.sv`を実行します。標準出力には設計の出力だけが出るので、
 シミュレータ自身の行を除去する必要はありません。未対応の構文など
 （終了コード2と`error: unsupported:`メッセージ）は未対応として報告します。
-Cコードをまだ読み込めないため、Cコード付きのテストも未対応です。
-kirimasimを根拠に記録したoracleはなく、formal以外を実行対象にします。
+`:type: formal`を除くテストが対象です。kirimasimの結果を根拠とするoracleはありません。
+
+**Cコードを伴うテスト**　[kirimasim本体](https://github.com/kurochan001/kirimasim/blob/main/README.ja.md#現在の状態)はDPI-CとVPIに対応しています。[このスイートのランナー](tools/run_kirimasim.py)はCコードのビルドと読み込みを行わず、`:dpi_c:`または`:vpi_c:`があるテストを起動前に`unsupported`と記録します。2026年12月17日のNightlyで未対応だった3,678本のうち、1,306本がこの区分です。
+
 合法なテストの実行で `kirima-randomize-no-solver` が出た場合は、そのビルドで未対応と記録します。
 `:negative_timing: enabled` のテストは、`--negative-timing-checks=on`（§31.9）を付けて実行します。その前に、
 ビルドにこのオプションがあり、オプションを付けたときだけ負の制限値の基準が遅れることを、確認用の設計で調べます。
 0.6.0より前のkirimasimにはこのオプションがなく、負の制限値を0として使うので、そのビルドではテストを実行せずに未対応とします。
+`:requires_vectored_select: yes`のテストで、vectored netの選択を禁止する診断だけが出た場合も未対応です。SDFの専用テストでは、LABELによるspecparamの更新、変数駆動の負荷へのPORT遅延、設定ファイル名の指定について、ランナーが識別する特定の診断だけを未対応として扱います。
+
 ランナーの `DEDICATED_SETUP` にある21本も、実行せずに未対応とします。ライブラリマップ、別々にコンパイルしたセル、
 `$stop` 後の再開、標準インクルードの場所、既定のキーワード集合の選択のいずれかが必要で、kirimasimにはそのオプションがないためです。
 これらはkirimasimの[#231](https://github.com/kurochan001/kirimasim/issues/231)、[#232](https://github.com/kurochan001/kirimasim/issues/232)、[#233](https://github.com/kurochan001/kirimasim/issues/233)で要望しています。
@@ -1029,17 +1043,14 @@ GitHubが混雑していると数時間遅れることがあります。実行�
   公開するのは`main`の実行だけです。別ブランチでの手動実行は、シミュレータを動かして結果を
   アップロードしますが、公開はしません。
 
-各シミュレータのジョブは、テストの後に同じビルドで`tools/run_program_vpi.py`を実行します。
-[解釈が分かれるprogram/interfaceのVPIテスト](coverage/interpretation-splits.json)2本の観測と、
-スイートのテストとしては集めない独立したプローブ2本（[tests/ch37/program_vpi/](tests/ch37/program_vpi/)）の実行です。
+各ジョブは[program/interfaceのVPI検査](tools/run_program_vpi.py)で、[解釈が分かれる2本](coverage/interpretation-splits.json)の観測と、スイートの収録数に含めない[独立したプローブ2本](tests/ch37/program_vpi/)を別に記録します。kirimasimとLyraでは、通常のランナーが元の2本をVPI非対応として実行前に除外したことを確認し、追加プローブも実行せず未対応と記録します。
 `results`ブランチのレポートと進捗図は、従来の件数とは別に**規格適合テスト一致率**を示します。
 適用できるテストとプローブ2本が分母で、解釈が分かれるテストと他ツール固有の期待出力を除きます。
 規格機能の未対応は分母に残し、結果が欠けていれば率を示しません。
 
 結果を作る前にNightlyジョブが失敗したシミュレータは、その晩の履歴から除きます。
 次の実行では最後に保存できた結果と比較します。
-テストの不一致ではシミュレータのジョブは失敗しません。実行スクリプトが結果を書かずに止まった場合は
-ジョブを失敗させ、その晩の欠落が分かるようにします。
+固定テストの不一致は原則として記録だけに留めます。kirimasimの前回一致からの後退、ランダム比較の非PASS、ランナーが結果を書き出さずに終了した場合はジョブが失敗します。
 
 <a id="contributing"></a>
 
@@ -1126,13 +1137,14 @@ python3 tools/lint_metadata.py
 
 ## kirimasim シリーズ
 
-このリポジトリは kirimasim シリーズの一つです。リポジトリどうしの関係は [kirimasim の README](https://github.com/kurochan001/kirimasim/blob/main/README.ja.md#関連リポジトリ)に、互いにどの版で動かしたかは[一緒に動かした版](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.ja.md)にあります。[kirima-meta](https://github.com/kurochan001/kirima-meta) は、シリーズの各リポジトリの版を[ロック](https://github.com/kurochan001/kirima-meta/blob/main/manifest.lock.json)に記録しています。そのスイート `2026.12.0` は、まだ一緒に検証していない基準構成です。
+[kirimasim の構成図](https://github.com/kurochan001/kirimasim/blob/main/README.ja.md#関連リポジトリ)で各ツールの関係を、[互換表](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.ja.md)で一緒に動かした版を確認できます。[kirima-meta](https://github.com/kurochan001/kirima-meta) は当スイートを含む[11リポジトリ](https://github.com/kurochan001/kirima-meta/blob/main/manifest.toml)の版を管理します。[基準構成 `2026.12.1`](https://github.com/kurochan001/kirima-meta/blob/b0da79695d9199122cf5a9d8840fe8ccd28cb1c6/manifest.lock.json)は結合検証前です。
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [kirimasim](https://github.com/kurochan001/kirimasim) | SystemVerilog シミュレータ本体 |
 | [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) | シミュレータ向けの IEEE 1800-2023 の適合テスト（このリポジトリ） |
 | [kirimasim-uvm-tests](https://github.com/kurochan001/kirimasim-uvm-tests) | シミュレータ向けの IEEE 1800.2-2020（UVM）の適合テスト |
+| [kirimasim-unr](https://github.com/kurochan001/kirimasim-unr) | 未達のカバレッジ点の到達例を探索・再生し、到達不能の証明を検査 |
 | [kirimasim-regress](https://github.com/kurochan001/kirimasim-regress) | 検証計画からの回帰テストと Excel の報告書 |
 | [kirimasim-bench](https://github.com/kurochan001/kirimasim-bench) | 文書にした方法での SystemVerilog シミュレータの速度比較 |
 | [kirimaspice](https://github.com/kurochan001/kirimaspice) | 姉妹プロジェクトの SPICE 回路シミュレータ |
@@ -1141,6 +1153,8 @@ python3 tools/lint_metadata.py
 | [kirima-meta](https://github.com/kurochan001/kirima-meta) | シリーズの横断管理：このリポジトリを含む各リポジトリの版を記録し、依存の順にビルドし、読み取り専用のレビューを行う |
 | [lsi-verification-handbook](https://github.com/kurochan001/lsi-verification-handbook) | 実行できる例で kirimasim も確かめる LSI 検証のハンドブック |
 | [kurochan001/slang](https://github.com/kurochan001/slang) | kirimasim がフロントエンドに使う slang のフォーク |
+
+管理対象外の関連プロジェクトには、[kirimasim-formal](https://github.com/kurochan001/kirimasim-formal) と [kirimasim-formal-native](https://github.com/kurochan001/kirimasim-formal-native) の2つの検査器、両者を照合して反例を再生する [kirimasim-formal-tests](https://github.com/kurochan001/kirimasim-formal-tests)、保存済みの結果を閲覧する [kirimasim-vscode](https://github.com/kurochan001/kirimasim-vscode) があります。
 
 ## ライセンス
 

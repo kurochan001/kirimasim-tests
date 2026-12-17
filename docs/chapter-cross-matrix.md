@@ -78,7 +78,7 @@ CSVに使用した結果は[kirimasim f029ddd0eee1の全110モデルのローカ
 
 [基点67321079のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42120289584)は成功し、追加前の88モデルを含む固定版比較・静的検査を確認しました。
 [同じ基点のNightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265)もworkflowと全ジョブが成功しましたが、個別artifactは未照合です。その後の追加は両実行の対象外です。
-CSVの出典は2026-12-06の全4,583件の単一ローカル実行とし、別の実行の部分成功を合成しません。
+現在のCSVの出典は[2026-12-16（日本時間）のローカル保存実行](../coverage/interaction-results/full-20261216-kirimasim-1980a56b-sdf.json)です。kirimasim `1980a56b8da3` で選択4,583件のうち4,365件が一致、4件が不一致、214件が未対応でした。115モデル中99モデルで全選択ケースが一致しました。[Nightlyとの比較](../README.ja.md#contents)は別集計で、複数の実行の部分的な成功をCSVに合成しません。
 13プロファイルのランダム比較や、そのNightlyの96 PASSも章間表へ加算しません。
 
 第12章×第15章にskip/stopの24件を対応付け、登録1モデル・全選択ケースPASS 1モデルを追加します。モデルの成功にはallの対照12件も含め、同じ保存実行で全36件の成功が必要です。[設計と独立証跡](interaction-verification.md#named-event-loop-transfer)を参照してください。
@@ -103,8 +103,7 @@ CSVの出典は2026-12-06の全4,583件の単一ローカル実行とし、別�
 全34件でimportの字句スコープ、型付きfunction/taskの結果、別名・再束縛を経たオブジェクトの同一性と状態保持を確認します。
 [設計・独立検算・制限](interaction-verification.md#class-method-package-lookup)を参照してください。
 
-新規の第14章×第15章は、モデル数1・全選択ケースPASSモデル数0です。
-採取値とイベント待機の24件中、`#1step`の12件はPASS、`#0`の12件は未対応です。
+第14章×第15章の採取値とイベント待機は1モデルです。12月16日の保存実行では、`#1step`と`#0`の各12件がすべてPASSです。
 固定Verilatorの両seedは各12 pass・非ブロッキング通知の既知差12件、固定Icarusは24件ビルド拒否です。
 [設計・対照・制限](interaction-verification.md#clocking-named-event)を参照してください。
 第9章×第16章の遅延報告モデルは31件すべてPASSで、全選択ケースPASSモデル数1です。

@@ -49,7 +49,7 @@ On 2026-12-06 a model for cycle delays and synchronous drives was added. The map
 
 [Check on baseline 67321079](https://github.com/kurochan001/kirimasim-tests/actions/runs/42120289584) passed pinned comparisons/static checks on the preceding 88-model suite.
 [Nightly on the same baseline](https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265) and all its jobs succeeded; individual artifacts remain uninspected. Later additions are outside both runs.
-The CSVs use the complete 4,583-case local run of 2026-12-06; partial successes from different runs are not combined.
+The CSVs use the [2026-12-16 JST local run](../coverage/interaction-results/full-20261216-kirimasim-1980a56b-sdf.json) of kirimasim `1980a56b8da3`. Of 4,583 selected cases, 4,365 matched, four differed and 214 were unsupported. All selected cases matched in 99 of 115 models. The [Nightly comparison](../README.md#contents) is reported separately. Each matrix uses one run.
 The thirteen random profiles and their 96 Nightly passes do not enter these matrices.
 
 - **12×15, event-loop transfers:** map the 24 skip/stop cases, adding one registered and one full-selection-pass model. Full-model success requires all 36, including twelve all-flow controls, in one saved run. See [design and independent evidence](interaction-verification.en.md#named-event-loop-transfer).
@@ -72,7 +72,7 @@ The thirteen random profiles and their 96 Nightly passes do not enter these matr
 
 - **8×26, class method/package lookup:** one model and one full-selection-pass model. All 34 cases check lexical import scope, typed function/task results, object identity and state retention through aliasing/rebinding. See [design, independent checks and limits](interaction-verification.en.md#class-method-package-lookup).
 
-- **14×15, clocking inputs and named-event waiters:** one model, zero all-selection-pass models. Of 24 cases, the 12 `#1step` cases pass and the 12 `#0` cases are unsupported. Both fixed Verilator seeds record 12 pass and 12 known nonblocking-notification differences; fixed Icarus rejects all 24 builds. See [design, controls and limits](interaction-verification.en.md#clocking-named-event).
+- **14×15, clocking inputs and named-event waiters:** one model. All 12 `#1step` and 12 `#0` cases passed in the December 16 run. Both fixed Verilator seeds record 12 pass and 12 known nonblocking-notification differences; fixed Icarus rejects all 24 builds. See [design, controls and limits](interaction-verification.en.md#clocking-named-event).
 - **9×16, deferred reports:** all 31 cases pass, giving one all-selection-pass model. The other four failures are configuration parameter-reset cases; the two inside cases pass after the repair. See [triage and historical repair-build identities](cross-verification-followup.en.md).
 
 - **7×18, reduction constraints:** one model, zero all-selection-pass models because randomize/class-array operations are unsupported. Both fixed Verilator seeds have output differences on all 13 original cases; auxiliary controls remain separate. See [design/evidence](interaction-verification.en.md#array-reduction-constraints-and-retention).

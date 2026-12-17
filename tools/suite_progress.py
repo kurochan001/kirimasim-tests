@@ -144,7 +144,7 @@ def render(run, coverage, rows, language, info=None):
          tr(f'{len(run["chapters"])} chapters', f'{len(run["chapters"])}章')),
         (tr("Requirements with tests", "テストを対応付けた要求"),
          percent(coverage["mapped"], registered), f'{coverage["mapped"]:,} / {registered:,}'),
-        (tr("Requirements confirmed (Nightly)", "今回の実行証跡で確認した要求"),
+        (tr("Confirmed in this run", "今回の実行証跡で確認した要求"),
          percent(coverage["executed"], registered), f'{coverage["executed"]:,} / {registered:,}'),
     ]
     labels = LABELS[language]

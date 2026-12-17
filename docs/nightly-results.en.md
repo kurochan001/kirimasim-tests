@@ -20,7 +20,7 @@
 ![Nightly runs on main. The independent simulator jobs and the Lyra build, four test shards and merge supply result JSON to the publication job.](diagrams/nightly-flow.en.svg)
 
 The Nightly runs on `main` every night with icarus, verilator, kirimasim, lyra-build, lyra-shards (four parts), lyra (merge), xezim-build, xezim, ghost and publish.
-xezim-build and xezim were added on 2026-12-12 and have not run in Nightly yet.
+Xezim appears in the published history from the [2026-12-12 UTC run](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846). The [2026-12-17 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) reported results for all six simulators on suite `08796c26`. Of 23,135 entries, 272 were formal-only, leaving 22,863 simulation tests. The [progress chart for this run](diagrams/suite-progress.en.svg) identifies each build and the two match rates.
 The results of the latest run are in the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme).
 
 In the [2026-12-06 JST run](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140), started manually on suite `9bf0dd389`, every job passed. The suite contained 23,099 tests, and each simulator reported on the same 22,827 simulation cases; the other 272 were formal-only tests. Ghost in strict LRM mode matched 22,796, reported 27 unsupported and differed on 4. kirimasim `214df8c530d0` matched 18,761, differed on 235, reported 3,830 unsupported and had one known difference. Lyra matched 19,432 and differed on 1,185, with 2,210 unsupported.

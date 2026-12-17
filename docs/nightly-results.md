@@ -22,7 +22,7 @@
 ![Nightlyはmainで実行する。シミュレータ別のジョブと、Lyraのビルド・4分割テスト・統合から得られた結果JSONを公開ジョブが集約する。](diagrams/nightly-flow.ja.svg)
 
 Nightlyは毎晩`main`で、icarus・verilator・kirimasim・lyra-build・lyra-shards（4分割）・lyra（統合）・xezim-build・xezim・ghost・publishを実行します。
-xezim-buildとxezimは2026-12-12に追加し、まだNightlyでは実行していません。
+Xezimは[2026-12-12（UTC）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)から公開履歴に含まれています。[2026-12-17の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230)では、スイート `08796c26` の23,135本からformal専用272本を除く22,863本について、6シミュレータの結果を公開しました。[この回の進捗図](diagrams/suite-progress.ja.svg)で各ビルドと集計の違いを確認できます。
 最新の実行の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
 
 [2026-12-06（JST）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)は手動でスイート `9bf0dd389` に対して起動し、全ジョブが成功しました。スイートには23,099本が収録され、各シミュレータは形式検証専用272本を除く同じ22,827本を集計しました。厳格モードのGhostは22,796本が一致、27本が未対応、4本が不一致でした。kirimasim `214df8c530d0` は18,761本が一致、235本が不一致、3,830本が未対応、既知の差異が1本でした。Lyraは19,432本が一致、1,185本が不一致、2,210本が未対応でした。
