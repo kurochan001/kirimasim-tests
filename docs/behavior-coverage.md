@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 52.39%、全環境での実行確認 91.67%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.85%、全環境での実行確認 89.82%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11305/12332 (91.67%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11076/12332 (89.82%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -32,129 +32,46 @@
 
 複数テストで一つの要求を分担する `check_groups` は、同じ実行環境・実行回で グループ内の全テストが成功した場合に限り成功とします。未指定の対応は独立した代替証拠です。
 
-- `annex-j-single-object-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:09:35.120306+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `annex-legacy-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T07:27:08.774239+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `arithmetic-context-20261119e-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:40:23.690825+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arithmetic-context-20261119e-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:45:48.677131+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arithmetic-context-20261119e-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:50:43.545843+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-boundaries-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T10:09:35.250385+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-boundaries-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.321749+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-boundaries-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.340048+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-shape-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T21:42:00.646435+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-shape-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:46:58.671082+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `array-shape-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:52:06.760512+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayfunc-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T05:50:28.045416+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arrayfunc-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:40.662343+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arrayfunc-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:46.247835+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `arrayrefs-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T11:47:32.730294+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arrayrefs-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:47:57.157440+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `arrayrefs-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:48:07.884883+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 1/12332 動作確認、古い入力との対応 5 件。
-- `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
-- `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
-- `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
-- `artifact-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.585155+00:00` / 2/12332 動作確認、古い入力との対応 5 件。
 - `assertion-port-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:41:20.264804+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `assertion-port-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:41:31.252138+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `assignment-file-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:06:31.980186+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `assignment-file-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714079+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `assignment-file-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714058+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `assignment-file-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:06:32.714472+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `assignment-file-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:06:32.685722+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `automatic-bin-limit-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:45:59.376132+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `bin-with-effects-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:33:07.747234+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `bitquery-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T16:18:16.466764+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `bitquery-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:21:24.078961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `bitquery-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:23:50.600845+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 動作確認、古い入力との対応 13 件。
-- `c2tests-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:57:51.528183+00:00` / 23/12332 動作確認、古い入力との対応 13 件。
-- `c2tests-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:59:08.170486+00:00` / 23/12332 動作確認、古い入力との対応 13 件。
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `ch19-tables-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:18.641708+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ch19-tables-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:59.498597+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `checkpoint-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.598706+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `checkpoint-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.635198+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `class-collection-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T12:55:06.507526+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `class-typed-queues-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:41.412316+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `class-typed-queues-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:45.678054+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-function-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463921+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `constant-function-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463585+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-power-20261119n-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:20.257356+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constant-power-20261119n-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:53.991039+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constcall-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:45.505234+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constcall-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:53.247659+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `constraint-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T06:47:34.612911+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `constraint-calls-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:47:47.720459+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `controlled-statement-timing-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:46.920358+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `controlled-statement-timing-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:55.647153+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 動作確認、古い入力との対応 12 件。
-- `default-times-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.664843+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
-- `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
-- `default-times-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.538304+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
-- `default-times-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.585599+00:00` / 1/12332 動作確認、古い入力との対応 12 件。
 - `diagnostic-locations-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:06:44.915319+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `diagnostic-locations-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T21:06:45.565652+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `division-boundaries-20261119c-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:45:30.445544+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `division-boundaries-20261119c-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:47:58.657268+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `domain-boundaries-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:24.011263+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `domain-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:46:08.441643+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-cxx-boundary-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:22:41.646169+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-cxx-boundary-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:22:56.808145+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `dpi-foreign-preconditions-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T11:11:01.782956+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-portability-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:17:07.510232+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-prototype-guard-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:46:52.927685+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-prototype-guard-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:46:52.927719+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-pure-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:11:02.614275+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-pure-calls-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:11:11.721730+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-pure-io-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:20:11.221914+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `dpi-pure-io-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:20:08.595512+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `dpi-shared-binary-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:13:23.978748+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `dpi-user-keys-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:27:14.834575+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `dpi-vpi-boundaries-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:29:38.642229+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-vpi-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:29:43.566068+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `expression-roles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:48:58.021017+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `extended-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.585768+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `extended-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.591017+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `extended-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.644459+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `extended-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.646775+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `fixture-review-20261218-kirimasim.json`: `kirimasim 0.6.2 (commit e5be7a7c9d8d), built with GNU 13.3.0` / `2026-12-18T00:34:29.591092+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
+- `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
 - `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 動作確認、古い入力との対応 3 件。
-- `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
-- `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
-- `focused-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.497694+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
-- `focused-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.535071+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `focused-gaps-include-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:53:14.554597+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `formal-20261027-sby.json`: `unknown SBY version` / `2026-10-27T13:59:10.011684+00:00` / 290/12332 動作確認、古い入力との対応 0 件。
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 動作確認、古い入力との対応 0 件。
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fourstate-boundaries-20261119d-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:26:22.013552+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fourstate-boundaries-20261119d-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:28:09.101257+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3080/12332 動作確認、古い入力との対応 456 件。
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3877/12332 動作確認、古い入力との対応 456 件。
-- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3588/12332 動作確認、古い入力との対応 39 件。
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 動作確認、古い入力との対応 467 件。
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -163,7 +80,7 @@
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9951/12332 動作確認、古い入力との対応 63 件。
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 動作確認、古い入力との対応 93 件。
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 動作確認、古い入力との対応 8 件。
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 動作確認、古い入力との対応 3 件。
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 動作確認、古い入力との対応 1 件。
@@ -171,699 +88,242 @@
 - `ghost-stacktrace-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.209496+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `ghost-waveform-sections-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:23.947378+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `header-scope-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838760+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
-- `header-scope-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838917+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
-- `header-scope-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.838931+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
-- `header-scope-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.839010+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `identifier-1024-isolated-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:05:31.747686+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `identifier-1024-requalification-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:46:19.548716+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `instance-array-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538526+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `instance-array-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538546+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `interface-array-string-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:03.689276+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `interface-array-string-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:07.696975+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
-- `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 動作確認、古い入力との対応 34 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-defaults-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:57:12.684498+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
-- `language-extension-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:26:58.006320+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
-- `language-extension-directive-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:25:45.864661+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-a-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.076599+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-a-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.119215+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aa-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:38.736945+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aa-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.829524+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aa-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.859042+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ab-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:28.862356+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ab-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.585115+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ab-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.577696+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ac-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.038257+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ac-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.923225+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ac-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.918941+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 動作確認、古い入力との対応 4 件。
-- `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 動作確認、古い入力との対応 4 件。
-- `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 動作確認、古い入力との対応 4 件。
 - `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-ag-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:48:24.077403+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ag-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.295800+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ag-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.333879+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ah-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:05:55.482952+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ah-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.823376+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ah-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.763496+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-ah-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:05:55.482952+00:00` / 0/12332 動作確認、古い入力との対応 6 件。
 - `language-gaps-ai-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:34.155672+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-ai-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.355240+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-ai-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.356687+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-al-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.754843+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-al-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.755368+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-am-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:25:35.776303+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-am-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.740394+00:00` / 20/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-am-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.703262+00:00` / 20/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-an-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:21:14.819131+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-an-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.169572+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-an-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.168574+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ao-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.729798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ao-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.724031+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-aq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:44:20.723530+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.828169+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.848783+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:51:03.989081+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-sby.json`: `SBY v0.68` / `2026-11-24T01:01:30.480072+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-as-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429090+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-as-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429106+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-at-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:01:28.858133+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-at-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.327193+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-at-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.296503+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-aw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:14:41.268484+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.232145+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-aw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.237603+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ax-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:17:54.678306+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ax-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.690999+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ax-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.691353+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ay-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:28:00.896220+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ay-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586014+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ay-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586018+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-b-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:41:26.263575+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-b-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.858847+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-b-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.835840+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ba-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:34:46.674327+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ba-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376436+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ba-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376448+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-ba-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:34:46.674327+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-bb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:39:04.330235+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438253+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438264+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:52:04.647113+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bd-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714818+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bd-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714906+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-be-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:05:01.010136+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-be-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140465+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-be-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140472+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bf-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:13:32.347887+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bf-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285400+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bf-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285406+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bg-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090044+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bg-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090046+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:35:08.667883+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.801465+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.842939+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:47:02.737965+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388435+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388378+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146802+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146771+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bk-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:12:42.447458+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bk-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837282+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bk-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837277+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:18:31.359282+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:33.012885+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:32.963591+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bl-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:32.960506+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bl-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:33.187624+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:31:01.930588+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bm-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317553+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bm-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317558+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:47:58.649357+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122164+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122054+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bn-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760331+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bn-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760304+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bo-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:55:22.880799+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bo-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.288255+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bo-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.235007+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bo-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357405+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bo-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357379+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:06:01.919333+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bp-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960876+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bp-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960877+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:10:04.077450+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.574282+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.531922+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-br-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:26:23.135735+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-br-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232936+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-br-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232932+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-br-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812415+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-br-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812440+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-bs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:38:59.333441+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.079460+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.039793+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bs-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.977055+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bs-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.984333+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bt-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:46:35.523714+00:00` / 3/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-bt-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068672+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-bt-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068496+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-bu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:58:58.886269+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
-- `language-gaps-bu-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.614141+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
-- `language-gaps-bu-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.649027+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
 - `language-gaps-bv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:00:31.500075+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.842863+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.806993+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bv-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.818250+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bv-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.869133+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:04:55.719072+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.043549+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.063287+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287319+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287320+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bx-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.309812+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-bx-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.287575+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-by-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:32:04.525644+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-by-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.972506+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-by-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.968940+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-by-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.714027+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-by-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.718381+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-bz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:42:45.950491+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.461372+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.466274+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bz-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240799+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-bz-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240797+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-c-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:44:34.320018+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-c-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.315550+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-c-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.343676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:53:00.976874+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cb-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cb-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.646404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.660998+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:04:05.904418+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.789576+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.750448+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cc-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:08.911556+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cc-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:09.000688+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ce-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:19:52.569800+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ce-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.372009+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ce-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.382070+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ce-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334477+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ce-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334325+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ch-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:32:42.327226+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ch-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.803744+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ch-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.832239+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ch-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.305441+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ch-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.278631+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-ci-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:39:12.112457+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ci-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.401645+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ci-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.359249+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:42:58.366304+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-cj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.533338+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-cj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.514806+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-ck-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:52:59.722933+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935324+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935313+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:00:10.913126+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.137650+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.121354+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:11:42.107088+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.744490+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.727681+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:15:37.119001+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.391233+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.383586+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cn-includes-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:17:49.869811+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-cn-includes-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-cn-includes-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-co-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:21:05.363676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-co-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303845+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-co-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303929+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:23:56.477655+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804178+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cr-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:36:21.147511+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cr-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cr-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981668+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:43:25.661782+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-cs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789900+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-cs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789901+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-ct-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:48:13.759399+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ct-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894396+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ct-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894429+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:01:08.312742+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cu-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.513233+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cu-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.420229+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:06:11.607492+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032445+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032787+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:03:16.266493+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cw-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407776+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cw-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407782+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:08:41.306227+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.749162+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.692691+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-cy-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:09:35.028042+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cy-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.028296+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cy-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.027945+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-cz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.492397+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-cz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.453211+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
+- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `language-gaps-d-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:47:11.502933+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-d-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.356598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-d-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.398977+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-da-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.116927+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-da-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761021+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-da-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761045+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-db-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.225304+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-db-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.934123+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-db-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.964513+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:36:48.693198+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-dc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152477+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-dc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152458+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-dd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:29:45.452645+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dd-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dd-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502408+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-de-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:33:36.660816+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-de-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.428571+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-de-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.398589+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-de-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:33:36.660816+00:00` / 0/12332 動作確認、古い入力との対応 7 件。
 - `language-gaps-df-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.260298+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-df-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282781+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-df-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282752+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.624244+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dg-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444572+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dg-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444518+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-dg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.624244+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-di-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.233192+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-di-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384363+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-di-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384346+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.377929+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.111663+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.110437+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:58:02.214146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.181627+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.204640+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:00:58.404302+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524836+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:05:58.994577+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244664+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-dn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244645+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-do-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:07:53.125271+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-do-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224215+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-do-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224224+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-dp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:15:15.768074+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-dp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373392+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-dp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373411+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-e-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:51:48.684487+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-e-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.377574+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-e-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.372608+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-f-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:53:38.810927+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-f-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.448552+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-f-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.533956+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-g-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:46.299275+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-g-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828463+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-g-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828516+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-h-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:02:40.963518+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-h-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.118410+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-h-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.116477+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-h-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:02:40.963518+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-j-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:05:30.661315+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-j-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.721045+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-j-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.753201+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-k-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:10:48.926775+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-k-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035644+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-k-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035781+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-l-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:09:41.694926+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-l-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.118688+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-l-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.134250+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-m-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.448212+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-m-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.387719+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-m-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.296149+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-n-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:19:20.190093+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-n-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.601608+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-n-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.566563+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
-- `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
-- `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-r-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035169+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `language-gaps-r-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035612+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `language-gaps-s-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:55.476612+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-s-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:02.034227+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-s-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:01.906251+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-t-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.091262+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-t-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.653266+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-t-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.742841+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-u-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.135565+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-u-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.606673+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-u-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.705207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-v-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.837294+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-v-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.280483+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `language-gaps-v-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.283724+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-w-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.432500+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-w-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.639410+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-w-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.878015+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-x-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.790897+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-x-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.039420+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-x-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.361096+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-y-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:13:38.250676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-y-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.473857+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-y-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.481110+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-z-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:18:02.210902+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-z-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.310544+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-z-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.415951+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-latitude-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:13:10.807964+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-latitude-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:13:20.283727+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `legal-strength-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.833032+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `legal-strength-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.916143+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `library-database-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:24:49.046221+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `library-database-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:24:54.647367+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `library-include-refresh-20261125-verilator5.052.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:24:53.444356+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `library-map-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T20:48:24.668760+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `library-map-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T20:48:24.673480+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `library-map-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T20:50:45.119056+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `library-map-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T20:50:45.535338+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `managed-storage-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T13:03:49.698771+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `memory-file-boundaries-20261119k-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T02:39:43.830642+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `memory-file-boundaries-20261119k-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:43:12.104689+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `memory-file-boundaries-20261119k-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:46:26.386745+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 動作確認、古い入力との対応 3 件。
-- `namespace-vpi-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.374369+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `namespace-vpi-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.330268+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `namespace-vpi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.353417+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
-- `namespace-vpi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.369678+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `nba-boundaries-20261119h-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:54:49.097034+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `nba-boundaries-20261119h-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:03:25.500540+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-power-controls-20261119l-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:06:28.618019+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-power-controls-20261119l-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:07:00.773137+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
-- `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
-- `null-instance-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:57:34.104691+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `null-instance-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:57:36.024992+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `optional-lexical-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:43:04.819492+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-2-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:01.564353+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-2-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:02.208022+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 動作確認、古い入力との対応 15 件。
-- `oracle-tokens-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:04.286693+00:00` / 0/12332 動作確認、古い入力との対応 15 件。
-- `oracle-tokens-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:22.924843+00:00` / 0/12332 動作確認、古い入力との対応 15 件。
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-3-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:01.978891+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `oracle-tokens-3-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:03.804411+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `package-imports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T11:19:38.381360+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `package-imports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.668722+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `package-imports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.666298+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `package-structure-dynamic-members-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:01.301628+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `package-structure-dynamic-members-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:05.596702+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-20261119b-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:32:13.976957+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-lanes-20261119b-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:38:58.439443+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-read-controls-20261119w-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:30:24.144918+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `packed-read-controls-20261119w-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:33:32.423404+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `pattern-subroutine-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:24:44.663674+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3595/12332 動作確認、古い入力との対応 17 件。
-- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3595/12332 動作確認、古い入力との対応 17 件。
 - `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
 - `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
-- `portable-fixtures-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:55:53.123614+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `power-boundaries-20261119f-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:09:59.513731+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `power-boundaries-20261119f-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:13:51.962818+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pragma-reset-controls-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:48:24.171246+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `pragma-reset-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:48:24.319606+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `preprocessor-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:40:54.993218+00:00` / 0/12332 動作確認、古い入力との対応 11 件。
-- `preprocessor-effects-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:24.040211+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `preprocessor-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:31.905991+00:00` / 0/12332 動作確認、古い入力との対応 11 件。
 - `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 動作確認、古い入力との対応 12 件。
-- `preprocessor-refresh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.833556+00:00` / 57/12332 動作確認、古い入力との対応 12 件。
-- `preprocessor-refresh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.867445+00:00` / 57/12332 動作確認、古い入力との対応 12 件。
 - `primitives-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T03:51:52.714029+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `primitives-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:51:59.846146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `primitives-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:52:06.790486+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `product-constraints-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T09:01:32.204965+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `product-constraints-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.013573+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `product-constraints-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.012041+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `protect-author-digests-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:21:24.997392+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-author-digests-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:21:25.029148+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-block-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:36:05.052695+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-block-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:36:05.082686+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-cipher-methods-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:07:54.658848+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-cipher-methods-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:07:54.683724+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-digests-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:24:24.712141+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-digests-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:24:24.740287+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-encodings-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:55:48.066185+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-encodings-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:55:48.095432+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-licenses-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:45:33.802114+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-licenses-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:45:33.836496+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-multiple-recipients-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:47:18.276423+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-multiple-recipients-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:47:18.307309+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-nested-decryption-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:56:04.159591+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-nested-decryption-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:56:04.186203+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-openpgp-methods-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:05:08.624161+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-openpgp-methods-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:05:08.649464+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-public-keys-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:39:10.557610+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-public-keys-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:39:10.598871+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `protect-table-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:56:59.827724+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `protect-table-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:56:59.857577+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `queue-20261218-verilator-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:33:01.202234+00:00` / 8/12332 動作確認、古い入力との対応 0 件。
 - `queue-allocation-failure-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T08:04:18.892188+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `recrem-boundary-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:56:21.347228+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
-- `reqgap-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:04.150898+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
-- `reqgap-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:42.524351+00:00` / 11/12332 動作確認、古い入力との対応 1 件。
 - `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 動作確認、古い入力との対応 2 件。
-- `reqgap2-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:18.982868+00:00` / 6/12332 動作確認、古い入力との対応 2 件。
-- `reqgap2-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:46.782913+00:00` / 6/12332 動作確認、古い入力との対応 2 件。
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `reqgap3-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:09:50.844161+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
-- `reqgap3-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:10:24.715784+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `reqgap5-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T14:45:27.599657+00:00` / 26/12332 動作確認、古い入力との対応 13 件。
-- `reqgap5-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:46:35.374894+00:00` / 12/12332 動作確認、古い入力との対応 13 件。
-- `reqgap5-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:47:43.190246+00:00` / 12/12332 動作確認、古い入力との対応 13 件。
 - `reqgap6-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T15:46:16.026728+00:00` / 10/12332 動作確認、古い入力との対応 1 件。
-- `reqgap6-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.221209+00:00` / 5/12332 動作確認、古い入力との対応 1 件。
-- `reqgap6-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.959332+00:00` / 5/12332 動作確認、古い入力との対応 1 件。
-- `reqgap7-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T23:33:37.497509+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `reqgap7-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371412+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `reqgap7-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371408+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `reqgap7-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T23:33:37.497509+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `reqgap7-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:11:46.826734+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `reqgap7-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:12:40.545470+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `reqgap7-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:13:19.508385+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `reqgap8-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T00:44:12.999452+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `reqgap8-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746413+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `reqgap8-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746335+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `resolver-history-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:34:23.229917+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `resolver-history-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:34:23.176221+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `rng-scheduling-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:31:13.249894+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `runtime-errors-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:46.712402+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `runtime-errors-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:50.809958+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `side-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:08:31.956301+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `single-pass-library-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:12:02.911598+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
-- `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
-- `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `stream-boundaries-20261119a-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:49:28.164924+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `stream-boundaries-20261119a-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:52:43.831093+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `strength-events-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:41.184186+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `strength-events-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:42.187059+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `sv-policy-boundaries-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:55:41.705198+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `sv-policy-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:56:55.797490+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sv2023-thin-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:24:39.791096+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `sv2023-thin-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:04.136848+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `sv2023-thin-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:22.711190+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 動作確認、古い入力との対応 1 件。
-- `target-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.850471+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `target-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.923260+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `target-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.426871+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
-- `target-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.427849+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
+- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 動作確認、古い入力との対応 4 件。
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `task-dpi-linkage-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.582144+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `task-dpi-linkage-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.545932+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `task-dpi-linkage-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.535383+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `task-dpi-linkage-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.524941+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261113-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:25.251767+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261113-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:29.466399+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `test-fixes-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:41.819877+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `test-fixes-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:43.072508+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `test-issues-113-120-20261203-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.166383+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `test-issues-113-120-20261203-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.149343+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `test-side-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:07.338032+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `test-side-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:18.283279+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `test-side-fixes-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:34.006223+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `test-side-fixes-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:35.189349+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `test-side-fixes-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:12.520503+00:00` / 3/12332 動作確認、古い入力との対応 1 件。
-- `test-side-fixes-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:36.956299+00:00` / 3/12332 動作確認、古い入力との対応 1 件。
 - `test-side-fixes-20261206-ghost.json`: `private build baf6278d2f31` / `2026-12-05T18:46:28.381345+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261206-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T18:46:28.481812+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `test-side-fixes-20261206-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T18:46:41.554772+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `test-side-fixes-20261206-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T18:46:53.322490+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:58:33.750729+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `triggered-typed-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.866027+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `triggered-typed-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.898672+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `triggered-typed-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:58:33.862694+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `triggered-typed-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:58:33.887026+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `unpacked-union-c-layout-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:53:45.210833+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `uvm-standalone-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T14:14:24.163875+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `uvm-standalone-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.293139+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
-- `uvm-standalone-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.432996+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `uvm-sv-repro-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.413902+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
-- `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
-- `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
-- `uvm-sv-repro-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.202629+00:00` / 6/12332 動作確認、古い入力との対応 0 件。
-- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 動作確認、古い入力との対応 3 件。
-- `vector-bits-empty-config-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:44.945416+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `vector-bits-empty-config-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:59.887952+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
+- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
+- `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `vif-subroutine-calls-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:38.589718+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vifsense-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:11.624866+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vifsense-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:21.644402+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `virtual-sensitivity-20261126-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T14:26:15.300330+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-checkpoint-phases-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.356346+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-checkpoint-phases-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.314830+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-checkpoint-phases-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:40:14.227134+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-checkpoint-phases-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:40:14.290595+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-constant-ranges-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:16:11.889510+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-covered-count-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:17:06.279863+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-covered-count-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:17:20.690311+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-delay-ownership-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:31:31.397763+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-delay-ownership-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:31:31.167664+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-delay-ownership-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:31:31.159957+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-dpi-bridge-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:22:40.347846+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `vpi-dpi-bridge-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:22:51.824943+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `vpi-expression-traversal-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:28:35.445845+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-expression-traversal-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:28:42.890949+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-io-decl-refinement-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.380302+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-io-decl-refinement-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.513143+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `vpi-legacy-applicability-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:13:35.544322+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-applicability-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:13:49.846352+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-live-handle-release-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:26:18.899826+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-options-and-action-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:55:35.227439+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-program-checkpoint-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:05:27.274635+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-scope-net-bits-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:55:46.073330+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
-- `vpi-side-effects-callbacks-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:45:16.654028+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-side-effects-callbacks-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:45:16.648345+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
+- `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 動作確認、古い入力との対応 4 件。
 - `vpi-subtypes-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:44:11.512512+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-subtypes-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:44:18.946510+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-typespec-expressions-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:22:11.314750+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-typespec-expressions-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:22:25.622680+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpidpi-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:05:38.888744+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `vpidpi-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:06:19.394846+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `waveform-sections-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.765614+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `waveform-sections-ordinary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.958372+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `waveform-sections-ordinary-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:13:34.547726+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-array-shapes-20261119ab-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T08:03:33.006792+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-array-shapes-20261119ab-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:05:11.316819+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-array-shapes-20261119ab-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:06:42.986548+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-bitvector-queries-20261119z-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:22:17.840650+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-bitvector-queries-20261119z-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:24:00.224839+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-bitvector-queries-20261119z-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:25:36.875457+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-boundaries-20261116-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-16T14:45:49.004880+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-boundaries-20261116-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:48:32.216656+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-boundaries-20261116-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:45:30.994335+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-casts-20261119q-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:51:47.031795+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-casts-20261119q-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:58:05.410719+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-casts-20261119q-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:04:07.348920+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-constant-calls-20261119s-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:20:35.477542+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-constant-calls-20261119s-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:22:39.770875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-constant-calls-20261119s-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:23:59.183594+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-forces-20261119r-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:09:41.265216+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-forces-20261119r-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:14:18.769051+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-forces-20261119r-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:17:59.731551+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-fields-20261119y-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:14:00.470772+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-fields-20261119y-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:16:34.110160+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-fields-20261119y-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:18:54.574001+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-format-roundtrips-20261119v-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:13:35.306058+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-roundtrips-20261119v-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:14:58.122742+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-format-roundtrips-20261119v-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:16:11.426473+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-runtime-aliases-20261119u-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:56:04.807629+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-runtime-aliases-20261119u-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:57:43.758970+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-runtime-aliases-20261119u-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:59:05.521617+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-scan-20261119g-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:27:22.963056+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-scan-20261119g-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:34:05.091232+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-scan-20261119g-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:40:31.496871+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-shifts-20261119p-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:22:06.868964+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-shifts-20261119p-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:29:41.580746+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-shifts-20261119p-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:36:16.959708+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-values-20261119m-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:15:07.588812+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-values-20261119m-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:26:23.848418+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `wide-values-20261119m-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:36:16.019749+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - 採用しません: additions2023-20261109-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-kirimasim-33cee3fa.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -872,6 +332,7 @@
 - 検証プロファイルを確認できないか現行版と一致しないため、annex-defparam-20261125-icarus13-qualified.json を集計から除外しました。
 - 採用しません: annex-j-object-loading-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: annex-j-single-object-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: annex-j-single-object-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: annex-n-reference-20261125-ranges-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: annex-n-reference-20261125-signatures-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: annex-sequence-method-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
@@ -880,20 +341,39 @@
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arithmetic-context-20261119e-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arithmetic-context-20261119e-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-boundaries-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-boundaries-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-boundaries-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-boundaries-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-shape-20261119-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-shape-20261119-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: array-shape-20261119-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arrayfunc-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arrayfunc-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arrayfunc-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arrayrefs-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arrayrefs-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: arrayrefs-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: artifact-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: artifact-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: artifact-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: artifact-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assertion-port-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assertion-port-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assertion-port-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assignment-file-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assignment-file-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assignment-file-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assignment-file-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assignment-file-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: assignment-file-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: associative-count-refinement-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: associative-count-refinement-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: associative-count-refinement-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -909,12 +389,18 @@
 - 採用しません: audit-oracle-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: audit-spec-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: audit-spec-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: automatic-bin-limit-20261127-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: bin-with-effects-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: bitquery-20261119-kirimasim-441dddbd0fcd.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: bitquery-20261119-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: bitquery-20261119-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-kirimasim-1e840ea3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: block-namespace-20261107-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: c2tests-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: c2tests-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: c2tests-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch16-edge-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch16-edge-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch16-sim-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -927,6 +413,8 @@
 - 採用しません: ch19-rest-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch19-rest-reuse-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch19-tables-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ch19-tables-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: ch19-tables-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch21-extra-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch21-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ch22-extra-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -972,31 +460,53 @@
 - 採用しません: checker-assume-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-assume-20261125-kirimasim022.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-assume-20261125-seed73-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checker-assume-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-binding-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-initialization-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checkpoint-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checkpoint-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checkpoint-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checkpoint-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checkpoint-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: checkpoint-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: citation-refinement-icarus.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: citation-refinement-verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-collection-20261126-verilator5054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-property-initializers-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-property-initializers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-property-initializers-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-property-initializers-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-stream-cycle-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-string-containers-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-string-containers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-string-containers-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-string-containers-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-typed-queues-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-typed-queues-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-typed-queues-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: class-typed-queues-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: compilation-unit-20261111-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: compilation-unit-20261111-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: compilation-unit-20261111-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: config-expansion-20261126-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-function-ports-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-function-ports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-function-ports-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-function-ports-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-power-20261119n-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-power-20261119n-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constant-power-20261119n-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constcall-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constcall-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constcall-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constraint-calls-20261125-verilator5.052-qualified.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: constraint-calls-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: controlled-statement-timing-20261205-kirimasim-c738e43d.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: controlled-statement-timing-20261205-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: controlled-statement-timing-20261205-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-database-and-scope-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-database-load-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-database-set-name-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
@@ -1005,6 +515,10 @@
 - 採用しません: coverpoint-warnings-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: default-times-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: default-times-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: default-times-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: default-times-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: default-times-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: default-times-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: depthfix-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1027,26 +541,43 @@
 - 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: division-boundaries-20261119c-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: division-boundaries-20261119c-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: domain-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: domain-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-chain-escape-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-cxx-boundary-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-cxx-boundary-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-disabled-values-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-foreign-preconditions-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-function-ack-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-native-layout-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-optional-packed-20261125-feature-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-optional-packed-20261125-header-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-output-initial-20261125-verilator5.052-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-output-initial-20261125-verilator5.054-qualified.json を集計から除外しました。
-- 採用しません: dpi-packed-c3-20261125-feature-ghost.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-packed-c3-20261125-feature-ghost.json を集計から除外しました。
 - 採用しません: dpi-packed-c3-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-packed-c3-20261125-header-ghost.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-packed-c3-20261125-header-ghost.json を集計から除外しました。
 - 採用しません: dpi-packed-storage-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-portability-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-pure-calls-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-shared-binary-20261125-ghost-header.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-shared-binary-20261125-verilator-header.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-portability-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-prototype-guard-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-prototype-guard-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-calls-20261125-ghost-qualified.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-calls-20261125-verilator5.052-qualified.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-calls-20261125-verilator5.054-qualified.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-io-20261125-verilator5.052-qualified.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-io-20261125-verilator5.054-qualified.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-shared-binary-20261125-ghost-header.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-shared-binary-20261125-verilator-header.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、dpi-shared-binary-refreshed-20261204.json を集計から除外しました。
 - 採用しません: dpi-user-keys-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-user-keys-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-versioned-dependencies-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-vpi-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-vpi-boundaries-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: dpi-vpi-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run3.json: 古い、未知の、または古いランナーの出身。
@@ -1057,19 +588,34 @@
 - 採用しません: expression-gaps-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-roles-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-roles-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: expression-roles-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: extended-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: extended-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: extended-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: extended-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: finish-diagnostic-control-20261204-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: focused-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: focused-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: focused-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: focused-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-include-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: focused-gaps-include-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fourstate-boundaries-20261119d-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fourstate-boundaries-20261119d-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fsm-transitions-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fsm-transitions-and-selects-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fsm-transitions-and-selects-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: full-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: full-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: full-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap-refinement-20261024-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap-refinement-20261024-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap-refinement-20261024-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1108,9 +654,9 @@
 - 採用しません: ghost-runner-dpi-chain-escape-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-dpi-native-struct-layout-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-dpi-packed-storage-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-dpi-shared-binary-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-dpi-sv31a-optional-header-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-dpi-sv31a-optional-runtime-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-dpi-shared-binary-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-dpi-sv31a-optional-header-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-dpi-sv31a-optional-runtime-20261203.json を集計から除外しました。
 - 採用しません: ghost-runner-earlier-build-8c8387128de7-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-annex-n-helper-signatures-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-annex-n-uniform-ranges-20261203.json: 古い、未知の、または古いランナーの出身。
@@ -1118,7 +664,7 @@
 - 採用しません: ghost-runner-ghost-class-stream-cycle-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-config-expansion-grammar-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-dpi-object-loading-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-dpi-pure-calls-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-dpi-pure-calls-20261203.json を集計から除外しました。
 - 採用しません: ghost-runner-ghost-dpi-versioned-dependencies-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-evcd-close-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-fsm-transition-coverage-20261203.json: 古い、未知の、または古いランナーの出身。
@@ -1127,7 +673,7 @@
 - 採用しません: ghost-runner-ghost-optional-lexical-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-sequence-method-migration-20261203.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-stacktrace-20261203.json を集計から除外しました。
-- 採用しません: ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json を集計から除外しました。
 - 採用しません: ghost-runner-ghost-vpi-frame-scope-editions-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-vpi-thread-start-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-runner-ghost-waveform-sections-20261203.json: 古い、未知の、または古いランナーの出身。
@@ -1147,9 +693,9 @@
 - 採用しません: ghost-setup-dpi-chain-escape-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-dpi-native-struct-layout-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-dpi-packed-storage-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-dpi-shared-binary-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-dpi-sv31a-optional-header-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-dpi-sv31a-optional-runtime-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-dpi-shared-binary-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-dpi-sv31a-optional-header-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-dpi-sv31a-optional-runtime-20261203.json を集計から除外しました。
 - 採用しません: ghost-setup-earlier-build-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-annex-n-helper-signatures-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-annex-n-uniform-ranges-20261203.json: 古い、未知の、または古いランナーの出身。
@@ -1157,7 +703,7 @@
 - 採用しません: ghost-setup-ghost-class-stream-cycle-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-config-expansion-grammar-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-dpi-object-loading-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-dpi-pure-calls-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-ghost-dpi-pure-calls-20261203.json を集計から除外しました。
 - 採用しません: ghost-setup-ghost-dpi-versioned-dependencies-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-evcd-close-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-fsm-transition-coverage-20261203.json: 古い、未知の、または古いランナーの出身。
@@ -1166,7 +712,7 @@
 - 採用しません: ghost-setup-ghost-optional-lexical-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-sequence-method-migration-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-stacktrace-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json を集計から除外しました。
 - 採用しません: ghost-setup-ghost-vpi-frame-scope-editions-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-vpi-thread-start-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: ghost-setup-ghost-waveform-sections-20261203.json: 古い、未知の、または古いランナーの出身。
@@ -1184,22 +730,38 @@
 - 採用しません: ghost-specialized-setup-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: handle-equality-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: handle-equality-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: header-scope-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: header-scope-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: header-scope-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: header-scope-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: icarus.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: identifier-1024-isolated-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: identifier-1024-isolated-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: identifier-1024-isolated-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: identifier-1024-requalification-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: identifier-1024-requalification-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: instance-array-ports-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: instance-array-ports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: instance-array-ports-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: instance-array-ports-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: intcompat-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: intcompat-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: intcompat-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-array-string-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-array-string-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: interface-array-string-methods-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: interface-array-string-methods-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-queue-subroutines-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-queue-subroutines-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: interface-queue-subroutines-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: interface-queue-subroutines-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-132-134-20261205-kirimasim-c738e43d.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
@@ -1228,6 +790,8 @@
 - 採用しません: keyword-tests-20261024-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keyword-tests-20261024-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keywords-inherited-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: keywords-inherited-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: keywords-inherited-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-683c3126-20261206.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json: 古い、未知の、または古いランナーの出身。
@@ -1240,277 +804,560 @@
 - 採用しません: kirimasim-vectored-qualification-20261204.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-defaults-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、language-defaults-20261125-ghost.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、language-defaults-20261125-icarus13.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、language-defaults-20261125-verilator5.054.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-diagnostics-20261125-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-diagnostics-20261125-icarus13.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-diagnostics-20261125-verilator5.054.json を集計から除外しました。
 - 採用しません: language-diagnostics-ordinary-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-extension-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-extension-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-extension-directive-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-a-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-a-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-a-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-a-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aa-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aa-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aa-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aa-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ab-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ab-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ab-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ab-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ac-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ac-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ac-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ac-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ad-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ad-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ad-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ad-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ae-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ae-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ae-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ae-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-af-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-af-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-af-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-af-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ag-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ag-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ag-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ag-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ah-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ah-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ah-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ah-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ai-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ai-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ai-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ai-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aj-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aj-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ak-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ak-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ak-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ak-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-al-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-al-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-al-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-al-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-am-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-am-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-am-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-am-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-an-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-an-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-an-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-an-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ao-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ao-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ao-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ao-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aq-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aq-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aq-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aq-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-as-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-as-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-as-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-as-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-at-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-at-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-at-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-at-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aw-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aw-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-aw-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ax-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ax-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ax-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ax-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ay-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ay-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ay-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ay-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-b-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-b-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-b-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-b-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ba-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ba-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ba-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ba-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bb-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bb-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bb-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bb-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bd-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bd-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bd-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bd-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-be-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-be-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-be-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-be-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bf-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bf-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bf-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bf-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bg-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bg-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bg-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bg-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bh-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bh-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bh-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bh-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bi-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bi-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bi-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bi-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bj-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bj-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bk-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bk-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bk-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bk-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bl-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bl-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bl-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bl-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bm-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bm-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bm-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bn-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bn-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bn-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bn-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bo-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bo-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bo-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bo-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bp-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bp-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bp-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bq-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bq-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bq-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bq-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-br-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-br-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-br-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-br-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bs-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bs-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bs-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bs-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bt-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bt-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bt-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bt-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bu-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bu-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bu-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bu-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bv-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bv-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bv-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bv-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bw-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bw-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bw-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bx-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bx-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bx-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bx-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-by-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-by-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-by-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-by-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bz-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bz-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bz-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-bz-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-c-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-c-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-c-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-c-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cb-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cb-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cb-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cb-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cc-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cc-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cc-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cc-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ce-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ce-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ce-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ce-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ch-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ch-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ch-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ch-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ci-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ci-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ci-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ci-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cj-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cj-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ck-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ck-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ck-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ck-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cl-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cl-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cl-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cm-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cm-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cm-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cn-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cn-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-includes-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-includes-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cn-includes-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cn-includes-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-co-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-co-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-co-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-co-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cp-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cp-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cp-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cr-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cr-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cr-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cr-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cs-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cs-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cs-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cs-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ct-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ct-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ct-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-ct-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cu-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cu-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cu-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cu-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cv-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cv-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cv-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cv-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cw-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cw-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cw-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cx-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cx-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cx-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cx-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cy-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cy-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cy-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cy-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cz-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cz-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cz-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-cz-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-d-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-d-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-d-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-d-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-da-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-da-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-da-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-da-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-db-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-db-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-db-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-db-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dc-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dc-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dc-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dc-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dd-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dd-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dd-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dd-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-de-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-de-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-de-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-de-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-df-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-df-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-df-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-df-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dg-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dg-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dg-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dg-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-di-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-di-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-di-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-di-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dj-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dj-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dl-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dl-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dl-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dm-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dm-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dm-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dn-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dn-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dn-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-do-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-do-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-do-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-do-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dp-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dp-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-dp-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-e-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-e-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-e-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-e-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-f-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-f-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-f-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-f-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-g-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-g-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-g-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-g-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-h-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-h-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-h-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-h-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-j-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-j-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-j-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-j-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-k-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-k-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-k-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-k-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-l-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-l-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-l-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-l-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-m-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-m-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-m-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-m-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-n-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-n-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-n-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-n-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-o-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-o-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-o-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-o-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-p-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-p-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-p-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-p-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-q-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-q-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-q-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-q-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-r-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-r-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-r-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-r-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-s-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-s-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-s-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-s-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-t-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-t-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-t-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-t-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-u-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-u-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-u-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-u-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-v-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-v-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-v-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-v-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-w-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-w-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-w-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-w-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-x-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-x-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-x-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-x-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-y-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-y-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-y-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-y-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-z-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-z-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-z-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-gaps-z-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-latitude-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-latitude-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-latitude-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: language-latitude-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: legal-strength-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: legal-strength-20261202-kirimasim-91df496c.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: legal-strength-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: legal-strength-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-cell-categories-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-cell-categories-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: mailbox-bound-domain-20261126-ghost-verilator.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: library-database-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: library-include-refresh-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: library-map-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: library-map-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: library-map-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: library-map-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、mailbox-bound-domain-20261126-ghost-verilator.json を集計から除外しました。
+- 採用しません: managed-storage-20261126-verilator5054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: memory-file-boundaries-20261119k-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: memory-file-boundaries-20261119k-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: namespace-vpi-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: namespace-vpi-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: namespace-vpi-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: namespace-vpi-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: narrow-priority-scoped-controls-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: nba-boundaries-20261119h-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: nba-boundaries-20261119h-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-power-controls-20261119l-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-power-controls-20261119l-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-timing-categories-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-timing-oracles-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-timing-oracles-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: negative-timing-oracles-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: null-instance-access-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: null-instance-access-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: optional-lexical-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: optional-lexical-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-tokens-2-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-2-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-2-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-tokens-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-tokens-3-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-3-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: oracle-tokens-3-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-imports-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-imports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-imports-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-imports-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-initializers-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-initializers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-initializers-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-initializers-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-structure-dynamic-members-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-structure-dynamic-members-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-structure-dynamic-members-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: package-structure-dynamic-members-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-20261119b-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-lanes-20261119b-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-a622-recheck-20261119w-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-a622-recheck-20261119w-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-lanes-a622-recheck-20261119w-run3.json: 古い、未知の、または古いランナーの出身。
@@ -1519,34 +1366,62 @@
 - 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-read-controls-20261119w-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: packed-read-controls-20261119w-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pattern-subroutine-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pattern-subroutine-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: pattern-subroutine-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: pinned-recheck-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: pinned-recheck-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: portable-fixtures-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: portable-fixtures-20261216-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: power-boundaries-20261119f-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: power-boundaries-20261119f-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pragma-reset-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: pragma-reset-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-effects-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: preprocessor-effects-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: preprocessor-effects-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-refresh-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-refresh-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: preprocessor-refresh-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: preprocessor-refresh-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: primitives-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: primitives-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: primitives-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: product-constraints-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: product-constraints-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: product-constraints-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: product-constraints-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-author-digests-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-author-digests-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-block-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-block-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-cipher-methods-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-cipher-methods-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-digests-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-digests-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-encodings-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-encodings-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-encryption-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-licenses-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-licenses-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-multiple-recipients-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-multiple-recipients-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-nested-decryption-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-nested-decryption-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-openpgp-methods-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-openpgp-methods-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-pragma-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-public-keys-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-public-keys-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-state-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-table-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: protect-table-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-persim-20261027-icarus14.json: 古い、未知の、または古いランナーの出身。
@@ -1556,9 +1431,14 @@
 - 採用しません: quality-vpi-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-negative-zero-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-negative-zero-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: real-negative-zero-20261201-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: real-negative-zero-20261201-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-zero-static-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-zero-static-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: real-zero-static-20261201-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: real-zero-static-20261201-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: recrem-boundary-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: recrem-boundary-20261216-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: refresh-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: refresh-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-order-callback-relations-20261130-ghost.json: 古い、未知の、または古いランナーの出身。
@@ -1566,37 +1446,67 @@
 - 採用しません: regex-refinement-20261025-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap-20261114-kirimasim-77c27531.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap2-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap2-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap2-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap3-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap3-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap3-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap5-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap5-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap5-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap6-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap6-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap6-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap7-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap7-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap7-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap7-20261121-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap7-20261121-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap7-20261121-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap8-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap8-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: reqgap8-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: resolver-history-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: resolver-history-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: resolver-history-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: rng-scheduling-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: rng-scheduling-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: rng-scheduling-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: runtime-errors-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: runtime-errors-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: runtime-errors-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sdf-fixture-controls-20261216-kirimasim-2fc029a5.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sdf-fixture-controls-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、sdf-pulse-option-reference-20261216-ghost.json を集計から除外しました。
 - 採用しません: side-effects-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: side-effects-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: side-effects-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: single-pass-library-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: single-pass-library-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: single-pass-library-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、soft-distribution-20261125-ghost-qualified.json を集計から除外しました。
 - 採用しません: source-default-refresh-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: source-default-refresh-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: source-default-refresh-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: source-default-refresh-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: stacktrace-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、stacktrace-coverage-20261125-ghost.json を集計から除外しました。
 - 採用しません: static-locals-interface-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: static-locals-interface-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: static-locals-interface-methods-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: static-locals-interface-methods-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stream-boundaries-20261119a-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: stream-boundaries-20261119a-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: strength-events-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: strength-events-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: strength-events-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: string-element-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: string-element-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-icarus.json: 古い、未知の、または古いランナーの出身。
@@ -1605,16 +1515,30 @@
 - 採用しません: subroutine-initialization-group-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sv-policy-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sv-policy-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: sv-policy-boundaries-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: sv-policy-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sv2023-thin-20261121-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: sv2023-thin-20261121-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: sv2023-thin-20261121-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: target-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: target-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: target-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: target-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-udp-targets-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: task-dpi-linkage-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: task-dpi-linkage-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: task-dpi-linkage-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: task-dpi-linkage-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: task-dpi-linkage-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: task-dpi-linkage-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fix-20261113-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-fix-20261113-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-fix-20261113-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-icarus-include.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -1622,42 +1546,87 @@
 - 採用しません: test-fixes-20261031-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-fixes-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-fixes-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-issues-113-120-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-issues-113-120-20261203-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-issues-113-120-20261203-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-20261201-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-20261201-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261120-ghost-strict.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261120b-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261202-kirimasim-91df496c.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261206-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: test-side-fixes-20261206-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: triggered-typed-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: triggered-typed-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: triggered-typed-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: triggered-typed-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: unpacked-union-c-layout-20261127-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-standalone-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-standalone-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-standalone-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-standalone-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-sv-repro-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-sv-repro-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-sv-repro-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-sv-repro-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-sv-repro-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: uvm-sv-repro-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vector-bits-empty-config-20261205-kirimasim-402f217b.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vector-bits-empty-config-20261205-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vector-bits-empty-config-20261205-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vector-net-access-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vector-net-access-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vector-net-access-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vif-subroutine-calls-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vif-subroutine-calls-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vif-subroutine-calls-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vif-subroutine-calls-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vifsense-20261114-kirimasim-77c27531.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vifsense-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vifsense-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: virtual-sensitivity-20261126-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: virtual-sensitivity-20261126-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: virtual-sensitivity-20261126-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-action-feature-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-callback-relationships-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-counts-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-checkpoint-phases-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-checkpoint-phases-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-checkpoint-phases-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-checkpoint-phases-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-compatibility-scope-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-constant-ranges-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-constant-ranges-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-covered-count-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-covered-count-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-delay-ownership-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-delay-ownership-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-delay-ownership-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-diagram-access-20261127-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-dpi-bridge-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-dpi-bridge-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-expression-traversal-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-expression-traversal-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-frame-editions-20261126-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-frame-validity-20261126-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-interactive-scope-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-io-decl-refinement-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-io-decl-refinement-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1364v1995-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1364v2001-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1364v2005-ghost.json を集計から除外しました。
@@ -1665,21 +1634,31 @@
 - 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1800v2009-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1800v2023-ghost.json を集計から除外しました。
 - 採用しません: vpi-legacy-applicability-20261125-ghost-default.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-legacy-applicability-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-mode-selection-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-options-and-action-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-options-and-action-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-other-transient-20261127-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-program-checkpoint-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-program-ports-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、vpi-restart-release-20261127-ghost-strict.json を集計から除外しました。
 - 採用しません: vpi-runtime-release-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-scope-net-bits-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-scope-net-bits-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-side-effects-callbacks-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-side-effects-callbacks-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-side-effects-callbacks-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-size-callback-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-start-callbacks-20261125-frame-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-start-callbacks-20261125-thread-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-subtypes-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-subtypes-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-typespec-expressions-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpi-typespec-expressions-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-vlog-options-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpidpi-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpidpi-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: vpidpi-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave2-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave2-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave2-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1706,6 +1685,7 @@
 - 採用しません: wave8-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: waveform-sections-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: waveform-sections-ordinary-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: waveform-sections-ordinary-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-kirimasim-33cee3fa.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -1714,50 +1694,74 @@
 - 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-array-shapes-20261119ab-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-array-shapes-20261119ab-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-bitvector-queries-20261119z-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-bitvector-queries-20261119z-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-boundaries-20261116-kirimasim-cfa2ccd7-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-boundaries-20261116-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-boundaries-20261116-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-casts-20261119q-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-casts-20261119q-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-casts-20261119q-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-constant-calls-20261119s-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-constant-calls-20261119s-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-forces-20261119r-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-forces-20261119r-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-forces-20261119r-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-fields-20261119y-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-fields-20261119y-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-roundtrips-20261119v-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-format-roundtrips-20261119v-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-runtime-aliases-20261119u-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-runtime-aliases-20261119u-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-scan-20261119g-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-scan-20261119g-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-scan-20261119g-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-shifts-20261119p-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-shifts-20261119p-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-shifts-20261119p-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-values-20261119m-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-values-20261119m-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: wide-values-20261119m-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 
 <a id="status-of-research-by-chapter-and-appendix"></a>
 
@@ -2677,7 +2681,7 @@ SystemVerilog ソース定義にモジュールインスタンスがどのよう
 
 ### SV2023-3.10-EXTRACT-LIBRARY-MAP-LOCATION
 
-`3.10` / `normal` / 実行確認あり
+`3.10` / `normal` / テスト対応あり・実行未確認
 
 ライブラリマップファイルはライブラリセルをソースコードの位置に関連付ける。
 
@@ -3017,7 +3021,7 @@ $unit に適用したパッケージ型スコープ分解演算子は，コン�
 
 ### SV2023-3.12.1-EXTRACT-NO-UNIT-IMPORT
 
-`3.12.1` / `error` / 実行確認あり
+`3.12.1` / `error` / テスト対応あり・実行未確認
 
 コンパイルユニットスコープはインポート宣言で名前付けできません。
 
@@ -3522,7 +3526,7 @@ module、program、package、interface、コンパイル単位のスコープは
 
 ### SV2023-3.14.2.3-EXTRACT-IMPLEMENTATION-TIME-DEFAULT
 
-`3.14.2.3` / `normal` / 実行確認あり
+`3.14.2.3` / `normal` / テスト対応あり・実行未確認
 
 標準時間単位と標準精度は実装に特有である。
 
@@ -5432,7 +5436,7 @@ ASCII 0x 60 を持つ深いアクセント文字はコンパイラ指令を導�
 
 ### SV2023-5.6.4-EXTRACT-TOOL-DIRECTIVE-EXTENSION
 
-`5.6.4` / `normal` / 実行確認あり
+`5.6.4` / `normal` / テスト対応あり・実行未確認
 
 実装は標準セットを超えたツール特有の指令を追加して提供することができる。
 
@@ -6731,7 +6735,7 @@ bit 1 の値を持つ属性は，その属性に対して明示的な値を持�
 
 ### SV2023-5.12-EXTRACT-NO-ATTRIBUTE-IN-VALUE
 
-`5.12` / `error` / 実行確認あり
+`5.12` / `error` / テスト対応あり・実行未確認
 
 属性値表現は属性のインスタンスを含めてはいけません。
 
@@ -7253,7 +7257,7 @@ byte 型のインデックス化を許すにもかかわらず，文字列は特
 
 ### SV2023-6.5-EXTRACT-INPUT-VARIABLE-DRIVER
 
-`6.5` / `error` / 実行確認あり
+`6.5` / `error` / テスト対応あり・実行未確認
 
 入力ポート変数は暗黙的な連続的な駆動代入を持ち，独立に代入ることはできない。
 
@@ -9665,7 +9669,7 @@ bitパターンが負の有意性を持つかどうかは，ネットと変数�
 
 ### SV2023-6.8-EXTRACT-NO-AUTOMATIC-OUTSIDE-PROCEDURE
 
-`6.8` / `error` / 実行確認あり
+`6.8` / `error` / テスト対応あり・実行未確認
 
 非手続きデータ宣言は，明示的な自動寿命キーワードを使用できない。
 
@@ -9896,7 +9900,7 @@ integer 表現はベクトル範囲の両端点に対して定数である。
 
 ### SV2023-6.9.1-EXTRACT-RANGE-KNOWN-ENDPOINTS
 
-`6.9.1` / `error` / 実行確認あり
+`6.9.1` / `error` / テスト対応あり・実行未確認
 
 ベクトル範囲の終点は，xまたはzビットを含まない。
 
@@ -11014,7 +11018,7 @@ chandle == 比較は他のチャンドルまたは null に対してのみ許可
 
 ### SV2023-6.14-EXTRACT-NO-PACKED
 
-`6.14` / `error` / 実行確認あり
+`6.14` / `error` / テスト対応あり・実行未確認
 
 チャンドルはpackedタイプでは使えません。
 
@@ -12393,7 +12397,7 @@ realtoaは、対応するASCII変換メソッドの逆として、呼出し対�
 
 ### SV2023-6.18-EXTRACT-DEFERRED-PREFIX-CLASS
 
-`6.18` / `error` / 実行確認あり
+`6.18` / `error` / テスト対応あり・実行未確認
 
 ここでは，クラスの範囲選択接頭辞をクラスタイプに解析する。
 
@@ -12503,7 +12507,7 @@ typedefはインタフェースポート参照，オプション定数選択，�
 
 ### SV2023-6.18-EXTRACT-TYPE-BEFORE-USE
 
-`6.18` / `error` / 実行確認あり
+`6.18` / `error` / テスト対応あり・実行未確認
 
 ユーザ定義データ型宣言は，その型識別子の参照の前に出現しなければならない。
 
@@ -12515,7 +12519,7 @@ typedefはインタフェースポート参照，オプション定数選択，�
 
 ### SV2023-6.18-EXTRACT-TYPE-NAME-SCOPE
 
-`6.18` / `error` / 実行確認あり
+`6.18` / `error` / テスト対応あり・実行未確認
 
 ユーザタイプ識別子はデータ識別子の範囲規則に従うが，それらへの階層的参照は禁止される。
 
@@ -13530,7 +13534,7 @@ localparam 宣言はパラメータポートリストにおいてもその値/�
 
 ### SV2023-6.20.1-EXTRACT-SPECIALIZATION-MUST-OVERRIDE
 
-`6.20.1` / `error` / 実行確認あり
+`6.20.1` / `error` / テスト対応あり・実行未確認
 
 標準がないパラメータを持つクラスの特化は必ず要求されたオーバライドを提供する。
 
@@ -13734,7 +13738,7 @@ specparamはspecparam特有のルールの下で他のスペクトルパラメ�
 
 ### SV2023-6.20.2-EXTRACT-TYPED-OVERRIDE-COMPATIBLE
 
-`6.20.2` / `error` / 実行確認あり
+`6.20.2` / `error` / テスト対応あり・実行未確認
 
 明示的にタイプされたパラメータに代入たり，上書きしたりする表現は，その宣言されたタイプと代入が互換性がある必要がある。
 
@@ -13807,7 +13811,7 @@ enum，struct，union，class，interface class を用いて型パラメータ�
 
 ### SV2023-6.20.3-EXTRACT-PREFIX-RESOLVES-CLASS
 
-`6.20.3` / `error` / 実行確認あり
+`6.20.3` / `error` / テスト対応あり・実行未確認
 
 クラススコープ選択接頭辞として使用されるタイプパラメータはクラスタイプに解決されなければならない。
 
@@ -13831,7 +13835,7 @@ typedef 宣言，タイプ演算子，タイプパラメータ代入のみで，
 
 ### SV2023-6.20.3-EXTRACT-RESTRICTION-CONFORMANCE
 
-`6.20.3` / `error` / 実行確認あり
+`6.20.3` / `error` / テスト対応あり・実行未確認
 
 割り当てられた型は，基本カテゴリ型パラメータ制約に従う必要がある。
 
@@ -13952,7 +13956,7 @@ specparam は宣言範囲を持たず，許容されたオーバーライド後�
 
 ### SV2023-6.20.5-EXTRACT-NO-SPECPARAM-IN-PARAMETER
 
-`6.20.5` / `error` / 実行確認あり
+`6.20.5` / `error` / テスト対応あり・実行未確認
 
 localparam 値表現は specparams を含めません。
 
@@ -14038,7 +14042,7 @@ specparam はモジュールボディまたは指定ブロックのみで宣言�
 
 ### SV2023-6.20.5-EXTRACT-SPECPARAM-USE-SCOPE
 
-`6.20.5` / `error` / 実行確認あり
+`6.20.5` / `error` / テスト対応あり・実行未確認
 
 スペックパラメータは，その許可されたモジュール／指定文脈でのみ使用可能であり，宣言範囲指定を提供できない。
 
@@ -14445,7 +14449,7 @@ $isunbounded bit はパッケージスコープまたは階層的パラメータ
 
 ### SV2023-6.21-EXTRACT-NO-AUTOMATIC-NBA
 
-`6.21` / `error` / 実行確認あり
+`6.21` / `error` / テスト対応あり・実行未確認
 
 自動変数や動的にサイズを変える配列要素は，ブロックしない代入では書き込めない。
 
@@ -14941,7 +14945,7 @@ enumキャストは，部材値を宣言した場合に成功する。
 
 ### SV2023-6.23-EXTRACT-TYPE-COMPARISON-OPERANDS
 
-`6.23` / `error` / 実行確認あり
+`6.23` / `error` / テスト対応あり・実行未確認
 
 型参照 in ==,!=, ===, or!== は他の型参照とのみ比較できる。
 
@@ -15837,7 +15841,7 @@ packed構造体はメンバのbitフィールドを隙間なく連続して格�
 
 ### SV2023-7.2.1-EXTRACT-NO-UNPACKED-SIGN
 
-`7.2.1` / `error` / 実行確認あり
+`7.2.1` / `error` / テスト対応あり・実行未確認
 
 unpacked構造体には、構造体全体に適用する符号修飾子を付けることはできない。
 
@@ -16227,7 +16231,7 @@ packedユニオンの2状態メンバを読み込むと，4状態を2状態に�
 
 ### SV2023-7.3.1-EXTRACT-UNPACKED-C-ORDER
 
-`7.3.1` / `normal` / 実行確認あり
+`7.3.1` / `normal` / テスト対応あり・実行未確認
 
 unpacked構造の非パッケージ化ユニオンは，実装依存表現に従ってC互換の上昇アドレス部品順序化を用いる。
 
@@ -16606,7 +16610,7 @@ unpacked配列は任意の要素データ型を許容し，再帰的に配列値
 
 ### SV2023-7.4.2-EXTRACT-UNPACKED-RANGE-ENDPOINTS
 
-`7.4.2` / `error` / 実行確認あり
+`7.4.2` / `error` / テスト対応あり・実行未確認
 
 unpacked integer 次元は負の値を含む任意の既知の定数端点を用いることができる。x/zエンドポイントは禁止です
 
@@ -16718,7 +16722,7 @@ unpacked次元よりもパッケージされた次元が速く変化する。右
 
 ### SV2023-7.4.5-EXTRACT-CONSTANT-WIDTH
 
-`7.4.5` / `error` / 実行確認あり
+`7.4.5` / `error` / テスト対応あり・実行未確認
 
 スライスまたはパート選択は一定のサイズでなければなりません。位置は変わります
 
@@ -17094,7 +17098,7 @@ packed配列のスライスはpacked unpacked配列のスライ스はunpackedで
 
 ### SV2023-7.4.6-EXTRACT-NO-ASSOCIATIVE-SLICE
 
-`7.4.6` / `error` / 実行確認あり
+`7.4.6` / `error` / テスト対応あり・実行未確認
 
 連想配列はスライスできないが，その整数値と要素は読み込み／書き込み／等価操作をサポートする。
 
@@ -17248,7 +17252,7 @@ unpacked 変数配列は，構成や配列代入によってランタイムで�
 
 ### SV2023-7.5.1-EXTRACT-NEW-CONTEXT
 
-`7.5.1` / `error` / 実行確認あり
+`7.5.1` / `error` / テスト対応あり・実行未確認
 
 ダイナミック配列は，RHSの宣言代入またはブロック手続き代入であり，LHSはダイナミックアレーを表す。文法は範囲でない変数 lvalueを使います
 
@@ -17461,7 +17465,7 @@ int を返す引数なしのメソッドである。
 
 ### SV2023-7.6-EXTRACT-ASSOCIATIVE-ONLY-ASSOCIATIVE
 
-`7.6` / `error` / 実行確認あり
+`7.6` / `error` / テスト対応あり・実行未確認
 
 7.9.9 下の適切な連想配列とのみ，連想配列は代入互換である。
 
@@ -17499,7 +17503,7 @@ unpacked 配列連結を含む表現は，適合配列代入源となる。
 
 ### SV2023-7.6-EXTRACT-FIXED-TARGET-COUNT
 
-`7.6` / `error` / 実行確認あり
+`7.6` / `error` / テスト対応あり・実行未確認
 
 固定サイズの配列やスライスに代入るには，ソースとターゲットの要素数が一致する必要がある。
 
@@ -17554,7 +17558,7 @@ packed unpacked 配列から直接代入るには，明示的なキャストが�
 
 ### SV2023-7.6-EXTRACT-OUTER-KIND-RELAXATION
 
-`7.6` / `error` / 実行確認あり
+`7.6` / `error` / テスト対応あり・実行未確認
 
 配列割当は最も遅い固定型，動的型，キュー型で異なるが，すべての高速次元は型等価性規則に従う必要がある。unpacked 次元数は一致しなければなりません。
 
@@ -17794,7 +17798,7 @@ DPI 出力形式に動的配列やキュー実体を渡すことはできない�
 
 ### SV2023-7.8-EXTRACT-UNPACKED-ELEMENT-EXPRESSION
 
-`7.8` / `error` / 実行確認あり
+`7.8` / `error` / テスト対応あり・実行未確認
 
 連想配列の要素は unpacked なので、配列全体のコピーと比較を除き、式で使う前に要素を選択しなければならない;連想配列全体を算術演算子やビット演算子のオペランドに使うと違反である。
 
@@ -17843,7 +17847,7 @@ DPI 出力形式に動的配列やキュー実体を渡すことはできない�
 
 ### SV2023-7.8.1-EXTRACT-NO-NONINTEGRAL-WILDCARD
 
-`7.8.1` / `error` / 実行確認あり
+`7.8.1` / `error` / テスト対応あり・実行未確認
 
 非整数ワイドキャラインデックスはエラーである。
 
@@ -17855,7 +17859,7 @@ DPI 出力形式に動的配列やキュー実体を渡すことはできない�
 
 ### SV2023-7.8.1-EXTRACT-NO-WILDCARD-FOREACH
 
-`7.8.1` / `error` / 実行確認あり
+`7.8.1` / `error` / テスト対応あり・実行未確認
 
 ワイルドカードインデックス連想配列は foreach で反復できません。
 
@@ -17867,7 +17871,7 @@ DPI 出力形式に動的配列やキュー実体を渡すことはできない�
 
 ### SV2023-7.8.1-EXTRACT-NO-WILDCARD-RETURNING-METHOD
 
-`7.8.1` / `error` / 実行確認あり
+`7.8.1` / `error` / テスト対応あり・実行未確認
 
 ワイルドカードインデックス連想配列は、インデックス値または値の配列を返す指定された配列操作メソッドを使用できません。
 
@@ -18534,7 +18538,7 @@ int を返すメソッドは，インデックス引数を参照で渡す。
 
 ### SV2023-7.9.7-NO-WILDCARD
 
-`7.9.7` / `error` / 実行確認あり
+`7.9.7` / `error` / テスト対応あり・実行未確認
 
 ワードカードインデックスのある連想配列では prev() を使うことはできません。
 
@@ -19408,7 +19412,7 @@ unpacked連結を用いて，オペレータ／代入ルールの下でキュー
 
 ### SV2023-7.12-EXTRACT-ITERATOR-REQUIRES-WITH
 
-`7.12` / `error` / 実行確認あり
+`7.12` / `error` / テスト対応あり・実行未確認
 
 これは、with 条件を指定しないと反復引数を指定できないことを意味します。
 
@@ -19456,7 +19460,7 @@ unpacked連結を用いて，オペレータ／代入ルールの下でキュー
 
 ### SV2023-7.12-EXTRACT-WITH-PARENTHESES
 
-`7.12` / `error` / 実行確認あり
+`7.12` / `error` / テスト対応あり・実行未確認
 
 条件付きの配列操作は，ランダミゼーションの括弧付き制約とは異なり，表現を括弧内に閉じる。
 
@@ -19482,7 +19486,7 @@ unpacked連結を用いて，オペレータ／代入ルールの下でキュー
 
 ### SV2023-7.12.1-EXTRACT-FIND-BOOLEAN-WITH
 
-`7.12.1` / `error` / 実行確認あり
+`7.12.1` / `error` / テスト対応あり・実行未確認
 
 すべての find/find_index/find_first/find_first_index/find_last/find_last_index メソッドは、 表現がブール値として評価される必要があります。
 
@@ -19700,7 +19704,7 @@ min() は複数の要素が結合しても、 with 表現が最小のソース�
 
 ### SV2023-7.12.1-EXTRACT-NO-WILDCARD-LOCATOR
 
-`7.12.1` / `error` / 実行確認あり
+`7.12.1` / `error` / テスト対応あり・実行未確認
 
 ワイルドカードインデックス連想配列はインデックスロカタを使用できません。
 
@@ -19757,7 +19761,7 @@ unique_index () は表現値の異なる値ごとに代表的なソースイン�
 
 ### SV2023-7.12.2-EXTRACT-ORDERING-NO-ASSOCIATIVE
 
-`7.12.2` / `error` / 実行確認あり
+`7.12.2` / `error` / テスト対応あり・実行未確認
 
 順序付け法は固定／動的unpacked行列要素を再配列するが，連想行列には適用できない。
 
@@ -19799,7 +19803,7 @@ reverse() は配列の要素の順を逆にする。
 
 ### SV2023-7.12.2-EXTRACT-REVERSE-NO-WITH
 
-`7.12.2` / `error` / 実行確認あり
+`7.12.2` / `error` / テスト対応あり・実行未確認
 
 reverse() に with 句を付けるとコンパイルエラーである。
 
@@ -19848,7 +19852,7 @@ shuffle() は配列の要素の順を乱数で並べ替えるので、結果は�
 
 ### SV2023-7.12.2-EXTRACT-SHUFFLE-NO-WITH
 
-`7.12.2` / `error` / 実行確認あり
+`7.12.2` / `error` / テスト対応あり・実行未確認
 
 shuffle() に with 句を付けるとコンパイルエラーである。
 
@@ -20114,7 +20118,7 @@ int int の次元をデフォルトで1にすると，連想型のインデッ�
 
 ### SV2023-7.12.5-EXTRACT-MAP-REQUIRED-WITH
 
-`7.12.5` / `error` / 実行確認あり
+`7.12.5` / `error` / テスト対応あり・実行未確認
 
 map() は、返される要素の値を指定する with 表現を必要とします。
 
@@ -20413,7 +20417,7 @@ super.new は任意の範囲／引数，宣言，任意の初期値，及び命�
 
 ### SV2023-8.4-EXTRACT-NO-ARBITRARY-POINTER
 
-`8.4` / `error` / 実行確認あり
+`8.4` / `error` / テスト対応あり・実行未確認
 
 これは，任意の SV データへの無制限型ポインタとして機能しない。
 
@@ -20463,7 +20467,7 @@ SV データオブジェクトアドレスは，Cスタイルのアドレス操�
 
 ### SV2023-8.4-EXTRACT-NULL-INSTANCE-ACCESS
 
-`8.4` / `error` / 実行確認あり
+`8.4` / `error` / テスト対応あり・実行未確認
 
 非静的メンバや仮想メソッドに対して，ヌルを介してアクセスすることは不法であり，結果は不明である。実装はエラーを発生させるかもしれません
 
@@ -20487,7 +20491,7 @@ SV クラスのインスタンスはチャンドルではなくオブジェク�
 
 ### SV2023-8.4-EXTRACT-OBJECT-GARBAGE-COLLECTION
 
-`8.4` / `normal` / 実行確認あり
+`8.4` / `normal` / テスト対応あり・実行未確認
 
 参照されないクラスオブジェクトはガベージコレクションされる。チャンドル持ち外国ポインタはクラスオブジェクトガベージコレクション意味論を獲得しない。
 
@@ -20547,7 +20551,7 @@ SV クラスのインスタンスはチャンドルではなくオブジェク�
 
 ### SV2023-8.5-EXTRACT-NO-HANDLE-TYPE-ACCESS
 
-`8.5` / `error` / 実行確認あり
+`8.5` / `error` / テスト対応あり・実行未確認
 
 クラスハンドルを通じてデータタイプにアクセスすることはできません。
 
@@ -20585,7 +20589,7 @@ SV クラスのインスタンスはチャンドルではなくオブジェク�
 
 ### SV2023-8.6-EXTRACT-AUTOMATIC-METHOD-LIFETIME
 
-`8.6` / `error` / 実行確認あり
+`8.6` / `error` / テスト対応あり・実行未確認
 
 クラスメソッドは自動的な寿命を持つ。クラスメソッドの 明示的な静的サブルーティンの寿命は違法です
 
@@ -20725,7 +20729,7 @@ new は関数でありブロックできないので、コンストラクタの�
 
 ### SV2023-8.7-EXTRACT-NO-STATIC-VIRTUAL-CONSTRUCTOR
 
-`8.7` / `error` / 実行確認あり
+`8.7` / `error` / テスト対応あり・実行未確認
 
 コンストラクタをstaticまたはvirtualにはできない。
 
@@ -20883,7 +20887,7 @@ staticプロパティは、クラスオブジェクトを構築せずに使用�
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-INSTANCE-ACCESS
 
-`8.10` / `error` / 実行確認あり
+`8.10` / `error` / テスト対応あり・実行未確認
 
 非静的メンバへの直接アクセスや静的メソッドでのこの利用はコンパイルエラーである。
 
@@ -20895,7 +20899,7 @@ staticプロパティは、クラスオブジェクトを構築せずに使用�
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-VIRTUAL
 
-`8.10` / `error` / 実行確認あり
+`8.10` / `error` / テスト対応あり・実行未確認
 
 静的手法は仮想化できない。
 
@@ -20963,7 +20967,7 @@ staticプロパティは、クラスオブジェクトを構築せずに使用�
 
 ### SV2023-8.11-EXTRACT-THIS-CONTEXT
 
-`8.11` / `error` / 実行確認あり
+`8.11` / `error` / テスト対応あり・実行未確認
 
 これは type(this) としてのみ許可され、または非静的クラスメソッド、制約、インライン制約メソッド、クラス埋め込みカバーグループの内部でのみ許可されます。他の用途は間違いだ
 
@@ -21098,7 +21102,7 @@ staticプロパティは、クラスオブジェクトを構築せずに使用�
 
 ### SV2023-8.13-EXTRACT-FINAL-CLASS
 
-`8.13` / `error` / 実行確認あり
+`8.13` / `error` / テスト対応あり・実行未確認
 
 二重点の終わりで宣言されたクラスは拡張できません。それから導き出そうとするのは間違いです
 
@@ -21494,7 +21498,7 @@ super.newコールまたは拡張仕様によって必要なスーパークラ�
 
 ### SV2023-8.17-EXTRACT-NO-DOUBLE-BASE-ARGUMENTS
 
-`8.17` / `error` / 実行確認あり
+`8.17` / `error` / テスト対応あり・実行未確認
 
 拡張が構造子引数を指定するとき、サブクラス構造子はsuper.new を明示的に呼び出す必要はありません。コンパイラがベースコールを提供します
 
@@ -21639,7 +21643,7 @@ local メンバーは宣言したクラスのメソッドだけが使え、派�
 
 ### SV2023-8.18-EXTRACT-PROTECTED-NO-OUTSIDE-ACCESS
 
-`8.18` / `error` / 実行確認あり
+`8.18` / `error` / テスト対応あり・実行未確認
 
 protected メンバーは local メンバーと同じく、そのクラスと派生クラスの外のコードからは隠されているので、そこから参照すると違反である。
 
@@ -21747,7 +21751,7 @@ protected のプロパティやメソッドは派生クラスに継承され、�
 
 ### SV2023-8.20-EXTRACT-FINAL-NO-OVERRIDE
 
-`8.20` / `error` / 実行確認あり
+`8.20` / `error` / テスト対応あり・実行未確認
 
 これは，最終メソッドのサブクラスのオバーライドは，メソッドが仮想であろうとなくともエラーとなる。
 
@@ -21785,7 +21789,7 @@ initial自体がメソッドをvirtualにすることはなく、virtualでは�
 
 ### SV2023-8.20-EXTRACT-INITIAL-NO-VIRTUAL-OVERRIDE
 
-`8.20` / `error` / 実行確認あり
+`8.20` / `error` / テスト対応あり・実行未確認
 
 メソッドはコロンの先頭で指定されるべきであり、仮想または純粋仮想ベースメソッドを上書きすることはできません。それは間違いだ
 
@@ -21910,7 +21914,7 @@ initial自体がメソッドをvirtualにすることはなく、virtualでは�
 
 ### SV2023-8.21-EXTRACT-CONCRETE-MUST-IMPLEMENT
 
-`8.21` / `error` / 実行確認あり
+`8.21` / `error` / テスト対応あり・実行未確認
 
 抽象階層から導出された非抽象クラスは，すべての継承された純粋仮想メソッドに対して，上書き実装を提供しなければならない。
 
@@ -22084,7 +22088,7 @@ initial自体がメソッドをvirtualにすることはなく、virtualでは�
 
 ### SV2023-8.23-EXTRACT-SCOPE-PREFIX-CATEGORIES
 
-`8.23` / `error` / 実行確認あり
+`8.23` / `error` / テスト対応あり・実行未確認
 
 範囲解析接頭辞は、許可された class/package/covergroup /coverpoint /cross/typedef /type-parameter name でなければなりません。型名の接頭辞は、詳細化後にクラスまたはcovergroupに解決されなければなりません。
 
@@ -22183,7 +22187,7 @@ enum定数，typedefs／structs／unions／nestedクラスとパラメータ／l
 
 ### SV2023-8.24-EXTRACT-ONE-EXTERN-BODY
 
-`8.24` / `error` / 実行確認あり
+`8.24` / `error` / テスト対応あり・実行未確認
 
 外部メソッドはブロック外の定義を複数持つことができない。
 
@@ -22219,7 +22223,7 @@ enum定数，typedefs／structs／unions／nestedクラスとパラメータ／l
 
 ### SV2023-8.25-EXTRACT-BASE-RESOLVES-CLASS
 
-`8.25` / `error` / 実行確認あり
+`8.25` / `error` / テスト対応あり・実行未確認
 
 typedef/type-parameter name をベースとして使用すると，詳細化後にクラスタイプに解決する必要がある。
 
@@ -22282,7 +22286,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.25-EXTRACT-MISSING-DEFAULT-OVERRIDE
 
-`8.25` / `error` / 実行確認あり
+`8.25` / `error` / テスト対応あり・実行未確認
 
 欠落したパラメータデフォルトを持つクラスは適用可能なデフォルト特化を持たない。それぞれの専門分野は それらのパラメータを提供しなければなりません
 
@@ -22330,7 +22334,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.25.1-EXTRACT-BARE-SCOPE-INTERNAL-ONLY
 
-`8.25.1` / `error` / 実行確認あり
+`8.25.1` / `error` / テスト対応あり・実行未確認
 
 特殊化を明示しないパラメータ付きクラス名を::の前に置けるのは、そのクラスのスコープ内またはクラス外で定義するそのクラスのメソッド内だけである。この場合、既定の特殊化ではなく、現在のクラスのメンバーを指す。
 
@@ -22367,7 +22371,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.25.1-EXTRACT-EXTERNAL-SPECIALIZATION
 
-`8.25.1` / `error` / 実行確認あり
+`8.25.1` / `error` / テスト対応あり・実行未確認
 
 クラス/現在の外部宣言の文脈の外では、 :: は明示的な特化接頭辞を必要とし、その値/タイプパラメータとlocalparamsにアクセスできる。
 
@@ -22480,7 +22484,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.26-EXTRACT-NO-NESTED-INTERFACE-INTERFACE
 
-`8.26` / `error` / 実行確認あり
+`8.26` / `error` / テスト対応あり・実行未確認
 
 インタフェースクラスは他のインタフェースクラスの中にネストできません。
 
@@ -22492,7 +22496,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.26-EXTRACT-NO-STRUCTURAL-IMPLEMENTS
 
-`8.26` / `error` / 実行確認あり
+`8.26` / `error` / テスト対応あり・実行未確認
 
 また，マッチング手法の実装だけでは，必要な実装関係がないインタフェイスを実装できない。
 
@@ -22516,7 +22520,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.26.1-EXTRACT-INTERFACE-BODY-LOCALPARAM
 
-`8.26.1` / `error` / 実行確認あり
+`8.26.1` / `error` / テスト対応あり・実行未確認
 
 インタフェースクラスの本体では parameter キーワードは局所パラメータを宣言するので、そのインタフェースクラスの特殊化はそれに値を与えられない;それを名指しするパラメータ値の指定はエラーである。
 
@@ -22602,7 +22606,7 @@ typedef/type-parameter name をベースとして使用すると，詳細化後�
 
 ### SV2023-8.26.2-EXTRACT-NONINTERFACE-BASES
 
-`8.26.2` / `error` / 実行確認あり
+`8.26.2` / `error` / テスト対応あり・実行未確認
 
 クラス／仮想クラスは，最大1つの非インタフェースクラスを拡張し，0以上のインタフェースクラ스を同時に実装できる。クラスを拡張できないし、 クラスを実装できない
 
@@ -22714,7 +22718,7 @@ Null値のインタフェイスソースハンドルをキャストするには�
 
 ### SV2023-8.26.5-EXTRACT-NO-INTERFACE-CONSTRUCTION
 
-`8.26.5` / `error` / 実行確認あり
+`8.26.5` / `error` / テスト対応あり・実行未確認
 
 インタフェースクラスはオブジェクトとして構築できない。
 
@@ -22908,7 +22912,7 @@ pre_randomize / post_randomize はインタフェースメソッド名の衝突�
 
 ### SV2023-8.26.9-EXTRACT-NO-INTERFACE-CONSTRAINT-COVERGROUP
 
-`8.26.9` / `error` / 実行確認あり
+`8.26.9` / `error` / テスト対応あり・実行未確認
 
 インタフェースクラスは制約ブロックやカバーグループを宣言できない。
 
@@ -22982,7 +22986,7 @@ pre_randomize / post_randomizeコールバックはランダム化の前後に�
 
 ### SV2023-8.27-EXTRACT-FORWARD-CLASS-LOCAL
 
-`8.27` / `error` / 実行確認あり
+`8.27` / `error` / テスト対応あり・実行未確認
 
 前方クラス定義は同じ局所スコープで解決しなければならない。
 
@@ -23042,7 +23046,7 @@ pre_randomize / post_randomizeコールバックはランダム化の前後に�
 
 ### SV2023-8.29-EXTRACT-AUTOMATIC-DYNAMIC-MEMORY
 
-`8.29` / `normal` / 実行確認あり
+`8.29` / `normal` / テスト対応あり・実行未確認
 
 ランタイムはオブジェクト，文字列，動的／連想配列のストレージを自動的に管理し，もはや使用されないオブジェクトを回収する。特定の回収瞬間は保証されません
 
@@ -23054,7 +23058,7 @@ pre_randomize / post_randomizeコールバックはランダム化の前後に�
 
 ### SV2023-8.29-EXTRACT-GARBAGE-LIFECYCLE
 
-`8.29` / `normal` / 実行確認あり
+`8.29` / `normal` / テスト対応あり・実行未確認
 
 ガベージコレクションは，強い到達性から弱い到達性を経て，物体を不到達性へと移行させる。貯蔵庫は 到達不能になると 回収可能になる
 
@@ -23078,7 +23082,7 @@ pre_randomize / post_randomizeコールバックはランダム化の前後に�
 
 ### SV2023-8.29-EXTRACT-UNREACHABLE
 
-`8.29` / `normal` / 実行確認あり
+`8.29` / `normal` / テスト対応あり・実行未確認
 
 強い参照も弱い参照もないオブジェクトは，到達不能である。
 
@@ -24009,7 +24013,7 @@ $finish 終了シミュレーションは最終的な実行を引き起こす。
 
 ### SV2023-9.3.2-EXTRACT-FUNCTION-FORK-RESTRICTIONS
 
-`9.3.2` / `error` / 実行確認あり
+`9.3.2` / `error` / テスト対応あり・実行未確認
 
 13.4 の制約に従って，関数内の並列ブロックの使用を行う。
 
@@ -24281,7 +24285,7 @@ foreach または for-with-declared-initializer ラベルは、その暗黙の�
 
 ### SV2023-9.3.5-EXTRACT-NO-CLOSER-LABEL
 
-`9.3.5` / `error` / 実行確認あり
+`9.3.5` / `error` / テスト対応あり・実行未確認
 
 命令ラベルは end/join/join_any / join_none の前に置けません。それらは命令ではありません。
 
@@ -24296,7 +24300,7 @@ foreach または for-with-declared-initializer ラベルは、その暗黙の�
 
 ### SV2023-9.3.5-EXTRACT-NO-DOUBLE-NAME
 
-`9.3.5` / `error` / 実行確認あり
+`9.3.5` / `error` / テスト対応あり・実行未確認
 
 これは、前のステートメントラベルと次のブロック名を持つことはできません。
 
@@ -24904,7 +24908,7 @@ iffはevent orよりも強く結合します
 
 ### SV2023-9.4.2.4-EXTRACT-STATIC-SEQUENCE-ARGUMENTS
 
-`9.4.2.4` / `error` / 実行確認あり
+`9.4.2.4` / `error` / テスト対応あり・実行未確認
 
 シーケンスイベントの引数は静的でなければなりません。自動変数は 引数としては エラーです
 
@@ -25423,7 +25427,7 @@ status() はプロセスが通常終了したとき FINISHED を返します。
 
 ### SV2023-9.7-EXTRACT-KILL-SIGNATURE
 
-`9.7` / `error` / 実行確認あり
+`9.7` / `error` / テスト対応あり・実行未確認
 
 process のメソッド kill は void を返すので、その呼び出しを値（式のオペランドや代入の元）として使うのはエラーである。
 
@@ -25762,7 +25766,7 @@ status() はブロック命令でプロセスがブロックされた場合 WAIT
 
 ### SV2023-10.2-EXTRACT-PROCEDURAL-LHS
 
-`10.2` / `error` / 実行確認あり
+`10.2` / `error` / テスト対応あり・実行未確認
 
 プロセスLHSは変数，packed bit／パート選択，メモリワード，配列／要素／スライス，あるいは有効な変数LHSの再帰的にネストされた連結である。
 
@@ -26412,7 +26416,7 @@ NBA更新は追加ブロッキング作業を引き起こし，これは反復�
 
 ### SV2023-10.4.2-EXTRACT-NO-AUTOMATIC-DYNAMIC-NBA
 
-`10.4.2` / `error` / 実行確認あり
+`10.4.2` / `error` / テスト対応あり・実行未確認
 
 非ブロッキング割当は，自動変数や動的にサイズを変える配列の要素をターゲットにすることはできない。
 
@@ -26784,7 +26788,7 @@ LHSサイズRHSに対して，表現サイズ規則の下で代入コンテキ�
 
 ### SV2023-10.7-EXTRACT-SIZE-DIAGNOSTIC-OPTIONAL
 
-`10.7` / `normal` / 実行確認あり
+`10.7` / `normal` / テスト対応あり・実行未確認
 
 これは、ファイルのサイズが不一致・切断された場合の警告またはエラーを選択的に表示する。合格テストは 必要とはならない
 
@@ -26845,7 +26849,7 @@ LHSサイズRHSに対して，表現サイズ規則の下で代入コンテキ�
 
 ### SV2023-10.8-EXTRACT-CLOSED-CONTEXT-LIST
 
-`10.8` / `error` / 実行確認あり
+`10.8` / `error` / テスト対応あり・実行未確認
 
 パターンデフォルト対応，宣言ポート表現，サブルーティンref引数，モジュール／インタフェース／プログラム入出力／refポート接続を含むリストされていないコンテキストは任意である。
 
@@ -26953,7 +26957,7 @@ output/inout 値の引数は代入のようなコンテキストです。
 
 ### SV2023-10.9-EXTRACT-CONSTANT-PATTERN-MEMBERS
 
-`10.9` / `error` / 実行確認あり
+`10.9` / `error` / テスト対応あり・実行未確認
 
 定数代入パターン表現の各成員表現は一定でなければならない。
 
@@ -27155,7 +27159,7 @@ LHSパターン表現は位置的で，bitストリームメンバの代入を�
 
 ### SV2023-10.9.1-EXTRACT-DEFAULT-TYPE-CONSTRAINT
 
-`10.9.1` / `error` / 実行確認あり
+`10.9.1` / `error` / テスト対応あり・実行未確認
 
 単純ベクトル、マッチング自己型、非アレイ/非構造ターゲットの場合、デフォルトはそのターゲット代入の文脈で評価され、キャスタブルでなければならない。適用できないデフォルトタイプは間違っています。
 
@@ -27179,7 +27183,7 @@ LHSパターン表現は位置的で，bitストリームメンバの代入を�
 
 ### SV2023-10.9.1-EXTRACT-NO-DUPLICATE-INDEX-KEY
 
-`10.9.1` / `error` / 実行確認あり
+`10.9.1` / `error` / テスト対応あり・実行未確認
 
 同じインデックスは一つの配列パターンに二度と現れない。
 
@@ -27203,7 +27207,7 @@ LHSパターン表現は位置的で，bitストリームメンバの代入を�
 
 ### SV2023-10.9.1-EXTRACT-REPLICATION-ONE-DIMENSION
 
-`10.9.1` / `error` / 実行確認あり
+`10.9.1` / `error` / テスト対応あり・実行未確認
 
 配列パターンの各複製は正確に1つの完全な配列次元を表す。
 
@@ -27239,7 +27243,7 @@ LHSパターン表現は位置的で，bitストリームメンバの代入を�
 
 ### SV2023-10.9.2-EXTRACT-ALL-MEMBERS-COVERED
 
-`10.9.2` / `error` / 実行確認あり
+`10.9.2` / `error` / テスト対応あり・実行未確認
 
 構造物の各部材は，割当パターン規則により覆われる必要がある。
 
@@ -27361,7 +27365,7 @@ unpacked配列要素を含む構造要素を再帰的なマッチング規則に
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-REPLICATION-COUNT
 
-`10.9.2` / `error` / 実行確認あり
+`10.9.2` / `error` / テスト対応あり・実行未確認
 
 構造パターン複製は，必要な部材数を正確に供給しなければならない。
 
@@ -27459,7 +27463,7 @@ unpacked 配列項目は，適合する外部要素型を持ち，その全て�
 
 ### SV2023-10.10-EXTRACT-FIXED-COUNT-MATCH
 
-`10.10` / `error` / 実行確認あり
+`10.10` / `error` / テスト対応あり・実行未確認
 
 得られる個数は、固定の格納先配列の要素数と等しくなければならない。
 
@@ -27691,7 +27695,7 @@ unpacked連結は，その項目が自己決定型を必要とするため，他
 
 ### SV2023-10.11-EXTRACT-NO-ALIAS-VARIABLE-HIERARCHICAL
 
-`10.11` / `error` / 実行確認あり
+`10.11` / `error` / テスト対応あり・実行未確認
 
 変数と階層的な参照はエイリアスにおいて禁止される。エイリアス幅/タイプ/ターゲットのルールを 違反すると致命的だ
 
@@ -27826,7 +27830,7 @@ unpacked連結は，その項目が自己決定型を必要とするため，他
 
 ### SV2023-11.2.2-EXTRACT-AGGREGATE-COMPARE-EQUIVALENCE
 
-`11.2.2` / `error` / 実行確認あり
+`11.2.2` / `error` / テスト対応あり・実行未確認
 
 集計比較演算子は等価型を持たなければならない。代入は別の代入互換性ルールを使います
 
@@ -28764,7 +28768,7 @@ RHS 表現は，プロセスの外部にある表現である。
 
 ### SV2023-11.3.6-EXTRACT-PARENTHESIZED-ASSIGNMENT
 
-`11.3.6` / `error` / 実行確認あり
+`11.3.6` / `error` / テスト対応あり・実行未確認
 
 タイミング制御なしのブロッキング割当は，括弧内に置かれた場合のみ発生する。
 
@@ -28777,7 +28781,7 @@ RHS 表現は，プロセスの外部にある表現である。
 
 ### SV2023-11.3.6-NO-TIMING-CONTROL
 
-`11.3.6` / `error` / 実行確認あり
+`11.3.6` / `error` / テスト対応あり・実行未確認
 
 表現の中で使われる代入はタイミング制御を含まないこともある。
 
@@ -28787,7 +28791,7 @@ RHS 表現は，プロセスの外部にある表現である。
 
 ### SV2023-11.3.6-PARENTHESES
 
-`11.3.6` / `error` / 実行確認あり
+`11.3.6` / `error` / テスト対応あり・実行未確認
 
 表現の中の代入は必ず括弧で囲まれなければなりません。
 
@@ -31700,7 +31704,7 @@ packed \[ n-1：0 \] 表現を選択することにより連結ビットを読�
 
 ### SV2023-11.4.12.1-EXTRACT-REPLICATION-CONSTANT-COUNT
 
-`11.4.12.1` / `error` / 実行確認あり
+`11.4.12.1` / `error` / テスト対応あり・実行未確認
 
 整数複製は，x／zを含まない非負の定数乗数を必要とし，その内部連結の複製を多く生成する。
 
@@ -32016,7 +32020,7 @@ unpacked配列集合メンバを特異要素まで再帰的にトラヴァース
 
 ### SV2023-11.4.14-EXTRACT-NO-UNCAST-STREAM-OPERAND
 
-`11.4.14` / `error` / 実行確認あり
+`11.4.14` / `error` / テスト対応あり・実行未確認
 
 bitストリームキャストを行わずにストリーミング連結を表現オペランドとして使用するのは誤りである。
 
@@ -32221,7 +32225,7 @@ packedを再帰的に，リスト順に，ジェネリックストリームの�
 
 ### SV2023-11.4.14.1-EXTRACT-UNSUPPORTED-STREAM-ERROR
 
-`11.4.14.1` / `error` / 実行確認あり
+`11.4.14.1` / `error` / テスト対応あり・実行未確認
 
 これは、 非サポートの項目をスキップし、エラーを出力する。実装はそのエラーの後に 続ける必要はありません
 
@@ -33630,7 +33634,7 @@ min：typ：max表現は最小／典型／最大の順に3つの選択肢を与�
 
 ### SV2023-11.11-EXTRACT-TYPE-PRIMARY-OPERATORS
 
-`11.11` / `error` / 実行確認あり
+`11.11` / `error` / テスト対応あり・実行未確認
 
 型参照の定数一次式は、静的キャスト型を指定するか、in ==/!=/===/!==に使用できます。他のオペレータは禁止です
 
@@ -33730,7 +33734,7 @@ let は、オプションのタイプ/無足/サイズ/デフォルトの形式�
 
 ### SV2023-11.12-EXTRACT-LET-MISSING-CLOCK-ERROR
 
-`11.12` / `error` / 実行確認あり
+`11.12` / `error` / テスト対応あり・実行未確認
 
 また，このコールに必要なクロックがインスタンス化文脈で推論できない場合は，エラーが必要となる。
 
@@ -33790,7 +33794,7 @@ letは他の表現でインスタンス化できるポートカスタム表現�
 
 ### SV2023-11.12-EXTRACT-NO-RECURSIVE-LET
 
-`11.12` / `error` / 実行確認あり
+`11.12` / `error` / テスト対応あり・実行未確認
 
 再帰的なインスタンス化は禁止される。
 
@@ -34267,7 +34271,7 @@ Observedでは，残りの各レポートは成熟し，後のフラッシング
 
 ### SV2023-12.5-EXTRACT-ONE-OPTIONAL-DEFAULT
 
-`12.5` / `error` / 実行確認あり
+`12.5` / `error` / テスト対応あり・実行未確認
 
 例外はオプションであり，一度以上起こることはできない。
 
@@ -35183,7 +35187,7 @@ foreverは暗黙の反復制限なしに 文を繰り返します
 
 ### SV2023-12.8-EXTRACT-LOOP-ONLY-BREAK-CONTINUE
 
-`12.8` / `error` / 実行確認あり
+`12.8` / `error` / テスト対応あり・実行未確認
 
 ループ内でのみ ブレーク/コンティニューが起こります
 
@@ -35235,7 +35239,7 @@ return はサブルーチンでのみ許可され、値を返す関数 return �
 
 ### SV2023-13.2-EXTRACT-CALL-TASK-RESTRICTION
 
-`13.2` / `error` / 実行確認あり
+`13.2` / `error` / テスト対応あり・実行未確認
 
 バックグラウンドプロセス例外の外でタスクを直接有効化することはできません。タスクはタスク/関数を呼び出す
 
@@ -35295,7 +35299,7 @@ return はサブルーチンでのみ許可され、値を返す関数 return �
 
 ### SV2023-13.3-EXTRACT-CONST-REF-DIRECTION-INHERITED
 
-`13.3` / `error` / 実行確認あり
+`13.3` / `error` / テスト対応あり・実行未確認
 
 const ref の const 修飾子は受け継がれる方向の一部なので、 const ref の仮引数の後にある方向のないタスクの仮引数も const ref であり、タスクの中でそれに書き込むのはエラーである。
 
@@ -36150,7 +36154,7 @@ defparam に影響される値に直接または間接的に依存する定数�
 
 ### SV2023-13.4.3-EXTRACT-INPUT-ONLY
 
-`13.4.3` / `error` / 実行確認あり
+`13.4.3` / `error` / テスト対応あり・実行未確認
 
 定数関数は出力、入力、ref の引数を持つことができません。
 
@@ -36176,7 +36180,7 @@ defparam に影響される値に直接または間接的に依存する定数�
 
 ### SV2023-13.4.3-EXTRACT-NO-DPI
 
-`13.4.3` / `error` / 実行確認あり
+`13.4.3` / `error` / テスト対応あり・実行未確認
 
 定数関数は DPI のインポートではない。
 
@@ -36213,7 +36217,7 @@ defparam に影響される値に直接または間接的に依存する定数�
 
 ### SV2023-13.4.3-EXTRACT-NO-GENERATE-DECLARATION
 
-`13.4.3` / `error` / 実行確認あり
+`13.4.3` / `error` / テスト対応あり・実行未確認
 
 定数関数は生成の中で宣言できない。
 
@@ -36409,7 +36413,7 @@ output/inout実引数は、手続き代入の有効なLHSでなければなら�
 
 ### SV2023-13.5.2-EXTRACT-CONST-REF-NO-WRITE
 
-`13.5.2` / `error` / 実行確認あり
+`13.5.2` / `error` / テスト対応あり・実行未確認
 
 const ref は実際の変数に対する読み込みのみのアクセスを暴露します。サブルーティンの変数を変更しようとするのは コンパイルエラーです
 
@@ -36445,7 +36449,7 @@ const ref は実際の変数に対する読み込みのみのアクセスを暴�
 
 ### SV2023-13.5.2-EXTRACT-NO-NET-REF
 
-`13.5.2` / `error` / 実行確認あり
+`13.5.2` / `error` / テスト対応あり・実行未確認
 
 ネットまたはネットセレクトは参照で渡せません。
 
@@ -36546,7 +36550,7 @@ refにより渡された除去／サイズ変更された可変配列要素は�
 
 ### SV2023-13.5.2-EXTRACT-REF-DIRECTION-EXCLUSIVE
 
-`13.5.2` / `error` / 実行確認あり
+`13.5.2` / `error` / テスト対応あり・実行未確認
 
 ref は input/output/inout と組み合わせることができません。
 
@@ -36560,7 +36564,7 @@ ref は input/output/inout と組み合わせることができません。
 
 ### SV2023-13.5.2-EXTRACT-REF-EQUIVALENT-NO-CAST
 
-`13.5.2` / `error` / 実行確認あり
+`13.5.2` / `error` / テスト対応あり・実行未確認
 
 ref actual は等価型を持たなければなりません。キャスティングは許可されていません
 
@@ -36876,7 +36880,7 @@ DPIの輸入外国サブルートをSVのサブルートと呼び，SVのタス�
 
 ### SV2023-14.3-EXTRACT-CLOCKING-NAME
 
-`14.3` / `error` / 実行確認あり
+`14.3` / `error` / テスト対応あり・実行未確認
 
 一般的なクロックブロックは、デフォルトの場合のみ名前を付けられます。名前のない宣言は参照できません。グローバルクロックは別のオプション名形式である14.14 を持つ。
 
@@ -36925,7 +36929,7 @@ DPIの輸入外国サブルートをSVのサブルートと呼び，SVのタス�
 
 ### SV2023-14.3-EXTRACT-NO-INPUT-CLOCKVAR-WRITE
 
-`14.3` / `error` / 実行確認あり
+`14.3` / `error` / テスト対応あり・実行未確認
 
 入力クロック変数は書き込めません。
 
@@ -36937,7 +36941,7 @@ DPIの輸入外国サブルートをSVのサブルートと呼び，SVのタス�
 
 ### SV2023-14.3-EXTRACT-NO-OUTPUT-CLOCKVAR-READ
 
-`14.3` / `error` / 実行確認あり
+`14.3` / `error` / テスト対応あり・実行未確認
 
 出力のみのクロック変数は読み込めません。
 
@@ -37037,7 +37041,7 @@ integer値を持つ時間リテラルまたは定数表現を用いたクロッ�
 
 ### SV2023-14.4-EXTRACT-SKEW-CONSTANT-TIMESCALE
 
-`14.4` / `error` / 実行確認あり
+`14.4` / `error` / テスト対応あり・実行未確認
 
 ここでは，スキューの定義を示し，スキューの計算方法を示した。時間単位がない場合は 現在の範囲の時間単位/時間スケールを使用します
 
@@ -37160,7 +37164,7 @@ input／inoutの関連付け式は、モジュールのinputポートに対す�
 
 ### SV2023-14.7-EXTRACT-CLOCKING-ALLOWED-SCOPES
 
-`14.7` / `error` / 実行確認あり
+`14.7` / `error` / テスト対応あり・実行未確認
 
 クロックブロックはモジュール/インタフェース/チェッカー/プログラムのみで宣言できるが、ネストできず、サブルーチン/パッケージ/コンパイルユニットの外部スコープで宣言できない。
 
@@ -37248,7 +37252,7 @@ input／inoutの関連付け式は、モジュールのinputポートに対す�
 
 ### SV2023-14.11-EXTRACT-CYCLE-DEFAULT-CLOCK-REQUIRED
 
-`14.11` / `error` / 実行確認あり
+`14.11` / `error` / テスト対応あり・実行未確認
 
 プロセスサイクル遅延は，現在の設計要素のデフォルトクロックを計算する。欠けているデフォルトのクロックはコンパイルエラーです。
 
@@ -37298,7 +37302,7 @@ integer は非負でなければならないサイクル遅延表現である。
 
 ### SV2023-14.11-EXTRACT-NO-CYCLE-IN-ORDINARY-INTRA
 
-`14.11` / `error` / 実行確認あり
+`14.11` / `error` / テスト対応あり・実行未確認
 
 サイクル制御は通常のブロック／非ブロック代入では代入内タイミングではできない。
 
@@ -37348,7 +37352,7 @@ integer は非負でなければならないサイクル遅延表現である。
 
 ### SV2023-14.12-EXTRACT-DEFAULT-IDENTIFIER-TYPE
 
-`14.12` / `error` / 実行確認あり
+`14.12` / `error` / テスト対応あり・実行未確認
 
 標準クロック識別子はクロックブロックの名前を持つ必要があります。
 
@@ -37372,7 +37376,7 @@ integer は非負でなければならないサイクル遅延表現である。
 
 ### SV2023-14.12-EXTRACT-NO-DUPLICATE-DEFAULT
 
-`14.12` / `error` / 実行確認あり
+`14.12` / `error` / テスト対応あり・実行未確認
 
 同じモジュール／インタフェース／プログラム／チェッカに複数のデフォルトクロック仕様がある場合は，コンパイルエラーである。
 
@@ -37627,7 +37631,7 @@ $global_clockはその参照点での有効なグローバルクロックイベ�
 
 ### SV2023-14.16-EXTRACT-DRIVE-CYCLE-ONLY-INTRA
 
-`14.16` / `error` / 実行確認あり
+`14.16` / `error` / テスト対応あり・実行未確認
 
 同期ドライブでは通常の遅延／イベント割当内タイミング構文は許されない。
 
@@ -37652,7 +37656,7 @@ output/inout同期ドライブは，クロックイベントと出力スキュ�
 
 ### SV2023-14.16-EXTRACT-DRIVE-RHS-COMPATIBILITY
 
-`14.16` / `error` / 実行確認あり
+`14.16` / `error` / テスト対応あり・実行未確認
 
 また，同期駆動表現は，関連信号タイプと相容れるよう代入られる必要がある。
 
@@ -37748,7 +37752,7 @@ RHSを直ちに捕捉しブロックしないオフクロックドライブは�
 
 ### SV2023-14.16-EXTRACT-ONLY-SYNCHRONOUS-WRITE
 
-`14.16` / `error` / 実行確認あり
+`14.16` / `error` / テスト対応あり・実行未確認
 
 クラックバーは同期ドライブ構文でのみ書くことができる。連続的な手続き的な 割り当て/強制書き込みは違法です
 
@@ -40116,7 +40120,7 @@ integer の値を持つサイクル遅延定数をコンパイル時に計算す
 
 ### SV2023-16.7-EXTRACT-RANGE-ORDER
 
-`16.7` / `error` / 実行確認あり
+`16.7` / `error` / テスト対応あり・実行未確認
 
 2つの明示的な遅延範囲境界に対して，上限は少なくとも下限となる。
 
@@ -40835,7 +40839,7 @@ integer定数表現を用いて，繰り返しの正確な計数と下限を求�
 
 ### SV2023-16.9.2-EXTRACT-COUNT-ORDER
 
-`16.9.2` / `error` / 実行確認あり
+`16.9.2` / `error` / テスト対応あり・実行未確認
 
 定数反復上限は，その定数下限よりも大きいか等しい。
 
@@ -42316,7 +42320,7 @@ property_exprの上の iff ( expression_or_dist ) 接頭辞を無効にすると
 
 ### SV2023-16.12-EXTRACT-NO-NESTED-DISABLE
 
-`16.12` / `error` / 実行確認あり
+`16.12` / `error` / テスト対応あり・実行未確認
 
 iff 条項は直接的にもプロパティインスタンスを通してもネストされない。
 
@@ -43343,7 +43347,7 @@ s_nexttime、s_always、s_eventually、s_until、s_until_with、およびstrong�
 
 ### SV2023-16.12.16-EXTRACT-DEFAULT-UNIQUE
 
-`16.12.16` / `error` / 実行確認あり
+`16.12.16` / `error` / テスト対応あり・実行未確認
 
 プロパティの場合はデフォルトを省略することもできるが、複数のデフォルトは違法である。
 
@@ -45245,7 +45249,7 @@ iff 表現をデフォルトで無効にします。これは、モジュール/
 
 ### SV2023-16.15-EXTRACT-ONE-DEFAULT
 
-`16.15` / `error` / 実行確認あり
+`16.15` / `error` / テスト対応あり・実行未確認
 
 複数のデフォルトのディスアビリティ iff が同じモジュール/インタフェース/プログラム/生成宣言範囲にあるとエラーになります。
 
@@ -45368,7 +45372,7 @@ iff 表現をデフォルトで無効にします。これは、モジュール/
 
 ### SV2023-16.16-EXTRACT-NO-CLOCK-FALLBACK
 
-`16.16` / `error` / 実行確認あり
+`16.16` / `error` / テスト対応あり・実行未確認
 
 明示・既定・文脈から推論したアサーションクロックがない場合、最大プロパティは、一意に決まる先頭クロッキングイベントを持つシーケンス／プロパティインスタンスでなければならない。
 
@@ -45769,7 +45773,7 @@ property_spec action_block はプロパティ構文を受け入れる手続き�
 
 ### SV2023-17.1-EXTRACT-NO-NETS
 
-`17.1` / `error` / 実行確認あり
+`17.1` / `error` / テスト対応あり・実行未確認
 
 チェッカーボディに網を宣言・割り当てることはできない。
 
@@ -45877,7 +45881,7 @@ property_spec action_block はプロパティ構文を受け入れる手続き�
 
 ### SV2023-17.2-EXTRACT-INPUT-READONLY
 
-`17.2` / `error` / 実行確認あり
+`17.2` / `error` / テスト対応あり・実行未確認
 
 チェッカの入力形式はチェッカによって変更されない。
 
@@ -46095,7 +46099,7 @@ checker を fork-join、fork- join_any 、fork- join_none のブロックの中�
 
 ### SV2023-17.3-EXTRACT-ONE-WILDCARD
 
-`17.3` / `error` / 実行確認あり
+`17.3` / `error` / テスト対応あり・実行未確認
 
 ＊トークン対はチェッカーポート接続で最多一度出現する。
 
@@ -46323,7 +46327,7 @@ covergroup は可視チェッカーフォーマル/変数を参照できるが�
 
 ### SV2023-17.7-EXTRACT-CHECKER-STATIC-NO-NETS
 
-`17.7` / `error` / 実行確認あり
+`17.7` / `error` / テスト対応あり・実行未確認
 
 チェッカーボディ変数は静的寿命を持つ。チェッカーボディでネットを定義するのは違法だ
 
@@ -46724,7 +46728,7 @@ checker の自由変数は、checker の中で呼ぶ関数の実引数として�
 
 ### SV2023-17.8-EXTRACT-NO-FREE-FUNCTION-LOCALS
 
-`17.8` / `error` / 実行確認あり
+`17.8` / `error` / テスト対応あり・実行未確認
 
 checker の中で使う関数の仮引数と内部変数は自由変数として宣言してはならないので、それを rand 付きで宣言するのはエラーである。
 
@@ -47113,7 +47117,7 @@ rand／randcの動的配列／キューのサイズは、sizeを介して制約�
 
 ### SV2023-18.4-EXTRACT-UNPACKED-STRUCT
 
-`18.4` / `error` / 実行確認あり
+`18.4` / `error` / テスト対応あり・実行未確認
 
 unpacked構造は，そのランダム成分を同時に解くことによりランダムである。メンバーはそのタイプ宣言にrand/randcを持つことができるが、unpacked構造はrandcを持たない。
 
@@ -47209,7 +47213,7 @@ randc 状態を共有する静的ランダム変数のランダム化を，そ�
 
 ### SV2023-18.5-EXTRACT-BLOCK-GRAMMAR
 
-`18.5` / `normal` / 実行確認あり
+`18.5` / `normal` / テスト対応あり・実行未確認
 
 18-2 構文の下でソフト，分布，ユニーク性，暗示，if／else，foreach，disable‐soft形式をサポートする。
 
@@ -47259,7 +47263,7 @@ randc 状態を共有する静的ランダム変数のランダム化を，そ�
 
 ### SV2023-18.5-EXTRACT-NO-RANDC-ORDER
 
-`18.5` / `error` / 実行確認あり
+`18.5` / `error` / テスト対応あり・実行未確認
 
 randc 変数は，解の前に順序付けする制約条件では発生しない。
 
@@ -47319,7 +47323,7 @@ dynamic_override_specifiers は静的制約条件では使わない。
 
 ### SV2023-18.5-EXTRACT-UNIQUE-BLOCK-NAME
 
-`18.5` / `error` / 実行確認あり
+`18.5` / `error` / テスト対応あり・実行未確認
 
 制約ブロックはクラスメンバであり，その名前はクラス内で一意である。
 
@@ -47331,7 +47335,7 @@ dynamic_override_specifiers は静的制約条件では使わない。
 
 ### SV2023-18.5.1-EXTRACT-EXTERN-REQUIRED
 
-`18.5.1` / `error` / 実行確認あり
+`18.5.1` / `error` / テスト対応あり・実行未確認
 
 対応する外部ブロックがない明示的な外部制約プロトタイプは誤りである。
 
@@ -47441,7 +47445,7 @@ dynamic_override_specifiers は静的制約条件では使わない。
 
 ### SV2023-18.5.2-EXTRACT-INITIAL-EXTENDS-EXCLUSIVE
 
-`18.5.2` / `error` / 実行確認あり
+`18.5.2` / `error` / テスト対応あり・実行未確認
 
 初期と拡張制約条件は相互排除されます
 
@@ -47490,7 +47494,7 @@ dynamic_override_specifiers は静的制約条件では使わない。
 
 ### SV2023-18.5.2-EXTRACT-PURE-CONSTRAINT
 
-`18.5.2` / `error` / 実行確認あり
+`18.5.2` / `error` / テスト対応あり・実行未確認
 
 抽象クラスのみが純粋な制約を宣言できるが，具体的な派生クラスは，すべての継承された純粋な制約の実装を行う。
 
@@ -47640,7 +47644,7 @@ dist はコンマで区切られた値/範囲とオプションの重みを使�
 
 ### SV2023-18.5.3-EXTRACT-NO-DIST-RANDC
 
-`18.5.3` / `error` / 実行確認あり
+`18.5.3` / `error` / テスト対応あり・実行未確認
 
 これは、randc 変数に対しては適用されません。
 
@@ -47954,7 +47958,7 @@ foreach 制約は packed / unpacked 配列とオプションの次元ループ�
 
 ### SV2023-18.5.7.1-EXTRACT-NO-IMPLICIT-CALL
 
-`18.5.7.1` / `error` / 実行確認あり
+`18.5.7.1` / `error` / テスト対応あり・実行未確認
 
 13.4.1 の下の暗黙変数宣言としての関数呼び出しは，foreach制約条件配列識別子には含まれない。
 
@@ -48310,7 +48314,7 @@ solve beforeは、コンマで区切った制約一次式の乱数変数リス�
 
 ### SV2023-18.5.11-EXTRACT-UNSPECIFIED-FUNCTION-CALLS
 
-`18.5.11` / `normal` / 実行確認あり
+`18.5.11` / `normal` / テスト対応あり・実行未確認
 
 アクティブ制約の関数は少なくとも1回，しかし指定されない数回，指定されない順序で呼び出される。
 
@@ -49216,7 +49220,7 @@ randomize() は、受信者と全ての有効なランダムオブジェクト�
 
 ### SV2023-18.6.3-EXTRACT-CALLBACK-NONBLOCKING
 
-`18.6.3` / `error` / 実行確認あり
+`18.6.3` / `error` / テスト対応あり・実行未確認
 
 pre_randomize / post_randomize は関数でありブロックしない。
 
@@ -49254,7 +49258,7 @@ post_randomize はランダム化が失敗したときに呼び出されませ�
 
 ### SV2023-18.6.3-EXTRACT-NO-RANDOMIZE-OVERRIDE
 
-`18.6.3` / `error` / 実行確認あり
+`18.6.3` / `error` / テスト対応あり・実行未確認
 
 内蔵ランダム化法は上書きされない。
 
@@ -49509,7 +49513,7 @@ rand_mode () の値を取得する形は単一型の変数しか受け付けな�
 
 ### SV2023-18.8-EXTRACT-INVALID-MODE-VARIABLE
 
-`18.8` / `error` / 実行確認あり
+`18.8` / `error` / テスト対応あり・実行未確認
 
 クラス階層に存在しない変数または rand/randc を宣言していない変数がある場合、コンパイルエラーが発生します。
 
@@ -49559,7 +49563,7 @@ rand_mode（0）は指定した変数を後続のランダム化に対して不�
 
 ### SV2023-18.8-EXTRACT-NO-MODE-OVERRIDE
 
-`18.8` / `error` / 実行確認あり
+`18.8` / `error` / テスト対応あり・実行未確認
 
 内蔵のrand_modeメソッドは上書きできない。
 
@@ -49691,7 +49695,7 @@ constraint_mode（1）は次のランダム化のために指定したブロッ�
 
 ### SV2023-18.9-EXTRACT-GETTER-NAME-REQUIRED
 
-`18.9` / `error` / 実行確認あり
+`18.9` / `error` / テスト対応あり・実行未確認
 
 制約名を省略できるのは constraint_mode () を void 関数として呼ぶときだけなので、制約ブロックを名指ししない引数なしの呼び出しはエラーである。
 
@@ -49703,7 +49707,7 @@ constraint_mode（1）は次のランダム化のために指定したブロッ�
 
 ### SV2023-18.9-EXTRACT-INVALID-CONSTRAINT-MODE
 
-`18.9` / `error` / 実行確認あり
+`18.9` / `error` / テスト対応あり・実行未確認
 
 クラス階層に存在しない制約条件を名前付けるとコンパイルエラーが発生する。
 
@@ -49715,7 +49719,7 @@ constraint_mode（1）は次のランダム化のために指定したブロッ�
 
 ### SV2023-18.9-EXTRACT-NO-CONSTRAINT-MODE-OVERRIDE
 
-`18.9` / `error` / 実行確認あり
+`18.9` / `error` / テスト対応あり・実行未確認
 
 内蔵のconstraint_modeメソッドは上書きできない。
 
@@ -49764,7 +49768,7 @@ constraint_mode（1）は次のランダム化のために指定したブロッ�
 
 ### SV2023-18.11-EXTRACT-PROPERTY-NAMES-ONLY
 
-`18.11` / `error` / 実行確認あり
+`18.11` / `error` / テスト対応あり・実行未確認
 
 クラスのrandomize引数は、オブジェクトのクラスで解決され、式ではなくプロパティ名でなければならない。ローカルメンバーは 宣言クラスの範囲から 呼び出し者アクセスを必要とします
 
@@ -50298,7 +50302,7 @@ randsequence 文はプロダクションの識別子が局所になる automatic
 
 ### SV2023-18.17-EXTRACT-NO-HIERARCHICAL-CODE-VARIABLE
 
-`18.17` / `error` / 実行確認あり
+`18.17` / `error` / テスト対応あり・実行未確認
 
 randsequence のコードブロック内で宣言した変数への階層参照は許されない。
 
@@ -50444,7 +50448,7 @@ randsequenceは18-13の構文の下で，順序項目，代替項目，任意の
 
 ### SV2023-18.17.3-EXTRACT-CASE-UNIQUE-DEFAULT
 
-`18.17.3` / `error` / 実行確認あり
+`18.17.3` / `error` / テスト対応あり・実行未確認
 
 生産事例において，1つ以上のデフォルトは違法である。
 
@@ -50805,7 +50809,7 @@ covergroup 宣言の拡張変数はクラス内でのみ許可される。
 
 ### SV2023-19.3-EXTRACT-READONLY-ARGS
 
-`19.3` / `error` / 実行確認あり
+`19.3` / `error` / テスト対応あり・実行未確認
 
 output/inout を含む構造化形式は，その構造化形式を持たない。ref は const ref として読み取り専用であり、階層的な名前でアクセスすることはできません。
 
@@ -51061,7 +51065,7 @@ Acovergroup_expressionは定数表現、許容される閉じ込めクラスの�
 
 ### SV2023-19.5-EXTRACT-GROUP-FUNCTION-ARGS
 
-`19.5` / `error` / 実行確認あり
+`19.5` / `error` / テスト対応あり・実行未確認
 
 covergroup_expression の中で呼び出す関数は、output、inout、または const ref 以外の ref の仮引数を持ってはならない。そのような呼び出しは違反である。
 
@@ -51135,7 +51139,7 @@ coverpoint 型の表現はその型と代入互換であり，その値はその
 
 ### SV2023-19.5-EXTRACT-POINT-GRAMMAR
 
-`19.5` / `normal` / 実行確認あり
+`19.5` / `normal` / テスト対応あり・実行未確認
 
 構文19-2は、bins/ignore_bins / illegal_binsと、オプションのワイルドカード形式と表現制限を用いて、オプションの点タイプ/名前/iff、値/セット/遷移/デフォルトビンとオプションを定義します。
 
@@ -51439,7 +51443,7 @@ type_option.real_intervalより広い実域は，可能な限り短い最終間�
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-CONSTRUCTION
 
-`19.5.1.1` / `normal` / 実行確認あり
+`19.5.1.1` / `normal` / テスト対応あり・実行未確認
 
 それぞれの候補者の評価として covergroup構築において行動するdistribute_first でフィルタリングする前にフィルタリングするか、デフォルトでビン配布前にフィルタを実行します。
 
@@ -51447,7 +51451,7 @@ type_option.real_intervalより広い実域は，可能な限り短い最終間�
 
 規定の性質: `mandatory`。
 
-- [test_cg_with_construction_freezes_filter.sv](../tests/ch19/test_cg_with_construction_freezes_filter.sv): ceiling=5で構築した後2へ変更し、0..5の全候補をfresh instanceで個別に採取して0..4だけが50%、5は0を観測する。さらに同一instanceへ2,1,4を採取しfilter-firstの50,100,100とdistribute-firstの50,50,100を区別する。 区別: 19.5.1.1 B011の構築時評価と両分配順序を一つの正常系で観測する。sample時にwithを再評価すると2..4が0になり、全候補へ適用しない誤実装も個別採取行を変える。distribute_firstを無視するとsample=1のdistributeが100になり、逆に常に分配先行ならfilterが50になる。
+- [test_cg_with_construction_freezes_filter.sv](../tests/ch19/test_cg_with_construction_freezes_filter.sv): しきい値を値渡しで渡し、構築後に呼び出し側の値を変えてから各候補を個別に採取する。分配と絞り込みの順序を変えると二回目の採取で二つのインスタンスの網羅率が分かれる。
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-FILTER
 
@@ -51475,7 +51479,7 @@ type_option.real_intervalより広い実域は，可能な限り短い最終間�
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-SIDE-EFFECTS
 
-`19.5.1.1` / `normal` / 実行確認あり
+`19.5.1.1` / `normal` / テスト対応あり・実行未確認
 
 発現を伴うビンにおける副作用は，結果を予測不能にする。
 
@@ -51671,7 +51675,7 @@ enum coverpointは自動的にenum値ごとに1ビンを作成します。
 
 ### SV2023-19.5.3-EXTRACT-AUTO-IMPLEMENTATION-LIMIT
 
-`19.5.3` / `normal` / 実行確認あり
+`19.5.3` / `normal` / テスト対応あり・実行未確認
 
 実装は自動ビン数を制限する。
 
@@ -52048,7 +52052,7 @@ normal == の下でビン値が変化すると，点効果型への代入変換�
 
 ### SV2023-19.6-EXTRACT-CROSS-ITEMS
 
-`19.6` / `error` / 実行確認あり
+`19.6` / `error` / テスト対応あり・実行未確認
 
 十字架には少なくとも二つの項目がある。整数変数は暗黙的なcoverpointを生成し，表現は先に明示的なカバーポイントを必要とし，実変数は明示的な実カバーポイントに包み込まなければならない。
 
@@ -52108,7 +52112,7 @@ covergroup を含むものに属する。グループのアイテムを 交差�
 
 ### SV2023-19.6-EXTRACT-WITH-INTEGRAL-RESULT
 
-`19.6` / `error` / 実行確認あり
+`19.6` / `error` / テスト対応あり・実行未確認
 
 クロスビンの with_covergroup_expression の結果は、整数型と代入互換でなければならない。式がそれ以外の型である with 句はエラーである。
 
@@ -52228,7 +52232,7 @@ binsof は点または指定された点のビンを返します。関連付け�
 
 ### SV2023-19.6.1.2-EXTRACT-CROSS-WITH-SIDE-EFFECTS
 
-`19.6.1.2` / `normal` / 実行確認あり
+`19.6.1.2` / `normal` / テスト対応あり・実行未確認
 
 表現型との交差における副作用は結果を予測不能にする。
 
@@ -53435,7 +53439,7 @@ void set_inst_name (string) は、それを呼び出した covergroup インス�
 
 ### SV2023-19.8-EXTRACT-INSTANCE-NAME-GROUP-ONLY
 
-`19.8` / `error` / 実行確認あり
+`19.8` / `error` / テスト対応あり・実行未確認
 
 表 19-5 は set_inst_name を covergroup には用意しているが coverpoint やクロスには用意していないので、 coverpoint やクロスに対してそれを呼び出すことはエラーである。
 
@@ -53544,7 +53548,7 @@ get_coverage は静的で、すべてのアイテムのインスタンスを考�
 
 ### SV2023-19.8.1-EXTRACT-SAMPLE-SHARED-NAMESPACE
 
-`19.8.1` / `error` / 実行確認あり
+`19.8.1` / `error` / テスト対応あり・実行未確認
 
 コンストラクタとカスタムsampleの仮引数は、1つの字句スコープを共有し、名前を重複させてはならない。
 
@@ -57950,7 +57954,7 @@ $displayは新しい行を追加するが，$writeは新たな行を追加しな
 
 ### SV2023-21.2.1-EXTRACT-FORMAT-ARGUMENT
 
-`21.2.1` / `error` / 実行確認あり
+`21.2.1` / `error` / テスト対応あり・実行未確認
 
 %m/%l/%%以外の文字通りのパーセントフォーマットは、次の表現の引数を必要とします。
 
@@ -58167,7 +58171,7 @@ $displayは新しい行を追加するが，$writeは新たな行を追加しな
 
 ### SV2023-21.2.1.1-EXTRACT-FORMAT-VALIDITY
 
-`21.2.1.1` / `error` / 実行確認あり
+`21.2.1.1` / `error` / テスト対応あり・実行未確認
 
 display タスクや write タスクの文字列リテラル引数の中の未定義の書式指定子はエラーである。
 
@@ -62545,7 +62549,7 @@ VCD は shortreal を real にマッピングします。
 
 ### SV2023-22.2-EXTRACT-DIRECTIVE-ONE-LINE
 
-`22.2` / `error` / 実行確認あり
+`22.2` / `error` / テスト対応あり・実行未確認
 
 コンパイラ指令は，特に多行を指定しない限り，一行を占める。
 
@@ -63008,7 +63012,7 @@ defineはデザイン要素の内外にテキストマクロを作成します�
 
 ### SV2023-22.5.1-EXTRACT-MACRO-NO-SPLIT
 
-`22.5.1` / `error` / 実行確認あり
+`22.5.1` / `error` / テスト対応あり・実行未確認
 
 マクロ置換テキストは、コメント、数字、文字列リテラル、識別子、キーワード、演算子を辞書トークンに分割しない。
 
@@ -63044,7 +63048,7 @@ defineはデザイン要素の内外にテキストマクロを作成します�
 
 ### SV2023-22.5.1-EXTRACT-MACRO-RECURSION
 
-`22.5.1` / `error` / 実行確認あり
+`22.5.1` / `error` / テスト対応あり・実行未確認
 
 マクロが、直接または他のマクロを通して、自分自身の別の使用を含むテキストに展開されることはエラーである。
 
@@ -63146,7 +63150,7 @@ undef はコンパイルユニット内で定義された名前付けマクロ�
 
 ### SV2023-22.5.2-EXTRACT-UNDEFINE-WARNING
 
-`22.5.2` / `normal` / 実行確認あり
+`22.5.2` / `normal` / テスト対応あり・実行未確認
 
 前に定義されていないマクロを定義解除すると、警告が出る場合があります。
 
@@ -63606,7 +63610,7 @@ integer 0/1/2 は正の行番号、文字列の文字列の絶対値/相対値�
 
 ### SV2023-22.12-EXTRACT-LINE-PRODUCTION-OPTIONAL
 
-`22.12` / `normal` / 実行確認あり
+`22.12` / `normal` / テスト対応あり・実行未確認
 
 ツールは行指令を発行する必要がない。手動で指示を与えることが許可されています
 
@@ -63678,7 +63682,7 @@ __LINE__は、現在の入力行まで単純な小数点数として拡張しま
 
 ### SV2023-22.14-EXTRACT-KEYWORD-CUSTOM
 
-`22.14` / `error` / 実行確認あり
+`22.14` / `error` / テスト対応あり・実行未確認
 
 バージョン指定は許可されていますが、認識されない場合はエラーとなります。
 
@@ -63690,7 +63694,7 @@ __LINE__は、現在の入力行まで単純な小数点数として拡張しま
 
 ### SV2023-22.14-EXTRACT-KEYWORD-DEFAULT
 
-`22.14` / `normal` / 実行確認あり
+`22.14` / `normal` / テスト対応あり・実行未確認
 
 begin_keywords がなければ、実装依存のデフォルトキーワードセットが適用されます。実装はデフォルトを選択するための 他のメカニズムを提供するかもしれません
 
@@ -68722,7 +68726,7 @@ unpacked次元と必要な接続括弧を持つ1つ以上の名前付けられ�
 
 ### SV2023-23.3.2-EXTRACT-ONE-WILDCARD
 
-`23.3.2` / `error` / 実行確認あり
+`23.3.2` / `error` / テスト対応あり・実行未確認
 
 ポート接続リストは最多1個のワイルドカードトークン対を含む。
 
@@ -68926,7 +68930,7 @@ unpacked次元と必要な接続括弧を持つ1つ以上の名前付けられ�
 
 ### SV2023-23.3.2.4-EXTRACT-WILDCARD-POSITION
 
-`23.3.2.4` / `error` / 実行確認あり
+`23.3.2.4` / `error` / テスト対応あり・実行未確認
 
 ワイルドカードは名前付き接続のどこにでも出現できますが、 最大一度だけです。
 
@@ -69027,7 +69031,7 @@ unpacked次元と必要な接続括弧を持つ1つ以上の名前付けられ�
 
 ### SV2023-23.3.3.2-EXTRACT-VARIABLE-INPUT
 
-`23.3.3.2` / `error` / 実行確認あり
+`23.3.3.2` / `error` / テスト対応あり・実行未確認
 
 変数入力は暗黙的な連続代入を通して任意の互換表現を受け入れる。入力変数を指定するのは違法であり、 接続されていない入力はデフォルトの初期値を持つ。
 
@@ -69064,7 +69068,7 @@ unpacked次元と必要な接続括弧を持つ1つ以上の名前付けられ�
 
 ### SV2023-23.3.3.2-EXTRACT-VARIABLE-REF
 
-`23.3.3.2` / `error` / 実行確認あり
+`23.3.3.2` / `error` / テスト対応あり・実行未確認
 
 Refは等価型の連結変数を必要とし，アクセスを階層的な参照として扱う。それは分離できない
 
@@ -69174,7 +69178,7 @@ Refは等価型の連結変数を必要とし，アクセスを階層的な参�
 
 ### SV2023-23.3.3.5-EXTRACT-INSTANCE-UNPACKED-DISTRIBUTION
 
-`23.3.3.5` / `error` / 実行確認あり
+`23.3.3.5` / `error` / テスト対応あり・実行未確認
 
 これは，unpacked 接続の外部寸法が，インスタンス配列のサイズと正確に一致し，左から左／右から右にマッピングするためである。誤りは不一致です
 
@@ -70911,7 +70915,7 @@ defparam で直接再定義できるのは名付けられたブロック／タ�
 
 ### SV2023-23.10.3-EXTRACT-PARAMETER-TYPE-DEPENDENCE
 
-`23.10.3` / `error` / 実行確認あり
+`23.10.3` / `error` / テスト対応あり・実行未確認
 
 また，パラメータは型を通して他の値／型パラメータに依存することができる。それらのタイプを変更すると 依存値が再計算され 結果として不正な代入が 作成される
 
@@ -71725,7 +71729,7 @@ modport制限がないとき，ポート参照インタフェース内の変数�
 
 ### SV2023-25.3.3-EXTRACT-GENERIC-ANSI-ONLY
 
-`25.3.3` / `error` / 実行確認あり
+`25.3.3` / `error` / テスト対応あり・実行未確認
 
 一般的なインタフェース参照は ANSI ポート宣言構文を必要とします。非ANSIは違法です
 
@@ -71896,7 +71900,7 @@ modport表現は自己決定的であり，代入のようなものではなく�
 
 ### SV2023-25.5.5-EXTRACT-MODPORT-CLOCKING-LOCAL
 
-`25.5.5` / `error` / 実行確認あり
+`25.5.5` / `error` / テスト対応あり・実行未確認
 
 これは，モードポートクロックブロックを同じインタフェースで宣言する必要がある。
 
@@ -72100,7 +72104,7 @@ modport表現は自己決定的であり，代入のようなものではなく�
 
 ### SV2023-25.9-EXTRACT-VARIABLE-DECLARATION-FOOTNOTE
 
-`25.9` / `error` / 実行確認あり
+`25.9` / `error` / テスト対応あり・実行未確認
 
 非手続きデータ宣言は自動を使用できず，明示的なデータ型の省略はvarを必要とする。
 
@@ -72113,7 +72117,7 @@ modport表現は自己決定的であり，代入のようなものではなく�
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-ASSIGNMENT
 
-`25.9` / `error` / 実行確認あり
+`25.9` / `error` / テスト対応あり・実行未確認
 
 直接仮想インタフェース代入は，明示的に許可されたモッドポート狭小化に従って，同じタイプの仮想インタフェイス，同じタイプの実際のインスタンスまたはヌルを許可する。
 
@@ -72243,7 +72247,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-PARAMETER-TYPE
 
-`25.9` / `error` / 実行確認あり
+`25.9` / `error` / テスト対応あり・実行未確認
 
 インタフェース／仮想インタフェースタイプの同一性と代入互換性は，デフォルトを含む実際のパラメータ値／タイプとの一致を必要とする。選択されたmodportは タイプの一部です
 
@@ -72310,7 +72314,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 
 ### SV2023-25.9.2-EXTRACT-VIRTUAL-CLOCKING-SCOPE-TEXT
 
-`25.9.2` / `error` / 実行確認あり
+`25.9.2` / `error` / テスト対応あり・実行未確認
 
 仮想インタフェースタイプがモッドポートを選択しない場合，そのクロックブロックはドット記法で直接参照される。タイプがモッドポートを選択するとき、クロックブロックはその仮想インタフェースを通してアクセスできるのは、選択したモッドポートがクロックブロックを含む場合のみである。25.5.5）を用いた。仮想インタフェースタイプが無いインタフェースは直接アクセスできない。
 
@@ -72464,7 +72468,7 @@ defparam に影響を受けたインタフェースのインスタンス/階層�
 
 ### SV2023-26.3-EXTRACT-IMPORT-NO-REEXPORT-PATH
 
-`26.3` / `error` / 実行確認あり
+`26.3` / `error` / テスト対応あり・実行未確認
 
 これは、 原始宣言をコピーせずにローカルに表示する。外部からは 階層やインターフェースポート参照で アクセスできません
 
@@ -72986,7 +72990,7 @@ genvar は初期化/テスト/更新、定数 if/else または case/default 選
 
 ### SV2023-27.3-EXTRACT-GENERATE-REGION-CONTAINER-TEXT
 
-`27.3` / `error` / 実行確認あり
+`27.3` / `error` / テスト対応あり・実行未確認
 
 generate_region 文法の項目リストのコンテナであるモジュール，インタフェース，プログラム，またはチェッカボディの項目としてのみ，明示的な生成領域（generate... endgenerate）が直接生成される。パッケージのボディや 生成ブロックの中に置くことはできません
 
@@ -78372,7 +78376,7 @@ UDP 出力宣言は一つの出力を名付け、入力宣言は一 つ以上の
 
 ### SV2023-29.3.2-EXTRACT-UDP-REG-REQUIREMENT
 
-`29.3.2` / `error` / 実行確認あり
+`29.3.2` / `error` / テスト対応あり・実行未確認
 
 順序出力には reg が必要であり、 ANSI ではない構文で別々にまたはインラインで出力されます。組み合わせUDPはregを宣言できません。
 
@@ -78701,7 +78705,7 @@ UDPでは，変化しない挙動を含むすべての望ましい入力遷移�
 
 ### SV2023-29.6-EXTRACT-UDP-ONE-EDGE
 
-`29.6` / `error` / 実行確認あり
+`29.6` / `error` / テスト対応あり・実行未確認
 
 順序表エントリは，多くの場合，1つの入力に対して括弧付きあるいはシンボル的な遷移を指定できる。
 
@@ -78737,7 +78741,7 @@ UDP 初期代入はオプションである。
 
 ### SV2023-29.7-EXTRACT-UDP-INITIAL-TARGET
 
-`29.7` / `error` / 実行確認あり
+`29.7` / `error` / テスト対応あり・実行未確認
 
 UDP reg の初期代入は，その出力ポートに名前を付けたものをターゲットとする。出力識別子に制限されない
 
@@ -84353,7 +84357,7 @@ FROM_MAXIMUMは最大メンバに因子を適用する。
 
 規定の性質: `definition`。
 
-- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): SDFの三つ組 (2:3:5) を係数 "2.0:3.0:4.0" と scale_type "FROM_MAXIMUM" で w11/w12/w13 に注釈し、MINIMUM/TYPICAL/MAXIMUM で選んだ遅延が .expected でそれぞれ 10, 15, 20（最大値 5 に各係数を掛けた値）になる。 区別: 32.9 表32-6 の FROM_MAXIMUM は係数を最大値に適用する。FROM_MTM として扱う誤実装では w11 が 4、w12 が 9 になり、最小値や典型値を基にする誤実装では 4/6/8 や 6/9/12 になるので、期待出力の w11/w12 行が変わる（w13 の 20 は全引数形式の確認を兼ねる）。
+- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): 最大値を基準に三つの係数を掛け、最小値、標準値、最大値の順に遅延が変わることを確認する。元の三つ組を個別に拡大すると最初の二つの遅延が変わる。
 
 ### SV2023-32.9-EXTRACT-SCALE-MINIMUM
 
@@ -84393,7 +84397,7 @@ FROM_TYPICALは，典型的なメンバに因子を適用する。
 
 ### SV2023-32.9-EXTRACT-SDF-ANNOTATE-SYNTAX
 
-`32.9` / `normal` / 実行確認あり
+`32.9` / `normal` / テスト対応あり・実行未確認
 
 Sdf_annotateは設計領域のタイミングデータを読み込み，ファイル名，次にオプションのインスタンス，設定ファイル，ログファイル，min／typ／max選択，スケール因子，スケールタイプを受け入れる。
 
@@ -84401,11 +84405,11 @@ Sdf_annotateは設計領域のタイミングデータを読み込み，ファ�
 
 規定の性質: `definition`。
 
-- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): w13 への呼び出しは SDF ファイル名・module_instance・config_file（空の設定ファイル）・log_file・mtm_spec・scale_factors・scale_type の7引数すべてを与え、遅延 20 が注釈される。他の呼び出しは後ろの引数や config_file/log_file を省略し、w14 は係数を省略して 5 になる。注釈しない w0 は specify の遅延 1 のままである。 区別: 32.9 は $sdf_annotate がファイル名の後に省略可能な6引数を順に受け付け、指定した領域へタイミングを読み込むと定める。7引数形式や空の引数位置を受け付けない誤実装では w13 などの行が変わるか実行できず、引数の位置を取り違える誤実装では w13 の 20 や w14 の 5 が変わり、module_instance 以外の領域へも注釈する誤実装では w0 の 1 が変わる。
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): 七引数すべてを指定した呼び出しと設定ファイルだけを省略した呼び出しを比較し、どちらも最大値に倍率を掛けた遅延になることを確認する。
 
 ### SV2023-32.9-EXTRACT-SDF-CONFIG-FILE
 
-`32.9` / `normal` / 実行確認あり
+`32.9` / `normal` / テスト対応あり・実行未確認
 
 詳細な注釈の設定は、オプションの config-file 文字列で選択できます。
 
@@ -84413,7 +84417,7 @@ Sdf_annotateは設計領域のタイミングデータを読み込み，ファ�
 
 規定の性質: `mandatory`。
 
-- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): config_file を省略した呼出しと、指定を一つも書かない空の設定ファイルを名指した同じ呼出しを、既定の mtm_spec、MINIMUM、倍率付きの TYPICAL、FROM_MINIMUM 付きの MAXIMUM、ログファイル付きの MAXIMUM の5組で比べ、同じ遅延になることを確かめる。既定の TOOL_CONTROL の組は、値が三つ組のいずれかで、二つが等しいことだけを見る。§32.9 は設定ファイルの書式を定めていないため、設定ファイルが詳細な制御を選ぶ部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 設定ファイルの引数を位置として扱わない実装や、空の設定ファイルで注釈を変える実装では、組の値が食い違う。 空の設定ファイルを受け付けるシミュレータを対象とする。
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): 空の設定ファイルを受け付ける処理系で、設定ファイルを省略した場合と指定した場合の遅延を六組で比較する。最後の組ではログファイルを含む全七引数を指定しても遅延が20になる。設定ファイル内の指示による上書きは別に検査する。
 
 ### SV2023-32.9-EXTRACT-SDF-FILENAME-TYPE
 
@@ -84602,7 +84606,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.1-EXTRACT-PATH-CURRENT
 
-`33.3.1` / `normal` / 実行確認あり
+`33.3.1` / `normal` / テスト対応あり・実行未確認
 
 ライブラリパストークン. 現在のマップを含むディレクトリを示します。
 
@@ -84638,7 +84642,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.1-EXTRACT-PATH-ONE
 
-`33.3.1` / `normal` / 実行確認あり
+`33.3.1` / `normal` / テスト対応あり・実行未確認
 
 ライブラリパストークン? は1文字を表します。
 
@@ -84650,7 +84654,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.1-EXTRACT-PATH-PARENT
 
-`33.3.1` / `normal` / 実行確認あり
+`33.3.1` / `normal` / テスト対応あり・実行未確認
 
 ライブラリパストークン.. は親ディレクトリを表します。
 
@@ -84675,7 +84679,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.1.1-EXTRACT-MAP-CELLS-AVAILABLE
 
-`33.3.1.1` / `normal` / 実行確認あり
+`33.3.1.1` / `normal` / テスト対応あり・実行未確認
 
 ユニークにマッピングされたソース細胞が結合のために利用可能となる。ライブラリを選択するオプションツールのオバーライドは 明示的にライブラリを選ぶこともできます
 
@@ -84699,7 +84703,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.1.1-EXTRACT-PATH-SPEC-PRIORITY
 
-`33.3.1.1` / `normal` / 実行確認あり
+`33.3.1.1` / `normal` / テスト対応あり・実行未確認
 
 可能なパスのマッチは、明示的なターミナルファイル名、次にワイルドカードファイル名、次にディレクトリ指定を優先します。
 
@@ -84750,7 +84754,7 @@ SDF filename は文字列リテラル、文字列表現、または整数文字�
 
 ### SV2023-33.3.3-EXTRACT-SOURCE-CELL-MAPPING
 
-`33.3.3` / `normal` / 実行確認あり
+`33.3.3` / `normal` / テスト対応あり・実行未確認
 
 各解析セルは，それぞれの選択したマップファイルのパス指定に対して，そのソースファイル名でマッピングされる。
 
@@ -88214,7 +88218,7 @@ SV logic / packed 表現とC型型への変換を定義する。
 
 ### SV2023-35.4-EXTRACT-MULTIPLE-EXPORTS
 
-`35.4` / `error` / 実行確認あり
+`35.4` / `error` / テスト対応あり・実行未確認
 
 1つの明示的または暗黙のc_identifierに対する複数のexportは、異なるスコープにあり、型シグネチャが等価な場合に限って許される。同じスコープでは c_identifier を繰り返すことはできません
 
@@ -88265,7 +88269,7 @@ SVの関数呼び出し意味論に従ってDPIの制約を受けたインポー
 
 ### SV2023-35.5.1-EXTRACT-FOREIGN-PRECONDITIONS
 
-`35.5.1` / `normal` / 実行確認あり
+`35.5.1` / `normal` / テスト対応あり・実行未確認
 
 外国語コードは共有される純粋な文脈特有の意味的制約に従わなければならない。コンパイラはこれらを検証する必要はなく、それらを破った場合は予測できない呼び出し効果を生み出します。
 
@@ -88412,7 +88416,7 @@ SVの関数呼び出し意味論に従ってDPIの制約を受けたインポー
 
 ### SV2023-35.5.1.6-EXTRACT-CXX-BOUNDARY
 
-`35.5.1.6` / `error` / 実行確認あり
+`35.5.1.6` / `error` / テスト対応あり・実行未確認
 
 DPI 実装は境界において C のリンクに従う必要がある。例外はインポートされたサブルートゥーンを 逃れることはできません。 SV に入る際は、定義されていない挙動を示します。
 
@@ -88424,7 +88428,7 @@ DPI 実装は境界において C のリンクに従う必要がある。例外�
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-EXTERNAL-IO
 
-`35.5.2` / `normal` / 実行確認あり
+`35.5.2` / `normal` / テスト対応あり・実行未確認
 
 OS／プログラム／プロセスオブジェクト，共有メモリ，ソケット，その他の外部状態を直接または間接的に読み書きする必要はない。
 
@@ -88436,7 +88440,7 @@ OS／プログラム／プロセスオブジェクト，共有メモリ，ソケ
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-FILES
 
-`35.5.2` / `normal` / 実行確認あり
+`35.5.2` / `normal` / テスト対応あり・実行未確認
 
 純粋な関数は直接的にも間接的にもファイル操作を行うべきではない。
 
@@ -88460,7 +88464,7 @@ OS／プログラム／プロセスオブジェクト，共有メモリ，ソケ
 
 ### SV2023-35.5.2-EXTRACT-PURE-OPTIMIZATION
 
-`35.5.2` / `normal` / 実行確認あり
+`35.5.2` / `normal` / テスト対応あり・実行未確認
 
 シミュレータは，不要な純呼び出しを除去したり，同じ入力値に対して既存の結果を再利用することができる。
 
@@ -88631,7 +88635,7 @@ SVから外国語への輸入ルートから始まり，そのルート呼び出
 
 ### SV2023-35.5.3-EXTRACT-OTHER-INTERFACE-ENABLE
 
-`35.5.3` / `normal` / 実行確認あり
+`35.5.3` / `normal` / テスト対応あり・実行未確認
 
 context指定だけで、他のシミュレータインターフェースが自動的に有効になることはありません。実装で定める有効化手段は引き続き必要で、必要なハンドルと実行環境は利用者が用意・管理します。
 
@@ -88643,7 +88647,7 @@ context指定だけで、他のシミュレータインターフェースが自�
 
 ### SV2023-35.5.3-EXTRACT-OTHER-INTERFACE-SCOPE
 
-`35.5.3` / `normal` / 実行確認あり
+`35.5.3` / `normal` / テスト対応あり・実行未確認
 
 DPIDPI外部インタフェースからのスコープAPI／エクスポート呼び出しはスコープ設定を必要とし，シミュレータ定義の挙動を持つ。
 
@@ -88667,7 +88671,7 @@ DPIDPI外部インタフェースからのスコープAPI／エクスポート�
 
 ### SV2023-35.5.4-EXTRACT-ARRAY-FORMAL-NAME
 
-`35.5.4` / `error` / 実行確認あり
+`35.5.4` / `error` / テスト対応あり・実行未確認
 
 import 宣言では、配列の仮引数の packed 次元と unpacked 次元を区切るために仮引数名が必要なので、データ型の後に unpacked 次元を持つ名前の無い仮引数はエラーである。
 
@@ -88763,7 +88767,7 @@ import宣言は、import、DPI-Cまたは非推奨のDPI文字列、省略可能
 
 ### SV2023-35.5.4-EXTRACT-LINKAGE-NAME-ERROR
 
-`35.5.4` / `error` / 実行確認あり
+`35.5.4` / `error` / テスト対応あり・実行未確認
 
 明示的な c_identifier またはデフォルトの SV 名前は C 識別子構文に従う必要があります。無効な明示的または間接的なリンク名はエラーを引き起こします。
 
@@ -88776,7 +88780,7 @@ import宣言は、import、DPI-Cまたは非推奨のDPI文字列、省略可能
 
 ### SV2023-35.5.4-EXTRACT-LOCAL-IMPORT-UNIQUE
 
-`35.5.4` / `error` / 実行確認あり
+`35.5.4` / `error` / テスト対応あり・実行未確認
 
 1つのスコープにおいて同じSVサブルーチン名の複数のインポート定義は禁止されます。
 
@@ -89441,7 +89445,7 @@ c_identifierを省略すると、既定値はfunction_identifierです。2つの
 
 ### SV2023-35.7-EXTRACT-EXPORT-SCOPE
 
-`35.7` / `error` / 実行確認あり
+`35.7` / `error` / テスト対応あり・実行未確認
 
 SV 関数は定義範囲内で一つのエクスポート宣言を必要とする。複数の輸出は禁止されてる
 
@@ -89478,7 +89482,7 @@ export 関数は、import 関数に適用される引数の型と結果の制限
 
 ### SV2023-35.7-EXTRACT-NO-CLASS-EXPORT
 
-`35.7` / `error` / 実行確認あり
+`35.7` / `error` / テスト対応あり・実行未確認
 
 クラスメンバー関数はエクスポートできません。その他の SV 関数は他の制約に従ってエクスポートできます。
 
@@ -89710,7 +89714,7 @@ PLI / VPIは，詳細なインスタンス化設計の動的アクセス／修�
 
 規定の性質: `mandatory`。
 
-- [test_36_extra_systf_name_dollar.sv](../tests/ch36/test_36_extra_systf_name_dollar.sv) : 規格違反テストの設計を拒否で 36.3 - EXTRACT-DOLLAR-PREFIX を観測する。VPIアプリケーションはユーザシステムタスクを名前vt_nodollarで登録し，36.3が必要とする先頭のドルを欠いており，設計はvt_nodollarをシステムタスクとして呼び出す。呼び出しは、印を付けた行で拒否されます。先頭に$がない場合の名前についての説明は、原文の「not a syste」で途切れています。 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。
+- [test_36_extra_systf_name_dollar.sv](../tests/ch36/test_36_extra_systf_name_dollar.sv): 先頭にドル記号のないシステムタスク名を登録する。登録時に名前を拒否する場合と、設計内の呼び出し位置で拒否する場合の両方を確認する。
 
 ### SV2023-36.3-EXTRACT-NAME-CASE
 
@@ -92112,7 +92116,7 @@ vpi_get_valueは副作用を含む表現を完全に評価する。
 
 ### SV2023-37.3.5-EXTRACT-PROPERTY-EFFECT-ERROR
 
-`37.3.5` / `error` / 実行確認あり
+`37.3.5` / `error` / テスト対応あり・実行未確認
 
 また，実装が副作用を評価することなく，属性／関係を決定できない場合は，要求はエラーである。検出能力は実装によって異なる
 
@@ -92125,7 +92129,7 @@ vpi_get_valueは副作用を含む表現を完全に評価する。
 
 ### SV2023-37.3.5-EXTRACT-PUT-INDEX-EFFECT-ERROR
 
-`37.3.5` / `error` / 実行確認あり
+`37.3.5` / `error` / テスト対応あり・実行未確認
 
 vpi_put_value は、インデックス表現が副作用を持つオブジェクトに対しては、エラーである。
 
@@ -105761,7 +105765,7 @@ vpiUserDefn vpi_get_systf_info を使って登録属性を取得します。ユ�
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-CALLBACK
 
-`37.43` / `error` / 実行確認あり
+`37.43` / `error` / テスト対応あり・実行未確認
 
 自動変数に値変更コールバックを置くことは違法です。
 
@@ -105773,7 +105777,7 @@ vpiUserDefn vpi_get_systf_info を使って登録属性を取得します。ユ�
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-DELAY
 
-`37.43` / `error` / 実行確認あり
+`37.43` / `error` / テスト対応あり・実行未確認
 
 自動変数に遅延値を付けるのは違法です。
 
@@ -115030,7 +115034,7 @@ vpiPureTransportDelay は他のオブジェクトイベントを削除しない�
 
 ### SV2023-38.34-EXTRACT-PUT-FORMAT-ERROR
 
-`38.34` / `error` / 実行確認あり
+`38.34` / `error` / テスト対応あり・実行未確認
 
 実数変数や vpiRealFunc 呼び出しに対して vpiStringVal は不正です。vpiStrengthVal はベクトル更新に対して違法です。
 
@@ -115038,7 +115042,7 @@ vpiPureTransportDelay は他のオブジェクトイベントを削除しない�
 
 規定の性質: `mandatory`。
 
-- [test_vpi_put_value_illegal_formats.sv](../tests/ch38/test_vpi_put_value_illegal_formats.sv): 実数変数と実数を返すシステム関数への文字列書き込み、およびベクターへの強度書き込みについて実行時の診断とエラーレベルを照合する。
+- [test_vpi_put_value_illegal_formats.sv](../tests/ch38/test_vpi_put_value_illegal_formats.sv): 実数変数と実数関数に文字列を書き、ベクターに強度を書いて、各呼び出し直後のエラーレベルを確認する。
 
 ### SV2023-38.34-EXTRACT-PUT-SCALED-TIME
 
@@ -116394,7 +116398,7 @@ vpiWhileコールバックは条件評価に先行する。
 
 ### SV2023-38.36.2-EXTRACT-READWRITE-READONLY-ERROR
 
-`38.36.2` / `error` / 実行確認あり
+`38.36.2` / `error` / テスト対応あり・実行未確認
 
 読み取り専用同期中のゼロ遅延cbReadWriteSynch登録はエラーであり、コールバックを生成しない。
 
@@ -116406,7 +116410,7 @@ vpiWhileコールバックは条件評価に先行する。
 
 ### SV2023-38.36.2-EXTRACT-START-ZERO-DELAY-ERROR
 
-`38.36.2` / `error` / 実行確認あり
+`38.36.2` / `error` / テスト対応あり・実行未確認
 
 cbAtStartOfSimTime cbAtStartOfSimTime のコールバックから登録される場合を除き，時間スライスに入力した後のゼロ遅延は，コールバックのないエラーである。
 
@@ -116414,7 +116418,7 @@ cbAtStartOfSimTime cbAtStartOfSimTime のコールバックから登録される
 
 規定の性質: `mandatory`。
 
-- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): Active イベント実行後の読書き同期では遅延ゼロ登録が失敗し、時刻開始コールバック内の同じ登録が成功することを確認する。
+- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): 絶対時刻と遅延の指定が一致する時刻ゼロで、時刻開始時の再登録は成功し、読み書き同期からの同じ登録は拒否されることを確認する。
 
 ### SV2023-38.36.2-EXTRACT-START-ZERO-DELAY-REENTRANT
 
@@ -116427,7 +116431,7 @@ cbAtStartOfSimTime を登録すると，同じ時間スライスで別の開始�
 規定の性質: `mandatory`。
 
 - [test_vpi_time_callback_reentrant.sv](../tests/ch38/test_vpi_time_callback_reentrant.sv)：時間5にcbAtStartOfSimTime回のコールバックがcbAtStartOfSimTime回目のコールバックを5回，遅延0で登録する。2 番目のコールバックも同じタイムスライスの 5 時点で実行されます。 区別: 登録が拒否されたり後の時点に延期された場合、レジスタ行は 0 になります。 または、2 番目の コールバックは別の時点で印刷されます。
-- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): 後続の時刻開始コールバックからの再登録が次の時刻にずれず、同じ時刻で実行されることを確認する。
+- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): 時刻ゼロの開始領域で再登録したコールバックが同じ時刻で実行されることを確認する。
 
 ### SV2023-38.36.2-EXTRACT-TIME-CALLBACK-DELIVERY
 
@@ -116469,7 +116473,7 @@ cbAtStartOfSimTime を登録すると，同じ時間スライスで別の開始�
 
 ### SV2023-38.36.2-EXTRACT-TIME-CALLBACK-STRUCTURE
 
-`38.36.2` / `error` / 実行確認あり
+`38.36.2` / `error` / テスト対応あり・実行未確認
 
 非NULL時間構造をスケールした実時間またはシミュレーション時間タイプと要求された時間/遅延で設定します。時間を抑制した場合、または NULL 時間はエラーを引き起こします。cbNextSimTime は要求された時間値を無視します。
 
@@ -116545,7 +116549,7 @@ cbNextSimTime は次のイベントキューのイベントの前にそのコー
 
 ### SV2023-38.36.2-EXTRACT-TIME-CBREADONLYSYNCH
 
-`38.36.2` / `normal` / 実行確認あり
+`38.36.2` / `normal` / テスト対応あり・実行未確認
 
 cbReadOnlySynch は読み込み/書き込み同期としてそのコールバックを呼び出しますが、次のスケジュールされたイベントの前に値の書き込みやイベントスケジューリングを禁止します。
 
@@ -116554,7 +116558,7 @@ cbReadOnlySynch は読み込み/書き込み同期としてそのコールバッ
 規定の性質: `mandatory`。
 
 - [test_vpi_readonly_callback_observes_latest_nonblocking_value.sv](../tests/ch38/test_vpi_readonly_callback_observes_latest_nonblocking_value.sv): 同じ刻みの二つの代入のうち最後の値が読み取り専用コールバックで観測されることを確認する。
-- [test_vpi_readonly_callback_rejects_immediate_write.sv](../tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv): 読み取り専用コールバックから即時書き込みを試し、診断があり変数が変わらないことを確認する。
+- [test_vpi_readonly_callback_rejects_immediate_write.sv](../tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv): 読み取り専用コールバックから即時書き込みを試み、エラーの通知と変数の値の保持を確認する。
 - [test_vpi_readonly_callback_cannot_reschedule_current_timestep.sv](../tests/ch38/test_vpi_readonly_callback_cannot_reschedule_current_timestep.sv): 読み取り専用から同時刻の読み書き同期を登録すると拒否され、登録したコールバックの出力がないことを確認する。
 
 ### SV2023-38.36.2-EXTRACT-TIME-CBREADWRITESYNCH
@@ -129142,7 +129146,7 @@ covergroup 拡張仕様はクラス内でのみ許可される。
 
 規定の性質: `mandatory`。
 
-- [test_annex_set_expression_construction.sv](../tests/ch19/test_annex_set_expression_construction.sv): 組み込み整数型の配列を参照で渡し、各生成時の値だけがビンの集合になることを照合する。配列の書き換えを別のカバーポイントで観測し、連想配列、互換性のない要素型、カバーグループ内の識別子を使う場合は該当式で診断されることを確認する。
+- [test_annex_set_expression_construction.sv](../tests/ch19/test_annex_set_expression_construction.sv): 同じ配列を値渡しと参照渡しで渡し、前者から作ったビンを固定し、後者から変更後の値を採取する。連想配列、互換性のない要素型、カバーグループ内の識別子を使う場合は該当式の診断を調べる。
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-33
 
@@ -136159,7 +136163,7 @@ std weak_reference は新しい構造子(T参照)を暴露します。
 
 ### SV2023-H.2-EXTRACT-BINARY
 
-`H.2` / `normal` / 実行確認あり
+`H.2` / `normal` / テスト対応あり・実行未確認
 
 DPI SV オブジェクトコードは，そのプラットフォーム上で再コンパイルなしに動作する。
 
@@ -136280,7 +136284,7 @@ svdpi.hは基本型，正規表現，インタフェース関数を定義する�
 
 ### SV2023-H.4-EXTRACT-PORTABLE
 
-`H.4` / `normal` / 実行確認あり
+`H.4` / `normal` / テスト対応あり・実行未確認
 
 DPI SV シミュレータは，プラットフォーム上でコンパイルされたアプリケーションオブジェクトコードは，そのプラットフォーム上のすべてのシミュレータで動作しなければならない。
 
@@ -137323,7 +137327,7 @@ svGetScope は現在のアクティブスコープを返します。 svSetScope 
 
 ### SV2023-H.9.3-EXTRACT-KEY-ADVICE
 
-`H.9.3` / `normal` / 実行確認あり
+`H.9.3` / `normal` / テスト対応あり・実行未確認
 
 キーとして静的シンボルアドレスを推奨する。任意の integer キーは安全ではありません。
 
@@ -137397,7 +137401,7 @@ svSetScope svScope は次のエクスポートのコンテキストを設定し�
 
 ### SV2023-H.9.3-EXTRACT-UNIQUE-KEY
 
-`H.9.3` / `normal` / 実行確認あり
+`H.9.3` / `normal` / テスト対応あり・実行未確認
 
 ユニークなストレージを必要とするユーザは，関連のないライブラリを含むすべてのCコードにおける鍵のユニーク性を確保する必要がある。
 
@@ -137434,7 +137438,7 @@ svSetScope svScope は次のエクスポートのコンテキストを設定し�
 
 ### SV2023-H.9.5-EXTRACT-HANDLE-TYPES
 
-`H.9.5` / `normal` / 実行確認あり
+`H.9.5` / `normal` / テスト対応あり・実行未確認
 
 DPI / VPI 等価性は定義されていない。vpiHandleとsvOpenArrayHandleは互換性がない。
 
@@ -140425,7 +140429,7 @@ n-1：0 , LSBゼロに正規化したパッケージされた選択ユーティ�
 
 ### SV2023-I.3-EXTRACT-PROTOTYPES
 
-`I.3` / `normal` / 実行確認あり
+`I.3` / `normal` / テスト対応あり・実行未確認
 
 DPI_PROTOTYPES歳以下のガードは XXTERN と DPI_EXTERN / DPI_DLLISPEC を組み合わせ EETERN と DPI_EXTERN / DPI_DLLESPEC を組み合せます
 
@@ -140644,7 +140648,7 @@ svDpiVersion は表現/バージョン文字列 1800-2005 または SV3 を返�
 
 ### SV2023-J.2-EXTRACT-SCOPE
 
-`J.2` / `normal` / 実行確認あり
+`J.2` / `normal` / テスト対応あり・実行未確認
 
 Annex Jの含める規則は，DPI含めるコードに対して適用されるが，VPI含めるコードには適用されない。
 
@@ -153336,7 +153340,7 @@ vpi_register_assertion_cbはvpiHandleを返し，アサーションションハ�
 
 ### SV2023-M.2-EXTRACT-RESERVED
 
-`M.2` / `normal` / 実行確認あり
+`M.2` / `normal` / テスト対応あり・実行未確認
 
 予備 sv_vpi_user.h 備蓄 600..999 600 とともに...モデル拡張は749、750。779のカバレッジ、800…899 将来の使用;異なる識別子カテゴリは 番号を共有するかもしれません
 

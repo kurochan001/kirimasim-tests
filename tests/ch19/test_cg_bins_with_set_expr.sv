@@ -24,11 +24,11 @@ module test_cg_bins_with_set_expr;
   bit [3:0] x;
   int vals[$] = '{9, 11, 13};
 
-  covergroup cg;
+  covergroup cg(input int choices[$]);
     cp: coverpoint x {
       bins even[] = {[0:7]} with (item % 2 == 0);
       bins fives = cp with (item % 5 == 0 && item != 0);
-      bins picked[] = vals;
+      bins picked[] = choices;
     }
   endgroup
 
@@ -43,7 +43,7 @@ module test_cg_bins_with_set_expr;
   endtask
 
   initial begin
-    inst = new;
+    inst = new(vals);
     vals = '{1};
     put(2);
     put(5);

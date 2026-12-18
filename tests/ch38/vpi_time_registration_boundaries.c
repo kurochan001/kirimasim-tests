@@ -8,9 +8,7 @@ extern "C" {
 
 static s_vpi_time zero_ticks = {vpiSimTime, 0, 0, 0.0};
 static s_vpi_time two_ticks = {vpiSimTime, 0, 2, 0.0};
-static s_vpi_time three_ticks = {vpiSimTime, 0, 3, 0.0};
 static s_vpi_time five_ticks = {vpiSimTime, 0, 5, 0.0};
-static s_vpi_time six_ticks = {vpiSimTime, 0, 6, 0.0};
 static s_vpi_time eight_ticks = {vpiSimTime, 0, 8, 0.0};
 static s_vpi_time distant_ticks = {vpiSimTime, 1, 29, 0.0};
 static s_vpi_time ignored_ticks = {vpiSimTime, 1, 41, 0.0};
@@ -84,16 +82,18 @@ static PLI_INT32 on_startup(p_cb_data unused)
                        schedule(cbAfterDelay, &two_ticks, record_time, "valid") != NULL);
             break;
         }
+        /* At time zero an absolute request for this tick and a delay of
+           zero coincide. Only the scheduling region differs. */
         if (strcmp(arg, "+time_late_start") == 0) {
             vpi_printf("registered in-slice=%d\n",
-                       schedule(cbReadWriteSynch, &three_ticks, into_slice, "read write") != NULL);
+                       schedule(cbReadWriteSynch, &zero_ticks, into_slice, "read write") != NULL);
             vpi_printf("registered start=%d\n",
-                       schedule(cbAtStartOfSimTime, &six_ticks, at_start, "start region") != NULL);
+                       schedule(cbAtStartOfSimTime, &zero_ticks, at_start, "start region") != NULL);
             break;
         }
         if (strcmp(arg, "+time_reentrant") == 0) {
             vpi_printf("registered start=%d\n",
-                       schedule(cbAtStartOfSimTime, &six_ticks, at_start, "start region") != NULL);
+                       schedule(cbAtStartOfSimTime, &zero_ticks, at_start, "start region") != NULL);
             break;
         }
         if (strcmp(arg, "+time_read_only") == 0) {

@@ -26,7 +26,13 @@ module test_readmemb_stops_after_enum_value_beyond_base_range;
     $fclose(file);
 
     $readmemb("enum_b_range.mem", words);
+  end
+
+  // An error may terminate the initial process before the next statement.
+  final begin
     $display("first=%0d later stayed=%0d later loaded=%0d",
              words[0] == FIRST, words[2] == KEEP, words[2] == LATER);
+    if (words[1] != KEEP)
+      $display("out-of-range word was stored: %0d", words[1]);
   end
 endmodule

@@ -2955,565 +2955,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 109/152。
-  - 3因子の合格確認済み組合せ: 10/17。
-  - 必須ケース: 3/7。
-  - ケース状態: pass=20, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/152。
+  - 3因子の合格確認済み組合せ: 0/17。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
-  - 2因子の合格確認済み組合せ: 210/221。
-  - 3因子の合格確認済み組合せ: 28/31。
-  - 必須ケース: 5/8。
-  - ケース状態: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/221。
+  - 3因子の合格確認済み組合せ: 0/31。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json
 
@@ -3525,565 +3640,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
-  - 2因子の合格確認済み組合せ: 104/152。
-  - 3因子の合格確認済み組合せ: 9/17。
-  - 必須ケース: 3/7。
-  - ケース状態: pass=18, fail=0, known=14, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/152。
+  - 3因子の合格確認済み組合せ: 0/17。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
-  - 2因子の合格確認済み組合せ: 210/221。
-  - 3因子の合格確認済み組合せ: 28/31。
-  - 必須ケース: 5/8。
-  - ケース状態: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/221。
+  - 3因子の合格確認済み組合せ: 0/31。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/assertion-wait-20261031-icarus13.json
 
@@ -190300,565 +190530,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
-  - 2因子の合格確認済み組合せ: 99/99。
-  - 3因子の合格確認済み組合せ: 70/70。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/99。
+  - 3因子の合格確認済み組合せ: 0/70。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/cycledrive-20261206-verilator5054-seed73.json
 
@@ -190870,565 +191215,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
-  - 2因子の合格確認済み組合せ: 99/99。
-  - 3因子の合格確認済み組合せ: 70/70。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/99。
+  - 3因子の合格確認済み組合せ: 0/70。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/default-20261031-icarus13.json
 
@@ -196120,565 +196580,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
-  - 2因子の合格確認済み組合せ: 66/100。
-  - 3因子の合格確認済み組合せ: 36/72。
-  - 必須ケース: 2/4。
-  - ケース状態: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/dpi-array-20261112-verilator5052-seed73.json
 
@@ -196690,565 +197265,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
-  - 2因子の合格確認済み組合せ: 66/100。
-  - 3因子の合格確認済み組合せ: 36/72。
-  - 必須ケース: 2/4。
-  - ケース状態: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/edgedpiquery-20261112-icarus13.json
 
@@ -197830,565 +198520,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
-  - 2因子の合格確認済み組合せ: 133/259。
-  - 3因子の合格確認済み組合せ: 42/152。
-  - 必須ケース: 1/5。
-  - ケース状態: pass=16, fail=0, known=48, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/259。
+  - 3因子の合格確認済み組合せ: 0/152。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=64, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
-  - 2因子の合格確認済み組合せ: 109/176。
-  - 3因子の合格確認済み組合せ: 24/63。
-  - 必須ケース: 3/7。
-  - ケース状態: pass=6, fail=0, known=10, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/176。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=16, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/edgedpiquery-20261112-verilator5052-seed73.json
 
@@ -198400,565 +199205,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
-  - 2因子の合格確認済み組合せ: 133/259。
-  - 3因子の合格確認済み組合せ: 42/152。
-  - 必須ケース: 1/5。
-  - ケース状態: pass=16, fail=0, known=48, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/259。
+  - 3因子の合格確認済み組合せ: 0/152。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=64, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
-  - 2因子の合格確認済み組合せ: 109/176。
-  - 3因子の合格確認済み組合せ: 24/63。
-  - 必須ケース: 3/7。
-  - ケース状態: pass=6, fail=0, known=10, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/176。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=16, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/event-or-iff-20261031-icarus13.json
 
@@ -207756,569 +208676,684 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 - 実行日時: 2026-11-11T17:09:49.916961+00:00。
 
 - scheduling_visibility:
-  - 2因子の合格確認済み組合せ: 126/126。
-  - 3因子の合格確認済み組合せ: 44/51。
+  - 2因子の合格確認済み組合せ: 0/126。
+  - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
-  - ケース状態: pass=274, fail=0, known=51, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=325, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
-  - 2因子の合格確認済み組合せ: 104/162。
-  - 3因子の合格確認済み組合せ: 18/44。
+  - 2因子の合格確認済み組合せ: 0/162。
+  - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
-  - ケース状態: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
-  - 2因子の合格確認済み組合せ: 143/143。
-  - 3因子の合格確認済み組合せ: 63/63。
-  - 必須ケース: 3/3。
-  - ケース状態: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/143。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
-  - 2因子の合格確認済み組合せ: 129/162。
-  - 3因子の合格確認済み組合せ: 28/48。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=20, fail=0, known=16, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/162。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
-  - 2因子の合格確認済み組合せ: 122/185。
-  - 3因子の合格確認済み組合せ: 31/76。
+  - 2因子の合格確認済み組合せ: 0/185。
+  - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
-  - ケース状態: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
-  - 2因子の合格確認済み組合せ: 166/298。
-  - 3因子の合格確認済み組合せ: 34/92。
-  - 必須ケース: 2/4。
-  - ケース状態: pass=23, fail=0, known=33, unsupported=0, stale=0, not_run=0。
-- cast_pipeline:
-  - 2因子の合格確認済み組合せ: 131/214。
-  - 3因子の合格確認済み組合せ: 32/76。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0。
-- task_argument_visibility:
-  - 2因子の合格確認済み組合せ: 121/144。
-  - 3因子の合格確認済み組合せ: 32/52。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=21, fail=0, known=15, unsupported=0, stale=0, not_run=0。
-- argument_binding_index:
-  - 2因子の合格確認済み組合せ: 75/162。
-  - 3因子の合格確認済み組合せ: 15/63。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0。
-- packed_structure:
-  - 2因子の合格確認済み組合せ: 133/186。
-  - 3因子の合格確認済み組合せ: 24/52。
-  - 必須ケース: 0/3。
-  - ケース状態: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0。
-- case_matching:
-  - 2因子の合格確認済み組合せ: 81/220。
-  - 3因子の合格確認済み組合せ: 18/82。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=6, fail=0, known=30, unsupported=0, stale=0, not_run=0。
-- port_connection:
-  - 2因子の合格確認済み組合せ: 133/204。
-  - 3因子の合格確認済み組合せ: 24/56。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
-- unpacked_array_copy:
-  - 2因子の合格確認済み組合せ: 95/148。
-  - 3因子の合格確認済み組合せ: 21/52。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
-- bit_vector_queries:
-  - 2因子の合格確認済み組合せ: 132/285。
-  - 3因子の合格確認済み組合せ: 33/108。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=17, fail=0, known=43, unsupported=0, stale=0, not_run=0。
-- streaming_permutation:
-  - 2因子の合格確認済み組合せ: 105/182。
-  - 3因子の合格確認済み組合せ: 22/68。
+  - 2因子の合格確認済み組合せ: 0/298。
+  - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=56, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- cast_pipeline:
+  - 2因子の合格確認済み組合せ: 0/214。
+  - 3因子の合格確認済み組合せ: 0/76。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- task_argument_visibility:
+  - 2因子の合格確認済み組合せ: 0/144。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- argument_binding_index:
+  - 2因子の合格確認済み組合せ: 0/162。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- packed_structure:
+  - 2因子の合格確認済み組合せ: 0/186。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- case_matching:
+  - 2因子の合格確認済み組合せ: 0/220。
+  - 3因子の合格確認済み組合せ: 0/82。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- port_connection:
+  - 2因子の合格確認済み組合せ: 0/204。
+  - 3因子の合格確認済み組合せ: 0/56。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- unpacked_array_copy:
+  - 2因子の合格確認済み組合せ: 0/148。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- bit_vector_queries:
+  - 2因子の合格確認済み組合せ: 0/285。
+  - 3因子の合格確認済み組合せ: 0/108。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- streaming_permutation:
+  - 2因子の合格確認済み組合せ: 0/182。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
-  - 2因子の合格確認済み組合せ: 117/302。
-  - 3因子の合格確認済み組合せ: 42/174。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=16, fail=0, known=84, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/302。
+  - 3因子の合格確認済み組合せ: 0/174。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=100, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
-  - 2因子の合格確認済み組合せ: 145/261。
-  - 3因子の合格確認済み組合せ: 39/162。
-  - 必須ケース: 2/8。
-  - ケース状態: pass=15, fail=0, known=57, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/261。
+  - 3因子の合格確認済み組合せ: 0/162。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
-  - 2因子の合格確認済み組合せ: 109/253。
-  - 3因子の合格確認済み組合せ: 24/106。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=9, fail=0, known=35, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/253。
+  - 3因子の合格確認済み組合せ: 0/106。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
-  - 2因子の合格確認済み組合せ: 141/258。
-  - 3因子の合格確認済み組合せ: 35/120。
+  - 2因子の合格確認済み組合せ: 0/258。
+  - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
-  - ケース状態: pass=17, fail=0, known=31, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
-  - 2因子の合格確認済み組合せ: 129/257。
-  - 3因子の合格確認済み組合せ: 29/96。
-  - 必須ケース: 3/5。
-  - ケース状態: pass=19, fail=0, known=41, unsupported=0, stale=0, not_run=0。
-- division_context:
-  - 2因子の合格確認済み組合せ: 142/283。
-  - 3因子の合格確認済み組合せ: 21/98。
-  - 必須ケース: 4/5。
-  - ケース状態: pass=12, fail=0, known=60, unsupported=0, stale=0, not_run=0。
-- dynamic_array_resize:
-  - 2因子の合格確認済み組合せ: 116/219。
-  - 3因子の合格確認済み組合せ: 30/96。
-  - 必須ケース: 1/5。
-  - ケース状態: pass=11, fail=0, known=27, unsupported=0, stale=0, not_run=0。
-- concatenated_assignment:
-  - 2因子の合格確認済み組合せ: 181/265。
-  - 3因子の合格確認済み組合せ: 48/126。
-  - 必須ケース: 3/5。
-  - ケース状態: pass=24, fail=0, known=48, unsupported=0, stale=0, not_run=0。
-- packed_logical_reduction:
-  - 2因子の合格確認済み組合せ: 146/218。
-  - 3因子の合格確認済み組合せ: 72/142。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=36, fail=0, known=34, unsupported=0, stale=0, not_run=0。
-- logical_short_circuit:
-  - 2因子の合格確認済み組合せ: 99/214。
-  - 3因子の合格確認済み組合せ: 46/236。
+  - 2因子の合格確認済み組合せ: 0/257。
+  - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
-  - ケース状態: pass=24, fail=0, known=68, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- division_context:
+  - 2因子の合格確認済み組合せ: 0/283。
+  - 3因子の合格確認済み組合せ: 0/98。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- dynamic_array_resize:
+  - 2因子の合格確認済み組合せ: 0/219。
+  - 3因子の合格確認済み組合せ: 0/96。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=38, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- concatenated_assignment:
+  - 2因子の合格確認済み組合せ: 0/265。
+  - 3因子の合格確認済み組合せ: 0/126。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- packed_logical_reduction:
+  - 2因子の合格確認済み組合せ: 0/218。
+  - 3因子の合格確認済み組合せ: 0/142。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=70, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- logical_short_circuit:
+  - 2因子の合格確認済み組合せ: 0/214。
+  - 3因子の合格確認済み組合せ: 0/236。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=92, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=47, not_run=17。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
-  - 2因子の合格確認済み組合せ: 58/104。
-  - 3因子の合格確認済み組合せ: 20/59。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=7, fail=0, known=20, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/104。
+  - 3因子の合格確認済み組合せ: 0/59。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
-  - 2因子の合格確認済み組合せ: 133/308。
-  - 3因子の合格確認済み組合せ: 22/90。
+  - 2因子の合格確認済み組合せ: 0/308。
+  - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
-  - ケース状態: pass=8, fail=0, known=32, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
-  - 2因子の合格確認済み組合せ: 95/305。
-  - 3因子の合格確認済み組合せ: 19/174。
+  - 2因子の合格確認済み組合せ: 0/305。
+  - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
-  - ケース状態: pass=6, fail=0, known=40, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
-  - 2因子の合格確認済み組合せ: 108/303。
-  - 3因子の合格確認済み組合せ: 25/178。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=7, fail=0, known=39, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/303。
+  - 3因子の合格確認済み組合せ: 0/178。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
-  - 2因子の合格確認済み組合せ: 105/315。
-  - 3因子の合格確認済み組合せ: 21/154。
+  - 2因子の合格確認済み組合せ: 0/315。
+  - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
-  - ケース状態: pass=4, fail=0, known=30, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
-  - 2因子の合格確認済み組合せ: 109/165。
-  - 3因子の合格確認済み組合せ: 29/72。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
-  - 2因子の合格確認済み組合せ: 133/225。
-  - 3因子の合格確認済み組合せ: 34/96。
-  - 必須ケース: 3/7。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/225。
+  - 3因子の合格確認済み組合せ: 0/96。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
-  - 2因子の合格確認済み組合せ: 126/214。
-  - 3因子の合格確認済み組合せ: 36/88。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/214。
+  - 3因子の合格確認済み組合せ: 0/88。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
-  - 2因子の合格確認済み組合せ: 130/202。
-  - 3因子の合格確認済み組合せ: 43/99。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/202。
+  - 3因子の合格確認済み組合せ: 0/99。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
-  - 2因子の合格確認済み組合せ: 102/161。
-  - 3因子の合格確認済み組合せ: 44/120。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/161。
+  - 3因子の合格確認済み組合せ: 0/120。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
-  - 2因子の合格確認済み組合せ: 160/246。
-  - 3因子の合格確認済み組合せ: 46/111。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/246。
+  - 3因子の合格確認済み組合せ: 0/111。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
-  - 2因子の合格確認済み組合せ: 90/148。
-  - 3因子の合格確認済み組合せ: 30/68。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/148。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
-  - 2因子の合格確認済み組合せ: 100/159。
-  - 3因子の合格確認済み組合せ: 47/128。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/159。
+  - 3因子の合格確認済み組合せ: 0/128。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
-  - 2因子の合格確認済み組合せ: 52/109。
-  - 3因子の合格確認済み組合せ: 14/52。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=3, fail=0, known=10, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
-  - 2因子の合格確認済み組合せ: 90/141。
-  - 3因子の合格確認済み組合せ: 41/129。
-  - 必須ケース: 2/7。
-  - ケース状態: pass=17, fail=0, known=46, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/141。
+  - 3因子の合格確認済み組合せ: 0/129。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=63, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=39, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=39, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
-  - 2因子の合格確認済み組合せ: 147/248。
-  - 3因子の合格確認済み組合せ: 28/82。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/248。
+  - 3因子の合格確認済み組合せ: 0/82。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=40, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
-  - 2因子の合格確認済み組合せ: 98/165。
-  - 3因子の合格確認済み組合せ: 26/74。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/74。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=41, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=41, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=25, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
-  - 2因子の合格確認済み組合せ: 27/165。
-  - 3因子の合格確認済み組合せ: 6/68。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=2, fail=0, known=34, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
-  - 2因子の合格確認済み組合せ: 108/183。
-  - 3因子の合格確認済み組合せ: 28/78。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/183。
+  - 3因子の合格確認済み組合せ: 0/78。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
-  - 2因子の合格確認済み組合せ: 138/245。
-  - 3因子の合格確認済み組合せ: 34/92。
-  - 必須ケース: 6/9。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/245。
+  - 3因子の合格確認済み組合せ: 0/92。
+  - 必須ケース: 0/9。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
-  - 2因子の合格確認済み組合せ: 111/154。
-  - 3因子の合格確認済み組合せ: 53/81。
-  - 必須ケース: 4/8。
-  - ケース状態: pass=19, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/154。
+  - 3因子の合格確認済み組合せ: 0/81。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
-  - 2因子の合格確認済み組合せ: 55/93。
-  - 3因子の合格確認済み組合せ: 19/60。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=5, fail=0, known=13, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/93。
+  - 3因子の合格確認済み組合せ: 0/60。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=13, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
-  - 2因子の合格確認済み組合せ: 65/109。
-  - 3因子の合格確認済み組合せ: 16/44。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=4, fail=0, known=8, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/44。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=12, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
-  - 2因子の合格確認済み組合せ: 96/96。
-  - 3因子の合格確認済み組合せ: 48/48。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/96。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
-  - 2因子の合格確認済み組合せ: 108/108。
-  - 3因子の合格確認済み組合せ: 60/60。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/108。
+  - 3因子の合格確認済み組合せ: 0/60。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
-  - 2因子の合格確認済み組合せ: 66/100。
-  - 3因子の合格確認済み組合せ: 36/72。
-  - 必須ケース: 2/4。
-  - ケース状態: pass=18, fail=0, known=8, unsupported=0, stale=4, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
-  - 2因子の合格確認済み組合せ: 109/109。
-  - 3因子の合格確認済み組合せ: 50/50。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/50。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
-  - 2因子の合格確認済み組合せ: 70/70。
-  - 3因子の合格確認済み組合せ: 40/40。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/70。
+  - 3因子の合格確認済み組合せ: 0/40。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
-  - 2因子の合格確認済み組合せ: 79/81。
-  - 3因子の合格確認済み組合せ: 37/48。
-  - 必須ケース: 3/4。
-  - ケース状態: pass=14, fail=0, known=4, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/81。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=9, not_run=7。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
-  - 2因子の合格確認済み組合せ: 170/174。
-  - 3因子の合格確認済み組合せ: 56/63。
-  - 必須ケース: 5/6。
-  - ケース状態: pass=25, fail=0, known=2, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/174。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
-  - 2因子の合格確認済み組合せ: 119/138。
-  - 3因子の合格確認済み組合せ: 52/75。
-  - 必須ケース: 4/6。
-  - ケース状態: pass=18, fail=0, known=9, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/138。
+  - 3因子の合格確認済み組合せ: 0/75。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
-  - 2因子の合格確認済み組合せ: 172/172。
-  - 3因子の合格確認済み組合せ: 79/79。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/172。
+  - 3因子の合格確認済み組合せ: 0/79。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=33, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
-  - 2因子の合格確認済み組合せ: 103/151。
-  - 3因子の合格確認済み組合せ: 36/92。
-  - 必須ケース: 6/10。
-  - ケース状態: pass=13, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/151。
+  - 3因子の合格確認済み組合せ: 0/92。
+  - 必須ケース: 0/10。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=27, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
-  - 2因子の合格確認済み組合せ: 77/100。
-  - 3因子の合格確認済み組合せ: 20/40。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/40。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
-  - ケース状態: pass=0, fail=0, known=29, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
-  - 2因子の合格確認済み組合せ: 133/181。
-  - 3因子の合格確認済み組合せ: 61/110。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=18, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/181。
+  - 3因子の合格確認済み組合せ: 0/110。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
-  - 2因子の合格確認済み組合せ: 113/183。
-  - 3因子の合格確認済み組合せ: 48/126。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/183。
+  - 3因子の合格確認済み組合せ: 0/126。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
-  - 2因子の合格確認済み組合せ: 151/225。
-  - 3因子の合格確認済み組合せ: 48/122。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/225。
+  - 3因子の合格確認済み組合せ: 0/122。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
-  - 2因子の合格確認済み組合せ: 163/244。
-  - 3因子の合格確認済み組合せ: 49/110。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=18, fail=0, known=16, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/244。
+  - 3因子の合格確認済み組合せ: 0/110。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
-  - 2因子の合格確認済み組合せ: 146/228。
-  - 3因子の合格確認済み組合せ: 42/112。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/228。
+  - 3因子の合格確認済み組合せ: 0/112。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
-  - 2因子の合格確認済み組合せ: 127/183。
-  - 3因子の合格確認済み組合せ: 48/135。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/183。
+  - 3因子の合格確認済み組合せ: 0/135。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
-  - 2因子の合格確認済み組合せ: 193/293。
-  - 3因子の合格確認済み組合せ: 65/160。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/293。
+  - 3因子の合格確認済み組合せ: 0/160。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
-  - 2因子の合格確認済み組合せ: 189/274。
-  - 3因子の合格確認済み組合せ: 37/96。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/274。
+  - 3因子の合格確認済み組合せ: 0/96。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
-  - 2因子の合格確認済み組合せ: 211/297。
-  - 3因子の合格確認済み組合せ: 57/132。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/297。
+  - 3因子の合格確認済み組合せ: 0/132。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
-  - 2因子の合格確認済み組合せ: 66/292。
-  - 3因子の合格確認済み組合せ: 12/142。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=3, fail=0, known=33, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/292。
+  - 3因子の合格確認済み組合せ: 0/142。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
-  - 2因子の合格確認済み組合せ: 178/249。
-  - 3因子の合格確認済み組合せ: 47/118。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/249。
+  - 3因子の合格確認済み組合せ: 0/118。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
-  - 2因子の合格確認済み組合せ: 113/223。
-  - 3因子の合格確認済み組合せ: 40/140。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/223。
+  - 3因子の合格確認済み組合せ: 0/140。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=48, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
-  - 2因子の合格確認済み組合せ: 210/303。
-  - 3因子の合格確認済み組合せ: 69/148。
-  - 必須ケース: 1/8。
-  - ケース状態: pass=32, fail=0, known=34, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/303。
+  - 3因子の合格確認済み組合せ: 0/148。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=66, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
-  - 2因子の合格確認済み組合せ: 94/278。
-  - 3因子の合格確認済み組合せ: 18/135。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=6, fail=0, known=45, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/278。
+  - 3因子の合格確認済み組合せ: 0/135。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
-  - 2因子の合格確認済み組合せ: 463/463。
-  - 必須ケース: 9/9。
-  - ケース状態: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/463。
+  - 必須ケース: 0/9。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=114, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
-  - 2因子の合格確認済み組合せ: 179/228。
-  - 3因子の合格確認済み組合せ: 46/72。
-  - 必須ケース: 6/8。
-  - ケース状態: pass=46, fail=0, known=26, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/228。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
-  - 2因子の合格確認済み組合せ: 71/177。
-  - 必須ケース: 1/25。
-  - ケース状態: pass=19, fail=0, known=42, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/177。
+  - 必須ケース: 0/25。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=61, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
-  - 2因子の合格確認済み組合せ: 264/264。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/264。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=49, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
-  - 2因子の合格確認済み組合せ: 66/82。
-  - 3因子の合格確認済み組合せ: 48/55。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=48, fail=0, known=7, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/82。
+  - 3因子の合格確認済み組合せ: 0/55。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=55, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
-  - 2因子の合格確認済み組合せ: 301/301。
-  - 必須ケース: 9/9。
-  - ケース状態: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/301。
+  - 必須ケース: 0/9。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=91, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
-  - 2因子の合格確認済み組合せ: 100/120。
-  - 必須ケース: 6/8。
-  - ケース状態: pass=37, fail=0, known=7, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/120。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=21, not_run=11。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
-  - 2因子の合格確認済み組合せ: 157/169。
-  - 必須ケース: 7/8。
-  - ケース状態: pass=57, fail=0, known=5, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/169。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=62, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
-  - 2因子の合格確認済み組合せ: 111/113。
-  - 3因子の合格確認済み組合せ: 35/36。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=40, fail=0, known=2, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/113。
+  - 3因子の合格確認済み組合せ: 0/36。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
-  - 2因子の合格確認済み組合せ: 133/143。
-  - 3因子の合格確認済み組合せ: 25/27。
-  - 必須ケース: 6/7。
-  - ケース状態: pass=58, fail=0, known=7, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/143。
+  - 3因子の合格確認済み組合せ: 0/27。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=65, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
-  - 2因子の合格確認済み組合せ: 144/151。
-  - 必須ケース: 5/7。
-  - ケース状態: pass=38, fail=0, known=2, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/151。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
-  - 2因子の合格確認済み組合せ: 105/126。
-  - 必須ケース: 5/7。
-  - ケース状態: pass=46, fail=0, known=14, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/126。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
-  - 2因子の合格確認済み組合せ: 88/88。
-  - 3因子の合格確認済み組合せ: 37/37。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=37, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/88。
+  - 3因子の合格確認済み組合せ: 0/37。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=37, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
-  - 2因子の合格確認済み組合せ: 100/100。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=29, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
-  - 2因子の合格確認済み組合せ: 100/100。
-  - 3因子の合格確認済み組合せ: 48/48。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
-  - ケース状態: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
-  - 2因子の合格確認済み組合せ: 37/104。
-  - 必須ケース: 2/7。
-  - ケース状態: pass=15, fail=0, known=33, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/104。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/full-20261112-verilator5052-seed73.json
 
@@ -208326,569 +209361,684 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 - 実行日時: 2026-11-11T17:19:20.142298+00:00。
 
 - scheduling_visibility:
-  - 2因子の合格確認済み組合せ: 126/126。
-  - 3因子の合格確認済み組合せ: 44/51。
+  - 2因子の合格確認済み組合せ: 0/126。
+  - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
-  - ケース状態: pass=274, fail=0, known=51, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=325, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
-  - 2因子の合格確認済み組合せ: 98/162。
-  - 3因子の合格確認済み組合せ: 17/44。
+  - 2因子の合格確認済み組合せ: 0/162。
+  - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
-  - 2因子の合格確認済み組合せ: 143/143。
-  - 3因子の合格確認済み組合せ: 63/63。
-  - 必須ケース: 3/3。
-  - ケース状態: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/143。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
-  - 2因子の合格確認済み組合せ: 126/162。
-  - 3因子の合格確認済み組合せ: 27/48。
+  - 2因子の合格確認済み組合せ: 0/162。
+  - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
-  - ケース状態: pass=19, fail=0, known=17, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
-  - 2因子の合格確認済み組合せ: 122/185。
-  - 3因子の合格確認済み組合せ: 31/76。
+  - 2因子の合格確認済み組合せ: 0/185。
+  - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
-  - ケース状態: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
-  - 2因子の合格確認済み組合せ: 166/298。
-  - 3因子の合格確認済み組合せ: 34/92。
-  - 必須ケース: 2/4。
-  - ケース状態: pass=23, fail=0, known=33, unsupported=0, stale=0, not_run=0。
-- cast_pipeline:
-  - 2因子の合格確認済み組合せ: 131/214。
-  - 3因子の合格確認済み組合せ: 32/76。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0。
-- task_argument_visibility:
-  - 2因子の合格確認済み組合せ: 111/144。
-  - 3因子の合格確認済み組合せ: 28/52。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=18, fail=0, known=18, unsupported=0, stale=0, not_run=0。
-- argument_binding_index:
-  - 2因子の合格確認済み組合せ: 75/162。
-  - 3因子の合格確認済み組合せ: 15/63。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0。
-- packed_structure:
-  - 2因子の合格確認済み組合せ: 143/186。
-  - 3因子の合格確認済み組合せ: 26/52。
-  - 必須ケース: 0/3。
-  - ケース状態: pass=14, fail=0, known=22, unsupported=0, stale=0, not_run=0。
-- case_matching:
-  - 2因子の合格確認済み組合せ: 81/220。
-  - 3因子の合格確認済み組合せ: 18/82。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=6, fail=0, known=30, unsupported=0, stale=0, not_run=0。
-- port_connection:
-  - 2因子の合格確認済み組合せ: 133/204。
-  - 3因子の合格確認済み組合せ: 24/56。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
-- unpacked_array_copy:
-  - 2因子の合格確認済み組合せ: 95/148。
-  - 3因子の合格確認済み組合せ: 21/52。
-  - 必須ケース: 1/3。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
-- bit_vector_queries:
-  - 2因子の合格確認済み組合せ: 139/285。
-  - 3因子の合格確認済み組合せ: 35/108。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=18, fail=0, known=42, unsupported=0, stale=0, not_run=0。
-- streaming_permutation:
-  - 2因子の合格確認済み組合せ: 105/182。
-  - 3因子の合格確認済み組合せ: 22/68。
+  - 2因子の合格確認済み組合せ: 0/298。
+  - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=56, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- cast_pipeline:
+  - 2因子の合格確認済み組合せ: 0/214。
+  - 3因子の合格確認済み組合せ: 0/76。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- task_argument_visibility:
+  - 2因子の合格確認済み組合せ: 0/144。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- argument_binding_index:
+  - 2因子の合格確認済み組合せ: 0/162。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- packed_structure:
+  - 2因子の合格確認済み組合せ: 0/186。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- case_matching:
+  - 2因子の合格確認済み組合せ: 0/220。
+  - 3因子の合格確認済み組合せ: 0/82。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- port_connection:
+  - 2因子の合格確認済み組合せ: 0/204。
+  - 3因子の合格確認済み組合せ: 0/56。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- unpacked_array_copy:
+  - 2因子の合格確認済み組合せ: 0/148。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/3。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- bit_vector_queries:
+  - 2因子の合格確認済み組合せ: 0/285。
+  - 3因子の合格確認済み組合せ: 0/108。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- streaming_permutation:
+  - 2因子の合格確認済み組合せ: 0/182。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
-  - 2因子の合格確認済み組合せ: 117/302。
-  - 3因子の合格確認済み組合せ: 42/174。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=16, fail=0, known=84, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/302。
+  - 3因子の合格確認済み組合せ: 0/174。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=100, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
-  - 2因子の合格確認済み組合せ: 149/261。
-  - 3因子の合格確認済み組合せ: 41/162。
-  - 必須ケース: 2/8。
-  - ケース状態: pass=16, fail=0, known=56, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/261。
+  - 3因子の合格確認済み組合せ: 0/162。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
-  - 2因子の合格確認済み組合せ: 109/253。
-  - 3因子の合格確認済み組合せ: 24/106。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=9, fail=0, known=35, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/253。
+  - 3因子の合格確認済み組合せ: 0/106。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
-  - 2因子の合格確認済み組合せ: 141/258。
-  - 3因子の合格確認済み組合せ: 35/120。
+  - 2因子の合格確認済み組合せ: 0/258。
+  - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
-  - ケース状態: pass=17, fail=0, known=31, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
-  - 2因子の合格確認済み組合せ: 129/257。
-  - 3因子の合格確認済み組合せ: 29/96。
-  - 必須ケース: 3/5。
-  - ケース状態: pass=19, fail=0, known=41, unsupported=0, stale=0, not_run=0。
-- division_context:
-  - 2因子の合格確認済み組合せ: 142/283。
-  - 3因子の合格確認済み組合せ: 21/98。
-  - 必須ケース: 4/5。
-  - ケース状態: pass=12, fail=0, known=60, unsupported=0, stale=0, not_run=0。
-- dynamic_array_resize:
-  - 2因子の合格確認済み組合せ: 105/219。
-  - 3因子の合格確認済み組合せ: 28/96。
-  - 必須ケース: 1/5。
-  - ケース状態: pass=10, fail=0, known=28, unsupported=0, stale=0, not_run=0。
-- concatenated_assignment:
-  - 2因子の合格確認済み組合せ: 181/265。
-  - 3因子の合格確認済み組合せ: 48/126。
-  - 必須ケース: 3/5。
-  - ケース状態: pass=24, fail=0, known=48, unsupported=0, stale=0, not_run=0。
-- packed_logical_reduction:
-  - 2因子の合格確認済み組合せ: 146/218。
-  - 3因子の合格確認済み組合せ: 72/142。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=36, fail=0, known=34, unsupported=0, stale=0, not_run=0。
-- logical_short_circuit:
-  - 2因子の合格確認済み組合せ: 99/214。
-  - 3因子の合格確認済み組合せ: 46/236。
+  - 2因子の合格確認済み組合せ: 0/257。
+  - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
-  - ケース状態: pass=24, fail=0, known=68, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- division_context:
+  - 2因子の合格確認済み組合せ: 0/283。
+  - 3因子の合格確認済み組合せ: 0/98。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- dynamic_array_resize:
+  - 2因子の合格確認済み組合せ: 0/219。
+  - 3因子の合格確認済み組合せ: 0/96。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=38, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- concatenated_assignment:
+  - 2因子の合格確認済み組合せ: 0/265。
+  - 3因子の合格確認済み組合せ: 0/126。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- packed_logical_reduction:
+  - 2因子の合格確認済み組合せ: 0/218。
+  - 3因子の合格確認済み組合せ: 0/142。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=70, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
+- logical_short_circuit:
+  - 2因子の合格確認済み組合せ: 0/214。
+  - 3因子の合格確認済み組合せ: 0/236。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=92, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=47, not_run=17。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
-  - 2因子の合格確認済み組合せ: 58/104。
-  - 3因子の合格確認済み組合せ: 20/59。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=7, fail=0, known=20, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/104。
+  - 3因子の合格確認済み組合せ: 0/59。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
-  - 2因子の合格確認済み組合せ: 119/308。
-  - 3因子の合格確認済み組合せ: 20/90。
+  - 2因子の合格確認済み組合せ: 0/308。
+  - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
-  - ケース状態: pass=7, fail=0, known=33, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
-  - 2因子の合格確認済み組合せ: 95/305。
-  - 3因子の合格確認済み組合せ: 19/174。
+  - 2因子の合格確認済み組合せ: 0/305。
+  - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
-  - ケース状態: pass=6, fail=0, known=40, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
-  - 2因子の合格確認済み組合せ: 108/303。
-  - 3因子の合格確認済み組合せ: 25/178。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=7, fail=0, known=39, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/303。
+  - 3因子の合格確認済み組合せ: 0/178。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
-  - 2因子の合格確認済み組合せ: 105/315。
-  - 3因子の合格確認済み組合せ: 21/154。
+  - 2因子の合格確認済み組合せ: 0/315。
+  - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
-  - ケース状態: pass=4, fail=0, known=30, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
-  - 2因子の合格確認済み組合せ: 109/165。
-  - 3因子の合格確認済み組合せ: 29/72。
-  - 必須ケース: 2/5。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/5。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
-  - 2因子の合格確認済み組合せ: 133/225。
-  - 3因子の合格確認済み組合せ: 34/96。
-  - 必須ケース: 3/7。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/225。
+  - 3因子の合格確認済み組合せ: 0/96。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
-  - 2因子の合格確認済み組合せ: 126/214。
-  - 3因子の合格確認済み組合せ: 36/88。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/214。
+  - 3因子の合格確認済み組合せ: 0/88。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
-  - 2因子の合格確認済み組合せ: 130/202。
-  - 3因子の合格確認済み組合せ: 43/99。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/202。
+  - 3因子の合格確認済み組合せ: 0/99。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
-  - 2因子の合格確認済み組合せ: 102/161。
-  - 3因子の合格確認済み組合せ: 44/120。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/161。
+  - 3因子の合格確認済み組合せ: 0/120。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
-  - 2因子の合格確認済み組合せ: 160/246。
-  - 3因子の合格確認済み組合せ: 46/111。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/246。
+  - 3因子の合格確認済み組合せ: 0/111。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
-  - 2因子の合格確認済み組合せ: 90/148。
-  - 3因子の合格確認済み組合せ: 30/68。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/148。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
-  - 2因子の合格確認済み組合せ: 100/159。
-  - 3因子の合格確認済み組合せ: 47/128。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/159。
+  - 3因子の合格確認済み組合せ: 0/128。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
-  - 2因子の合格確認済み組合せ: 52/109。
-  - 3因子の合格確認済み組合せ: 14/52。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=3, fail=0, known=10, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/52。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
-  - 2因子の合格確認済み組合せ: 90/141。
-  - 3因子の合格確認済み組合せ: 41/129。
-  - 必須ケース: 2/7。
-  - ケース状態: pass=17, fail=0, known=46, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/141。
+  - 3因子の合格確認済み組合せ: 0/129。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=63, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=39, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=39, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
-  - 2因子の合格確認済み組合せ: 147/248。
-  - 3因子の合格確認済み組合せ: 28/82。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/248。
+  - 3因子の合格確認済み組合せ: 0/82。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=40, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
-  - 2因子の合格確認済み組合せ: 98/165。
-  - 3因子の合格確認済み組合せ: 26/74。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/74。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=41, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=41, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=25, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
-  - 2因子の合格確認済み組合せ: 27/165。
-  - 3因子の合格確認済み組合せ: 6/68。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=2, fail=0, known=34, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/165。
+  - 3因子の合格確認済み組合せ: 0/68。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
-  - 2因子の合格確認済み組合せ: 108/183。
-  - 3因子の合格確認済み組合せ: 28/78。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/183。
+  - 3因子の合格確認済み組合せ: 0/78。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
-  - 2因子の合格確認済み組合せ: 138/245。
-  - 3因子の合格確認済み組合せ: 34/92。
-  - 必須ケース: 6/9。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/245。
+  - 3因子の合格確認済み組合せ: 0/92。
+  - 必須ケース: 0/9。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
-  - 2因子の合格確認済み組合せ: 111/154。
-  - 3因子の合格確認済み組合せ: 53/81。
-  - 必須ケース: 4/8。
-  - ケース状態: pass=19, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/154。
+  - 3因子の合格確認済み組合せ: 0/81。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
-  - 2因子の合格確認済み組合せ: 55/93。
-  - 3因子の合格確認済み組合せ: 19/60。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=5, fail=0, known=13, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/93。
+  - 3因子の合格確認済み組合せ: 0/60。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=13, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
-  - 2因子の合格確認済み組合せ: 65/109。
-  - 3因子の合格確認済み組合せ: 16/44。
-  - 必須ケース: 1/4。
-  - ケース状態: pass=4, fail=0, known=8, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/44。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=12, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
-  - 2因子の合格確認済み組合せ: 96/96。
-  - 3因子の合格確認済み組合せ: 48/48。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/96。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
-  - 2因子の合格確認済み組合せ: 108/108。
-  - 3因子の合格確認済み組合せ: 60/60。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/108。
+  - 3因子の合格確認済み組合せ: 0/60。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
-  - 2因子の合格確認済み組合せ: 66/100。
-  - 3因子の合格確認済み組合せ: 36/72。
-  - 必須ケース: 2/4。
-  - ケース状態: pass=18, fail=0, known=8, unsupported=0, stale=4, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
-  - 2因子の合格確認済み組合せ: 109/109。
-  - 3因子の合格確認済み組合せ: 50/50。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/109。
+  - 3因子の合格確認済み組合せ: 0/50。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
-  - 2因子の合格確認済み組合せ: 70/70。
-  - 3因子の合格確認済み組合せ: 40/40。
-  - 必須ケース: 4/4。
-  - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/70。
+  - 3因子の合格確認済み組合せ: 0/40。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
-  - 2因子の合格確認済み組合せ: 79/81。
-  - 3因子の合格確認済み組合せ: 37/48。
-  - 必須ケース: 3/4。
-  - ケース状態: pass=14, fail=0, known=4, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/81。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/4。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=9, not_run=7。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
-  - ケース状態: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
-  - 2因子の合格確認済み組合せ: 170/174。
-  - 3因子の合格確認済み組合せ: 56/63。
-  - 必須ケース: 5/6。
-  - ケース状態: pass=25, fail=0, known=2, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/174。
+  - 3因子の合格確認済み組合せ: 0/63。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
-  - 2因子の合格確認済み組合せ: 119/138。
-  - 3因子の合格確認済み組合せ: 52/75。
-  - 必須ケース: 4/6。
-  - ケース状態: pass=18, fail=0, known=9, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/138。
+  - 3因子の合格確認済み組合せ: 0/75。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
-  - 2因子の合格確認済み組合せ: 172/172。
-  - 3因子の合格確認済み組合せ: 79/79。
-  - 必須ケース: 6/6。
-  - ケース状態: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/172。
+  - 3因子の合格確認済み組合せ: 0/79。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=33, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
-  - 2因子の合格確認済み組合せ: 103/151。
-  - 3因子の合格確認済み組合せ: 36/92。
-  - 必須ケース: 6/10。
-  - ケース状態: pass=13, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/151。
+  - 3因子の合格確認済み組合せ: 0/92。
+  - 必須ケース: 0/10。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=27, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
-  - 2因子の合格確認済み組合せ: 77/100。
-  - 3因子の合格確認済み組合せ: 20/40。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=12, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/40。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
-  - ケース状態: pass=0, fail=0, known=29, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
-  - 2因子の合格確認済み組合せ: 133/181。
-  - 3因子の合格確認済み組合せ: 61/110。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=18, fail=0, known=18, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/181。
+  - 3因子の合格確認済み組合せ: 0/110。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
-  - 2因子の合格確認済み組合せ: 113/183。
-  - 3因子の合格確認済み組合せ: 48/126。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/183。
+  - 3因子の合格確認済み組合せ: 0/126。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
-  - 2因子の合格確認済み組合せ: 151/225。
-  - 3因子の合格確認済み組合せ: 48/122。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/225。
+  - 3因子の合格確認済み組合せ: 0/122。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
-  - 2因子の合格確認済み組合せ: 163/244。
-  - 3因子の合格確認済み組合せ: 49/110。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=18, fail=0, known=16, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/244。
+  - 3因子の合格確認済み組合せ: 0/110。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
-  - 2因子の合格確認済み組合せ: 146/228。
-  - 3因子の合格確認済み組合せ: 42/112。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/228。
+  - 3因子の合格確認済み組合せ: 0/112。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
-  - 2因子の合格確認済み組合せ: 127/183。
-  - 3因子の合格確認済み組合せ: 48/135。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/183。
+  - 3因子の合格確認済み組合せ: 0/135。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
-  - 2因子の合格確認済み組合せ: 193/293。
-  - 3因子の合格確認済み組合せ: 65/160。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/293。
+  - 3因子の合格確認済み組合せ: 0/160。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
-  - 2因子の合格確認済み組合せ: 200/274。
-  - 3因子の合格確認済み組合せ: 40/96。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/274。
+  - 3因子の合格確認済み組合せ: 0/96。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
-  - 2因子の合格確認済み組合せ: 211/297。
-  - 3因子の合格確認済み組合せ: 57/132。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/297。
+  - 3因子の合格確認済み組合せ: 0/132。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
-  - 2因子の合格確認済み組合せ: 66/292。
-  - 3因子の合格確認済み組合せ: 12/142。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=3, fail=0, known=33, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/292。
+  - 3因子の合格確認済み組合せ: 0/142。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
-  - 2因子の合格確認済み組合せ: 189/249。
-  - 3因子の合格確認済み組合せ: 50/118。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/249。
+  - 3因子の合格確認済み組合せ: 0/118。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
-  - 2因子の合格確認済み組合せ: 113/223。
-  - 3因子の合格確認済み組合せ: 40/140。
-  - 必須ケース: 2/6。
-  - ケース状態: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/223。
+  - 3因子の合格確認済み組合せ: 0/140。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=48, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
-  - 2因子の合格確認済み組合せ: 210/303。
-  - 3因子の合格確認済み組合せ: 69/148。
-  - 必須ケース: 1/8。
-  - ケース状態: pass=32, fail=0, known=34, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/303。
+  - 3因子の合格確認済み組合せ: 0/148。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=66, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
-  - 2因子の合格確認済み組合せ: 94/278。
-  - 3因子の合格確認済み組合せ: 18/135。
-  - 必須ケース: 1/6。
-  - ケース状態: pass=6, fail=0, known=45, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/278。
+  - 3因子の合格確認済み組合せ: 0/135。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
-  - 2因子の合格確認済み組合せ: 463/463。
-  - 必須ケース: 9/9。
-  - ケース状態: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/463。
+  - 必須ケース: 0/9。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=114, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
-  - 2因子の合格確認済み組合せ: 179/228。
-  - 3因子の合格確認済み組合せ: 46/72。
-  - 必須ケース: 6/8。
-  - ケース状態: pass=46, fail=0, known=26, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/228。
+  - 3因子の合格確認済み組合せ: 0/72。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
-  - 2因子の合格確認済み組合せ: 71/177。
-  - 必須ケース: 1/25。
-  - ケース状態: pass=19, fail=0, known=42, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/177。
+  - 必須ケース: 0/25。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=61, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
-  - 2因子の合格確認済み組合せ: 264/264。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/264。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=49, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
-  - 2因子の合格確認済み組合せ: 66/82。
-  - 3因子の合格確認済み組合せ: 48/55。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=48, fail=0, known=7, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/82。
+  - 3因子の合格確認済み組合せ: 0/55。
+  - 必須ケース: 0/6。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=55, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
-  - 2因子の合格確認済み組合せ: 301/301。
-  - 必須ケース: 9/9。
-  - ケース状態: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/301。
+  - 必須ケース: 0/9。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=91, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
-  - 2因子の合格確認済み組合せ: 100/120。
-  - 必須ケース: 6/8。
-  - ケース状態: pass=37, fail=0, known=7, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/120。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=21, not_run=11。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
-  - 2因子の合格確認済み組合せ: 157/169。
-  - 必須ケース: 7/8。
-  - ケース状態: pass=57, fail=0, known=5, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/169。
+  - 必須ケース: 0/8。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=62, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
-  - 2因子の合格確認済み組合せ: 111/113。
-  - 3因子の合格確認済み組合せ: 35/36。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=40, fail=0, known=2, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/113。
+  - 3因子の合格確認済み組合せ: 0/36。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
-  - 2因子の合格確認済み組合せ: 133/143。
-  - 3因子の合格確認済み組合せ: 25/27。
-  - 必須ケース: 6/7。
-  - ケース状態: pass=58, fail=0, known=7, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/143。
+  - 3因子の合格確認済み組合せ: 0/27。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=65, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
-  - 2因子の合格確認済み組合せ: 144/151。
-  - 必須ケース: 5/7。
-  - ケース状態: pass=38, fail=0, known=2, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/151。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
-  - 2因子の合格確認済み組合せ: 96/126。
-  - 必須ケース: 4/7。
-  - ケース状態: pass=43, fail=0, known=17, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/126。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
-  - 2因子の合格確認済み組合せ: 88/88。
-  - 3因子の合格確認済み組合せ: 37/37。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=37, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/88。
+  - 3因子の合格確認済み組合せ: 0/37。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=37, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
-  - 2因子の合格確認済み組合せ: 100/100。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=29, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
-  - 2因子の合格確認済み組合せ: 100/100。
-  - 3因子の合格確認済み組合せ: 48/48。
-  - 必須ケース: 7/7。
-  - ケース状態: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/100。
+  - 3因子の合格確認済み組合せ: 0/48。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
-  - ケース状態: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
-  - 2因子の合格確認済み組合せ: 37/104。
-  - 必須ケース: 2/7。
-  - ケース状態: pass=15, fail=0, known=33, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/104。
+  - 必須ケース: 0/7。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json
 
@@ -239380,565 +240530,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=20, not_run=20。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/progif-20261114-verilator5052-seed73.json
 
@@ -239950,565 +241215,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=20, not_run=20。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/progif-20261202-icarus13.json
 
@@ -241090,565 +242470,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
-  - 2因子の合格確認済み組合せ: 138/146。
-  - 3因子の合格確認済み組合せ: 70/92。
-  - 必須ケース: 7/12。
-  - ケース状態: pass=26, fail=0, known=14, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/146。
+  - 3因子の合格確認済み組合せ: 0/92。
+  - 必須ケース: 0/12。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/progif-20261202-verilator5054-seed73.json
 
@@ -241660,565 +243155,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
-  - 2因子の合格確認済み組合せ: 138/146。
-  - 3因子の合格確認済み組合せ: 70/92。
-  - 必須ケース: 7/12。
-  - ケース状態: pass=26, fail=0, known=14, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/146。
+  - 3因子の合格確認済み組合せ: 0/92。
+  - 必須ケース: 0/12。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/progmod-20261114-icarus13.json
 
@@ -242800,565 +244410,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/progmod-20261114-verilator5054-seed73.json
 
@@ -243370,565 +245095,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
   - 2因子の合格確認済み組合せ: 0/110。
   - 3因子の合格確認済み組合せ: 0/95。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/program-20261031-icarus13.json
 
@@ -254785,565 +256625,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
-  - 2因子の合格確認済み組合せ: 62/110。
-  - 3因子の合格確認済み組合せ: 36/95。
-  - 必須ケース: 4/10。
-  - ケース状態: pass=20, fail=0, known=22, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/110。
+  - 3因子の合格確認済み組合せ: 0/95。
+  - 必須ケース: 0/10。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/simend-20261114-verilator5052-seed73.json
 
@@ -255355,565 +257310,680 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 3因子の合格確認済み組合せ: 0/51。
   - 個別の必須ケース: 対象なし。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - nba_capture:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - expression_context:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_part_select:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - conditional_merge:
   - 2因子の合格確認済み組合せ: 0/185。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - shift_context:
   - 2因子の合格確認済み組合せ: 0/298。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cast_pipeline:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/76。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - task_argument_visibility:
   - 2因子の合格確認済み組合せ: 0/144。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - argument_binding_index:
   - 2因子の合格確認済み組合せ: 0/162。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_structure:
   - 2因子の合格確認済み組合せ: 0/186。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_matching:
   - 2因子の合格確認済み組合せ: 0/220。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_connection:
   - 2因子の合格確認済み組合せ: 0/204。
   - 3因子の合格確認済み組合せ: 0/56。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - unpacked_array_copy:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - bit_vector_queries:
   - 2因子の合格確認済み組合せ: 0/285。
   - 3因子の合格確認済み組合せ: 0/108。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - streaming_permutation:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - comparison_context:
   - 2因子の合格確認済み組合せ: 0/302。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_pipeline:
   - 2因子の合格確認済み組合せ: 0/261。
   - 3因子の合格確認済み組合せ: 0/162。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - variable_bit_index:
   - 2因子の合格確認済み組合せ: 0/253。
   - 3因子の合格確認済み組合せ: 0/106。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_update_capacity:
   - 2因子の合格確認済み組合せ: 0/258。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - queue_element_reference:
   - 2因子の合格確認済み組合せ: 0/257。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - division_context:
   - 2因子の合格確認済み組合せ: 0/283。
   - 3因子の合格確認済み組合せ: 0/98。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dynamic_array_resize:
   - 2因子の合格確認済み組合せ: 0/219。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - concatenated_assignment:
   - 2因子の合格確認済み組合せ: 0/265。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - packed_logical_reduction:
   - 2因子の合格確認済み組合せ: 0/218。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - logical_short_circuit:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/236。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - edge_event_expression:
   - 2因子の合格確認済み組合せ: 0/259。
   - 3因子の合格確認済み組合せ: 0/152。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_or_iff:
   - 2因子の合格確認済み組合せ: 0/104。
   - 3因子の合格確認済み組合せ: 0/59。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - heap_file_monitor_context:
   - 2因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/3。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 0/308。
   - 3因子の合格確認済み組合せ: 0/90。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_container:
   - 2因子の合格確認済み組合せ: 0/305。
   - 3因子の合格確認済み組合せ: 0/174。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - membership_range:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/178。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_inside_selection:
   - 2因子の合格確認済み組合せ: 0/315。
   - 3因子の合格確認済み組合せ: 0/154。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_input_sampling:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/5。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_sample_visibility:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_wait_visibility:
   - 2因子の合格確認済み組合せ: 0/214。
   - 3因子の合格確認済み組合せ: 0/88。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_reference:
   - 2因子の合格確認済み組合せ: 0/202。
   - 3因子の合格確認済み組合せ: 0/99。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - function_loop_return:
   - 2因子の合格確認済み組合せ: 0/161。
   - 3因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_assignment_order:
   - 2因子の合格確認済み組合せ: 0/246。
   - 3因子の合格確認済み組合せ: 0/111。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_process_visibility:
   - 2因子の合格確認済み組合せ: 0/242。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_scope_lookup:
   - 2因子の合格確認済み組合せ: 0/148。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - default_argument_scope:
   - 2因子の合格確認済み組合せ: 0/159。
   - 3因子の合格確認済み組合せ: 0/128。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_task_scope:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - continuous_delay_inertial:
   - 2因子の合格確認済み組合せ: 0/141。
   - 3因子の合格確認済み組合せ: 0/129。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - port_import_scope:
   - 2因子の合格確認済み組合せ: 0/158。
   - 3因子の合格確認済み組合せ: 0/141。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - typed_memory_file:
   - 2因子の合格確認済み組合せ: 0/248。
   - 3因子の合格確認済み組合せ: 0/82。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_port_nettype:
   - 2因子の合格確認済み組合せ: 0/156。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_interface_binding:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/74。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_reactive_handoff:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/84。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - configuration_generated_shape:
   - 2因子の合格確認済み組合せ: 0/213。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - udp_array_strength:
   - 2因子の合格確認済み組合せ: 0/182。
   - 3因子の合格確認済み組合せ: 0/80。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_udp_state:
   - 2因子の合格確認済み組合せ: 0/165。
   - 3因子の合格確認済み組合せ: 0/68。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - mailbox_class_alias:
   - 2因子の合格確認済み組合せ: 0/245。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - distribution_expression_binding:
   - 2因子の合格確認済み組合せ: 0/154。
   - 3因子の合格確認済み組合せ: 0/81。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generate_default_disable:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_reduction_constraint:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - associative_array_queries:
   - 2因子の合格確認済み組合せ: 0/93。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_event_iff:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/44。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_virtual_interface:
   - 2因子の合格確認済み組合せ: 0/96。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - resolved_strength_format:
   - 2因子の合格確認済み組合せ: 0/87。
   - 3因子の合格確認済み組合せ: 0/78。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 0/108。
   - 3因子の合格確認済み組合せ: 0/60。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_openarray_shape:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/50。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - constraint_inheritance:
   - 2因子の合格確認済み組合せ: 0/70。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - dpi_nba_capture:
   - 2因子の合格確認済み組合せ: 0/81。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/4。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_event_lifetime:
   - 2因子の合格確認済み組合せ: 0/123。
   - 3因子の合格確認済み組合せ: 0/54。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sv_dpi_array_queries:
   - 2因子の合格確認済み組合せ: 0/176。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - sdf_conditional_paths:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/46。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - checker_assertion_sampling:
   - 2因子の合格確認済み組合せ: 0/174。
   - 3因子の合格確認済み組合せ: 0/63。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_assertion_attempts:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/75。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - container_coverage_sampling:
   - 2因子の合格確認済み組合せ: 0/172。
   - 3因子の合格確認済み組合せ: 0/79。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_disable_reports:
   - 2因子の合格確認済み組合せ: 0/151。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/10。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - event_rebinding:
   - 2因子の合格確認済み組合せ: 0/138。
   - 3因子の合格確認済み組合せ: 0/69。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - clocking_named_event:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/40。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - deferred_argument_capture:
   - 2因子の合格確認済み組合せ: 0/145。
   - 3因子の合格確認済み組合せ: 0/71。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_enum_navigation:
   - 2因子の合格確認済み組合せ: 0/181。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_nba_capture:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_change_observers:
   - 2因子の合格確認済み組合せ: 0/225。
   - 3因子の合格確認済み組合せ: 0/122。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_method_package_lookup:
   - 2因子の合格確認済み組合せ: 0/244。
   - 3因子の合格確認済み組合せ: 0/110。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_subroutine_binding:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/112。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - class_conditional_return:
   - 2因子の合格確認済み組合せ: 0/183。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_process_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/293。
   - 3因子の合格確認済み組合せ: 0/160。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_array_query_walk:
   - 2因子の合格確認済み組合せ: 0/274。
   - 3因子の合格確認済み組合せ: 0/96。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - generated_constant_expression_shape:
   - 2因子の合格確認済み組合せ: 0/297。
   - 3因子の合格確認済み組合せ: 0/132。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - formatted_scan_partial_write:
   - 2因子の合格確認済み組合せ: 0/292。
   - 3因子の合格確認済み組合せ: 0/142。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_task_frame_lifetime:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_array_query_scope:
   - 2因子の合格確認済み組合せ: 0/249。
   - 3因子の合格確認済み組合せ: 0/118。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - named_event_loop_transfer:
   - 2因子の合格確認済み組合せ: 0/223。
   - 3因子の合格確認済み組合せ: 0/140。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - time_scope_delay:
   - 2因子の合格確認済み組合せ: 0/291。
   - 3因子の合格確認済み組合せ: 0/136。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_context_extension:
   - 2因子の合格確認済み組合せ: 0/303。
   - 3因子の合格確認済み組合せ: 0/148。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - gate_array_connection:
   - 2因子の合格確認済み組合せ: 0/278。
   - 3因子の合格確認済み組合せ: 0/135。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 0/463。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - force_release_visibility:
   - 2因子の合格確認済み組合せ: 0/228。
   - 3因子の合格確認済み組合せ: 0/72。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - implicit_sensitivity_update:
   - 2因子の合格確認済み組合せ: 0/177。
   - 必須ケース: 0/25。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - interface_member_expression:
   - 2因子の合格確認済み組合せ: 0/264。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - loop_control_scheduling:
   - 2因子の合格確認済み組合せ: 0/82。
   - 3因子の合格確認済み組合せ: 0/55。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_format_display:
   - 2因子の合格確認済み組合せ: 0/301。
   - 必須ケース: 0/9。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - parameter_override_type:
   - 2因子の合格確認済み組合せ: 0/120。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_vector_query:
   - 2因子の合格確認済み組合せ: 0/152。
   - 3因子の合格確認済み組合せ: 0/17。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - assertion_control:
   - 2因子の合格確認済み組合せ: 0/221。
   - 3因子の合格確認済み組合せ: 0/31。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - cycle_delay_drive:
   - 2因子の合格確認済み組合せ: 0/99。
   - 3因子の合格確認済み組合せ: 0/70。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - literal_argument_conversion:
   - 2因子の合格確認済み組合せ: 0/169。
   - 必須ケース: 0/8。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_process_control:
   - 2因子の合格確認済み組合せ: 0/113。
   - 3因子の合格確認済み組合せ: 0/36。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - hierarchical_name_display:
   - 2因子の合格確認済み組合せ: 0/143。
   - 3因子の合格確認済み組合せ: 0/27。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - array_query_loop:
   - 2因子の合格確認済み組合せ: 0/151。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - delay_value_form:
   - 2因子の合格確認済み組合せ: 0/126。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - package_name_lookup:
   - 2因子の合格確認済み組合せ: 0/88。
   - 3因子の合格確認済み組合せ: 0/37。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - escaped_name_binding:
   - 2因子の合格確認済み組合せ: 0/100。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - scoped_class_declaration:
   - 2因子の合格確認済み組合せ: 0/100。
   - 3因子の合格確認済み組合せ: 0/48。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - case_literal_wildcard:
   - 2因子の合格確認済み組合せ: 0/112。
   - 3因子の合格確認済み組合せ: 0/24。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_hierarchy_instances:
   - 2因子の合格確認済み組合せ: 0/90。
   - 3因子の合格確認済み組合せ: 0/52。
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - program_interface_regions:
   - 2因子の合格確認済み組合せ: 0/146。
   - 3因子の合格確認済み組合せ: 0/92。
   - 必須ケース: 0/12。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - simulation_end_sources:
-  - 2因子の合格確認済み組合せ: 62/110。
-  - 3因子の合格確認済み組合せ: 36/95。
-  - 必須ケース: 4/10。
-  - ケース状態: pass=20, fail=0, known=22, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 0/110。
+  - 3因子の合格確認済み組合せ: 0/95。
+  - 必須ケース: 0/10。
+  - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0。
+  - 証跡の問題: ランナーの指紋が一致しません。
 - aggregate_literal_key:
   - 2因子の合格確認済み組合せ: 0/104。
   - 必須ケース: 0/7。
   - ケース状態: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48。
+  - 証跡の問題: ランナーの指紋が一致しません。
 
 ### coverage/interaction-results/udp-20261101-icarus13.json
 

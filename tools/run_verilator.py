@@ -70,6 +70,9 @@ NORMALIZE = ROOT / "tools" / "normalize_output.py"
 # standard leaves to the tool, such as "[0] %Error: <file>:<line>: ...", with
 # the lines it prints when $fatal ends the run.
 BANNER = re.compile(r"^(?:- (?:\S+:\d+: Verilog \$finish|S i m u l a t i o n|Verilator: )|%Warning-"
+                    r"|%Warning: Bounded queue \[\$:[0-9]+\] overflow, attempted size [0-9]+"
+                    r" exceeds maximum size [0-9]+, discarding out-of-bounds elements"
+                    r" \(IEEE 1800-2023 7\.10\.5\)$"
                     r"|\[\d+\] (?:-Info|%Warning|%Error|%Fatal): "
                     r"|(?:-Info|%Error): \S+:\d+: Verilog \$stop|Aborting\.\.\.$)")
 # Verilator stops the run at the first $error unless told to allow more; the
@@ -188,7 +191,9 @@ def judge(test: Path, verilator: str, seed: int, tmp: str,
     if dpi is not None:
         extra.append(str(dpi))
     if vpi is not None:
-        extra += ["--vpi", "--public-flat-rw", str(vpi)]
+        extra += ["--vpi", "--public-flat-rw"]
+        if vpi != dpi:  # one translation unit can implement both interfaces
+            extra.append(str(vpi))
     sources, include_dirs = suite_results.files(test)
     top = suite_results.top_module(test)
     obj = Path(tmp) / "obj"

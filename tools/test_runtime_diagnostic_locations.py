@@ -60,3 +60,17 @@ class DiagnosticLocations(unittest.TestCase):
                     other = warnings[:i] + warnings[i + 1:]
                     self.check_messages(test, other + other[:1], valid=False)
                     self.check_messages(test, other + [f"{labels[i]} warning: port width"], valid=False)
+
+    def test_missing_dollar_can_be_rejected_at_registration_or_call(self):
+        test = TESTS / "ch36/test_36_extra_systf_name_dollar.sv"
+        line, = [i for i, s in enumerate(test.read_text().splitlines(), 1)
+                 if s.strip().startswith("vt_nodollar;")]
+        for text, ok in (
+            ("error: VPI: invalid VPI system routine registration", True),
+            (f"{test.name}:{line}: error: unknown task", True),
+            (f"{test.name}:{line + 1}: error: unknown task", False),
+            ("error: VPI: missing vlog_startup_routines", False),
+            ("warning: invalid VPI system routine registration", False),
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(suite_results.judge_illegal(test, False, text)[0], ok)

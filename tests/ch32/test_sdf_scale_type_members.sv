@@ -1,6 +1,6 @@
 /*
 :name: test_sdf_scale_type_members
-:description: The scale_type argument of $sdf_annotate chooses which member of a min:typ:max triple the scale factors are applied to, FROM_MTM (the default) scaling each member by its own factor, and $sdf_annotate takes all seven of its arguments (IEEE 1800-2023 Section 32.9)
+:description: The scale_type argument of $sdf_annotate chooses which member of a min:typ:max triple the scale factors are applied to with config_file omitted (IEEE 1800-2023 Section 32.9)
 :tags: ch32
 :type: simulation
 :lrm: 1800-2023 32.9 32.6
@@ -27,8 +27,9 @@
 // wrapper. With the default scale_type and with FROM_MTM, MINIMUM, TYPICAL
 // and MAXIMUM give 2*2, 3*3 and 5*4; with FROM_MINIMUM they give 2*2, 2*3 and
 // 2*4; with FROM_TYPICAL 3*2, 3*3 and 3*4; with FROM_MAXIMUM 5*2, 5*3 and
-// 5*4. The call for w13 gives all seven arguments, with an empty config file
-// and a log file; the call for w14 leaves the factors out, so MAXIMUM gives 5.
+// 5*4. The call for w13 names a log file but omits config_file.
+// The empty configuration probe separately exercises all seven arguments.
+// The call for w14 leaves the factors out, so MAXIMUM gives 5.
 // w0 is not annotated and keeps the delay 1 of its specify block. a rises at
 // 100, and the test prints for each wrapper how long its output took to
 // follow. Icarus Verilog 13.0 uses only the first two arguments of
@@ -81,8 +82,6 @@ module test_sdf_scale_type_members;
     $fdisplay(f, "    (DELAY (ABSOLUTE");
     $fdisplay(f, "      (IOPATH a y (2:3:5))))))");
     $fclose(f);
-    f = $fopen("test_sdf_scale_type_members.cfg", "w");
-    $fclose(f);
     $sdf_annotate("test_sdf_scale_type_members.sdf", w1, , , "MINIMUM", "2.0:3.0:4.0");
     $sdf_annotate("test_sdf_scale_type_members.sdf", w2, , , "TYPICAL", "2.0:3.0:4.0");
     $sdf_annotate("test_sdf_scale_type_members.sdf", w3, , , "MAXIMUM", "2.0:3.0:4.0");
@@ -104,7 +103,7 @@ module test_sdf_scale_type_members;
                   "FROM_MAXIMUM");
     $sdf_annotate("test_sdf_scale_type_members.sdf", w12, , , "TYPICAL", "2.0:3.0:4.0",
                   "FROM_MAXIMUM");
-    $sdf_annotate("test_sdf_scale_type_members.sdf", w13, "test_sdf_scale_type_members.cfg",
+    $sdf_annotate("test_sdf_scale_type_members.sdf", w13, ,
                   "test_sdf_scale_type_members.log", "MAXIMUM", "2.0:3.0:4.0", "FROM_MAXIMUM");
     $sdf_annotate("test_sdf_scale_type_members.sdf", w14, , , "MAXIMUM");
     #100 a = 1;
@@ -122,7 +121,7 @@ module test_sdf_scale_type_members;
     $display("w10, MAXIMUM, FROM_TYPICAL: %0d", t[10] - 100);
     $display("w11, MINIMUM, FROM_MAXIMUM: %0d", t[11] - 100);
     $display("w12, TYPICAL, FROM_MAXIMUM: %0d", t[12] - 100);
-    $display("w13, MAXIMUM, FROM_MAXIMUM, all arguments: %0d", t[13] - 100);
+    $display("w13, MAXIMUM, FROM_MAXIMUM, log file: %0d", t[13] - 100);
     $display("w14, MAXIMUM, default factors: %0d", t[14] - 100);
     $finish;
   end

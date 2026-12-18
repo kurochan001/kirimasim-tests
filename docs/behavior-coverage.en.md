@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 52.39%, and execution coverage across all environments is 91.67%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.85%, and execution coverage across all environments is 89.82%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11305/12332 ( 91.67% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11076/12332 ( 89.82% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -32,129 +32,46 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `annex-j-single-object-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:09:35.120306+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `annex-legacy-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T07:27:08.774239+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `arithmetic-context-20261119e-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:40:23.690825+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arithmetic-context-20261119e-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:45:48.677131+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arithmetic-context-20261119e-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:50:43.545843+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-boundaries-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T10:09:35.250385+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-boundaries-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.321749+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-boundaries-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T10:09:37.340048+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-shape-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T21:42:00.646435+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-shape-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:46:58.671082+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `array-shape-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T21:52:06.760512+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayfunc-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T05:50:28.045416+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arrayfunc-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:40.662343+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arrayfunc-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T05:50:46.247835+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `arrayrefs-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T11:47:32.730294+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arrayrefs-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:47:57.157440+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `arrayrefs-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T11:48:07.884883+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 1/12332 execution checked; 5 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.853974+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:37:31.828742+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.606085+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
-- `artifact-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:37:33.585155+00:00` / 2/12332 execution checked; 5 entries refer to older inputs.
 - `assertion-port-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:41:20.264804+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `assertion-port-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:41:31.252138+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:06:31.980186+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `assignment-file-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714079+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `assignment-file-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:06:32.714058+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `assignment-file-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:06:32.714472+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `assignment-file-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:06:32.685722+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `automatic-bin-limit-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:45:59.376132+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `bin-with-effects-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:33:07.747234+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `bitquery-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T16:18:16.466764+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `bitquery-20261119-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:21:24.078961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `bitquery-20261119-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T16:23:50.600845+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 execution checked; 13 entries refer to older inputs.
-- `c2tests-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:57:51.528183+00:00` / 23/12332 execution checked; 13 entries refer to older inputs.
-- `c2tests-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T23:59:08.170486+00:00` / 23/12332 execution checked; 13 entries refer to older inputs.
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `ch19-tables-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:18.641708+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ch19-tables-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T00:40:59.498597+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `checker-assume-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:09:24.446713+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `checkpoint-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.574509+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `checkpoint-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:42:38.634835+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `checkpoint-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.598706+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `checkpoint-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:42:38.635198+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `class-collection-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T12:55:06.507526+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `class-property-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:00.371732+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `class-property-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:36:06.985419+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `class-string-containers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:40.800578+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `class-string-containers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:25:44.932989+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `class-typed-queues-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:41.412316+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `class-typed-queues-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T06:06:45.678054+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-function-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463921+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `constant-function-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:19:55.463585+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-power-20261119n-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:20.257356+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constant-power-20261119n-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:41:53.991039+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constcall-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:45.505234+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constcall-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T07:46:53.247659+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `constraint-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T06:47:34.612911+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `constraint-calls-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:47:47.720459+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `controlled-statement-timing-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:46.920358+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `controlled-statement-timing-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T07:13:55.647153+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
-- `default-times-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.664843+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
-- `default-times-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:56:57.632136+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
-- `default-times-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.538304+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
-- `default-times-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:56:56.585599+00:00` / 1/12332 execution checked; 12 entries refer to older inputs.
 - `diagnostic-locations-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:06:44.915319+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-locations-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T21:06:45.565652+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `division-boundaries-20261119c-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:45:30.445544+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `division-boundaries-20261119c-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:47:58.657268+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:24.011263+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `domain-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:46:08.441643+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-cxx-boundary-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:22:41.646169+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-cxx-boundary-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:22:56.808145+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-foreign-preconditions-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T11:11:01.782956+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-portability-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:17:07.510232+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-prototype-guard-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:46:52.927685+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-prototype-guard-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:46:52.927719+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-pure-calls-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:11:02.614275+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-pure-calls-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:11:11.721730+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-pure-io-20261125-verilator5.052-qualified.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:20:11.221914+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-pure-io-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:20:08.595512+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-shared-binary-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:13:23.978748+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-user-keys-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:27:14.834575+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-vpi-boundaries-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:29:38.642229+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `dpi-vpi-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:29:43.566068+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `expression-roles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:48:58.021017+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `extended-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.585768+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `extended-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:11:52.591017+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `extended-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.644459+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `extended-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:11:52.646775+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `fixture-review-20261218-kirimasim.json`: `kirimasim 0.6.2 (commit e5be7a7c9d8d), built with GNU 13.3.0` / `2026-12-18T00:34:29.591092+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
+- `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
 - `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.823708+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:49:20.888427+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.497694+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
-- `focused-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:49:21.535071+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `focused-gaps-include-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:53:14.554597+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `formal-20261027-sby.json`: `unknown SBY version` / `2026-10-27T13:59:10.011684+00:00` / 290/12332 execution checked; 0 entries refer to older inputs.
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 execution checked; 0 entries refer to older inputs.
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fourstate-boundaries-20261119d-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:26:22.013552+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fourstate-boundaries-20261119d-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T00:28:09.101257+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `fsm-transitions-and-selects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:05:46.533166+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3080/12332 execution checked; 456 entries refer to older inputs.
-- `full-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:39:23.398627+00:00` / 3877/12332 execution checked; 456 entries refer to older inputs.
-- `full-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T17:00:30.807783+00:00` / 3588/12332 execution checked; 39 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 467 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -163,7 +80,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9951/12332 execution checked; 63 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 execution checked; 93 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
@@ -171,699 +88,242 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-stacktrace-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.209496+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-waveform-sections-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:23.947378+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `handle-equality-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.677218+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `handle-equality-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:21:56.673809+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `header-scope-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838760+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
-- `header-scope-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T17:37:41.838917+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
-- `header-scope-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.838931+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
-- `header-scope-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T17:37:41.839010+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `identifier-1024-isolated-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:05:31.747686+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `identifier-1024-requalification-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:46:19.548716+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `instance-array-ports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538526+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `instance-array-ports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T12:53:37.538546+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `intcompat-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:39.847047+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `intcompat-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T10:26:46.053076+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `interface-array-string-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:03.689276+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `interface-array-string-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T05:03:07.696975+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `interface-queue-subroutines-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:24.634262+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `interface-queue-subroutines-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:42:28.660464+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `keywords-inherited-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:27.050750+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `keywords-inherited-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T02:46:49.835333+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 execution checked; 34 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:58:49.526127+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-defaults-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:57:06.446378+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-defaults-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:57:12.684498+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
-- `language-extension-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:26:58.006320+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
-- `language-extension-directive-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:25:45.864661+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-a-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.076599+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-a-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:38:51.119215+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:38.736945+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aa-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.829524+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aa-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:38.859042+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ab-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:28.862356+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ab-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.585115+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ab-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.577696+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ac-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.038257+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ac-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.923225+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ac-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:28.918941+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ad-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:29.210926+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-ad-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.257698+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-ad-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:27:29.249628+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-ae-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:26.228791+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
-- `language-gaps-ae-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.151751+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
-- `language-gaps-ae-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.169875+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-af-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:41:27.270482+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-af-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.002389+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-af-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:41:28.026690+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-ag-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:48:24.077403+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ag-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.295800+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ag-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:48:26.333879+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ah-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:05:55.482952+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ah-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.823376+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ah-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:05:58.763496+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-ah-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:05:55.482952+00:00` / 0/12332 execution checked; 6 entries refer to older inputs.
 - `language-gaps-ai-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:34.155672+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-ai-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.355240+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-ai-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:35.356687+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-aj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.310441+00:00` / 3/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-aj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.401965+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-aj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:16.402042+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-ak-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:09:15.285051+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-ak-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358916+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-ak-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:09:15.358920+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-al-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.754843+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-al-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:12:47.755368+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-am-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:25:35.776303+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-am-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.740394+00:00` / 20/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-am-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:25:36.703262+00:00` / 20/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-an-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:21:14.819131+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-an-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.169572+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-an-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:21:15.168574+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ao-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.729798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ao-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:36:09.724031+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:44:20.723530+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.828169+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:44:21.848783+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:51:03.989081+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-sby.json`: `SBY v0.68` / `2026-11-24T01:01:30.480072+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-as-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429090+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-as-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T00:51:05.429106+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-at-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:01:28.858133+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-at-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.327193+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-at-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:01:30.296503+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-aw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:14:41.268484+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.232145+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-aw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:14:41.237603+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ax-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:17:54.678306+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ax-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.690999+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ax-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:17:54.691353+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ay-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:28:00.896220+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ay-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586014+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ay-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:28:02.586018+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-b-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:41:26.263575+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-b-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.858847+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-b-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:41:26.835840+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ba-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:34:46.674327+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ba-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376436+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ba-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:34:49.376448+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-ba-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:34:46.674327+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-bb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:39:04.330235+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438253+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:39:04.438264+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T01:52:04.647113+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bd-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714818+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bd-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T01:52:05.714906+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-be-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:05:01.010136+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-be-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140465+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-be-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:05:10.140472+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bf-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:13:32.347887+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bf-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285400+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bf-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:13:32.285406+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bg-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090044+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bg-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:27:03.090046+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:35:08.667883+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.801465+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:35:11.842939+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:47:02.737965+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388435+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:47:03.388378+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bj-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146802+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bj-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T02:59:06.146771+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bk-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:12:42.447458+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bk-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837282+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bk-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:12:42.837277+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:18:31.359282+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:33.012885+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:18:32.963591+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bl-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:32.960506+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bl-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:18:33.187624+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:31:01.930588+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bm-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317553+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bm-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:31:02.317558+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:47:58.649357+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122164+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:47:59.122054+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bn-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760331+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bn-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:47:59.760304+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bo-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:55:22.880799+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bo-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.288255+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bo-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T03:55:24.235007+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bo-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357405+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bo-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T03:55:25.357379+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:06:01.919333+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bp-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960876+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bp-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:06:01.960877+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:10:04.077450+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bq-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.574282+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bq-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:10:06.531922+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-br-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:26:23.135735+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-br-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232936+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-br-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:26:23.232932+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-br-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812415+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-br-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:26:24.812440+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:38:59.333441+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.079460+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T04:39:03.039793+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bs-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.977055+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bs-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:39:02.984333+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bt-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:46:35.523714+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-bt-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068672+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-bt-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:46:35.068496+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-bu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:58:58.886269+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `language-gaps-bu-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.614141+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `language-gaps-bu-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T04:58:59.649027+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `language-gaps-bv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:00:31.500075+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.842863+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:00:33.806993+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bv-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.818250+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bv-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:00:33.869133+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:04:55.719072+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bw-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.043549+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bw-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:04:59.063287+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287319+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:15:43.287320+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.309812+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-bx-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:15:43.287575+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-by-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:32:04.525644+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-by-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.972506+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-by-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:32:04.968940+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-by-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.714027+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-by-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:32:04.718381+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:42:45.950491+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.461372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:42:47.466274+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bz-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240799+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bz-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:42:47.240797+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-c-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:44:34.320018+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-c-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.315550+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-c-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:44:35.343676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cb-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:53:00.976874+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cb-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cb-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T05:53:02.295578+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cb-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.646404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cb-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T05:53:02.660998+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:04:05.904418+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.789576+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:04:08.750448+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cc-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:08.911556+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cc-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:04:09.000688+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ce-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:19:52.569800+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ce-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.372009+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ce-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:19:53.382070+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ce-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334477+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ce-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:19:53.334325+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ch-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:32:42.327226+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ch-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.803744+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ch-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:32:44.832239+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ch-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.305441+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ch-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T06:32:45.278631+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ci-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:39:12.112457+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ci-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.401645+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ci-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:39:12.359249+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:42:58.366304+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-cj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.533338+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-cj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:42:59.514806+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-ck-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T06:52:59.722933+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935324+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T06:53:01.935313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:00:10.913126+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.137650+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:00:13.121354+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:11:42.107088+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.744490+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:11:44.727681+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:15:37.119001+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.391233+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:15:39.383586+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cn-includes-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:17:49.869811+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-cn-includes-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-cn-includes-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:17:50.452945+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-co-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:21:05.363676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-co-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303845+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-co-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:21:06.303929+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:23:56.477655+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804178+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:23:56.804207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cr-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:36:21.147511+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cr-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cr-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:36:20.981668+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:43:25.661782+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-cs-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789900+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-cs-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:43:26.789901+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-ct-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T07:48:13.759399+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ct-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894396+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ct-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T07:48:14.894429+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:01:08.312742+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cu-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.513233+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cu-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:01:09.420229+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:06:11.607492+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cv-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032445+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cv-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:06:13.032787+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:03:16.266493+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cw-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407776+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cw-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:03:17.407782+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:08:41.306227+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cx-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.749162+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cx-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:08:41.692691+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-cy-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:09:35.028042+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cy-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.028296+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cy-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:09:36.027945+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-cz-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.492397+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-cz-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:14:08.453211+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `language-gaps-cz-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:14:05.455504+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-d-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:47:11.502933+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-d-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.356598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-d-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:47:12.398977+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-da-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.116927+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-da-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761021+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-da-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:09.761045+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-db-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:27:08.225304+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-db-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.934123+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-db-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:27:10.964513+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dc-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:36:48.693198+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-dc-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152477+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-dc-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:36:49.152458+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-dd-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:29:45.452645+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dd-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dd-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:29:45.502408+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-de-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:33:36.660816+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-de-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.428571+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-de-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:33:39.398589+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-de-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:33:36.660816+00:00` / 0/12332 execution checked; 7 entries refer to older inputs.
 - `language-gaps-df-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.260298+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-df-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282781+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-df-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.282752+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.624244+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dg-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444572+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dg-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:38:56.444518+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-dg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:38:56.624244+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-di-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.233192+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-di-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384363+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-di-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:50:59.384346+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:50:58.377929+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dj-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.111663+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dj-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:51:01.110437+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T08:58:02.214146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dl-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.181627+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dl-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T08:58:04.204640+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:00:58.404302+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dm-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524836+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dm-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:00:59.524798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dn-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:05:58.994577+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dn-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244664+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-dn-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:06:00.244645+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-do-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:07:53.125271+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-do-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224215+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-do-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:07:54.224224+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-dp-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T09:15:15.768074+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-dp-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373392+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-dp-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T09:15:17.373411+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-e-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:51:48.684487+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-e-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.377574+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-e-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:51:49.372608+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-f-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:53:38.810927+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-f-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.448552+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-f-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:53:39.533956+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-g-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:46.299275+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-g-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828463+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-g-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:56:47.828516+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-h-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:02:40.963518+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-h-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.118410+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-h-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:02:42.116477+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-h-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:02:40.963518+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-j-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:05:30.661315+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-j-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.721045+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-j-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:05:31.753201+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-k-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:10:48.926775+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-k-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035644+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-k-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:10:49.035781+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-l-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:09:41.694926+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-l-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.118688+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-l-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:09:43.134250+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-m-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.448212+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-m-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.387719+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-m-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:47.296149+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-n-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:19:20.190093+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-n-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.601608+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-n-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:19:20.566563+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-o-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.341823+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
-- `language-gaps-o-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.716901+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
-- `language-gaps-o-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:34:57.693435+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
 - `language-gaps-p-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:36:30.672785+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-p-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.591868+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-p-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:36:33.518404+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-q-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:05.977260+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-gaps-q-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:06.107353+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-r-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035169+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-r-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:35:01.035612+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-s-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:55.476612+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-s-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:02.034227+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-s-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:40:01.906251+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-t-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.091262+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-t-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.653266+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-t-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T22:43:42.742841+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-u-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.135565+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-u-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.606673+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-u-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:40.705207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-v-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.837294+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-v-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.280483+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `language-gaps-v-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:20:42.283724+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-w-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.432500+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-w-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.639410+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-w-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:35.878015+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-x-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.790897+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-x-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.039420+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-x-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:06:37.361096+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-y-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:13:38.250676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-y-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.473857+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-y-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:13:38.481110+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-z-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:18:02.210902+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-z-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.310544+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-z-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T23:18:03.415951+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:13:10.807964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-latitude-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:13:20.283727+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `legal-strength-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.833032+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `legal-strength-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T13:32:17.916143+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `library-database-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:24:49.046221+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `library-database-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:24:54.647367+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `library-include-refresh-20261125-verilator5.052.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:24:53.444356+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `library-map-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T20:48:24.668760+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `library-map-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T20:48:24.673480+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `library-map-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T20:50:45.119056+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `library-map-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T20:50:45.535338+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `managed-storage-20261126-verilator5054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T13:03:49.698771+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `memory-file-boundaries-20261119k-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T02:39:43.830642+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `memory-file-boundaries-20261119k-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:43:12.104689+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `memory-file-boundaries-20261119k-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:46:26.386745+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
-- `namespace-vpi-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.374369+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `namespace-vpi-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T14:27:13.330268+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `namespace-vpi-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.353417+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
-- `namespace-vpi-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T14:27:13.369678+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `nba-boundaries-20261119h-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:54:49.097034+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `nba-boundaries-20261119h-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T02:03:25.500540+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-power-controls-20261119l-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:06:28.618019+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `negative-power-controls-20261119l-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:07:00.773137+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `negative-timing-oracles-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:48:00.391779+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `null-instance-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T07:57:34.104691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `null-instance-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T07:57:36.024992+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `optional-lexical-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:43:04.819492+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-2-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:01.564353+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-2-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T22:25:02.208022+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 execution checked; 15 entries refer to older inputs.
-- `oracle-tokens-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:04.286693+00:00` / 0/12332 execution checked; 15 entries refer to older inputs.
-- `oracle-tokens-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T19:15:22.924843+00:00` / 0/12332 execution checked; 15 entries refer to older inputs.
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-3-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:01.978891+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-3-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:13:03.804411+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T11:19:38.381360+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `package-imports-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.668722+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `package-imports-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T11:19:39.666298+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `package-initializers-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:27.884862+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `package-initializers-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:16:32.041653+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `package-structure-dynamic-members-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:01.301628+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `package-structure-dynamic-members-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T04:18:05.596702+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-20261119b-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:32:13.976957+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-lanes-20261119b-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T23:38:58.439443+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-read-controls-20261119w-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:30:24.144918+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `packed-read-controls-20261119w-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:33:32.423404+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `pattern-subroutine-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:24:44.663674+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `pinned-recheck-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573898+00:00` / 3595/12332 execution checked; 17 entries refer to older inputs.
-- `pinned-recheck-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T01:21:55.573866+00:00` / 3595/12332 execution checked; 17 entries refer to older inputs.
 - `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
 - `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
-- `portable-fixtures-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:55:53.123614+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `power-boundaries-20261119f-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:09:59.513731+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `power-boundaries-20261119f-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:13:51.962818+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pragma-reset-controls-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:48:24.171246+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `pragma-reset-controls-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:48:24.319606+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `preprocessor-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:40:54.993218+00:00` / 0/12332 execution checked; 11 entries refer to older inputs.
-- `preprocessor-effects-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:24.040211+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `preprocessor-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:34:31.905991+00:00` / 0/12332 execution checked; 11 entries refer to older inputs.
 - `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 execution checked; 12 entries refer to older inputs.
-- `preprocessor-refresh-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.833556+00:00` / 57/12332 execution checked; 12 entries refer to older inputs.
-- `preprocessor-refresh-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T21:57:27.867445+00:00` / 57/12332 execution checked; 12 entries refer to older inputs.
 - `primitives-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T03:51:52.714029+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `primitives-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:51:59.846146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `primitives-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T03:52:06.790486+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `product-constraints-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T09:01:32.204965+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `product-constraints-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.013573+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `product-constraints-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T09:01:35.012041+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `protect-author-digests-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:21:24.997392+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-author-digests-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:21:25.029148+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-block-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:36:05.052695+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-block-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:36:05.082686+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-cipher-methods-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:07:54.658848+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-cipher-methods-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:07:54.683724+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-digests-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:24:24.712141+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-digests-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:24:24.740287+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-encodings-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:55:48.066185+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-encodings-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:55:48.095432+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-licenses-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T01:45:33.802114+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-licenses-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T01:45:33.836496+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-multiple-recipients-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:47:18.276423+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-multiple-recipients-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:47:18.307309+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-nested-decryption-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:56:04.159591+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-nested-decryption-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:56:04.186203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-openpgp-methods-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:05:08.624161+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-openpgp-methods-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:05:08.649464+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-public-keys-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:39:10.557610+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-public-keys-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T02:39:10.598871+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `protect-table-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:56:59.827724+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `protect-table-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:56:59.857577+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `queue-20261218-verilator-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:33:01.202234+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
 - `queue-allocation-failure-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T08:04:18.892188+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `real-negative-zero-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:30.644693+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `real-negative-zero-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T23:30:34.421158+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `real-zero-static-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:20.389146+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `real-zero-static-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-01T00:20:24.386576+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `recrem-boundary-20261216-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-15T20:56:21.347228+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:04.150898+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:15:42.524351+00:00` / 11/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 execution checked; 2 entries refer to older inputs.
-- `reqgap2-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:18.982868+00:00` / 6/12332 execution checked; 2 entries refer to older inputs.
-- `reqgap2-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T05:45:46.782913+00:00` / 6/12332 execution checked; 2 entries refer to older inputs.
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap3-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:09:50.844161+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap3-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T08:10:24.715784+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap5-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T14:45:27.599657+00:00` / 26/12332 execution checked; 13 entries refer to older inputs.
-- `reqgap5-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:46:35.374894+00:00` / 12/12332 execution checked; 13 entries refer to older inputs.
-- `reqgap5-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T14:47:43.190246+00:00` / 12/12332 execution checked; 13 entries refer to older inputs.
 - `reqgap6-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T15:46:16.026728+00:00` / 10/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap6-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.221209+00:00` / 5/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap6-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T15:46:17.959332+00:00` / 5/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap7-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T23:33:37.497509+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap7-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371412+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap7-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T23:33:58.371408+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `reqgap7-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T23:33:37.497509+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap7-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:11:46.826734+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap7-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:12:40.545470+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap7-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:13:19.508385+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap8-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T00:44:12.999452+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap8-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746413+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `reqgap8-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T00:44:19.746335+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `resolver-history-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:34:23.229917+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `resolver-history-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:34:23.176221+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `rng-scheduling-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:31:13.249894+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `runtime-errors-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:46.712402+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `runtime-errors-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T01:03:50.809958+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `side-effects-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T05:08:31.956301+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `single-pass-library-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T06:12:02.911598+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
-- `source-default-refresh-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:02:00.659909+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
-- `source-default-refresh-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:02:21.159499+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `static-locals-interface-methods-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:27.881568+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `static-locals-interface-methods-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T03:57:37.084540+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `stream-boundaries-20261119a-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:49:28.164924+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `stream-boundaries-20261119a-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-18T22:52:43.831093+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `strength-events-20261115-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:41.184186+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `strength-events-20261115-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-15T01:33:42.187059+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `sv-policy-boundaries-20261125-verilator5.054-qualified.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:55:41.705198+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `sv-policy-boundaries-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:56:55.797490+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:24:39.791096+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `sv2023-thin-20261121-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:04.136848+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `sv2023-thin-20261121-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-20T21:25:22.711190+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.850471+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T12:27:14.923260+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.426871+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `target-gaps-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T12:27:14.427849+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 4 entries refer to older inputs.
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `task-dpi-linkage-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.582144+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `task-dpi-linkage-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:54:30.545932+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `task-dpi-linkage-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.535383+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `task-dpi-linkage-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:54:30.524941+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-fix-20261113-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:25.251767+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-fix-20261113-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-12T21:43:29.466399+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `test-fixes-20261112-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:41.819877+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `test-fixes-20261112-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905` / `2026-11-11T23:50:43.072508+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `test-issues-113-120-20261203-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.166383+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `test-issues-113-120-20261203-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T22:14:52.149343+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `test-side-20261201-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:07.338032+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `test-side-20261201-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-30T22:20:18.283279+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `test-side-fixes-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:34.006223+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-fixes-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-11-19T21:25:35.189349+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `test-side-fixes-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:12.520503+00:00` / 3/12332 execution checked; 1 entries refer to older inputs.
-- `test-side-fixes-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T12:50:36.956299+00:00` / 3/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-fixes-20261206-ghost.json`: `private build baf6278d2f31` / `2026-12-05T18:46:28.381345+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261206-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T18:46:28.481812+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-fixes-20261206-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T18:46:41.554772+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `test-side-fixes-20261206-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-05T18:46:53.322490+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:58:33.750729+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `triggered-typed-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.866027+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `triggered-typed-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T18:58:33.898672+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `triggered-typed-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:58:33.862694+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `triggered-typed-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T18:58:33.887026+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `unpacked-union-c-layout-20261127-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T17:53:45.210833+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-standalone-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T14:14:24.163875+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-standalone-20261123-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.293139+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-standalone-20261123-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-23T14:14:29.432996+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-sv-repro-20261124-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.413902+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-sv-repro-20261124-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T13:47:20.434715+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-sv-repro-20261124-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.198816+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `uvm-sv-repro-20261124-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T13:47:20.202629+00:00` / 6/12332 execution checked; 0 entries refer to older inputs.
-- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
-- `vector-bits-empty-config-20261205-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:44.945416+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `vector-bits-empty-config-20261205-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-04T21:27:59.887952+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
+- `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `vector-net-access-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T00:29:08.927256+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `vector-net-access-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:29:15.160641+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `vif-subroutine-calls-20261202-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:34.104196+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `vif-subroutine-calls-20261202-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-02T02:55:38.589718+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vifsense-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:11.624866+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vifsense-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T02:58:21.644402+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `virtual-sensitivity-20261126-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-26T14:26:15.300330+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-checkpoint-phases-20261125-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.356346+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-checkpoint-phases-20261125-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T19:40:14.314830+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-checkpoint-phases-20261125-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:40:14.227134+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-checkpoint-phases-20261125-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T19:40:14.290595+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-constant-ranges-20261125-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T10:16:11.889510+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-covered-count-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:17:06.279863+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-covered-count-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T04:17:20.690311+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-delay-ownership-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:31:31.397763+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-delay-ownership-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:31:31.167664+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-delay-ownership-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:31:31.159957+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-dpi-bridge-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-25T08:22:40.347846+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-dpi-bridge-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T08:22:51.824943+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-expression-traversal-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:28:35.445845+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-expression-traversal-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:28:42.890949+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-io-decl-refinement-20261120-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.380302+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-io-decl-refinement-20261120-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T20:48:30.513143+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-legacy-applicability-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:13:35.544322+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-legacy-applicability-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:13:49.846352+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-live-handle-release-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:26:18.899826+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-options-and-action-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:55:35.227439+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-program-checkpoint-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T23:05:27.274635+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-scope-net-bits-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:55:46.073330+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-verilator5.052.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-11-24T21:45:16.654028+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
-- `vpi-side-effects-callbacks-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T21:45:16.648345+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `vpi-subtypes-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:44:11.512512+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-subtypes-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-24T22:44:18.946510+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-typespec-expressions-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:22:11.314750+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-typespec-expressions-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T03:22:25.622680+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpidpi-20261114-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:05:38.888744+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `vpidpi-20261114-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-14T13:06:19.394846+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `waveform-sections-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.765614+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `waveform-sections-ordinary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.958372+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `waveform-sections-ordinary-20261125-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-25T00:13:34.547726+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-array-shapes-20261119ab-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T08:03:33.006792+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-array-shapes-20261119ab-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:05:11.316819+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-array-shapes-20261119ab-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T08:06:42.986548+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-bitvector-queries-20261119z-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:22:17.840650+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-bitvector-queries-20261119z-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:24:00.224839+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-bitvector-queries-20261119z-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:25:36.875457+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-boundaries-20261116-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-16T14:45:49.004880+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-boundaries-20261116-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:48:32.216656+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-boundaries-20261116-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-16T14:45:30.994335+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-casts-20261119q-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:51:47.031795+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-casts-20261119q-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:58:05.410719+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-casts-20261119q-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:04:07.348920+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-constant-calls-20261119s-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:20:35.477542+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-constant-calls-20261119s-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:22:39.770875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-constant-calls-20261119s-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:23:59.183594+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-forces-20261119r-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:09:41.265216+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-forces-20261119r-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:14:18.769051+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-forces-20261119r-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:17:59.731551+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-fields-20261119y-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:14:00.470772+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-fields-20261119y-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:16:34.110160+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-fields-20261119y-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T07:18:54.574001+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-format-roundtrips-20261119v-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:13:35.306058+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-roundtrips-20261119v-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:14:58.122742+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-format-roundtrips-20261119v-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T06:16:11.426473+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-runtime-aliases-20261119u-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T05:56:04.807629+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-runtime-aliases-20261119u-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:57:43.758970+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-runtime-aliases-20261119u-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T05:59:05.521617+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-scan-20261119g-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:27:22.963056+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-scan-20261119g-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:34:05.091232+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-scan-20261119g-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T01:40:31.496871+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-shifts-20261119p-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:22:06.868964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-shifts-20261119p-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:29:41.580746+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-shifts-20261119p-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T04:36:16.959708+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-values-20261119m-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:15:07.588812+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-values-20261119m-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:26:23.848418+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `wide-values-20261119m-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-11-19T03:36:16.019749+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - Not used: additions2023-20261109-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-kirimasim-33cee3fa.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
@@ -872,6 +332,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Ignored annex-defparam-20261125-icarus13-qualified.json because its evidence profile is unknown or stale.
 - Not used: annex-j-object-loading-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: annex-j-single-object-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: annex-j-single-object-controls-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: annex-n-reference-20261125-ranges-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: annex-n-reference-20261125-signatures-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: annex-sequence-method-20261125-ghost-qualified.json : legacy, unknown, or stale runner provenance.
@@ -880,20 +341,39 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: arithmetic-context-20261119e-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: arithmetic-context-20261119e-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: array-boundaries-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: array-boundaries-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: array-boundaries-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: array-boundaries-20261123-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: array-shape-20261119-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: array-shape-20261119-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: array-shape-20261119-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: arrayfunc-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: arrayfunc-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: arrayfunc-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: arrayrefs-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: arrayrefs-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: arrayrefs-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: artifact-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: artifact-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: artifact-gaps-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: artifact-gaps-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: artifact-gaps-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: artifact-gaps-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: assertion-port-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: assertion-port-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: assertion-port-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: assignment-file-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: assignment-file-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: assignment-file-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: assignment-file-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: assignment-file-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: assignment-file-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: associative-count-refinement-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: associative-count-refinement-20261023-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: associative-count-refinement-20261023-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -909,12 +389,18 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: audit-oracle-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: audit-spec-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: audit-spec-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: automatic-bin-limit-20261127-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Not used: bin-with-effects-20261125-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: bitquery-20261119-kirimasim-441dddbd0fcd.json : legacy, unknown, or stale runner provenance.
+- Not used: bitquery-20261119-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: bitquery-20261119-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-kirimasim-1e840ea3.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: block-namespace-20261107-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: c2tests-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: c2tests-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: c2tests-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: ch16-edge-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: ch16-edge-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch16-sim-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -927,6 +413,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ch19-rest-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch19-rest-reuse-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch19-tables-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: ch19-tables-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: ch19-tables-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: ch21-extra-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: ch21-extra-20261028-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: ch22-extra-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -972,31 +460,53 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: checker-assume-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-assume-20261125-kirimasim022.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-assume-20261125-seed73-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: checker-assume-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-binding-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: checker-initialization-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: checkpoint-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: checkpoint-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: checkpoint-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: checkpoint-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: checkpoint-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: checkpoint-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: citation-refinement-icarus.json : legacy, unknown, or stale runner provenance.
 - Not used: citation-refinement-verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: class-collection-20261126-verilator5054.json : legacy, unknown, or stale runner provenance.
 - Not used: class-property-initializers-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: class-property-initializers-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: class-property-initializers-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: class-property-initializers-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: class-stream-cycle-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: class-string-containers-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: class-string-containers-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: class-string-containers-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: class-string-containers-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: class-typed-queues-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: class-typed-queues-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: class-typed-queues-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: class-typed-queues-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: config-expansion-20261126-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-function-ports-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-function-ports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-function-ports-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-function-ports-20261123-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-power-20261119n-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-power-20261119n-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: constant-power-20261119n-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: constcall-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: constcall-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: constcall-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: constraint-calls-20261125-verilator5.052-qualified.json : legacy, unknown, or stale runner provenance.
+- Not used: constraint-calls-20261125-verilator5.054-qualified.json : legacy, unknown, or stale runner provenance.
 - Not used: controlled-statement-timing-20261205-kirimasim-c738e43d.json : legacy, unknown, or stale runner provenance.
+- Not used: controlled-statement-timing-20261205-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: controlled-statement-timing-20261205-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: coverage-database-and-scope-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: coverage-database-load-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: coverage-database-set-name-20261125-ghost.json : legacy, unknown, or stale runner provenance.
@@ -1005,6 +515,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: coverpoint-warnings-20261203-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: default-times-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: default-times-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: default-times-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: default-times-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: default-times-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: default-times-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: depthfix-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1027,26 +541,43 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: division-boundaries-20261119c-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: division-boundaries-20261119c-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: domain-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: domain-boundaries-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-chain-escape-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-cxx-boundary-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-cxx-boundary-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-disabled-values-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-foreign-preconditions-20261125-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-function-ack-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-native-layout-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Ignored dpi-optional-packed-20261125-feature-ghost.json because its evidence profile is unknown or stale.
 - Ignored dpi-optional-packed-20261125-header-ghost.json because its evidence profile is unknown or stale.
 - Ignored dpi-output-initial-20261125-verilator5.052-qualified.json because its evidence profile is unknown or stale.
 - Ignored dpi-output-initial-20261125-verilator5.054-qualified.json because its evidence profile is unknown or stale.
-- Not used: dpi-packed-c3-20261125-feature-ghost.json : legacy, unknown, or stale runner provenance.
+- Ignored dpi-packed-c3-20261125-feature-ghost.json because its evidence profile is unknown or stale.
 - Not used: dpi-packed-c3-20261125-ghost.json : legacy, unknown, or stale runner provenance.
-- Not used: dpi-packed-c3-20261125-header-ghost.json : legacy, unknown, or stale runner provenance.
+- Ignored dpi-packed-c3-20261125-header-ghost.json because its evidence profile is unknown or stale.
 - Not used: dpi-packed-storage-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-portability-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
-- Not used: dpi-pure-calls-20261125-ghost-qualified.json : legacy, unknown, or stale runner provenance.
-- Not used: dpi-shared-binary-20261125-ghost-header.json : legacy, unknown, or stale runner provenance.
-- Not used: dpi-shared-binary-20261125-verilator-header.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-portability-controls-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-prototype-guard-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-prototype-guard-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Ignored dpi-pure-calls-20261125-ghost-qualified.json because its evidence profile is unknown or stale.
+- Ignored dpi-pure-calls-20261125-verilator5.052-qualified.json because its evidence profile is unknown or stale.
+- Ignored dpi-pure-calls-20261125-verilator5.054-qualified.json because its evidence profile is unknown or stale.
+- Ignored dpi-pure-io-20261125-verilator5.052-qualified.json because its evidence profile is unknown or stale.
+- Ignored dpi-pure-io-20261125-verilator5.054-qualified.json because its evidence profile is unknown or stale.
+- Ignored dpi-shared-binary-20261125-ghost-header.json because its evidence profile is unknown or stale.
+- Ignored dpi-shared-binary-20261125-verilator-header.json because its evidence profile is unknown or stale.
+- Ignored dpi-shared-binary-refreshed-20261204.json because its evidence profile is unknown or stale.
 - Not used: dpi-user-keys-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-user-keys-controls-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-versioned-dependencies-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: dpi-vpi-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-vpi-boundaries-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: dpi-vpi-boundaries-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: early-fixed-a622-recheck-20261119ab-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: early-fixed-a622-recheck-20261119ab-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: early-fixed-a622-recheck-20261119ab-run3.json : legacy, unknown, or stale runner provenance.
@@ -1057,19 +588,34 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: expression-gaps-20261023-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: expression-roles-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: expression-roles-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: expression-roles-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: extended-gaps-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: extended-gaps-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: extended-gaps-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: extended-gaps-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: finish-diagnostic-control-20261204-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: focused-gaps-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: focused-gaps-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: focused-gaps-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: focused-gaps-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-include-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
+- Not used: focused-gaps-include-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: fourstate-boundaries-20261119d-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: fourstate-boundaries-20261119d-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: fsm-transitions-20261125-ghost-qualified.json : legacy, unknown, or stale runner provenance.
 - Not used: fsm-transitions-and-selects-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: fsm-transitions-and-selects-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: full-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: full-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: full-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: gap-refinement-20261024-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: gap-refinement-20261024-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: gap-refinement-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1108,9 +654,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-runner-dpi-chain-escape-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-dpi-native-struct-layout-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-dpi-packed-storage-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-runner-dpi-shared-binary-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-runner-dpi-sv31a-optional-header-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-runner-dpi-sv31a-optional-runtime-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-runner-dpi-shared-binary-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-dpi-sv31a-optional-header-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-runner-dpi-sv31a-optional-runtime-20261203.json because its evidence profile is unknown or stale.
 - Not used: ghost-runner-earlier-build-8c8387128de7-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-annex-n-helper-signatures-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-annex-n-uniform-ranges-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1118,7 +664,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-runner-ghost-class-stream-cycle-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-config-expansion-grammar-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-dpi-object-loading-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-runner-ghost-dpi-pure-calls-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-runner-ghost-dpi-pure-calls-20261203.json because its evidence profile is unknown or stale.
 - Not used: ghost-runner-ghost-dpi-versioned-dependencies-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-evcd-close-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-fsm-transition-coverage-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1127,7 +673,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-runner-ghost-optional-lexical-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-sequence-method-migration-20261203.json : legacy, unknown, or stale runner provenance.
 - Ignored ghost-runner-ghost-stacktrace-20261203.json because its evidence profile is unknown or stale.
-- Not used: ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json because its evidence profile is unknown or stale.
 - Not used: ghost-runner-ghost-vpi-frame-scope-editions-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-vpi-thread-start-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-runner-ghost-waveform-sections-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1147,9 +693,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-setup-dpi-chain-escape-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-dpi-native-struct-layout-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-dpi-packed-storage-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-setup-dpi-shared-binary-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-setup-dpi-sv31a-optional-header-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-setup-dpi-sv31a-optional-runtime-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-setup-dpi-shared-binary-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-dpi-sv31a-optional-header-20261203.json because its evidence profile is unknown or stale.
+- Ignored ghost-setup-dpi-sv31a-optional-runtime-20261203.json because its evidence profile is unknown or stale.
 - Not used: ghost-setup-earlier-build-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-annex-n-helper-signatures-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-annex-n-uniform-ranges-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1157,7 +703,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-setup-ghost-class-stream-cycle-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-config-expansion-grammar-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-dpi-object-loading-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-setup-ghost-dpi-pure-calls-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-setup-ghost-dpi-pure-calls-20261203.json because its evidence profile is unknown or stale.
 - Not used: ghost-setup-ghost-dpi-versioned-dependencies-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-evcd-close-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-fsm-transition-coverage-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1166,7 +712,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-setup-ghost-optional-lexical-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-sequence-method-migration-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-stacktrace-20261203.json : legacy, unknown, or stale runner provenance.
-- Not used: ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json : legacy, unknown, or stale runner provenance.
+- Ignored ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json because its evidence profile is unknown or stale.
 - Not used: ghost-setup-ghost-vpi-frame-scope-editions-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-vpi-thread-start-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: ghost-setup-ghost-waveform-sections-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1184,22 +730,38 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: ghost-specialized-setup-20261203.json : legacy, unknown, or stale runner provenance.
 - Not used: handle-equality-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: handle-equality-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: handle-equality-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: handle-equality-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: header-scope-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: header-scope-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: header-scope-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: header-scope-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: header-scope-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: header-scope-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: header-vpi-tests-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: header-vpi-tests-20261023-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: header-vpi-tests-20261023-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: icarus.json : legacy, unknown, or stale runner provenance.
 - Not used: identifier-1024-isolated-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: identifier-1024-isolated-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: identifier-1024-isolated-20261125-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: identifier-1024-requalification-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: identifier-1024-requalification-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: instance-array-ports-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: instance-array-ports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: instance-array-ports-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: instance-array-ports-20261123-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: intcompat-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: intcompat-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: intcompat-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: interface-array-string-methods-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: interface-array-string-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: interface-array-string-methods-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: interface-array-string-methods-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: interface-queue-subroutines-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: interface-queue-subroutines-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: interface-queue-subroutines-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: interface-queue-subroutines-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: issues-132-134-20261205-kirimasim-c738e43d.json : legacy, unknown, or stale runner provenance.
 - Not used: issues-20261028-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: issues-20261028-verilator.json : legacy, unknown, or stale runner provenance.
@@ -1228,6 +790,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: keyword-tests-20261024-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: keyword-tests-20261024-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: keywords-inherited-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: keywords-inherited-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: keywords-inherited-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261206.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json : legacy, unknown, or stale runner provenance.
@@ -1240,277 +804,560 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: kirimasim-vectored-qualification-20261204.json : legacy, unknown, or stale runner provenance.
 - Not used: language-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: language-boundaries-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
-- Not used: language-defaults-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: language-boundaries-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Ignored language-defaults-20261125-ghost.json because its evidence profile is unknown or stale.
+- Ignored language-defaults-20261125-icarus13.json because its evidence profile is unknown or stale.
+- Ignored language-defaults-20261125-verilator5.054.json because its evidence profile is unknown or stale.
 - Ignored language-diagnostics-20261125-ghost.json because its evidence profile is unknown or stale.
 - Ignored language-diagnostics-20261125-icarus13.json because its evidence profile is unknown or stale.
 - Ignored language-diagnostics-20261125-verilator5.054.json because its evidence profile is unknown or stale.
 - Not used: language-diagnostics-ordinary-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: language-extension-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: language-extension-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Not used: language-extension-directive-20261125-verilator5.054-qualified.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-a-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-a-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-a-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-a-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aa-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aa-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aa-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aa-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ab-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ab-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ab-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ab-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ac-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ac-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ac-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ac-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ad-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ad-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ad-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ad-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ae-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ae-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ae-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ae-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-af-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-af-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-af-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-af-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ag-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ag-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ag-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ag-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ah-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ah-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ah-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ah-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ai-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ai-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ai-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ai-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aj-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aj-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aj-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ak-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ak-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ak-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ak-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-al-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-al-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-al-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-al-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-am-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-am-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-am-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-am-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-an-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-an-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-an-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-an-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ao-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ao-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ao-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ao-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aq-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aq-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aq-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aq-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-as-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-as-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-as-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-as-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-at-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-at-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-at-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-at-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aw-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-aw-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aw-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-aw-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ax-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ax-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ax-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ax-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ay-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ay-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ay-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ay-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-b-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-b-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-b-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-b-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ba-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ba-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ba-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ba-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bb-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bb-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bb-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bb-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bd-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bd-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bd-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bd-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-be-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-be-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-be-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-be-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bf-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bf-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bf-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bf-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bg-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bg-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bg-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bg-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bh-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bh-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bh-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bh-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bi-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bi-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bi-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bi-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bj-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bj-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bj-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bk-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bk-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bk-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bk-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bl-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bl-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bl-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bl-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bl-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bl-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bm-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bm-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bm-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bm-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bn-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bn-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bn-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bn-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bn-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bn-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bo-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bo-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bo-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bo-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bo-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bo-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bp-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bp-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bp-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bp-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bq-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bq-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bq-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bq-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-br-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-br-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-br-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-br-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-br-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-br-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bs-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bs-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bs-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bs-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bs-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bs-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bt-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bt-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bt-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bt-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bu-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bu-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bu-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bu-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bv-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bv-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bv-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bv-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bv-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bv-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bw-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bw-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bw-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bw-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bx-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bx-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bx-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bx-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bx-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bx-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-by-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-by-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-by-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-by-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-by-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-by-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bz-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-bz-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bz-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bz-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bz-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-bz-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-c-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-c-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-c-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-c-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cb-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cb-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cb-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cb-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cb-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cb-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cc-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cc-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cc-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cc-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cc-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cc-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ce-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ce-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ce-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ce-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ce-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ce-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ch-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ch-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ch-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ch-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ch-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ch-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ci-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ci-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ci-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ci-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cj-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cj-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cj-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ck-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ck-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ck-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ck-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cl-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cl-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cl-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cl-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cm-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cm-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cm-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cm-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cn-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cn-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cn-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cn-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cn-includes-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cn-includes-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cn-includes-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cn-includes-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-co-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-co-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-co-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-co-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cp-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cp-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cp-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cp-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cr-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cr-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cr-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cr-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cs-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cs-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cs-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cs-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ct-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-ct-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ct-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-ct-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cu-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cu-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cu-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cu-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cv-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cv-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cv-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cv-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cw-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cw-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cw-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cw-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cx-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cx-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cx-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cx-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cy-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cy-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cy-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cy-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cz-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-cz-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cz-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-cz-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-d-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-d-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-d-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-d-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-da-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-da-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-da-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-da-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-db-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-db-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-db-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-db-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dc-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dc-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dc-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dc-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dd-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dd-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dd-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dd-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-de-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-de-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-de-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-de-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-df-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-df-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-df-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-df-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dg-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dg-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dg-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dg-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-di-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-di-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-di-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-di-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dj-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dj-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dj-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dj-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dl-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dl-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dl-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dl-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dm-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dm-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dm-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dm-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dn-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dn-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dn-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dn-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-do-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-do-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-do-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-do-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dp-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-dp-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dp-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-dp-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-e-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-e-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-e-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-e-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-f-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-f-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-f-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-f-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-g-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-g-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-g-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-g-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-h-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-h-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-h-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-h-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-j-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-j-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-j-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-j-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-k-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-k-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-k-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-k-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-l-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-l-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-l-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-l-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-m-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-m-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-m-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-m-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-n-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-n-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-n-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-n-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-o-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-o-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-o-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-o-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-p-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-p-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-p-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-p-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-q-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-q-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-q-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-q-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-r-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-r-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-r-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-r-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-s-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-s-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-s-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-s-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-t-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-t-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-t-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-t-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-u-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-u-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-u-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-u-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-v-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-v-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-v-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-v-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-w-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-w-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-w-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-w-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-x-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-x-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-x-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-x-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-y-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-y-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-y-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-y-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-z-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: language-gaps-z-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-z-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-gaps-z-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: language-latitude-20261125-ghost-qualified.json : legacy, unknown, or stale runner provenance.
 - Not used: language-latitude-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: language-latitude-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: language-latitude-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: legal-strength-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: legal-strength-20261202-kirimasim-91df496c.json : legacy, unknown, or stale runner provenance.
+- Not used: legal-strength-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: legal-strength-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: library-cell-categories-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: library-cell-categories-20261201-ghost.json : legacy, unknown, or stale runner provenance.
-- Not used: mailbox-bound-domain-20261126-ghost-verilator.json : legacy, unknown, or stale runner provenance.
+- Not used: library-database-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Not used: library-include-refresh-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: library-map-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: library-map-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: library-map-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: library-map-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
+- Ignored mailbox-bound-domain-20261126-ghost-verilator.json because its evidence profile is unknown or stale.
+- Not used: managed-storage-20261126-verilator5054.json : legacy, unknown, or stale runner provenance.
 - Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: memory-file-boundaries-20261119k-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: memory-file-boundaries-20261119k-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: namespace-vpi-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: namespace-vpi-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: namespace-vpi-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: namespace-vpi-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: namespace-vpi-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: namespace-vpi-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: narrow-priority-scoped-controls-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json : legacy, unknown, or stale runner provenance.
 - Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: nba-boundaries-20261119h-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: nba-boundaries-20261119h-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-power-controls-20261119l-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-power-controls-20261119l-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-power-controls-20261119l-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-timing-categories-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-timing-oracles-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: negative-timing-oracles-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: negative-timing-oracles-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: nightly-suite-corrections-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: null-instance-access-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: null-instance-access-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: optional-lexical-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: optional-lexical-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-refinement-20261025-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-refinement-20261025-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-refinement-20261025-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-tokens-2-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-2-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-2-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-tokens-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: oracle-tokens-3-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-3-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: oracle-tokens-3-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: p10-refinement-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: p10-refinement-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: p10-refinement-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: package-imports-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: package-imports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: package-imports-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: package-imports-20261123-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: package-initializers-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: package-initializers-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: package-initializers-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: package-initializers-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: package-structure-dynamic-members-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: package-structure-dynamic-members-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: package-structure-dynamic-members-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: package-structure-dynamic-members-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-20261119b-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-20261119b-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-lanes-20261119b-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-a622-recheck-20261119w-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-a622-recheck-20261119w-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-lanes-a622-recheck-20261119w-run3.json : legacy, unknown, or stale runner provenance.
@@ -1519,34 +1366,62 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-read-controls-20261119w-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: packed-read-controls-20261119w-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: pattern-subroutine-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: pattern-subroutine-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: pattern-subroutine-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Not used: pinned-recheck-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: pinned-recheck-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: portable-fixtures-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: portable-fixtures-20261216-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: power-boundaries-20261119f-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: power-boundaries-20261119f-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: pragma-reset-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: pragma-reset-controls-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: preprocessor-effects-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: preprocessor-effects-20261125-verilator5.054-qualified.json : legacy, unknown, or stale runner provenance.
+- Not used: preprocessor-effects-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: preprocessor-refresh-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: preprocessor-refresh-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: preprocessor-refresh-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: preprocessor-refresh-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: primitives-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: primitives-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: primitives-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: product-constraints-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: product-constraints-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: product-constraints-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: product-constraints-20261123-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-author-digests-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-author-digests-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-block-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-block-boundaries-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-cipher-methods-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-cipher-methods-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-digests-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-digests-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-encodings-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-encodings-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-encryption-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-licenses-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-licenses-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-multiple-recipients-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-multiple-recipients-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-nested-decryption-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-nested-decryption-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-openpgp-methods-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-openpgp-methods-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-pragma-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-public-keys-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-public-keys-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-state-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: protect-table-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: protect-table-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: quality-persim-20261027-icarus14.json : legacy, unknown, or stale runner provenance.
@@ -1556,9 +1431,14 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: quality-vpi-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: real-negative-zero-20261201-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: real-negative-zero-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
+- Not used: real-negative-zero-20261201-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: real-negative-zero-20261201-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: real-zero-static-20261201-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: real-zero-static-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
+- Not used: real-zero-static-20261201-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: real-zero-static-20261201-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: recrem-boundary-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: recrem-boundary-20261216-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: refresh-20261027-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: refresh-20261027-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: regex-order-callback-relations-20261130-ghost.json : legacy, unknown, or stale runner provenance.
@@ -1566,37 +1446,67 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: regex-refinement-20261025-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: regex-refinement-20261025-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap-20261114-kirimasim-77c27531.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap2-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap2-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap2-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap3-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap3-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap3-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap5-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap5-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap5-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap6-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap6-20261120-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap6-20261120-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap7-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap7-20261120-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap7-20261120-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap7-20261121-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap7-20261121-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap7-20261121-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: reqgap8-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap8-20261120-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: reqgap8-20261120-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: resolver-history-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: resolver-history-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: resolver-history-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: rng-scheduling-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: rng-scheduling-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: rng-scheduling-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: runtime-errors-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: runtime-errors-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: runtime-errors-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: sdf-fixture-controls-20261216-kirimasim-2fc029a5.json : legacy, unknown, or stale runner provenance.
 - Not used: sdf-fixture-controls-20261216-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Ignored sdf-pulse-option-reference-20261216-ghost.json because its evidence profile is unknown or stale.
 - Not used: side-effects-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: side-effects-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: side-effects-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: single-pass-library-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: single-pass-library-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: single-pass-library-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Ignored soft-distribution-20261125-ghost-qualified.json because its evidence profile is unknown or stale.
 - Not used: source-default-refresh-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: source-default-refresh-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: source-default-refresh-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: source-default-refresh-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: stacktrace-20261203-ghost.json : legacy, unknown, or stale runner provenance.
 - Ignored stacktrace-coverage-20261125-ghost.json because its evidence profile is unknown or stale.
 - Not used: static-locals-interface-methods-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: static-locals-interface-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: static-locals-interface-methods-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: static-locals-interface-methods-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: stream-boundaries-20261119a-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: stream-boundaries-20261119a-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: stream-boundaries-20261119a-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: strength-events-20261115-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: strength-events-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: strength-events-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: string-element-methods-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: string-element-methods-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
 - Not used: subroutine-citation-refinement-20261023-icarus.json : legacy, unknown, or stale runner provenance.
@@ -1605,16 +1515,30 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: subroutine-initialization-group-20261023-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: sv-policy-boundaries-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: sv-policy-boundaries-20261125-kirimasim0.2.1.json : legacy, unknown, or stale runner provenance.
+- Not used: sv-policy-boundaries-20261125-verilator5.054-qualified.json : legacy, unknown, or stale runner provenance.
+- Not used: sv-policy-boundaries-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: sv2023-thin-20261121-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: sv2023-thin-20261121-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: sv2023-thin-20261121-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: sva-m3-corrections-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: sva-m3-corrections-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: sva-m3-corrections-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: target-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: target-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: target-gaps-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: target-gaps-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: target-gaps-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: target-gaps-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: target-gaps-udp-targets-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: task-dpi-linkage-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: task-dpi-linkage-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: task-dpi-linkage-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: task-dpi-linkage-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: task-dpi-linkage-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: task-dpi-linkage-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fix-20261113-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fix-20261113-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fix-20261113-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-icarus-include.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -1622,42 +1546,87 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: test-fixes-20261031-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fixes-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fixes-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-issues-113-120-20261203-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: test-issues-113-120-20261203-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-issues-113-120-20261203-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-20261201-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-20261201-kirimasim-9d87e712.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-20261201-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-20261201-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-fixes-20261120-ghost-strict.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261120-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261120-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-fixes-20261120b-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-fixes-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: test-side-fixes-20261202-kirimasim-91df496c.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261206-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: test-side-fixes-20261206-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: triggered-typed-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: triggered-typed-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: triggered-typed-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: triggered-typed-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: triggered-typed-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: triggered-typed-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: unpacked-union-c-layout-20261127-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: uvm-standalone-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: uvm-standalone-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-standalone-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-standalone-20261123-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: uvm-sv-repro-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: uvm-sv-repro-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-sv-repro-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-sv-repro-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-sv-repro-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: uvm-sv-repro-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: vector-bits-empty-config-20261205-kirimasim-402f217b.json : legacy, unknown, or stale runner provenance.
+- Not used: vector-bits-empty-config-20261205-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vector-bits-empty-config-20261205-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: vector-net-access-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vector-net-access-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: vector-net-access-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: vif-subroutine-calls-20261202-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vif-subroutine-calls-20261202-kirimasim-78813921.json : legacy, unknown, or stale runner provenance.
+- Not used: vif-subroutine-calls-20261202-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vif-subroutine-calls-20261202-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: vifsense-20261114-kirimasim-77c27531.json : legacy, unknown, or stale runner provenance.
+- Not used: vifsense-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vifsense-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: virtual-sensitivity-20261126-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: virtual-sensitivity-20261126-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: virtual-sensitivity-20261126-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-action-feature-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-callback-relationships-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-checkpoint-counts-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-checkpoint-phases-20261125-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-checkpoint-phases-20261125-kirimasim.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-checkpoint-phases-20261125-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-checkpoint-phases-20261125-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-checkpoint-phases-20261125-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-checkpoint-phases-20261125-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-compatibility-scope-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-constant-ranges-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-constant-ranges-20261125-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-covered-count-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-covered-count-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-delay-ownership-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-delay-ownership-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-delay-ownership-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-diagram-access-20261127-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-dpi-bridge-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-dpi-bridge-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-expression-traversal-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-expression-traversal-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-frame-editions-20261126-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-frame-validity-20261126-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-interactive-scope-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-io-decl-refinement-20261120-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-io-decl-refinement-20261120-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Ignored vpi-legacy-applicability-20261125-1364v1995-ghost.json because its evidence profile is unknown or stale.
 - Ignored vpi-legacy-applicability-20261125-1364v2001-ghost.json because its evidence profile is unknown or stale.
 - Ignored vpi-legacy-applicability-20261125-1364v2005-ghost.json because its evidence profile is unknown or stale.
@@ -1665,21 +1634,31 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Ignored vpi-legacy-applicability-20261125-1800v2009-ghost.json because its evidence profile is unknown or stale.
 - Ignored vpi-legacy-applicability-20261125-1800v2023-ghost.json because its evidence profile is unknown or stale.
 - Not used: vpi-legacy-applicability-20261125-ghost-default.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-legacy-applicability-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-mode-selection-controls-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-options-and-action-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-options-and-action-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-other-transient-20261127-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-program-checkpoint-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-program-ports-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Ignored vpi-restart-release-20261127-ghost-strict.json because its evidence profile is unknown or stale.
 - Not used: vpi-runtime-release-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-scope-net-bits-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-scope-net-bits-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-side-effects-callbacks-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-side-effects-callbacks-20261125-verilator5.052.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-side-effects-callbacks-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-size-callback-20261203-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-start-callbacks-20261125-frame-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-start-callbacks-20261125-thread-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-subtypes-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-subtypes-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-typespec-expressions-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: vpi-typespec-expressions-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: vpi-vlog-options-20261125-ghost-qualified.json : legacy, unknown, or stale runner provenance.
 - Not used: vpidpi-20261114-kirimasim-d1d8a178.json : legacy, unknown, or stale runner provenance.
+- Not used: vpidpi-20261114-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: vpidpi-20261114-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wave2-20261026-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: wave2-20261026-verilator-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: wave2-20261026-verilator-seed73.json : legacy, unknown, or stale runner provenance.
@@ -1706,6 +1685,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: wave8-20261027-verilator-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: waveform-sections-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: waveform-sections-ordinary-20261125-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: waveform-sections-ordinary-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
 - Not used: weak-chapters-20261109-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: weak-chapters-20261109-kirimasim-33cee3fa.json : legacy, unknown, or stale runner provenance.
 - Not used: weak-chapters-20261109-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
@@ -1714,50 +1694,74 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-array-shapes-20261119ab-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-array-shapes-20261119ab-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-array-shapes-20261119ab-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-bitvector-queries-20261119z-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-bitvector-queries-20261119z-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-bitvector-queries-20261119z-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-boundaries-20261116-kirimasim-cfa2ccd7-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-boundaries-20261116-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-boundaries-20261116-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-casts-20261119q-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-casts-20261119q-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-casts-20261119q-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-constant-calls-20261119s-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-constant-calls-20261119s-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-constant-calls-20261119s-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-forces-20261119r-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-forces-20261119r-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-forces-20261119r-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-fields-20261119y-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-fields-20261119y-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-fields-20261119y-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-format-roundtrips-20261119v-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-roundtrips-20261119v-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-format-roundtrips-20261119v-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-runtime-aliases-20261119u-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-runtime-aliases-20261119u-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-runtime-aliases-20261119u-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-scan-20261119g-kirimasim-441dddbd0fcd-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-scan-20261119g-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-scan-20261119g-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-shifts-20261119p-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-shifts-20261119p-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-shifts-20261119p-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run1.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run2.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run3.json : legacy, unknown, or stale runner provenance.
 - Not used: wide-values-20261119m-kirimasim-a6222f0656d4-run4.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-values-20261119m-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
+- Not used: wide-values-20261119m-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 
 <a id="章附属書別の調査状態"></a>
 
@@ -2677,7 +2681,7 @@ Normative role: `definition`。
 
 ### SV2023-3.10-EXTRACT-LIBRARY-MAP-LOCATION
 
-`3.10` / `normal` / Execution confirmed
+`3.10` / `normal` / Test mapped; execution unconfirmed
 
 Library-map files associate library cells with source-code locations.
 
@@ -3017,7 +3021,7 @@ Normative role: `mandatory`。
 
 ### SV2023-3.12.1-EXTRACT-NO-UNIT-IMPORT
 
-`3.12.1` / `error` / Execution confirmed
+`3.12.1` / `error` / Test mapped; execution unconfirmed
 
 Compilation-unit scope cannot be named by an import declaration.
 
@@ -3522,7 +3526,7 @@ Normative role: `mandatory`。
 
 ### SV2023-3.14.2.3-EXTRACT-IMPLEMENTATION-TIME-DEFAULT
 
-`3.14.2.3` / `normal` / Execution confirmed
+`3.14.2.3` / `normal` / Test mapped; execution unconfirmed
 
 Default time unit and default precision are implementation-specific.
 
@@ -5432,7 +5436,7 @@ Normative role: `mandatory`。
 
 ### SV2023-5.6.4-EXTRACT-TOOL-DIRECTIVE-EXTENSION
 
-`5.6.4` / `normal` / Execution confirmed
+`5.6.4` / `normal` / Test mapped; execution unconfirmed
 
 An implementation may supply extra tool-specific directives beyond the standard set.
 
@@ -6731,7 +6735,7 @@ Normative role: `permission`。
 
 ### SV2023-5.12-EXTRACT-NO-ATTRIBUTE-IN-VALUE
 
-`5.12` / `error` / Execution confirmed
+`5.12` / `error` / Test mapped; execution unconfirmed
 
 An attribute value expression must not contain an attribute instance.
 
@@ -7253,7 +7257,7 @@ Normative role: `definition`。
 
 ### SV2023-6.5-EXTRACT-INPUT-VARIABLE-DRIVER
 
-`6.5` / `error` / Execution confirmed
+`6.5` / `error` / Test mapped; execution unconfirmed
 
 An input-port variable has an implied continuous driving assignment and therefore cannot also be assigned independently.
 
@@ -9665,7 +9669,7 @@ Normative role: `definition`。
 
 ### SV2023-6.8-EXTRACT-NO-AUTOMATIC-OUTSIDE-PROCEDURE
 
-`6.8` / `error` / Execution confirmed
+`6.8` / `error` / Test mapped; execution unconfirmed
 
 A nonprocedural data declaration cannot use an explicit automatic lifetime keyword.
 
@@ -9896,7 +9900,7 @@ Normative role: `permission`。
 
 ### SV2023-6.9.1-EXTRACT-RANGE-KNOWN-ENDPOINTS
 
-`6.9.1` / `error` / Execution confirmed
+`6.9.1` / `error` / Test mapped; execution unconfirmed
 
 A vector range endpoint may not contain x or z bits.
 
@@ -11014,7 +11018,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.14-EXTRACT-NO-PACKED
 
-`6.14` / `error` / Execution confirmed
+`6.14` / `error` / Test mapped; execution unconfirmed
 
 Chandles cannot be used in packed types.
 
@@ -12393,7 +12397,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.18-EXTRACT-DEFERRED-PREFIX-CLASS
 
-`6.18` / `error` / Execution confirmed
+`6.18` / `error` / Test mapped; execution unconfirmed
 
 Such a class-scope selection prefix must resolve to a class type.
 
@@ -12503,7 +12507,7 @@ Normative role: `permission`。
 
 ### SV2023-6.18-EXTRACT-TYPE-BEFORE-USE
 
-`6.18` / `error` / Execution confirmed
+`6.18` / `error` / Test mapped; execution unconfirmed
 
 A user-defined data type declaration must appear before references to its type identifier.
 
@@ -12515,7 +12519,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.18-EXTRACT-TYPE-NAME-SCOPE
 
-`6.18` / `error` / Execution confirmed
+`6.18` / `error` / Test mapped; execution unconfirmed
 
 User type identifiers follow data-identifier scope rules, except that hierarchical references to them are forbidden.
 
@@ -13530,7 +13534,7 @@ Normative role: `definition`。
 
 ### SV2023-6.20.1-EXTRACT-SPECIALIZATION-MUST-OVERRIDE
 
-`6.20.1` / `error` / Execution confirmed
+`6.20.1` / `error` / Test mapped; execution unconfirmed
 
 Every specialization of a class with a parameter lacking a default must supply the required override.
 
@@ -13734,7 +13738,7 @@ Normative role: `permission`。
 
 ### SV2023-6.20.2-EXTRACT-TYPED-OVERRIDE-COMPATIBLE
 
-`6.20.2` / `error` / Execution confirmed
+`6.20.2` / `error` / Test mapped; execution unconfirmed
 
 The expression assigned to or overriding an explicitly typed parameter must be assignment compatible with its declared type.
 
@@ -13807,7 +13811,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.20.3-EXTRACT-PREFIX-RESOLVES-CLASS
 
-`6.20.3` / `error` / Execution confirmed
+`6.20.3` / `error` / Test mapped; execution unconfirmed
 
 A type parameter used as a class-scope selection prefix must resolve to a class type.
 
@@ -13831,7 +13835,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.20.3-EXTRACT-RESTRICTION-CONFORMANCE
 
-`6.20.3` / `error` / Execution confirmed
+`6.20.3` / `error` / Test mapped; execution unconfirmed
 
 An assigned type must conform to any declared basic-category type-parameter restriction.
 
@@ -13952,7 +13956,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.20.5-EXTRACT-NO-SPECPARAM-IN-PARAMETER
 
-`6.20.5` / `error` / Execution confirmed
+`6.20.5` / `error` / Test mapped; execution unconfirmed
 
 parameter and localparam value expressions cannot contain specparams.
 
@@ -14038,7 +14042,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.20.5-EXTRACT-SPECPARAM-USE-SCOPE
 
-`6.20.5` / `error` / Execution confirmed
+`6.20.5` / `error` / Test mapped; execution unconfirmed
 
 Specparams are usable only in their permitted module/specify context and cannot supply declaration range specifications.
 
@@ -14445,7 +14449,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.21-EXTRACT-NO-AUTOMATIC-NBA
 
-`6.21` / `error` / Execution confirmed
+`6.21` / `error` / Test mapped; execution unconfirmed
 
 Automatic variables and dynamically sized array elements cannot be written by nonblocking assignments.
 
@@ -14941,7 +14945,7 @@ Normative role: `mandatory`。
 
 ### SV2023-6.23-EXTRACT-TYPE-COMPARISON-OPERANDS
 
-`6.23` / `error` / Execution confirmed
+`6.23` / `error` / Test mapped; execution unconfirmed
 
 A type reference in ==, !=, === or !== can only be compared with another type reference.
 
@@ -15837,7 +15841,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.2.1-EXTRACT-NO-UNPACKED-SIGN
 
-`7.2.1` / `error` / Execution confirmed
+`7.2.1` / `error` / Test mapped; execution unconfirmed
 
 An unpacked structure cannot have an overall signing qualifier.
 
@@ -16227,7 +16231,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.3.1-EXTRACT-UNPACKED-C-ORDER
 
-`7.3.1` / `normal` / Execution confirmed
+`7.3.1` / `normal` / Test mapped; execution unconfirmed
 
 Unpacked unions of unpacked structures use C-compatible ascending-address member ordering subject to their implementation-dependent representation.
 
@@ -16606,7 +16610,7 @@ Normative role: `definition`。
 
 ### SV2023-7.4.2-EXTRACT-UNPACKED-RANGE-ENDPOINTS
 
-`7.4.2` / `error` / Execution confirmed
+`7.4.2` / `error` / Test mapped; execution unconfirmed
 
 A fixed unpacked dimension can use any known constant integer endpoints in either order, including negative values; x/z endpoints are forbidden.
 
@@ -16718,7 +16722,7 @@ Normative role: `permission`。
 
 ### SV2023-7.4.5-EXTRACT-CONSTANT-WIDTH
 
-`7.4.5` / `error` / Execution confirmed
+`7.4.5` / `error` / Test mapped; execution unconfirmed
 
 A slice or part-select must have constant size; its position may vary.
 
@@ -17094,7 +17098,7 @@ Normative role: `permission`。
 
 ### SV2023-7.4.6-EXTRACT-NO-ASSOCIATIVE-SLICE
 
-`7.4.6` / `error` / Execution confirmed
+`7.4.6` / `error` / Test mapped; execution unconfirmed
 
 Associative arrays cannot be sliced, but their whole values and elements support read/write/equality operations.
 
@@ -17248,7 +17252,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.5.1-EXTRACT-NEW-CONTEXT
 
-`7.5.1` / `error` / Execution confirmed
+`7.5.1` / `error` / Test mapped; execution unconfirmed
 
 Dynamic array new may be the RHS of a declaration assignment or blocking procedural assignment whose LHS denotes a dynamic array; grammar uses a nonrange variable lvalue.
 
@@ -17461,7 +17465,7 @@ Normative role: `definition`。
 
 ### SV2023-7.6-EXTRACT-ASSOCIATIVE-ONLY-ASSOCIATIVE
 
-`7.6` / `error` / Execution confirmed
+`7.6` / `error` / Test mapped; execution unconfirmed
 
 Associative arrays are assignment compatible only with suitable associative arrays under 7.9.9.
 
@@ -17499,7 +17503,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.6-EXTRACT-FIXED-TARGET-COUNT
 
-`7.6` / `error` / Execution confirmed
+`7.6` / `error` / Test mapped; execution unconfirmed
 
 An assignment to a fixed-size array or slice requires source and target element counts to agree.
 
@@ -17554,7 +17558,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.6-EXTRACT-OUTER-KIND-RELAXATION
 
-`7.6` / `error` / Execution confirmed
+`7.6` / `error` / Test mapped; execution unconfirmed
 
 Array assignment may differ in slowest-varying fixed/dynamic/queue kind, but all faster dimensions must meet type-equivalence rules; unpacked dimension counts must agree.
 
@@ -17794,7 +17798,7 @@ Normative role: `definition`。
 
 ### SV2023-7.8-EXTRACT-UNPACKED-ELEMENT-EXPRESSION
 
-`7.8` / `error` / Execution confirmed
+`7.8` / `error` / Test mapped; execution unconfirmed
 
 Associative array elements are unpacked, so other than for copying or comparing whole arrays an element has to be selected before the array is used in an expression; using a whole associative array as an operand of an arithmetic or bitwise operator is an error.
 
@@ -17843,7 +17847,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.8.1-EXTRACT-NO-NONINTEGRAL-WILDCARD
 
-`7.8.1` / `error` / Execution confirmed
+`7.8.1` / `error` / Test mapped; execution unconfirmed
 
 A nonintegral wildcard index is an error.
 
@@ -17855,7 +17859,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.8.1-EXTRACT-NO-WILDCARD-FOREACH
 
-`7.8.1` / `error` / Execution confirmed
+`7.8.1` / `error` / Test mapped; execution unconfirmed
 
 A wildcard-index associative array cannot be iterated with foreach.
 
@@ -17867,7 +17871,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.8.1-EXTRACT-NO-WILDCARD-RETURNING-METHOD
 
-`7.8.1` / `error` / Execution confirmed
+`7.8.1` / `error` / Test mapped; execution unconfirmed
 
 A wildcard-index associative array cannot use the specified array manipulation methods returning an index value or an array of values.
 
@@ -18534,7 +18538,7 @@ Acceptance criterion: At the empty-string key the status is 0 and the key remain
 
 ### SV2023-7.9.7-NO-WILDCARD
 
-`7.9.7` / `error` / Execution confirmed
+`7.9.7` / `error` / Test mapped; execution unconfirmed
 
 prev() is not allowed on a wildcard-indexed associative array.
 
@@ -19408,7 +19412,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12-EXTRACT-ITERATOR-REQUIRES-WITH
 
-`7.12` / `error` / Execution confirmed
+`7.12` / `error` / Test mapped; execution unconfirmed
 
 Specifying an iterator argument without a with clause is illegal.
 
@@ -19456,7 +19460,7 @@ Normative role: `permission`。
 
 ### SV2023-7.12-EXTRACT-WITH-PARENTHESES
 
-`7.12` / `error` / Execution confirmed
+`7.12` / `error` / Test mapped; execution unconfirmed
 
 An array manipulation with clause encloses an expression in parentheses, unlike the braced constraints of randomize.
 
@@ -19482,7 +19486,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12.1-EXTRACT-FIND-BOOLEAN-WITH
 
-`7.12.1` / `error` / Execution confirmed
+`7.12.1` / `error` / Test mapped; execution unconfirmed
 
 All find/find_index/find_first/find_first_index/find_last/find_last_index methods require a with expression evaluated as Boolean.
 
@@ -19700,7 +19704,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12.1-EXTRACT-NO-WILDCARD-LOCATOR
 
-`7.12.1` / `error` / Execution confirmed
+`7.12.1` / `error` / Test mapped; execution unconfirmed
 
 Wildcard-index associative arrays cannot use index locators.
 
@@ -19757,7 +19761,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12.2-EXTRACT-ORDERING-NO-ASSOCIATIVE
 
-`7.12.2` / `error` / Execution confirmed
+`7.12.2` / `error` / Test mapped; execution unconfirmed
 
 Ordering methods reorder fixed/dynamic unpacked array elements but cannot be applied to associative arrays.
 
@@ -19799,7 +19803,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12.2-EXTRACT-REVERSE-NO-WITH
 
-`7.12.2` / `error` / Execution confirmed
+`7.12.2` / `error` / Test mapped; execution unconfirmed
 
 Specifying a with clause on reverse() is a compilation error.
 
@@ -19848,7 +19852,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12.2-EXTRACT-SHUFFLE-NO-WITH
 
-`7.12.2` / `error` / Execution confirmed
+`7.12.2` / `error` / Test mapped; execution unconfirmed
 
 Specifying a with clause on shuffle() is a compilation error.
 
@@ -20114,7 +20118,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.12.5-EXTRACT-MAP-REQUIRED-WITH
 
-`7.12.5` / `error` / Execution confirmed
+`7.12.5` / `error` / Test mapped; execution unconfirmed
 
 map() requires a with expression specifying each returned element value.
 
@@ -20413,7 +20417,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.4-EXTRACT-NO-ARBITRARY-POINTER
 
-`8.4` / `error` / Execution confirmed
+`8.4` / `error` / Test mapped; execution unconfirmed
 
 Object handles/chandles do not act as unrestricted typed pointers to arbitrary SV data.
 
@@ -20463,7 +20467,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.4-EXTRACT-NULL-INSTANCE-ACCESS
 
-`8.4` / `error` / Execution confirmed
+`8.4` / `error` / Test mapped; execution unconfirmed
 
 Accessing a nonstatic member or virtual method through null is illegal with an indeterminate result; an implementation may issue an error.
 
@@ -20487,7 +20491,7 @@ Normative role: `definition`。
 
 ### SV2023-8.4-EXTRACT-OBJECT-GARBAGE-COLLECTION
 
-`8.4` / `normal` / Execution confirmed
+`8.4` / `normal` / Test mapped; execution unconfirmed
 
 Unreferenced class objects are garbage collected; chandle-held foreign pointers do not acquire class-object garbage collection semantics.
 
@@ -20547,7 +20551,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.5-EXTRACT-NO-HANDLE-TYPE-ACCESS
 
-`8.5` / `error` / Execution confirmed
+`8.5` / `error` / Test mapped; execution unconfirmed
 
 A data type cannot be accessed through a class handle.
 
@@ -20585,7 +20589,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.6-EXTRACT-AUTOMATIC-METHOD-LIFETIME
 
-`8.6` / `error` / Execution confirmed
+`8.6` / `error` / Test mapped; execution unconfirmed
 
 A class method has automatic lifetime; an explicit static subroutine lifetime on a class method is illegal.
 
@@ -20725,7 +20729,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.7-EXTRACT-NO-STATIC-VIRTUAL-CONSTRUCTOR
 
-`8.7` / `error` / Execution confirmed
+`8.7` / `error` / Test mapped; execution unconfirmed
 
 A constructor cannot be static or virtual.
 
@@ -20883,7 +20887,7 @@ Normative role: `permission`。
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-INSTANCE-ACCESS
 
-`8.10` / `error` / Execution confirmed
+`8.10` / `error` / Test mapped; execution unconfirmed
 
 Direct nonstatic member access or this use in a static method is a compilation error.
 
@@ -20895,7 +20899,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-VIRTUAL
 
-`8.10` / `error` / Execution confirmed
+`8.10` / `error` / Test mapped; execution unconfirmed
 
 A static method cannot be virtual.
 
@@ -20963,7 +20967,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.11-EXTRACT-THIS-CONTEXT
 
-`8.11` / `error` / Execution confirmed
+`8.11` / `error` / Test mapped; execution unconfirmed
 
 this is permitted only as type(this), or within nonstatic class methods, constraints, inlined constraint methods and class-embedded covergroups; other use is an error.
 
@@ -21098,7 +21102,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.13-EXTRACT-FINAL-CLASS
 
-`8.13` / `error` / Execution confirmed
+`8.13` / `error` / Test mapped; execution unconfirmed
 
 A class declared with colon final cannot be extended; attempting to derive from it is an error.
 
@@ -21494,7 +21498,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.17-EXTRACT-NO-DOUBLE-BASE-ARGUMENTS
 
-`8.17` / `error` / Execution confirmed
+`8.17` / `error` / Test mapped; execution unconfirmed
 
 When extends specifies constructor arguments, the subclass constructor must not explicitly call super.new; the compiler supplies the base call.
 
@@ -21639,7 +21643,7 @@ Normative role: `definition`。
 
 ### SV2023-8.18-EXTRACT-PROTECTED-NO-OUTSIDE-ACCESS
 
-`8.18` / `error` / Execution confirmed
+`8.18` / `error` / Test mapped; execution unconfirmed
 
 Like a local member, a protected member is hidden from code outside its class and subclasses, so referring to it from there is an error.
 
@@ -21747,7 +21751,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.20-EXTRACT-FINAL-NO-OVERRIDE
 
-`8.20` / `error` / Execution confirmed
+`8.20` / `error` / Test mapped; execution unconfirmed
 
 Any subclass override of a final method is an error whether or not the method is virtual.
 
@@ -21785,7 +21789,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.20-EXTRACT-INITIAL-NO-VIRTUAL-OVERRIDE
 
-`8.20` / `error` / Execution confirmed
+`8.20` / `error` / Test mapped; execution unconfirmed
 
 A method specified colon initial must not override a virtual or pure virtual base method; doing so is an error.
 
@@ -21910,7 +21914,7 @@ Normative role: `permission`。
 
 ### SV2023-8.21-EXTRACT-CONCRETE-MUST-IMPLEMENT
 
-`8.21` / `error` / Execution confirmed
+`8.21` / `error` / Test mapped; execution unconfirmed
 
 A nonabstract class derived from an abstract hierarchy must provide overridden implementations for all inherited pure virtual methods.
 
@@ -22084,7 +22088,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.23-EXTRACT-SCOPE-PREFIX-CATEGORIES
 
-`8.23` / `error` / Execution confirmed
+`8.23` / `error` / Test mapped; execution unconfirmed
 
 A scope-resolution prefix must be a permitted class/package/covergroup/coverpoint/cross/typedef/type-parameter name; a type-name prefix must resolve to class or covergroup after elaboration.
 
@@ -22183,7 +22187,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.24-EXTRACT-ONE-EXTERN-BODY
 
-`8.24` / `error` / Execution confirmed
+`8.24` / `error` / Test mapped; execution unconfirmed
 
 An extern method cannot have multiple out-of-block definitions.
 
@@ -22219,7 +22223,7 @@ Normative role: `permission`。
 
 ### SV2023-8.25-EXTRACT-BASE-RESOLVES-CLASS
 
-`8.25` / `error` / Execution confirmed
+`8.25` / `error` / Test mapped; execution unconfirmed
 
 A typedef/type-parameter name used as a base must resolve to a class type after elaboration.
 
@@ -22282,7 +22286,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.25-EXTRACT-MISSING-DEFAULT-OVERRIDE
 
-`8.25` / `error` / Execution confirmed
+`8.25` / `error` / Test mapped; execution unconfirmed
 
 A class with missing parameter defaults has no applicable default specialization; every specialization must supply those parameters.
 
@@ -22330,7 +22334,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.25.1-EXTRACT-BARE-SCOPE-INTERNAL-ONLY
 
-`8.25.1` / `error` / Execution confirmed
+`8.25.1` / `error` / Test mapped; execution unconfirmed
 
 A bare parameterized class name may prefix :: only inside that class scope or its external method definitions, where it denotes current class members rather than its default specialization.
 
@@ -22367,7 +22371,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.25.1-EXTRACT-EXTERNAL-SPECIALIZATION
 
-`8.25.1` / `error` / Execution confirmed
+`8.25.1` / `error` / Test mapped; execution unconfirmed
 
 Outside the class/current external declaration context, :: requires an explicit specialization prefix and can access its value/type parameters and localparams.
 
@@ -22480,7 +22484,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.26-EXTRACT-NO-NESTED-INTERFACE-INTERFACE
 
-`8.26` / `error` / Execution confirmed
+`8.26` / `error` / Test mapped; execution unconfirmed
 
 An interface class cannot be nested inside another interface class.
 
@@ -22492,7 +22496,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.26-EXTRACT-NO-STRUCTURAL-IMPLEMENTS
 
-`8.26` / `error` / Execution confirmed
+`8.26` / `error` / Test mapped; execution unconfirmed
 
 Having matching method implementations alone does not implement an interface without the required implements relationship.
 
@@ -22516,7 +22520,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.26.1-EXTRACT-INTERFACE-BODY-LOCALPARAM
 
-`8.26.1` / `error` / Execution confirmed
+`8.26.1` / `error` / Test mapped; execution unconfirmed
 
 In an interface class body the parameter keyword declares a local parameter, so a specialization of the interface class cannot give it a value; a parameter value assignment that names it is an error.
 
@@ -22602,7 +22606,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.26.2-EXTRACT-NONINTERFACE-BASES
 
-`8.26.2` / `error` / Execution confirmed
+`8.26.2` / `error` / Test mapped; execution unconfirmed
 
 A class/virtual class may extend at most one noninterface class and implement zero or more interface classes simultaneously; it cannot extend an interface class or implement a noninterface class.
 
@@ -22714,7 +22718,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.26.5-EXTRACT-NO-INTERFACE-CONSTRUCTION
 
-`8.26.5` / `error` / Execution confirmed
+`8.26.5` / `error` / Test mapped; execution unconfirmed
 
 An interface class cannot be constructed as an object.
 
@@ -22908,7 +22912,7 @@ Normative role: `permission`。
 
 ### SV2023-8.26.9-EXTRACT-NO-INTERFACE-CONSTRAINT-COVERGROUP
 
-`8.26.9` / `error` / Execution confirmed
+`8.26.9` / `error` / Test mapped; execution unconfirmed
 
 Interface classes cannot declare constraint blocks or covergroups.
 
@@ -22982,7 +22986,7 @@ Normative role: `definition`。
 
 ### SV2023-8.27-EXTRACT-FORWARD-CLASS-LOCAL
 
-`8.27` / `error` / Execution confirmed
+`8.27` / `error` / Test mapped; execution unconfirmed
 
 A forward class definition must resolve in the same local scope or generate block.
 
@@ -23042,7 +23046,7 @@ Normative role: `definition`。
 
 ### SV2023-8.29-EXTRACT-AUTOMATIC-DYNAMIC-MEMORY
 
-`8.29` / `normal` / Execution confirmed
+`8.29` / `normal` / Test mapped; execution unconfirmed
 
 The runtime manages storage for objects, strings and dynamic/associative arrays automatically and reclaims objects no longer used; no particular reclamation instant is guaranteed.
 
@@ -23054,7 +23058,7 @@ Normative role: `mandatory`。
 
 ### SV2023-8.29-EXTRACT-GARBAGE-LIFECYCLE
 
-`8.29` / `normal` / Execution confirmed
+`8.29` / `normal` / Test mapped; execution unconfirmed
 
 Garbage collection transitions an object from strong reachability toward unreachability, possibly through weak reachability; storage becomes eligible for reclamation when unreachable.
 
@@ -23078,7 +23082,7 @@ Normative role: `definition`。
 
 ### SV2023-8.29-EXTRACT-UNREACHABLE
 
-`8.29` / `normal` / Execution confirmed
+`8.29` / `normal` / Test mapped; execution unconfirmed
 
 An object reachable by neither strong nor weak references is unreachable.
 
@@ -24009,7 +24013,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.3.2-EXTRACT-FUNCTION-FORK-RESTRICTIONS
 
-`9.3.2` / `error` / Execution confirmed
+`9.3.2` / `error` / Test mapped; execution unconfirmed
 
 Parallel block use within functions follows the restrictions of 13.4.
 
@@ -24281,7 +24285,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.3.5-EXTRACT-NO-CLOSER-LABEL
 
-`9.3.5` / `error` / Execution confirmed
+`9.3.5` / `error` / Test mapped; execution unconfirmed
 
 A statement label cannot precede end/join/join_any/join_none because those are not statements.
 
@@ -24296,7 +24300,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.3.5-EXTRACT-NO-DOUBLE-NAME
 
-`9.3.5` / `error` / Execution confirmed
+`9.3.5` / `error` / Test mapped; execution unconfirmed
 
 A begin/fork cannot have both a preceding statement label and a following block name.
 
@@ -24904,7 +24908,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.4.2.4-EXTRACT-STATIC-SEQUENCE-ARGUMENTS
 
-`9.4.2.4` / `error` / Execution confirmed
+`9.4.2.4` / `error` / Test mapped; execution unconfirmed
 
 Sequence event arguments must be static; automatic variables as such arguments are errors.
 
@@ -25423,7 +25427,7 @@ Normative role: `mandatory`。
 
 ### SV2023-9.7-EXTRACT-KILL-SIGNATURE
 
-`9.7` / `error` / Execution confirmed
+`9.7` / `error` / Test mapped; execution unconfirmed
 
 The process method kill returns void, so using a call of it as a value (an expression operand or an assignment source) is an error.
 
@@ -25762,7 +25766,7 @@ Normative role: `definition`。
 
 ### SV2023-10.2-EXTRACT-PROCEDURAL-LHS
 
-`10.2` / `error` / Execution confirmed
+`10.2` / `error` / Test mapped; execution unconfirmed
 
 A procedural LHS may be a variable, packed bit/part selection, memory word, array/element/slice or recursively nested concatenation of valid variable LHSs.
 
@@ -26412,7 +26416,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.4.2-EXTRACT-NO-AUTOMATIC-DYNAMIC-NBA
 
-`10.4.2` / `error` / Execution confirmed
+`10.4.2` / `error` / Test mapped; execution unconfirmed
 
 Nonblocking assignment cannot target an automatic variable or an element of a dynamically sized array.
 
@@ -26784,7 +26788,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.7-EXTRACT-SIZE-DIAGNOSTIC-OPTIONAL
 
-`10.7` / `normal` / Execution confirmed
+`10.7` / `normal` / Test mapped; execution unconfirmed
 
 A size mismatch/truncation warning or error is optional; a conforming test cannot require it absent another mandatory rule.
 
@@ -26845,7 +26849,7 @@ Normative role: `definition`。
 
 ### SV2023-10.8-EXTRACT-CLOSED-CONTEXT-LIST
 
-`10.8` / `error` / Execution confirmed
+`10.8` / `error` / Test mapped; execution unconfirmed
 
 No unlisted context is assignment-like, including pattern default correspondences, declaration port expressions, subroutine ref arguments and module/interface/program inout/ref port connections.
 
@@ -26953,7 +26957,7 @@ Normative role: `definition`。
 
 ### SV2023-10.9-EXTRACT-CONSTANT-PATTERN-MEMBERS
 
-`10.9` / `error` / Execution confirmed
+`10.9` / `error` / Test mapped; execution unconfirmed
 
 Every member expression of a constant assignment pattern expression must be constant.
 
@@ -27155,7 +27159,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.1-EXTRACT-DEFAULT-TYPE-CONSTRAINT
 
-`10.9.1` / `error` / Execution confirmed
+`10.9.1` / `error` / Test mapped; execution unconfirmed
 
 For a simple-vector, matching-self-type or nonarray/nonstruct target, the default evaluates in that target assignment context and must be castable; an inapplicable default type is erroneous.
 
@@ -27179,7 +27183,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.1-EXTRACT-NO-DUPLICATE-INDEX-KEY
 
-`10.9.1` / `error` / Execution confirmed
+`10.9.1` / `error` / Test mapped; execution unconfirmed
 
 The same index cannot appear twice in one array pattern.
 
@@ -27203,7 +27207,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.1-EXTRACT-REPLICATION-ONE-DIMENSION
 
-`10.9.1` / `error` / Execution confirmed
+`10.9.1` / `error` / Test mapped; execution unconfirmed
 
 Each replication in an array pattern represents exactly one full array dimension.
 
@@ -27239,7 +27243,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.2-EXTRACT-ALL-MEMBERS-COVERED
 
-`10.9.2` / `error` / Execution confirmed
+`10.9.2` / `error` / Test mapped; execution unconfirmed
 
 Every structure member must be covered by the assignment pattern rules.
 
@@ -27361,7 +27365,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-REPLICATION-COUNT
 
-`10.9.2` / `error` / Execution confirmed
+`10.9.2` / `error` / Test mapped; execution unconfirmed
 
 A structure pattern replication must supply exactly the required member count.
 
@@ -27459,7 +27463,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.10-EXTRACT-FIXED-COUNT-MATCH
 
-`10.10` / `error` / Execution confirmed
+`10.10` / `error` / Test mapped; execution unconfirmed
 
 The resulting count must equal a fixed destination array count.
 
@@ -27691,7 +27695,7 @@ Normative role: `mandatory`。
 
 ### SV2023-10.11-EXTRACT-NO-ALIAS-VARIABLE-HIERARCHICAL
 
-`10.11` / `error` / Execution confirmed
+`10.11` / `error` / Test mapped; execution unconfirmed
 
 Variables and hierarchical references are prohibited in aliases; violating alias width/type/target rules is fatal.
 
@@ -27826,7 +27830,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.2.2-EXTRACT-AGGREGATE-COMPARE-EQUIVALENCE
 
-`11.2.2` / `error` / Execution confirmed
+`11.2.2` / `error` / Test mapped; execution unconfirmed
 
 Aggregate comparison operands must have equivalent types; assignment uses the separate assignment-compatibility rules.
 
@@ -28764,7 +28768,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.3.6-EXTRACT-PARENTHESIZED-ASSIGNMENT
 
-`11.3.6` / `error` / Execution confirmed
+`11.3.6` / `error` / Test mapped; execution unconfirmed
 
 A blocking assignment without timing control may occur in an expression only when parenthesized.
 
@@ -28777,7 +28781,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.3.6-NO-TIMING-CONTROL
 
-`11.3.6` / `error` / Execution confirmed
+`11.3.6` / `error` / Test mapped; execution unconfirmed
 
 An assignment used within an expression may not contain timing control.
 
@@ -28787,7 +28791,7 @@ Acceptance criterion: Reject an intra-assignment delay inside an enclosing expre
 
 ### SV2023-11.3.6-PARENTHESES
 
-`11.3.6` / `error` / Execution confirmed
+`11.3.6` / `error` / Test mapped; execution unconfirmed
 
 An assignment within an expression must be enclosed in parentheses.
 
@@ -31700,7 +31704,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.4.12.1-EXTRACT-REPLICATION-CONSTANT-COUNT
 
-`11.4.12.1` / `error` / Execution confirmed
+`11.4.12.1` / `error` / Test mapped; execution unconfirmed
 
 Integral replication requires a nonnegative constant multiplier containing no x/z and produces that many copies of its inner concatenation.
 
@@ -32016,7 +32020,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.4.14-EXTRACT-NO-UNCAST-STREAM-OPERAND
 
-`11.4.14` / `error` / Execution confirmed
+`11.4.14` / `error` / Test mapped; execution unconfirmed
 
 Using a streaming concatenation as an expression operand without a prior bit-stream cast is an error.
 
@@ -32221,7 +32225,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.4.14.1-EXTRACT-UNSUPPORTED-STREAM-ERROR
 
-`11.4.14.1` / `error` / Execution confirmed
+`11.4.14.1` / `error` / Test mapped; execution unconfirmed
 
 An otherwise unsupported item is skipped and issues an error; an implementation need not continue after that error.
 
@@ -33630,7 +33634,7 @@ Normative role: `definition`。
 
 ### SV2023-11.11-EXTRACT-TYPE-PRIMARY-OPERATORS
 
-`11.11` / `error` / Execution confirmed
+`11.11` / `error` / Test mapped; execution unconfirmed
 
 A type-reference constant primary may specify a static cast type, or participate in ==/!=/===/!==; other operators are prohibited.
 
@@ -33730,7 +33734,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.12-EXTRACT-LET-MISSING-CLOCK-ERROR
 
-`11.12` / `error` / Execution confirmed
+`11.12` / `error` / Test mapped; execution unconfirmed
 
 If a let sampled-value call requires a clock that cannot be inferred in the instantiation context, an error is required.
 
@@ -33790,7 +33794,7 @@ Normative role: `mandatory`。
 
 ### SV2023-11.12-EXTRACT-NO-RECURSIVE-LET
 
-`11.12` / `error` / Execution confirmed
+`11.12` / `error` / Test mapped; execution unconfirmed
 
 Recursive let instantiations are prohibited.
 
@@ -34267,7 +34271,7 @@ Normative role: `mandatory`。
 
 ### SV2023-12.5-EXTRACT-ONE-OPTIONAL-DEFAULT
 
-`12.5` / `error` / Execution confirmed
+`12.5` / `error` / Test mapped; execution unconfirmed
 
 A case default is optional and cannot occur more than once.
 
@@ -35183,7 +35187,7 @@ Normative role: `definition`。
 
 ### SV2023-12.8-EXTRACT-LOOP-ONLY-BREAK-CONTINUE
 
-`12.8` / `error` / Execution confirmed
+`12.8` / `error` / Test mapped; execution unconfirmed
 
 break/continue may occur only inside a loop.
 
@@ -35235,7 +35239,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.2-EXTRACT-CALL-TASK-RESTRICTION
 
-`13.2` / `error` / Execution confirmed
+`13.2` / `error` / Test mapped; execution unconfirmed
 
 A function cannot directly enable a task outside the background-process exception; a task may call tasks/functions.
 
@@ -35295,7 +35299,7 @@ Normative role: `permission`。
 
 ### SV2023-13.3-EXTRACT-CONST-REF-DIRECTION-INHERITED
 
-`13.3` / `error` / Execution confirmed
+`13.3` / `error` / Test mapped; execution unconfirmed
 
 The const qualifier of const ref is part of the inherited direction, so a task formal without a direction after a const ref formal is const ref too, and writing it in the task is an error.
 
@@ -36150,7 +36154,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.4.3-EXTRACT-INPUT-ONLY
 
-`13.4.3` / `error` / Execution confirmed
+`13.4.3` / `error` / Test mapped; execution unconfirmed
 
 A constant function cannot have output, inout or ref arguments.
 
@@ -36176,7 +36180,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.4.3-EXTRACT-NO-DPI
 
-`13.4.3` / `error` / Execution confirmed
+`13.4.3` / `error` / Test mapped; execution unconfirmed
 
 A constant function cannot be a DPI import.
 
@@ -36213,7 +36217,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.4.3-EXTRACT-NO-GENERATE-DECLARATION
 
-`13.4.3` / `error` / Execution confirmed
+`13.4.3` / `error` / Test mapped; execution unconfirmed
 
 A constant function cannot be declared inside generate.
 
@@ -36409,7 +36413,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.5.2-EXTRACT-CONST-REF-NO-WRITE
 
-`13.5.2` / `error` / Execution confirmed
+`13.5.2` / `error` / Test mapped; execution unconfirmed
 
 const ref exposes read-only actual-variable access; attempting to alter that variable in the subroutine is a compilation error.
 
@@ -36445,7 +36449,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.5.2-EXTRACT-NO-NET-REF
 
-`13.5.2` / `error` / Execution confirmed
+`13.5.2` / `error` / Test mapped; execution unconfirmed
 
 A net or net select cannot be passed by reference.
 
@@ -36546,7 +36550,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.5.2-EXTRACT-REF-DIRECTION-EXCLUSIVE
 
-`13.5.2` / `error` / Execution confirmed
+`13.5.2` / `error` / Test mapped; execution unconfirmed
 
 ref cannot combine with input/output/inout.
 
@@ -36560,7 +36564,7 @@ Normative role: `mandatory`。
 
 ### SV2023-13.5.2-EXTRACT-REF-EQUIVALENT-NO-CAST
 
-`13.5.2` / `error` / Execution confirmed
+`13.5.2` / `error` / Test mapped; execution unconfirmed
 
 A ref actual must have an equivalent type; casting is not permitted.
 
@@ -36876,7 +36880,7 @@ Normative role: `definition`。
 
 ### SV2023-14.3-EXTRACT-CLOCKING-NAME
 
-`14.3` / `error` / Execution confirmed
+`14.3` / `error` / Test mapped; execution unconfirmed
 
 An ordinary clocking block may be unnamed only if default; unnamed declarations cannot be referenced. Global clocking has the separate optional-name form of 14.14.
 
@@ -36925,7 +36929,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.3-EXTRACT-NO-INPUT-CLOCKVAR-WRITE
 
-`14.3` / `error` / Execution confirmed
+`14.3` / `error` / Test mapped; execution unconfirmed
 
 An input clockvar cannot be written.
 
@@ -36937,7 +36941,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.3-EXTRACT-NO-OUTPUT-CLOCKVAR-READ
 
-`14.3` / `error` / Execution confirmed
+`14.3` / `error` / Test mapped; execution unconfirmed
 
 An output-only clockvar cannot be read.
 
@@ -37037,7 +37041,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.4-EXTRACT-SKEW-CONSTANT-TIMESCALE
 
-`14.4` / `error` / Execution confirmed
+`14.4` / `error` / Test mapped; execution unconfirmed
 
 A skew is constant and may use a parameter; without explicit time units it uses the current scope time unit/timescale.
 
@@ -37160,7 +37164,7 @@ Normative role: `permission`。
 
 ### SV2023-14.7-EXTRACT-CLOCKING-ALLOWED-SCOPES
 
-`14.7` / `error` / Execution confirmed
+`14.7` / `error` / Test mapped; execution unconfirmed
 
 Clocking blocks can be declared only in modules/interfaces/checkers/programs, cannot nest and cannot be declared in subroutines/packages/compilation-unit outer scope.
 
@@ -37248,7 +37252,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.11-EXTRACT-CYCLE-DEFAULT-CLOCK-REQUIRED
 
-`14.11` / `error` / Execution confirmed
+`14.11` / `error` / Test mapped; execution unconfirmed
 
 Procedural cycle delay counts the current design element default clocking; missing default clocking is a compilation error.
 
@@ -37298,7 +37302,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.11-EXTRACT-NO-CYCLE-IN-ORDINARY-INTRA
 
-`14.11` / `error` / Execution confirmed
+`14.11` / `error` / Test mapped; execution unconfirmed
 
 Cycle controls cannot be intra-assignment timing on ordinary blocking/nonblocking assignments.
 
@@ -37348,7 +37352,7 @@ Normative role: `definition`。
 
 ### SV2023-14.12-EXTRACT-DEFAULT-IDENTIFIER-TYPE
 
-`14.12` / `error` / Execution confirmed
+`14.12` / `error` / Test mapped; execution unconfirmed
 
 A default clocking identifier must name a clocking block.
 
@@ -37372,7 +37376,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.12-EXTRACT-NO-DUPLICATE-DEFAULT
 
-`14.12` / `error` / Execution confirmed
+`14.12` / `error` / Test mapped; execution unconfirmed
 
 More than one default clocking specification in the same module/interface/program/checker is a compilation error.
 
@@ -37627,7 +37631,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.16-EXTRACT-DRIVE-CYCLE-ONLY-INTRA
 
-`14.16` / `error` / Execution confirmed
+`14.16` / `error` / Test mapped; execution unconfirmed
 
 No ordinary delay/event intra-assignment timing syntax is allowed on a synchronous drive.
 
@@ -37652,7 +37656,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.16-EXTRACT-DRIVE-RHS-COMPATIBILITY
 
-`14.16` / `error` / Execution confirmed
+`14.16` / `error` / Test mapped; execution unconfirmed
 
 The synchronous drive expression must be assignment compatible with the associated signal type.
 
@@ -37748,7 +37752,7 @@ Normative role: `mandatory`。
 
 ### SV2023-14.16-EXTRACT-ONLY-SYNCHRONOUS-WRITE
 
-`14.16` / `error` / Execution confirmed
+`14.16` / `error` / Test mapped; execution unconfirmed
 
 Clockvars can be written only by synchronous drive syntax; continuous and procedural assign/force writes are illegal.
 
@@ -40116,7 +40120,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.7-EXTRACT-RANGE-ORDER
 
-`16.7` / `error` / Execution confirmed
+`16.7` / `error` / Test mapped; execution unconfirmed
 
 For two explicit delay range bounds the upper bound shall be at least the lower bound.
 
@@ -40835,7 +40839,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.9.2-EXTRACT-COUNT-ORDER
 
-`16.9.2` / `error` / Execution confirmed
+`16.9.2` / `error` / Test mapped; execution unconfirmed
 
 A constant repetition upper bound shall be greater than or equal to its constant lower bound.
 
@@ -42316,7 +42320,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.12-EXTRACT-NO-NESTED-DISABLE
 
-`16.12` / `error` / Execution confirmed
+`16.12` / `error` / Test mapped; execution unconfirmed
 
 disable iff clauses shall not be nested, whether directly or through property instances.
 
@@ -43343,7 +43347,7 @@ Normative role: `definition`。
 
 ### SV2023-16.12.16-EXTRACT-DEFAULT-UNIQUE
 
-`16.12.16` / `error` / Execution confirmed
+`16.12.16` / `error` / Test mapped; execution unconfirmed
 
 Property case may omit default, but more than one default is illegal.
 
@@ -45245,7 +45249,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.15-EXTRACT-ONE-DEFAULT
 
-`16.15` / `error` / Execution confirmed
+`16.15` / `error` / Test mapped; execution unconfirmed
 
 More than one default disable iff in the same module/interface/program/generate declaration scope is an error.
 
@@ -45368,7 +45372,7 @@ Normative role: `mandatory`。
 
 ### SV2023-16.16-EXTRACT-NO-CLOCK-FALLBACK
 
-`16.16` / `error` / Execution confirmed
+`16.16` / `error` / Test mapped; execution unconfirmed
 
 With no explicit, default or context-inferred assertion clock, the maximal property shall be a sequence/property instance with a uniquely determined leading clock event.
 
@@ -45769,7 +45773,7 @@ Normative role: `permission`。
 
 ### SV2023-17.1-EXTRACT-NO-NETS
 
-`17.1` / `error` / Execution confirmed
+`17.1` / `error` / Test mapped; execution unconfirmed
 
 Nets shall not be declared or assigned in checker bodies.
 
@@ -45877,7 +45881,7 @@ Normative role: `mandatory`。
 
 ### SV2023-17.2-EXTRACT-INPUT-READONLY
 
-`17.2` / `error` / Execution confirmed
+`17.2` / `error` / Test mapped; execution unconfirmed
 
 Checker input formals shall not be modified by the checker.
 
@@ -46095,7 +46099,7 @@ Normative role: `mandatory`。
 
 ### SV2023-17.3-EXTRACT-ONE-WILDCARD
 
-`17.3` / `error` / Execution confirmed
+`17.3` / `error` / Test mapped; execution unconfirmed
 
 The .* token pair shall appear at most once in checker port connections.
 
@@ -46323,7 +46327,7 @@ Normative role: `permission`。
 
 ### SV2023-17.7-EXTRACT-CHECKER-STATIC-NO-NETS
 
-`17.7` / `error` / Execution confirmed
+`17.7` / `error` / Test mapped; execution unconfirmed
 
 Checker-body variables have static lifetime; defining nets in checker bodies is illegal.
 
@@ -46724,7 +46728,7 @@ Normative role: `mandatory`。
 
 ### SV2023-17.8-EXTRACT-NO-FREE-FUNCTION-LOCALS
 
-`17.8` / `error` / Execution confirmed
+`17.8` / `error` / Test mapped; execution unconfirmed
 
 The formal arguments and internal variables of a function used in a checker shall not be declared as free variables, so declaring one with rand is an error.
 
@@ -47113,7 +47117,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.4-EXTRACT-UNPACKED-STRUCT
 
-`18.4` / `error` / Execution confirmed
+`18.4` / `error` / Test mapped; execution unconfirmed
 
 An unpacked structure may be rand with its random members solved concurrently; members may have rand/randc in their type declaration, but an unpacked structure shall not be randc.
 
@@ -47209,7 +47213,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5-EXTRACT-BLOCK-GRAMMAR
 
-`18.5` / `normal` / Execution confirmed
+`18.5` / `normal` / Test mapped; execution unconfirmed
 
 Constraint blocks use braces containing solve-before and constraint expressions, supporting soft, distributions, uniqueness, implication, if/else, foreach and disable-soft forms under Syntax 18-2.
 
@@ -47259,7 +47263,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5-EXTRACT-NO-RANDC-ORDER
 
-`18.5` / `error` / Execution confirmed
+`18.5` / `error` / Test mapped; execution unconfirmed
 
 randc variables shall not occur in solve-before ordering constraints.
 
@@ -47319,7 +47323,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5-EXTRACT-UNIQUE-BLOCK-NAME
 
-`18.5` / `error` / Execution confirmed
+`18.5` / `error` / Test mapped; execution unconfirmed
 
 Constraint blocks are class members and their names shall be unique within a class.
 
@@ -47331,7 +47335,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5.1-EXTRACT-EXTERN-REQUIRED
 
-`18.5.1` / `error` / Execution confirmed
+`18.5.1` / `error` / Test mapped; execution unconfirmed
 
 An explicit extern constraint prototype without a corresponding external block is an error.
 
@@ -47441,7 +47445,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5.2-EXTRACT-INITIAL-EXTENDS-EXCLUSIVE
 
-`18.5.2` / `error` / Execution confirmed
+`18.5.2` / `error` / Test mapped; execution unconfirmed
 
 initial and extends constraint specifiers are mutually exclusive.
 
@@ -47490,7 +47494,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5.2-EXTRACT-PURE-CONSTRAINT
 
-`18.5.2` / `error` / Execution confirmed
+`18.5.2` / `error` / Test mapped; execution unconfirmed
 
 Only abstract classes may declare pure constraints, and concrete derived classes shall implement every inherited pure constraint.
 
@@ -47640,7 +47644,7 @@ Normative role: `definition`。
 
 ### SV2023-18.5.3-EXTRACT-NO-DIST-RANDC
 
-`18.5.3` / `error` / Execution confirmed
+`18.5.3` / `error` / Test mapped; execution unconfirmed
 
 dist shall not be applied to randc variables.
 
@@ -47954,7 +47958,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5.7.1-EXTRACT-NO-IMPLICIT-CALL
 
-`18.5.7.1` / `error` / Execution confirmed
+`18.5.7.1` / `error` / Test mapped; execution unconfirmed
 
 A foreach constraint array identifier shall not include a function call as an implicit variable declaration under 13.4.1.
 
@@ -48310,7 +48314,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.5.11-EXTRACT-UNSPECIFIED-FUNCTION-CALLS
 
-`18.5.11` / `normal` / Execution confirmed
+`18.5.11` / `normal` / Test mapped; execution unconfirmed
 
 Functions in active constraints are called at least once but an unspecified number of times and in unspecified order.
 
@@ -49216,7 +49220,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.6.3-EXTRACT-CALLBACK-NONBLOCKING
 
-`18.6.3` / `error` / Execution confirmed
+`18.6.3` / `error` / Test mapped; execution unconfirmed
 
 pre_randomize/post_randomize are functions and shall not block.
 
@@ -49254,7 +49258,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.6.3-EXTRACT-NO-RANDOMIZE-OVERRIDE
 
-`18.6.3` / `error` / Execution confirmed
+`18.6.3` / `error` / Test mapped; execution unconfirmed
 
 The built-in randomize method shall not be overridden.
 
@@ -49509,7 +49513,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.8-EXTRACT-INVALID-MODE-VARIABLE
 
-`18.8` / `error` / Execution confirmed
+`18.8` / `error` / Test mapped; execution unconfirmed
 
 A nonexistent variable or one not declared rand/randc in the class hierarchy causes a compile error.
 
@@ -49559,7 +49563,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.8-EXTRACT-NO-MODE-OVERRIDE
 
-`18.8` / `error` / Execution confirmed
+`18.8` / `error` / Test mapped; execution unconfirmed
 
 The built-in rand_mode method cannot be overridden.
 
@@ -49691,7 +49695,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.9-EXTRACT-GETTER-NAME-REQUIRED
 
-`18.9` / `error` / Execution confirmed
+`18.9` / `error` / Test mapped; execution unconfirmed
 
 Omitting the constraint name is allowed only when constraint_mode() is called as a void function, so a call without an argument that names no constraint block is an error.
 
@@ -49703,7 +49707,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.9-EXTRACT-INVALID-CONSTRAINT-MODE
 
-`18.9` / `error` / Execution confirmed
+`18.9` / `error` / Test mapped; execution unconfirmed
 
 Naming a nonexistent constraint in the class hierarchy causes a compile error.
 
@@ -49715,7 +49719,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.9-EXTRACT-NO-CONSTRAINT-MODE-OVERRIDE
 
-`18.9` / `error` / Execution confirmed
+`18.9` / `error` / Test mapped; execution unconfirmed
 
 The built-in constraint_mode method cannot be overridden.
 
@@ -49764,7 +49768,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.11-EXTRACT-PROPERTY-NAMES-ONLY
 
-`18.11` / `error` / Execution confirmed
+`18.11` / `error` / Test mapped; execution unconfirmed
 
 Class randomize arguments resolve in the object class and shall be property names, not expressions; local members require caller access from their declaring class scope.
 
@@ -50298,7 +50302,7 @@ Normative role: `mandatory`。
 
 ### SV2023-18.17-EXTRACT-NO-HIERARCHICAL-CODE-VARIABLE
 
-`18.17` / `error` / Execution confirmed
+`18.17` / `error` / Test mapped; execution unconfirmed
 
 Hierarchical references to variables declared within randsequence code blocks are not allowed.
 
@@ -50444,7 +50448,7 @@ Normative role: `definition`。
 
 ### SV2023-18.17.3-EXTRACT-CASE-UNIQUE-DEFAULT
 
-`18.17.3` / `error` / Execution confirmed
+`18.17.3` / `error` / Test mapped; execution unconfirmed
 
 More than one default in a production case is illegal.
 
@@ -50805,7 +50809,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.3-EXTRACT-READONLY-ARGS
 
-`19.3` / `error` / Execution confirmed
+`19.3` / `error` / Test mapped; execution unconfirmed
 
 Covergroup constructor formals shall not be output/inout; ref is read-only as const ref and no formal may be accessed by hierarchical name.
 
@@ -51061,7 +51065,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.5-EXTRACT-GROUP-FUNCTION-ARGS
 
-`19.5` / `error` / Execution confirmed
+`19.5` / `error` / Test mapped; execution unconfirmed
 
 A function called in a covergroup_expression shall not have output, inout or non-const ref formal arguments; such a call is an error.
 
@@ -51135,7 +51139,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.5-EXTRACT-POINT-GRAMMAR
 
-`19.5` / `normal` / Execution confirmed
+`19.5` / `normal` / Test mapped; execution unconfirmed
 
 Syntax 19-2 defines optional point type/name/iff, value/set/transition/default bins and options, with bins/ignore_bins/illegal_bins and optional wildcard forms and expression restrictions.
 
@@ -51439,7 +51443,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-CONSTRUCTION
 
-`19.5.1.1` / `normal` / Execution confirmed
+`19.5.1.1` / `normal` / Test mapped; execution unconfirmed
 
 with acts as evaluation for every candidate at covergroup construction; by default filter before bin distribution, or distribute before filtering with distribute_first.
 
@@ -51447,7 +51451,7 @@ Acceptance criterion: with acts as evaluation for every candidate at covergroup 
 
 Normative role: `mandatory`。
 
-- [test_cg_with_construction_freezes_filter.sv](../tests/ch19/test_cg_with_construction_freezes_filter.sv): after construction with ceiling = 5, change it to 2, and for 0 .. 5, sample every candidate individually in a fresh instance and observe that 0 .. 4 alone yield 50%, while 5 yields 0. Also sample 2,1,4 in the same instance to distinguish 50,100,100 for filter-first from 50,50,100 for distribute-first. Distinguishing observation: Construction-time evaluation and both distribution orders in 19.5.1.1 B011 are observed in one normal case. If with is reevaluated at sampling time, 2 .. 4 becomes 0; an incorrect implementation that does not apply it to all candidates also changes the lines for individual samples. If distribute_first is ignored, distribute at sample = 1 becomes 100; conversely, always distributing first makes filter 50.
+- [test_cg_with_construction_freezes_filter.sv](../tests/ch19/test_cg_with_construction_freezes_filter.sv): Pass the threshold by value, change the caller's variable after construction and sample each candidate separately. Filtering before or after distribution gives different instance coverage at the second sample.
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-FILTER
 
@@ -51475,7 +51479,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-SIDE-EFFECTS
 
-`19.5.1.1` / `normal` / Execution confirmed
+`19.5.1.1` / `normal` / Test mapped; execution unconfirmed
 
 Side effects in a bin with expression make results unpredictable.
 
@@ -51671,7 +51675,7 @@ Normative role: `definition`。
 
 ### SV2023-19.5.3-EXTRACT-AUTO-IMPLEMENTATION-LIMIT
 
-`19.5.3` / `normal` / Execution confirmed
+`19.5.3` / `normal` / Test mapped; execution unconfirmed
 
 Implementations may limit the number of automatic bins.
 
@@ -52048,7 +52052,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.6-EXTRACT-CROSS-ITEMS
 
-`19.6` / `error` / Execution confirmed
+`19.6` / `error` / Test mapped; execution unconfirmed
 
 A cross has at least two items; an integral variable creates an implicit coverpoint, expressions need explicit coverpoints first, and real variables must be wrapped in explicit real coverpoints.
 
@@ -52108,7 +52112,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.6-EXTRACT-WITH-INTEGRAL-RESULT
 
-`19.6` / `error` / Execution confirmed
+`19.6` / `error` / Test mapped; execution unconfirmed
 
 The result of the with_covergroup_expression of a cross bin shall be assignment compatible with an integral type; a with clause whose expression has another type is an error.
 
@@ -52228,7 +52232,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.6.1.2-EXTRACT-CROSS-WITH-SIDE-EFFECTS
 
-`19.6.1.2` / `normal` / Execution confirmed
+`19.6.1.2` / `normal` / Test mapped; execution unconfirmed
 
 Side effects in cross with expressions make results unpredictable.
 
@@ -53435,7 +53439,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.8-EXTRACT-INSTANCE-NAME-GROUP-ONLY
 
-`19.8` / `error` / Execution confirmed
+`19.8` / `error` / Test mapped; execution unconfirmed
 
 Table 19-5 provides set_inst_name for a covergroup and not for a coverpoint or a cross, so calling it on a coverpoint or a cross is an error.
 
@@ -53544,7 +53548,7 @@ Normative role: `mandatory`。
 
 ### SV2023-19.8.1-EXTRACT-SAMPLE-SHARED-NAMESPACE
 
-`19.8.1` / `error` / Execution confirmed
+`19.8.1` / `error` / Test mapped; execution unconfirmed
 
 Constructor and custom sample formals share one lexical scope and shall not have duplicate names.
 
@@ -57950,7 +57954,7 @@ Normative role: `mandatory`。
 
 ### SV2023-21.2.1-EXTRACT-FORMAT-ARGUMENT
 
-`21.2.1` / `error` / Execution confirmed
+`21.2.1` / `error` / Test mapped; execution unconfirmed
 
 Every literal percent format except %m/%l/%% requires a corresponding following expression argument.
 
@@ -58167,7 +58171,7 @@ Normative role: `definition`。
 
 ### SV2023-21.2.1.1-EXTRACT-FORMAT-VALIDITY
 
-`21.2.1.1` / `error` / Execution confirmed
+`21.2.1.1` / `error` / Test mapped; execution unconfirmed
 
 An undefined format specifier in a string literal argument of a display or write task is an error.
 
@@ -62545,7 +62549,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.2-EXTRACT-DIRECTIVE-ONE-LINE
 
-`22.2` / `error` / Execution confirmed
+`22.2` / `error` / Test mapped; execution unconfirmed
 
 Unless specifically multiline, a compiler directive shall occupy one line.
 
@@ -63008,7 +63012,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.5.1-EXTRACT-MACRO-NO-SPLIT
 
-`22.5.1` / `error` / Execution confirmed
+`22.5.1` / `error` / Test mapped; execution unconfirmed
 
 Macro replacement text shall not split comments, numbers, string literals, identifiers, keywords or operators across lexical tokens.
 
@@ -63044,7 +63048,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.5.1-EXTRACT-MACRO-RECURSION
 
-`22.5.1` / `error` / Execution confirmed
+`22.5.1` / `error` / Test mapped; execution unconfirmed
 
 It is an error for a macro to expand, directly or through other macros, to text that contains another use of itself.
 
@@ -63146,7 +63150,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.5.2-EXTRACT-UNDEFINE-WARNING
 
-`22.5.2` / `normal` / Execution confirmed
+`22.5.2` / `normal` / Test mapped; execution unconfirmed
 
 Undefining a macro not previously defined may issue a warning.
 
@@ -63606,7 +63610,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.12-EXTRACT-LINE-PRODUCTION-OPTIONAL
 
-`22.12` / `normal` / Execution confirmed
+`22.12` / `normal` / Test mapped; execution unconfirmed
 
 Tools need not emit line directives; manually supplied directives are permitted.
 
@@ -63678,7 +63682,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.14-EXTRACT-KEYWORD-CUSTOM
 
-`22.14` / `error` / Execution confirmed
+`22.14` / `error` / Test mapped; execution unconfirmed
 
 Custom version specifiers are permitted, but an unrecognized specifier is an error.
 
@@ -63690,7 +63694,7 @@ Normative role: `mandatory`。
 
 ### SV2023-22.14-EXTRACT-KEYWORD-DEFAULT
 
-`22.14` / `normal` / Execution confirmed
+`22.14` / `normal` / Test mapped; execution unconfirmed
 
 Without begin_keywords, the implementation-dependent default keyword set applies; implementations may supply other mechanisms for selecting defaults.
 
@@ -68722,7 +68726,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.2-EXTRACT-ONE-WILDCARD
 
-`23.3.2` / `error` / Execution confirmed
+`23.3.2` / `error` / Test mapped; execution unconfirmed
 
 A port-connection list shall contain at most one wildcard token pair.
 
@@ -68926,7 +68930,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.2.4-EXTRACT-WILDCARD-POSITION
 
-`23.3.2.4` / `error` / Execution confirmed
+`23.3.2.4` / `error` / Test mapped; execution unconfirmed
 
 Wildcard may appear anywhere among named connections but at most once.
 
@@ -69027,7 +69031,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.3.2-EXTRACT-VARIABLE-INPUT
 
-`23.3.3.2` / `error` / Execution confirmed
+`23.3.3.2` / `error` / Test mapped; execution unconfirmed
 
 A variable input accepts any compatible expression through an implied continuous assignment; assigning the declared input variable is illegal and an unconnected input has its type default initial value.
 
@@ -69064,7 +69068,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.3.2-EXTRACT-VARIABLE-REF
 
-`23.3.3.2` / `error` / Execution confirmed
+`23.3.3.2` / `error` / Test mapped; execution unconfirmed
 
 Ref requires an equivalent-type connected variable and treats accesses as hierarchical references; it cannot be unconnected.
 
@@ -69174,7 +69178,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.3.3.5-EXTRACT-INSTANCE-UNPACKED-DISTRIBUTION
 
-`23.3.3.5` / `error` / Execution confirmed
+`23.3.3.5` / `error` / Test mapped; execution unconfirmed
 
 Otherwise, an unpacked connection outermost dimensions shall exactly match the instance-array sizes and map left-to-left/right-to-right; mismatches are errors.
 
@@ -70911,7 +70915,7 @@ Normative role: `mandatory`。
 
 ### SV2023-23.10.3-EXTRACT-PARAMETER-TYPE-DEPENDENCE
 
-`23.10.3` / `error` / Execution confirmed
+`23.10.3` / `error` / Test mapped; execution unconfirmed
 
 Parameters may depend on other value/type parameters through types; changing those types recomputes dependent values, and an illegal resulting assignment fails elaboration.
 
@@ -71725,7 +71729,7 @@ Normative role: `mandatory`。
 
 ### SV2023-25.3.3-EXTRACT-GENERIC-ANSI-ONLY
 
-`25.3.3` / `error` / Execution confirmed
+`25.3.3` / `error` / Test mapped; execution unconfirmed
 
 Generic interface references require ANSI port-declaration syntax; non-ANSI is illegal.
 
@@ -71896,7 +71900,7 @@ Normative role: `mandatory`。
 
 ### SV2023-25.5.5-EXTRACT-MODPORT-CLOCKING-LOCAL
 
-`25.5.5` / `error` / Execution confirmed
+`25.5.5` / `error` / Test mapped; execution unconfirmed
 
 A modport clocking block must be declared by that same interface.
 
@@ -72100,7 +72104,7 @@ Normative role: `mandatory`。
 
 ### SV2023-25.9-EXTRACT-VARIABLE-DECLARATION-FOOTNOTE
 
-`25.9` / `error` / Execution confirmed
+`25.9` / `error` / Test mapped; execution unconfirmed
 
 A nonprocedural data declaration cannot use automatic, and omission of explicit data type requires var.
 
@@ -72113,7 +72117,7 @@ Normative role: `mandatory`。
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-ASSIGNMENT
 
-`25.9` / `error` / Execution confirmed
+`25.9` / `error` / Test mapped; execution unconfirmed
 
 Direct virtual-interface assignment permits same-type virtual interfaces, same-type actual instances or null, subject to the explicitly permitted modport narrowing.
 
@@ -72243,7 +72247,7 @@ Normative role: `mandatory`。
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-PARAMETER-TYPE
 
-`25.9` / `error` / Execution confirmed
+`25.9` / `error` / Test mapped; execution unconfirmed
 
 Interface/virtual-interface type identity and assignment compatibility require matching actual parameter values/types, including defaults; a selected modport is part of the type.
 
@@ -72310,7 +72314,7 @@ Normative role: `mandatory`。
 
 ### SV2023-25.9.2-EXTRACT-VIRTUAL-CLOCKING-SCOPE-TEXT
 
-`25.9.2` / `error` / Execution confirmed
+`25.9.2` / `error` / Test mapped; execution unconfirmed
 
 When a virtual interface type selects no modport, its clocking blocks are referenced directly by dot notation. When the type selects a modport, a clocking block is reachable through that virtual interface only if the selected modport includes the clocking block (modport ... (clocking cb), 25.5.5). An interface that declares modports but whose virtual interface type selects none remains directly accessible.
 
@@ -72464,7 +72468,7 @@ Normative role: `mandatory`。
 
 ### SV2023-26.3-EXTRACT-IMPORT-NO-REEXPORT-PATH
 
-`26.3` / `error` / Execution confirmed
+`26.3` / `error` / Test mapped; execution unconfirmed
 
 Import makes the original declaration locally visible without copying it; it cannot be accessed externally by hierarchy or interface-port reference through the importing scope.
 
@@ -72986,7 +72990,7 @@ Normative role: `mandatory`。
 
 ### SV2023-27.3-EXTRACT-GENERATE-REGION-CONTAINER-TEXT
 
-`27.3` / `error` / Execution confirmed
+`27.3` / `error` / Test mapped; execution unconfirmed
 
 An explicit generate region (generate ... endgenerate) may occur only directly as an item of a module, interface, program, or checker body, the containers whose item grammars list generate_region; it cannot be placed in any other context, such as a package body or inside a generate block.
 
@@ -78372,7 +78376,7 @@ Normative role: `mandatory`。
 
 ### SV2023-29.3.2-EXTRACT-UDP-REG-REQUIREMENT
 
-`29.3.2` / `error` / Execution confirmed
+`29.3.2` / `error` / Test mapped; execution unconfirmed
 
 Sequential outputs require reg, separately with non-ANSI syntax or inline; combinational UDPs cannot declare reg.
 
@@ -78701,7 +78705,7 @@ Normative role: `mandatory`。
 
 ### SV2023-29.6-EXTRACT-UDP-ONE-EDGE
 
-`29.6` / `error` / Execution confirmed
+`29.6` / `error` / Test mapped; execution unconfirmed
 
 A sequential table entry can specify a parenthesized or symbolic transition on at most one input.
 
@@ -78737,7 +78741,7 @@ Normative role: `permission`。
 
 ### SV2023-29.7-EXTRACT-UDP-INITIAL-TARGET
 
-`29.7` / `error` / Execution confirmed
+`29.7` / `error` / Test mapped; execution unconfirmed
 
 A UDP initial assignment targets the reg named by its output port; module initial assignments are not restricted to an output identifier.
 
@@ -84353,7 +84357,7 @@ Acceptance criterion: FROM_MAXIMUM applies factors to the maximum member.
 
 Normative role: `definition`。
 
-- Annotating the triad [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): SDF (2:3:5) to w11 / w12 / w13 with the coefficients "2.0:3.0:4.0" and scale_type "FROM_MAXIMUM", the delay chosen in MINIMUM / TYPICAL / MAXIMUM is.expected, and the values are 10 , 15 , 20 (the maximum value 5 multiplied by each coefficient) each. Distinguishing observation: 32.9 Table 32-6 FROM_MAXIMUM applies the coefficient to the maximum value. In the misconstruction that treats FROM_MTM as w11, 4 and w12 become 9, and in the misconstruction that is based on the minimum and typical values become 4/6/8 and 6/9/12, so that the w11 / w12 line of the expected output changes (the 20 line of w13 serves to verify the form of all arguments).
+- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): Apply each of the three factors to the maximum value and compare the delays selected by the minimum, typical and maximum settings. Scaling the original triple element by element would change the first two delays.
 
 ### SV2023-32.9-EXTRACT-SCALE-MINIMUM
 
@@ -84393,7 +84397,7 @@ Normative role: `definition`。
 
 ### SV2023-32.9-EXTRACT-SDF-ANNOTATE-SYNTAX
 
-`32.9` / `normal` / Execution confirmed
+`32.9` / `normal` / Test mapped; execution unconfirmed
 
 Sdf_annotate reads timing data for a design region and accepts filename followed by optional instance, config file, log file, min/typ/max selection, scale factors and scale type.
 
@@ -84401,11 +84405,11 @@ Acceptance criterion: Sdf_annotate reads timing data for a design region and acc
 
 Normative role: `definition`。
 
-- [test_sdf_scale_type_members.sv](../tests/ch32/test_sdf_scale_type_members.sv): Calls to w13 give all 7 arguments of SDF filename, module_instance config_file (empty configuration file), log_file mtm_spec scale_factors and scale_type, with delay 20 annoted. Other calls omit the last argument and config_file / log_file, and w14 omits the coefficient and becomes 5. Unannotated w0 retains specify delay 1. Distinguishing observation: 32.9 is defined by accepting $sdf_annotate as the omitted 6 argument after the filename in order to read the timing to the specified area. In the case of an incorrect implementation that does not accept the 7 argument format or an empty argument position, lines such as w13 are changed or cannot be executed, while in the case of an incorect implementation that mistakes the position of the arguments, lines such as 20 of w13 or 5 of w14 are changed, and in the case of an implementation that annotats to areas other than module_instance, lines such as w0 of 1 are changed.
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): Compare a call with all seven arguments against one omitting only the configuration file. Both must give the scaled maximum delay.
 
 ### SV2023-32.9-EXTRACT-SDF-CONFIG-FILE
 
-`32.9` / `normal` / Execution confirmed
+`32.9` / `normal` / Test mapped; execution unconfirmed
 
 Optional config-file character string selects detailed annotation configuration.
 
@@ -84413,7 +84417,7 @@ Acceptance criterion: Optional config-file character string selects detailed ann
 
 Normative role: `mandatory`。
 
-- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv) : compares, in 5 pairs, a call that leaves config_file out with the same call naming an empty configuration file that holds no directive: the default mtm_spec, MINIMUM, TYPICAL with scale factors, MAXIMUM with FROM_MINIMUM, and MAXIMUM with a log file. Each pair must get the same delay. For the pair with the default TOOL_CONTROL, it checks only that the value is a member of the triple and that the two are equal. § 32.9 does not define the grammar of the configuration file, so the part where the file selects detailed control cannot be checked by a portable test. That part is checked by tools/run_sdf_config_override.py, only on simulators that accept the reference syntax and only after a control passes (kirimasim-tests # 104). Distinguishing observation: An implementation that does not treat the configuration file argument as a position, or that changes the annotation for an empty configuration file, gives different values within a pair. Applies to simulators that accept an empty configuration file.
+- [test_sdf_empty_config_file_annotates_like_an_omitted_one.sv](../tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv): For tools that accept empty configuration files, compare six pairs of delays with that argument omitted and supplied. The last pair gives a delay of 20 even with all seven arguments, including the log file. A separate test checks overrides of configuration directives.
 
 ### SV2023-32.9-EXTRACT-SDF-FILENAME-TYPE
 
@@ -84602,7 +84606,7 @@ Normative role: `mandatory`。
 
 ### SV2023-33.3.1-EXTRACT-PATH-CURRENT
 
-`33.3.1` / `normal` / Execution confirmed
+`33.3.1` / `normal` / Test mapped; execution unconfirmed
 
 Library path token . denotes directory containing the current map.
 
@@ -84638,7 +84642,7 @@ Normative role: `definition`。
 
 ### SV2023-33.3.1-EXTRACT-PATH-ONE
 
-`33.3.1` / `normal` / Execution confirmed
+`33.3.1` / `normal` / Test mapped; execution unconfirmed
 
 Library path token ? denotes one character.
 
@@ -84650,7 +84654,7 @@ Normative role: `definition`。
 
 ### SV2023-33.3.1-EXTRACT-PATH-PARENT
 
-`33.3.1` / `normal` / Execution confirmed
+`33.3.1` / `normal` / Test mapped; execution unconfirmed
 
 Library path token .. denotes parent directory.
 
@@ -84675,7 +84679,7 @@ Unresolved interpretation: `kirimasim-tests#144` (mapping approval and section c
 
 ### SV2023-33.3.1.1-EXTRACT-MAP-CELLS-AVAILABLE
 
-`33.3.1.1` / `normal` / Execution confirmed
+`33.3.1.1` / `normal` / Test mapped; execution unconfirmed
 
 Uniquely mapped source cells become available for binding; an optional tool override may explicitly choose a library.
 
@@ -84699,7 +84703,7 @@ Normative role: `mandatory`。
 
 ### SV2023-33.3.1.1-EXTRACT-PATH-SPEC-PRIORITY
 
-`33.3.1.1` / `normal` / Execution confirmed
+`33.3.1.1` / `normal` / Test mapped; execution unconfirmed
 
 Potential path matches prefer explicit terminal filename, then wildcard filename, then directory specification.
 
@@ -84750,7 +84754,7 @@ Normative role: `mandatory`。
 
 ### SV2023-33.3.3-EXTRACT-SOURCE-CELL-MAPPING
 
-`33.3.3` / `normal` / Execution confirmed
+`33.3.3` / `normal` / Test mapped; execution unconfirmed
 
 Each parsed cell maps by its source filename against path specifications in every selected map file.
 
@@ -88214,7 +88218,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.4-EXTRACT-MULTIPLE-EXPORTS
 
-`35.4` / `error` / Execution confirmed
+`35.4` / `error` / Test mapped; execution unconfirmed
 
 Multiple exports with one explicit/implicit c_identifier are permitted only in different scopes with equivalent type signatures; the same scope cannot repeat that c_identifier.
 
@@ -88265,7 +88269,7 @@ Normative role: `definition`。
 
 ### SV2023-35.5.1-EXTRACT-FOREIGN-PRECONDITIONS
 
-`35.5.1` / `normal` / Execution confirmed
+`35.5.1` / `normal` / Test mapped; execution unconfirmed
 
 Foreign code must obey shared and pure/context-specific semantic restrictions; compilers need not verify them, and violating them yields unpredictable call effects.
 
@@ -88412,7 +88416,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.1.6-EXTRACT-CXX-BOUNDARY
 
-`35.5.1.6` / `error` / Execution confirmed
+`35.5.1.6` / `error` / Test mapped; execution unconfirmed
 
 C++ DPI implementations must obey C linkage at the boundary; exceptions must not escape any imported subroutine, and crossing into SV has undefined behavior.
 
@@ -88424,7 +88428,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-EXTERNAL-IO
 
-`35.5.2` / `normal` / Execution confirmed
+`35.5.2` / `normal` / Test mapped; execution unconfirmed
 
 A pure function must not directly or indirectly read/write environment, OS/program/process objects, shared memory, sockets or other external state.
 
@@ -88436,7 +88440,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-FILES
 
-`35.5.2` / `normal` / Execution confirmed
+`35.5.2` / `normal` / Test mapped; execution unconfirmed
 
 A pure function must not directly or indirectly perform file operations.
 
@@ -88460,7 +88464,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.2-EXTRACT-PURE-OPTIMIZATION
 
-`35.5.2` / `normal` / Execution confirmed
+`35.5.2` / `normal` / Test mapped; execution unconfirmed
 
 A simulator may eliminate unneeded pure calls or reuse prior results for identical input values.
 
@@ -88631,7 +88635,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.3-EXTRACT-OTHER-INTERFACE-ENABLE
 
-`35.5.3` / `normal` / Execution confirmed
+`35.5.3` / `normal` / Test mapped; execution unconfirmed
 
 context does not enable other simulator interfaces automatically: their implementation-defined enabling mechanism must still be used, and users supply/manage required handles and environment.
 
@@ -88643,7 +88647,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.3-EXTRACT-OTHER-INTERFACE-SCOPE
 
-`35.5.3` / `normal` / Execution confirmed
+`35.5.3` / `normal` / Test mapped; execution unconfirmed
 
 Scope APIs/export calls from non-DPI foreign interfaces require scope setup and have simulator-defined behavior outside the DPI specification.
 
@@ -88667,7 +88671,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.4-EXTRACT-ARRAY-FORMAL-NAME
 
-`35.5.4` / `error` / Execution confirmed
+`35.5.4` / `error` / Test mapped; execution unconfirmed
 
 In an import declaration, a formal argument name is required to separate the packed and the unpacked dimensions of an array formal, so an unnamed formal with an unpacked dimension after its data type is an error.
 
@@ -88763,7 +88767,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.4-EXTRACT-LINKAGE-NAME-ERROR
 
-`35.5.4` / `error` / Execution confirmed
+`35.5.4` / `error` / Test mapped; execution unconfirmed
 
 Explicit c_identifier or default SV name must obey C identifier syntax; invalid explicit or indirect linkage names cause an error.
 
@@ -88776,7 +88780,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.5.4-EXTRACT-LOCAL-IMPORT-UNIQUE
 
-`35.5.4` / `error` / Execution confirmed
+`35.5.4` / `error` / Test mapped; execution unconfirmed
 
 Multiple imported definitions of the same SV subroutine name in one scope are forbidden.
 
@@ -89441,7 +89445,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.7-EXTRACT-EXPORT-SCOPE
 
-`35.7` / `error` / Execution confirmed
+`35.7` / `error` / Test mapped; execution unconfirmed
 
 A foreign-callable SV function requires one export declaration in its definition scope; multiple exports of it in that scope are forbidden.
 
@@ -89478,7 +89482,7 @@ Normative role: `mandatory`。
 
 ### SV2023-35.7-EXTRACT-NO-CLASS-EXPORT
 
-`35.7` / `error` / Execution confirmed
+`35.7` / `error` / Test mapped; execution unconfirmed
 
 Class member functions cannot be exported; other SV functions may be exported subject to the other constraints.
 
@@ -89710,7 +89714,7 @@ Acceptance criterion: A user system task/function name must begin with $.
 
 Normative role: `mandatory`。
 
-- [test_36_extra_systf_name_dollar.sv](../tests/ch36/test_36_extra_systf_name_dollar.sv): 36.3 - EXTRACT-DOLLAR-PREFIX are observed by rejecting the design of the non-conformity test. The VPI application registers a user system task under the name vt_nodollar , which lacks the leading $ that 36.3 requires, and the design calls vt_nodollar as a system task. The call is rejected at the marked line: without the leading $ the name is not a syste Distinguishing observation: The condition of the requirement is stimulated in the new test and compared with the expected value derived from the standard.
+- [test_36_extra_systf_name_dollar.sv](../tests/ch36/test_36_extra_systf_name_dollar.sv): Register a system task name without its leading dollar sign. Accept rejection at registration or at the call site in the design.
 
 ### SV2023-36.3-EXTRACT-NAME-CASE
 
@@ -92112,7 +92116,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.3.5-EXTRACT-PROPERTY-EFFECT-ERROR
 
-`37.3.5` / `error` / Execution confirmed
+`37.3.5` / `error` / Test mapped; execution unconfirmed
 
 Requesting a property/relation is an error if the implementation cannot determine it without evaluating side effects; detection ability may vary among implementations.
 
@@ -92125,7 +92129,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.3.5-EXTRACT-PUT-INDEX-EFFECT-ERROR
 
-`37.3.5` / `error` / Execution confirmed
+`37.3.5` / `error` / Test mapped; execution unconfirmed
 
 vpi_put_value on any object whose index expression has side effects is an error.
 
@@ -105761,7 +105765,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-CALLBACK
 
-`37.43` / `error` / Execution confirmed
+`37.43` / `error` / Test mapped; execution unconfirmed
 
 Placing value-change callbacks on automatic variables is illegal.
 
@@ -105773,7 +105777,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-DELAY
 
-`37.43` / `error` / Execution confirmed
+`37.43` / `error` / Test mapped; execution unconfirmed
 
 Putting a delayed value on an automatic variable is illegal.
 
@@ -115030,7 +115034,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.34-EXTRACT-PUT-FORMAT-ERROR
 
-`38.34` / `error` / Execution confirmed
+`38.34` / `error` / Test mapped; execution unconfirmed
 
 vpiStringVal is illegal for a real variable or vpiRealFunc call; vpiStrengthVal is illegal for a vector update.
 
@@ -115038,7 +115042,7 @@ Acceptance criterion: vpiStringVal is illegal for a real variable or vpiRealFunc
 
 Normative role: `mandatory`。
 
-- [test_vpi_put_value_illegal_formats.sv](../tests/ch38/test_vpi_put_value_illegal_formats.sv): Check runtime diagnostics and error severity for writing a string to a real variable or real system function and for writing strength to a vector.
+- [test_vpi_put_value_illegal_formats.sv](../tests/ch38/test_vpi_put_value_illegal_formats.sv): Write strings to a real variable and a real function, and a strength to a vector. Check the error level immediately after each call.
 
 ### SV2023-38.34-EXTRACT-PUT-SCALED-TIME
 
@@ -116394,7 +116398,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-READWRITE-READONLY-ERROR
 
-`38.36.2` / `error` / Execution confirmed
+`38.36.2` / `error` / Test mapped; execution unconfirmed
 
 A zero-delay cbReadWriteSynch registration during read-only synchronization is an error and creates no callback.
 
@@ -116406,7 +116410,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-START-ZERO-DELAY-ERROR
 
-`38.36.2` / `error` / Execution confirmed
+`38.36.2` / `error` / Test mapped; execution unconfirmed
 
 A zero-delay cbAtStartOfSimTime after entering a time slice is an error with no callback, except when registered from another cbAtStartOfSimTime callback.
 
@@ -116414,7 +116418,7 @@ Acceptance criterion: A zero-delay cbAtStartOfSimTime after entering a time slic
 
 Normative role: `mandatory`。
 
-- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): Reject zero-delay start registration during read-write synchronization after the Active event and allow the same request inside a start callback.
+- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): At time zero an absolute time of zero and a zero delay coincide. Verify that registration succeeds at the start of the time step and fails during read/write synchronization.
 
 ### SV2023-38.36.2-EXTRACT-START-ZERO-DELAY-REENTRANT
 
@@ -116427,7 +116431,7 @@ Acceptance criterion: Registering zero-delay cbAtStartOfSimTime from such a call
 Normative role: `mandatory`。
 
 - [test_vpi_time_callback_reentrant.sv](../tests/ch38/test_vpi_time_callback_reentrant.sv): The cbAtStartOfSimTime callback at time 5 registers another cbAtStartOfSimTime with a time of 5, a delay of zero; the second callback also runs at time 5 in the same time slice. Distinguishing observation: If the registration were rejected or deferred to a later time, the register line would be 0 or the second callback would print another time.
-- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): Invoke the reentrant callback in the original time slice without deferring it to the next time.
+- [test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv](../tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv): A callback registered again in the start region at time zero must run in that same time step.
 
 ### SV2023-38.36.2-EXTRACT-TIME-CALLBACK-DELIVERY
 
@@ -116469,7 +116473,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-TIME-CALLBACK-STRUCTURE
 
-`38.36.2` / `error` / Execution confirmed
+`38.36.2` / `error` / Test mapped; execution unconfirmed
 
 Set a non-NULL time structure with scaled-real or simulation-time type and requested time/delay; suppressed-time type or NULL time causes an error. cbNextSimTime ignores the requested time value.
 
@@ -116545,7 +116549,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-TIME-CBREADONLYSYNCH
 
-`38.36.2` / `normal` / Execution confirmed
+`38.36.2` / `normal` / Test mapped; execution unconfirmed
 
 cbReadOnlySynch invokes its callback as read/write synchronization, but prohibit value writes or event scheduling before the next scheduled event.
 
@@ -116554,7 +116558,7 @@ Acceptance criterion: cbReadOnlySynch invokes its callback as read/write synchro
 Normative role: `mandatory`。
 
 - [test_vpi_readonly_callback_observes_latest_nonblocking_value.sv](../tests/ch38/test_vpi_readonly_callback_observes_latest_nonblocking_value.sv): The read-only callback observes the last nonblocking update in the same time slot.
-- [test_vpi_readonly_callback_rejects_immediate_write.sv](../tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv): An immediate write from the read-only callback is diagnosed and leaves the variable unchanged.
+- [test_vpi_readonly_callback_rejects_immediate_write.sv](../tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv): Attempt an immediate write from a read-only callback and check both the error indication and the unchanged value.
 - [test_vpi_readonly_callback_cannot_reschedule_current_timestep.sv](../tests/ch38/test_vpi_readonly_callback_cannot_reschedule_current_timestep.sv): A same-time read-write callback must be rejected and must never execute.
 
 ### SV2023-38.36.2-EXTRACT-TIME-CBREADWRITESYNCH
@@ -129142,7 +129146,7 @@ Acceptance criterion: The set_covergroup_expression at footnote 32 must satisfy 
 
 Normative role: `mandatory`。
 
-- [test_annex_set_expression_construction.sv](../tests/ch19/test_annex_set_expression_construction.sv): Pass the integral array by reference and check that the values at each construction determine the bins. Observe the array changes on a separate coverpoint and check the expression diagnostic for an associative array, an incompatible element type and identifiers declared within the covergroup.
+- [test_annex_set_expression_construction.sv](../tests/ch19/test_annex_set_expression_construction.sv): Pass the same array by value and by reference. Construct fixed bins from the copy and sample later changes through the reference. Check the diagnostics at the expression for associative arrays, incompatible element types and identifiers within the covergroup.
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-33
 
@@ -136159,7 +136163,7 @@ Normative role: `definition`。
 
 ### SV2023-H.2-EXTRACT-BINARY
 
-`H.2` / `normal` / Execution confirmed
+`H.2` / `normal` / Test mapped; execution unconfirmed
 
 DPI object code compiled for a platform works without recompilation in any compliant SV implementation on that platform.
 
@@ -136280,7 +136284,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.4-EXTRACT-PORTABLE
 
-`H.4` / `normal` / Execution confirmed
+`H.4` / `normal` / Test mapped; execution unconfirmed
 
 DPI application object code compiled on a platform must work with every SV simulator on that platform.
 
@@ -137323,7 +137327,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.9.3-EXTRACT-KEY-ADVICE
 
-`H.9.3` / `normal` / Execution confirmed
+`H.9.3` / `normal` / Test mapped; execution unconfirmed
 
 Static symbol addresses are recommended as keys; arbitrary integer keys are unsafe.
 
@@ -137397,7 +137401,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.9.3-EXTRACT-UNIQUE-KEY
 
-`H.9.3` / `normal` / Execution confirmed
+`H.9.3` / `normal` / Test mapped; execution unconfirmed
 
 Users requiring unique storage must ensure key uniqueness across all C code including unrelated libraries.
 
@@ -137434,7 +137438,7 @@ Normative role: `mandatory`。
 
 ### SV2023-H.9.5-EXTRACT-HANDLE-TYPES
 
-`H.9.5` / `normal` / Execution confirmed
+`H.9.5` / `normal` / Test mapped; execution unconfirmed
 
 No generic DPI/VPI equivalence is defined; vpiHandle and svOpenArrayHandle are not interchangeable.
 
@@ -140425,7 +140429,7 @@ Normative role: `mandatory`。
 
 ### SV2023-I.3-EXTRACT-PROTOTYPES
 
-`I.3` / `normal` / Execution confirmed
+`I.3` / `normal` / Test mapped; execution unconfirmed
 
 Under DPI_PROTOTYPES guard XXTERN combines DPI_EXTERN/DPI_DLLISPEC and EETERN combines DPI_EXTERN/DPI_DLLESPEC.
 
@@ -140644,7 +140648,7 @@ Normative role: `mandatory`。
 
 ### SV2023-J.2-EXTRACT-SCOPE
 
-`J.2` / `normal` / Execution confirmed
+`J.2` / `normal` / Test mapped; execution unconfirmed
 
 Annex J inclusion rules apply to DPI-included code independent of source language, not VPI inclusion.
 
@@ -153336,7 +153340,7 @@ Normative role: `definition`。
 
 ### SV2023-M.2-EXTRACT-RESERVED
 
-`M.2` / `normal` / Execution confirmed
+`M.2` / `normal` / Test mapped; execution unconfirmed
 
 sv_vpi_user.h reserves 600..999, with 600..749 model extensions,750..779 coverage,800..899 future use; different identifier categories may share numbers.
 

@@ -18,6 +18,7 @@ static PLI_INT32 reject_write(p_cb_data data)
     value.format = vpiIntVal;
     value.value.integer = 99;
     vpi_put_value(sample, &value, NULL, vpiNoDelay);
+    vpi_printf("write error=%d\n", vpi_chk_error(NULL) >= vpiError);
     return 0;
 }
 

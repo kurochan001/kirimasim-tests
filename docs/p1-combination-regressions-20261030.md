@@ -363,53 +363,55 @@ queue/動的配列とalways_comb、always @*、連続代入、always_latchを交
 
 - 版: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905。
 - 実行日時: 2026-11-11T16:54:16.474122+00:00。
-- 対象全件: pass=27, fail=0, known=61, unsupported=0, stale=0, not_run=0。
-- E01: 主観測に未達あり。known=2。
-- E02: 主観測に未達あり。known=2。
-- E03: 主観測すべて合格。pass=1。
-- E04: 主観測に未達あり。known=2。
-- E05: 主観測に未達あり。known=2。
-- E06: 主観測すべて合格。pass=2。
-- N01: 主観測に未達あり。known=2。
-- N02: 主観測に未達あり。known=4。
-- N03: 主観測に未達あり。known=4。
-- N04: 主観測に未達あり。known=2。
-- A01: 主観測すべて合格。pass=1。
-- A02: 主観測すべて合格。pass=3。
-- A03: 主観測すべて合格。pass=1。
-- A04: 主観測すべて合格。pass=4。
-- S01: 主観測に未達あり。known=8。
-- S02: 主観測に未達あり。pass=4, known=3。
-- F01: 主観測に未達あり。known=3。
-- F02: 主観測に未達あり。known=2。
-- H01: 主観測すべて合格。pass=8。
-- U01: 主観測に未達あり。known=18。
+- 対象全件: pass=0, fail=0, known=0, unsupported=0, stale=88, not_run=0。
+- 証跡の問題: ランナーの指紋が一致しません。
+- E01: 主観測に未達あり。stale=2。
+- E02: 主観測に未達あり。stale=2。
+- E03: 主観測に未達あり。stale=1。
+- E04: 主観測に未達あり。stale=2。
+- E05: 主観測に未達あり。stale=2。
+- E06: 主観測に未達あり。stale=2。
+- N01: 主観測に未達あり。stale=2。
+- N02: 主観測に未達あり。stale=4。
+- N03: 主観測に未達あり。stale=4。
+- N04: 主観測に未達あり。stale=2。
+- A01: 主観測に未達あり。stale=1。
+- A02: 主観測に未達あり。stale=3。
+- A03: 主観測に未達あり。stale=1。
+- A04: 主観測に未達あり。stale=4。
+- S01: 主観測に未達あり。stale=8。
+- S02: 主観測に未達あり。stale=7。
+- F01: 主観測に未達あり。stale=3。
+- F02: 主観測に未達あり。stale=2。
+- H01: 主観測に未達あり。stale=8。
+- U01: 主観測に未達あり。stale=18。
 
 ### coverage/combination-results/issue21-20261112-verilator5.052-seed73.json
 
 - 版: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905。
 - 実行日時: 2026-11-11T16:54:22.620520+00:00。
-- 対象全件: pass=27, fail=0, known=61, unsupported=0, stale=0, not_run=0。
-- E01: 主観測に未達あり。known=2。
-- E02: 主観測に未達あり。known=2。
-- E03: 主観測すべて合格。pass=1。
-- E04: 主観測に未達あり。known=2。
-- E05: 主観測に未達あり。known=2。
-- E06: 主観測すべて合格。pass=2。
-- N01: 主観測に未達あり。known=2。
-- N02: 主観測に未達あり。known=4。
-- N03: 主観測に未達あり。known=4。
-- N04: 主観測に未達あり。known=2。
-- A01: 主観測すべて合格。pass=1。
-- A02: 主観測すべて合格。pass=3。
-- A03: 主観測すべて合格。pass=1。
-- A04: 主観測すべて合格。pass=4。
-- S01: 主観測に未達あり。known=8。
-- S02: 主観測に未達あり。pass=4, known=3。
-- F01: 主観測に未達あり。known=3。
-- F02: 主観測に未達あり。known=2。
-- H01: 主観測すべて合格。pass=8。
-- U01: 主観測に未達あり。known=18。
+- 対象全件: pass=0, fail=0, known=0, unsupported=0, stale=88, not_run=0。
+- 証跡の問題: ランナーの指紋が一致しません。
+- E01: 主観測に未達あり。stale=2。
+- E02: 主観測に未達あり。stale=2。
+- E03: 主観測に未達あり。stale=1。
+- E04: 主観測に未達あり。stale=2。
+- E05: 主観測に未達あり。stale=2。
+- E06: 主観測に未達あり。stale=2。
+- N01: 主観測に未達あり。stale=2。
+- N02: 主観測に未達あり。stale=4。
+- N03: 主観測に未達あり。stale=4。
+- N04: 主観測に未達あり。stale=2。
+- A01: 主観測に未達あり。stale=1。
+- A02: 主観測に未達あり。stale=3。
+- A03: 主観測に未達あり。stale=1。
+- A04: 主観測に未達あり。stale=4。
+- S01: 主観測に未達あり。stale=8。
+- S02: 主観測に未達あり。stale=7。
+- F01: 主観測に未達あり。stale=3。
+- F02: 主観測に未達あり。stale=2。
+- H01: 主観測に未達あり。stale=8。
+- U01: 主観測に未達あり。stale=18。
 
 ### coverage/combination-results/issue21-20261216-kirimasim-1980a56b.json
 

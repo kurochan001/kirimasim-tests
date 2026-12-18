@@ -388,6 +388,31 @@ def runtime_diagnostic_witness(fields: dict[str, str]) -> bool:
     return simulation_output_witness(fields) and bool(fields.get("expected_stderr_regex"))
 
 
+def vpi_error_witness(fields: dict[str, str], check: dict) -> bool:
+    """An application checks the VPI error level and reports it on stdout."""
+    if (not simulation_output_witness(fields) or fields.get("expected_stderr_regex")
+            or not fields.get("vpi_c", "").startswith("@")
+            or not fields["expected_stdout"].startswith("@")):
+        return False
+    parent = Path(check["test"]).parent
+    source = str(parent / fields["vpi_c"][1:])
+    expected = str(parent / fields["expected_stdout"][1:])
+    anchors = check.get("evidence", [])
+    # Only reviewed anchors in the actual fixture and expectation count.
+    # validate() also checks their text against the fingerprinted files.
+    reads_error = any(a["file"] == source and re.search(
+        r"vpi_chk_error\([^)]*\) >= vpiError", a["contains"]) for a in anchors)
+    reports_error = any(a["file"] == expected and re.search(
+        r"\berror(?:=|: | )1\b", a["contains"]) for a in anchors)
+    # Property and relation queries may also return a correct result without
+    # evaluating the expression. Require evidence for that branch as well.
+    checks_decision = (any(a["file"] == source and "error || " in a["contains"]
+                           for a in anchors)
+                       and any(a["file"] == expected and "decision=1 untouched=1 value=1 once=1"
+                               in a["contains"] for a in anchors))
+    return reads_error and (reports_error or checks_decision)
+
+
 def undefined_input_requirement(checker, rid: str) -> bool:
     """An explicit checker scope for a prohibited input with optional diagnosis."""
     return rid in getattr(checker, "UNDEFINED_INPUT_REQUIREMENTS", ())
@@ -459,7 +484,8 @@ def validate(inventory: dict, registry: dict) -> tuple[dict, list]:
                         and (simulation_output_witness(fields)
                              or profile == run_verilator_libmap.PROFILE and rejected_design),
                         f"unsupported evidence profile: {rid}")
-            runtime_error = r["kind"] == "error" and runtime_diagnostic_witness(fields)
+            vpi_error = r["kind"] == "error" and vpi_error_witness(fields, c)
+            runtime_error = r["kind"] == "error" and (runtime_diagnostic_witness(fields) or vpi_error)
             profile_anchor = None
             if r["kind"] == "error" and rid in getattr(checker, "DIAGNOSTIC_REQUIREMENTS", ()):
                 profile_anchor = checker.DIAGNOSTIC_ANCHOR
@@ -502,7 +528,7 @@ def validate(inventory: dict, registry: dict) -> tuple[dict, list]:
                         a["file"] == checker.CHECKER and profile_anchor in a["contains"] for a in anchors
                     )
                 elif runtime_error:
-                    checked_oracle = not diagnostic_only and output_anchor and diagnostic_anchor
+                    checked_oracle = not diagnostic_only and output_anchor and (diagnostic_anchor or vpi_error)
                 else:
                     checked_oracle = diagnostic_anchor if diagnostic_only else output_anchor
             require(checked_oracle,
@@ -667,6 +693,7 @@ def execution(rows: list, result_paths: list[Path]) -> tuple[dict, list]:
                 # recorded with 5.052 only with a 5.052 run.
                 fields = suite_results.header(test) if r["kind"] == "error" else {}
                 positive_witness = (runtime_diagnostic_witness(fields)
+                                    or vpi_error_witness(fields, c)
                                     or undefined_input_requirement(checker, r["id"])
                                     or (r.get("check_groups") and simulation_output_witness(fields)))
                 if r["kind"] == "error" and not positive_witness:

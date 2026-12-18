@@ -12996,8 +12996,8 @@
     },
     {
       "test": "tests/ch19/test_cg_bins_with_set_expr.sv",
-      "inputs_sha256": "abf11c59dd02cb6bc96edfad13725589d5a49a9e863c0775757775e2f7cdee08",
-      "reviewed_on": "2026-10-23",
+      "inputs_sha256": "e802b6772eb097c045c242aabd1ee4cc30c3f538bf4bd12b23345f631ff44f01",
+      "reviewed_on": "2026-12-18",
       "reviewer": "Codex (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
@@ -13020,14 +13020,18 @@
           "requirement_ids": [
             "SV2023-19.5-EXTRACT-GROUP-EXPRESSION-VARIABLES"
           ],
-          "disposition": "oracle_issue",
-          "explanation": "M74: set_covergroup_expressionもcovergroup_expressionであり、19.5は許可変数を定数式/適格なenclosing-class定数/non-ref covergroup引数に限定する。このcaseのbins picked[]=valsはmoduleの可変queueを直接参照する。単にnew後の変更を無視する正常値oracleとして承認せず、引数として渡す等の合法性整理が必要。",
-          "reviewed_on": "2026-10-23",
+          "disposition": "partial_observation",
+          "explanation": "構築時の入力引数から集合を作る正常例だけを扱い、参照引数を使った違反例までは検査しない。",
+          "reviewed_on": "2026-12-18",
           "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch19/test_cg_bins_with_set_expr.sv",
-              "contains": "bins picked[] = vals;"
+              "contains": "covergroup cg(input int choices[$]);"
+            },
+            {
+              "file": "tests/ch19/test_cg_bins_with_set_expr.sv",
+              "contains": "bins picked[] = choices;"
             }
           ]
         },
@@ -48948,9 +48952,9 @@
     },
     {
       "test": "tests/ch32/test_sdf_scale_type_members.sv",
-      "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
+      "reviewed_on": "2026-12-18",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -48958,9 +48962,9 @@
             "SV2023-32.9-EXTRACT-SDF-CONFIG-FILE"
           ],
           "disposition": "partial_observation",
-          "explanation": "config_file 引数に空でないファイル名を渡す例はあるが、中身が空で注釈設定を変える効果が出力に現れず、受理だけを観測している。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "explanation": "倍率を検査するため設定ファイルを省略する。名前付きの設定ファイルは専用のテストで検査する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -48988,9 +48992,9 @@
             "SV2023-32.9-EXTRACT-SDF-SCALE-TYPE"
           ],
           "disposition": "partial_observation",
-          "explanation": "FROM_MTM/MINIMUM/TYPICAL/MAXIMUM の選択は観測するが、config file は空で SCALE_TYPE を上書きする条件を刺激しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "explanation": "基準値の選択を比較する。設定ファイルの指示を上書きする条件は扱わない。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -56240,9 +56244,9 @@
     },
     {
       "test": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv",
-      "inputs_sha256": "18caa4ae9c9a3c0dcb727329a945c3358837cb36a4ed3f3a5c1ede2f1f676c32",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
+      "inputs_sha256": "50f89a12dc1056610dd4b4132c679d67a76622808a2937beefa775e69b4ffdb5",
+      "reviewed_on": "2026-12-18",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
         {
@@ -56250,17 +56254,21 @@
             "SV2023-38.36.2-EXTRACT-TIME-CBREADONLYSYNCH"
           ],
           "disposition": "partial_observation",
-          "explanation": "読み取り専用のコールバックから値を書こうとする試みについて診断と変数の値を確認する。イベントの再スケジュールは検証しない。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "explanation": "即時書き込みのエラーと変数の値を確認する。イベントの再スケジュールは別のテストで扱う。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv",
-              "contains": ":expected_stderr_regex: (?i:\\b(?:put|write)\\b[^\\n]*\\bread[ -]?only\\b|\\bread[ -]?only\\b[^\\n]*\\b(?:put|write)\\b)"
+              "contains": "initial #3 $display"
             },
             {
-              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv",
-              "contains": "initial #3 $display"
+              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.c",
+              "contains": "vpi_chk_error(NULL) >= vpiError"
+            },
+            {
+              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.expected",
+              "contains": "write error=1"
             }
           ]
         }
@@ -58567,9 +58575,9 @@
     },
     {
       "test": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
-      "inputs_sha256": "2c1949fea60dd64fec5cfc10f2dd22dd0eb54284db8248fb9327dfb7f1191076",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
+      "inputs_sha256": "b9491cc2e193bedcd54c03e1beab5520629e0670e5ac17e0570b805a812b10b1",
+      "reviewed_on": "2026-12-18",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
         {
@@ -58577,9 +58585,9 @@
             "SV2023-21.4.2-EXTRACT-ENUM-LOAD"
           ],
           "disposition": "partial_observation",
-          "explanation": "幅を超える語を有効な二語の間に置きエラーを求める。タスクから戻る場合は最初の語を読み込み、範囲外の語より後が書き込まれないことも調べる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "explanation": "範囲外の語に対する診断を求め、終了時に最初の語だけが格納されているかを確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
@@ -58588,6 +58596,10 @@
             {
               "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
               "contains": "words[0] == FIRST, words[2] == KEEP, words[2] == LATER);"
+            },
+            {
+              "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
+              "contains": "final begin"
             }
           ]
         }
@@ -58595,9 +58607,9 @@
     },
     {
       "test": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
-      "inputs_sha256": "48884cdbb27d61fc59cc531d7334ec3960b75922b5e37ec64f8e56f856444046",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
+      "inputs_sha256": "e744a8fd3290907ef2fb3551a7e4e23a445d8ae05e899f020534a7a35c619e88",
+      "reviewed_on": "2026-12-18",
+      "reviewer": "Codex (AI); not an independent human review",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
         {
@@ -58605,9 +58617,9 @@
             "SV2023-21.4.2-EXTRACT-ENUM-LOAD"
           ],
           "disposition": "partial_observation",
-          "explanation": "幅を超える語を有効な二語の間に置きエラーを求める。タスクから戻る場合は最初の語を読み込み、範囲外の語より後が書き込まれないことも調べる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "explanation": "範囲外の語に対する診断を求め、終了時に最初の語だけが格納されているかを確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
@@ -58616,6 +58628,10 @@
             {
               "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
               "contains": "words[0] == FIRST, words[2] == KEEP, words[2] == LATER);"
+            },
+            {
+              "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
+              "contains": "final begin"
             }
           ]
         }

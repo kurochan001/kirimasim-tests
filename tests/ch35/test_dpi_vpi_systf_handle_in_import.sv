@@ -30,8 +30,7 @@
 // call from an import would print 1 on the first two lines, and one that
 // treated the import as a system task would print 0 on the last.
 //
-// The file test_dpi_vpi_systf_handle_in_import_vpi.c is empty; it is named
-// in :vpi_c: so that tools/run_verilator.py builds the model with VPI.
+// The :vpi_c: file supplies a terminated startup list with no callbacks.
 // Icarus Verilog 13.0 has no DPI.
 
 module test_dpi_vpi_systf_handle_in_import;

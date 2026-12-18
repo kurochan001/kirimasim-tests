@@ -1,5 +1,4 @@
 #include <stddef.h>
-#include <stdio.h>
 #include "vpi_user.h"
 
 #ifdef __cplusplus
@@ -11,16 +10,6 @@ static PLI_INT32 callback(p_cb_data data)
     (void)data;
     vpi_printf("unexpected callback");
     return 0;
-}
-
-static int report_error(const char *operation)
-{
-    s_vpi_error_info info = {0};
-    if (vpi_chk_error(&info) < vpiError)
-        return 0;
-    if (info.message != NULL)
-        fprintf(stderr, "%s error: %s\n", operation, (const char *)info.message);
-    return 1;
 }
 
 static PLI_INT32 check_variable(PLI_BYTE8 *user_data)
@@ -59,7 +48,7 @@ static PLI_INT32 check_variable(PLI_BYTE8 *user_data)
 
     request.obj = automatic_var;
     registered = vpi_register_cb(&request);
-    callback_error = report_error("callback");
+    callback_error = vpi_chk_error(NULL) >= vpiError;
     vpi_printf("frame %d automatic callback=%d error=%d\n",
                frame, registered != NULL, callback_error);
 
@@ -68,7 +57,7 @@ static PLI_INT32 check_variable(PLI_BYTE8 *user_data)
     value.value.integer = 900 + frame;
     scheduled = vpi_put_value(automatic_var, &value, &write_time,
                               vpiPureTransportDelay | vpiReturnEvent);
-    delay_error = report_error("delay");
+    delay_error = vpi_chk_error(NULL) >= vpiError;
     vpi_printf("frame %d scheduled=%d error=%d\n", frame, scheduled != NULL, delay_error);
 
     value.value.integer = 60 + frame;

@@ -34,7 +34,7 @@ module test_cg_bin_syntax_all_forms;
   bit en;
   byte setvals[3] = '{1, 2, 3};
 
-  covergroup cg;
+  covergroup cg(input byte choices[3]);
     int typed: coverpoint v {
       bins one = {[0:3]};
     }
@@ -51,7 +51,7 @@ module test_cg_bin_syntax_all_forms;
       option.weight = 3;
     }
     fromset: coverpoint w {
-      bins chosen = setvals;
+      bins chosen = choices;
     }
     seq: coverpoint w {
       bins ts[] = (4 => 5);
@@ -60,11 +60,12 @@ module test_cg_bin_syntax_all_forms;
     cx: cross lab, fromset;
   endgroup
 
-  cg g = new;
+  cg g;
 
   initial begin
     int t[5];
     int c[5];
+    g = new(setvals);
     void'(g.typed.get_inst_coverage(c[0], t[0]));
     void'(g.lab.get_inst_coverage(c[1], t[1]));
     void'(g.fromset.get_inst_coverage(c[2], t[2]));

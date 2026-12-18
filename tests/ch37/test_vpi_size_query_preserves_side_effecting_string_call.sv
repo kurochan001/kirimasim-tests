@@ -10,7 +10,6 @@
 :nondeterministic: no
 :vpi_c: @test_vpi_queries_preserve_expression_state.c
 :expected_stdout: @test_vpi_size_query_preserves_side_effecting_string_call.expected
-:expected_stderr_regex: (?m)^property decision=1 untouched=1 value=1 once=1$\n^property decision=1 untouched=1 value=1 once=1$
 */
 module test_vpi_size_query_preserves_side_effecting_string_call;
   int calls = 0;

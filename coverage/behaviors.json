@@ -210080,9 +210080,9 @@
         {
           "test": "tests/ch19/test_cg_bin_syntax_all_forms.sv",
           "observation": "One covergroup uses a typed and labeled coverpoint with an iff, value bins of a range list with $ and of a wildcard, bins[], bins[N], a transition bin, a default bin, ignore_bins, illegal_bins and a coverage option, a bin of a set expression and a default sequence. Before any sample the bins are 1 for the typed point, 8 for the point that has all the forms, 1 for the set-expression point, 1 for the transition point and 8 for the cross of the first two. 区別: A form that the tool did not accept would make the design illegal, and a form that created another number of bins would change one of these counts; counting the default bin, ignore_bins or illegal_bins would make the second count larger than 8.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "2a2f5f332f0341da1e4193d3f2e00ace17e76ed5f8ef0bf89739efbcf82c1393",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "4d489482c91fee04d8d540024cecfd75b0b48d238cb25a442038af427b3b4648",
           "evidence": [
             {
               "file": "tests/ch19/test_cg_bin_syntax_all_forms.sv",
@@ -210091,6 +210091,14 @@
             {
               "file": "tests/ch19/test_cg_bin_syntax_all_forms.expected",
               "contains": "bins: typed 1 lab 8 fromset 1 seq 1 cross 8"
+            },
+            {
+              "file": "tests/ch19/test_cg_bin_syntax_all_forms.sv",
+              "contains": "covergroup cg(input byte choices[3]);"
+            },
+            {
+              "file": "tests/ch19/test_cg_bin_syntax_all_forms.sv",
+              "contains": "bins chosen = choices;"
             }
           ]
         }
@@ -211324,10 +211332,10 @@
       "checks": [
         {
           "test": "tests/ch19/test_cg_with_construction_freezes_filter.sv",
-          "observation": "ceiling=5で構築した後2へ変更し、0..5の全候補をfresh instanceで個別に採取して0..4だけが50%、5は0を観測する。さらに同一instanceへ2,1,4を採取しfilter-firstの50,100,100とdistribute-firstの50,50,100を区別する。 区別: 19.5.1.1 B011の構築時評価と両分配順序を一つの正常系で観測する。sample時にwithを再評価すると2..4が0になり、全候補へ適用しない誤実装も個別採取行を変える。distribute_firstを無視するとsample=1のdistributeが100になり、逆に常に分配先行ならfilterが50になる。",
-          "reviewed_on": "2026-11-20",
-          "reviewer": "Codex:GPT-6 (AI); not an independent human review",
-          "inputs_sha256": "292bb886519d2ad999807f15990ed5b7cc5115f41a7f7f24249e673918f49d19",
+          "observation": "しきい値を値渡しで渡し、構築後に呼び出し側の値を変えてから各候補を個別に採取する。分配と絞り込みの順序を変えると二回目の採取で二つのインスタンスの網羅率が分かれる。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2c1909fa3f93103e5a4c4cc5de8063e1de09445766803974bcb26262e4555bd8",
           "evidence": [
             {
               "file": "tests/ch19/test_cg_with_construction_freezes_filter.sv",
@@ -211352,6 +211360,14 @@
             {
               "file": "tests/ch19/test_cg_with_construction_freezes_filter.expected",
               "contains": "isolated=5 filter=0 distribute=0"
+            },
+            {
+              "file": "tests/ch19/test_cg_with_construction_freezes_filter.sv",
+              "contains": "gf = new(ceiling);"
+            },
+            {
+              "file": "tests/ch19/test_cg_with_construction_freezes_filter.sv",
+              "contains": "bins selected[2] = {[0:5]} with (item < limit);"
             }
           ]
         }
@@ -245134,9 +245150,9 @@
         {
           "test": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
           "observation": "二進メモリファイルで有効な列挙値を読み込み、基底型の範囲を越える値でエラーが出て後続の要素が読み込まれないことを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "48884cdbb27d61fc59cc531d7334ec3960b75922b5e37ec64f8e56f856444046",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "e744a8fd3290907ef2fb3551a7e4e23a445d8ae05e899f020534a7a35c619e88",
           "evidence": [
             {
               "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
@@ -245149,15 +245165,23 @@
             {
               "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.expected",
               "contains": "first="
+            },
+            {
+              "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
+              "contains": "final begin"
+            },
+            {
+              "file": "tests/ch21/test_readmemb_stops_after_enum_value_beyond_base_range.sv",
+              "contains": "if (words[1] != KEEP)"
             }
           ]
         },
         {
           "test": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
           "observation": "十六進メモリファイルで有効な列挙値を読み込み、基底型の範囲を越える値でエラーが出て後続の要素が読み込まれないことを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "2c1949fea60dd64fec5cfc10f2dd22dd0eb54284db8248fb9327dfb7f1191076",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "b9491cc2e193bedcd54c03e1beab5520629e0670e5ac17e0570b805a812b10b1",
           "evidence": [
             {
               "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
@@ -245170,6 +245194,14 @@
             {
               "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.expected",
               "contains": "first="
+            },
+            {
+              "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
+              "contains": "final begin"
+            },
+            {
+              "file": "tests/ch21/test_readmemh_stops_after_enum_value_beyond_base_range.sv",
+              "contains": "if (words[1] != KEEP)"
             }
           ]
         }
@@ -359232,10 +359264,10 @@
       "checks": [
         {
           "test": "tests/ch32/test_sdf_scale_type_members.sv",
-          "observation": "SDFの三つ組 (2:3:5) を係数 \"2.0:3.0:4.0\" と scale_type \"FROM_MAXIMUM\" で w11/w12/w13 に注釈し、MINIMUM/TYPICAL/MAXIMUM で選んだ遅延が .expected でそれぞれ 10, 15, 20（最大値 5 に各係数を掛けた値）になる。 区別: 32.9 表32-6 の FROM_MAXIMUM は係数を最大値に適用する。FROM_MTM として扱う誤実装では w11 が 4、w12 が 9 になり、最小値や典型値を基にする誤実装では 4/6/8 や 6/9/12 になるので、期待出力の w11/w12 行が変わる（w13 の 20 は全引数形式の確認を兼ねる）。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "observation": "最大値を基準に三つの係数を掛け、最小値、標準値、最大値の順に遅延が変わることを確認する。元の三つ組を個別に拡大すると最初の二つの遅延が変わる。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -359255,7 +359287,7 @@
             },
             {
               "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w13, MAXIMUM, FROM_MAXIMUM, all arguments: 20"
+              "contains": "w13, MAXIMUM, FROM_MAXIMUM, log file: 20"
             }
           ]
         }
@@ -359281,9 +359313,9 @@
         {
           "test": "tests/ch32/test_sdf_scale_type_members.sv",
           "observation": "SDFの三つ組 (2:3:5) を係数 \"2.0:3.0:4.0\" と scale_type \"FROM_MINIMUM\" で w5/w6/w7 に注釈し、mtm_spec の MINIMUM/TYPICAL/MAXIMUM で選んだ遅延が .expected でそれぞれ 4, 6, 8（最小値 2 に各係数を掛けた値）になる。 区別: 32.9 表32-6 の FROM_MINIMUM は係数を最小値に適用する。scale_type を無視して既定の FROM_MTM として扱う誤実装では w6 が 9、w7 が 20 になり、基にする値を取り違える誤実装（最大値や典型値を使う）では w5〜w7 が 10/15/20 や 6/9/12 になるので、期待出力の3行が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -359329,9 +359361,9 @@
         {
           "test": "tests/ch32/test_sdf_scale_type_members.sv",
           "observation": "scale_type を省略した w1/w2/w3 は係数 \"2.0:3.0:4.0\" で MINIMUM/TYPICAL/MAXIMUM が 4, 9, 20（2*2, 3*3, 5*4）になり、scale_type \"FROM_MTM\" を明示した w4（MINIMUM）も 4 になる。 区別: 32.9 表32-6 は FROM_MTM を既定とし、最小・典型・最大の各値にそれぞれ対応する係数を掛ける。既定を別の scale_type にした誤実装では w1〜w3 が 4/6/8 や 10/15/20 などに変わり、係数の対応を取り違える誤実装（最小値に最大用の係数など）では w1 が 8、w3 が 10 などに変わる。FROM_MTM 指定を無視・誤解釈すれば w4 も変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -359381,9 +359413,9 @@
         {
           "test": "tests/ch32/test_sdf_scale_type_members.sv",
           "observation": "SDFの三つ組 (2:3:5) を係数 \"2.0:3.0:4.0\" と scale_type \"FROM_TYPICAL\" で w8/w9/w10 に注釈し、MINIMUM/TYPICAL/MAXIMUM で選んだ遅延が .expected でそれぞれ 6, 9, 12（典型値 3 に各係数を掛けた値）になる。 区別: 32.9 表32-6 の FROM_TYPICAL は係数を典型値に適用する。FROM_MTM として扱う誤実装では w8 が 4、w10 が 20 になり、最小値や最大値を基にする誤実装では 4/6/8 や 10/15/20 になるので、期待出力の3行が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -359427,35 +359459,31 @@
       "modality": "definition",
       "checks": [
         {
-          "test": "tests/ch32/test_sdf_scale_type_members.sv",
-          "observation": "w13 への呼び出しは SDF ファイル名・module_instance・config_file（空の設定ファイル）・log_file・mtm_spec・scale_factors・scale_type の7引数すべてを与え、遅延 20 が注釈される。他の呼び出しは後ろの引数や config_file/log_file を省略し、w14 は係数を省略して 5 になる。注釈しない w0 は specify の遅延 1 のままである。 区別: 32.9 は $sdf_annotate がファイル名の後に省略可能な6引数を順に受け付け、指定した領域へタイミングを読み込むと定める。7引数形式や空の引数位置を受け付けない誤実装では w13 などの行が変わるか実行できず、引数の位置を取り違える誤実装では w13 の 20 や w14 の 5 が変わり、module_instance 以外の領域へも注釈する誤実装では w0 の 1 が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+          "observation": "七引数すべてを指定した呼び出しと設定ファイルだけを省略した呼び出しを比較し、どちらも最大値に倍率を掛けた遅延になることを確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678",
           "evidence": [
             {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "$sdf_annotate(\"test_sdf_scale_type_members.sdf\", w13, \"test_sdf_scale_type_members.cfg\","
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "$sdf_annotate(\"empty_config.sdf\", w0);"
             },
             {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "\"test_sdf_scale_type_members.log\", \"MAXIMUM\", \"2.0:3.0:4.0\", \"FROM_MAXIMUM\");"
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "$sdf_annotate(\"empty_config.sdf\", w10, , \"scaled_omitted.log\","
             },
             {
-              "file": "tests/ch32/test_sdf_scale_type_members.sv",
-              "contains": "$sdf_annotate(\"test_sdf_scale_type_members.sdf\", w14, , , \"MAXIMUM\");"
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "$sdf_annotate(\"empty_config.sdf\", w11, \"empty_config.cfg\", \"scaled_named.log\","
             },
             {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w0, not annotated: 1"
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "\"MAXIMUM\", \"2.0:3.0:4.0\", \"FROM_MAXIMUM\");"
             },
             {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w13, MAXIMUM, FROM_MAXIMUM, all arguments: 20"
-            },
-            {
-              "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w14, MAXIMUM, default factors: 5"
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "MAXIMUM, FROM_MAXIMUM, log file: omitted 20, empty file 20"
             }
           ]
         }
@@ -359481,10 +359509,10 @@
       "checks": [
         {
           "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
-          "observation": "config_file を省略した呼出しと、指定を一つも書かない空の設定ファイルを名指した同じ呼出しを、既定の mtm_spec、MINIMUM、倍率付きの TYPICAL、FROM_MINIMUM 付きの MAXIMUM、ログファイル付きの MAXIMUM の5組で比べ、同じ遅延になることを確かめる。既定の TOOL_CONTROL の組は、値が三つ組のいずれかで、二つが等しいことだけを見る。§32.9 は設定ファイルの書式を定めていないため、設定ファイルが詳細な制御を選ぶ部分は、移植可能なテストでは確かめられない。その部分は参考の書式を受け付けるシミュレータに限り、対照を通してから tools/run_sdf_config_override.py で検査する（kirimasim-tests#104）。 区別: 設定ファイルの引数を位置として扱わない実装や、空の設定ファイルで注釈を変える実装では、組の値が食い違う。 空の設定ファイルを受け付けるシミュレータを対象とする。",
-          "reviewed_on": "2026-12-16",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "dcf38e626a4d08c7d1fbd7013e85678231d3c5ad420f66f08ccc790ae2ad2202",
+          "observation": "空の設定ファイルを受け付ける処理系で、設定ファイルを省略した場合と指定した場合の遅延を六組で比較する。最後の組ではログファイルを含む全七引数を指定しても遅延が20になる。設定ファイル内の指示による上書きは別に検査する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
@@ -359505,6 +359533,18 @@
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
               "contains": "MAXIMUM, log file: omitted 5, empty file 5"
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "$sdf_annotate(\"empty_config.sdf\", w11, \"empty_config.cfg\", \"scaled_named.log\","
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
+              "contains": "\"MAXIMUM\", \"2.0:3.0:4.0\", \"FROM_MAXIMUM\");"
+            },
+            {
+              "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.expected",
+              "contains": "MAXIMUM, FROM_MAXIMUM, log file: omitted 20, empty file 20"
             }
           ]
         }
@@ -359694,9 +359734,9 @@
         {
           "test": "tests/ch32/test_sdf_scale_type_members.sv",
           "observation": "異なる三つの倍率を最小、標準、最大の値へ独立に適用する結果を確かめる。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -359744,9 +359784,9 @@
         {
           "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
           "observation": "空の設定ファイルを名指した呼出しでも、引数の倍率 2.0:3.0:4.0 が TYPICAL の 3 に掛かって 9 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の引数を捨てる実装では、9 と 3 が並ぶ。 空の設定ファイルを受け付けるシミュレータを対象とする。",
-          "reviewed_on": "2026-12-16",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "dcf38e626a4d08c7d1fbd7013e85678231d3c5ad420f66f08ccc790ae2ad2202",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
@@ -359793,9 +359833,9 @@
         {
           "test": "tests/ch32/test_sdf_scale_type_members.sv",
           "observation": "最小、標準、最大の各選択について四通りの基準値の決め方を比較する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "cd4c7556f81151413b2792a433132344b7f2067bc7383fc12dee4a7ba2077c70",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_scale_type_members.sv",
@@ -359819,16 +359859,16 @@
             },
             {
               "file": "tests/ch32/test_sdf_scale_type_members.expected",
-              "contains": "w13, MAXIMUM, FROM_MAXIMUM, all arguments: 20"
+              "contains": "w13, MAXIMUM, FROM_MAXIMUM, log file: 20"
             }
           ]
         },
         {
           "test": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
           "observation": "空の設定ファイルを名指した呼出しでも、引数の FROM_MINIMUM が最小値 2 に MAXIMUM の倍率 4 を掛けて 8 になり、省略した呼出しと同じになる。 区別: 設定ファイルを名指すと倍率の種類の引数を捨てる実装では、8 と 20 が並ぶ。 空の設定ファイルを受け付けるシミュレータを対象とする。",
-          "reviewed_on": "2026-12-16",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "dcf38e626a4d08c7d1fbd7013e85678231d3c5ad420f66f08ccc790ae2ad2202",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678",
           "evidence": [
             {
               "file": "tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv",
@@ -383779,9 +383819,9 @@
         {
           "test": "tests/ch35/test_35_extra_H_9_5_vpi_printf.sv",
           "observation": "実行で35.5.1.3-EXTRACT-NONCONTEXT-APIを観測する。A noncontext import calls vpi_printf and vpi_flush, which H.9.5 lists as the VPI routines that may safely be called without DPI context, and the expected output shows the text. This observes the expressly safe exception to the rule that noncontext VPI calls ar 区別: 既存テストの再利用で要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "88b8c0b436db266f9b50e394e6cfca3419148f150020472d9d3eaa8ce020294d",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "faf088e8a1d14a0c2ed712be24ea8f0e770731cd23ead1b41b9eb1124e4d11ef",
           "evidence": [
             {
               "file": "tests/ch35/test_35_extra_H_9_5_vpi_printf.sv",
@@ -385199,10 +385239,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_dpi_context_requires_separate_vpi_activation.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
+          "reviewer": "Codex (AI); not an independent human review",
+          "reviewed_on": "2026-12-18",
           "observation": "同じDPIコンテキストの対照でスコープが有効なことを確認する。VPIを有効にすると参照ハンドルを取得して値を読み、解放する。VPIを無効にすると関連する三つのシンボルが未解決になる。",
-          "inputs_sha256": "bb890f2d7c8be3b06c493e33fa5f5a2745dc03276d5f370025a7dbb103acdf83",
+          "inputs_sha256": "22ca66637964fbead9bcdb016b90de3af0c9c347bf4c4e695e9dd7c6da0a7c69",
           "evidence_profile": "verilator-vpi-dpi-bridge",
           "evidence": [
             {
@@ -385354,9 +385394,9 @@
         {
           "test": "tests/ch35/test_35_extra_H_9_5_vpi_printf.sv",
           "observation": "実行で35.5.3-EXTRACT-SAFE-CONTEXT-APISを観測する。A noncontext import calls vpi_printf and vpi_flush, two of the H.9.5 routines that do not access the model, and the text reaches standard output. The same call shows the safe H.9.5 subset that 35.5.3 permits a noncontext import to use. The model is built with 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "88b8c0b436db266f9b50e394e6cfca3419148f150020472d9d3eaa8ce020294d",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "faf088e8a1d14a0c2ed712be24ea8f0e770731cd23ead1b41b9eb1124e4d11ef",
           "evidence": [
             {
               "file": "tests/ch35/test_35_extra_H_9_5_vpi_printf.sv",
@@ -389568,10 +389608,10 @@
       "checks": [
         {
           "test": "tests/ch36/test_36_extra_systf_name_dollar.sv",
-          "observation": "違法系の設計を拒否で36.3-EXTRACT-DOLLAR-PREFIXを観測する。The VPI application registers a user system task under the name vt_nodollar, which lacks the leading $ that 36.3 requires, and the design calls vt_nodollar as a system task. The call is rejected at the marked line: without the leading $ the name is not a syste 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "44b230a754f2b05007d4d636321b2cab85fcfefb9ea089f52c7f13300f3120de",
+          "observation": "先頭にドル記号のないシステムタスク名を登録する。登録時に名前を拒否する場合と、設計内の呼び出し位置で拒否する場合の両方を確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d72d71172c63e064ec368554d0951af0b911e7c4f5bddb204fec221b45707df5",
           "evidence": [
             {
               "file": "tests/ch36/test_36_extra_systf_name_dollar.sv",
@@ -389584,6 +389624,10 @@
             {
               "file": "tests/ch36/test_36_extra_systf_name_dollar.sv",
               "contains": ":expected_stderr_regex:"
+            },
+            {
+              "file": "tests/ch36/test_36_extra_systf_name_dollar.c",
+              "contains": "d.tfname = (PLI_BYTE8 *)\"vt_nodollar\";"
             }
           ]
         }
@@ -400047,9 +400091,9 @@
         {
           "test": "tests/ch37/test_vpi_size_query_preserves_side_effecting_string_call.sv",
           "observation": "結果の長さが異なる二つの呼び出しで、照会が正しい値を推論するかエラーを報告することと、実際の値の読み取りまで副作用が起きないことを確認する。",
-          "reviewed_on": "2026-11-25",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f669272192a4976974489abe90e25fa2b9a9c304e71fe9e78327eae748745eef",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "bb4bd8bed93ec26bd8dc5d468950365bfe88105a71adf223fbc023010928576a",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_size_query_preserves_side_effecting_string_call.sv",
@@ -400058,10 +400102,6 @@
             {
               "file": "tests/ch37/test_vpi_size_query_preserves_side_effecting_string_call.sv",
               "contains": "$vt_property_query(color(2), \"violet!\", calls);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_size_query_preserves_side_effecting_string_call.sv",
-              "contains": ":expected_stderr_regex: (?m)^property decision=1 untouched=1 value=1 once=1$\\n^property decision=1 untouched=1 value=1 once=1$"
             },
             {
               "file": "tests/ch37/test_vpi_queries_preserve_expression_state.c",
@@ -400078,15 +400118,19 @@
             {
               "file": "tests/ch37/test_vpi_size_query_preserves_side_effecting_string_call.expected",
               "contains": "property decision=1 untouched=1 value=1 once=1"
+            },
+            {
+              "file": "tests/ch37/test_vpi_queries_preserve_expression_state.c",
+              "contains": "error || length == (int)strlen(expected),"
             }
           ]
         },
         {
           "test": "tests/ch37/test_vpi_index_relation_preserves_side_effecting_call.sv",
           "observation": "二つのビットを選ぶ関係照会で、添字式のハンドルを返すかエラーを報告することと、実際の値を読むまで関数を実行しないことを確認する。",
-          "reviewed_on": "2026-11-25",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "1fc5a7303f11e8fb061b366e2aa454605bf33edcb68f7a05a2d9aabe6bf5a8c9",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "da721cbe6c9b9a7c5ea2f806ba37b02b582a2e929d77e20760512127c954d2d2",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_index_relation_preserves_side_effecting_call.sv",
@@ -400095,10 +400139,6 @@
             {
               "file": "tests/ch37/test_vpi_index_relation_preserves_side_effecting_call.sv",
               "contains": "$vt_index_query(data[next_index(2)], 0, calls);"
-            },
-            {
-              "file": "tests/ch37/test_vpi_index_relation_preserves_side_effecting_call.sv",
-              "contains": ":expected_stderr_regex: (?m)^relation decision=1 untouched=1 value=1 once=1$\\n^relation decision=1 untouched=1 value=1 once=1$"
             },
             {
               "file": "tests/ch37/test_vpi_queries_preserve_expression_state.c",
@@ -400111,6 +400151,10 @@
             {
               "file": "tests/ch37/test_vpi_index_relation_preserves_side_effecting_call.expected",
               "contains": "relation decision=1 untouched=1 value=1 once=1"
+            },
+            {
+              "file": "tests/ch37/test_vpi_queries_preserve_expression_state.c",
+              "contains": "return vpi_chk_error(&info) >= vpiError;"
             }
           ]
         }
@@ -400148,9 +400192,9 @@
         {
           "test": "tests/ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls.sv",
           "observation": "副作用のない関数の添字に書き込み、副作用のある関数呼出しを直接使う場合と算術式に入れる場合にはエラーとなることを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "a31707854adfc7b1399b0b971831ed160a840fe706d22709a2869ed4a97b002e",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "5e945b01e23019fdcc3cf3452ce504872b9b0628811d837d8a5d7865257ac679",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls.sv",
@@ -400161,25 +400205,29 @@
               "contains": "$vt_put_bit(payload[8 + observed_index(2)]);"
             },
             {
-              "file": "tests/ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls.sv",
-              "contains": ":expected_stderr_regex: (?m)^put error=1$\\nafter direct=0022$\\nput error=1$\\nafter nested=0022$"
-            },
-            {
               "file": "tests/ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls.expected",
               "contains": "pure=0022"
             },
             {
               "file": "tests/ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls.expected",
               "contains": "after nested=0022"
+            },
+            {
+              "file": "tests/ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls.expected",
+              "contains": "put error=1\nafter direct=0022\nput error=1\nafter nested=0022"
+            },
+            {
+              "file": "tests/ch37/test_vpi_put_value_rejects_side_effect_in_bit_select_index.c",
+              "contains": "vpi_printf(\"put error=%d\\n\", vpi_chk_error(&error) >= vpiError);"
             }
           ]
         },
         {
           "test": "tests/ch37/test_vpi_put_value_side_effect.sv",
           "observation": "後置インクリメントの添字に対する書き込みをエラーとして報告し、定数添字に対する次の書き込みは成功することを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "6f3de2737978f02c47b87eedac44cf0ea2e323fec1644e35958602201af70464",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "2a1af95d57575e529839a9e0b75f5d7113a0fe634c3a7139b71bd94586edd9a1",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_put_value_side_effect.sv",
@@ -400190,12 +400238,12 @@
               "contains": "$vt_put(mem[2]);"
             },
             {
-              "file": "tests/ch37/test_vpi_put_value_side_effect.sv",
-              "contains": ":expected_stderr_regex: (?m)^argument 1: error 1$"
-            },
-            {
               "file": "tests/ch37/test_vpi_put_value_side_effect.expected",
               "contains": "argument 1: error 1\nargument 2: error 0\nmem[2]=5"
+            },
+            {
+              "file": "tests/ch37/test_vpi_put_value_side_effect.c",
+              "contains": "vpi_printf((PLI_BYTE8 *)\"argument %d: error %d\\n\", calls, vpi_chk_error(&info) >= vpiError);"
             }
           ]
         }
@@ -454847,9 +454895,9 @@
         {
           "test": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv",
           "observation": "並行して生存する二つのフレームで、静的変数の登録は成功し、自動変数の登録はハンドルを返さずエラーになることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f985eaf84e5d95fc05c0613c6142dae9fc5e90808b7c677ba793a4b4b309bd18",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "ea4e7e4456eb10c580a7db8107d2d24a3e2f49712b63e43fe86f143cf43b67c8",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv",
@@ -454857,11 +454905,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.c",
-              "contains": "callback_error = report_error(\"callback\");"
-            },
-            {
-              "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv",
-              "contains": ":expected_stderr_regex: (?im)\\A(?=[\\s\\S]*^callback error: [^\\n]*(?:vpi_register_cb[^\\n]*automatic|automatic[^\\n]*callback))(?=[\\s\\S]*^delay error: [^\\n]*(?:vpi_put_value[^\\n]*automatic|automatic[^\\n]*(?:delay|vpiNoDelay)))[\\s\\S]*\\Z"
+              "contains": "callback_error = vpi_chk_error(NULL) >= vpiError;"
             },
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.expected",
@@ -454895,9 +454939,9 @@
         {
           "test": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv",
           "observation": "自動変数への遅延書き込みはイベントを登録せずエラーになり、遅延の期限後も即時書き込みの値を保持することを両フレームで確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f985eaf84e5d95fc05c0613c6142dae9fc5e90808b7c677ba793a4b4b309bd18",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "ea4e7e4456eb10c580a7db8107d2d24a3e2f49712b63e43fe86f143cf43b67c8",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv",
@@ -454906,10 +454950,6 @@
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.c",
               "contains": "vpiPureTransportDelay | vpiReturnEvent"
-            },
-            {
-              "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv",
-              "contains": ":expected_stderr_regex: (?im)\\A(?=[\\s\\S]*^callback error: [^\\n]*(?:vpi_register_cb[^\\n]*automatic|automatic[^\\n]*callback))(?=[\\s\\S]*^delay error: [^\\n]*(?:vpi_put_value[^\\n]*automatic|automatic[^\\n]*(?:delay|vpiNoDelay)))[\\s\\S]*\\Z"
             },
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.expected",
@@ -454922,6 +454962,10 @@
             {
               "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.expected",
               "contains": "frame 2 later=62"
+            },
+            {
+              "file": "tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.c",
+              "contains": "delay_error = vpi_chk_error(NULL) >= vpiError;"
             }
           ]
         }
@@ -493824,18 +493868,14 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_put_value_illegal_formats.sv",
-          "observation": "実数変数と実数を返すシステム関数への文字列書き込み、およびベクターへの強度書き込みについて実行時の診断とエラーレベルを照合する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "420c24c80dedd836f8410e10a25c29051e04f84b7783385fb7a378fcab19a492",
+          "observation": "実数変数と実数関数に文字列を書き、ベクターに強度を書いて、各呼び出し直後のエラーレベルを確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "b9e97c2d1f8d859d2818dc40cf20c245c9b8fc3543de819e1e2fb05fa92cbcda",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_illegal_formats.sv",
               "contains": "$vt_realfn(0)"
-            },
-            {
-              "file": "tests/ch38/test_vpi_put_value_illegal_formats.sv",
-              "contains": ":expected_stderr_regex: (?im)\\A(?=[\\s\\S]*^.*\\berror\\b[^\\n]*vpi_put_value[^\\n]*string[^\\n]*real)(?=[\\s\\S]*^.*\\berror\\b[^\\n]*vpi_put_value[^\\n]*strength[^\\n]*(?:vector|scalar))[\\s\\S]*\\Z"
             },
             {
               "file": "tests/ch38/test_vpi_put_value_illegal_formats.c",
@@ -499993,17 +500033,13 @@
         {
           "test": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_read_write_registration_from_read_only.sv",
           "observation": "読取り専用コールバック内の遅延ゼロ登録の戻り値とエラーレベルを確認し、後の時刻に登録した読書き同期を対照にする。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "7e3639194c0de7440b1f82c80cb6136f6509b17d297324bef5ab10c635258d3f",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "f469086635b35438338df357b786d8e7d477e040a5bc512c08ce065198a5e910",
           "evidence": [
             {
               "file": "tests/ch38/vpi_time_registration_boundaries.c",
               "contains": "check_rejection(cbReadWriteSynch, &zero_ticks, \"read-only write\");"
-            },
-            {
-              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_read_write_registration_from_read_only.sv",
-              "contains": ":expected_stderr_regex: (?m)^read-only write rejected=1 vpi-error=1$"
             },
             {
               "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_read_write_registration_from_read_only.expected",
@@ -500012,6 +500048,14 @@
             {
               "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_read_write_registration_from_read_only.expected",
               "contains": "later read-write time=0:8"
+            },
+            {
+              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_read_write_registration_from_read_only.sv",
+              "contains": ":args: +time_read_only"
+            },
+            {
+              "file": "tests/ch38/vpi_time_registration_boundaries.c",
+              "contains": "int error_reported = vpi_chk_error(NULL) >= vpiError;"
             }
           ]
         }
@@ -500036,26 +500080,30 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv",
-          "observation": "Active イベント実行後の読書き同期では遅延ゼロ登録が失敗し、時刻開始コールバック内の同じ登録が成功することを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "de22a84815f4f2d5cba9a06e56f068c2cd4e959a800f9e59c410f7e9ce1198ad",
+          "observation": "絶対時刻と遅延の指定が一致する時刻ゼロで、時刻開始時の再登録は成功し、読み書き同期からの同じ登録は拒否されることを確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "e6b57c716ce48dd953b26236b489cfd5b66ef061ca87276e37195602b6fa0e74",
           "evidence": [
             {
               "file": "tests/ch38/vpi_time_registration_boundaries.c",
               "contains": "check_rejection(cbAtStartOfSimTime, &zero_ticks, \"late start\");"
             },
             {
+              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.expected",
+              "contains": "active t=0\nread write time=0:0\nlate start rejected=1 vpi-error=1"
+            },
+            {
+              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.expected",
+              "contains": "same region registered=1\nsame region time=0:0"
+            },
+            {
               "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv",
-              "contains": ":expected_stderr_regex: (?m)^late start rejected=1 vpi-error=1$"
+              "contains": ":args: +time_late_start"
             },
             {
-              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.expected",
-              "contains": "active t=3\nread write time=0:3\nlate start rejected=1 vpi-error=1"
-            },
-            {
-              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.expected",
-              "contains": "same region registered=1\nsame region time=0:6"
+              "file": "tests/ch38/vpi_time_registration_boundaries.c",
+              "contains": "int error_reported = vpi_chk_error(NULL) >= vpiError;"
             }
           ]
         }
@@ -500097,10 +500145,10 @@
         },
         {
           "test": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv",
-          "observation": "後続の時刻開始コールバックからの再登録が次の時刻にずれず、同じ時刻で実行されることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "de22a84815f4f2d5cba9a06e56f068c2cd4e959a800f9e59c410f7e9ce1198ad",
+          "observation": "時刻ゼロの開始領域で再登録したコールバックが同じ時刻で実行されることを確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "e6b57c716ce48dd953b26236b489cfd5b66ef061ca87276e37195602b6fa0e74",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv",
@@ -500112,7 +500160,11 @@
             },
             {
               "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.expected",
-              "contains": "start region time=0:6\nsame region registered=1\nsame region time=0:6"
+              "contains": "start region time=0:0\nsame region registered=1\nsame region time=0:0"
+            },
+            {
+              "file": "tests/ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.sv",
+              "contains": ":args: +time_late_start"
             }
           ]
         }
@@ -500356,9 +500408,9 @@
         {
           "test": "tests/ch38/test_vpi_time_callback_rejects_null_and_suppressed_time_fields.sv",
           "observation": "時刻ポインターが null の場合と時刻型を抑止する場合の二つを拒否し、有効な構造体を使う対照を実行する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "d37db97adcc6fa375fe361e9f12a42f4d49b7796aaec2c7a06e84cf57b1e7549",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "693341d3f21c0b774bb5b2255824ca11beac3db79f6354fee3420d5d50080e57",
           "evidence": [
             {
               "file": "tests/ch38/vpi_time_registration_boundaries.c",
@@ -500369,16 +500421,20 @@
               "contains": "check_rejection(cbAfterDelay, &suppressed, \"suppressed time\");"
             },
             {
-              "file": "tests/ch38/test_vpi_time_callback_rejects_null_and_suppressed_time_fields.sv",
-              "contains": ":expected_stderr_regex: (?m)^null time rejected=1 vpi-error=1$\\nsuppressed time rejected=1 vpi-error=1$"
-            },
-            {
               "file": "tests/ch38/test_vpi_time_callback_rejects_null_and_suppressed_time_fields.expected",
               "contains": "null time rejected=1 vpi-error=1\nsuppressed time rejected=1 vpi-error=1"
             },
             {
               "file": "tests/ch38/test_vpi_time_callback_rejects_null_and_suppressed_time_fields.expected",
               "contains": "valid time=0:2"
+            },
+            {
+              "file": "tests/ch38/test_vpi_time_callback_rejects_null_and_suppressed_time_fields.sv",
+              "contains": ":args: +time_structure"
+            },
+            {
+              "file": "tests/ch38/vpi_time_registration_boundaries.c",
+              "contains": "int error_reported = vpi_chk_error(NULL) >= vpiError;"
             }
           ]
         }
@@ -500458,9 +500514,9 @@
         {
           "test": "tests/ch38/test_vpi_time_callback_preserves_high_delay_word_and_ignores_next_time_value.sv",
           "observation": "遅延の上位ワードを設定し、到着時刻の上下ワードが一致して同時刻の設計イベントより先にコールバックを呼ぶことを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f0c528f129de2545c6548adf5c1956838b5366afa5c51b7c2c8da52250424848",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d03a7af55ecba8e8ed0f52a245e7c4793a636ded6cdb375b1ec0815af0f66ab4",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_time_callback_preserves_high_delay_word_and_ignores_next_time_value.sv",
@@ -500567,9 +500623,9 @@
         {
           "test": "tests/ch38/test_vpi_time_callback_reentrant_start_stays_before_active_events.sv",
           "observation": "時刻開始コールバック内で同時刻の次のコールバックを予約し、両方が設計の Active イベントより前に実行されることを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "00e3dd80320bde1feb52b41f77be5736c389924f68addf66d8bc1305cb977511",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "9e3c71e7251e18f5ec4de2bf91af3770299dd065ee05f32da358ea8ab303d530",
           "evidence": [
             {
               "file": "tests/ch38/vpi_time_registration_boundaries.c",
@@ -500577,11 +500633,11 @@
             },
             {
               "file": "tests/ch38/test_vpi_time_callback_reentrant_start_stays_before_active_events.sv",
-              "contains": "#6 $display(\"active t=%0d\", $time);"
+              "contains": "$display(\"active t=%0d\", $time);"
             },
             {
               "file": "tests/ch38/test_vpi_time_callback_reentrant_start_stays_before_active_events.expected",
-              "contains": "same region time=0:6\nactive t=6"
+              "contains": "same region time=0:0\nactive t=0"
             }
           ]
         }
@@ -500668,9 +500724,9 @@
         {
           "test": "tests/ch38/test_vpi_time_callback_preserves_high_delay_word_and_ignores_next_time_value.sv",
           "observation": "次時刻とは大きく異なる上下ワードを渡しても、次にキューへ入るイベントの時刻で先に呼ばれることを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "f0c528f129de2545c6548adf5c1956838b5366afa5c51b7c2c8da52250424848",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "d03a7af55ecba8e8ed0f52a245e7c4793a636ded6cdb375b1ec0815af0f66ab4",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_time_callback_preserves_high_delay_word_and_ignores_next_time_value.sv",
@@ -500732,15 +500788,11 @@
         },
         {
           "test": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv",
-          "observation": "読み取り専用コールバックから即時書き込みを試し、診断があり変数が変わらないことを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "18caa4ae9c9a3c0dcb727329a945c3358837cb36a4ed3f3a5c1ede2f1f676c32",
+          "observation": "読み取り専用コールバックから即時書き込みを試み、エラーの通知と変数の値の保持を確認する。",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "50f89a12dc1056610dd4b4132c679d67a76622808a2937beefa775e69b4ffdb5",
           "evidence": [
-            {
-              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv",
-              "contains": ":expected_stderr_regex: (?i:\\b(?:put|write)\\b[^\\n]*\\bread[ -]?only\\b|\\bread[ -]?only\\b[^\\n]*\\b(?:put|write)\\b)"
-            },
             {
               "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.c",
               "contains": "vpi_put_value(sample, &value, NULL, vpiNoDelay);"
@@ -500748,6 +500800,18 @@
             {
               "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.expected",
               "contains": "after=37"
+            },
+            {
+              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.sv",
+              "contains": "initial #3 $display(\"after=%0d\", sample);"
+            },
+            {
+              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.c",
+              "contains": "vpi_chk_error(NULL) >= vpiError"
+            },
+            {
+              "file": "tests/ch38/test_vpi_readonly_callback_rejects_immediate_write.expected",
+              "contains": "write error=1"
             }
           ]
         },
@@ -551705,15 +551769,15 @@
       "checks": [
         {
           "test": "tests/ch19/test_annex_set_expression_construction.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "2b555bd1a153efa16be61207353d5fbf6a3c85960818d239cc7f3c904916903a",
+          "reviewer": "Codex (AI); not an independent human review",
+          "reviewed_on": "2026-12-18",
+          "inputs_sha256": "3090c60a902e795a286c1dd8bf29001ed625e73118e074ccb469e63e6951b195",
           "evidence_profile": "ghost-annex-set-expression",
-          "observation": "組み込み整数型の配列を参照で渡し、各生成時の値だけがビンの集合になることを照合する。配列の書き換えを別のカバーポイントで観測し、連想配列、互換性のない要素型、カバーグループ内の識別子を使う場合は該当式で診断されることを確認する。",
+          "observation": "同じ配列を値渡しと参照渡しで渡し、前者から作ったビンを固定し、後者から変更後の値を採取する。連想配列、互換性のない要素型、カバーグループ内の識別子を使う場合は該当式の診断を調べる。",
           "evidence": [
             {
               "file": "tests/ch19/test_annex_set_expression_construction.sv",
-              "contains": "covergroup cg(ref byte choices[]);"
+              "contains": "covergroup cg(input byte choices[], ref byte current[]);"
             },
             {
               "file": "tests/ch19/test_annex_set_expression_construction.sv",
@@ -551725,15 +551789,15 @@
             },
             {
               "file": "tests/ch19/test_annex_set_expression_construction.sv",
-              "contains": "live: coverpoint choices[0]"
+              "contains": "live: coverpoint current[0]"
             },
             {
               "file": "tests/ch19/test_annex_set_expression_construction.sv",
-              "contains": "first = new(source_values);"
+              "contains": "first = new(source_values, source_values);"
             },
             {
               "file": "tests/ch19/test_annex_set_expression_construction.sv",
-              "contains": "second = new(source_values);"
+              "contains": "second = new(source_values, source_values);"
             },
             {
               "file": "tests/ch19/test_annex_set_expression_construction.sv",
@@ -580616,9 +580680,9 @@
         {
           "test": "tests/ch35/test_35_extra_H_9_5_vpi_printf.sv",
           "observation": "実行でH.9.5-EXTRACT-CONTEXT-EXCEPTIONSを観測する。A noncontext import calls vpi_printf and vpi_flush, two of the H.9.5 routines that do not access the model, and the text reaches standard output. The same call shows the safe H.9.5 subset that 35.5.3 permits a noncontext import to use. The model is built with 区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "88b8c0b436db266f9b50e394e6cfca3419148f150020472d9d3eaa8ce020294d",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "faf088e8a1d14a0c2ed712be24ea8f0e770731cd23ead1b41b9eb1124e4d11ef",
           "evidence": [
             {
               "file": "tests/ch35/test_35_extra_H_9_5_vpi_printf.sv",
@@ -580652,10 +580716,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_dpi_and_vpi_handles_use_distinct_apis.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
+          "reviewer": "Codex (AI); not an independent human review",
+          "reviewed_on": "2026-12-18",
           "observation": "DPIのオープン配列ハンドルで長さを取得し、別途VPIのハンドルで同じ配列の要素を取得する。二つのAPIの関数型を相互に置き換えた場合のコンパイル時の型不一致を照合する。",
-          "inputs_sha256": "76acd4888a2e5c9c2592575b8b82315b7a8e85347a8922859e589c82934dfb5a",
+          "inputs_sha256": "acade5a26bb174c137a0a532d962480e229e904173d17d3a1082bfeb46f4abd3",
           "evidence_profile": "verilator-dpi-vpi-handle-types",
           "evidence": [
             {
@@ -580726,9 +580790,9 @@
         {
           "test": "tests/ch35/test_dpi_vpi_systf_handle_in_import.sv",
           "observation": "context import c_probe の中で、まず vpi_iterate(vpiModule, NULL) でトップレベルのモジュールを走査し、vpi_handle_by_name と vpi_get_value で変数 marker（42）を読み、最後に vpi_handle(vpiSysTfCall, NULL) を呼ぶ。各段の直後に vpi_chk_error が 0 かどうかを SV へ返して表示し、期待出力は『1 top-level module, test_dpi_vpi_systf_handle_in_import, error 0』『42, error 0』『vpi_handle(vpiSysTfCall, NULL): error 1』。エラーの重大度と返るハンドルは規格が決めないので出力しない。 区別: import をシステムタスクのように扱い、vpi_handle(vpiSysTfCall, NULL) を成功させる誤実装では vpi_chk_error が 0 を返し、最終行が『error 0』に変わる。逆に import の中の VPI 呼び出しをすべてエラーにする実装（context を VPI に結び付けない実装）では1・2行目が『error 1』になり、モジュール数や marker の値も変わるので、最終行のエラーが vpiSysTfCall に固有であることが対照で確かめられる。38.2 により vpi_chk_error はエラーなら重大度（非0）、成功なら0を返す。5.054 の Verilator は seed 1/73 とも期待出力どおり。",
-          "reviewed_on": "2026-11-14",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "5d8f8e62a87b61a9a161a8f9147b90d2f2be70fa8026bd15a9ff0f97771831be",
+          "reviewed_on": "2026-12-18",
+          "reviewer": "Codex (AI); not an independent human review",
+          "inputs_sha256": "a1fd2189b5e6b80224578c503bf6debf0345aa5f053085ca85db403cf40f0a3b",
           "evidence": [
             {
               "file": "tests/ch35/test_dpi_vpi_systf_handle_in_import.c",
@@ -580782,10 +580846,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_dpi_does_not_inherit_outer_vpi_system_task.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
+          "reviewer": "Codex (AI); not an independent human review",
+          "reviewed_on": "2026-12-18",
           "observation": "VPIシステムタスクのコールバックで呼び出しハンドルを取得し、引数とユーザーデータを扱う。通常のDPI呼び出しとVPIシステムタスクから入れ子に呼び出したDPIで、システムタスクのハンドルを取得できるか照合する。",
-          "inputs_sha256": "e32375dc3a43bebc024443077f9d395af5f1480705b2404e82282faba08bc948",
+          "inputs_sha256": "2579d432e572b7526dcfd837aff2f8fdf0a94358c05bd681a3e4777dd4cab3b6",
           "evidence_profile": "ghost-dpi-system-task-boundary",
           "evidence": [
             {
@@ -580851,6 +580915,14 @@
             {
               "file": "tools/run_dpi_vpi_boundaries.py",
               "contains": "qualified and nested[\"pass\"]"
+            },
+            {
+              "file": "tests/ch35/test_dpi_does_not_inherit_outer_vpi_system_task.sv",
+              "contains": ":vpi_c: @test_dpi_does_not_inherit_outer_vpi_system_task.c"
+            },
+            {
+              "file": "tests/ch35/test_dpi_does_not_inherit_outer_vpi_system_task.c",
+              "contains": "void (*vlog_startup_routines[])(void) = {register_boundary_task, NULL};"
             }
           ]
         }

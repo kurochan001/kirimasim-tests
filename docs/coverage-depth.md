@@ -27,9 +27,9 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | Oracle | Tests |
 | --- | ---: |
 | both releases | 1834 |
-| Icarus Verilog 13.0 only | 8736 |
+| Icarus Verilog 13.0 only | 8735 |
 | Verilator 5.052 or 5.054 only | 3639 |
-| standard only | 8926 |
+| standard only | 8927 |
 
 <a id="章別"></a>
 
@@ -72,7 +72,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 35 | Direct programming interface | 488 | 21 | 23.2 | 0 | 346 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 21 | 5.0 | 0 | 47 |
 | 37 | VPI object model diagrams | 304 | 96 | 3.2 | 0 | 283 |
-| 38 | VPI routine definitions | 278 | 47 | 5.9 | 0 | 198 |
+| 38 | VPI routine definitions | 278 | 47 | 5.9 | 0 | 199 |
 | 39 | Assertion API | 51 | 7 | 7.3 | 0 | 50 |
 | 40 | Code coverage control and API | 46 | 18 | 2.6 | 0 | 42 |
 

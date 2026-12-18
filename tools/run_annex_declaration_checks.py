@@ -41,7 +41,8 @@ SET_TYPE_ERROR = "invalid set covergroup expression type"
 SET_REJECTIONS = {
     "associative_array": (
         (("source_values[] = '{2, 5};", "source_values[int] = '{0:2, 1:5};"),
-         ("ref byte choices[]", "ref byte choices[int]")),
+         ("input byte choices[]", "input byte choices[int]"),
+         ("ref byte current[]", "ref byte current[int]")),
         (SET_TYPE_ERROR, "byte$[int]", "expected non-associative array"),
     ),
     "incompatible_elements": (

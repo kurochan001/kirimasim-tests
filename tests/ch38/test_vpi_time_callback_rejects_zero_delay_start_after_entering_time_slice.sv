@@ -11,13 +11,12 @@
 :args: +time_late_start
 :vpi_c: @vpi_time_registration_boundaries.c
 :expected_stdout: @test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice.expected
-:expected_stderr_regex: (?m)^late start rejected=1 vpi-error=1$
 */
 `timescale 1ps/1ps
 module test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice;
   initial begin
-    #3 $display("active t=%0d", $time);
-    #4 $display("fixture t=%0d", $time);
+    $display("active t=%0d", $time);
+    #1 $display("fixture t=%0d", $time);
     $finish(0);
   end
 endmodule

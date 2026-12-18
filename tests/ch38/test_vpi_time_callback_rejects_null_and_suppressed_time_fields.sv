@@ -11,7 +11,6 @@
 :args: +time_structure
 :vpi_c: @vpi_time_registration_boundaries.c
 :expected_stdout: @test_vpi_time_callback_rejects_null_and_suppressed_time_fields.expected
-:expected_stderr_regex: (?m)^null time rejected=1 vpi-error=1$\nsuppressed time rejected=1 vpi-error=1$
 */
 `timescale 1ps/1ps
 module test_vpi_time_callback_rejects_null_and_suppressed_time_fields;

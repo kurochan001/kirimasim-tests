@@ -26841,6 +26841,8 @@
     "With a negative recrem limit, the sum of the limits must exceed one precision unit to admit an interior violation tick.": "recrem の制限値が負の場合、違反が起こり得る時刻が窓の内部にあるためには制限値の和が精度1単位を超える必要がある。",
     "With negative recovery only the interior tick of a two-tick recrem window toggles the notifier": "recovery が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する",
     "With negative removal only the interior tick of a two-tick recrem window toggles the notifier": "removal が負で精度2単位の recrem 窓では内部の時刻だけで通知が反転する",
-    "An explicit checker input overrides a wildcard while an omitted input takes the default": "チェッカ入力の明示指定がワイルドカードに優先し、省略した入力には既定値を使う"
+    "An explicit checker input overrides a wildcard while an omitted input takes the default": "チェッカ入力の明示指定がワイルドカードに優先し、省略した入力には既定値を使う",
+    "ZXQPH0QXZ directly inside ZXQPH1QXZ rejects, corrupts and passes pulses at the two limits": "ZXQPH1QXZ 直下の ZXQPH0QXZ について、二つの制限値を境にパルスが消える場合、X になる場合、通過する場合を調べます",
+    "The ZXQPH0QXZ argument of ZXQPH1QXZ chooses which member of a min:typ:max triple the scale factors are applied to with ZXQPH2QXZ omitted": "ZXQPH1QXZ の ZXQPH2QXZ を省略し、ZXQPH0QXZ が最小値・標準値・最大値のどれに倍率を適用するかを調べます"
   }
 }

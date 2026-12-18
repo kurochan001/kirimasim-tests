@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :should_fail_because: the application registers the user system task under the name vt_nodollar, which does not begin with $, and the design calls vt_nodollar as a system task
-:expected_stderr_regex: test_36_extra_systf_name_dollar\.sv:29:
+:expected_stderr_regex: (?:test_36_extra_systf_name_dollar\.sv:29:|(?i:\binvalid VPI system routine registration\b))
 :vpi_c: @test_36_extra_systf_name_dollar.c
 */
 // IEEE 1800-2023 §36.3, §5.6.3: the name of a user system task/function
@@ -20,9 +20,9 @@
 // vt_nodollar, without the leading $, and the design calls the task under
 // that name. Since a user system task/function name begins with $, that
 // registration is not a system task name, so the call is not a call of a
-// user system task and the design is illegal. The marked line is the call.
-// An implementation that accepted the name would need a task of that name in
-// the design, which this one does not declare.
+// user system task. Rejection can occur at registration
+// or at the marked call. An ordinary task named vt_nodollar would need
+// a declaration in the design, which this one does not have.
 
 module test_36_extra_systf_name_dollar;
   initial begin

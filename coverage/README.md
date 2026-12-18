@@ -33,7 +33,9 @@ python3 tools/interaction_coverage.py --model membership_container \
 
 ## mainの集計とNightlyの集計
 
-`main`の`docs/behavior-coverage-summary.md`は、`coverage/results/`に保存した証跡を使います。 Icarus Verilog・Verilator・kirimasimについて集計に使うのは、2026-11-12にランナーを直した後の固定バージョンIcarus 13.0／Verilator 5.052の全件実行（`full-20261112-*.json`）と、それ以後の再実行・追加テストの実行です（下の[台帳と証跡](#the-logbook-and-the-evidence)に挙げます。2026-11-14から固定版を移すまでに追加したテストのVerilatorは5.054）。 それより前のこれらのシミュレータの全件実行と部分再実行も残していますが、ランナーのハッシュが違うので集計には使いません。 Ghostは2026-11-23のタイムアウト変更後の全件実行と、それ以降に追加したテストの実行を採用しています。それ以前のGhost実行はランナーのハッシュが異なるため、現在の集計では対象外です。形式検証にはSymbiYosysの保存結果を使います。 集計に使った実行回の一覧は、[集計概要](../docs/behavior-coverage-summary.md#シミュレータ別の実行確認率)の計測元にあります。 各実行回を分けて保持し、現在の入力ハッシュと一致する成功だけを採用します。
+`main` の[集計概要](../docs/behavior-coverage-summary.md#シミュレータ別の実行確認率)に、`coverage/results/` から採用した実行回を示します。現在のランナーとテスト入力の両方にハッシュが一致する実行結果だけを使います。以前の記録も比較用に残します。ランナーを変更すると、対象を再実行するまで実行確認率が下がる場合があります。形式検証には SymbiYosys の保存結果を使います。
+
+12月18日に Verilator ランナーを修正したため、修正前の Verilator の証跡はクロス検証を含めて集計対象から外れます。[修正後の実行](results/fixture-review-20261218-verilator.json)はキュー、カバレッジ、DPI が対象です。[別シード](results/queue-20261218-verilator-seed73.json)でキューの3件を再実行しました。[kirimasim の実行](results/fixture-review-20261218-kirimasim.json)は C コードを伴わないテストが対象です。[Icarus の記録](results/fixture-review-20261218-icarus.json)と [SDF の対照検査](../docs/sdf-annotation-grammar.md)も参照してください。
 
 Nightlyは各シミュレータの開発版で実行し、`publish`が**その回の結果だけ**を使って `results`ブランチ直下の`behavior-coverage-summary.md`と関連JSON・履歴へ記録します。 Nightlyの`Match`割合はテスト出力の一致率であり、要求台帳に対する要求カバレッジ（テスト設計）・実行確認率とは別です。 対象コミット・版・実行範囲を確認してから結果を比較してください。
 
@@ -43,7 +45,7 @@ Nightlyの開始予定は毎日04:23 JSTです。公開は全ジョブ終了後�
 
 ## 計測の意味
 
-実行時エラーを検査するテストは、正常に起動して検査箇所まで進んだことを示す期待出力と、対象エラーの診断パターンの両方を要件の証拠に登録します。規格違反の設計の拒否を照合するテストには、引き続きレビュー済みの固定バージョンが必要です。 一つの要求が動作と拒否の両方を含む場合は、両者を同じ実行で検査するグループに登録します。動作の検査だけでは、そのグループを満たしません。
+実行時エラーの検査では、対象の操作とエラーを確認できる証拠を登録します。処理系の診断を使う場合は期待出力と診断パターン、VPI の場合は C コードの `vpi_chk_error` によるエラーレベルの検査と対応する期待出力を示します。副作用を起こさず照会に正答できる場合は、その応答も認める判定箇所を示します。規格違反の設計の拒否を照合するテストには、引き続きレビュー済みの固定バージョンが必要です。 一つの要求が動作と拒否の両方を含む場合は、両者を同じ実行で検査するグループに登録します。動作の検査だけでは、そのグループを満たしません。
 
 [分子と分母の具体例](../docs/faq.md#q16-how-do-design-and-execution-coverage-differ)で、要求への対応、単なる実行、採用可能なPASSを区別できます。複数テストが必要な要求は[同じ実行で全て合格する条件](../docs/faq.md#q19-can-partial-successes-from-different-simulators-satisfy-an-and-group)も確認してください。
 

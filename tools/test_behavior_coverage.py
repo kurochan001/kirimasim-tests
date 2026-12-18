@@ -248,6 +248,18 @@ class BehaviorCoverageTests(unittest.TestCase):
                              if run_vpi_compatibility_headers.DIAGNOSTIC_ANCHOR not in a["contains"]]
         self.assert_invalid("mapping must identify the checked output/diagnostic")
 
+    def test_vpi_errors_need_the_application_check_and_observed_error(self):
+        row = next(r for r in self.registry["requirements"]
+                   if r["id"] == "SV2023-38.36.2-EXTRACT-TIME-CALLBACK-STRUCTURE")
+        self.reg["requirements"] = [copy.deepcopy(row)]
+        self.validated()
+        check = self.reg["requirements"][0]["checks"][0]
+        evidence = check["evidence"]
+        for token in ("vpi_chk_error", "vpi-error=1"):
+            with self.subTest(missing=token):
+                check["evidence"] = [a for a in evidence if token not in a["contains"]]
+                self.assert_invalid("negative/positive case mismatch")
+
     def test_runtime_error_mapping_requires_output_and_exact_diagnostic_anchors(self):
         row = next(r for r in self.registry["requirements"]
                    if r["id"] == "SV2023-21.4-EXTRACT-FILE-ADDRESS-RANGE-ERROR")

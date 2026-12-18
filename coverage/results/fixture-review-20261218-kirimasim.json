@@ -1,0 +1,74 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.6.2 (commit e5be7a7c9d8d), built with GNU 13.3.0",
+ "tests": {
+  "ch19/test_annex_set_expression_construction": {
+   "status": "unsupported",
+   "reason": "nonconstant or nonintegral coverage bin set (not implemented yet)",
+   "inputs_sha256": "3090c60a902e795a286c1dd8bf29001ed625e73118e074ccb469e63e6951b195"
+  },
+  "ch19/test_cg_bin_syntax_all_forms": {
+   "status": "unsupported",
+   "reason": "nonconstant or nonintegral coverage bin set (not implemented yet)",
+   "inputs_sha256": "4d489482c91fee04d8d540024cecfd75b0b48d238cb25a442038af427b3b4648"
+  },
+  "ch19/test_cg_bins_with_set_expr": {
+   "status": "unsupported",
+   "reason": "nonconstant or nonintegral coverage bin set (not implemented yet)",
+   "inputs_sha256": "e802b6772eb097c045c242aabd1ee4cc30c3f538bf4bd12b23345f631ff44f01"
+  },
+  "ch19/test_cg_with_construction_freezes_filter": {
+   "status": "unsupported",
+   "reason": "a with clause that is not a constant function of item (not implemented yet)",
+   "inputs_sha256": "2c1909fa3f93103e5a4c4cc5de8063e1de09445766803974bcb26262e4555bd8"
+  },
+  "ch21/test_readmemb_stops_after_enum_value_beyond_base_range": {
+   "status": "pass",
+   "inputs_sha256": "e744a8fd3290907ef2fb3551a7e4e23a445d8ae05e899f020534a7a35c619e88"
+  },
+  "ch21/test_readmemh_stops_after_enum_value_beyond_base_range": {
+   "status": "pass",
+   "inputs_sha256": "b9491cc2e193bedcd54c03e1beab5520629e0670e5ac17e0570b805a812b10b1"
+  },
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "unsupported",
+   "reason": "SDF annotation with a named configuration file",
+   "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678"
+  },
+  "ch32/test_sdf_explicit_arguments_without_config": {
+   "status": "pass",
+   "inputs_sha256": "f73df583e6fd136839e41c0076ef334e66f33dc6961307274740921b9fd59965"
+  },
+  "ch32/test_sdf_pathpulse_constructs": {
+   "status": "pass",
+   "inputs_sha256": "7a1aaf9c7f2c023f8b9acda0e4efbbd09b1287350e80dbf13f367379e068c8bd"
+  },
+  "ch32/test_sdf_pathpulse_delay_placement": {
+   "status": "pass",
+   "inputs_sha256": "0a2ad574167821c5eb9efc907a91c4c3d54a931846d202d1cec37eb39bb6e351"
+  },
+  "ch32/test_sdf_scale_type_members": {
+   "status": "pass",
+   "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5"
+  },
+  "ch7/test_dynamic_array_and_queue_operations": {
+   "status": "pass",
+   "inputs_sha256": "8e6f860e08799021dba03f8f39ce341e2cf56a612b2691c2fc4a188d7a58e4db"
+  },
+  "ch7/test_queue_edge_2": {
+   "status": "pass",
+   "inputs_sha256": "af799299eb5aca381d9e3d97154aa8672b10e0add1eaea933f84ae00375d9782"
+  },
+  "ch7/test_queue_refs_outdated_by_bounded_push_and_assignment": {
+   "status": "pass",
+   "inputs_sha256": "500c1a776f0cb58ebe71923413a6381fe0a8b62c60c7963c934f91ec66471e1c"
+  }
+ },
+ "generated_at": "2026-12-18T00:34:29.591092+00:00",
+ "runner_sha256": "e122b864f24d0c1abfa08bb0147861e9eba9ee695f4456541d8966e5db0d57f7",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false
+ }
+}

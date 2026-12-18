@@ -22,7 +22,9 @@
 // simulator choose the member, so for that pair the test prints only whether
 // the two delays are equal and come from the triple. MINIMUM gives 2;
 // TYPICAL with the factors 2.0:3.0:4.0 gives 3*3; MAXIMUM with those factors
-// and FROM_MINIMUM gives 2*4; MAXIMUM with a log file gives 5. a rises at
+// and FROM_MINIMUM gives 2*4; MAXIMUM with a log file gives 5.
+// The final pair repeats the scale_type test's w13 with and without the
+// configuration file. All seven arguments on w11 give 5*4 = 20. a rises at
 // 100, and the test prints how long each output took to follow. The
 // override of directives that a configuration file holds is not tested
 // here, because the standard leaves the file's grammar to the tool.
@@ -44,8 +46,8 @@ endmodule
 
 module test_sdf_empty_config_file_annotates_like_an_omitted_one;
   reg a;
-  wire [9:0] y;
-  time t[10];
+  wire [11:0] y;
+  time t[12];
   integer f;
   sdf_cfg_wrap w0(y[0], a);
   sdf_cfg_wrap w1(y[1], a);
@@ -57,7 +59,9 @@ module test_sdf_empty_config_file_annotates_like_an_omitted_one;
   sdf_cfg_wrap w7(y[7], a);
   sdf_cfg_wrap w8(y[8], a);
   sdf_cfg_wrap w9(y[9], a);
-  for (genvar i = 0; i < 10; i++) begin : g
+  sdf_cfg_wrap w10(y[10], a);
+  sdf_cfg_wrap w11(y[11], a);
+  for (genvar i = 0; i < 12; i++) begin : g
     always @(posedge y[i]) t[i] = $time;
   end
   initial begin
@@ -82,6 +86,10 @@ module test_sdf_empty_config_file_annotates_like_an_omitted_one;
     $sdf_annotate("empty_config.sdf", w8, , "empty_config_omitted.log", "MAXIMUM");
     $sdf_annotate("empty_config.sdf", w9, "empty_config.cfg", "empty_config_named.log",
                   "MAXIMUM");
+    $sdf_annotate("empty_config.sdf", w10, , "scaled_omitted.log",
+                  "MAXIMUM", "2.0:3.0:4.0", "FROM_MAXIMUM");
+    $sdf_annotate("empty_config.sdf", w11, "empty_config.cfg", "scaled_named.log",
+                  "MAXIMUM", "2.0:3.0:4.0", "FROM_MAXIMUM");
     #100 a = 1;
     #50;
     $display("default mtm_spec: same delay %0d, a member of the triple %0d", t[0] == t[1],
@@ -90,6 +98,8 @@ module test_sdf_empty_config_file_annotates_like_an_omitted_one;
     $display("TYPICAL, factors: omitted %0d, empty file %0d", t[4] - 100, t[5] - 100);
     $display("MAXIMUM, FROM_MINIMUM: omitted %0d, empty file %0d", t[6] - 100, t[7] - 100);
     $display("MAXIMUM, log file: omitted %0d, empty file %0d", t[8] - 100, t[9] - 100);
+    $display("MAXIMUM, FROM_MAXIMUM, log file: omitted %0d, empty file %0d",
+             t[10] - 100, t[11] - 100);
     $finish;
   end
 endmodule

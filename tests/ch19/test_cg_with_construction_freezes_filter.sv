@@ -20,8 +20,8 @@
 // Six fresh instances independently sample each candidate 0..5: each value
 // 0..4 covers exactly one of two bins, while 5 covers none. This makes each
 // candidate's inclusion observable even if another value shares its bin.
-// A sample-time filter would exclude 2 and 4 after ceiling
-// changes, while reversing either distribution order changes the middle row.
+// The input argument captures ceiling by value. Reversing either
+// distribution order changes the middle row.
 // Each instance has one coverpoint with two ordinary bins; 19.8 and 19.11.1
 // give its own 0, 50 or 100 coverage, independent of other instances or goals.
 // The 5.054 release of the Verilator simulator reports distribute=100 after
@@ -33,16 +33,16 @@ module test_cg_with_construction_freezes_filter;
   bit [2:0] value;
   int ceiling = 5;
 
-  covergroup filter_before;
+  covergroup filter_before(input int limit);
     cp: coverpoint value {
-      bins selected[2] = {[0:5]} with (item < ceiling);
+      bins selected[2] = {[0:5]} with (item < limit);
     }
   endgroup
 
-  covergroup distribute_before;
+  covergroup distribute_before(input int limit);
     type_option.distribute_first = 1;
     cp: coverpoint value {
-      bins selected[2] = {[0:5]} with (item < ceiling);
+      bins selected[2] = {[0:5]} with (item < limit);
     }
   endgroup
 
@@ -60,11 +60,11 @@ module test_cg_with_construction_freezes_filter;
   endtask
 
   initial begin
-    gf = new;
-    gd = new;
+    gf = new(ceiling);
+    gd = new(ceiling);
     foreach (gf_one[i]) begin
-      gf_one[i] = new;
-      gd_one[i] = new;
+      gf_one[i] = new(ceiling);
+      gd_one[i] = new(ceiling);
     end
     ceiling = 2;
     $display("before samples filter=%.0f distribute=%.0f",

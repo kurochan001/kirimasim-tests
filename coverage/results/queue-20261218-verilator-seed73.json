@@ -1,0 +1,25 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)",
+ "tests": {
+  "ch7/test_dynamic_array_and_queue_operations": {
+   "status": "pass",
+   "inputs_sha256": "8e6f860e08799021dba03f8f39ce341e2cf56a612b2691c2fc4a188d7a58e4db"
+  },
+  "ch7/test_queue_edge_2": {
+   "status": "pass",
+   "inputs_sha256": "af799299eb5aca381d9e3d97154aa8672b10e0add1eaea933f84ae00375d9782"
+  },
+  "ch7/test_queue_refs_outdated_by_bounded_push_and_assignment": {
+   "status": "pass",
+   "inputs_sha256": "500c1a776f0cb58ebe71923413a6381fe0a8b62c60c7963c934f91ec66471e1c"
+  }
+ },
+ "generated_at": "2026-12-18T00:33:01.202234+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

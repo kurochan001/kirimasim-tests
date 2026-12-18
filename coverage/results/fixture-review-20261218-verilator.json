@@ -1,0 +1,66 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)",
+ "tests": {
+  "ch19/test_annex_set_expression_construction": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch19/test_annex_set_expression_construction.sv:23:32: syntax error, unexpected ';', expecting with-then-(",
+   "inputs_sha256": "3090c60a902e795a286c1dd8bf29001ed625e73118e074ccb469e63e6951b195"
+  },
+  "ch19/test_cg_bin_syntax_all_forms": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch19/test_cg_bin_syntax_all_forms.sv:54:28: syntax error, unexpected ';', expecting with-then-(",
+   "inputs_sha256": "4d489482c91fee04d8d540024cecfd75b0b48d238cb25a442038af427b3b4648"
+  },
+  "ch19/test_cg_bins_with_set_expr": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch19/test_cg_bins_with_set_expr.sv:31:30: syntax error, unexpected ';', expecting with-then-(",
+   "inputs_sha256": "e802b6772eb097c045c242aabd1ee4cc30c3f538bf4bd12b23345f631ff44f01"
+  },
+  "ch19/test_cg_with_construction_freezes_filter": {
+   "status": "known",
+   "reason": "output differs: line 3 is 'sample=1 filter=100 distribute=100', expected 'sample=1 filter=100 distribute=50'",
+   "inputs_sha256": "2c1909fa3f93103e5a4c4cc5de8063e1de09445766803974bcb26262e4555bd8"
+  },
+  "ch35/test_35_extra_H_9_5_vpi_printf": {
+   "status": "pass",
+   "inputs_sha256": "faf088e8a1d14a0c2ed712be24ea8f0e770731cd23ead1b41b9eb1124e4d11ef"
+  },
+  "ch35/test_dpi_and_vpi_handles_use_distinct_apis": {
+   "status": "pass",
+   "inputs_sha256": "acade5a26bb174c137a0a532d962480e229e904173d17d3a1082bfeb46f4abd3"
+  },
+  "ch35/test_dpi_context_requires_separate_vpi_activation": {
+   "status": "pass",
+   "inputs_sha256": "22ca66637964fbead9bcdb016b90de3af0c9c347bf4c4e695e9dd7c6da0a7c69"
+  },
+  "ch35/test_dpi_does_not_inherit_outer_vpi_system_task": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch35/test_dpi_does_not_inherit_outer_vpi_system_task.sv:27:5: Unsupported or unknown PLI call: '$check_vpi_task_boundary'",
+   "inputs_sha256": "2579d432e572b7526dcfd837aff2f8fdf0a94358c05bd681a3e4777dd4cab3b6"
+  },
+  "ch35/test_dpi_vpi_systf_handle_in_import": {
+   "status": "pass",
+   "inputs_sha256": "a1fd2189b5e6b80224578c503bf6debf0345aa5f053085ca85db403cf40f0a3b"
+  },
+  "ch7/test_dynamic_array_and_queue_operations": {
+   "status": "pass",
+   "inputs_sha256": "8e6f860e08799021dba03f8f39ce341e2cf56a612b2691c2fc4a188d7a58e4db"
+  },
+  "ch7/test_queue_edge_2": {
+   "status": "pass",
+   "inputs_sha256": "af799299eb5aca381d9e3d97154aa8672b10e0add1eaea933f84ae00375d9782"
+  },
+  "ch7/test_queue_refs_outdated_by_bounded_push_and_assignment": {
+   "status": "pass",
+   "inputs_sha256": "500c1a776f0cb58ebe71923413a6381fe0a8b62c60c7963c934f91ec66471e1c"
+  }
+ },
+ "generated_at": "2026-12-18T00:32:23.498587+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

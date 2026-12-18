@@ -1365,7 +1365,7 @@ tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",引
 30,specifyブロック,31,タイミング検査,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,4,"tests/ch31/test_specify_output_waits_for_longer_negative_timing_delay.sv
 tests/ch37/test_vpi_net_terminals_module_typespec.sv
 tests/ch37/test_vpi_path_terms_tchk_args.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-30,specifyブロック,32,標準遅延形式によるバックアノテーション,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,33,"tests/ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions.sv
+30,specifyブロック,32,標準遅延形式によるバックアノテーション,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,34,"tests/ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions.sv
 tests/ch30/test_sdf_transition_pulse_values_override_local_specparam.sv
 tests/ch30/test_specify_pulse_trailing_edge_limits.sv",既存モデルの計画・実行証跡を維持する,,
 30,specifyブロック,33,設計内容の構成指定,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,

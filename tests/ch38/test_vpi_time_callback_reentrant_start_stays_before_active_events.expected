@@ -1,6 +1,6 @@
 registered start=1
-start region time=0:6
+start region time=0:0
 same region registered=1
-same region time=0:6
-active t=6
-fixture t=7
+same region time=0:0
+active t=0
+fixture t=1

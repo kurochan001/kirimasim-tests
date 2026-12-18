@@ -2,6 +2,10 @@
 #include "svdpi.h"
 #include "vpi_user.h"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 extern int call_dpi_from_system_task(void);
 static int call_cookie = 37;
 
@@ -16,6 +20,7 @@ static PLI_INT32 compile_call(PLI_BYTE8 *data)
 {
     (void)data;
     printf("compile call=%d\n", vpi_handle(vpiSysTfCall, NULL) != NULL);
+    fflush(stdout);
     return 0;
 }
 
@@ -25,10 +30,12 @@ static PLI_INT32 run_call(PLI_BYTE8 *data)
     vpiHandle call = vpi_handle(vpiSysTfCall, NULL);
     if (call == NULL) {
         puts("system task call missing");
+        fflush(stdout);
         return 0;
     }
     const int stored = vpi_put_userdata(call, &call_cookie) && vpi_get_userdata(call) == &call_cookie;
     printf("system task userdata=%d\n", stored);
+    fflush(stdout);
 
     vpiHandle args = vpi_iterate(vpiArgument, call);
     vpiHandle arg = args ? vpi_scan(args) : NULL;
@@ -42,15 +49,18 @@ static PLI_INT32 run_call(PLI_BYTE8 *data)
         const svScope next = svGetScopeFromName("test_dpi_does_not_inherit_outer_vpi_system_task");
         if (next == NULL) {
             puts("callback cannot find export scope");
+            fflush(stdout);
             return 0;
         }
         svSetScope(next);
         const int result = call_dpi_from_system_task();
         printf("nested DPI call=%d error=%d\n", result & 1, result >> 1);
+        fflush(stdout);
     }
     const vpiHandle resumed = vpi_handle(vpiSysTfCall, NULL);
     printf("system task resumed=%d userdata=%d\n", resumed != NULL,
            resumed != NULL && vpi_get_userdata(resumed) == &call_cookie);
+    fflush(stdout);
     return 0;
 }
 
@@ -65,3 +75,7 @@ static void register_boundary_task(void)
 }
 
 void (*vlog_startup_routines[])(void) = {register_boundary_task, NULL};
+
+#ifdef __cplusplus
+}
+#endif

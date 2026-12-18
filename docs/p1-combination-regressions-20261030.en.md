@@ -363,53 +363,55 @@ Monitor registration of a queue/dynamic array of static lifetime from a 9 type d
 
 - Edition: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905。
 - Execution timestamp: 2026-11-11T16:54:16.474122+00:00.
-- All objects: pass = 27 , fail = 0 , known = 61 , unsupported = 0 , stale = 0 , not_run = 0.
-- E01: The main observation was not achieved. known = 2 。
-- E02: The main observation was not achieved. known = 2 。
-- E03: All main observations passed. pass = 1 。
-- E04: The main observation was not achieved. known = 2 。
-- E05: The main observation was not achieved. known = 2 。
-- E06: All main observations passed. pass = 2 。
-- N01: The main observation was not achieved. known = 2 。
-- N02: The main observation was not achieved. known = 4 。
-- N03: The main observation was not achieved. known = 4 。
-- N04: The main observation was not achieved. known = 2 。
-- A01: All main observations passed. pass = 1 。
-- A02: All main observations passed. pass = 3 。
-- A03: All main observations passed. pass = 1 。
-- A04: All main observations passed. pass = 4 。
-- S01: The main observation was not achieved. known = 8 。
-- S02: The main observation was not achieved. pass = 4 , known = 3 。
-- F01: The main observation was not achieved. known = 3 。
-- F02: The main observation was not achieved. known = 2 。
-- H01: All main observations passed. pass = 8 。
-- U01: The main observation was not achieved. known = 18 。
+- All objects: pass = 0 , fail = 0 , known = 0 , unsupported = 0 , stale = 88 , not_run = 0.
+- Evidence problem: runner fingerprint differs.
+- E01: The main observation was not achieved. stale = 2 。
+- E02: The main observation was not achieved. stale = 2 。
+- E03: The main observation was not achieved. stale = 1 。
+- E04: The main observation was not achieved. stale = 2 。
+- E05: The main observation was not achieved. stale = 2 。
+- E06: The main observation was not achieved. stale = 2 。
+- N01: The main observation was not achieved. stale = 2 。
+- N02: The main observation was not achieved. stale = 4 。
+- N03: The main observation was not achieved. stale = 4 。
+- N04: The main observation was not achieved. stale = 2 。
+- A01: The main observation was not achieved. stale = 1 。
+- A02: The main observation was not achieved. stale = 3 。
+- A03: The main observation was not achieved. stale = 1 。
+- A04: The main observation was not achieved. stale = 4 。
+- S01: The main observation was not achieved. stale = 8 。
+- S02: The main observation was not achieved. stale = 7 。
+- F01: The main observation was not achieved. stale = 3 。
+- F02: The main observation was not achieved. stale = 2 。
+- H01: The main observation was not achieved. stale = 8 。
+- U01: The main observation was not achieved. stale = 18 。
 
 ### coverage/combination-results/issue21-20261112-verilator5.052-seed73.json
 
 - Edition: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905。
 - Execution timestamp: 2026-11-11T16:54:22.620520+00:00.
-- All objects: pass = 27 , fail = 0 , known = 61 , unsupported = 0 , stale = 0 , not_run = 0.
-- E01: The main observation was not achieved. known = 2 。
-- E02: The main observation was not achieved. known = 2 。
-- E03: All main observations passed. pass = 1 。
-- E04: The main observation was not achieved. known = 2 。
-- E05: The main observation was not achieved. known = 2 。
-- E06: All main observations passed. pass = 2 。
-- N01: The main observation was not achieved. known = 2 。
-- N02: The main observation was not achieved. known = 4 。
-- N03: The main observation was not achieved. known = 4 。
-- N04: The main observation was not achieved. known = 2 。
-- A01: All main observations passed. pass = 1 。
-- A02: All main observations passed. pass = 3 。
-- A03: All main observations passed. pass = 1 。
-- A04: All main observations passed. pass = 4 。
-- S01: The main observation was not achieved. known = 8 。
-- S02: The main observation was not achieved. pass = 4 , known = 3 。
-- F01: The main observation was not achieved. known = 3 。
-- F02: The main observation was not achieved. known = 2 。
-- H01: All main observations passed. pass = 8 。
-- U01: The main observation was not achieved. known = 18 。
+- All objects: pass = 0 , fail = 0 , known = 0 , unsupported = 0 , stale = 88 , not_run = 0.
+- Evidence problem: runner fingerprint differs.
+- E01: The main observation was not achieved. stale = 2 。
+- E02: The main observation was not achieved. stale = 2 。
+- E03: The main observation was not achieved. stale = 1 。
+- E04: The main observation was not achieved. stale = 2 。
+- E05: The main observation was not achieved. stale = 2 。
+- E06: The main observation was not achieved. stale = 2 。
+- N01: The main observation was not achieved. stale = 2 。
+- N02: The main observation was not achieved. stale = 4 。
+- N03: The main observation was not achieved. stale = 4 。
+- N04: The main observation was not achieved. stale = 2 。
+- A01: The main observation was not achieved. stale = 1 。
+- A02: The main observation was not achieved. stale = 3 。
+- A03: The main observation was not achieved. stale = 1 。
+- A04: The main observation was not achieved. stale = 4 。
+- S01: The main observation was not achieved. stale = 8 。
+- S02: The main observation was not achieved. stale = 7 。
+- F01: The main observation was not achieved. stale = 3 。
+- F02: The main observation was not achieved. stale = 2 。
+- H01: The main observation was not achieved. stale = 8 。
+- U01: The main observation was not achieved. stale = 18 。
 
 ### coverage/combination-results/issue21-20261216-kirimasim-1980a56b.json
 

@@ -15,7 +15,7 @@
 `timescale 1ps/1ps
 module test_vpi_time_callback_reentrant_start_stays_before_active_events;
   initial begin
-    #6 $display("active t=%0d", $time);
+    $display("active t=%0d", $time);
     #1 $display("fixture t=%0d", $time);
     $finish(0);
   end

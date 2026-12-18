@@ -25600,6 +25600,23 @@
     "規格要求の実行確認率: ZXQPH0QXZ ・ ZXQPH1QXZ ・ ZXQPH2QXZ で ZXQPH3QXZ 、全環境で ZXQPH4QXZ 。": "Execution coverage of standard requirements is ZXQPH3QXZ for ZXQPH0QXZ, ZXQPH1QXZ and ZXQPH2QXZ, and ZXQPH4QXZ across all environments.",
     "全規格の要求台帳ベース（確定）: 設計 ZXQPH0QXZ 、 ZXQPH1QXZ ・ ZXQPH2QXZ ・ ZXQPH3QXZ による実行確認 ZXQPH4QXZ 、全環境での実行確認 ZXQPH5QXZ 。": "Across the full requirement registry (confirmed), design coverage is ZXQPH0QXZ, execution coverage for ZXQPH1QXZ, ZXQPH2QXZ and ZXQPH3QXZ is ZXQPH4QXZ, and execution coverage across all environments is ZXQPH5QXZ.",
     "全規格の要求台帳ベース（暫定）: 設計 ZXQPH0QXZ 、 ZXQPH1QXZ ・ ZXQPH2QXZ ・ ZXQPH3QXZ による実行確認 ZXQPH4QXZ 、全環境での実行確認 ZXQPH5QXZ 。": "Across the full requirement registry (provisional), design coverage is ZXQPH0QXZ, execution coverage for ZXQPH1QXZ, ZXQPH2QXZ and ZXQPH3QXZ is ZXQPH4QXZ, and execution coverage across all environments is ZXQPH5QXZ.",
-    "いずれかのツールで確認した要求を重複なく数えます。": "Each requirement counts once if any of these tools confirms it."
+    "いずれかのツールで確認した要求を重複なく数えます。": "Each requirement counts once if any of these tools confirms it.",
+    "分配と絞り込みの順序を変えると二回目の採取で二つのインスタンスの網羅率が分かれる。": "Filtering before or after distribution gives different instance coverage at the second sample.",
+    "最後の組ではログファイルを含む全七引数を指定しても遅延が ZXQPH0QXZ になる。": "The last pair gives a delay of ZXQPH0QXZ even with all seven arguments, including the log file.",
+    "設定ファイル内の指示による上書きは別に検査する。": "A separate test checks overrides of configuration directives.",
+    "登録時に名前を拒否する場合と、設計内の呼び出し位置で拒否する場合の両方を確認する。": "Accept rejection at registration or at the call site in the design.",
+    "連想配列、互換性のない要素型、カバーグループ内の識別子を使う場合は該当式の診断を調べる。": "Check the diagnostics at the expression for associative arrays, incompatible element types and identifiers within the covergroup.",
+    "ZXQPH0QXZ : しきい値を値渡しで渡し、構築後に呼び出し側の値を変えてから各候補を個別に採取する。": "ZXQPH0QXZ: Pass the threshold by value, change the caller's variable after construction and sample each candidate separately.",
+    "ZXQPH0QXZ : 設定ファイルを省略してログファイルと倍率を指定し、最大値の遅延が ZXQPH1QXZ になることを確認する。": "ZXQPH0QXZ: Omit the configuration file and supply a log file and scale factors. Check that the maximum delay is ZXQPH1QXZ.",
+    "ZXQPH0QXZ : 空の設定ファイルを受け付ける処理系で、設定ファイルを省略した場合と指定した場合の遅延を六組で比較する。": "ZXQPH0QXZ: For tools that accept empty configuration files, compare six pairs of delays with that argument omitted and supplied.",
+    "ZXQPH0QXZ : 先頭にドル記号のないシステムタスク名を登録する。": "ZXQPH0QXZ: Register a system task name without its leading dollar sign.",
+    "ZXQPH0QXZ : 実数変数と実数関数に文字列を書き、ベクターに強度を書いて、各呼び出し直後のエラーレベルを確認する。": "ZXQPH0QXZ: Write strings to a real variable and a real function, and a strength to a vector. Check the error level immediately after each call.",
+    "ZXQPH0QXZ : 絶対時刻と遅延の指定が一致する時刻ゼロで、時刻開始時の再登録は成功し、読み書き同期からの同じ登録は拒否されることを確認する。": "ZXQPH0QXZ: At time zero an absolute time of zero and a zero delay coincide. Verify that registration succeeds at the start of the time step and fails during read/write synchronization.",
+    "ZXQPH0QXZ : 時刻ゼロの開始領域で再登録したコールバックが同じ時刻で実行されることを確認する。": "ZXQPH0QXZ: A callback registered again in the start region at time zero must run in that same time step.",
+    "ZXQPH0QXZ : 読み取り専用コールバックから即時書き込みを試み、エラーの通知と変数の値の保持を確認する。": "ZXQPH0QXZ: Attempt an immediate write from a read-only callback and check both the error indication and the unchanged value.",
+    "ZXQPH0QXZ : 同じ配列を値渡しと参照渡しで渡し、前者から作ったビンを固定し、後者から変更後の値を採取する。": "ZXQPH0QXZ: Pass the same array by value and by reference. Construct fixed bins from the copy and sample later changes through the reference.",
+    "ZXQPH0QXZ : 七引数すべてを指定した呼び出しと設定ファイルだけを省略した呼び出しを比較し、どちらも最大値に倍率を掛けた遅延になることを確認する。": "ZXQPH0QXZ: Compare a call with all seven arguments against one omitting only the configuration file. Both must give the scaled maximum delay.",
+    "ZXQPH0QXZ : 最大値を基準に三つの係数を掛け、最小値、標準値、最大値の順に遅延が変わることを確認する。": "ZXQPH0QXZ: Apply each of the three factors to the maximum value and compare the delays selected by the minimum, typical and maximum settings.",
+    "元の三つ組を個別に拡大すると最初の二つの遅延が変わる。": "Scaling the original triple element by element would change the first two delays."
   }
 }

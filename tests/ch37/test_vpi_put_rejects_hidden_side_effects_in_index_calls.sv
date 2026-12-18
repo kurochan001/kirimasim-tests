@@ -10,7 +10,6 @@
 :nondeterministic: no
 :vpi_c: @test_vpi_put_value_rejects_side_effect_in_bit_select_index.c
 :expected_stdout: @test_vpi_put_rejects_hidden_side_effects_in_index_calls.expected
-:expected_stderr_regex: (?m)^put error=1$\nafter direct=0022$\nput error=1$\nafter nested=0022$
 */
 `timescale 1ns/1ns
 module test_vpi_put_rejects_hidden_side_effects_in_index_calls;

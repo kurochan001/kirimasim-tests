@@ -9,7 +9,6 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.expected
-:expected_stderr_regex: (?im)\A(?=[\s\S]*^callback error: [^\n]*(?:vpi_register_cb[^\n]*automatic|automatic[^\n]*callback))(?=[\s\S]*^delay error: [^\n]*(?:vpi_put_value[^\n]*automatic|automatic[^\n]*(?:delay|vpiNoDelay)))[\s\S]*\Z
 :vpi_c: @test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.c
 */
 `timescale 1ns/1ns

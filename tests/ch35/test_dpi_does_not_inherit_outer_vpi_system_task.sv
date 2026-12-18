@@ -9,6 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :dpi_c: @test_dpi_does_not_inherit_outer_vpi_system_task.c
+:vpi_c: @test_dpi_does_not_inherit_outer_vpi_system_task.c
 :expected_stdout: @test_dpi_does_not_inherit_outer_vpi_system_task.expected
 */
 module test_dpi_does_not_inherit_outer_vpi_system_task;

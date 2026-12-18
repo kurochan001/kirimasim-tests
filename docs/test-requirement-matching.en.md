@@ -32,8 +32,8 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 
 - `citation_refinement` : 192 item.
 - `compound_requirement` : 176 item.
-- `oracle_issue` : 241 item.
-- `partial_observation` : 2291 item.
+- `oracle_issue` : 240 item.
+- `partial_observation` : 2292 item.
 
 <a id="章別の登録状況"></a>
 

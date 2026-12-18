@@ -17,12 +17,13 @@ module test_annex_set_expression_construction;
   byte source_values[] = '{2, 5};
   typedef string incompatible_t[2];
 
-  covergroup cg(ref byte choices[]);
+  // Only the sample-time expression follows the caller's array by reference.
+  covergroup cg(input byte choices[], ref byte current[]);
     point: coverpoint sample_value {
       bins selected[] = choices;
       ignore_bins local_bin = {31};
     }
-    live: coverpoint choices[0] { bins updates[] = {42, 44}; }
+    live: coverpoint current[0] { bins updates[] = {42, 44}; }
   endgroup
 
   cg first, second;
@@ -43,10 +44,10 @@ module test_annex_set_expression_construction;
   endtask
 
   initial begin
-    first = new(source_values);
+    first = new(source_values, source_values);
     source_values[0] = 7;
     source_values[1] = 9;
-    second = new(source_values);
+    second = new(source_values, source_values);
     source_values[0] = 42;
     source_values[1] = 43;
     take(42);

@@ -1,0 +1,168 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch19/test_annex_set_expression_construction": {
+   "status": "known",
+   "reason": "compile failed: tests/ch19/test_annex_set_expression_construction.sv:21: syntax error",
+   "inputs_sha256": "3090c60a902e795a286c1dd8bf29001ed625e73118e074ccb469e63e6951b195"
+  },
+  "ch19/test_cg_bin_syntax_all_forms": {
+   "status": "known",
+   "reason": "compile failed: tests/ch19/test_cg_bin_syntax_all_forms.sv:37: syntax error",
+   "inputs_sha256": "4d489482c91fee04d8d540024cecfd75b0b48d238cb25a442038af427b3b4648"
+  },
+  "ch19/test_cg_bins_with_set_expr": {
+   "status": "known",
+   "reason": "compile failed: tests/ch19/test_cg_bins_with_set_expr.sv:27: syntax error",
+   "inputs_sha256": "e802b6772eb097c045c242aabd1ee4cc30c3f538bf4bd12b23345f631ff44f01"
+  },
+  "ch19/test_cg_with_construction_freezes_filter": {
+   "status": "known",
+   "reason": "compile failed: tests/ch19/test_cg_with_construction_freezes_filter.sv:36: syntax error",
+   "inputs_sha256": "2c1909fa3f93103e5a4c4cc5de8063e1de09445766803974bcb26262e4555bd8"
+  },
+  "ch21/test_readmemb_stops_after_enum_value_beyond_base_range": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'first=1 later stayed=0 later loaded=1', expected 'first=1 later stayed=1 later loaded=0'",
+   "inputs_sha256": "e744a8fd3290907ef2fb3551a7e4e23a445d8ae05e899f020534a7a35c619e88"
+  },
+  "ch21/test_readmemh_stops_after_enum_value_beyond_base_range": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'first=1 later stayed=0 later loaded=1', expected 'first=1 later stayed=1 later loaded=0'",
+   "inputs_sha256": "b9491cc2e193bedcd54c03e1beab5520629e0670e5ac17e0570b805a812b10b1"
+  },
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "known",
+   "reason": "compile failed: tests/ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one.sv:96: sorry: \"inside\" expressions not supported yet.",
+   "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678"
+  },
+  "ch32/test_sdf_explicit_arguments_without_config": {
+   "status": "known",
+   "reason": "compile failed: tests/ch32/test_sdf_explicit_arguments_without_config.sv:57: sorry: \"inside\" expressions not supported yet.",
+   "inputs_sha256": "f73df583e6fd136839e41c0076ef334e66f33dc6961307274740921b9fd59965"
+  },
+  "ch32/test_sdf_pathpulse_constructs": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'u1 y:', expected 'u1 y: 50:x 52:0 70:x 73:0 90:x 94:0 110:1 115:0 130:1 136:0'",
+   "inputs_sha256": "7a1aaf9c7f2c023f8b9acda0e4efbbd09b1287350e80dbf13f367379e068c8bd"
+  },
+  "ch32/test_sdf_pathpulse_delay_placement": {
+   "status": "known",
+   "reason": "output differs: line 2 is missing, expected 't=50 y=x'",
+   "inputs_sha256": "0a2ad574167821c5eb9efc907a91c4c3d54a931846d202d1cec37eb39bb6e351"
+  },
+  "ch32/test_sdf_scale_type_members": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'SDF WARNING: tests/ch32/test_sdf_scale_type_members.sv:85...', expected 'w0, not annotated: 1'",
+   "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5"
+  },
+  "ch35/test_35_extra_H_9_5_vpi_printf": {
+   "status": "known",
+   "reason": "compile failed: tests/ch35/test_35_extra_H_9_5_vpi_printf.sv:23: syntax error",
+   "inputs_sha256": "faf088e8a1d14a0c2ed712be24ea8f0e770731cd23ead1b41b9eb1124e4d11ef"
+  },
+  "ch35/test_dpi_and_vpi_handles_use_distinct_apis": {
+   "status": "known",
+   "reason": "compile failed: tests/ch35/test_dpi_and_vpi_handles_use_distinct_apis.sv:17: syntax error",
+   "inputs_sha256": "acade5a26bb174c137a0a532d962480e229e904173d17d3a1082bfeb46f4abd3"
+  },
+  "ch35/test_dpi_context_requires_separate_vpi_activation": {
+   "status": "known",
+   "reason": "compile failed: tests/ch35/test_dpi_context_requires_separate_vpi_activation.sv:17: syntax error",
+   "inputs_sha256": "22ca66637964fbead9bcdb016b90de3af0c9c347bf4c4e695e9dd7c6da0a7c69"
+  },
+  "ch35/test_dpi_does_not_inherit_outer_vpi_system_task": {
+   "status": "known",
+   "reason": "VPI build failed: compilation terminated.",
+   "inputs_sha256": "2579d432e572b7526dcfd837aff2f8fdf0a94358c05bd681a3e4777dd4cab3b6"
+  },
+  "ch35/test_dpi_vpi_systf_handle_in_import": {
+   "status": "known",
+   "reason": "compile failed: tests/ch35/test_dpi_vpi_systf_handle_in_import.sv:39: syntax error",
+   "inputs_sha256": "a1fd2189b5e6b80224578c503bf6debf0345aa5f053085ca85db403cf40f0a3b"
+  },
+  "ch36/test_36_extra_systf_name_dollar": {
+   "status": "pass",
+   "inputs_sha256": "d72d71172c63e064ec368554d0951af0b911e7c4f5bddb204fec221b45707df5"
+  },
+  "ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes": {
+   "status": "known",
+   "reason": "compile failed: tests/ch37/test_vpi_automatic_frames_reject_callbacks_and_delayed_writes.sv:18: sorry: Overriding the default variable lifetime is not yet supported.",
+   "inputs_sha256": "ea4e7e4456eb10c580a7db8107d2d24a3e2f49712b63e43fe86f143cf43b67c8"
+  },
+  "ch37/test_vpi_index_relation_preserves_side_effecting_call": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'relation decision=0 untouched=0 value=1 once=1', expected 'relation decision=1 untouched=1 value=1 once=1'",
+   "inputs_sha256": "da721cbe6c9b9a7c5ea2f806ba37b02b582a2e929d77e20760512127c954d2d2"
+  },
+  "ch37/test_vpi_put_rejects_hidden_side_effects_in_index_calls": {
+   "status": "known",
+   "reason": "crashed (signal 6)",
+   "inputs_sha256": "5e945b01e23019fdcc3cf3452ce504872b9b0628811d837d8a5d7865257ac679"
+  },
+  "ch37/test_vpi_put_value_side_effect": {
+   "status": "known",
+   "reason": "crashed (signal 6)",
+   "inputs_sha256": "2a1af95d57575e529839a9e0b75f5d7113a0fe634c3a7139b71bd94586edd9a1"
+  },
+  "ch37/test_vpi_size_query_preserves_side_effecting_string_call": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'property decision=1 untouched=0 value=1 once=1', expected 'property decision=1 untouched=1 value=1 once=1'",
+   "inputs_sha256": "bb4bd8bed93ec26bd8dc5d468950365bfe88105a71adf223fbc023010928576a"
+  },
+  "ch38/test_vpi_put_value_illegal_formats": {
+   "status": "known",
+   "reason": "crashed (signal 6)",
+   "inputs_sha256": "b9e97c2d1f8d859d2818dc40cf20c245c9b8fc3543de819e1e2fb05fa92cbcda"
+  },
+  "ch38/test_vpi_readonly_callback_rejects_immediate_write": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'write error=0', expected 'write error=1'",
+   "inputs_sha256": "50f89a12dc1056610dd4b4132c679d67a76622808a2937beefa775e69b4ffdb5"
+  },
+  "ch38/test_vpi_time_callback_preserves_high_delay_word_and_ignores_next_time_value": {
+   "status": "pass",
+   "inputs_sha256": "d03a7af55ecba8e8ed0f52a245e7c4793a636ded6cdb375b1ec0815af0f66ab4"
+  },
+  "ch38/test_vpi_time_callback_reentrant_start_stays_before_active_events": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'active t=0', expected 'start region time=0:0'",
+   "inputs_sha256": "9e3c71e7251e18f5ec4de2bf91af3770299dd065ee05f32da358ea8ab303d530"
+  },
+  "ch38/test_vpi_time_callback_rejects_null_and_suppressed_time_fields": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'null time rejected=1 vpi-error=0', expected 'null time rejected=1 vpi-error=1'",
+   "inputs_sha256": "693341d3f21c0b774bb5b2255824ca11beac3db79f6354fee3420d5d50080e57"
+  },
+  "ch38/test_vpi_time_callback_rejects_zero_delay_read_write_registration_from_read_only": {
+   "status": "known",
+   "reason": "output differs: line 4 is 'read-only write rejected=0 vpi-error=0', expected 'read-only write rejected=1 vpi-error=1'",
+   "inputs_sha256": "f469086635b35438338df357b786d8e7d477e040a5bc512c08ce065198a5e910"
+  },
+  "ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice": {
+   "status": "known",
+   "reason": "output differs: line 3 is 'active t=0', expected 'start region time=0:0'",
+   "inputs_sha256": "e6b57c716ce48dd953b26236b489cfd5b66ef061ca87276e37195602b6fa0e74"
+  },
+  "ch7/test_dynamic_array_and_queue_operations": {
+   "status": "pass",
+   "inputs_sha256": "8e6f860e08799021dba03f8f39ce341e2cf56a612b2691c2fc4a188d7a58e4db"
+  },
+  "ch7/test_queue_edge_2": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'FAIL: Slice access failed', expected 'PASS: Queue edge cases'",
+   "inputs_sha256": "af799299eb5aca381d9e3d97154aa8672b10e0add1eaea933f84ae00375d9782"
+  },
+  "ch7/test_queue_refs_outdated_by_bounded_push_and_assignment": {
+   "status": "known",
+   "reason": "compile failed: tests/ch7/test_queue_refs_outdated_by_bounded_push_and_assignment.sv:41: sorry: Reference ports not supported yet.",
+   "inputs_sha256": "500c1a776f0cb58ebe71923413a6381fe0a8b62c60c7963c934f91ec66471e1c"
+  }
+ },
+ "generated_at": "2026-12-18T00:38:20.744201+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

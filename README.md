@@ -93,11 +93,11 @@ The suite has **23135 tests** in 38 chapters. 15289 of them are generated. The [
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10570 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10569 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3639 |
-| The standard only, with no fixed-release simulator oracle recorded | 8926 |
+| The standard only, with no fixed-release simulator oracle recorded | 8927 |
 
-6166 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 817 use VPI (`:vpi_c:`). A test can use both. 3150 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6167 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3150 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -136,7 +136,7 @@ The suite has **23135 tests** in 38 chapters. 15289 of them are generated. The [
 | 35 | Direct programming interface | 488 |  | 142 | 346 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 36 | 22 | 47 |
 | 37 | VPI object model diagrams | 304 | 20 | 1 | 283 |
-| 38 | VPI routine definitions | 278 | 70 | 10 | 198 |
+| 38 | VPI routine definitions | 278 | 69 | 10 | 199 |
 | 39 | Assertion API | 51 |  | 1 | 50 |
 | 40 | Code coverage control and API | 46 | 1 | 3 | 42 |
 <!-- suite-stats:end -->
@@ -895,7 +895,10 @@ values (`--seed` chooses them); without `--coverage-user`, Verilator does not
 run cover statements. Verilator's own lines are removed before comparing: its
 banners and its run-time warnings (`%Warning-...`), which it prints on
 standard output, for example when the constraints of a `randomize()` call
-cannot be met. The model runs with `+verilator+error+limit+1000000`: by
+cannot be met. The runner also filters Verilator's complete bounded queue
+overflow warning (§7.10.5) from the output comparison. Diagnostic checks
+still see the original messages, and other lines starting with `%Warning:`
+remain in the comparison. The model runs with `+verilator+error+limit+1000000`: by
 default Verilator stops at the first `$error`, which the standard has report
 an error and go on (20.10). Tests whose results depend on random values print only what
 the standard fixes, such as whether every constraint held. The C file of a

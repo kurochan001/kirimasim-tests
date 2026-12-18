@@ -2955,565 +2955,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 109/152.
-  - The confirmed combination of the 3 factor: 10/17.
-  - Mandatory case: 3/7.
-  - Case statuses: pass=20, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/152.
+  - The confirmed combination of the 3 factor: 0/17.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
-  - The confirmed combination of the 2 factor: 210/221.
-  - The confirmed combination of the 3 factor: 28/31.
-  - Mandatory case: 5/8.
-  - Case statuses: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/221.
+  - The confirmed combination of the 3 factor: 0/31.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/assertion-models-20261205-verilator5054-seed73.json
 
@@ -3525,565 +3640,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
-  - The confirmed combination of the 2 factor: 104/152.
-  - The confirmed combination of the 3 factor: 9/17.
-  - Mandatory case: 3/7.
-  - Case statuses: pass=18, fail=0, known=14, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/152.
+  - The confirmed combination of the 3 factor: 0/17.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
-  - The confirmed combination of the 2 factor: 210/221.
-  - The confirmed combination of the 3 factor: 28/31.
-  - Mandatory case: 5/8.
-  - Case statuses: pass=28, fail=0, known=3, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/221.
+  - The confirmed combination of the 3 factor: 0/31.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/assertion-wait-20261031-icarus13.json
 
@@ -190300,565 +190530,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
-  - The confirmed combination of the 2 factor: 99/99.
-  - The confirmed combination of the 3 factor: 70/70.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/99.
+  - The confirmed combination of the 3 factor: 0/70.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/cycledrive-20261206-verilator5054-seed73.json
 
@@ -190870,565 +191215,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
-  - The confirmed combination of the 2 factor: 99/99.
-  - The confirmed combination of the 3 factor: 70/70.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/99.
+  - The confirmed combination of the 3 factor: 0/70.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/default-20261031-icarus13.json
 
@@ -196120,565 +196580,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
-  - The confirmed combination of the 2 factor: 66/100.
-  - The confirmed combination of the 3 factor: 36/72.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/dpi-array-20261112-verilator5052-seed73.json
 
@@ -196690,565 +197265,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
-  - The confirmed combination of the 2 factor: 66/100.
-  - The confirmed combination of the 3 factor: 36/72.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=18, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/edgedpiquery-20261112-icarus13.json
 
@@ -197830,565 +198520,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
-  - The confirmed combination of the 2 factor: 133/259.
-  - The confirmed combination of the 3 factor: 42/152.
-  - Mandatory case: 1/5.
-  - Case statuses: pass=16, fail=0, known=48, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/259.
+  - The confirmed combination of the 3 factor: 0/152.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=64, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
-  - The confirmed combination of the 2 factor: 109/176.
-  - The confirmed combination of the 3 factor: 24/63.
-  - Mandatory case: 3/7.
-  - Case statuses: pass=6, fail=0, known=10, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/176.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=16, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/edgedpiquery-20261112-verilator5052-seed73.json
 
@@ -198400,565 +199205,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
-  - The confirmed combination of the 2 factor: 133/259.
-  - The confirmed combination of the 3 factor: 42/152.
-  - Mandatory case: 1/5.
-  - Case statuses: pass=16, fail=0, known=48, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/259.
+  - The confirmed combination of the 3 factor: 0/152.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=64, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
-  - The confirmed combination of the 2 factor: 109/176.
-  - The confirmed combination of the 3 factor: 24/63.
-  - Mandatory case: 3/7.
-  - Case statuses: pass=6, fail=0, known=10, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/176.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=16, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/event-or-iff-20261031-icarus13.json
 
@@ -207756,569 +208676,684 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 - Execution timestamp: 2026-11-11T17:09:49.916961+00:00.
 
 - scheduling_visibility:
-  - The confirmed combination of the 2 factor: 126/126.
-  - The confirmed combination of the 3 factor: 44/51.
+  - The confirmed combination of the 2 factor: 0/126.
+  - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
-  - Case statuses: pass=274, fail=0, known=51, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=325, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
-  - The confirmed combination of the 2 factor: 104/162.
-  - The confirmed combination of the 3 factor: 18/44.
+  - The confirmed combination of the 2 factor: 0/162.
+  - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
-  - Case statuses: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
-  - The confirmed combination of the 2 factor: 143/143.
-  - The confirmed combination of the 3 factor: 63/63.
-  - Mandatory case: 3/3.
-  - Case statuses: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/143.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
-  - The confirmed combination of the 2 factor: 129/162.
-  - The confirmed combination of the 3 factor: 28/48.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=20, fail=0, known=16, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/162.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
-  - The confirmed combination of the 2 factor: 122/185.
-  - The confirmed combination of the 3 factor: 31/76.
+  - The confirmed combination of the 2 factor: 0/185.
+  - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
-  - Case statuses: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
-  - The confirmed combination of the 2 factor: 166/298.
-  - The confirmed combination of the 3 factor: 34/92.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=23, fail=0, known=33, unsupported=0, stale=0, not_run=0.
-- cast_pipeline:
-  - The confirmed combination of the 2 factor: 131/214.
-  - The confirmed combination of the 3 factor: 32/76.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0.
-- task_argument_visibility:
-  - The confirmed combination of the 2 factor: 121/144.
-  - The confirmed combination of the 3 factor: 32/52.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=21, fail=0, known=15, unsupported=0, stale=0, not_run=0.
-- argument_binding_index:
-  - The confirmed combination of the 2 factor: 75/162.
-  - The confirmed combination of the 3 factor: 15/63.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0.
-- packed_structure:
-  - The confirmed combination of the 2 factor: 133/186.
-  - The confirmed combination of the 3 factor: 24/52.
-  - Mandatory case: 0/3.
-  - Case statuses: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0.
-- case_matching:
-  - The confirmed combination of the 2 factor: 81/220.
-  - The confirmed combination of the 3 factor: 18/82.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=6, fail=0, known=30, unsupported=0, stale=0, not_run=0.
-- port_connection:
-  - The confirmed combination of the 2 factor: 133/204.
-  - The confirmed combination of the 3 factor: 24/56.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
-- unpacked_array_copy:
-  - The confirmed combination of the 2 factor: 95/148.
-  - The confirmed combination of the 3 factor: 21/52.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
-- bit_vector_queries:
-  - The confirmed combination of the 2 factor: 132/285.
-  - The confirmed combination of the 3 factor: 33/108.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=17, fail=0, known=43, unsupported=0, stale=0, not_run=0.
-- streaming_permutation:
-  - The confirmed combination of the 2 factor: 105/182.
-  - The confirmed combination of the 3 factor: 22/68.
+  - The confirmed combination of the 2 factor: 0/298.
+  - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=56, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- cast_pipeline:
+  - The confirmed combination of the 2 factor: 0/214.
+  - The confirmed combination of the 3 factor: 0/76.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- task_argument_visibility:
+  - The confirmed combination of the 2 factor: 0/144.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- argument_binding_index:
+  - The confirmed combination of the 2 factor: 0/162.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- packed_structure:
+  - The confirmed combination of the 2 factor: 0/186.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- case_matching:
+  - The confirmed combination of the 2 factor: 0/220.
+  - The confirmed combination of the 3 factor: 0/82.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- port_connection:
+  - The confirmed combination of the 2 factor: 0/204.
+  - The confirmed combination of the 3 factor: 0/56.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- unpacked_array_copy:
+  - The confirmed combination of the 2 factor: 0/148.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- bit_vector_queries:
+  - The confirmed combination of the 2 factor: 0/285.
+  - The confirmed combination of the 3 factor: 0/108.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- streaming_permutation:
+  - The confirmed combination of the 2 factor: 0/182.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
-  - The confirmed combination of the 2 factor: 117/302.
-  - The confirmed combination of the 3 factor: 42/174.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=16, fail=0, known=84, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/302.
+  - The confirmed combination of the 3 factor: 0/174.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=100, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
-  - The confirmed combination of the 2 factor: 145/261.
-  - The confirmed combination of the 3 factor: 39/162.
-  - Mandatory case: 2/8.
-  - Case statuses: pass=15, fail=0, known=57, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/261.
+  - The confirmed combination of the 3 factor: 0/162.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
-  - The confirmed combination of the 2 factor: 109/253.
-  - The confirmed combination of the 3 factor: 24/106.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=9, fail=0, known=35, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/253.
+  - The confirmed combination of the 3 factor: 0/106.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
-  - The confirmed combination of the 2 factor: 141/258.
-  - The confirmed combination of the 3 factor: 35/120.
+  - The confirmed combination of the 2 factor: 0/258.
+  - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
-  - Case statuses: pass=17, fail=0, known=31, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
-  - The confirmed combination of the 2 factor: 129/257.
-  - The confirmed combination of the 3 factor: 29/96.
-  - Mandatory case: 3/5.
-  - Case statuses: pass=19, fail=0, known=41, unsupported=0, stale=0, not_run=0.
-- division_context:
-  - The confirmed combination of the 2 factor: 142/283.
-  - The confirmed combination of the 3 factor: 21/98.
-  - Mandatory case: 4/5.
-  - Case statuses: pass=12, fail=0, known=60, unsupported=0, stale=0, not_run=0.
-- dynamic_array_resize:
-  - The confirmed combination of the 2 factor: 116/219.
-  - The confirmed combination of the 3 factor: 30/96.
-  - Mandatory case: 1/5.
-  - Case statuses: pass=11, fail=0, known=27, unsupported=0, stale=0, not_run=0.
-- concatenated_assignment:
-  - The confirmed combination of the 2 factor: 181/265.
-  - The confirmed combination of the 3 factor: 48/126.
-  - Mandatory case: 3/5.
-  - Case statuses: pass=24, fail=0, known=48, unsupported=0, stale=0, not_run=0.
-- packed_logical_reduction:
-  - The confirmed combination of the 2 factor: 146/218.
-  - The confirmed combination of the 3 factor: 72/142.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=36, fail=0, known=34, unsupported=0, stale=0, not_run=0.
-- logical_short_circuit:
-  - The confirmed combination of the 2 factor: 99/214.
-  - The confirmed combination of the 3 factor: 46/236.
+  - The confirmed combination of the 2 factor: 0/257.
+  - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
-  - Case statuses: pass=24, fail=0, known=68, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- division_context:
+  - The confirmed combination of the 2 factor: 0/283.
+  - The confirmed combination of the 3 factor: 0/98.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- dynamic_array_resize:
+  - The confirmed combination of the 2 factor: 0/219.
+  - The confirmed combination of the 3 factor: 0/96.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=38, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- concatenated_assignment:
+  - The confirmed combination of the 2 factor: 0/265.
+  - The confirmed combination of the 3 factor: 0/126.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- packed_logical_reduction:
+  - The confirmed combination of the 2 factor: 0/218.
+  - The confirmed combination of the 3 factor: 0/142.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=70, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- logical_short_circuit:
+  - The confirmed combination of the 2 factor: 0/214.
+  - The confirmed combination of the 3 factor: 0/236.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=92, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=47, not_run=17.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
-  - The confirmed combination of the 2 factor: 58/104.
-  - The confirmed combination of the 3 factor: 20/59.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=7, fail=0, known=20, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/104.
+  - The confirmed combination of the 3 factor: 0/59.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
-  - The confirmed combination of the 2 factor: 133/308.
-  - The confirmed combination of the 3 factor: 22/90.
+  - The confirmed combination of the 2 factor: 0/308.
+  - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
-  - Case statuses: pass=8, fail=0, known=32, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
-  - The confirmed combination of the 2 factor: 95/305.
-  - The confirmed combination of the 3 factor: 19/174.
+  - The confirmed combination of the 2 factor: 0/305.
+  - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
-  - Case statuses: pass=6, fail=0, known=40, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
-  - The confirmed combination of the 2 factor: 108/303.
-  - The confirmed combination of the 3 factor: 25/178.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=7, fail=0, known=39, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/303.
+  - The confirmed combination of the 3 factor: 0/178.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
-  - The confirmed combination of the 2 factor: 105/315.
-  - The confirmed combination of the 3 factor: 21/154.
+  - The confirmed combination of the 2 factor: 0/315.
+  - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
-  - Case statuses: pass=4, fail=0, known=30, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
-  - The confirmed combination of the 2 factor: 109/165.
-  - The confirmed combination of the 3 factor: 29/72.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
-  - The confirmed combination of the 2 factor: 133/225.
-  - The confirmed combination of the 3 factor: 34/96.
-  - Mandatory case: 3/7.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/225.
+  - The confirmed combination of the 3 factor: 0/96.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
-  - The confirmed combination of the 2 factor: 126/214.
-  - The confirmed combination of the 3 factor: 36/88.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/214.
+  - The confirmed combination of the 3 factor: 0/88.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
-  - The confirmed combination of the 2 factor: 130/202.
-  - The confirmed combination of the 3 factor: 43/99.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/202.
+  - The confirmed combination of the 3 factor: 0/99.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
-  - The confirmed combination of the 2 factor: 102/161.
-  - The confirmed combination of the 3 factor: 44/120.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/161.
+  - The confirmed combination of the 3 factor: 0/120.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
-  - The confirmed combination of the 2 factor: 160/246.
-  - The confirmed combination of the 3 factor: 46/111.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/246.
+  - The confirmed combination of the 3 factor: 0/111.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
-  - The confirmed combination of the 2 factor: 90/148.
-  - The confirmed combination of the 3 factor: 30/68.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/148.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
-  - The confirmed combination of the 2 factor: 100/159.
-  - The confirmed combination of the 3 factor: 47/128.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/159.
+  - The confirmed combination of the 3 factor: 0/128.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
-  - The confirmed combination of the 2 factor: 52/109.
-  - The confirmed combination of the 3 factor: 14/52.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=3, fail=0, known=10, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
-  - The confirmed combination of the 2 factor: 90/141.
-  - The confirmed combination of the 3 factor: 41/129.
-  - Mandatory case: 2/7.
-  - Case statuses: pass=17, fail=0, known=46, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/141.
+  - The confirmed combination of the 3 factor: 0/129.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=63, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=39, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=39, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
-  - The confirmed combination of the 2 factor: 147/248.
-  - The confirmed combination of the 3 factor: 28/82.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/248.
+  - The confirmed combination of the 3 factor: 0/82.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=40, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
-  - The confirmed combination of the 2 factor: 98/165.
-  - The confirmed combination of the 3 factor: 26/74.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/74.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=41, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=41, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=25, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
-  - The confirmed combination of the 2 factor: 27/165.
-  - The confirmed combination of the 3 factor: 6/68.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=2, fail=0, known=34, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
-  - The confirmed combination of the 2 factor: 108/183.
-  - The confirmed combination of the 3 factor: 28/78.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/183.
+  - The confirmed combination of the 3 factor: 0/78.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
-  - The confirmed combination of the 2 factor: 138/245.
-  - The confirmed combination of the 3 factor: 34/92.
-  - Mandatory case: 6/9.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/245.
+  - The confirmed combination of the 3 factor: 0/92.
+  - Mandatory case: 0/9.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
-  - The confirmed combination of the 2 factor: 111/154.
-  - The confirmed combination of the 3 factor: 53/81.
-  - Mandatory case: 4/8.
-  - Case statuses: pass=19, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/154.
+  - The confirmed combination of the 3 factor: 0/81.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
-  - The confirmed combination of the 2 factor: 55/93.
-  - The confirmed combination of the 3 factor: 19/60.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=5, fail=0, known=13, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/93.
+  - The confirmed combination of the 3 factor: 0/60.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=13, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
-  - The confirmed combination of the 2 factor: 65/109.
-  - The confirmed combination of the 3 factor: 16/44.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=4, fail=0, known=8, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/44.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=12, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
-  - The confirmed combination of the 2 factor: 96/96.
-  - The confirmed combination of the 3 factor: 48/48.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/96.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
-  - The confirmed combination of the 2 factor: 108/108.
-  - The confirmed combination of the 3 factor: 60/60.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/108.
+  - The confirmed combination of the 3 factor: 0/60.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
-  - The confirmed combination of the 2 factor: 66/100.
-  - The confirmed combination of the 3 factor: 36/72.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=18, fail=0, known=8, unsupported=0, stale=4, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
-  - The confirmed combination of the 2 factor: 109/109.
-  - The confirmed combination of the 3 factor: 50/50.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/50.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
-  - The confirmed combination of the 2 factor: 70/70.
-  - The confirmed combination of the 3 factor: 40/40.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/70.
+  - The confirmed combination of the 3 factor: 0/40.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
-  - The confirmed combination of the 2 factor: 79/81.
-  - The confirmed combination of the 3 factor: 37/48.
-  - Mandatory case: 3/4.
-  - Case statuses: pass=14, fail=0, known=4, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/81.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=9, not_run=7.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
-  - The confirmed combination of the 2 factor: 170/174.
-  - The confirmed combination of the 3 factor: 56/63.
-  - Mandatory case: 5/6.
-  - Case statuses: pass=25, fail=0, known=2, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/174.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
-  - The confirmed combination of the 2 factor: 119/138.
-  - The confirmed combination of the 3 factor: 52/75.
-  - Mandatory case: 4/6.
-  - Case statuses: pass=18, fail=0, known=9, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/138.
+  - The confirmed combination of the 3 factor: 0/75.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
-  - The confirmed combination of the 2 factor: 172/172.
-  - The confirmed combination of the 3 factor: 79/79.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/172.
+  - The confirmed combination of the 3 factor: 0/79.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=33, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
-  - The confirmed combination of the 2 factor: 103/151.
-  - The confirmed combination of the 3 factor: 36/92.
-  - Mandatory case: 6/10.
-  - Case statuses: pass=13, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/151.
+  - The confirmed combination of the 3 factor: 0/92.
+  - Mandatory case: 0/10.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=27, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
-  - The confirmed combination of the 2 factor: 77/100.
-  - The confirmed combination of the 3 factor: 20/40.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/40.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
-  - Case statuses: pass=0, fail=0, known=29, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
-  - The confirmed combination of the 2 factor: 133/181.
-  - The confirmed combination of the 3 factor: 61/110.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=18, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/181.
+  - The confirmed combination of the 3 factor: 0/110.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
-  - The confirmed combination of the 2 factor: 113/183.
-  - The confirmed combination of the 3 factor: 48/126.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/183.
+  - The confirmed combination of the 3 factor: 0/126.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
-  - The confirmed combination of the 2 factor: 151/225.
-  - The confirmed combination of the 3 factor: 48/122.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/225.
+  - The confirmed combination of the 3 factor: 0/122.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
-  - The confirmed combination of the 2 factor: 163/244.
-  - The confirmed combination of the 3 factor: 49/110.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=18, fail=0, known=16, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/244.
+  - The confirmed combination of the 3 factor: 0/110.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
-  - The confirmed combination of the 2 factor: 146/228.
-  - The confirmed combination of the 3 factor: 42/112.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/228.
+  - The confirmed combination of the 3 factor: 0/112.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
-  - The confirmed combination of the 2 factor: 127/183.
-  - The confirmed combination of the 3 factor: 48/135.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/183.
+  - The confirmed combination of the 3 factor: 0/135.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
-  - The confirmed combination of the 2 factor: 193/293.
-  - The confirmed combination of the 3 factor: 65/160.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/293.
+  - The confirmed combination of the 3 factor: 0/160.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
-  - The confirmed combination of the 2 factor: 189/274.
-  - The confirmed combination of the 3 factor: 37/96.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/274.
+  - The confirmed combination of the 3 factor: 0/96.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
-  - The confirmed combination of the 2 factor: 211/297.
-  - The confirmed combination of the 3 factor: 57/132.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/297.
+  - The confirmed combination of the 3 factor: 0/132.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
-  - The confirmed combination of the 2 factor: 66/292.
-  - The confirmed combination of the 3 factor: 12/142.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=3, fail=0, known=33, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/292.
+  - The confirmed combination of the 3 factor: 0/142.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
-  - The confirmed combination of the 2 factor: 178/249.
-  - The confirmed combination of the 3 factor: 47/118.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/249.
+  - The confirmed combination of the 3 factor: 0/118.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
-  - The confirmed combination of the 2 factor: 113/223.
-  - The confirmed combination of the 3 factor: 40/140.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/223.
+  - The confirmed combination of the 3 factor: 0/140.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=48, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
-  - The confirmed combination of the 2 factor: 210/303.
-  - The confirmed combination of the 3 factor: 69/148.
-  - Mandatory case: 1/8.
-  - Case statuses: pass=32, fail=0, known=34, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/303.
+  - The confirmed combination of the 3 factor: 0/148.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=66, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
-  - The confirmed combination of the 2 factor: 94/278.
-  - The confirmed combination of the 3 factor: 18/135.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=6, fail=0, known=45, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/278.
+  - The confirmed combination of the 3 factor: 0/135.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
-  - The confirmed combination of the 2 factor: 463/463.
-  - Mandatory case: 9/9.
-  - Case statuses: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/463.
+  - Mandatory case: 0/9.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=114, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
-  - The confirmed combination of the 2 factor: 179/228.
-  - The confirmed combination of the 3 factor: 46/72.
-  - Mandatory case: 6/8.
-  - Case statuses: pass=46, fail=0, known=26, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/228.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
-  - The confirmed combination of the 2 factor: 71/177.
-  - Mandatory case: 1/25.
-  - Case statuses: pass=19, fail=0, known=42, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/177.
+  - Mandatory case: 0/25.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=61, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
-  - The confirmed combination of the 2 factor: 264/264.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/264.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=49, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
-  - The confirmed combination of the 2 factor: 66/82.
-  - The confirmed combination of the 3 factor: 48/55.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=48, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/82.
+  - The confirmed combination of the 3 factor: 0/55.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=55, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
-  - The confirmed combination of the 2 factor: 301/301.
-  - Mandatory case: 9/9.
-  - Case statuses: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/301.
+  - Mandatory case: 0/9.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=91, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
-  - The confirmed combination of the 2 factor: 100/120.
-  - Mandatory case: 6/8.
-  - Case statuses: pass=37, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/120.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=21, not_run=11.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
-  - The confirmed combination of the 2 factor: 157/169.
-  - Mandatory case: 7/8.
-  - Case statuses: pass=57, fail=0, known=5, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/169.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=62, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
-  - The confirmed combination of the 2 factor: 111/113.
-  - The confirmed combination of the 3 factor: 35/36.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=40, fail=0, known=2, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/113.
+  - The confirmed combination of the 3 factor: 0/36.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
-  - The confirmed combination of the 2 factor: 133/143.
-  - The confirmed combination of the 3 factor: 25/27.
-  - Mandatory case: 6/7.
-  - Case statuses: pass=58, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/143.
+  - The confirmed combination of the 3 factor: 0/27.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=65, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
-  - The confirmed combination of the 2 factor: 144/151.
-  - Mandatory case: 5/7.
-  - Case statuses: pass=38, fail=0, known=2, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/151.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
-  - The confirmed combination of the 2 factor: 105/126.
-  - Mandatory case: 5/7.
-  - Case statuses: pass=46, fail=0, known=14, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/126.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
-  - The confirmed combination of the 2 factor: 88/88.
-  - The confirmed combination of the 3 factor: 37/37.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=37, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/88.
+  - The confirmed combination of the 3 factor: 0/37.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=37, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
-  - The confirmed combination of the 2 factor: 100/100.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=29, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
-  - The confirmed combination of the 2 factor: 100/100.
-  - The confirmed combination of the 3 factor: 48/48.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
-  - Case statuses: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
-  - The confirmed combination of the 2 factor: 37/104.
-  - Mandatory case: 2/7.
-  - Case statuses: pass=15, fail=0, known=33, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/104.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/full-20261112-verilator5052-seed73.json
 
@@ -208326,569 +209361,684 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
 - Execution timestamp: 2026-11-11T17:19:20.142298+00:00.
 
 - scheduling_visibility:
-  - The confirmed combination of the 2 factor: 126/126.
-  - The confirmed combination of the 3 factor: 44/51.
+  - The confirmed combination of the 2 factor: 0/126.
+  - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
-  - Case statuses: pass=274, fail=0, known=51, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=325, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
-  - The confirmed combination of the 2 factor: 98/162.
-  - The confirmed combination of the 3 factor: 17/44.
+  - The confirmed combination of the 2 factor: 0/162.
+  - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
-  - The confirmed combination of the 2 factor: 143/143.
-  - The confirmed combination of the 3 factor: 63/63.
-  - Mandatory case: 3/3.
-  - Case statuses: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/143.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
-  - The confirmed combination of the 2 factor: 126/162.
-  - The confirmed combination of the 3 factor: 27/48.
+  - The confirmed combination of the 2 factor: 0/162.
+  - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
-  - Case statuses: pass=19, fail=0, known=17, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
-  - The confirmed combination of the 2 factor: 122/185.
-  - The confirmed combination of the 3 factor: 31/76.
+  - The confirmed combination of the 2 factor: 0/185.
+  - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
-  - Case statuses: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
-  - The confirmed combination of the 2 factor: 166/298.
-  - The confirmed combination of the 3 factor: 34/92.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=23, fail=0, known=33, unsupported=0, stale=0, not_run=0.
-- cast_pipeline:
-  - The confirmed combination of the 2 factor: 131/214.
-  - The confirmed combination of the 3 factor: 32/76.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=12, fail=0, known=20, unsupported=0, stale=0, not_run=0.
-- task_argument_visibility:
-  - The confirmed combination of the 2 factor: 111/144.
-  - The confirmed combination of the 3 factor: 28/52.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=18, fail=0, known=18, unsupported=0, stale=0, not_run=0.
-- argument_binding_index:
-  - The confirmed combination of the 2 factor: 75/162.
-  - The confirmed combination of the 3 factor: 15/63.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0.
-- packed_structure:
-  - The confirmed combination of the 2 factor: 143/186.
-  - The confirmed combination of the 3 factor: 26/52.
-  - Mandatory case: 0/3.
-  - Case statuses: pass=14, fail=0, known=22, unsupported=0, stale=0, not_run=0.
-- case_matching:
-  - The confirmed combination of the 2 factor: 81/220.
-  - The confirmed combination of the 3 factor: 18/82.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=6, fail=0, known=30, unsupported=0, stale=0, not_run=0.
-- port_connection:
-  - The confirmed combination of the 2 factor: 133/204.
-  - The confirmed combination of the 3 factor: 24/56.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
-- unpacked_array_copy:
-  - The confirmed combination of the 2 factor: 95/148.
-  - The confirmed combination of the 3 factor: 21/52.
-  - Mandatory case: 1/3.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
-- bit_vector_queries:
-  - The confirmed combination of the 2 factor: 139/285.
-  - The confirmed combination of the 3 factor: 35/108.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=18, fail=0, known=42, unsupported=0, stale=0, not_run=0.
-- streaming_permutation:
-  - The confirmed combination of the 2 factor: 105/182.
-  - The confirmed combination of the 3 factor: 22/68.
+  - The confirmed combination of the 2 factor: 0/298.
+  - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=56, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- cast_pipeline:
+  - The confirmed combination of the 2 factor: 0/214.
+  - The confirmed combination of the 3 factor: 0/76.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=32, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- task_argument_visibility:
+  - The confirmed combination of the 2 factor: 0/144.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- argument_binding_index:
+  - The confirmed combination of the 2 factor: 0/162.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- packed_structure:
+  - The confirmed combination of the 2 factor: 0/186.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- case_matching:
+  - The confirmed combination of the 2 factor: 0/220.
+  - The confirmed combination of the 3 factor: 0/82.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- port_connection:
+  - The confirmed combination of the 2 factor: 0/204.
+  - The confirmed combination of the 3 factor: 0/56.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- unpacked_array_copy:
+  - The confirmed combination of the 2 factor: 0/148.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/3.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- bit_vector_queries:
+  - The confirmed combination of the 2 factor: 0/285.
+  - The confirmed combination of the 3 factor: 0/108.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- streaming_permutation:
+  - The confirmed combination of the 2 factor: 0/182.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
-  - The confirmed combination of the 2 factor: 117/302.
-  - The confirmed combination of the 3 factor: 42/174.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=16, fail=0, known=84, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/302.
+  - The confirmed combination of the 3 factor: 0/174.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=100, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
-  - The confirmed combination of the 2 factor: 149/261.
-  - The confirmed combination of the 3 factor: 41/162.
-  - Mandatory case: 2/8.
-  - Case statuses: pass=16, fail=0, known=56, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/261.
+  - The confirmed combination of the 3 factor: 0/162.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
-  - The confirmed combination of the 2 factor: 109/253.
-  - The confirmed combination of the 3 factor: 24/106.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=9, fail=0, known=35, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/253.
+  - The confirmed combination of the 3 factor: 0/106.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
-  - The confirmed combination of the 2 factor: 141/258.
-  - The confirmed combination of the 3 factor: 35/120.
+  - The confirmed combination of the 2 factor: 0/258.
+  - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
-  - Case statuses: pass=17, fail=0, known=31, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
-  - The confirmed combination of the 2 factor: 129/257.
-  - The confirmed combination of the 3 factor: 29/96.
-  - Mandatory case: 3/5.
-  - Case statuses: pass=19, fail=0, known=41, unsupported=0, stale=0, not_run=0.
-- division_context:
-  - The confirmed combination of the 2 factor: 142/283.
-  - The confirmed combination of the 3 factor: 21/98.
-  - Mandatory case: 4/5.
-  - Case statuses: pass=12, fail=0, known=60, unsupported=0, stale=0, not_run=0.
-- dynamic_array_resize:
-  - The confirmed combination of the 2 factor: 105/219.
-  - The confirmed combination of the 3 factor: 28/96.
-  - Mandatory case: 1/5.
-  - Case statuses: pass=10, fail=0, known=28, unsupported=0, stale=0, not_run=0.
-- concatenated_assignment:
-  - The confirmed combination of the 2 factor: 181/265.
-  - The confirmed combination of the 3 factor: 48/126.
-  - Mandatory case: 3/5.
-  - Case statuses: pass=24, fail=0, known=48, unsupported=0, stale=0, not_run=0.
-- packed_logical_reduction:
-  - The confirmed combination of the 2 factor: 146/218.
-  - The confirmed combination of the 3 factor: 72/142.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=36, fail=0, known=34, unsupported=0, stale=0, not_run=0.
-- logical_short_circuit:
-  - The confirmed combination of the 2 factor: 99/214.
-  - The confirmed combination of the 3 factor: 46/236.
+  - The confirmed combination of the 2 factor: 0/257.
+  - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
-  - Case statuses: pass=24, fail=0, known=68, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- division_context:
+  - The confirmed combination of the 2 factor: 0/283.
+  - The confirmed combination of the 3 factor: 0/98.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- dynamic_array_resize:
+  - The confirmed combination of the 2 factor: 0/219.
+  - The confirmed combination of the 3 factor: 0/96.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=38, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- concatenated_assignment:
+  - The confirmed combination of the 2 factor: 0/265.
+  - The confirmed combination of the 3 factor: 0/126.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- packed_logical_reduction:
+  - The confirmed combination of the 2 factor: 0/218.
+  - The confirmed combination of the 3 factor: 0/142.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=70, not_run=0.
+  - Evidence problem: runner fingerprint differs.
+- logical_short_circuit:
+  - The confirmed combination of the 2 factor: 0/214.
+  - The confirmed combination of the 3 factor: 0/236.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=92, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=47, not_run=17.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
-  - The confirmed combination of the 2 factor: 58/104.
-  - The confirmed combination of the 3 factor: 20/59.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=7, fail=0, known=20, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/104.
+  - The confirmed combination of the 3 factor: 0/59.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
-  - The confirmed combination of the 2 factor: 119/308.
-  - The confirmed combination of the 3 factor: 20/90.
+  - The confirmed combination of the 2 factor: 0/308.
+  - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
-  - Case statuses: pass=7, fail=0, known=33, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
-  - The confirmed combination of the 2 factor: 95/305.
-  - The confirmed combination of the 3 factor: 19/174.
+  - The confirmed combination of the 2 factor: 0/305.
+  - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
-  - Case statuses: pass=6, fail=0, known=40, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
-  - The confirmed combination of the 2 factor: 108/303.
-  - The confirmed combination of the 3 factor: 25/178.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=7, fail=0, known=39, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/303.
+  - The confirmed combination of the 3 factor: 0/178.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=46, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
-  - The confirmed combination of the 2 factor: 105/315.
-  - The confirmed combination of the 3 factor: 21/154.
+  - The confirmed combination of the 2 factor: 0/315.
+  - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
-  - Case statuses: pass=4, fail=0, known=30, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
-  - The confirmed combination of the 2 factor: 109/165.
-  - The confirmed combination of the 3 factor: 29/72.
-  - Mandatory case: 2/5.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/5.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
-  - The confirmed combination of the 2 factor: 133/225.
-  - The confirmed combination of the 3 factor: 34/96.
-  - Mandatory case: 3/7.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/225.
+  - The confirmed combination of the 3 factor: 0/96.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
-  - The confirmed combination of the 2 factor: 126/214.
-  - The confirmed combination of the 3 factor: 36/88.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/214.
+  - The confirmed combination of the 3 factor: 0/88.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
-  - The confirmed combination of the 2 factor: 130/202.
-  - The confirmed combination of the 3 factor: 43/99.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/202.
+  - The confirmed combination of the 3 factor: 0/99.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
-  - The confirmed combination of the 2 factor: 102/161.
-  - The confirmed combination of the 3 factor: 44/120.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/161.
+  - The confirmed combination of the 3 factor: 0/120.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
-  - The confirmed combination of the 2 factor: 160/246.
-  - The confirmed combination of the 3 factor: 46/111.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/246.
+  - The confirmed combination of the 3 factor: 0/111.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
-  - The confirmed combination of the 2 factor: 90/148.
-  - The confirmed combination of the 3 factor: 30/68.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/148.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
-  - The confirmed combination of the 2 factor: 100/159.
-  - The confirmed combination of the 3 factor: 47/128.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/159.
+  - The confirmed combination of the 3 factor: 0/128.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
-  - The confirmed combination of the 2 factor: 52/109.
-  - The confirmed combination of the 3 factor: 14/52.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=3, fail=0, known=10, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/52.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
-  - The confirmed combination of the 2 factor: 90/141.
-  - The confirmed combination of the 3 factor: 41/129.
-  - Mandatory case: 2/7.
-  - Case statuses: pass=17, fail=0, known=46, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/141.
+  - The confirmed combination of the 3 factor: 0/129.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=63, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=39, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=39, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
-  - The confirmed combination of the 2 factor: 147/248.
-  - The confirmed combination of the 3 factor: 28/82.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/248.
+  - The confirmed combination of the 3 factor: 0/82.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=40, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
-  - The confirmed combination of the 2 factor: 98/165.
-  - The confirmed combination of the 3 factor: 26/74.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/74.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=41, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=41, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=25, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
-  - The confirmed combination of the 2 factor: 27/165.
-  - The confirmed combination of the 3 factor: 6/68.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=2, fail=0, known=34, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/165.
+  - The confirmed combination of the 3 factor: 0/68.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
-  - The confirmed combination of the 2 factor: 108/183.
-  - The confirmed combination of the 3 factor: 28/78.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/183.
+  - The confirmed combination of the 3 factor: 0/78.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
-  - The confirmed combination of the 2 factor: 138/245.
-  - The confirmed combination of the 3 factor: 34/92.
-  - Mandatory case: 6/9.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/245.
+  - The confirmed combination of the 3 factor: 0/92.
+  - Mandatory case: 0/9.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
-  - The confirmed combination of the 2 factor: 111/154.
-  - The confirmed combination of the 3 factor: 53/81.
-  - Mandatory case: 4/8.
-  - Case statuses: pass=19, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/154.
+  - The confirmed combination of the 3 factor: 0/81.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
-  - The confirmed combination of the 2 factor: 55/93.
-  - The confirmed combination of the 3 factor: 19/60.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=5, fail=0, known=13, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/93.
+  - The confirmed combination of the 3 factor: 0/60.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=13, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
-  - The confirmed combination of the 2 factor: 65/109.
-  - The confirmed combination of the 3 factor: 16/44.
-  - Mandatory case: 1/4.
-  - Case statuses: pass=4, fail=0, known=8, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/44.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=12, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
-  - The confirmed combination of the 2 factor: 96/96.
-  - The confirmed combination of the 3 factor: 48/48.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/96.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
-  - Case statuses: pass=0, fail=0, known=31, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
-  - The confirmed combination of the 2 factor: 108/108.
-  - The confirmed combination of the 3 factor: 60/60.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/108.
+  - The confirmed combination of the 3 factor: 0/60.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
-  - The confirmed combination of the 2 factor: 66/100.
-  - The confirmed combination of the 3 factor: 36/72.
-  - Mandatory case: 2/4.
-  - Case statuses: pass=18, fail=0, known=8, unsupported=0, stale=4, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=30, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
-  - The confirmed combination of the 2 factor: 109/109.
-  - The confirmed combination of the 3 factor: 50/50.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/109.
+  - The confirmed combination of the 3 factor: 0/50.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
-  - The confirmed combination of the 2 factor: 70/70.
-  - The confirmed combination of the 3 factor: 40/40.
-  - Mandatory case: 4/4.
-  - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/70.
+  - The confirmed combination of the 3 factor: 0/40.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=13, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
-  - The confirmed combination of the 2 factor: 79/81.
-  - The confirmed combination of the 3 factor: 37/48.
-  - Mandatory case: 3/4.
-  - Case statuses: pass=14, fail=0, known=4, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/81.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/4.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=9, not_run=7.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
-  - Case statuses: pass=0, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=18, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
-  - The confirmed combination of the 2 factor: 170/174.
-  - The confirmed combination of the 3 factor: 56/63.
-  - Mandatory case: 5/6.
-  - Case statuses: pass=25, fail=0, known=2, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/174.
+  - The confirmed combination of the 3 factor: 0/63.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
-  - The confirmed combination of the 2 factor: 119/138.
-  - The confirmed combination of the 3 factor: 52/75.
-  - Mandatory case: 4/6.
-  - Case statuses: pass=18, fail=0, known=9, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/138.
+  - The confirmed combination of the 3 factor: 0/75.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
-  - The confirmed combination of the 2 factor: 172/172.
-  - The confirmed combination of the 3 factor: 79/79.
-  - Mandatory case: 6/6.
-  - Case statuses: pass=33, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/172.
+  - The confirmed combination of the 3 factor: 0/79.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=33, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
-  - The confirmed combination of the 2 factor: 103/151.
-  - The confirmed combination of the 3 factor: 36/92.
-  - Mandatory case: 6/10.
-  - Case statuses: pass=13, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/151.
+  - The confirmed combination of the 3 factor: 0/92.
+  - Mandatory case: 0/10.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=31, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=27, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=27, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
-  - The confirmed combination of the 2 factor: 77/100.
-  - The confirmed combination of the 3 factor: 20/40.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=12, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/40.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
-  - Case statuses: pass=0, fail=0, known=29, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
-  - The confirmed combination of the 2 factor: 133/181.
-  - The confirmed combination of the 3 factor: 61/110.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=18, fail=0, known=18, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/181.
+  - The confirmed combination of the 3 factor: 0/110.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
-  - The confirmed combination of the 2 factor: 113/183.
-  - The confirmed combination of the 3 factor: 48/126.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/183.
+  - The confirmed combination of the 3 factor: 0/126.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
-  - The confirmed combination of the 2 factor: 151/225.
-  - The confirmed combination of the 3 factor: 48/122.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/225.
+  - The confirmed combination of the 3 factor: 0/122.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
-  - The confirmed combination of the 2 factor: 163/244.
-  - The confirmed combination of the 3 factor: 49/110.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=18, fail=0, known=16, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/244.
+  - The confirmed combination of the 3 factor: 0/110.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=34, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
-  - The confirmed combination of the 2 factor: 146/228.
-  - The confirmed combination of the 3 factor: 42/112.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=11, fail=0, known=25, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/228.
+  - The confirmed combination of the 3 factor: 0/112.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
-  - The confirmed combination of the 2 factor: 127/183.
-  - The confirmed combination of the 3 factor: 48/135.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/183.
+  - The confirmed combination of the 3 factor: 0/135.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
-  - The confirmed combination of the 2 factor: 193/293.
-  - The confirmed combination of the 3 factor: 65/160.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/293.
+  - The confirmed combination of the 3 factor: 0/160.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
-  - The confirmed combination of the 2 factor: 200/274.
-  - The confirmed combination of the 3 factor: 40/96.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/274.
+  - The confirmed combination of the 3 factor: 0/96.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
-  - The confirmed combination of the 2 factor: 211/297.
-  - The confirmed combination of the 3 factor: 57/132.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=12, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/297.
+  - The confirmed combination of the 3 factor: 0/132.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
-  - The confirmed combination of the 2 factor: 66/292.
-  - The confirmed combination of the 3 factor: 12/142.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=3, fail=0, known=33, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/292.
+  - The confirmed combination of the 3 factor: 0/142.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=36, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
-  - The confirmed combination of the 2 factor: 189/249.
-  - The confirmed combination of the 3 factor: 50/118.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=13, fail=0, known=23, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/249.
+  - The confirmed combination of the 3 factor: 0/118.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
-  - The confirmed combination of the 2 factor: 113/223.
-  - The confirmed combination of the 3 factor: 40/140.
-  - Mandatory case: 2/6.
-  - Case statuses: pass=8, fail=0, known=28, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/223.
+  - The confirmed combination of the 3 factor: 0/140.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=36, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=48, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
-  - The confirmed combination of the 2 factor: 210/303.
-  - The confirmed combination of the 3 factor: 69/148.
-  - Mandatory case: 1/8.
-  - Case statuses: pass=32, fail=0, known=34, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/303.
+  - The confirmed combination of the 3 factor: 0/148.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=66, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
-  - The confirmed combination of the 2 factor: 94/278.
-  - The confirmed combination of the 3 factor: 18/135.
-  - Mandatory case: 1/6.
-  - Case statuses: pass=6, fail=0, known=45, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/278.
+  - The confirmed combination of the 3 factor: 0/135.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=51, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
-  - The confirmed combination of the 2 factor: 463/463.
-  - Mandatory case: 9/9.
-  - Case statuses: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/463.
+  - Mandatory case: 0/9.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=114, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
-  - The confirmed combination of the 2 factor: 179/228.
-  - The confirmed combination of the 3 factor: 46/72.
-  - Mandatory case: 6/8.
-  - Case statuses: pass=46, fail=0, known=26, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/228.
+  - The confirmed combination of the 3 factor: 0/72.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=72, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
-  - The confirmed combination of the 2 factor: 71/177.
-  - Mandatory case: 1/25.
-  - Case statuses: pass=19, fail=0, known=42, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/177.
+  - Mandatory case: 0/25.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=61, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
-  - The confirmed combination of the 2 factor: 264/264.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/264.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=49, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
-  - The confirmed combination of the 2 factor: 66/82.
-  - The confirmed combination of the 3 factor: 48/55.
-  - Mandatory case: 3/6.
-  - Case statuses: pass=48, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/82.
+  - The confirmed combination of the 3 factor: 0/55.
+  - Mandatory case: 0/6.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=55, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
-  - The confirmed combination of the 2 factor: 301/301.
-  - Mandatory case: 9/9.
-  - Case statuses: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/301.
+  - Mandatory case: 0/9.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=91, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
-  - The confirmed combination of the 2 factor: 100/120.
-  - Mandatory case: 6/8.
-  - Case statuses: pass=37, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/120.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=44, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=21, not_run=11.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
-  - The confirmed combination of the 2 factor: 157/169.
-  - Mandatory case: 7/8.
-  - Case statuses: pass=57, fail=0, known=5, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/169.
+  - Mandatory case: 0/8.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=62, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
-  - The confirmed combination of the 2 factor: 111/113.
-  - The confirmed combination of the 3 factor: 35/36.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=40, fail=0, known=2, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/113.
+  - The confirmed combination of the 3 factor: 0/36.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
-  - The confirmed combination of the 2 factor: 133/143.
-  - The confirmed combination of the 3 factor: 25/27.
-  - Mandatory case: 6/7.
-  - Case statuses: pass=58, fail=0, known=7, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/143.
+  - The confirmed combination of the 3 factor: 0/27.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=65, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
-  - The confirmed combination of the 2 factor: 144/151.
-  - Mandatory case: 5/7.
-  - Case statuses: pass=38, fail=0, known=2, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/151.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
-  - The confirmed combination of the 2 factor: 96/126.
-  - Mandatory case: 4/7.
-  - Case statuses: pass=43, fail=0, known=17, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/126.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=60, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
-  - The confirmed combination of the 2 factor: 88/88.
-  - The confirmed combination of the 3 factor: 37/37.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=37, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/88.
+  - The confirmed combination of the 3 factor: 0/37.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=37, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
-  - The confirmed combination of the 2 factor: 100/100.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=29, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=29, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
-  - The confirmed combination of the 2 factor: 100/100.
-  - The confirmed combination of the 3 factor: 48/48.
-  - Mandatory case: 7/7.
-  - Case statuses: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/100.
+  - The confirmed combination of the 3 factor: 0/48.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
-  - Case statuses: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
-  - The confirmed combination of the 2 factor: 37/104.
-  - Mandatory case: 2/7.
-  - Case statuses: pass=15, fail=0, known=33, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/104.
+  - Mandatory case: 0/7.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=48, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/full-20261114-kirimasim-77c27531-progmod.json
 
@@ -239380,565 +240530,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=20, not_run=20.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/progif-20261114-verilator5052-seed73.json
 
@@ -239950,565 +241215,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=20, not_run=20.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/progif-20261202-icarus13.json
 
@@ -241090,565 +242470,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 138/146.
-  - The confirmed combination of the 3 factor: 70/92.
-  - Mandatory case: 7/12.
-  - Case statuses: pass=26, fail=0, known=14, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/146.
+  - The confirmed combination of the 3 factor: 0/92.
+  - Mandatory case: 0/12.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/progif-20261202-verilator5054-seed73.json
 
@@ -241660,565 +243155,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
-  - The confirmed combination of the 2 factor: 138/146.
-  - The confirmed combination of the 3 factor: 70/92.
-  - Mandatory case: 7/12.
-  - Case statuses: pass=26, fail=0, known=14, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/146.
+  - The confirmed combination of the 3 factor: 0/92.
+  - Mandatory case: 0/12.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=40, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/progmod-20261114-icarus13.json
 
@@ -242800,565 +244410,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/progmod-20261114-verilator5054-seed73.json
 
@@ -243370,565 +245095,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
-  - Case statuses: pass=0, fail=0, known=24, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=24, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
   - The confirmed combination of the 2 factor: 0/110.
   - The confirmed combination of the 3 factor: 0/95.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/program-20261031-icarus13.json
 
@@ -254785,565 +256625,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
-  - The confirmed combination of the 2 factor: 62/110.
-  - The confirmed combination of the 3 factor: 36/95.
-  - Mandatory case: 4/10.
-  - Case statuses: pass=20, fail=0, known=22, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/110.
+  - The confirmed combination of the 3 factor: 0/95.
+  - Mandatory case: 0/10.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/simend-20261114-verilator5052-seed73.json
 
@@ -255355,565 +257310,680 @@ Each snapshot is evaluated independently. Do not synthesize partial successes of
   - The confirmed combination of the 3 factor: 0/51.
   - Individual mandatory cases: No objects.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=325.
+  - Evidence problem: runner fingerprint differs.
 - nba_capture:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - expression_context:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - packed_part_select:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - conditional_merge:
   - The confirmed combination of the 2 factor: 0/185.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - shift_context:
   - The confirmed combination of the 2 factor: 0/298.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=56.
+  - Evidence problem: runner fingerprint differs.
 - cast_pipeline:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/76.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - task_argument_visibility:
   - The confirmed combination of the 2 factor: 0/144.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - argument_binding_index:
   - The confirmed combination of the 2 factor: 0/162.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - packed_structure:
   - The confirmed combination of the 2 factor: 0/186.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - case_matching:
   - The confirmed combination of the 2 factor: 0/220.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - port_connection:
   - The confirmed combination of the 2 factor: 0/204.
   - The confirmed combination of the 3 factor: 0/56.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - unpacked_array_copy:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - bit_vector_queries:
   - The confirmed combination of the 2 factor: 0/285.
   - The confirmed combination of the 3 factor: 0/108.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - streaming_permutation:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - comparison_context:
   - The confirmed combination of the 2 factor: 0/302.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=100.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_pipeline:
   - The confirmed combination of the 2 factor: 0/261.
   - The confirmed combination of the 3 factor: 0/162.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - variable_bit_index:
   - The confirmed combination of the 2 factor: 0/253.
   - The confirmed combination of the 3 factor: 0/106.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - queue_update_capacity:
   - The confirmed combination of the 2 factor: 0/258.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - queue_element_reference:
   - The confirmed combination of the 2 factor: 0/257.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - division_context:
   - The confirmed combination of the 2 factor: 0/283.
   - The confirmed combination of the 3 factor: 0/98.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - dynamic_array_resize:
   - The confirmed combination of the 2 factor: 0/219.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=38.
+  - Evidence problem: runner fingerprint differs.
 - concatenated_assignment:
   - The confirmed combination of the 2 factor: 0/265.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - packed_logical_reduction:
   - The confirmed combination of the 2 factor: 0/218.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=70.
+  - Evidence problem: runner fingerprint differs.
 - logical_short_circuit:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/236.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=92.
+  - Evidence problem: runner fingerprint differs.
 - edge_event_expression:
   - The confirmed combination of the 2 factor: 0/259.
   - The confirmed combination of the 3 factor: 0/152.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=64.
+  - Evidence problem: runner fingerprint differs.
 - event_or_iff:
   - The confirmed combination of the 2 factor: 0/104.
   - The confirmed combination of the 3 factor: 0/59.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - heap_file_monitor_context:
   - The confirmed combination of the 2 factor: 0/40.
   - Mandatory case: 0/3.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - compound_shift_target:
   - The confirmed combination of the 2 factor: 0/308.
   - The confirmed combination of the 3 factor: 0/90.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - membership_container:
   - The confirmed combination of the 2 factor: 0/305.
   - The confirmed combination of the 3 factor: 0/174.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - membership_range:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/178.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=46.
+  - Evidence problem: runner fingerprint differs.
 - case_inside_selection:
   - The confirmed combination of the 2 factor: 0/315.
   - The confirmed combination of the 3 factor: 0/154.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - clocking_input_sampling:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/5.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - assertion_sample_visibility:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - container_wait_visibility:
   - The confirmed combination of the 2 factor: 0/214.
   - The confirmed combination of the 3 factor: 0/88.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_reference:
   - The confirmed combination of the 2 factor: 0/202.
   - The confirmed combination of the 3 factor: 0/99.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - function_loop_return:
   - The confirmed combination of the 2 factor: 0/161.
   - The confirmed combination of the 3 factor: 0/120.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - loop_assignment_order:
   - The confirmed combination of the 2 factor: 0/246.
   - The confirmed combination of the 3 factor: 0/111.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - implicit_process_visibility:
   - The confirmed combination of the 2 factor: 0/242.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generate_scope_lookup:
   - The confirmed combination of the 2 factor: 0/148.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - default_argument_scope:
   - The confirmed combination of the 2 factor: 0/159.
   - The confirmed combination of the 3 factor: 0/128.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - event_task_scope:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - continuous_delay_inertial:
   - The confirmed combination of the 2 factor: 0/141.
   - The confirmed combination of the 3 factor: 0/129.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=63.
+  - Evidence problem: runner fingerprint differs.
 - port_import_scope:
   - The confirmed combination of the 2 factor: 0/158.
   - The confirmed combination of the 3 factor: 0/141.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=39.
+  - Evidence problem: runner fingerprint differs.
 - typed_memory_file:
   - The confirmed combination of the 2 factor: 0/248.
   - The confirmed combination of the 3 factor: 0/82.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_descendant_shutdown:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/38.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - implicit_port_nettype:
   - The confirmed combination of the 2 factor: 0/156.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - generated_interface_binding:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/74.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_reactive_handoff:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/84.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - configuration_generated_shape:
   - The confirmed combination of the 2 factor: 0/213.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=41.
+  - Evidence problem: runner fingerprint differs.
 - udp_array_strength:
   - The confirmed combination of the 2 factor: 0/182.
   - The confirmed combination of the 3 factor: 0/80.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=25.
+  - Evidence problem: runner fingerprint differs.
 - generated_udp_state:
   - The confirmed combination of the 2 factor: 0/165.
   - The confirmed combination of the 3 factor: 0/68.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_header_import:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - mailbox_class_alias:
   - The confirmed combination of the 2 factor: 0/245.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - distribution_expression_binding:
   - The confirmed combination of the 2 factor: 0/154.
   - The confirmed combination of the 3 factor: 0/81.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - generate_default_disable:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - array_reduction_constraint:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - associative_array_queries:
   - The confirmed combination of the 2 factor: 0/93.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - clocking_event_iff:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/44.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=12.
+  - Evidence problem: runner fingerprint differs.
 - class_virtual_interface:
   - The confirmed combination of the 2 factor: 0/96.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - resolved_strength_format:
   - The confirmed combination of the 2 factor: 0/87.
   - The confirmed combination of the 3 factor: 0/78.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - class_array_shallow_copy:
   - The confirmed combination of the 2 factor: 0/108.
   - The confirmed combination of the 3 factor: 0/60.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - dpi_openarray_shape:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=30.
+  - Evidence problem: runner fingerprint differs.
 - clocking_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/50.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - constraint_inheritance:
   - The confirmed combination of the 2 factor: 0/70.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=13.
+  - Evidence problem: runner fingerprint differs.
 - dpi_nba_capture:
   - The confirmed combination of the 2 factor: 0/81.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/4.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_event_lifetime:
   - The confirmed combination of the 2 factor: 0/123.
   - The confirmed combination of the 3 factor: 0/54.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - sv_dpi_array_queries:
   - The confirmed combination of the 2 factor: 0/176.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=16.
+  - Evidence problem: runner fingerprint differs.
 - sdf_conditional_paths:
   - The confirmed combination of the 2 factor: 0/109.
   - The confirmed combination of the 3 factor: 0/46.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=18.
+  - Evidence problem: runner fingerprint differs.
 - checker_assertion_sampling:
   - The confirmed combination of the 2 factor: 0/174.
   - The confirmed combination of the 3 factor: 0/63.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - program_assertion_attempts:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/75.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - container_coverage_sampling:
   - The confirmed combination of the 2 factor: 0/172.
   - The confirmed combination of the 3 factor: 0/79.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=33.
+  - Evidence problem: runner fingerprint differs.
 - deferred_disable_reports:
   - The confirmed combination of the 2 factor: 0/151.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/10.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - event_rebinding:
   - The confirmed combination of the 2 factor: 0/138.
   - The confirmed combination of the 3 factor: 0/69.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=27.
+  - Evidence problem: runner fingerprint differs.
 - clocking_named_event:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/40.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - deferred_argument_capture:
   - The confirmed combination of the 2 factor: 0/145.
   - The confirmed combination of the 3 factor: 0/71.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - generated_enum_navigation:
   - The confirmed combination of the 2 factor: 0/181.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_nba_capture:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/126.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_change_observers:
   - The confirmed combination of the 2 factor: 0/225.
   - The confirmed combination of the 3 factor: 0/122.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_method_package_lookup:
   - The confirmed combination of the 2 factor: 0/244.
   - The confirmed combination of the 3 factor: 0/110.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=34.
+  - Evidence problem: runner fingerprint differs.
 - generated_subroutine_binding:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/112.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - class_conditional_return:
   - The confirmed combination of the 2 factor: 0/183.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_process_loop_transfer:
   - The confirmed combination of the 2 factor: 0/293.
   - The confirmed combination of the 3 factor: 0/160.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - interface_array_query_walk:
   - The confirmed combination of the 2 factor: 0/274.
   - The confirmed combination of the 3 factor: 0/96.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - generated_constant_expression_shape:
   - The confirmed combination of the 2 factor: 0/297.
   - The confirmed combination of the 3 factor: 0/132.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - formatted_scan_partial_write:
   - The confirmed combination of the 2 factor: 0/292.
   - The confirmed combination of the 3 factor: 0/142.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - program_task_frame_lifetime:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/100.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - package_array_query_scope:
   - The confirmed combination of the 2 factor: 0/249.
   - The confirmed combination of the 3 factor: 0/118.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - named_event_loop_transfer:
   - The confirmed combination of the 2 factor: 0/223.
   - The confirmed combination of the 3 factor: 0/140.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=36.
+  - Evidence problem: runner fingerprint differs.
 - time_scope_delay:
   - The confirmed combination of the 2 factor: 0/291.
   - The confirmed combination of the 3 factor: 0/136.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - literal_context_extension:
   - The confirmed combination of the 2 factor: 0/303.
   - The confirmed combination of the 3 factor: 0/148.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=66.
+  - Evidence problem: runner fingerprint differs.
 - gate_array_connection:
   - The confirmed combination of the 2 factor: 0/278.
   - The confirmed combination of the 3 factor: 0/135.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=51.
+  - Evidence problem: runner fingerprint differs.
 - macro_expansion_context:
   - The confirmed combination of the 2 factor: 0/463.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=114.
+  - Evidence problem: runner fingerprint differs.
 - force_release_visibility:
   - The confirmed combination of the 2 factor: 0/228.
   - The confirmed combination of the 3 factor: 0/72.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=72.
+  - Evidence problem: runner fingerprint differs.
 - implicit_sensitivity_update:
   - The confirmed combination of the 2 factor: 0/177.
   - Mandatory case: 0/25.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=61.
+  - Evidence problem: runner fingerprint differs.
 - interface_member_expression:
   - The confirmed combination of the 2 factor: 0/264.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=49.
+  - Evidence problem: runner fingerprint differs.
 - loop_control_scheduling:
   - The confirmed combination of the 2 factor: 0/82.
   - The confirmed combination of the 3 factor: 0/55.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=55.
+  - Evidence problem: runner fingerprint differs.
 - literal_format_display:
   - The confirmed combination of the 2 factor: 0/301.
   - Mandatory case: 0/9.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=91.
+  - Evidence problem: runner fingerprint differs.
 - parameter_override_type:
   - The confirmed combination of the 2 factor: 0/120.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=44.
+  - Evidence problem: runner fingerprint differs.
 - assertion_vector_query:
   - The confirmed combination of the 2 factor: 0/152.
   - The confirmed combination of the 3 factor: 0/17.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=32.
+  - Evidence problem: runner fingerprint differs.
 - assertion_control:
   - The confirmed combination of the 2 factor: 0/221.
   - The confirmed combination of the 3 factor: 0/31.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - cycle_delay_drive:
   - The confirmed combination of the 2 factor: 0/99.
   - The confirmed combination of the 3 factor: 0/70.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=31.
+  - Evidence problem: runner fingerprint differs.
 - literal_argument_conversion:
   - The confirmed combination of the 2 factor: 0/169.
   - Mandatory case: 0/8.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=62.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_process_control:
   - The confirmed combination of the 2 factor: 0/113.
   - The confirmed combination of the 3 factor: 0/36.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=42.
+  - Evidence problem: runner fingerprint differs.
 - hierarchical_name_display:
   - The confirmed combination of the 2 factor: 0/143.
   - The confirmed combination of the 3 factor: 0/27.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=65.
+  - Evidence problem: runner fingerprint differs.
 - array_query_loop:
   - The confirmed combination of the 2 factor: 0/151.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - delay_value_form:
   - The confirmed combination of the 2 factor: 0/126.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=60.
+  - Evidence problem: runner fingerprint differs.
 - package_name_lookup:
   - The confirmed combination of the 2 factor: 0/88.
   - The confirmed combination of the 3 factor: 0/37.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=37.
+  - Evidence problem: runner fingerprint differs.
 - escaped_name_binding:
   - The confirmed combination of the 2 factor: 0/100.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=29.
+  - Evidence problem: runner fingerprint differs.
 - scoped_class_declaration:
   - The confirmed combination of the 2 factor: 0/100.
   - The confirmed combination of the 3 factor: 0/48.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 - case_literal_wildcard:
   - The confirmed combination of the 2 factor: 0/112.
   - The confirmed combination of the 3 factor: 0/24.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_hierarchy_instances:
   - The confirmed combination of the 2 factor: 0/90.
   - The confirmed combination of the 3 factor: 0/52.
   - Mandatory case: 0/6.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=24.
+  - Evidence problem: runner fingerprint differs.
 - program_interface_regions:
   - The confirmed combination of the 2 factor: 0/146.
   - The confirmed combination of the 3 factor: 0/92.
   - Mandatory case: 0/12.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=40.
+  - Evidence problem: runner fingerprint differs.
 - simulation_end_sources:
-  - The confirmed combination of the 2 factor: 62/110.
-  - The confirmed combination of the 3 factor: 36/95.
-  - Mandatory case: 4/10.
-  - Case statuses: pass=20, fail=0, known=22, unsupported=0, stale=0, not_run=0.
+  - The confirmed combination of the 2 factor: 0/110.
+  - The confirmed combination of the 3 factor: 0/95.
+  - Mandatory case: 0/10.
+  - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=42, not_run=0.
+  - Evidence problem: runner fingerprint differs.
 - aggregate_literal_key:
   - The confirmed combination of the 2 factor: 0/104.
   - Mandatory case: 0/7.
   - Case statuses: pass=0, fail=0, known=0, unsupported=0, stale=0, not_run=48.
+  - Evidence problem: runner fingerprint differs.
 
 ### coverage/interaction-results/udp-20261101-icarus13.json
 
