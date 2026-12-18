@@ -297,6 +297,18 @@ jobs:
             exit 1
           fi
 
+      # This check needs the executable of the suite run, so it comes before the
+      # random cross step, which can build a newer commit in the same directory.
+      - name: Measure program interface VPI scope
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f results/kirimasim.json ]; then
+            python3 tools/run_program_vpi.py --simulator kirimasim \
+              --exe kirimasim/build/release/src/driver/kirimasim \
+              --primary results/kirimasim.json --output results/program-vpi/kirimasim.json \
+              --suite-commit "$GITHUB_SHA"
+          fi
+
       - name: Run bounded random cross comparisons
         timeout-minutes: 15
         env:
@@ -335,15 +347,6 @@ jobs:
             random-results/
             random-cross.log
           if-no-files-found: warn
-
-      - name: Measure program interface VPI scope
-        if: ${{ !cancelled() }}
-        run: |
-          if [ -f results/kirimasim.json ]; then
-            python3 tools/run_program_vpi.py --simulator kirimasim \
-              --primary results/kirimasim.json --output results/program-vpi/kirimasim.json \
-              --suite-commit "$GITHUB_SHA"
-          fi
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() }}

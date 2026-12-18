@@ -35,7 +35,7 @@ python3 tools/interaction_coverage.py --model membership_container \
 
 `main` の[集計概要](../docs/behavior-coverage-summary.md#シミュレータ別の実行確認率)に、`coverage/results/` から採用した実行回を示します。現在のランナーとテスト入力の両方にハッシュが一致する実行結果だけを使います。以前の記録も比較用に残します。ランナーを変更すると、対象を再実行するまで実行確認率が下がる場合があります。形式検証には SymbiYosys の保存結果を使います。
 
-12月18日に Verilator ランナーを修正したため、修正前の Verilator の証跡はクロス検証を含めて集計対象から外れます。[修正後の実行](results/fixture-review-20261218-verilator.json)はキュー、カバレッジ、DPI が対象です。[別シード](results/queue-20261218-verilator-seed73.json)でキューの3件を再実行しました。[kirimasim の実行](results/fixture-review-20261218-kirimasim.json)は C コードを伴わないテストが対象です。[Icarus の記録](results/fixture-review-20261218-icarus.json)と [SDF の対照検査](../docs/sdf-annotation-grammar.md)も参照してください。
+12月18日に Verilator ランナーを修正したため、修正前の Verilator の証跡はクロス検証を含めて集計対象から外れます。[修正後の実行](results/fixture-review-20261218-verilator.json)はキュー、カバレッジ、DPI が対象です。[別シード](results/queue-20261218-verilator-seed73.json)でキューの3件を再実行しました。[kirimasim の実行](results/fixture-review-20261218-kirimasim-9559fb63.json)は C コードを伴わないテストが対象で、kirimasim のランナーを変えた後の12月19日に実行し直しました。[Icarus の記録](results/fixture-review-20261218-icarus.json)と [SDF の対照検査](../docs/sdf-annotation-grammar.md)も参照してください。
 
 Nightlyは各シミュレータの開発版で実行し、`publish`が**その回の結果だけ**を使って `results`ブランチ直下の`behavior-coverage-summary.md`と関連JSON・履歴へ記録します。 Nightlyの`Match`割合はテスト出力の一致率であり、要求台帳に対する要求カバレッジ（テスト設計）・実行確認率とは別です。 対象コミット・版・実行範囲を確認してから結果を比較してください。
 

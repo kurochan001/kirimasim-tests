@@ -14,7 +14,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 - Requirement coverage (test design): 99.96% ( 12327/12332 ).
 - Execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.85% (3558/12332). Each requirement counts once if any of these tools confirms it. Of these, 3265 rows are confirmed by a simulator and 293 rows by formal checks alone.
-- Execution coverage across all environments is 89.82% (11076/12332). Of these, 10783 rows are confirmed by a simulator and 293 rows by formal checks alone.
+- Execution coverage across all environments is 89.90% (11087/12332). Of these, 10794 rows are confirmed by a simulator and 293 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. Requirements for unimplemented or unsupported features remain in the denominator.
 - Entries represent occurrences, conditions, and initial observations. The figures remain provisional until semantic duplicates are reviewed. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
 
@@ -41,8 +41,8 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Remains
 
-- There is a record of the path result corresponding to the current input: 11076 line.
-- No record of passed/passout results: 1251 line.
+- There is a record of the path result corresponding to the current input: 11087 line.
+- No record of passed/passout results: 1240 line.
 - Test compatibility not confirmed (except for interpretation reservation): 0 line.
 - Interpretation reservation: 5 line.
 
@@ -84,7 +84,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-25T05:48:52.540961+00:00` / `expression-roles-20261125-icarus13.json` 。 Failures 0; known mismatches 1; unsupported 0; not run 12326; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-24T13:11:49.338399+00:00` / `extended-gaps-20261124-icarus13.json` 。 Failures 0; known mismatches 13; unsupported 0; not run 12313; stale evidence 1; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-18T00:38:20.744201+00:00` / `fixture-review-20261218-icarus.json` 。 Failures 0; known mismatches 36; unsupported 0; not run 12287; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
-- `kirimasim` / `kirimasim 0.6.2 (commit e5be7a7c9d8d), built with GNU 13.3.0` : 16/12332 ( 0.13% )。 Measurement source: `2026-12-18T00:34:29.591092+00:00` / `fixture-review-20261218-kirimasim.json` 。 Failures 0; known mismatches 0; unsupported 6; not run 12305; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
+- `kirimasim` / `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` : 16/12332 ( 0.13% )。 Measurement source: `2026-12-18T19:18:31.670123+00:00` / `fixture-review-20261218-kirimasim-9559fb63.json` 。 Failures 0; known mismatches 0; unsupported 6; not run 12305; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` : 12/12332 ( 0.10% )。 Measurement source: `2026-12-18T00:32:23.498587+00:00` / `fixture-review-20261218-verilator.json` 。 Failures 0; known mismatches 2; unsupported 0; not run 12313; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 3/12332 ( 0.02% )。 Measurement source: `2026-11-24T12:49:11.346963+00:00` / `focused-gaps-20261124-icarus13.json` 。 Failures 0; known mismatches 10; unsupported 0; not run 12314; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-24T12:53:13.912632+00:00` / `focused-gaps-include-20261124-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12326; stale evidence 1; unapproved judgment evidence for illegal-design tests 0 rows.
@@ -121,7 +121,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` : 4/12332 ( 0.03% )。 Measurement source: `2026-12-02T04:42:20.464442+00:00` / `interface-queue-subroutines-20261202-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12323; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `ghost` / `private build bab5ba40edd9` : 9/12332 ( 0.07% )。 Measurement source: `2026-12-05T07:55:32.099999+00:00` / `issues-132-134-20261205-ghost.json` 。 Failures 3; known mismatches 0; unsupported 0; not run 12315; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 150/12332 ( 1.22% )。 Measurement source: `2026-11-15T02:46:05.877247+00:00` / `keywords-inherited-20261115-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12177; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
-- `kirimasim` / `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` : 4641/12332 ( 37.63% )。 Measurement source: `2026-12-17T16:42:40.449755+00:00` / `kirimasim-mapped-witnesses-1980a56b-20261218.json` 。 Failures 100; known mismatches 1; unsupported 5319; not run 765; stale evidence 24; unapproved judgment evidence for illegal-design tests 1477 rows.
+- `kirimasim` / `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` : 5129/12332 ( 41.59% )。 Measurement source: `2026-12-18T19:18:31.670123+00:00` / `kirimasim-mapped-witnesses-9559fb63-20261218.json` 。 Failures 3529; known mismatches 1; unsupported 1373; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1530 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-25T05:58:36.145560+00:00` / `language-boundaries-20261125-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12326; stale evidence 1; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-25T04:26:43.463057+00:00` / `language-extension-20261125-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12324; stale evidence 2; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 1/12332 ( 0.01% )。 Measurement source: `2026-11-23T21:38:50.431390+00:00` / `language-gaps-a-20261124-icarus13.json` 。 Failures 0; known mismatches 4; unsupported 0; not run 12322; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
@@ -346,7 +346,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-19T01:27:22.963056+00:00` / `wide-scan-20261119g-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-19T04:22:06.868964+00:00` / `wide-shifts-20261119p-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)` : 0/12332 ( 0.00% )。 Measurement source: `2026-11-19T03:15:07.588812+00:00` / `wide-values-20261119m-icarus13.json` 。 Failures 0; known mismatches 0; unsupported 0; not run 12327; stale evidence 0; unapproved judgment evidence for illegal-design tests 0 rows.
-- The result file of the rejection: 1438.
+- The result file of the rejection: 1440.
 
 <a id="章附属書別登録項目に対する割合"></a>
 
@@ -383,13 +383,13 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 29 User-defined primitives: test mapping 52/52 ( 100.00% ), execution confirmed 41/52 ( 78.85% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 32/52 ( 61.54% ), interpretation pending 0 rows.
 - 30 Specify blocks: test mapping 157/157 ( 100.00% ), execution confirmed 141/157 ( 89.81% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 111/157 ( 70.70% ), interpretation pending 0 rows.
 - 31 Timing checks: test mapping 180/180 ( 100.00% ), execution confirmed 167/180 ( 92.78% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 18/180 ( 10.00% ), interpretation pending 0 rows.
-- 32 Backannotation using the standard delay format: test mapping 131/131 ( 100.00% ), execution confirmed 121/131 ( 92.37% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 65/131 ( 49.62% ), interpretation pending 0 rows.
+- 32 Backannotation using the standard delay format: test mapping 131/131 ( 100.00% ), execution confirmed 124/131 ( 94.66% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 65/131 ( 49.62% ), interpretation pending 0 rows.
 - 33 Configuring the contents of a design: test mapping 62/63 ( 98.41% ), execution confirmed 31/63 ( 49.21% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 4/63 ( 6.35% ), interpretation pending 1 rows.
 - 34 Protected envelopes: test mapping 214/214 ( 100.00% ), execution confirmed 5/214 ( 2.34% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 3/214 ( 1.40% ), interpretation pending 0 rows.
 - 35 Direct programming interface: test mapping 143/143 ( 100.00% ), execution confirmed 113/143 ( 79.02% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 2/143 ( 1.40% ), interpretation pending 0 rows.
 - 36 Programming language interface ( PLI / VPI ) overview: test mapping 163/163 ( 100.00% ), execution confirmed 150/163 ( 92.02% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 42/163 ( 25.77% ), interpretation pending 0 rows.
-- 37 VPI object model diagrams: test mapping 1753/1757 ( 99.77% ), execution confirmed 1720/1757 ( 97.89% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 73/1757 ( 4.15% ), interpretation pending 4 rows.
-- 38 VPI routine definitions: test mapping 348/348 ( 100.00% ), execution confirmed 325/348 ( 93.39% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 120/348 ( 34.48% ), interpretation pending 0 rows.
+- 37 VPI object model diagrams: test mapping 1753/1757 ( 99.77% ), execution confirmed 1723/1757 ( 98.06% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 73/1757 ( 4.15% ), interpretation pending 4 rows.
+- 38 VPI routine definitions: test mapping 348/348 ( 100.00% ), execution confirmed 330/348 ( 94.83% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 120/348 ( 34.48% ), interpretation pending 0 rows.
 - 39 Assertion API : test mapping 95/95 ( 100.00% ), execution confirmed 95/95 ( 100.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 0/95 ( 0.00% ), interpretation pending 0 rows.
 - 40 Code coverage control and API : test mapping 128/128 ( 100.00% ), execution confirmed 126/128 ( 98.44% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 0/128 ( 0.00% ), interpretation pending 0 rows.
 - 41 Data read API : test mapping no registered items, execution confirmed no registered items, confirmed by Icarus Verilog, Verilator or SymbiYosys no registered items, interpretation pending 0 rows.

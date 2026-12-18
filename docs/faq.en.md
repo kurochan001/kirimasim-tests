@@ -133,7 +133,7 @@ The [checkpoint verified on 2026-11-04](nightly-results.en.md#checkpoint-9926160
 
 ### Q12. What percentage does By chapter show?
 
-For each chapter and simulator, it divides matching tests in that simulator's latest saved result by tests recorded in that result. Dates, suite revisions and simulator versions may differ between environments. Known differences and unsupported tests remain in the denominator, including C-backed tests skipped as unsupported. The chart identifies the date and versions, and the [published report](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) links the suite commit. This is not requirement coverage. See [By chapter](../README.md#by-chapter).
+For each chapter and simulator, it divides matching tests in that simulator's latest saved result by tests recorded in that result. Dates, suite revisions and simulator versions may differ between environments. Known differences and unsupported tests remain in the denominator, including tests that a runner skips as unsupported. The chart identifies the date and versions, and the [published report](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) links the suite commit. This is not requirement coverage. See [By chapter](../README.md#by-chapter).
 
 For illustration, a chapter with eight pass, one known and one unsupported shows 8/10 = 80%, not 8/9 after dropping the unsupported test. These are ten registered results; that does not mean all ten reached simulator execution.
 

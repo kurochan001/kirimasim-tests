@@ -133,7 +133,7 @@ Nightlyは各シミュレータの対応状況を記録するため、全テス�
 
 ### Q12. READMEのBy chapterの割合は何を表しますか
 
-章別・環境別に、そのシミュレータの最新の保存結果に含まれる一致数を、その結果で記録されたテスト数で割った割合です。環境間で取得日・スイートのコミット・シミュレータの版が異なる場合があります。Known differenceとUnsupportedも分母に含み、未対応として実行を省略したCコード付きテストなども含みます。図には実行日とシミュレータの版があり、[公開レポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にはsuite commitへのリンクがあります。この割合は規格要求の網羅率ではありません。[章別比較](../README.ja.md#by-chapter)を参照してください。
+章別・環境別に、そのシミュレータの最新の保存結果に含まれる一致数を、その結果で記録されたテスト数で割った割合です。環境間で取得日・スイートのコミット・シミュレータの版が異なる場合があります。Known differenceとUnsupportedも分母に含み、ランナーが実行せずに未対応としたテストも含みます。図には実行日とシミュレータの版があり、[公開レポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にはsuite commitへのリンクがあります。この割合は規格要求の網羅率ではありません。[章別比較](../README.ja.md#by-chapter)を参照してください。
 
 説明用に、ある章の保存結果が8 pass・1 known・1 unsupportedなら、表示は8/10＝80%です。unsupportedの1件を除いた8/9ではありません。この10件は「結果が登録されたテスト」であり、10件すべてがシミュレータ内部まで実行されたという意味ではありません。
 

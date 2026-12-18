@@ -77,13 +77,74 @@ class SimulationSelectionTests(unittest.TestCase):
             with self.subTest(runner=runner.__name__):
                 self.assertEqual(runner.simulation_tests([second, first]), [second, first])
 
-    def test_kirimasim_skips_c_fixtures_before_launch(self):
-        for field in ("dpi_c", "vpi_c"):
-            test = self.make_test("test_" + field, f":{field}: fixture.c")
-            with self.subTest(field=field), mock.patch.object(run_kirimasim.subprocess, "run") as launch:
-                self.assertEqual(run_kirimasim.run(test, "kirimasim"),
-                                 ("unsupported", run_kirimasim.C_FIXTURE_SKIP))
-                launch.assert_not_called()
+    def c_test(self, name, **fields):
+        """A test whose C code is named by the fields, and the environment
+        of a compiler that only makes the library."""
+        compiler = fake_tool(self.root / "cc", before=(
+            "source = Path(sys.argv[-1])\n"
+            "assert source.is_file() and f'-I{Path(sys.argv[0]).parent}' in sys.argv\n"
+            "library = Path(sys.argv[sys.argv.index('-o') + 1])\n"
+            "library.write_text(source.name)"))
+        test = self.make_test(name, ":type: simulation\n:expected_stdout: {loaded}\n"
+                              + "\n".join(f":{field}: @{file}" for field, file in fields.items()))
+        for file in fields.values():
+            (test.parent / file).touch()
+        return test, mock.patch.dict(os.environ, CC=compiler, CXX=compiler)
+
+    def test_kirimasim_builds_and_loads_c_fixtures(self):
+        """The simulator prints which library each option loads, by the name of
+        the source in it."""
+        suffix = run_kirimasim.LIBRARY_SUFFIX
+        simulator = fake_tool(self.root / "kirimasim", before=(
+            "loaded = []\n"
+            "for option, value in zip(sys.argv, sys.argv[1:] + ['']):\n"
+            "    if option.startswith('--vpi='): loaded.append('vpi ' + Path(option[6:]).read_text())\n"
+            f"    if option == '-sv_lib': loaded.append('dpi ' + Path(value + {suffix!r}).read_text())\n"
+            "print(*loaded, sep=', ')"))
+        for fields, want in (({"dpi_c": "a.c"}, "dpi a.c"), ({"vpi_c": "a.c"}, "vpi a.c"),
+                             ({"dpi_c": "a.cpp"}, "dpi a.cpp"),
+                             ({"dpi_c": "a.c", "vpi_c": "a.c"}, "vpi a.c, dpi a.c"),
+                             ({"dpi_c": "a.c", "vpi_c": "b.c"}, "vpi b.c, dpi a.c")):
+            test, compiler = self.c_test("test_c", **fields)
+            test.write_text(test.read_text(encoding="utf-8").replace("{loaded}", want), encoding="utf-8")
+            with self.subTest(fields=fields), compiler:
+                self.assertEqual(run_kirimasim.run(test, simulator, include=self.root), ("pass", ""))
+
+    def test_kirimasim_c_code_that_does_not_build_fails_without_a_run(self):
+        test, _ = self.c_test("test_broken", vpi_c="broken.c")
+        simulator = fake_tool(self.root / "kirimasim", before=f"Path({str(self.root / 'ran')!r}).touch()")
+        error = "{test}:7:3: error: use of undeclared identifier 'vpiPackage'\n"
+        broken = fake_tool(self.root / "broken", stderr="{test}:7:3: note: first\n" + error, code=1)
+        silent = fake_tool(self.root / "silent", code=1)
+        slow = fake_tool(self.root / "slow", sleep=30)
+        for compiler, include, why in (
+            (broken, self.root, "C build failed: broken.c:7: use of undeclared identifier 'vpiPackage'"),
+            (silent, self.root, "C build failed"),
+            (slow, self.root, "timed out (C build)"),
+            (broken, None, "C build failed: no include directory (see --include)"),
+        ):
+            with (self.subTest(why=why), mock.patch.dict(os.environ, CC=compiler),
+                  mock.patch.object(run_kirimasim, "C_BUILD_TIMEOUT", 1 if compiler == slow else 60)):
+                self.assertEqual(run_kirimasim.run(test, simulator, include=include), ("fail", why))
+        self.assertFalse((self.root / "ran").exists())
+
+    def test_kirimasim_finds_its_c_headers(self):
+        """In an installation and in the source tree of a build, only when all
+        the headers are there."""
+        for number, (executable, headers) in enumerate((
+                ("bin/kirimasim", "include"),
+                ("build/release/src/driver/kirimasim", "src/kernel/include"))):
+            tree = self.root / f"tree{number}"
+            (tree / executable).parent.mkdir(parents=True)
+            exe = fake_tool(tree / executable)
+            (tree / headers).mkdir(parents=True)
+            for name in run_kirimasim.C_HEADERS:
+                run_kirimasim.c_headers.cache_clear()
+                self.assertIsNone(run_kirimasim.c_headers(exe))
+                (tree / headers / name).touch()
+            run_kirimasim.c_headers.cache_clear()
+            self.assertEqual(run_kirimasim.c_headers(exe), tree / headers)
+        self.assertIsNone(run_kirimasim.c_headers(str(self.root / "absent")))
 
     def test_kirimasim_vectored_selection_restriction_is_scoped(self):
         fields = ":type: simulation\n:expected_stdout: matches"

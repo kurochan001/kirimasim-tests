@@ -78,7 +78,7 @@ CSVに使用した結果は[kirimasim f029ddd0eee1の全110モデルのローカ
 
 [基点67321079のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42120289584)は成功し、追加前の88モデルを含む固定版比較・静的検査を確認しました。
 [同じ基点のNightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265)もworkflowと全ジョブが成功しましたが、個別artifactは未照合です。その後の追加は両実行の対象外です。
-現在のCSVの出典は[2026-12-18（日本時間）のローカル保存実行](../coverage/interaction-results/full-20261218-kirimasim-1980a56b.json)です。kirimasim `1980a56b8da3` で選択4,583件のうち4,365件が一致、4件が不一致、214件が未対応でした。115モデル中99モデルで全選択ケースが一致しました。[Nightlyとの比較](../README.ja.md#interaction-comparison)は別集計で、複数の実行の部分的な成功をCSVに合成しません。
+現在のCSVの出典は[2026-12-19（日本時間）のローカル保存実行](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)です。kirimasim `9559fb63b20e` で選択4,583件のうち4,415件が一致、168件が未対応で、不一致はありませんでした。115モデル中101モデルで全選択ケースが一致しました。[Nightlyとの比較](../README.ja.md#interaction-comparison)は別集計で、複数の実行の部分的な成功をCSVに合成しません。
 13プロファイルのランダム比較や、Nightlyの96 PASSも章間表へ加算しません。
 
 第12章×第15章にskip/stopの24件を対応付け、登録1モデル・全選択ケースPASS 1モデルを追加します。モデルの成功にはallの対照12件も含め、同じ保存実行で全36件の成功が必要です。[設計と独立証跡](interaction-verification.md#named-event-loop-transfer)を参照してください。
@@ -103,11 +103,11 @@ CSVに使用した結果は[kirimasim f029ddd0eee1の全110モデルのローカ
 全34件でimportの字句スコープ、型付きfunction/taskの結果、別名・再束縛を経たオブジェクトの同一性と状態保持を確認します。
 [設計・独立検算・制限](interaction-verification.md#class-method-package-lookup)を参照してください。
 
-第14章×第15章の採取値とイベント待機は1モデルです。12月18日の保存実行では、`#1step`と`#0`の各12件がすべてPASSです。
+第14章×第15章の採取値とイベント待機は1モデルです。12月19日の保存実行では、`#1step`と`#0`の各12件がすべてPASSです。
 固定Verilatorの両seedは各12 pass・非ブロッキング通知の既知差12件、固定Icarusは24件ビルド拒否です。
 [設計・対照・制限](interaction-verification.md#clocking-named-event)を参照してください。
 第9章×第16章の2モデルのうち、遅延報告は全31件がPASSです。ビットベクタ関数のモデルは未対応のケースが残るため、全選択ケースPASSは1モデルです。
-残る4 failはconfigのパラメータリセットです。insideの2件は修正後にPASSです。
+12月19日の保存実行では、選択した全件に不一致がありません。以前のビルドで不一致だった`inside`の2件とconfigのパラメータリセット4件も、PASSになりました。
 [切り分けと当時の修正ビルドの版](cross-verification-followup.md)を参照してください。
 配列リダクション制約の第7章×第18章は、モデル数1・全選択ケースPASSモデル数0です。
 制約内の`sum`呼び出し7件と`product`呼び出し6件が未対応です。固定Verilatorでは両seedとも元の全13件が出力不一致です。
@@ -128,7 +128,7 @@ CSVに使用した結果は[kirimasim f029ddd0eee1の全110モデルのローカ
 固定Verilatorでも両seedとも全18件が一致します。
 [設計と確認記録](interaction-verification.md#class-array-storage-and-shared-elements)を参照してください。
 DPI open arrayの第7章×第35章は、モデル数1・全選択ケースPASSモデル数0です。
-通常ランナーは全30件をC読込み未対応とします。別途の解析では24件が成功し、キュー6件が型照合で拒否されました。
+固定配列の18件がPASSで、動的配列・キューの12件は未対応です。
 固定Verilatorは両seedとも固定配列18件が一致し、動的配列・キュー12件は既知のビルド失敗です。
 [設計と確認記録](interaction-verification.md#dpi-open-array-shape-and-copyback)を参照してください。
 clocking/assertionの第14章×第16章は、モデル数1・全選択ケースPASSモデル数0です。
@@ -137,8 +137,8 @@ clocking/assertionの第14章×第16章は、モデル数1・全選択ケースP
 第8章×第18章の継承制約は、1モデルの全13件がPASSです。
 固定Verilatorでも両seedとも全13件が一致します。
 [設計と確認記録](interaction-verification.md#constraint-inheritance-and-failure-retention)を参照してください。
-DPI/NBAの第10章×第35章は、モデル数1・全選択ケースPASSモデル数0です。
-通常ランナーがDPI-Cのコードをビルド・ロードしないため、全18件が未対応です。固定Verilatorの14件の部分成功は加算しません。
+DPI/NBAの第10章×第35章は、モデル数1・全選択ケースPASSモデル数1です。
+全18件がPASSです。固定Verilatorの14件の部分成功は加算しません。
 [設計と確認記録](interaction-verification.md#dpi-copyback-and-nba-capture)を参照してください。
 イベント変数の再結合の第6章×第15章は、モデル数1・全選択ケースPASSモデル数0です。
 呼出し前・待機登録前・登録後の再結合を、input/ref/直接参照と組み合わせた27件を対応付けています。
@@ -160,8 +160,8 @@ UDPと強度の第28章×第29章は、モデル数1・全選択ケースPASSモ
 全25件でUDPの強度・別ドライバ・配列範囲・パック範囲・入力の共通接続とビット分配を照合します。
 単独出力と競合後の論理値、全4状態の入力対を観測し、個別インスタンスの添字の階層参照は含めません。
 [設計と確認記録](interaction-verification.md#udpの配列接続と駆動強度の解決)を参照してください。
-configとgenerateの第23章×第33章・第27章×第33章は、モデル数1・全選択ケースPASSモデル数0です。
-全41件を両方の章対へ対応付け、37件はPASS、4件では全体リセット後もdefparamの値が残りました。
+configとgenerateの第23章×第33章・第27章×第33章は、モデル数1・全選択ケースPASSモデル数1です。
+全41件を両方の章対へ対応付けています。以前のビルドで全体リセット後もdefparamの値が残っていた4件も、PASSになりました。
 通常のmodule階層へ設定した結果として生成幅・個数・if/case分岐が変わる範囲です。
 generate内部への直接config指定は含みません。[設計と差異](interaction-verification.md#configのパラメータ設定とgenerateの形状)を参照してください。
 programのイベント領域を検証するモデルは、第4/6/10章×第24章の各章対で全選択ケースPASSです。第4章×第24章では、programとinterfaceのモデルも含めた2モデルが全件一致しています。

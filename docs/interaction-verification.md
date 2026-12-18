@@ -1499,7 +1499,7 @@ python3 tools/qualify_reactive.py --kirimasim BIN --commit VERIFIED_COMMIT \
 
 ### configのパラメータ設定とgenerateの形状
 
-`configuration_generated_shape`は、第33章のconfigと、第23章のパラメータ指定・defparam・通常階層、 第27章のループgenerate・条件generateを組み合わせます。 既存の[configとdefparamの優先関係](../tests/ch33/test_config_defparam_precedence.sv)は変更していません。 第23章×第33章を既存検証Eから、第27章×第33章を追加候補Cから有限モデルMへ移しました。 Mはモデルの登録を意味し、全件合格を意味しません。この2章対の全選択ケースPASSモデル数は0です。
+`configuration_generated_shape`は、第33章のconfigと、第23章のパラメータ指定・defparam・通常階層、 第27章のループgenerate・条件generateを組み合わせます。 既存の[configとdefparamの優先関係](../tests/ch33/test_config_defparam_precedence.sv)は変更していません。 第23章×第33章を既存検証Eから、第27章×第33章を追加候補Cから有限モデルMへ移しました。 Mはモデルの登録を意味し、全件合格を意味しません。kirimasim `9559fb63b20e`では全41件がPASSです（[2026-12-19の保存実行](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)）。
 
 - 基準幅：1・32・33・64・65・129ビット。
 - 事前指定：既定値のみ／インスタンス指定／defparam／両方。
@@ -1742,8 +1742,8 @@ outputの初期値は読まず、Cの演算範囲もオーバーフローしな�
 固定Verilator 5.052の[seed 1](../coverage/interaction-results/cross56-dpi-nba-verilator5052-seed1.json)と
 [seed 73](../coverage/interaction-results/cross56-dpi-nba-verilator5052-seed73.json)は、両方とも14 pass・4 knownです。
 65ビットのoutput/inout実引数4件はビルド時の内部エラーで、規格由来の期待値を維持し、oracleを付けません。
-残る14件だけに固定版のoracleを登録しました。kirimasimの最新版では全18件の構文・意味解析が成功しましたが、
-ランナーはCコード読込み未対応として18件をunsupportedにします。固定版の部分成功をkirimasimの成功へ合成しません。
+残る14件だけに固定版のoracleを登録しました。モデルの追加時は、kirimasimのランナーがCコードを読み込まなかったため、全18件がunsupportedでした。
+2026-12-19からはCコードを読み込み、kirimasim `9559fb63b20e`で全18件がPASSです（[保存実行](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)）。固定版の部分成功をkirimasimの成功へ合成しません。
 
 [独立検算と故障注入](../coverage/interaction-qualification/dpi-nba.json)では、文字列のビット列と実際のC ABIを使って
 全144行を別計算し、期待値と照合しました。正常対照が一致した上で、即時化・遅い値/添字の確定・書戻し欠落・
@@ -1859,9 +1859,11 @@ inputでは変更せず、outputでは初期値を読まずに全要素を設定
 この18件だけに固定版のoracleを登録しました。動的配列・キュー12件は、DPI open array実引数未対応のビルド時内部エラーで、
 specの期待値を保持します。ビルド失敗を動作確認や負例の合格へ読み替えません。
 
-最新kirimasim `f2d9a1136576`の通常ランナーは、Cコード読込み未対応により全30件を実行前にunsupportedとします。
+2026-12-19から、kirimasimのランナーはCコードを読み込みます。kirimasim `9559fb63b20e`では固定配列の18件がPASSです。動的配列・キューの12件は、
+kirimasimが固定のunpacked領域を持つ実引数だけを受け付けるため未対応です（[保存実行](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)）。
+モデルの追加時は、ランナーがCコードを読み込まなかったため、kirimasim `f2d9a1136576`で全30件を実行前にunsupportedとしていました。
 [別途の解析結果](../coverage/interaction-qualification/dpi-array-build.json)は24件が成功し、キュー6件は引数の型照合で拒否されました。
-この6件も§7.7の合法な正例として維持します。C読込みの事前判定により解析エラーが通常ランナーの区分へ現れないことを明記し、
+この6件も§7.7の合法な正例として維持します。当時のランナーの結果には、この解析エラーは現れていません。
 解析成功24件をDPI実行の成功として数えません。
 
 [独立検算と故障注入](../coverage/interaction-qualification/dpi-array.json)では、別の明示的な刺激表から全168行の期待値を照合し、
@@ -2401,6 +2403,8 @@ version 2では、固定Verilator 5.052の[seed 1](../coverage/interaction-resul
 サイズ固定・正規化済みpackedの6件にoracleがあります。オフセット付きpackedの4件はCの次元0が異なり、open packedの6件は構文解析時のビルド拒否です。
 [固定Icarus Verilog 13.0](../coverage/interaction-results/edgedpiquery-20261112-icarus13.json)は全16件をビルド時に拒否しました。kirimasim `7de185f776a1`のランナーは、[全4,413件の実行](../coverage/interaction-results/full-20261112-kirimasim-7de185f7-edgedpiquery.json)で全16件をunsupportedに分類します。
 [合法な全832行の実行](../coverage/interaction-qualification/edgedpiquery-all-rows.json)でも、どの行も同じ結果です。Verilatorのseed 1は、サイズ固定・正規化済みpackedの176行が一致し、サイズ固定・オフセット付きpackedの240行はCの次元0が異なり、open packedの416行を拒否します。kirimasimとIcarus Verilogは、このモデルの行を1行も実行しません。
+2026-12-19から、kirimasimのランナーはCコードを読み込みます。kirimasim `9559fb63b20e`では、packed仮引数のサイズを固定した10件がPASSです。オフセット付きpackedの4件もこれに含まれます。
+open packedの6件は未対応です（[保存実行](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)）。
 以下の段落は、19件だったversion 1の実行の説明です。
 
 固定Verilator 5.052の[seed 1](../coverage/interaction-results/cross69-dpiquery-verilator5052-seed1.json)と
@@ -2412,7 +2416,7 @@ open packedの6件は構文解析時のビルド拒否です。
 [固定Icarus Verilog 13.0](../coverage/interaction-results/cross69-dpiquery-icarus13.json)は全19件をビルド時に拒否しました。
 
 kirimasim `50f1f77b8c94`の[ビルド・解析記録](../coverage/interaction-qualification/dpiquery-build.json)では全19件が解析成功です。
-通常のランナーはCコード付きテストを実行前に`unsupported`へ分類します。この記録はDPI実行の成否を示しません。
+当時のランナーはCコード付きテストを実行前に`unsupported`へ分類していました。この記録はDPI実行の成否を示しません。
 [全2,625件の保存実行](../coverage/interaction-results/cross69-kirimasim-50f1f77b.json)は
 2,207 pass・412 unsupported・既存6 failで、従来2,606件の入力ハッシュと結果区分はすべて同じです。
 計画の達成と実行の充足を分け、未対応・knownの行や規格から決めた期待値を保持します。

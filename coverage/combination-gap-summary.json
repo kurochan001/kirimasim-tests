@@ -1194,6 +1194,243 @@
       "simulator": "kirimasim",
       "version": "kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401",
       "generated_at": "2026-12-17T16:42:40.449755+00:00",
+      "provenance_problem": "runner fingerprint differs",
+      "statuses": {
+        "pass": 0,
+        "fail": 0,
+        "known": 0,
+        "unsupported": 0,
+        "stale": 88,
+        "not_run": 0
+      },
+      "groups": {
+        "E01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E02": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E03": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 1,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E04": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E05": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "E06": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "N01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "N02": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 4,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "N03": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 4,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "N04": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "A01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 1,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "A02": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 3,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "A03": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 1,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "A04": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 4,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "S01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 8,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "S02": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 7,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "F01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 3,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "F02": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 2,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "H01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 8,
+            "not_run": 0
+          },
+          "complete": false
+        },
+        "U01": {
+          "statuses": {
+            "pass": 0,
+            "fail": 0,
+            "known": 0,
+            "unsupported": 0,
+            "stale": 18,
+            "not_run": 0
+          },
+          "complete": false
+        }
+      },
+      "source": "coverage/combination-results/issue21-20261218-kirimasim-1980a56b.json"
+    },
+    {
+      "simulator": "kirimasim",
+      "version": "kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401",
+      "generated_at": "2026-12-18T19:18:31.670123+00:00",
       "provenance_problem": "",
       "statuses": {
         "pass": 70,
@@ -1425,7 +1662,7 @@
           "complete": true
         }
       },
-      "source": "coverage/combination-results/issue21-20261218-kirimasim-1980a56b.json"
+      "source": "coverage/combination-results/issue21-20261218-kirimasim-9559fb63.json"
     },
     {
       "simulator": "icarus",

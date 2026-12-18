@@ -54,7 +54,7 @@ def checker_digest():
     h = hashlib.sha256()
     for name in ("tools/program_vpi_scope.py", "tools/run_program_vpi.py",
                  "tools/run_icarus.py", "tools/run_verilator.py", "tools/run_ghost.py",
-                 "tools/run_xezim.py",
+                 "tools/run_xezim.py", "tools/run_kirimasim.py",
                  "tools/suite_results.py", "tools/normalize_output.py",
                  "coverage/interpretation-splits.json"):
         h.update(name.encode() + b"\0")

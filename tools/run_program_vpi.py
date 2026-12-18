@@ -118,6 +118,15 @@ def run_case(case, args, profile, interpreted):
                                            run_xezim.RUN_TIMEOUT, tmp,
                                            {**os.environ, "XEZIM_CACHE_DIR": tmp})
                 output = normalized(run_xezim.design_output(result.stdout))
+            elif args.simulator == "kirimasim":
+                libraries, why = run_kirimasim.c_libraries(test, args.include, tmp)
+                if why:
+                    return {"status": "fail", "reason": "VPI build failed"}
+                result = execute([args.exe, *libraries, *([f"--top={top}"] if top else []), test],
+                                 tmp, timeout=run_kirimasim.RUN_TIMEOUT)
+                if result.returncode == 2 and run_kirimasim.UNSUPPORTED.search(result.stderr):
+                    return {"status": "unsupported", "reason": "explicit unsupported diagnostic"}
+                output = normalized(result.stdout)
             else:
                 raise ValueError("no VPI execution path")
         except subprocess.TimeoutExpired:
@@ -129,13 +138,12 @@ def run_case(case, args, profile, interpreted):
 
 
 def skipped_by_base(result, chosen):
-    """The current base runners explicitly refuse all C VPI tests.
+    """Lyra's base runner explicitly refuses all C VPI tests.
 
     Derive a capability verdict only from both original probes in this very
     artifact; never claim to have executed the supplemental HDL or VPI C code.
     """
-    reason = {"kirimasim": run_kirimasim.C_FIXTURE_SKIP,
-              "lyra": "Lyra has no VPI"}[result["simulator"]]
+    reason = {"lyra": "Lyra has no VPI"}[result["simulator"]]
     if not all(result["tests"].get(case, {}).get("status") == "unsupported"
                and result["tests"][case].get("reason") == reason for case in chosen):
         raise ValueError("base VPI capability changed; add a real execution path")
@@ -174,7 +182,7 @@ def main():
                         for name in ("iverilog", "vvp", "iverilog-vpi")}
         if suite_results.tool_version([str(args.bin / "iverilog"), "-V"]) != primary["version"]:
             p.error("primary Icarus version mismatch")
-    elif args.simulator in ("verilator", "ghost", "xezim"):
+    elif args.simulator in ("verilator", "ghost", "xezim", "kirimasim"):
         if args.exe is None:
             p.error("--exe required")
         args.exe = args.exe.resolve()
@@ -194,6 +202,12 @@ def main():
             if not version or not (primary["version"] == version
                                    or primary["version"].startswith(version + " (commit ")):
                 p.error("primary Xezim version mismatch")
+        elif args.simulator == "kirimasim":
+            args.include = args.include.resolve() if args.include else run_kirimasim.c_headers(str(args.exe))
+            if args.include is None:
+                p.error("cannot find the C headers of kirimasim (see --include)")
+            if suite_results.tool_version([str(args.exe), "--version"]) != primary["version"]:
+                p.error("primary kirimasim version mismatch")
         else:
             if args.profile is None or args.include is None:
                 p.error("--profile and --include required for Ghost")
@@ -204,7 +218,7 @@ def main():
                        "profile_sha256": fingerprints[args.profile]}
             if any(primary["configuration"].get(key) != value for key, value in private.items()):
                 p.error("private build/profile mismatch")
-    if args.simulator in ("kirimasim", "lyra"):
+    if args.simulator == "lyra":
         rows = skipped_by_base(primary, chosen)
     else:
         rows = {case: run_case(case, args, profile, case in chosen) for case in cases}

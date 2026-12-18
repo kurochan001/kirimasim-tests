@@ -217,10 +217,10 @@ The selection plan does not change the whole-standard requirement denominator.
 
 | Run (JST) | kirimasim | Match | Differ | Unsupported | All selected cases passed |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [2026-12-18 local run](coverage/interaction-results/full-20261218-kirimasim-1980a56b.json) used by the chapter CSVs | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
+| [2026-12-19 local run](coverage/interaction-results/full-20261218-kirimasim-9559fb63.json) used by the chapter CSVs | `9559fb63b20e` | 4,415 | 0 | 168 | 101 / 115 |
 | [2026-12-17 Nightly](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/latest/kirimasim.json) on suite `08796c26` | `00e538d1f030` | 4,369 | 0 | 214 | 100 / 115 |
 
-The four config reset cases that differed on the older `1980a56b8da3` build matched on `00e538d1f030` in the December 17 Nightly. All ten differences in that full Nightly were outside this selection. The [Nightly interaction report](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) counts all available cases for each model, including those outside the focused selection.
+The December 17 Nightly counts the 64 selected cases with DPI-C code as unsupported, because the runner did not run them then. In the local run, 46 of them match and 18 are unsupported. All ten differences in that full Nightly were outside this selection. The [Nightly interaction report](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) counts all available cases for each model, including those outside the focused selection.
 
 All 31 selected cases for [cycle delays and synchronous drives](docs/interaction-verification.en.md#cycle-delay-drive) matched in the December 17 Nightly. See the [December 6 analysis](docs/cross-verification-followup.en.md#cycle-delay-drive-20261206) for the original test design.
 
@@ -287,7 +287,7 @@ Clocking inputs and named-event waiters (Chapters 14×15) select 24 of 192 combi
   from fingerprint-qualified passes in each saved execution.
 - The [chapter interaction matrices](docs/chapter-cross-matrix.en.md) map **197 distinct
   chapter pairs**, with separate CSVs for registered models, models whose full selection
-  passed (**99 models** in the December 18 local run), and detailed test/run evidence.
+  passed (**101 models** in the December 19 local run), and detailed test/run evidence.
 - The [zero-cell triage](docs/chapter-cross-triage.en.md) records reviewed existing tests,
   proposed additions, scope exclusions and pairs awaiting review. A zero is not a claim
   that no tests exist for that chapter pair.
@@ -438,7 +438,7 @@ Each test of a run gets one of these statuses:
 | match | The output and any specified exit-code and runtime-diagnostic checks match, or an illegal design is rejected with the required diagnostic. |
 | differ | A result does not match, a required diagnostic is missing, an illegal design is accepted, or a build or run fails without being classified otherwise. |
 | known difference | An Icarus mismatch without `iverilog@13.0`, or a Verilator mismatch without `verilator@5.052` (including a test tagged only with `verilator@5.054`). Also used by kirimasim when a test has only another simulator's expectation and no common or kirimasim-specific expectation. |
-| unsupported | The simulator reports a missing feature or the runner skips a test that needs setup it does not provide. The [kirimasim runner](#kirimasim) skips DPI-C and VPI fixtures, and the [Lyra runner](#lyra) skips VPI fixtures. See also [Xezim's run conditions](#xezim). |
+| unsupported | The simulator reports a missing feature or the runner skips a test that needs setup it does not provide. For example, the [kirimasim runner](#kirimasim) skips tests that need library maps, and the [Lyra runner](#lyra) skips VPI fixtures. See also [Xezim's run conditions](#xezim). |
 
 Nightly uses `iverilog@13.0` and `verilator@5.052` respectively to classify a mismatch as differ. Check separately compares the `verilator@5.054` tests with that release.
 An untagged test that now matches is a candidate for review, including the
@@ -926,7 +926,7 @@ needs to be removed. A test that uses a construct kirimasim does not support
 yet (exit code 2 with an `error: unsupported:` message) is reported as
 unsupported. The runner selects non-formal tests. No oracle is based on kirimasim.
 
-**Tests with C code.** [kirimasim](https://github.com/kurochan001/kirimasim#current-status) supports DPI-C and VPI. The [suite runner](tools/run_kirimasim.py) does not build or load the C fixtures. It records tests with `:dpi_c:` or `:vpi_c:` as `unsupported` before launching the simulator. These accounted for 1,306 of the 3,678 unsupported cases in the 2026-12-17 Nightly.
+**Tests with C code.** The [suite runner](tools/run_kirimasim.py) compiles the C code of `:dpi_c:` and `:vpi_c:` into a shared library and loads it with `-sv_lib` or `--vpi=`. It uses kirimasim's own `svdpi.h`, `vpi_user.h` and `sv_vpi_user.h`, which it finds from the executable in an installation or a source build; `--include DIR` names another directory. C code that does not compile fails the test, as with the other runners. This happens when these headers do not declare a name that the test uses. kirimasim tracks the missing names in issues [#265](https://github.com/kurochan001/kirimasim/issues/265) to [#272](https://github.com/kurochan001/kirimasim/issues/272) and [#283](https://github.com/kurochan001/kirimasim/issues/283). Nightly results up to 2026-12-18 count all 1,306 tests with C code as unsupported, because the runner did not run them.
 
 A legal test that reaches a randomization error tagged
 `kirima-randomize-no-solver` is unsupported on that build.
@@ -1244,7 +1244,7 @@ as additional gates. It has these jobs:
   Only a run of `main` publishes: a run started by hand on another branch
   runs the simulators and uploads their results without publishing them.
 
-The [program/interface VPI checker](tools/run_program_vpi.py) reports observations from the suite’s two [contested tests](coverage/interpretation-splits.json) separately from [two independent probes](tests/ch37/program_vpi/) outside the suite. For kirimasim and Lyra, it verifies that the runner skipped both original tests because it cannot load VPI fixtures. It then records the extra probes as unsupported without running them.
+The [program/interface VPI checker](tools/run_program_vpi.py) reports observations from the suite’s two [contested tests](coverage/interpretation-splits.json) separately from [two independent probes](tests/ch37/program_vpi/) outside the suite. For Lyra, it verifies that the runner skipped both original tests because Lyra has no VPI. It then records the extra probes as unsupported without running them.
 
 The report on the `results` branch and
 the progress chart show, apart from the historical counts, a **normative test

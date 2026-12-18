@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.85%, and execution coverage across all environments is 89.82%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.85%, and execution coverage across all environments is 89.90%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11076/12332 ( 89.82% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11087/12332 ( 89.90% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -62,7 +62,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `fixture-review-20261218-kirimasim.json`: `kirimasim 0.6.2 (commit e5be7a7c9d8d), built with GNU 13.3.0` / `2026-12-18T00:34:29.591092+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
+- `fixture-review-20261218-kirimasim-9559fb63.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
 - `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -99,7 +99,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 execution checked; 34 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -596,6 +596,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: extended-gaps-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: finish-diagnostic-control-20261204-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: fixture-review-20261218-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
@@ -793,6 +794,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: keywords-inherited-20261115-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: keywords-inherited-20261115-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json : legacy, unknown, or stale runner provenance.
+- Not used: kirimasim-mapped-witnesses-1980a56b-20261218.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261206.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212.json : legacy, unknown, or stale runner provenance.
@@ -83482,7 +83484,7 @@ Normative role: `mandatory`。
 
 ### SV2023-32.5-EXTRACT-SDF-EMPTY-PRESERVE
 
-`32.5` / `normal` / Test mapped; execution unconfirmed
+`32.5` / `normal` / Execution confirmed
 
 Empty SDF pulse-limit parentheses preserve the existing pulse-limit values.
 
@@ -83519,7 +83521,7 @@ Normative role: `mandatory`。
 
 ### SV2023-32.7-EXTRACT-ANNOTATED-PULSE-CLAMP
 
-`32.7` / `boundary` / Test mapped; execution unconfirmed
+`32.7` / `boundary` / Execution confirmed
 
 INCREMENT producing a pulse limit below zero clamps it to zero.
 
@@ -83531,7 +83533,7 @@ Normative role: `mandatory`。
 
 ### SV2023-32.7-EXTRACT-ANNOTATED-PULSE-DEFAULT
 
-`32.7` / `normal` / Test mapped; execution unconfirmed
+`32.7` / `normal` / Execution confirmed
 
 Default pulse limits for annotated delays, excluding timing constraints, derive from reject/error invocation percentages, each defaulting to 100 percent.
 
@@ -92129,7 +92131,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.3.5-EXTRACT-PUT-INDEX-EFFECT-ERROR
 
-`37.3.5` / `error` / Test mapped; execution unconfirmed
+`37.3.5` / `error` / Execution confirmed
 
 vpi_put_value on any object whose index expression has side effects is an error.
 
@@ -105765,7 +105767,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-CALLBACK
 
-`37.43` / `error` / Test mapped; execution unconfirmed
+`37.43` / `error` / Execution confirmed
 
 Placing value-change callbacks on automatic variables is illegal.
 
@@ -105777,7 +105779,7 @@ Normative role: `mandatory`。
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-DELAY
 
-`37.43` / `error` / Test mapped; execution unconfirmed
+`37.43` / `error` / Execution confirmed
 
 Putting a delayed value on an automatic variable is illegal.
 
@@ -115034,7 +115036,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.34-EXTRACT-PUT-FORMAT-ERROR
 
-`38.34` / `error` / Test mapped; execution unconfirmed
+`38.34` / `error` / Execution confirmed
 
 vpiStringVal is illegal for a real variable or vpiRealFunc call; vpiStrengthVal is illegal for a vector update.
 
@@ -116398,7 +116400,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-READWRITE-READONLY-ERROR
 
-`38.36.2` / `error` / Test mapped; execution unconfirmed
+`38.36.2` / `error` / Execution confirmed
 
 A zero-delay cbReadWriteSynch registration during read-only synchronization is an error and creates no callback.
 
@@ -116410,7 +116412,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-START-ZERO-DELAY-ERROR
 
-`38.36.2` / `error` / Test mapped; execution unconfirmed
+`38.36.2` / `error` / Execution confirmed
 
 A zero-delay cbAtStartOfSimTime after entering a time slice is an error with no callback, except when registered from another cbAtStartOfSimTime callback.
 
@@ -116473,7 +116475,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-TIME-CALLBACK-STRUCTURE
 
-`38.36.2` / `error` / Test mapped; execution unconfirmed
+`38.36.2` / `error` / Execution confirmed
 
 Set a non-NULL time structure with scaled-real or simulation-time type and requested time/delay; suppressed-time type or NULL time causes an error. cbNextSimTime ignores the requested time value.
 
@@ -116549,7 +116551,7 @@ Normative role: `mandatory`。
 
 ### SV2023-38.36.2-EXTRACT-TIME-CBREADONLYSYNCH
 
-`38.36.2` / `normal` / Test mapped; execution unconfirmed
+`38.36.2` / `normal` / Execution confirmed
 
 cbReadOnlySynch invokes its callback as read/write synchronization, but prohibit value writes or event scheduling before the next scheduled event.
 

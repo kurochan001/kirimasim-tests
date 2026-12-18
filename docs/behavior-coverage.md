@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.85%、全環境での実行確認 89.82%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.85%、全環境での実行確認 89.90%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11076/12332 (89.82%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11087/12332 (89.90%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -62,7 +62,7 @@
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `fixture-review-20261218-kirimasim.json`: `kirimasim 0.6.2 (commit e5be7a7c9d8d), built with GNU 13.3.0` / `2026-12-18T00:34:29.591092+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
+- `fixture-review-20261218-kirimasim-9559fb63.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
 - `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
 - `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 動作確認、古い入力との対応 3 件。
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -99,7 +99,7 @@
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-mapped-witnesses-1980a56b-20261218.json`: `kirimasim 0.6.1 (commit 1980a56b8da3), built with AppleClang 21.0.0.21000401` / `2026-12-17T16:42:40.449755+00:00` / 4641/12332 動作確認、古い入力との対応 34 件。
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 動作確認、古い入力との対応 0 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -596,6 +596,7 @@
 - 採用しません: extended-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: finish-diagnostic-control-20261204-ghost.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: fixture-review-20261218-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -793,6 +794,7 @@
 - 採用しません: keywords-inherited-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keywords-inherited-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-1980a56b-20261216-sdf.json: 古い、未知の、または古いランナーの出身。
+- 採用しません: kirimasim-mapped-witnesses-1980a56b-20261218.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-683c3126-20261206.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-mapped-witnesses-683c3126-20261212.json: 古い、未知の、または古いランナーの出身。
@@ -83482,7 +83484,7 @@ INTERCONNECT は PORT に続き，指定したソースから負荷への遅延�
 
 ### SV2023-32.5-EXTRACT-SDF-EMPTY-PRESERVE
 
-`32.5` / `normal` / テスト対応あり・実行未確認
+`32.5` / `normal` / 実行確認あり
 
 SDF パルス限界括弧は既存のパルス限界値を保持する。
 
@@ -83519,7 +83521,7 @@ SDF 構造はファイル順に適用されます。後に INCREMENT は 異な�
 
 ### SV2023-32.7-EXTRACT-ANNOTATED-PULSE-CLAMP
 
-`32.7` / `boundary` / テスト対応あり・実行未確認
+`32.7` / `boundary` / 実行確認あり
 
 INCREMENTはゼロ以下のパルス限界を生成し，それをゼロにクランプする。
 
@@ -83531,7 +83533,7 @@ INCREMENTはゼロ以下のパルス限界を生成し，それをゼロにク�
 
 ### SV2023-32.7-EXTRACT-ANNOTATED-PULSE-DEFAULT
 
-`32.7` / `normal` / テスト対応あり・実行未確認
+`32.7` / `normal` / 実行確認あり
 
 100％にデフォルト化した，タイミング制約を除いた注釈付き遅延のデフォルトパルス制限は，拒否／エラー呼出率から導出される。
 
@@ -92129,7 +92131,7 @@ vpi_get_valueは副作用を含む表現を完全に評価する。
 
 ### SV2023-37.3.5-EXTRACT-PUT-INDEX-EFFECT-ERROR
 
-`37.3.5` / `error` / テスト対応あり・実行未確認
+`37.3.5` / `error` / 実行確認あり
 
 vpi_put_value は、インデックス表現が副作用を持つオブジェクトに対しては、エラーである。
 
@@ -105765,7 +105767,7 @@ vpiUserDefn vpi_get_systf_info を使って登録属性を取得します。ユ�
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-CALLBACK
 
-`37.43` / `error` / テスト対応あり・実行未確認
+`37.43` / `error` / 実行確認あり
 
 自動変数に値変更コールバックを置くことは違法です。
 
@@ -105777,7 +105779,7 @@ vpiUserDefn vpi_get_systf_info を使って登録属性を取得します。ユ�
 
 ### SV2023-37.43-EXTRACT-AUTOMATIC-NO-DELAY
 
-`37.43` / `error` / テスト対応あり・実行未確認
+`37.43` / `error` / 実行確認あり
 
 自動変数に遅延値を付けるのは違法です。
 
@@ -115034,7 +115036,7 @@ vpiPureTransportDelay は他のオブジェクトイベントを削除しない�
 
 ### SV2023-38.34-EXTRACT-PUT-FORMAT-ERROR
 
-`38.34` / `error` / テスト対応あり・実行未確認
+`38.34` / `error` / 実行確認あり
 
 実数変数や vpiRealFunc 呼び出しに対して vpiStringVal は不正です。vpiStrengthVal はベクトル更新に対して違法です。
 
@@ -116398,7 +116400,7 @@ vpiWhileコールバックは条件評価に先行する。
 
 ### SV2023-38.36.2-EXTRACT-READWRITE-READONLY-ERROR
 
-`38.36.2` / `error` / テスト対応あり・実行未確認
+`38.36.2` / `error` / 実行確認あり
 
 読み取り専用同期中のゼロ遅延cbReadWriteSynch登録はエラーであり、コールバックを生成しない。
 
@@ -116410,7 +116412,7 @@ vpiWhileコールバックは条件評価に先行する。
 
 ### SV2023-38.36.2-EXTRACT-START-ZERO-DELAY-ERROR
 
-`38.36.2` / `error` / テスト対応あり・実行未確認
+`38.36.2` / `error` / 実行確認あり
 
 cbAtStartOfSimTime cbAtStartOfSimTime のコールバックから登録される場合を除き，時間スライスに入力した後のゼロ遅延は，コールバックのないエラーである。
 
@@ -116473,7 +116475,7 @@ cbAtStartOfSimTime を登録すると，同じ時間スライスで別の開始�
 
 ### SV2023-38.36.2-EXTRACT-TIME-CALLBACK-STRUCTURE
 
-`38.36.2` / `error` / テスト対応あり・実行未確認
+`38.36.2` / `error` / 実行確認あり
 
 非NULL時間構造をスケールした実時間またはシミュレーション時間タイプと要求された時間/遅延で設定します。時間を抑制した場合、または NULL 時間はエラーを引き起こします。cbNextSimTime は要求された時間値を無視します。
 
@@ -116549,7 +116551,7 @@ cbNextSimTime は次のイベントキューのイベントの前にそのコー
 
 ### SV2023-38.36.2-EXTRACT-TIME-CBREADONLYSYNCH
 
-`38.36.2` / `normal` / テスト対応あり・実行未確認
+`38.36.2` / `normal` / 実行確認あり
 
 cbReadOnlySynch は読み込み/書き込み同期としてそのコールバックを呼び出しますが、次のスケジュールされたイベントの前に値の書き込みやイベントスケジューリングを禁止します。
 

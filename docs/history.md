@@ -1248,3 +1248,33 @@ The README describes only the current state, so the following text of README.md 
   all 20 negative timing tests and kirimasim `883908cef85f` 13 of its 19
   ([Ghost](../coverage/results/ghost-negative-timing-qualified-20261213.json),
   [kirimasim](../coverage/results/kirimasim-negative-timing-883908ce-20261213.json)).
+
+## 2026-12-19
+
+- The kirimasim runner now runs the 1,306 tests with C code. It had reported
+  them as unsupported without running them, although kirimasim loads DPI-C
+  libraries with `-sv_lib` and VPI applications with `--vpi=`. The runner
+  compiles the C code with kirimasim's own headers. C code that does not
+  compile fails the test, as with the other runners. The
+  [program/interface VPI check](../tools/run_program_vpi.py) also tries its
+  probes on kirimasim.
+- One run of the whole suite on kirimasim `9559fb63b20e` (0.6.2, macOS) gave
+  19,698 matches, 2,431 unsupported, 733 that differ and one known difference
+  among 22,863 tests. Of the 1,306 tests with C code, 521 match, 55 are
+  unsupported and 730 differ. In 667 of the 730, the C code does not compile:
+  666 use a name that kirimasim's headers do not declare, and one defines a
+  type that the header defines as well. Most of these names were already in
+  kirimasim issues [#265](https://github.com/kurochan001/kirimasim/issues/265) to [#272](https://github.com/kurochan001/kirimasim/issues/272). The others, such as
+  `SV_CANONICAL_SIZE` and `s_vpi_arrayvalue`, were filed as
+  [#283](https://github.com/kurochan001/kirimasim/issues/283). Among the tests without C code, seven changed from the
+  Nightly of December 18 on `795504b5c558`: they no longer differ, three match
+  and four are unsupported.
+- Because the runner changed, the records that count for coverage were taken
+  again from that run. The 7,177 tests mapped to requirements gave 5,933
+  matches, 668 unsupported, 575 that differ and one known difference
+  ([record](../coverage/results/kirimasim-mapped-witnesses-9559fb63-20261218.json)). Requirements confirmed by a simulator or a formal check went from 11,076 to
+  11,087 of 12,332 (89.90%). Of the 4,583 selected cross cases, 4,415 match,
+  none differ and 168 are unsupported, and 101 of 115 models pass their whole
+  selection ([cross tests](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)). Of the 64
+  cross cases with DPI-C code, 46 match. The other 18 pass an open array that
+  kirimasim does not support yet.

@@ -3,7 +3,8 @@
 output with its expected output.
 
 Usage:
-    python3 tools/run_kirimasim.py [--kirimasim PATH] [-j N] [--json FILE] [TEST ...]
+    python3 tools/run_kirimasim.py [--kirimasim PATH] [--include DIR] [-j N]
+                                   [--json FILE] [TEST ...]
 
 With no TEST arguments, runs every test whose :type: is not formal. A formal
 test belongs to tools/run_sby.py and has no expected output, so a simulation
@@ -17,9 +18,14 @@ kirimasim writes only what the design prints to standard output and its own
 messages to standard error, so nothing more than what
 tools/normalize_output.py removes is removed. A test that uses a construct
 kirimasim does not support yet, which it reports with exit code 2 and an
-"error: unsupported:" message, is reported as unsupported. This runner does
-not build or load C fixtures. It records tests with `:dpi_c:` or `:vpi_c:` as
-unsupported before launching kirimasim.
+"error: unsupported:" message, is reported as unsupported.
+The C code of `:dpi_c:` and `:vpi_c:` is compiled into a shared library in the
+temporary directory (with $CC, or $CXX for C++) and loaded with -sv_lib and
+--vpi=. It is compiled against kirimasim's own svdpi.h, vpi_user.h and
+sv_vpi_user.h, which are looked for next to the executable (see c_headers());
+--include names another directory. Code that does not compile, for example
+because these headers do not declare a name of Annexes I, K or M, fails the
+test, as with the other runners.
 A legal simulation that requires a solver absent from the build is also
 unsupported when kirimasim reports `kirima-randomize-no-solver`.
 The SDF capability probes recognize kirimasim's specific diagnostics for
@@ -81,7 +87,12 @@ import suite_results
 
 ROOT = Path(__file__).resolve().parent.parent
 NORMALIZE = ROOT / "tools" / "normalize_output.py"
-C_FIXTURE_SKIP = "kirimasim runner does not build or load DPI-C or VPI fixtures"
+# The fields that name C code and the option that loads its library. -sv_lib
+# takes the name without the suffix, which it adds itself.
+C_FIELDS = ("vpi_c", "dpi_c")
+C_HEADERS = ("svdpi.h", "vpi_user.h", "sv_vpi_user.h")
+C_ERROR = re.compile(r"^(?:(.*?):(\d+)(?::\d+)?: )?(?:fatal )?error: (.*)$", re.MULTILINE)
+LIBRARY_SUFFIX = ".dylib" if sys.platform == "darwin" else ".so"
 NEGATIVE_TIMING_OPTION = "--negative-timing-checks=on"
 # The control of tools/run_ghost.py with nets as the timing check terminals,
 # which kirimasim requires. Without the option the delayed copies follow their
@@ -167,7 +178,9 @@ SDF_CONFIG_ERROR = re.compile(
 )
 STACKTRACE_TESTS = {ROOT / "tests" / (case + ".sv"): case for case in run_stacktrace.CASES}
 STACKTRACE_FRAME = re.compile(r"([\w$]+(?:\.[\w$]+)*) \((?:.+:\d+|\?)\)")
-# The seconds that kirimasim may take for one test.
+# The seconds that the compiler may take for one C file and kirimasim for one
+# test.
+C_BUILD_TIMEOUT = 60
 RUN_TIMEOUT = 120
 # The shortest beginning of a directory that neutral() takes for a cut path.
 CUT = 8
@@ -265,6 +278,58 @@ def install_prefix(kirimasim: str) -> Path | None:
     return Path(exe).resolve().parent.parent if exe else None
 
 
+@functools.lru_cache(maxsize=None)
+def c_headers(kirimasim: str) -> Path | None:
+    """The directory of kirimasim's C headers: `include` of an installation
+    (bin/kirimasim), or src/kernel/include of the source tree that the
+    executable was built in."""
+    exe = shutil.which(kirimasim)
+    if exe is None:
+        return None
+    parents = Path(exe).resolve().parents
+    places = [parents[1] / "include"] if len(parents) > 1 else []
+    places += [parent / "src" / "kernel" / "include" for parent in parents]
+    return next((place for place in places
+                 if all((place / name).is_file() for name in C_HEADERS)), None)
+
+
+def c_libraries(test: Path, include: Path | None, tmp: str) -> tuple[list[str], str]:
+    """Compiles the C code of the test in tmp. Returns the options that load
+    it and, if it could not be compiled, why. One file that both fields name
+    becomes one library."""
+    options, built = [], {}
+    for field in C_FIELDS:
+        value = header_field(test, field)
+        if value is None:
+            continue
+        if include is None:
+            return [], "C build failed: no include directory (see --include)"
+        source = (test.parent / value.removeprefix("@")).resolve()
+        if source not in built:
+            library = Path(tmp).resolve() / f"fixture{len(built)}{LIBRARY_SUFFIX}"
+            # A C compiler may only warn about a function that no header
+            # declares, and the library then fails to load or fails in the
+            # call. It is an error here, so that every compiler agrees.
+            compiler = ([os.environ.get("CC", "cc"), "-Werror=implicit-function-declaration"]
+                        if source.suffix == ".c" else [os.environ.get("CXX", "c++")])
+            undefined = ["-undefined", "dynamic_lookup"] if sys.platform == "darwin" else []
+            try:
+                b = subprocess.run([*compiler, "-shared", "-fPIC", *undefined, f"-I{include}",
+                                    "-o", str(library), str(source)],
+                                   capture_output=True, text=True, errors="replace", cwd=tmp,
+                                   timeout=C_BUILD_TIMEOUT)
+            except subprocess.TimeoutExpired:
+                return [], "timed out (C build)"
+            if b.returncode != 0:
+                error = C_ERROR.search(b.stderr)
+                place = f"{Path(error[1]).name}:{error[2]}: " if error and error[1] else ""
+                return [], "C build failed" + (f": {place}{error[3]}" if error else "")
+            built[source] = library
+        options += ([f"--vpi={built[source]}"] if field == "vpi_c"
+                    else ["-sv_lib", str(built[source].with_suffix(""))])
+    return options, ""
+
+
 def stacktrace_frames(module: str, lines: list[str]) -> str:
     """Read the innermost-first frames ending with the fixture's module."""
     scopes = []
@@ -280,22 +345,20 @@ def stacktrace_frames(module: str, lines: list[str]) -> str:
 
 
 def run(test: Path, kirimasim: str, prefix: Path | None = None,
-        negative_timing: tuple[str, ...] = ()) -> tuple[str, str]:
+        negative_timing: tuple[str, ...] = (), include: Path | None = None) -> tuple[str, str]:
     """The status of the test (pass, fail, known or unsupported) and the
     reason. Whatever goes wrong with one test, such as an error of this
     script, is a failure of that test and does not end the run of the others."""
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         try:
-            status, why = judge(test, kirimasim, tmp, prefix, negative_timing)
+            status, why = judge(test, kirimasim, tmp, prefix, negative_timing, include)
         except Exception as error:   # one test must not end the run
             status, why = "fail", f"runner error: {type(error).__name__}: {error}"
         return status, neutral(why, tmp, prefix)
 
 
 def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
-          negative_timing: tuple[str, ...] = ()) -> tuple[str, str]:
-    if header_field(test, "dpi_c") is not None or header_field(test, "vpi_c") is not None:
-        return "unsupported", C_FIXTURE_SKIP
+          negative_timing: tuple[str, ...] = (), include: Path | None = None) -> tuple[str, str]:
     negative = header_field(test, "negative_timing") == "enabled"
     if negative and not negative_timing:
         return "unsupported", "requires a negative timing check option"
@@ -305,6 +368,9 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
         case = None
     if case in DEDICATED_SETUP:
         return "unsupported", DEDICATED_SETUP[case]
+    libraries, why = c_libraries(test, include or c_headers(kirimasim), tmp)
+    if why:
+        return "fail", why
     sources, include_dirs = suite_results.files(test)
     top = suite_results.top_module(test)
     fields = suite_results.header(test)
@@ -325,7 +391,7 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
     try:
         r = subprocess.run([kirimasim, *[f"+incdir+{d}" for d in include_dirs],
                             *[f"+define+{d}" for d in suite_results.defines(test)],
-                            *options,
+                            *options, *libraries,
                             *([f"--top={top}"] if top else []),
                             *map(str, sources), str(path),
                             *args],
@@ -398,6 +464,9 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--kirimasim", default="kirimasim", help="kirimasim executable")
+    ap.add_argument("--include", type=Path, default=None,
+                    help="directory of kirimasim's svdpi.h and vpi_user.h (default: found from "
+                         "the executable)")
     ap.add_argument("-j", "--jobs", type=int, default=1, help="number of tests run at once")
     ap.add_argument("--json", type=Path, default=None, help="also write the results to this file")
     ap.add_argument("tests", nargs="*", type=Path)
@@ -409,6 +478,11 @@ def main() -> int:
     exe = str(Path(exe).resolve())   # the tests run in other directories
 
     tests = simulation_tests(args.tests or suite_results.find_tests())
+    include = args.include.resolve() if args.include else c_headers(exe)
+    if (any(header_field(t, field) is not None for t in tests for field in C_FIELDS)
+            and not (include and all((include / name).is_file() for name in C_HEADERS))):
+        ap.error("cannot find kirimasim's svdpi.h, vpi_user.h and sv_vpi_user.h; name their "
+                 "directory with --include")
     inputs = suite_results.fingerprints(tests) if args.json else None
     runner_hash = suite_results.runner_digest("kirimasim") if args.json else None
     prefix = install_prefix(exe)
@@ -419,7 +493,7 @@ def main() -> int:
     failed = unsupported = known = 0
     statuses = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        results = pool.map(lambda t: run(t, exe, prefix, negative_timing), tests)
+        results = pool.map(lambda t: run(t, exe, prefix, negative_timing, include), tests)
         for t, (status, why) in zip(tests, results):
             name = t.relative_to(ROOT) if t.is_absolute() else t
             if status == "unsupported":

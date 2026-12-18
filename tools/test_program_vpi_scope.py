@@ -1,11 +1,17 @@
 """Test the policy, strict output classification and scope arithmetic."""
+import argparse
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
+
 import program_vpi_scope as scope
 import suite_results
 import suite_progress
 import results_history
 import run_kirimasim
 import run_program_vpi
+from test_runner_selection import fake_tool
 
 
 class ProgramVpiScopeTests(unittest.TestCase):
@@ -18,19 +24,52 @@ class ProgramVpiScopeTests(unittest.TestCase):
         self.na = "ch5/test_tool_system_function_raw_simulation_time"
         self.core = {*self.chosen, self.other, self.na}
 
-    def test_kirimasim_vpi_skip_requires_both_runner_diagnostics(self):
-        primary = {"simulator": "kirimasim", "tests": {}}
-        for case in self.chosen:
-            status, reason = run_kirimasim.run(scope.fixture(case), "unused")
-            self.assertEqual(status, "unsupported")
-            self.assertIn("kirimasim runner", reason)
-            primary["tests"][case] = {"status": status, "reason": reason}
+    def test_lyra_vpi_skip_requires_both_runner_diagnostics(self):
+        primary = {"simulator": "lyra", "tests": {
+            case: {"status": "unsupported", "reason": "Lyra has no VPI"} for case in self.chosen}}
         rows = run_program_vpi.skipped_by_base(primary, self.chosen)
         self.assertEqual(set(rows), set(self.chosen) | set(self.chosen.values()))
         self.assertTrue(all(row["status"] == "unsupported" for row in rows.values()))
         primary["tests"][self.array]["reason"] = "unrelated diagnostic"
         with self.assertRaisesRegex(ValueError, "base VPI capability changed"):
             run_program_vpi.skipped_by_base(primary, self.chosen)
+
+    def test_kirimasim_probes_load_the_vpi_library(self):
+        """kirimasim runs each probe with its own library; nothing is taken
+        from the base result."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            compiler = fake_tool(root / "cc", before=(
+                "Path(sys.argv[sys.argv.index('-o') + 1]).touch()"))
+            broken = fake_tool(root / "broken-cc", stderr="probe.c:1:1: error: no name\n", code=1)
+            for case in (*self.chosen, *self.chosen.values()):
+                want = suite_results.expected_output(scope.fixture(case))
+                loads = ("libraries = [a[6:] for a in sys.argv if a.startswith('--vpi=')]\n"
+                         "assert len(libraries) == 1 and Path(libraries[0]).is_file()")
+                simulator = fake_tool(root / "kirimasim", stdout=want, before=loads)
+                unsupported = fake_tool(root / "limited", stderr="x.sv:1:1: error: unsupported: programs\n",
+                                        code=2, before=loads)
+                interpreted = case in self.chosen
+                def probe(exe, cc):
+                    args = argparse.Namespace(simulator="kirimasim", exe=Path(exe), include=root)
+                    with mock.patch.dict("os.environ", CC=cc):
+                        return run_program_vpi.run_case(case, args, None, interpreted)
+                with self.subTest(case=case):
+                    self.assertEqual(probe(simulator, compiler)["status"],
+                                     "observed" if interpreted else "pass")
+                    self.assertEqual(probe(unsupported, compiler)["status"], "unsupported")
+                    self.assertEqual(probe(simulator, broken),
+                                     {"status": "fail", "reason": "VPI build failed"})
+
+    def test_nightly_runs_the_kirimasim_probes_before_the_rebuild(self):
+        """The random cross step can build a newer kirimasim in the directory
+        of the suite run, and the checker refuses another version."""
+        job = (suite_results.ROOT / ".github/workflows/nightly.yml").read_text(
+            encoding="utf-8").split("\n  kirimasim:\n", 1)[1]
+        steps = [job.index(text) for text in (
+            "python3 tools/run_kirimasim.py", "python3 tools/run_program_vpi.py --simulator kirimasim",
+            "random_commit=$(git rev-parse FETCH_HEAD)", "python3 tools/run_random_cross.py")]
+        self.assertEqual(steps, sorted(steps))
 
     def test_exact_observations_and_failures(self):
         for case in self.chosen:

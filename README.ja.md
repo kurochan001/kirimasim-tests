@@ -194,10 +194,10 @@ CIは台帳と生成した要約を検査します。Nightlyは、率、残件�
 
 | 実行（2026年、日本時間） | kirimasim | 一致 | 不一致 | 未対応 | 全件一致モデル |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [12月18日の保存実行](coverage/interaction-results/full-20261218-kirimasim-1980a56b.json)（章間CSVの出典） | `1980a56b8da3` | 4,365 | 4 | 214 | 99 / 115 |
+| [12月19日の保存実行](coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)（章間CSVの出典） | `9559fb63b20e` | 4,415 | 0 | 168 | 101 / 115 |
 | [12月17日のNightly](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/latest/kirimasim.json)（スイート `08796c26`） | `00e538d1f030` | 4,369 | 0 | 214 | 100 / 115 |
 
-旧版 `1980a56b8da3` で不一致だったconfigのリセット4件は、12月17日のNightlyで使った `00e538d1f030` では一致しました。Nightly全体の不一致10件はいずれもこの選択範囲外です。[Nightlyのクロス検証レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.md)は、各モデルで利用できる全ケースを集計するため、短時間実行の選択に含まれないケースも扱います。
+12月17日のNightlyは、DPI-Cのコードを伴う選択64件をすべて未対応に数えています。当時のランナーが実行していなかったためです。保存実行では、このうち46件が一致し、18件が未対応です。Nightly全体の不一致10件はいずれもこの選択範囲外です。[Nightlyのクロス検証レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.md)は、各モデルで利用できる全ケースを集計するため、短時間実行の選択に含まれないケースも扱います。
 
 12月17日のNightlyでは、[サイクル遅延と同期ドライブ](docs/interaction-verification.md#cycle-delay-drive)の選択31件もすべて一致しました。モデル追加時の経緯は[12月6日の検討記録](docs/cross-verification-followup.md#cycle-delay-drive-20261206)にあります。
 
@@ -260,7 +260,7 @@ clocking入力と名前付きイベントの待機（第14×15章）は192通り
 - [クロス検証レポート](docs/interaction-coverage.md)：計画上の網羅と、入力・ランナーのハッシュが
   一致した保存実行の合格を分けて集計します。
 - [章間クロス検証マトリクス](docs/chapter-cross-matrix.md)：重複を除く**197章対**を対応付けています。
-  登録モデル数、全選択ケースPASSのモデル数（12月18日の保存実行では**99モデル**）、
+  登録モデル数、全選択ケースPASSのモデル数（12月19日の保存実行では**101モデル**）、
   テスト・実行の明細を41章×41章のCSVから確認できます。
 - [0セルの仕分けと優先候補](docs/chapter-cross-triage.md)：既存検証あり・追加検証候補・対象外・
   要精査を区別し、根拠と次の観測目標を記録しています。0は既存テストがないという意味ではありません。
@@ -801,7 +801,7 @@ python3 tools/run_kirimasim.py --kirimasim /path/to/kirimasim -j 8
 （終了コード2と`error: unsupported:`メッセージ）は未対応として報告します。
 `:type: formal`を除くテストが対象です。kirimasimの結果を根拠とするoracleはありません。
 
-**Cコードを伴うテスト**　[kirimasim本体](https://github.com/kurochan001/kirimasim/blob/main/README.ja.md#現在の状態)はDPI-CとVPIに対応しています。[このスイートのランナー](tools/run_kirimasim.py)はCコードのビルドと読み込みを行わず、`:dpi_c:`または`:vpi_c:`があるテストを起動前に`unsupported`と記録します。2026年12月17日のNightlyで未対応だった3,678本のうち、1,306本がこの区分です。
+**Cコードを伴うテスト**　[このスイートのランナー](tools/run_kirimasim.py)は、`:dpi_c:`と`:vpi_c:`のCコードを共有ライブラリにビルドし、`-sv_lib`または`--vpi=`で読み込みます。ヘッダにはkirimasim自身の`svdpi.h`、`vpi_user.h`、`sv_vpi_user.h`を使います。場所は、インストール先でもソースからのビルドでも実行ファイルの位置から探し、`--include DIR`で別のディレクトリを指定できます。Cコードをビルドできないテストは、ほかのランナーと同じく不一致とします。テストが使う名前をこれらのヘッダが宣言していない場合が、これに当たります。足りない名前は、kirimasimのIssue [#265](https://github.com/kurochan001/kirimasim/issues/265)〜[#272](https://github.com/kurochan001/kirimasim/issues/272)と[#283](https://github.com/kurochan001/kirimasim/issues/283)で扱っています。2026年12月18日までのNightlyでは、ランナーがCコードを伴う1,306本を実行していなかったため、すべて未対応に数えています。
 
 合法なテストの実行で `kirima-randomize-no-solver` が出た場合は、そのビルドで未対応と記録します。
 `:negative_timing: enabled` のテストは、`--negative-timing-checks=on`（§31.9）を付けて実行します。その前に、
@@ -1047,7 +1047,7 @@ GitHubが混雑していると数時間遅れることがあります。実行�
   公開するのは`main`の実行だけです。別ブランチでの手動実行は、シミュレータを動かして結果を
   アップロードしますが、公開はしません。
 
-各ジョブは[program/interfaceのVPI検査](tools/run_program_vpi.py)で、[解釈が分かれる2本](coverage/interpretation-splits.json)の観測と、スイートの収録数に含めない[独立したプローブ2本](tests/ch37/program_vpi/)を別に記録します。kirimasimとLyraでは、通常のランナーが元の2本をVPI非対応として実行前に除外したことを確認し、追加プローブも実行せず未対応と記録します。
+各ジョブは[program/interfaceのVPI検査](tools/run_program_vpi.py)で、[解釈が分かれる2本](coverage/interpretation-splits.json)の観測と、スイートの収録数に含めない[独立したプローブ2本](tests/ch37/program_vpi/)を別に記録します。Lyraでは、通常のランナーが元の2本をVPI非対応として実行前に除外したことを確認し、追加プローブも実行せず未対応と記録します。
 `results`ブランチのレポートと進捗図は、従来の件数とは別に**規格適合テスト一致率**を示します。
 適用できるテストとプローブ2本が分母で、解釈が分かれるテストと他ツール固有の期待出力を除きます。
 規格機能の未対応は分母に残し、結果が欠けていれば率を示しません。

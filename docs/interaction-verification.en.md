@@ -1494,7 +1494,7 @@ These additions increase the ordinary suite by 36, to 9,904 total cases, 3,467 g
 
 ### config parameter settings and generate structure
 
-`configuration_generated_shape` combines config from Clause 33, parameter settings/defparam/ordinary hierarchy from Clause 23, and loop/conditional generate from Clause 27. Existing [Precedence between config and defparam](../tests/ch33/test_config_defparam_precedence.sv) is unchanged. Moved Chapter 23 × Chapter 33 from E existing verification and Chapter 27 × Chapter 33 from C addition candidate to M finite models. M indicates that the model is registered; it does not indicate that all cases pass. For these 2 chapter pairs, 0 models have PASS on every selected case.
+`configuration_generated_shape` combines config from Clause 33, parameter settings/defparam/ordinary hierarchy from Clause 23, and loop/conditional generate from Clause 27. Existing [Precedence between config and defparam](../tests/ch33/test_config_defparam_precedence.sv) is unchanged. Moved Chapter 23 × Chapter 33 from E existing verification and Chapter 27 × Chapter 33 from C addition candidate to M finite models. M indicates that the model is registered; it does not indicate that all cases pass. On kirimasim `9559fb63b20e`, all 41 cases pass ([run of 2026-12-19](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)).
 
 - Reference width: 1, 32, 33, 64, 65, 129 bits.
 - Prior specification: defaults only / instance specification / defparam / both.
@@ -1737,8 +1737,9 @@ The C helper never reads an output argument's unspecified initial value, and its
 Fixed Verilator 5.052 at [seed 1](../coverage/interaction-results/cross56-dpi-nba-verilator5052-seed1.json) and
 [seed 73](../coverage/interaction-results/cross56-dpi-nba-verilator5052-seed73.json) records 14 pass and 4 known each.
 Four 65-bit output/inout actuals stop on internal build errors. They retain standard-derived expectations and have no fixed oracle;
-only the other 14 gain that oracle. All 18 parse and type-check in the latest kirimasim build, but its runner marks them unsupported
-because C loading is unavailable. Fixed-release partial success is not added to kirimasim success.
+only the other 14 gain that oracle. When the model was added, the kirimasim runner did not load C code and marked all 18 unsupported.
+Since 2026-12-19 it does, and all 18 pass on kirimasim `9559fb63b20e` ([run](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)).
+Fixed-release partial success is not added to kirimasim success.
 
 The [independent checks and fault injection](../coverage/interaction-qualification/dpi-nba.json) use bit strings and the actual C ABI
 to recalculate all 144 rows. After a passing control, four faults—immediate update, late value/index capture, lost copyback and wrong
@@ -1853,10 +1854,12 @@ Both fixed Verilator 5.052 [seed 1](../coverage/interaction-results/cross59-dpi-
 Only those 18 gain the fixed oracle. The 12 dynamic-array/queue cases have known internal build errors for unsupported DPI open-array
 actuals and retain spec expectations. Build failures are neither behavior verification nor passes of illegal-design tests.
 
-The normal runner marks all 30 cases unsupported before execution because latest kirimasim `f2d9a1136576` cannot load C code.
+Since 2026-12-19 the kirimasim runner loads C code. On kirimasim `9559fb63b20e`, the 18 static-array cases pass, and the 12 dynamic-array or queue cases
+are unsupported because kirimasim takes only actuals with fixed unpacked storage ([run](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)).
+When the model was added, the runner marked all 30 cases unsupported on kirimasim `f2d9a1136576` before execution, because it did not load C code.
 [Separate parsing](../coverage/interaction-qualification/dpi-array-build.json) accepts 24 and rejects 6 queue cases during argument type
-matching. Those 6 remain legal positive cases under clause 7.7. The C-loading preflight prevents these parse errors from appearing in
-the normal runner classification; the 24 successful parses are not counted as DPI execution passes.
+matching. Those 6 remain legal positive cases under clause 7.7. These parse errors did not appear in
+the runner's results of that time; the 24 successful parses are not counted as DPI execution passes.
 
 The [independent checks and fault injection](../coverage/interaction-qualification/dpi-array.json) compare expectations for all 168 rows
 with a separate explicit stimulus table. The actual C helper also runs all 168 rows against a test-owned ABI stub with two output
@@ -2405,6 +2408,8 @@ For version 2, pinned Verilator 5.052 [seed 1](../coverage/interaction-results/e
 The six sized/normalized-packed cases have oracle entries. Four offset-packed cases differ at C dimension zero, and six open-packed cases are rejected during build parsing.
 [Pinned Icarus Verilog 13.0](../coverage/interaction-results/edgedpiquery-20261112-icarus13.json) rejects all 16 builds. The kirimasim `7de185f776a1` runner classifies all 16 as unsupported in the [complete 4,413-case run](../coverage/interaction-results/full-20261112-kirimasim-7de185f7-edgedpiquery.json).
 One [run of all 832 legal rows](../coverage/interaction-qualification/edgedpiquery-all-rows.json) shows the same on every row: Verilator seed 1 matches the 176 sized/normalized-packed rows, differs at C dimension zero on the 240 sized/offset-packed rows and rejects the 416 open-packed rows. kirimasim and Icarus Verilog execute no row of this model.
+Since 2026-12-19 the kirimasim runner loads C code. On kirimasim `9559fb63b20e`, the ten cases with a sized packed formal pass, the four with an offset packed range included,
+and the six open-packed cases are unsupported ([run](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)).
 The paragraphs below describe the runs of version 1 with its 19 cases.
 
 Fixed Verilator 5.052 [seed 1](../coverage/interaction-results/cross69-dpiquery-verilator5052-seed1.json) and
@@ -2416,7 +2421,7 @@ Six open-packed cases are rejected during build parsing.
 [Fixed Icarus Verilog 13.0](../coverage/interaction-results/cross69-dpiquery-icarus13.json) rejects all 19 builds.
 
 The kirimasim `50f1f77b8c94` [build/parse record](../coverage/interaction-qualification/dpiquery-build.json) records 19 successful parses.
-The normal runner classifies C-backed tests as `unsupported` before execution; this record does not establish DPI execution success or failure.
+The runner of that time classified C-backed tests as `unsupported` before execution; this record does not establish DPI execution success or failure.
 The [full 2,625-case run](../coverage/interaction-results/cross69-kirimasim-50f1f77b.json) records
 2,207 pass, 412 unsupported and six existing failures. All preceding 2,606 input fingerprints and status categories are unchanged.
 Plan completion and execution fulfillment remain separate; unsupported/known rows and standard-derived expectations are retained.
