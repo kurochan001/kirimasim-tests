@@ -469,8 +469,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "2ad540add706de98d22687e21f3bbae711951fd23360a275911280f4d815a41d",
-        "ja": "11599aa3d2bb7c4bea726cb2c4f4e69e7e46a8a4f85d23d8957df50b5cf735f3"
+        "en": "624a3fe174a77f7446771a740c5549f0b611c553d3ad3f061119b7893a11335a",
+        "ja": "eeb72caad9a469149163e5c6caf579b6cd73a2e0b2ad65b584a07c09b5980eaf"
       }
     },
     {
@@ -1467,6 +1467,17 @@
       "sha256": {
         "en": "902a29018d8e26e3cafbb4efaa6f070145bebbc3ec1e9966cc1bcfd2f2d8f6d8",
         "ja": "6d54ab2de0695a705b69b0ed2125e4c1e2bf8c53723df42174772252b05e88a1"
+      }
+    },
+    {
+      "ja": "docs/dpi-function-disable-interpretation.md",
+      "en": "docs/dpi-function-disable-interpretation.en.md",
+      "source": "docs/dpi-function-disable-interpretation.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "ae9a23a7bebef723b05211d516aed6d39c65dc0705b05423a30aac9a2d837503",
+        "ja": "d6891059f386b8407c8e3f91a3232c4f46ca5d5d63499e64ddb548a752b360d0"
       }
     },
     {

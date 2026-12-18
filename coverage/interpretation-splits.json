@@ -2247,6 +2247,66 @@
         "diagram_profile": "D",
         "ownership_profile": "O"
       }
+    },
+    {
+      "test": "ch35/test_dpi_import_function_acknowledges_disable",
+      "kind": "contested",
+      "clauses": [
+        "35.9",
+        "I.3",
+        "9.6.2"
+      ],
+      "readings": {
+        "ja": {
+          "a": "35.9はimport関数に固有の規則です。export関数から戻るとimport側は無効状態になり、`svAckDisabledState()`で確認します。",
+          "b": "9.6.2は、関数内のdisableがその関数の呼び出し元のブロックやタスクを停止する場合の動作を未定義としており、35.9の手順が始まる前にエラーにしても構いません。"
+        },
+        "en": {
+          "a": "35.9 is the specific rule for imported functions: the import is in the disabled state after the exported function returns, and acknowledges it with `svAckDisabledState()`.",
+          "b": "9.6.2 leaves the behavior undefined when a disable within a function disables a block or a task that called it, so a simulator may report an error before the protocol of 35.9 begins."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/dpi-function-disable-interpretation.md",
+        "anchor": "imported-function-disable"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch35/test_dpi_import_function_rejects_omitted_acknowledgement",
+      "kind": "contested",
+      "clauses": [
+        "35.9",
+        "I.3",
+        "9.6.2"
+      ],
+      "readings": {
+        "ja": {
+          "a": "35.9はimport関数に固有の規則です。無効状態のまま`svAckDisabledState()`を呼ばずに戻ると致命的エラーです。",
+          "b": "9.6.2は、関数内のdisableがその関数の呼び出し元のブロックやタスクを停止する場合の動作を未定義としており、35.9の手順が始まる前にエラーにしても構いません。"
+        },
+        "en": {
+          "a": "35.9 is the specific rule for imported functions: returning from the disabled state without `svAckDisabledState()` is a fatal error.",
+          "b": "9.6.2 leaves the behavior undefined when a disable within a function disables a block or a task that called it, so a simulator may report an error before the protocol of 35.9 begins."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/dpi-function-disable-interpretation.md",
+        "anchor": "imported-function-disable"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
     }
   ]
 }

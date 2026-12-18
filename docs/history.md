@@ -1278,3 +1278,14 @@ The README describes only the current state, so the following text of README.md 
   selection ([cross tests](../coverage/interaction-results/full-20261218-kirimasim-9559fb63.json)). Of the 64
   cross cases with DPI-C code, 46 match. The other 18 pass an open array that
   kirimasim does not support yet.
+- The 63 tests whose C code compiles but whose result differs on kirimasim were
+  traced to their causes. 57 stop at a feature that an open kirimasim issue
+  already covers ([#266](https://github.com/kurochan001/kirimasim/issues/266) to [#269](https://github.com/kurochan001/kirimasim/issues/269) and [#271](https://github.com/kurochan001/kirimasim/issues/271) to [#274](https://github.com/kurochan001/kirimasim/issues/274)). Three causes
+  were new: a force of an array element ([#286](https://github.com/kurochan001/kirimasim/issues/286)), `==?` on handles ([#287](https://github.com/kurochan001/kirimasim/issues/287)), and
+  a refused VPI registration that hides the errors of the design ([#288](https://github.com/kurochan001/kirimasim/issues/288)). Two
+  tests depend on a contested reading of 35.9 and 9.6.2 and are now in the
+  [ledger](interpretation-splits.en.md), which has 85 entries
+  ([the two readings](dpi-function-disable-interpretation.en.md)). One test,
+  [`test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`](../tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv),
+  requires a null pointer where H.12.3 lets a simulator give access. It is to
+  accept both when its saved results are next recorded.

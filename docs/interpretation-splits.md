@@ -8,9 +8,9 @@
 
 | 区分 | 未解決 | 解決済み | 本数 |
 | --- | ---: | ---: | ---: |
-| 読み方が割れる | 77 | 2 | 79 |
+| 読み方が割れる | 79 | 2 | 81 |
 | 規格の不備に依存 | 4 | 0 | 4 |
-| | 81 | 2 | 83 |
+| | 83 | 2 | 85 |
 
 ## 読み方が割れる：未解決
 
@@ -45,6 +45,8 @@
 | [`ch31/test_timing_check_condition_x`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch31/test_timing_check_condition_x.sv) | 31.7, 31.2 | 条件`en !== 1'b1`で`en`がxのとき、チェックは有効になりません(31.7の文)。 | 式の値は1なので有効になる、という読み方もあります。 | aに従う | [ghost-only-review-rest-20261113](ghost-only-review-rest-20261113.md#contested) |  |
 | [`ch32/test_sdf_scale_type_members`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch32/test_sdf_scale_type_members.sv) | 32.9 | `FROM_MINIMUM`などは、選んだ1つの値に3つの係数をかけます。 | その値だけをその値自身の係数でかける、という読み方もあります。 | aに従う | [ghost-only-review-rest-20261113](ghost-only-review-rest-20261113.md#contested) |  |
 | [`ch33/test_config_cell_parameter`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch33/test_config_cell_parameter.sv) | 33.4.1, A.1.5, 33.4.3 | use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。 | 構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。 | aに従う | [ghost-only-review-rest-20261113](ghost-only-review-rest-20261113.md#contested) |  |
+| [`ch35/test_dpi_import_function_acknowledges_disable`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch35/test_dpi_import_function_acknowledges_disable.sv) | 35.9, I.3, 9.6.2 | 35.9はimport関数に固有の規則です。export関数から戻るとimport側は無効状態になり、`svAckDisabledState()`で確認します。 | 9.6.2は、関数内のdisableがその関数の呼び出し元のブロックやタスクを停止する場合の動作を未定義としており、35.9の手順が始まる前にエラーにしても構いません。 | aに従う | [dpi-function-disable-interpretation](dpi-function-disable-interpretation.md#imported-function-disable) | テストと期待値は変えず、不一致だけでは不具合と判断しません。 |
+| [`ch35/test_dpi_import_function_rejects_omitted_acknowledgement`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch35/test_dpi_import_function_rejects_omitted_acknowledgement.sv) | 35.9, I.3, 9.6.2 | 35.9はimport関数に固有の規則です。無効状態のまま`svAckDisabledState()`を呼ばずに戻ると致命的エラーです。 | 9.6.2は、関数内のdisableがその関数の呼び出し元のブロックやタスクを停止する場合の動作を未定義としており、35.9の手順が始まる前にエラーにしても構いません。 | aに従う | [dpi-function-disable-interpretation](dpi-function-disable-interpretation.md#imported-function-disable) | テストと期待値は変えず、不一致だけでは不具合と判断しません。 |
 | [`ch36/test_vpi_chk_error_callbacks`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch36/test_vpi_chk_error_callbacks.sv) | 38.36.2 | 誤りのある登録は`NULL`を返し、コールバックは作られません。 | 誤りのある登録が`NULL`を返すことを、38.36.2は述べていません(エラーになることは決まっています)。 | aに従う | [ghost-only-review-vpi-20261113](ghost-only-review-vpi-20261113.md#contested) |  |
 | [`ch36/test_vpi_compatibility_1800v2017_mode`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch36/test_vpi_compatibility_1800v2017_mode.sv) | 36.10.2, 36.12.2.1, L.2 | 36.12.2.1はこのモードのシンボルを有効としていて、アプリケーションはスタートアップルーチンから表示します。 | 36.10.2は、そこで二つの登録ルーチンしか認めません。また、L.2に載っているヘッダは、このシンボルではコンパイルできません。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | シミュレーション開始のコールバックから表示します。L.2の問題は、規格の中の食い違いとして記録します。 |
 | [`ch36/test_vpi_compatibility_1800v2023_mode`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch36/test_vpi_compatibility_1800v2023_mode.sv) | 36.10.2, 36.12.2.1, L.2 | 36.12.2.1はこのモードのシンボルを有効としていて、アプリケーションはスタートアップルーチンから表示します。 | 36.10.2は、そこで二つの登録ルーチンしか認めません。また、L.2に載っているヘッダは、このシンボルではコンパイルできません。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | シミュレーション開始のコールバックから表示します。L.2の問題は、規格の中の食い違いとして記録します。 |
