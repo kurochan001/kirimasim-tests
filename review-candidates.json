@@ -1,34 +1,34 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f)",
-   "time": "2026-12-17T04:16:37Z",
-   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1644-g9ec699c0)",
+   "time": "2026-12-18T04:30:14Z",
+   "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-648-g53dea66a",
-   "time": "2026-12-17T04:16:37Z",
-   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
+   "version": "Verilator 5.055 devel rev v5.054-658-ge818d245",
+   "time": "2026-12-18T04:30:14Z",
+   "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe"
   },
   "kirimasim": {
-   "version": "kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0",
-   "time": "2026-12-17T04:16:37Z",
-   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
+   "version": "kirimasim 0.6.2 (commit 795504b5c558), built with GNU 13.3.0",
+   "time": "2026-12-18T04:30:14Z",
+   "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe"
   },
   "lyra": {
-   "version": "Lyra (commit 08247b1e86b3)",
-   "time": "2026-12-17T04:16:37Z",
-   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
+   "version": "Lyra (commit 269630710ebb)",
+   "time": "2026-12-18T04:30:14Z",
+   "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe"
   },
   "ghost": {
-   "version": "private build 42fc46c84e5e",
-   "time": "2026-12-17T04:16:37Z",
-   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
+   "version": "private build 455f709efb59",
+   "time": "2026-12-18T04:30:14Z",
+   "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe"
   },
   "xezim": {
-   "version": "xezim version 0.11.7 (commit ee0dc470f244)",
-   "time": "2026-12-17T04:16:37Z",
-   "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b"
+   "version": "xezim version 0.11.7 (commit 66e498c5a8f6)",
+   "time": "2026-12-18T04:30:14Z",
+   "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe"
   }
  },
  "candidates": {
@@ -1114,7 +1114,7 @@
     "kirimasim": "pass",
     "lyra": "unsupported",
     "ghost": "pass",
-    "xezim": "fail"
+    "xezim": "pass"
    }
   },
   {
@@ -1127,7 +1127,7 @@
     "kirimasim": "pass",
     "lyra": "unsupported",
     "ghost": "pass",
-    "xezim": "fail"
+    "xezim": "pass"
    }
   },
   {
@@ -1140,7 +1140,7 @@
     "kirimasim": "pass",
     "lyra": "unsupported",
     "ghost": "pass",
-    "xezim": "fail"
+    "xezim": "pass"
    }
   },
   {

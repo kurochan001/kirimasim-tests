@@ -1,9 +1,9 @@
 {
  "name": "Lyra",
- "version": "Lyra (commit 08247b1e86b3)",
- "time": "2026-12-17T04:16:37Z",
- "suite_commit": "08796c261b58eb07da795888e2aaa89492ab435b",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230",
+ "version": "Lyra (commit 269630710ebb)",
+ "time": "2026-12-18T04:30:14Z",
+ "suite_commit": "7330ad3f353d5c266af02c16185d0e93f4a05fbe",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -4182,7 +4182,7 @@
   "ch3/test_module_contains_specify_block": "unsupported",
   "ch3/test_module_instantiates_each_block_kind": "unsupported",
   "ch3/test_name_lookup_scope_order": "pass",
-  "ch3/test_name_spaces": "fail",
+  "ch3/test_name_spaces": "pass",
   "ch3/test_nested_module_inherits_time_unit_and_precision": "pass",
   "ch3/test_package_shared_space_imported_by_blocks_and_package": "pass",
   "ch3/test_per_file_compilation_does_not_share_macro_or_default_nettype": "pass",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 19712,
-   "fail": 1046,
+   "pass": 19713,
+   "fail": 1045,
    "known": 0,
    "unsupported": 2104,
    "not_run": 0
   },
-  "numerator": 19712,
+  "numerator": 19713,
   "denominator": 22862,
   "complete": true,
   "interpretation": {

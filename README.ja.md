@@ -4,22 +4,22 @@
 
 [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) の[夜間ワークフロー](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)がこのブランチを更新します。毎晩、main ブランチのシミュレーションテストを各シミュレータで実行し、結果を `history.json` に追加して、以下の図を生成します。スイート総数には形式検証専用テストも含みます。各シミュレータの行はシミュレーションテストの集計です。ローカル実行の結果も取り込むことができ、`local` と表示します。出力と指定された検査が期待結果に一致する場合、または不正な設計が必要な診断付きで拒否される場合に、テストを「一致」と数えます。各ステータスの意味はスイートの README を参照してください。
 
-最新の実行: 2026-12-17 04:16 UTC、スイートのコミット [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b)、テスト23135件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230)。
+最新の実行: 2026-12-18 04:30 UTC、スイートのコミット [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe)、テスト23135件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455)。
 
 ## シミュレータごとの最新結果
 
 各行と章別表の各列には、そのシミュレータの最新の実行記録を使います。実行日時、スイートのコミット、テスト数は異なる場合があります。古い結果の日時はそのまま保持し、最新の実行に含まれる結果としては扱いません。
 
-緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
+緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
 
 | シミュレータ | バージョン | 実行 (UTC) | スイート | 取り込み元 | 一致 (pass) | 不一致 (fail) | 既知の差異 (known) | 未対応 (unsupported) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f) | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 12813 (56.0%) | 21 | 10029 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-648-g53dea66a | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 11824 (51.7%) | 30 | 11009 | 0 |
-| kirimasim | kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0 | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 19174 (83.9%) | 10 | 1 | 3678 |
-| Lyra | Lyra (commit 08247b1e86b3) | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 19712 (86.2%) | 1047 | 0 | 2104 |
-| Ghost | private build 42fc46c84e5e | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 22855 (100.0%) | 5 | 2 | 1 |
-| Xezim | xezim version 0.11.7 (commit ee0dc470f244) | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 17173 (75.1%) | 5658 | 0 | 32 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1644-g9ec699c0) | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 12819 (56.1%) | 21 | 10023 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-658-ge818d245 | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 11825 (51.7%) | 30 | 11008 | 0 |
+| kirimasim | kirimasim 0.6.2 (commit 795504b5c558), built with GNU 13.3.0 | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 19174 (83.9%) | 10 | 1 | 3678 |
+| Lyra | Lyra (commit 269630710ebb) | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 19713 (86.2%) | 1046 | 0 | 2104 |
+| Ghost | private build 455f709efb59 | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 22855 (100.0%) | 5 | 2 | 1 |
+| Xezim | xezim version 0.11.7 (commit 66e498c5a8f6) | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 17215 (75.3%) | 5616 | 0 | 32 |
 
 Ghost：規格の別解釈と一致した 2 件（既知の差異の内数）、他ツール固有で適用対象外の 1 件（未対応の内数）。履歴の総数・分母は維持し、READMEの進捗図では別区分で表示します。
 
@@ -29,20 +29,20 @@ Ghost：規格の別解釈と一致した 2 件（既知の差異の内数）、
 
 | シミュレータ | 規格適合一致 | 不一致 / 既知 / 未対応 / 欠測 | D / O / 異常 / 未対応 / 欠測 | N/A |
 | --- | ---: | --- | --- | ---: |
-| Icarus Verilog | 12813/22863 (56.0%) | 22 / 10027 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
-| Verilator | 11824/22862 (51.7%) | 32 / 11006 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| Icarus Verilog | 12819/22863 (56.1%) | 22 / 10021 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
+| Verilator | 11825/22862 (51.7%) | 32 / 11005 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 | kirimasim | 19174/22862 (83.9%) | 10 / 0 / 3678 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Lyra | 19712/22862 (86.2%) | 1046 / 0 / 2104 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Lyra | 19713/22862 (86.2%) | 1045 / 0 / 2104 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
 | Ghost | 22857/22862 (100.0%) | 5 / 0 / 0 / 0 | 0 / 2 / 0 / 0 / 0 | 1 |
-| Xezim | 17173/22862 (75.1%) | 5658 / 0 / 31 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| Xezim | 17215/22862 (75.3%) | 5616 / 0 / 31 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 
 D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。個別の判定と指紋は history.json と latest/*.json にあります。
 
 Ghost は正式公開前に参加している匿名のシミュレータです。現在公開しているのはテスト結果のみです。名称、ソースコード、ビルドログは非公開で、ビルドIDには実行ファイルのハッシュを使用します。
 
-![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261217T041637)
+![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261218T043014)
 
-![一致したテストの割合](charts/rate.ja.svg?v=20261217T041637)
+![一致したテストの割合](charts/rate.ja.svg?v=20261218T043014)
 
 ## 最新の実行での変化
 
@@ -50,114 +50,39 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 
 ### Icarus Verilog
 
-新たに一致（82件）: `ch7/test_assoc_next`, `ch7/test_assoc_prev`, `ch7/test_illegal_assoc_array_reverse`, `ch7/test_illegal_assoc_array_rsort`, `ch7/test_illegal_assoc_array_shuffle`, `ch7/test_illegal_assoc_array_sort`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_widen`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_33_queue_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_signed_known_widen`, `gen/ch7/test_gen_array_reduce_33_queue_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_65_queue_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_signed_known_widen`, `gen/ch7/test_gen_array_reduce_65_queue_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_9_queue_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_signed_known_widen`, `gen/ch7/test_gen_array_reduce_9_queue_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_widen`, `gen/ch7/test_gen_cross_method_w129_b_u_d_and_widen_known`, `gen/ch7/test_gen_cross_method_w129_l_s_q_xor_int_high_z`, `gen/ch7/test_gen_cross_method_w1_b_u_d_product_integer_high_z`, `gen/ch7/test_gen_cross_method_w1_l_u_d_sum_widen_high_z`, `gen/ch7/test_gen_cross_method_w1_l_u_q_sum_widen_known`, `gen/ch7/test_gen_cross_method_w32_b_u_d_and_integer_known`, `gen/ch7/test_gen_cross_method_w32_b_u_d_or_integer_high_x`, `gen/ch7/test_gen_cross_method_w32_b_u_d_or_widen_high_x`, `gen/ch7/test_gen_cross_method_w32_b_u_d_xor_widen_high_z`, `gen/ch7/test_gen_cross_method_w33_b_s_q_product_int_high_z`, `gen/ch7/test_gen_cross_method_w33_b_u_d_and_int_high_x`, `gen/ch7/test_gen_cross_method_w33_b_u_d_product_int_known`, `gen/ch7/test_gen_cross_method_w33_b_u_d_xor_integer_known`, `gen/ch7/test_gen_cross_method_w33_b_u_q_and_widen_high_x`, `gen/ch7/test_gen_cross_method_w33_b_u_q_product_widen_known`, `gen/ch7/test_gen_cross_method_w33_b_u_q_sum_integer_high_z`, `gen/ch7/test_gen_cross_method_w64_b_u_d_xor_int_high_x`, `gen/ch7/test_gen_cross_method_w64_b_u_q_and_int_high_z`, `gen/ch7/test_gen_cross_method_w64_b_u_q_and_integer_known`, `gen/ch7/test_gen_cross_method_w64_b_u_q_or_integer_high_x`, `gen/ch7/test_gen_cross_method_w64_b_u_q_or_widen_high_z`, `gen/ch7/test_gen_cross_method_w64_l_u_d_or_int_known`, `gen/ch7/test_gen_cross_method_w64_l_u_q_product_integer_high_z`, `gen/ch7/test_gen_cross_method_w65_b_u_d_product_widen_high_x`, `gen/ch7/test_gen_cross_method_w65_b_u_q_or_int_known`, `gen/ch7/test_gen_cross_method_w65_b_u_q_sum_int_high_x`, `gen/ch7/test_gen_cross_method_w65_b_u_q_xor_integer_high_x`, `gen/ch7/test_gen_cross_method_w65_b_u_q_xor_widen_known`
+新たに一致（6件）: `ch6/test_ch6_extra_defparam_specparam`, `ch6/test_illegal_named_parameter_value_for_specparam`, `ch9/test_always_comb_nested_function_reacts_only_to_real_slice_changes`, `gen/ch4/test_gen_cross_sense_comb_concat_unread_blocking`, `gen/ch4/test_gen_cross_sense_comb_packed_unread_blocking`, `gen/ch4/test_gen_cross_sense_comb_part_unread_blocking`
 
 ### Verilator
 
-新たに一致（4件）: `ch24/test_program_exit_in_task`, `ch7/test_assoc_integral_index_cast_context`, `ch7/test_illegal_integral_index_with_real`, `ch7/test_illegal_integral_index_with_shortreal`
+新たに一致（1件）: `ch7/test_array_assign_resize_concat_source_slice_overlap`
 
-### Ghost
+### Lyra
 
-新たに一致（11件）: `ch10/test_continuous_strength_on_individual_net_bits`, `ch18/test_constraint_block_all_forms`, `ch30/test_global_pulse_limit_sources`, `ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions`, `ch32/test_sdf_backannotates_all_timing_values`, `ch32/test_sdf_label_recomputes_delay_expression`, `ch32/test_sdf_label_specparam`, `ch32/test_sdf_pathpulse_constructs`, `ch32/test_sdf_pulse_limit_defaults_and_preserve`, `ch6/test_parameter_and_specparam_override_mechanisms`, `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`
+新たに一致（1件）: `ch3/test_name_spaces`
 
 ### Xezim
 
-新たに一致（2件）: `ch16/test_clocking_block_assertions`, `ch32/test_sdf_netdelay_port_interconnect`
-
-一致しなくなったテスト（72件）:
-
-- `gen/ch27/test_gen_cross_genloop_129_bit_known_while_break_tail_if_up_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=0 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_129_bit_x_for_break_tail_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_bit_z_for_continue_head_if_down_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=3 right=3 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_logic_known_for_break_middle_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_logic_x_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_logic_z_repeat_continue_miss_case_down_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=3 right=1 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_1_bit_known_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'
-- `gen/ch27/test_gen_cross_genloop_1_bit_x_for_break_tail_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'
-- `gen/ch27/test_gen_cross_genloop_1_bit_z_while_break_miss_if_up_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=0 guard=1 checksum=0 runs=0 d...'
-- `gen/ch27/test_gen_cross_genloop_1_logic_known_repeat_break_middle_if_down_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=3 right=1 guard=1 checksum=0 runs=0 do...'
-- `gen/ch27/test_gen_cross_genloop_1_logic_x_while_continue_head_case_down_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=3 right=3 guard=1 checksum=0 runs=0 do...'
-- `gen/ch27/test_gen_cross_genloop_1_logic_z_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'
-- `gen/ch27/test_gen_cross_genloop_32_bit_known_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_bit_x_repeat_break_miss_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_bit_z_while_break_head_case_up_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_32_logic_known_for_continue_tail_case_down_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_logic_x_repeat_break_head_if_down_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_logic_z_for_continue_middle_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_bit_known_for_break_miss_if_down_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_bit_x_while_continue_tail_if_down_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_bit_z_repeat_break_tail_case_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_logic_known_repeat_continue_head_if_up_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_33_logic_x_for_break_middle_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_logic_z_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_bit_known_while_continue_middle_if_up_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_64_bit_x_while_continue_miss_if_down_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_bit_z_for_break_middle_case_down_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_logic_known_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_logic_x_repeat_continue_middle_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_logic_z_for_break_tail_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_bit_known_for_continue_miss_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_bit_x_for_break_head_if_up_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_65_bit_z_repeat_continue_tail_case_down_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_logic_known_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_logic_x_while_break_middle_if_down_3`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_logic_z_for_break_head_if_up_1`: 不一致 (fail) — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_bit_s_case_explicit_function_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_bit_u_if_default_function_forward_known_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=3 right=2 bits=129 tag=1 data=101010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_bit_u_if_explicit_task_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_logic_s_case_default_task_reverse_z_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=3 right=2 bits=129 tag=1 data=101010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_logic_u_if_default_function_forward_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_logic_u_if_default_function_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_1_bit_s_case_default_task_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_bit_s_case_explicit_function_forward_z_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=3 right=2 bits=1 tag=1 data=1 guard=0 ret=00000'
-- `gen/ch27/test_gen_cross_gensub_1_bit_u_if_default_function_forward_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_logic_u_if_default_function_forward_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_logic_u_if_default_function_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_logic_u_if_explicit_function_reverse_z_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=3 right=2 bits=1 tag=1 data=1 guard=0 ret=00000'
-- `gen/ch27/test_gen_cross_gensub_32_bit_s_case_explicit_function_forward_known_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=32 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_bit_u_case_default_function_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_bit_u_if_explicit_function_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_logic_s_if_default_task_reverse_known_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=32 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_logic_u_if_default_function_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_logic_u_if_default_function_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_bit_s_case_default_function_forward_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_bit_s_case_explicit_task_forward_z_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=33 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_bit_u_if_explicit_function_forward_x_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=33 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_reverse_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_bit_s_case_default_function_reverse_x_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=64 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_bit_s_if_explicit_function_forward_known_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=64 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_bit_u_if_default_task_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_logic_u_case_explicit_function_forward_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_logic_u_if_default_function_forward_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_logic_u_if_default_function_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_bit_s_case_default_task_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_bit_s_if_explicit_function_reverse_known_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=65 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_bit_u_case_default_function_forward_x_down`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=65 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_logic_u_if_default_function_forward_known_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_logic_u_if_default_function_forward_z_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_logic_u_if_explicit_function_reverse_x_up`: 不一致 (fail) — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
+新たに一致（42件）: `ch11/test_let_substitution_preserves_actual_expression_and_result_precedence`, `ch11/test_vector_select_declared_bounds_direction_and_invalid`, `ch16/test_global_clock_past_functions_procedural_action`, `ch16/test_sequence_consecutive_repetition`, `ch16/test_sequence_empty_match_concatenation`, `ch16/test_sequence_empty_match_fusion`, `ch16/test_sequence_repetition_and_delay_shorthands`, `ch16/test_sequence_throughout_within_expansions`, `ch17/test_checker_assigned_free_counter_is_inactive`, `ch17/test_checker_assume_clock_preserves_assigned_free_elements`, `ch17/test_checker_assume_solve_allows_a_future_dead_end`, `ch17/test_checker_assume_stability`, `ch17/test_checker_assume_violation`, `ch17/test_checker_assumptions_see_active_and_reactive_clock_events_at_same_time`, `ch17/test_checker_deterministic_random_models`, `ch17/test_checker_empty_assume_set_step`, `ch17/test_checker_free_activity`, `ch17/test_checker_free_const_stability`, `ch17/test_checker_free_initial_values_before_any_clock`, `ch17/test_checker_free_joint_solutions`, `ch17/test_checker_free_variable_constants`, `ch17/test_checker_free_variable_function_actual`, `ch17/test_checker_free_variables_assigned`, `ch17/test_checker_packed_rand_becomes_inactive_on_bit_assignment`, `ch18/test_dist_default_complement`, `ch18/test_dist_default_only_and_conflicts`, `ch18/test_dist_default_weight`, `ch28/test_mos_switch_kinds_unidirectional`, `ch28/test_mos_switch_truth_tables`, `ch28/test_rcmos_switch_rnmos_rpmos_equivalence`, `ch28/test_resistive_switch_supply_reduction`, `gen/ch11/test_gen_cross_index_w1_z_d_b_s_z_known`, `gen/ch11/test_gen_cross_index_w33_z_d_b_s_before_x`, `gen/ch11/test_gen_fourstate_boundary_shift_w127`, `gen/ch11/test_gen_fourstate_boundary_shift_w128`, `gen/ch11/test_gen_fourstate_boundary_shift_w129`, `gen/ch11/test_gen_fourstate_boundary_shift_w255`, `gen/ch11/test_gen_fourstate_boundary_shift_w256`, `gen/ch11/test_gen_fourstate_boundary_shift_w257`, `gen/ch11/test_gen_fourstate_boundary_shift_w63`, `gen/ch11/test_gen_fourstate_boundary_shift_w64`, `gen/ch11/test_gen_fourstate_boundary_shift_w65`
 
 ## 章別の結果
 
-各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
+各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
 
-![章別の一致テスト数](charts/chapters.ja.svg?v=20261217T041637)
+![章別の一致テスト数](charts/chapters.ja.svg?v=20261218T043014)
 
 ## シミュレータごとの推移
 
-![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261217T041637)
+![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261218T043014)
 
-![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261217T041637)
+![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261218T043014)
 
-![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261217T041637)
+![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261218T043014)
 
-![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261217T041637)
+![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261218T043014)
 
-![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261217T041637)
+![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261218T043014)
 
-![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20261217T041637)
+![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20261218T043014)
 
 ## 最近の実行
 
@@ -165,6 +90,7 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 
 | 実行 (UTC) | スイート | テスト数 | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost | Xezim |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-18 04:30](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455) | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | 23135 | 12819 (+6 −0) `14.0 devel 9ec699c` | 11825 (+1 −0) `5.055 devel e818d24` | 19174 `795504b5c` | 19713 (+1 −0) `269630710` | 22855 `private build 455f709efb59` | 17215 (+42 −0) `66e498c5a` |
 | [2026-12-17 04:16](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | 23135 | 12813 (+82 −0) `14.0 devel bf28ba1` | 11824 (+4 −0) `5.055 devel 53dea66` | 19174 `00e538d1f` | 19712 `08247b1e8` | 22855 (+11 −0) `private build 42fc46c84e5e` | 17173 (+2 −72) `ee0dc470f` |
 | [2026-12-16 11:11](https://github.com/kurochan001/kirimasim-tests/actions/runs/49758407983) | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | 23135 | 12731 (+77 −4) `14.0 devel 4be3376` | 11820 (+8 −0) `5.055 devel 4d361d7` | 19174 (+33 −0) `dd31846ae` | — | — | 17243 (+310 −7) `5138a6c3f` |
 | [2026-12-15 22:25](https://github.com/kurochan001/kirimasim-tests/actions/runs/49649750964) | [`a4bfa4a`](https://github.com/kurochan001/kirimasim-tests/commit/a4bfa4a9164fab3065cd6d406b4725b58adab9d2) | 23135 | 12658 | 11812 | 19141 (+53 −0) `32537a7f8` | 19712 (+17 −0) | 22844 (+1 −0) `private build facfb7a0f1e8` | 16940 (+1 −1) |
@@ -194,7 +120,6 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 | [2026-11-26 06:35](https://github.com/kurochan001/kirimasim-tests/actions/runs/45741415976) | [`3cf9bee`](https://github.com/kurochan001/kirimasim-tests/commit/3cf9bee18ef7b1b3794016cd528cfbb774a2d0fc) | 17114 | 10554 (+88 −0) `14.0 devel 24acba1` | 9387 (+97 −0) `5.055 devel f01db86` | 13464 (+96 −0) `8a20a6d93` | 13882 (+139 −0) `d55cec646` | 16597 (+180 −2) `private build ca9735e98154` | — |
 | [2026-11-25 05:36](https://github.com/kurochan001/kirimasim-tests/actions/runs/45537366608) | [`f029182`](https://github.com/kurochan001/kirimasim-tests/commit/f029182b31bfe8fded04eeb649f19517d988ca97) | 16877 | 10466 (+115 −0) `14.0 devel 3f05f92` | 9290 (+115 −0) `5.055 devel 342ca8e` | 13368 (+188 −0) `a50ec73c3` | 13743 (+246 −0) `b1666593b` | 16419 (+318 −1) `private build a4db8bcf783c` | — |
 | [2026-11-24 07:22](https://github.com/kurochan001/kirimasim-tests/actions/runs/45325586796) | [`cbbd51a`](https://github.com/kurochan001/kirimasim-tests/commit/cbbd51a3258858ad65d0759ba41cb7d4b44fd540) | 16371 | 10351 (+24 −0) `14.0 devel addeab3` | 9175 (+31 −0) `5.055 devel 9dee5c5` | 13180 (+20 −0) `e93839fdc` | 13497 (+31 −0) `3a8b6c77f` | 16102 (+32 −1) `private build ddc1a7154d2d` | — |
-| [2026-11-23 04:25](https://github.com/kurochan001/kirimasim-tests/actions/runs/45088300638) | [`c317984`](https://github.com/kurochan001/kirimasim-tests/commit/c3179844ed6b0dcb893e4e3f3f5aa45044560de5) | 16338 | 10327 (+6 −1) `14.0 devel 8a4ce42` | 9144 `5.055 devel a53cbcd` | 13160 `1d2cac97a` | 13466 (+8 −4) `12bffd35e` | 16071 (+24 −0) `private build d495d11ae498` | — |
 
 ## ファイル
 

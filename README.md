@@ -4,22 +4,22 @@
 
 The [nightly workflow](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml) of [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) writes this branch. Each night it runs the simulation tests on `main` with each simulator, adds the results to `history.json` and draws the charts below. The suite total includes formal-only tests. Each simulator row counts simulation tests. Local runs can also be imported and are marked `local`. A test matches when its output and specified checks agree with the expected result, or an illegal design is rejected with the required diagnostic; see the suite's README for what each status means.
 
-Latest run: 2026-12-17 04:16 UTC, suite commit [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b), 23135 tests, [workflow run](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230).
+Latest run: 2026-12-18 04:30 UTC, suite commit [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe), 23135 tests, [workflow run](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455).
 
 ## Latest results per simulator
 
 Each row and chapter-table column uses that simulator's most recent recorded run. Dates, suite commits and test counts can differ; older results retain their own dates and are not treated as part of the latest run.
 
-A green workflow does not mean every test passed: [why Differ can remain](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.en.md#q11-why-can-nightly-be-green-with-differ-results). Read [status meanings and per-test evidence](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.en.md#q9-what-do-match-differ-known-difference-and-unsupported-mean) before comparing totals.
+A green workflow does not mean every test passed: [why Differ can remain](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.en.md#q11-why-can-nightly-be-green-with-differ-results). Read [status meanings and per-test evidence](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.en.md#q9-what-do-match-differ-known-difference-and-unsupported-mean) before comparing totals.
 
 | Simulator | Version | Run (UTC) | Suite | Source | Match | Differ | Known differences | Unsupported |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1621-gbf28ba1f) | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 12813 (56.0%) | 21 | 10029 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-648-g53dea66a | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 11824 (51.7%) | 30 | 11009 | 0 |
-| kirimasim | kirimasim 0.6.2 (commit 00e538d1f030), built with GNU 13.3.0 | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 19174 (83.9%) | 10 | 1 | 3678 |
-| Lyra | Lyra (commit 08247b1e86b3) | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 19712 (86.2%) | 1047 | 0 | 2104 |
-| Ghost | private build 42fc46c84e5e | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 22855 (100.0%) | 5 | 2 | 1 |
-| Xezim | xezim version 0.11.7 (commit ee0dc470f244) | 2026-12-17 04:16 | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | nightly | 17173 (75.1%) | 5658 | 0 | 32 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1644-g9ec699c0) | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 12819 (56.1%) | 21 | 10023 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-658-ge818d245 | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 11825 (51.7%) | 30 | 11008 | 0 |
+| kirimasim | kirimasim 0.6.2 (commit 795504b5c558), built with GNU 13.3.0 | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 19174 (83.9%) | 10 | 1 | 3678 |
+| Lyra | Lyra (commit 269630710ebb) | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 19713 (86.2%) | 1046 | 0 | 2104 |
+| Ghost | private build 455f709efb59 | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 22855 (100.0%) | 5 | 2 | 1 |
+| Xezim | xezim version 0.11.7 (commit 66e498c5a8f6) | 2026-12-18 04:30 | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | nightly | 17215 (75.3%) | 5616 | 0 | 32 |
 
 Ghost: 2 verified alternative standard readings (in Known), 1 not-applicable simulator-specific tests (in Unsupported). The historical totals and denominator retain these records; the README progress chart separates them.
 
@@ -29,20 +29,20 @@ The denominator includes applicable core tests and the independent scalar/array 
 
 | Simulator | Normative match | Normative differ / known / unsupported / missing | D / O / error / unsupported / missing | N/A |
 | --- | ---: | --- | --- | ---: |
-| Icarus Verilog | 12813/22863 (56.0%) | 22 / 10027 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
-| Verilator | 11824/22862 (51.7%) | 32 / 11006 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| Icarus Verilog | 12819/22863 (56.1%) | 22 / 10021 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
+| Verilator | 11825/22862 (51.7%) | 32 / 11005 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 | kirimasim | 19174/22862 (83.9%) | 10 / 0 / 3678 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Lyra | 19712/22862 (86.2%) | 1046 / 0 / 2104 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Lyra | 19713/22862 (86.2%) | 1045 / 0 / 2104 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
 | Ghost | 22857/22862 (100.0%) | 5 / 0 / 0 / 0 | 0 / 2 / 0 / 0 / 0 | 1 |
-| Xezim | 17173/22862 (75.1%) | 5658 / 0 / 31 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| Xezim | 17215/22862 (75.3%) | 5616 / 0 / 31 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 
 D = diagram-oriented observation; O = actual-owner-oriented observation. Per-probe verdicts and fingerprints are in history.json and latest/*.json.
 
 Ghost is an unidentified simulator taking part before its public debut. For now, only its test results step out from behind the curtain. Its name, source and build logs remain private; build IDs are executable hashes.
 
-![Tests that match their expected results](charts/overview.svg?v=20261217T041637)
+![Tests that match their expected results](charts/overview.svg?v=20261218T043014)
 
-![Share of the tests that match](charts/rate.svg?v=20261217T041637)
+![Share of the tests that match](charts/rate.svg?v=20261218T043014)
 
 ## Changes in the latest run
 
@@ -50,114 +50,39 @@ Tests that match now but did not in the previous run of the same simulator, and 
 
 ### Icarus Verilog
 
-Newly match (82): `ch7/test_assoc_next`, `ch7/test_assoc_prev`, `ch7/test_illegal_assoc_array_reverse`, `ch7/test_illegal_assoc_array_rsort`, `ch7/test_illegal_assoc_array_shuffle`, `ch7/test_illegal_assoc_array_sort`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_known_widen`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_dynamic_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_33_queue_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_signed_known_widen`, `gen/ch7/test_gen_array_reduce_33_queue_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_33_queue_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_known_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_dynamic_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_65_queue_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_signed_known_widen`, `gen/ch7/test_gen_array_reduce_65_queue_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_65_queue_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_known_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_dynamic_unsigned_xz_widen`, `gen/ch7/test_gen_array_reduce_9_queue_signed_known_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_signed_known_widen`, `gen/ch7/test_gen_array_reduce_9_queue_signed_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_signed_xz_widen`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_known_widen`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_narrow`, `gen/ch7/test_gen_array_reduce_9_queue_unsigned_xz_widen`, `gen/ch7/test_gen_cross_method_w129_b_u_d_and_widen_known`, `gen/ch7/test_gen_cross_method_w129_l_s_q_xor_int_high_z`, `gen/ch7/test_gen_cross_method_w1_b_u_d_product_integer_high_z`, `gen/ch7/test_gen_cross_method_w1_l_u_d_sum_widen_high_z`, `gen/ch7/test_gen_cross_method_w1_l_u_q_sum_widen_known`, `gen/ch7/test_gen_cross_method_w32_b_u_d_and_integer_known`, `gen/ch7/test_gen_cross_method_w32_b_u_d_or_integer_high_x`, `gen/ch7/test_gen_cross_method_w32_b_u_d_or_widen_high_x`, `gen/ch7/test_gen_cross_method_w32_b_u_d_xor_widen_high_z`, `gen/ch7/test_gen_cross_method_w33_b_s_q_product_int_high_z`, `gen/ch7/test_gen_cross_method_w33_b_u_d_and_int_high_x`, `gen/ch7/test_gen_cross_method_w33_b_u_d_product_int_known`, `gen/ch7/test_gen_cross_method_w33_b_u_d_xor_integer_known`, `gen/ch7/test_gen_cross_method_w33_b_u_q_and_widen_high_x`, `gen/ch7/test_gen_cross_method_w33_b_u_q_product_widen_known`, `gen/ch7/test_gen_cross_method_w33_b_u_q_sum_integer_high_z`, `gen/ch7/test_gen_cross_method_w64_b_u_d_xor_int_high_x`, `gen/ch7/test_gen_cross_method_w64_b_u_q_and_int_high_z`, `gen/ch7/test_gen_cross_method_w64_b_u_q_and_integer_known`, `gen/ch7/test_gen_cross_method_w64_b_u_q_or_integer_high_x`, `gen/ch7/test_gen_cross_method_w64_b_u_q_or_widen_high_z`, `gen/ch7/test_gen_cross_method_w64_l_u_d_or_int_known`, `gen/ch7/test_gen_cross_method_w64_l_u_q_product_integer_high_z`, `gen/ch7/test_gen_cross_method_w65_b_u_d_product_widen_high_x`, `gen/ch7/test_gen_cross_method_w65_b_u_q_or_int_known`, `gen/ch7/test_gen_cross_method_w65_b_u_q_sum_int_high_x`, `gen/ch7/test_gen_cross_method_w65_b_u_q_xor_integer_high_x`, `gen/ch7/test_gen_cross_method_w65_b_u_q_xor_widen_known`
+Newly match (6): `ch6/test_ch6_extra_defparam_specparam`, `ch6/test_illegal_named_parameter_value_for_specparam`, `ch9/test_always_comb_nested_function_reacts_only_to_real_slice_changes`, `gen/ch4/test_gen_cross_sense_comb_concat_unread_blocking`, `gen/ch4/test_gen_cross_sense_comb_packed_unread_blocking`, `gen/ch4/test_gen_cross_sense_comb_part_unread_blocking`
 
 ### Verilator
 
-Newly match (4): `ch24/test_program_exit_in_task`, `ch7/test_assoc_integral_index_cast_context`, `ch7/test_illegal_integral_index_with_real`, `ch7/test_illegal_integral_index_with_shortreal`
+Newly match (1): `ch7/test_array_assign_resize_concat_source_slice_overlap`
 
-### Ghost
+### Lyra
 
-Newly match (11): `ch10/test_continuous_strength_on_individual_net_bits`, `ch18/test_constraint_block_all_forms`, `ch30/test_global_pulse_limit_sources`, `ch30/test_sdf_pulse_limits_override_local_specparams_in_both_directions`, `ch32/test_sdf_backannotates_all_timing_values`, `ch32/test_sdf_label_recomputes_delay_expression`, `ch32/test_sdf_label_specparam`, `ch32/test_sdf_pathpulse_constructs`, `ch32/test_sdf_pulse_limit_defaults_and_preserve`, `ch6/test_parameter_and_specparam_override_mechanisms`, `gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail`
+Newly match (1): `ch3/test_name_spaces`
 
 ### Xezim
 
-Newly match (2): `ch16/test_clocking_block_assertions`, `ch32/test_sdf_netdelay_port_interconnect`
-
-No longer match (72):
-
-- `gen/ch27/test_gen_cross_genloop_129_bit_known_while_break_tail_if_up_3`: differ — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=0 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_129_bit_x_for_break_tail_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_bit_z_for_continue_head_if_down_1`: differ — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=3 right=3 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_logic_known_for_break_middle_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_logic_x_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=-2 right=-2 guard=101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_129_logic_z_repeat_continue_miss_case_down_3`: differ — output differs: line 2 is 'v id=0 bits=129 left=31 right=0 guard=1010101010101010101...', expected 'v id=0 bits=129 left=3 right=1 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_1_bit_known_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'
-- `gen/ch27/test_gen_cross_genloop_1_bit_x_for_break_tail_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'
-- `gen/ch27/test_gen_cross_genloop_1_bit_z_while_break_miss_if_up_3`: differ — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=0 guard=1 checksum=0 runs=0 d...'
-- `gen/ch27/test_gen_cross_genloop_1_logic_known_repeat_break_middle_if_down_3`: differ — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=3 right=1 guard=1 checksum=0 runs=0 do...'
-- `gen/ch27/test_gen_cross_genloop_1_logic_x_while_continue_head_case_down_1`: differ — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=3 right=3 guard=1 checksum=0 runs=0 do...'
-- `gen/ch27/test_gen_cross_genloop_1_logic_z_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=1 left=31 right=0 guard=1 checksum=0 runs=0 d...', expected 'v id=0 bits=1 left=-2 right=-2 guard=1 checksum=0 runs=0 ...'
-- `gen/ch27/test_gen_cross_genloop_32_bit_known_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_bit_x_repeat_break_miss_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_bit_z_while_break_head_case_up_3`: differ — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_32_logic_known_for_continue_tail_case_down_3`: differ — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_logic_x_repeat_break_head_if_down_1`: differ — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_32_logic_z_for_continue_middle_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=32 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=32 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_bit_known_for_break_miss_if_down_3`: differ — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_bit_x_while_continue_tail_if_down_1`: differ — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_bit_z_repeat_break_tail_case_up_1`: differ — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_logic_known_repeat_continue_head_if_up_3`: differ — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_33_logic_x_for_break_middle_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_33_logic_z_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=33 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=33 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_bit_known_while_continue_middle_if_up_3`: differ — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_64_bit_x_while_continue_miss_if_down_3`: differ — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_bit_z_for_break_middle_case_down_1`: differ — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_logic_known_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_logic_x_repeat_continue_middle_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_64_logic_z_for_break_tail_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=64 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=64 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_bit_known_for_continue_miss_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_bit_x_for_break_head_if_up_3`: differ — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=0 guard=10101010101010101010...'
-- `gen/ch27/test_gen_cross_genloop_65_bit_z_repeat_continue_tail_case_down_1`: differ — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=3 right=3 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_logic_known_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_logic_x_while_break_middle_if_down_3`: differ — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=3 right=1 guard=101010101010101010101...'
-- `gen/ch27/test_gen_cross_genloop_65_logic_z_for_break_head_if_up_1`: differ — output differs: line 2 is 'v id=0 bits=65 left=31 right=0 guard=10101010101010101010...', expected 'v id=0 bits=65 left=-2 right=-2 guard=1010101010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_bit_s_case_explicit_function_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_bit_u_if_default_function_forward_known_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=3 right=2 bits=129 tag=1 data=101010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_bit_u_if_explicit_task_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_logic_s_case_default_task_reverse_z_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=3 right=2 bits=129 tag=1 data=101010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_logic_u_if_default_function_forward_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_129_logic_u_if_default_function_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=129 tag=1 data=10101010101010...', expected 'v id=0 left=-2 right=-1 bits=129 tag=1 data=1010101010101...'
-- `gen/ch27/test_gen_cross_gensub_1_bit_s_case_default_task_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_bit_s_case_explicit_function_forward_z_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=3 right=2 bits=1 tag=1 data=1 guard=0 ret=00000'
-- `gen/ch27/test_gen_cross_gensub_1_bit_u_if_default_function_forward_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_logic_u_if_default_function_forward_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_logic_u_if_default_function_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=-2 right=-1 bits=1 tag=1 data=1 guard=0 ret=0...'
-- `gen/ch27/test_gen_cross_gensub_1_logic_u_if_explicit_function_reverse_z_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=1 tag=1 data=1 guard=0 ret=00000', expected 'v id=0 left=3 right=2 bits=1 tag=1 data=1 guard=0 ret=00000'
-- `gen/ch27/test_gen_cross_gensub_32_bit_s_case_explicit_function_forward_known_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=32 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_bit_u_case_default_function_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_bit_u_if_explicit_function_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_logic_s_if_default_task_reverse_known_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=32 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_logic_u_if_default_function_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_32_logic_u_if_default_function_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=32 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=32 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_bit_s_case_default_function_forward_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_bit_s_case_explicit_task_forward_z_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=33 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_bit_u_if_explicit_function_forward_x_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=33 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_33_logic_u_if_default_function_reverse_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=33 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=33 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_bit_s_case_default_function_reverse_x_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=64 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_bit_s_if_explicit_function_forward_known_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=64 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_bit_u_if_default_task_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_logic_u_case_explicit_function_forward_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_logic_u_if_default_function_forward_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_64_logic_u_if_default_function_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=64 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=64 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_bit_s_case_default_task_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_bit_s_if_explicit_function_reverse_known_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=65 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_bit_u_case_default_function_forward_x_down`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=3 right=2 bits=65 tag=1 data=1010101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_logic_u_if_default_function_forward_known_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_logic_u_if_default_function_forward_z_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
-- `gen/ch27/test_gen_cross_gensub_65_logic_u_if_explicit_function_reverse_x_up`: differ — output differs: line 2 is 'v id=0 left=31 right=0 bits=65 tag=1 data=101010101010101...', expected 'v id=0 left=-2 right=-1 bits=65 tag=1 data=10101010101010...'
+Newly match (42): `ch11/test_let_substitution_preserves_actual_expression_and_result_precedence`, `ch11/test_vector_select_declared_bounds_direction_and_invalid`, `ch16/test_global_clock_past_functions_procedural_action`, `ch16/test_sequence_consecutive_repetition`, `ch16/test_sequence_empty_match_concatenation`, `ch16/test_sequence_empty_match_fusion`, `ch16/test_sequence_repetition_and_delay_shorthands`, `ch16/test_sequence_throughout_within_expansions`, `ch17/test_checker_assigned_free_counter_is_inactive`, `ch17/test_checker_assume_clock_preserves_assigned_free_elements`, `ch17/test_checker_assume_solve_allows_a_future_dead_end`, `ch17/test_checker_assume_stability`, `ch17/test_checker_assume_violation`, `ch17/test_checker_assumptions_see_active_and_reactive_clock_events_at_same_time`, `ch17/test_checker_deterministic_random_models`, `ch17/test_checker_empty_assume_set_step`, `ch17/test_checker_free_activity`, `ch17/test_checker_free_const_stability`, `ch17/test_checker_free_initial_values_before_any_clock`, `ch17/test_checker_free_joint_solutions`, `ch17/test_checker_free_variable_constants`, `ch17/test_checker_free_variable_function_actual`, `ch17/test_checker_free_variables_assigned`, `ch17/test_checker_packed_rand_becomes_inactive_on_bit_assignment`, `ch18/test_dist_default_complement`, `ch18/test_dist_default_only_and_conflicts`, `ch18/test_dist_default_weight`, `ch28/test_mos_switch_kinds_unidirectional`, `ch28/test_mos_switch_truth_tables`, `ch28/test_rcmos_switch_rnmos_rpmos_equivalence`, `ch28/test_resistive_switch_supply_reduction`, `gen/ch11/test_gen_cross_index_w1_z_d_b_s_z_known`, `gen/ch11/test_gen_cross_index_w33_z_d_b_s_before_x`, `gen/ch11/test_gen_fourstate_boundary_shift_w127`, `gen/ch11/test_gen_fourstate_boundary_shift_w128`, `gen/ch11/test_gen_fourstate_boundary_shift_w129`, `gen/ch11/test_gen_fourstate_boundary_shift_w255`, `gen/ch11/test_gen_fourstate_boundary_shift_w256`, `gen/ch11/test_gen_fourstate_boundary_shift_w257`, `gen/ch11/test_gen_fourstate_boundary_shift_w63`, `gen/ch11/test_gen_fourstate_boundary_shift_w64`, `gen/ch11/test_gen_fourstate_boundary_shift_w65`
 
 ## By chapter
 
-Cells show matching tests / recorded results, including known and unsupported in the denominator: [8/10 example](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.en.md#q12-what-percentage-does-by-chapter-show). This is [not requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/08796c261b58eb07da795888e2aaa89492ab435b/docs/faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage).
+Cells show matching tests / recorded results, including known and unsupported in the denominator: [8/10 example](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.en.md#q12-what-percentage-does-by-chapter-show). This is [not requirement coverage](https://github.com/kurochan001/kirimasim-tests/blob/7330ad3f353d5c266af02c16185d0e93f4a05fbe/docs/faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage).
 
-![Matching tests by chapter](charts/chapters.svg?v=20261217T041637)
+![Matching tests by chapter](charts/chapters.svg?v=20261218T043014)
 
 ## Each simulator over time
 
-![Icarus Verilog: results by status](charts/status-icarus.svg?v=20261217T041637)
+![Icarus Verilog: results by status](charts/status-icarus.svg?v=20261218T043014)
 
-![Verilator: results by status](charts/status-verilator.svg?v=20261217T041637)
+![Verilator: results by status](charts/status-verilator.svg?v=20261218T043014)
 
-![kirimasim: results by status](charts/status-kirimasim.svg?v=20261217T041637)
+![kirimasim: results by status](charts/status-kirimasim.svg?v=20261218T043014)
 
-![Lyra: results by status](charts/status-lyra.svg?v=20261217T041637)
+![Lyra: results by status](charts/status-lyra.svg?v=20261218T043014)
 
-![Ghost: results by status](charts/status-ghost.svg?v=20261217T041637)
+![Ghost: results by status](charts/status-ghost.svg?v=20261218T043014)
 
-![Xezim: results by status](charts/status-xezim.svg?v=20261217T041637)
+![Xezim: results by status](charts/status-xezim.svg?v=20261218T043014)
 
 ## Recent runs
 
@@ -165,6 +90,7 @@ Matching tests of each simulator, with the change since its previous run. The ve
 
 | Run (UTC) | Suite | Tests | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost | Xezim |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-18 04:30](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455) | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | 23135 | 12819 (+6 −0) `14.0 devel 9ec699c` | 11825 (+1 −0) `5.055 devel e818d24` | 19174 `795504b5c` | 19713 (+1 −0) `269630710` | 22855 `private build 455f709efb59` | 17215 (+42 −0) `66e498c5a` |
 | [2026-12-17 04:16](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | 23135 | 12813 (+82 −0) `14.0 devel bf28ba1` | 11824 (+4 −0) `5.055 devel 53dea66` | 19174 `00e538d1f` | 19712 `08247b1e8` | 22855 (+11 −0) `private build 42fc46c84e5e` | 17173 (+2 −72) `ee0dc470f` |
 | [2026-12-16 11:11](https://github.com/kurochan001/kirimasim-tests/actions/runs/49758407983) | [`08796c2`](https://github.com/kurochan001/kirimasim-tests/commit/08796c261b58eb07da795888e2aaa89492ab435b) | 23135 | 12731 (+77 −4) `14.0 devel 4be3376` | 11820 (+8 −0) `5.055 devel 4d361d7` | 19174 (+33 −0) `dd31846ae` | — | — | 17243 (+310 −7) `5138a6c3f` |
 | [2026-12-15 22:25](https://github.com/kurochan001/kirimasim-tests/actions/runs/49649750964) | [`a4bfa4a`](https://github.com/kurochan001/kirimasim-tests/commit/a4bfa4a9164fab3065cd6d406b4725b58adab9d2) | 23135 | 12658 | 11812 | 19141 (+53 −0) `32537a7f8` | 19712 (+17 −0) | 22844 (+1 −0) `private build facfb7a0f1e8` | 16940 (+1 −1) |
@@ -194,7 +120,6 @@ Matching tests of each simulator, with the change since its previous run. The ve
 | [2026-11-26 06:35](https://github.com/kurochan001/kirimasim-tests/actions/runs/45741415976) | [`3cf9bee`](https://github.com/kurochan001/kirimasim-tests/commit/3cf9bee18ef7b1b3794016cd528cfbb774a2d0fc) | 17114 | 10554 (+88 −0) `14.0 devel 24acba1` | 9387 (+97 −0) `5.055 devel f01db86` | 13464 (+96 −0) `8a20a6d93` | 13882 (+139 −0) `d55cec646` | 16597 (+180 −2) `private build ca9735e98154` | — |
 | [2026-11-25 05:36](https://github.com/kurochan001/kirimasim-tests/actions/runs/45537366608) | [`f029182`](https://github.com/kurochan001/kirimasim-tests/commit/f029182b31bfe8fded04eeb649f19517d988ca97) | 16877 | 10466 (+115 −0) `14.0 devel 3f05f92` | 9290 (+115 −0) `5.055 devel 342ca8e` | 13368 (+188 −0) `a50ec73c3` | 13743 (+246 −0) `b1666593b` | 16419 (+318 −1) `private build a4db8bcf783c` | — |
 | [2026-11-24 07:22](https://github.com/kurochan001/kirimasim-tests/actions/runs/45325586796) | [`cbbd51a`](https://github.com/kurochan001/kirimasim-tests/commit/cbbd51a3258858ad65d0759ba41cb7d4b44fd540) | 16371 | 10351 (+24 −0) `14.0 devel addeab3` | 9175 (+31 −0) `5.055 devel 9dee5c5` | 13180 (+20 −0) `e93839fdc` | 13497 (+31 −0) `3a8b6c77f` | 16102 (+32 −1) `private build ddc1a7154d2d` | — |
-| [2026-11-23 04:25](https://github.com/kurochan001/kirimasim-tests/actions/runs/45088300638) | [`c317984`](https://github.com/kurochan001/kirimasim-tests/commit/c3179844ed6b0dcb893e4e3f3f5aa45044560de5) | 16338 | 10327 (+6 −1) `14.0 devel 8a4ce42` | 9144 `5.055 devel a53cbcd` | 13160 `1d2cac97a` | 13466 (+8 −4) `12bffd35e` | 16071 (+24 −0) `private build d495d11ae498` | — |
 
 ## Files
 
