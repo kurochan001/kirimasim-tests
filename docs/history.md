@@ -1289,3 +1289,15 @@ The README describes only the current state, so the following text of README.md 
   [`test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`](../tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv),
   requires a null pointer where H.12.3 lets a simulator give access. It is to
   accept both when its saved results are next recorded.
+
+## 2026-12-20
+
+- The [Nightly of December 19](https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718) has no results of Lyra. The runner received
+  a `uvm-1.2.tar.gz` whose checksum differs from the one Lyra pins, so Bazel
+  stopped before the build. The [run of December 16](https://github.com/kurochan001/kirimasim-tests/actions/runs/49758407983) had failed in the same
+  way, with another checksum. The `lyra-build` job now downloads the sources
+  in a step of its own, with `bazelisk build --nobuild`, and tries up to five
+  times before it builds once. In a trial with a small Bazel project, a server
+  that damaged its first two answers was asked three times and the build then
+  downloaded nothing; a server that always damaged them failed the step after
+  five attempts.

@@ -440,13 +440,38 @@ jobs:
 
       # bazelisk is on the runner image and fetches the Bazel release that
       # Lyra's .bazelversion names.
-      - name: Build Lyra
+      #
+      # Bazel compares every archive with the checksum that Lyra pins. On
+      # 2026-12-16 and 2026-12-19 the runner received a damaged uvm-1.2.tar.gz,
+      # with another checksum each time, and the night had no result of Lyra;
+      # on 2026-11-08 a download from GitHub timed out.
+      # Bazel does not keep a damaged archive, so the next attempt downloads it
+      # again. --nobuild stops after the analysis, which needs every archive
+      # and compiles nothing: only downloads are repeated, never the build.
+      - name: Download the sources of Lyra
         if: steps.cache.outputs.cache-hit != 'true'
+        timeout-minutes: 45
         run: |
           git clone -q --filter=blob:none https://github.com/hankhsu1996/lyra.git \
             "$RUNNER_TEMP/lyra"
           cd "$RUNNER_TEMP/lyra"
           git checkout -q --detach "$LYRA_COMMIT"
+          for delay in 30 60 120 240 0; do
+            if bazelisk build --nobuild //:lyra; then
+              exit 0
+            fi
+            if [ "$delay" -gt 0 ]; then
+              echo "::warning::Bazel could not prepare Lyra; trying again in $delay seconds."
+              sleep "$delay"
+            fi
+          done
+          echo "::error::Bazel could not prepare Lyra in five attempts."
+          exit 1
+
+      - name: Build Lyra
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          cd "$RUNNER_TEMP/lyra"
           bazelisk build //:lyra
           mkdir -p "$HOME/lyra"
           cp -L bazel-bin/lyra "$HOME/lyra/lyra"
