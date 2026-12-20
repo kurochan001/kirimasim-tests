@@ -1816,3 +1816,51 @@ ch6/test_illegal_parameter_from_specparam
 
 `parameter int P = tDelay + 1;`の`tDelay`はspecparamです。6.20.5では、パラメータにspecparamを含む定数式を代入できません。
 `:oracle:`のVerilator 5.052はこの行で拒否します。Nightlyの実行の観察で、ローカルでは再現しておらず、報告もしていません。
+
+<a id="lyra-nightly-20261220"></a>
+
+## Lyra の開発版で新たに不一致になった 7 本
+
+[Lyra の結果が前回そろった実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455)（`269630710ebb`）と [Nightly 50546960610](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610)（`e6606db171b9`）を比べました。以下の 7 本は、ランナーと各テストの入力のハッシュが前回と同じです。手元の x86-64 Linux で同じ版の Lyra をビルドし、GCC 13.3 とスイートのランナーで再実行しました。7 本とも入力のハッシュ、判定、理由が Nightly の成果物と一致し、`lyra check` は通りました。以下の比較にはテストのコピーを使いました。
+
+次の 2 本は前回一致していました。
+
+```
+ch13/test_constant_function_call_constant_argument_forms
+ch16/test_nonvacuous_if_nonoverlap_instance_disable
+```
+
+**定数関数（13.4.3）**　`lyra build` は成功しますが、生成されたプログラムはインスタンス `u5` の行を表示する前に `SIGSEGV` で停止します。`lyra run` の終了コードは 139 です。`cf_util::twice(N + 1)` だけを `2 * (N + 1)` に替えると、期待した 2 行が出ます。次の 1 モジュールでも異常終了します。
+
+```systemverilog
+module u #(parameter int N = 5);
+  class C; static function int f(int x); return x*2; endfunction endclass
+  localparam int K = C::f(N);
+  initial $display("%0d", K);
+endmodule
+```
+
+`C::f(N)` を `C::f(5)` または `2 * N` に替えると、どちらも `10` を表示します。
+
+**空虚でない成功（16.12.18、16.14.8）**　プロパティ `p_gate_q(a, property q)` の本体は `a |-> q` です。`p_gate_q(go, g2 |-> x)` を呼ぶと、シーケンスにプロパティの演算子があるとして、Lyra が `LowerSequenceExpr` の内部エラーを報告します。`go |-> (g2 |-> x)` と直接書くと全行が期待値と一致します。アサーションを 1 つに絞ると、`q` に真偽値を渡す場合は通り、含意式または否定したプロパティを渡すと同じエラーになります。
+
+次の 5 本は前回未対応で、今回は出力が期待値と異なりました。
+
+```
+ch16/test_abort_nested_sync_forms
+ch16/test_assertion_default_strength_at_end_of_trace
+ch16/test_assume_property_defaults_to_weak_at_end_of_trace
+ch16/test_cover_property_defaults_to_strong_under_property_negation
+ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace
+```
+
+**中止条件の入れ子（16.12.14）**　最初のフェーズのティック 1 で、両方の条件が真としてサンプリングされます。外側の `sync_reject_on` が内側の `accept_on` に優先するため、`n4` の失敗回数は期待値が 1 回ですが、Lyra は 0 回と表示します。全フェーズを通して差はこの 1 か所だけです。両方を同期にしても両方を非同期にしても、このフェーズでは 1 回になります。Lyra の[中止条件の検査](https://github.com/hankhsu1996/lyra/blob/e6606db171b9b569a0adf7780e798944fd8a7863/src/lyra/runtime/attempt_evaluation.cpp#L1328-L1344)はティックの合間に同期条件を読み飛ばすため、内側の条件だけで中止が決まることがあります。
+
+**未完了の試行（16.12.2、16.12.21、F.5.3.2）**　残りの 4 本では、時刻 5 に `start ##[1:$] done` の試行が始まり、次のティックより前の時刻 7 に実行が終わります。スイートは弱い場合の Holds と強い場合の Pending をともに未完了と扱い、`end of run at 7` だけを期待します。Lyra は終了時点までの履歴に対する真偽値（F.5.3.1）で[未完了の試行ごとにアクションを選びます](https://github.com/hankhsu1996/lyra/blob/e6606db171b9b569a0adf7780e798944fd8a7863/src/lyra/runtime/evaluation_attempts.cpp#L348-L364)。遅延を `##1` に固定しても同じ行が加わります。
+
+| テスト（上記の順） | `end of run at 7` の後に出る行 |
+|---|---|
+| アサーション | `weak completed`、`strong failed` |
+| 仮定 | `implicit completed`、`strong assumption failed` |
+| 既定の強さのプロパティを否定した cover | `implicit cover matched` |
+| strong を明示したプロパティを否定した cover | `strong cover matched` |

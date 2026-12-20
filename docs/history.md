@@ -1301,3 +1301,15 @@ The README describes only the current state, so the following text of README.md 
   that damaged its first two answers was asked three times and the build then
   downloaded nothing; a server that always damaged them failed the step after
   five attempts.
+- In the [December 20 Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610),
+  the new download step succeeded on the first attempt with Lyra `e6606db171b9`.
+  The build and all four shards succeeded. The Nightly merge and a local merge
+  agreed on all 22,863 tests, with 19,763 matches, 1,043 mismatches and 2,057 unsupported.
+  [Seven tests newly differed](simulator-differences.md#lyra-nightly-20261220).
+  Two had matched and five had been unsupported in the previous complete Lyra run.
+- kirimasim 0.7.0 (`bbabd4ab5d5e`) gave the same results in that Nightly and on
+  macOS for all 22,863 tests. There were 20,711 matches, 731 mismatches, 1,420
+  unsupported tests and one known difference. All 19,698 matches from December 19
+  still matched. The 1,013 new matches include 1,011 previously unsupported tests
+  and two previous mismatches involving [force on an array element](https://github.com/kurochan001/kirimasim/issues/286)
+  and [wildcard equality of handles](https://github.com/kurochan001/kirimasim/issues/287).

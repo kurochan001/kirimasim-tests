@@ -1817,3 +1817,77 @@ ch6/test_illegal_parameter_from_specparam
 
 `tDelay` in `parameter int P = tDelay + 1;` is a specparam. By 6.20.5, a parameter cannot be assigned a constant expression that includes a specify parameter.
 Verilator 5.052, the release in `:oracle:`, rejects this line. This is an observation of a Nightly run; it was not reproduced locally and has not been reported.
+
+<a id="lyra-nightly-20261220"></a>
+
+## Lyra development builds and seven new mismatches
+
+We compared the [last complete Lyra run](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455)
+(`269630710ebb`) with [Nightly 50546960610](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610)
+(`e6606db171b9`). The runner and the inputs of all seven tests below have the same hashes in both runs.
+On x86-64 Linux with GCC 13.3, we built the same Lyra revision and reran all seven
+with the suite runner. The input hashes, verdicts and reasons matched the Nightly
+artifacts. All seven passed `lyra check`. The comparisons below use local copies.
+
+Two tests previously matched.
+
+```
+ch13/test_constant_function_call_constant_argument_forms
+ch16/test_nonvacuous_if_nonoverlap_instance_disable
+```
+
+**Constant functions (13.4.3).** `lyra build` succeeds, but the generated program
+receives `SIGSEGV` before it prints the line for `u5`. `lyra run` exits with status
+139. Replacing only `cf_util::twice(N + 1)` with `2 * (N + 1)` restores both expected
+lines. A single module also reproduces the crash.
+
+```systemverilog
+module u #(parameter int N = 5);
+  class C; static function int f(int x); return x*2; endfunction endclass
+  localparam int K = C::f(N);
+  initial $display("%0d", K);
+endmodule
+```
+
+Both `C::f(5)` and `2 * N` print `10` in place of `C::f(N)`.
+
+**Nonvacuous success (16.12.18, 16.14.8).** The property `p_gate_q(a, property q)`
+has body `a |-> q`. At `p_gate_q(go, g2 |-> x)`, Lyra reports an internal error in
+`LowerSequenceExpr` about a property operator in a sequence. Writing
+`go |-> (g2 |-> x)` directly gives the full expected output. In a single assertion,
+passing a Boolean as `q` works, while passing an implication or a negated property
+reproduces the error.
+
+Five tests previously marked unsupported now produce output that differs.
+
+```
+ch16/test_abort_nested_sync_forms
+ch16/test_assertion_default_strength_at_end_of_trace
+ch16/test_assume_property_defaults_to_weak_at_end_of_trace
+ch16/test_cover_property_defaults_to_strong_under_property_negation
+ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace
+```
+
+**Nested aborts (16.12.14).** In the first phase, both conditions are sampled high
+at tick 1. The outer `sync_reject_on` takes precedence over the inner `accept_on`,
+so the test expects one failure of `n4`. Lyra reports zero. This is the only
+counter that differs in any phase. Making both operators synchronous or both
+asynchronous gives one failure in that phase. Lyra's
+[abort check](https://github.com/hankhsu1996/lyra/blob/e6606db171b9b569a0adf7780e798944fd8a7863/src/lyra/runtime/attempt_evaluation.cpp#L1328-L1344)
+skips synchronous conditions when it checks between ticks, so it can act on the
+inner condition alone.
+
+**Unfinished attempts (16.12.2, 16.12.21, F.5.3.2).** In the last four tests,
+`start ##[1:$] done` starts at time 5. The run ends at time 7, before the next
+tick. The suite treats both the weak answer (Holds) and the strong answer
+(Pending) as unfinished and expects only `end of run at 7`. Lyra
+[selects an action for each open attempt](https://github.com/hankhsu1996/lyra/blob/e6606db171b9b569a0adf7780e798944fd8a7863/src/lyra/runtime/evaluation_attempts.cpp#L348-L364)
+using the truth value on the trace so far (F.5.3.1). The same extra lines appear
+with a fixed delay of `##1`.
+
+| Test, in the order above | Lines after `end of run at 7` |
+|---|---|
+| Assertion | `weak completed`, `strong failed` |
+| Assumption | `implicit completed`, `strong assumption failed` |
+| Negated cover with default strength | `implicit cover matched` |
+| Negated cover with explicit strong | `strong cover matched` |
