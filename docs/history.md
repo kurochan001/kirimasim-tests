@@ -1313,3 +1313,25 @@ The README describes only the current state, so the following text of README.md 
   still matched. The 1,013 new matches include 1,011 previously unsupported tests
   and two previous mismatches involving [force on an array element](https://github.com/kurochan001/kirimasim/issues/286)
   and [wildcard equality of handles](https://github.com/kurochan001/kirimasim/issues/287).
+- We gave the inner default in [the nested array pattern](../tests/ch10/test_nested_default_assignment_pattern.sv)
+  the row type, as in [#152](https://github.com/kurochan001/kirimasim-tests/issues/152).
+  Under 10.9.1 the outer default now matches each row. The original expected
+  output matched on kirimasim, Ghost and Verilator 5.052 and 5.054. In two
+  local runs of all 22,863 tests on kirimasim `ff40ec38f617`, only this test
+  changed, from a mismatch to a match. The second run had 21,044 matches,
+  731 mismatches, 1,087 unsupported tests and one known difference.
+- The [kirimasim recheck list](../coverage/qualification/kirimasim-recheck-20261220.csv)
+  contains 646 distinct mismatches from that run. Start with the 12 rows
+  marked `probe=1`, then use `priority` to select a group. Group 1 covers
+  [#265](https://github.com/kurochan001/kirimasim/issues/265),
+  [#266](https://github.com/kurochan001/kirimasim/issues/266) and
+  [#267](https://github.com/kurochan001/kirimasim/issues/267) alone (443 tests).
+  Group 2 covers [#283](https://github.com/kurochan001/kirimasim/issues/283)
+  and [#271](https://github.com/kurochan001/kirimasim/issues/271) alone (151).
+  Group 3 needs both groups (24). Group 4 also involves other issues (28).
+  For one issue, match its number as a whole word in `issues`. The `primary`
+  column records only the first obstacle. Pass the paths in `test` to
+  `tools/run_kirimasim.py`. Of the 646, 615 failed to build the C code and
+  31 differed after the build. All 646 gave the same verdicts and reasons
+  when run separately. The 492 rows with `mapped=1` belong to the saved
+  set of 7,177 requirement witnesses.

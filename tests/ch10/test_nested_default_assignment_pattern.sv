@@ -12,14 +12,16 @@
 */
 // IEEE 1800-2023 §10.9.1: in an array assignment pattern, default: gives the
 // value of every element not otherwise listed. The value can itself be an
-// assignment pattern, so '{default: '{default: 7}} sets every element of a
-// two-dimensional array; '{default: 9} on such an array also reaches every
+// assignment pattern. Giving the inner pattern the row type makes the
+// outer default match each row (10.9.1), so every element of a is 7.
+// By contrast, '{default: 9} on such an array also reaches every
 // element, since 9 is assignable to an element and not to a row. An
 // assignment pattern of rows also initializes a dynamic array of fixed-size
 // arrays (7.5), giving it as many elements as rows.
 
 module test_nested_default_assignment_pattern;
-  int a[4][4] = '{default: '{default: 7}};
+  typedef int row_t[4];
+  int a[4][4] = '{default: row_t'{default: 7}};
   int b[2][3] = '{default: 9};
   int data[][2] = '{'{1, 2}, '{3, 4}};
 
