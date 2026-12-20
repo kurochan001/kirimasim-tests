@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-663-g3dd6e3d4",
- "time": "2026-12-19T00:19:22Z",
- "suite_commit": "c4e6f66d788b3581bd983c11c731b50e777d5115",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718",
+ "version": "Verilator 5.055 devel rev v5.054-666-g82c52b78",
+ "time": "2026-12-20T05:09:52Z",
+ "suite_commit": "dd3aacc4422e804890fc857e36fb9fa0ae990441",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",

@@ -1,9 +1,9 @@
 {
  "name": "Ghost",
- "version": "private build 2a2a0f411ffd",
- "time": "2026-12-19T00:19:22Z",
- "suite_commit": "c4e6f66d788b3581bd983c11c731b50e777d5115",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718",
+ "version": "private build cbd7871392c4",
+ "time": "2026-12-20T05:09:52Z",
+ "suite_commit": "dd3aacc4422e804890fc857e36fb9fa0ae990441",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -2051,7 +2051,7 @@
   "ch18/test_disable_soft_enclosing_condition_kept": "pass",
   "ch18/test_disable_soft_preserves_distribution_weights": "pass",
   "ch18/test_disable_soft_size_derived_class": "pass",
-  "ch18/test_disable_soft_size_inline_queue": "pass",
+  "ch18/test_disable_soft_size_inline_queue": "fail",
   "ch18/test_discarded_soft_distribution": "pass",
   "ch18/test_dist_default_complement": "pass",
   "ch18/test_dist_default_in_implication_inline_foreach": "pass",
@@ -6132,7 +6132,7 @@
   "ch6/test_nettype_rename_matches": "pass",
   "ch6/test_nettype_resolution": "pass",
   "ch6/test_nettype_resolver_automatic_local_reinitializes": "pass",
-  "ch6/test_nettype_unpacked_union_struct_array_data": "pass",
+  "ch6/test_nettype_unpacked_union_struct_array_data": "fail",
   "ch6/test_normative_undated_binary64": "pass",
   "ch6/test_overflow_results_no_diagnostic": "pass",
   "ch6/test_packed_union_size_and_implicit_conversion": "pass",
@@ -6339,7 +6339,7 @@
   "ch6/test_untyped_parameter_width_from_override": "pass",
   "ch6/test_user_net_same_region_resolution": "pass",
   "ch6/test_user_net_timezero_order": "pass",
-  "ch6/test_user_nettype_resolution_forms": "pass",
+  "ch6/test_user_nettype_resolution_forms": "fail",
   "ch6/test_user_types_built_from_other_types": "pass",
   "ch6/test_uwire_edge_cases": "pass",
   "ch6/test_uwire_nested_slice_drivers_leave_no_overlap": "pass",
@@ -7495,7 +7495,7 @@
   "ch9/test_process_class_control": "pass",
   "ch9/test_process_control_statement_forms": "pass",
   "ch9/test_process_control_target_origins": "pass",
-  "ch9/test_process_control_wait_disable_parentage": "pass",
+  "ch9/test_process_control_wait_disable_parentage": "fail",
   "ch9/test_process_final_class_enum_values_are_distinct_and_typed": "pass",
   "ch9/test_process_function_can_suspend_another_waiting_process": "pass",
   "ch9/test_process_function_cannot_suspend_current_process": "pass",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 22855,
-   "fail": 7,
+   "pass": 22850,
+   "fail": 12,
    "known": 0,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 22855,
+  "numerator": 22850,
   "denominator": 22862,
   "complete": true,
   "interpretation": {
@@ -22888,8 +22888,8 @@
     "primary_status": "known"
    },
    "ch37/test_vpi_program_array_interface_port_relation": {
-    "status": "observed",
-    "profile": "O",
+    "status": "fail",
+    "reason": "simulation reported an error",
     "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
     "primary_status": "known"
    }
@@ -22900,7 +22900,8 @@
     "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
    },
    "ch37/program_vpi/array": {
-    "status": "pass",
+    "status": "fail",
+    "reason": "simulation reported an error",
     "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
    }
   },

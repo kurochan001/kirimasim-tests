@@ -1,9 +1,9 @@
 {
  "name": "Xezim",
- "version": "xezim version 0.11.7 (commit 0ea8aed6e0cf)",
- "time": "2026-12-19T00:19:22Z",
- "suite_commit": "c4e6f66d788b3581bd983c11c731b50e777d5115",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718",
+ "version": "xezim version 0.11.8 (commit 50678682cbc7)",
+ "time": "2026-12-20T05:09:52Z",
+ "suite_commit": "dd3aacc4422e804890fc857e36fb9fa0ae990441",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5296,7 +5296,7 @@
   "ch38/test_vpi_net_array_deposit_works_from_system_task_and_timing_callback": "pass",
   "ch38/test_vpi_path_delay_counts": "pass",
   "ch38/test_vpi_pli_error_callback_counts_failed_calls": "fail",
-  "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": "fail",
+  "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": "pass",
   "ch38/test_vpi_printf_return_counts": "pass",
   "ch38/test_vpi_protected_access_controls": "fail",
   "ch38/test_vpi_protected_statement_callbacks": "fail",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 17270,
-   "fail": 5561,
+   "pass": 17271,
+   "fail": 5560,
    "known": 0,
    "unsupported": 31,
    "not_run": 0
   },
-  "numerator": 17270,
+  "numerator": 17271,
   "denominator": 22862,
   "complete": true,
   "interpretation": {
