@@ -2,7 +2,63 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
-## December 12–13, 2026 — Xezim, the kirimasim setup gate and negative timing checks (resume here first)
+## December 19–20, 2026 — tests with C code, Lyra in the Nightly and Ghost differences (resume here first)
+
+Claude Code worked on main from after `b199412ec` to `dd3aacc44`. Every commit is pushed and every Check succeeded. This section and its Japanese version were uncommitted when written. What cannot be public (the private issues, how to build and run Ghost, local paths) is outside the repository in `../kirimasim-tests-work/handoff-20261220/HANDOFF-PRIVATE.md`. **Read it before any work.**
+
+### Done
+
+- **C code on kirimasim** (`073df3790`): the runner now builds and runs the 1,306 tests with C code. It used to count them as unsupported without running them. The saved records were taken again on kirimasim `9559fb63b20e`. Names missing from its headers are kirimasim [#283](https://github.com/kurochan001/kirimasim/issues/283).
+- **Causes of 63 differences** (`c4e6f66d7`): these are the tests whose C code builds but whose result differs. 57 stop at unimplemented features with open issues. The new causes were filed as kirimasim [#286](https://github.com/kurochan001/kirimasim/issues/286), [#287](https://github.com/kurochan001/kirimasim/issues/287) and [#288](https://github.com/kurochan001/kirimasim/issues/288). Two ch35 tests rest on a contested reading and are now in the [ledger](docs/interpretation-splits.en.md).
+- **Nightly [50405477718](https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718)** on `c4e6f66d7` (December 19): only `lyra-build` failed. The runner received a `uvm-1.2.tar.gz` with a wrong checksum, as on December 16. kirimasim gave 19,698 matches, 733 differences, 2,431 unsupported and one known difference, the same as the local run for every test.
+- **Retried downloads of Lyra** (`dd3aacc44`): `lyra-build` first downloads the sources with `bazelisk build --nobuild`, in up to five attempts, and then builds once. This was tried with a small Bazel project, **not yet with Lyra itself.**
+- **Ghost differences**: four issues were filed in the private repository (#4212, #4213, #4441, #4442). The first two are fixed.
+
+### State at 09:35 JST on December 20, 2026
+
+- Nightly [50546960610](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610) on `dd3aacc44` is running. icarus, verilator and ghost have finished; kirimasim, lyra-build and xezim-build are queued.
+  - Icarus and Verilator gave the same result as the run before for every test.
+  - Ghost went from 7 to 11 differences; see step 2 below.
+- Daily benchmark [50551174471](https://github.com/kurochan001/kirimasim-tests/actions/runs/50551174471) is measuring. The one before, [50412417997](https://github.com/kurochan001/kirimasim-tests/actions/runs/50412417997), was cancelled at case 19 of 25 and is recorded as `infrastructure_failed`. Who cancelled it is not known.
+- kirimasim `main` is `18b858aad742`. #286 and #287 are closed; #283 and #288 are open.
+- The open issues of this repository are #130, #131 and #137. Each waits for others or for a decision of the owner.
+
+### Next steps
+
+1. **Check the results of Nightly 50546960610.**
+   - **Lyra:** do "Download the sources of Lyra" and "Build Lyra" of `lyra-build` succeed, and are the results of the four shards and the merge complete? A retry prints `Bazel could not prepare Lyra; trying again` in the log.
+   - **kirimasim:** compare with the 19,698 / 733 / 2,431 of the last run. Do the tests of #286 and #287 pass now (`force` of an array element, `==?` on handles)?
+   - **publish and the daily benchmark:** do they finish?
+2. **Prepare reports of four Ghost regressions.** The tests have not changed since November 14. Locally, all four pass on an older Ghost build and fail on a newer one. Reduce them, write drafts and **show them to the owner** before filing in the private repository.
+   - `ch18/test_disable_soft_size_inline_queue`: after `disable soft`, `q.size()` is 5 and 4 instead of 2 and 3.
+   - `ch6/test_nettype_unpacked_union_struct_array_data`: the resolved array of unions is 0.25 and 1.00 instead of 0.75 and 4.00.
+   - `ch6/test_user_nettype_resolution_forms`: the line of the shortreal array shows arrays of zeros instead of `0.75 3.00`.
+   - `ch9/test_process_control_wait_disable_parentage`: the last line, `20 p2 child done`, is missing.
+3. **Correct two tests with the next re-save of Ghost's results (approved).** Do not edit them on their own: an edit makes stale the evidence of requirements that rest on a Ghost pass.
+   - `ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`: besides NULL and size 0, accept a consistent pointer with the full size (H.12.3).
+   - `ch37/test_vpi_variable_driver_load_arrays`: `force svb.y[0]` violates 10.6.2. Use `assign svb[0] = a` instead and make `svm` an unpacked structure. A patch checked on an older and a newer Ghost is in `../kirimasim-tests-work/kirimasim-c-triage-20261219/ch37-variable-driver-load-arrays.patch`. Until then, Ghost is right to differ on this test.
+   - Look for other items that wait for the same occasion, such as added clause citations, in the [history](docs/history.md) and the earlier handoffs.
+4. **Follow the kirimasim fixes.** When #283, #288 and #265 to #274 are fixed, build `main` and run the tests with C code again. Ask the owner when to take the saved records again.
+
+### Rules of the owner
+
+- Commit and push only when asked. An approval covers one batch. Fetch before a push, and rebase if needed.
+- File an issue only after the owner has seen its text and approved it. Add comments to a filed issue only when asked.
+- Never write the real name of Ghost, or output of a commercial simulator, in a public file, commit or issue.
+- File nothing upstream for Icarus, Verilator, Xezim, Lyra or slang; record it in the [differences](docs/simulator-differences.md). Do not contact IEEE or Accellera (#137).
+- The owner decides on test corrections that make saved evidence stale. The `file:line:` rule of the illegal tests is not relaxed.
+- A change to a runner makes all its saved records stale. Do not edit `tools/suite_results.py`. After a change to `tools/run_kirimasim.py`, run the mapped tests and the cross tests again.
+- Dated records go to `docs/history.md` and `docs/history.ja.md`, not to the README. Change both languages of a document, then run `tools/documentation_languages.py --record` and `--update`.
+- The 63 untracked files (`coverage.dat`, `tests/*.sdf` and others) were there before. Neither commit nor delete them.
+
+### Cautions learned
+
+- **A new difference may come from a changed test:** look at `git diff <previous suite> <this suite> -- tests` first. The ch19 and ch38 differences of Ghost on December 19 appeared because `b199412ec` made the tests stricter.
+- **Building Ghost:** the build only warns when its parser is too old. Check the required version first.
+- **VPI reproductions:** a startup routine (`vlog_startup_routines`) can register only the callback reasons listed in 36.10.2. Register time callbacks inside `cbStartOfSimulation`.
+- **Editing tests or coverage and running the unit tests:** never do both at the same time.
+
+## December 12–13, 2026 — Xezim, the kirimasim setup gate and negative timing checks
 
 Claude Code worked on main from `875355f57` to `ddb90754d`, followed by this handoff. Every commit is pushed, and every Check from `9732ccaf4` on succeeded. The December 11 work on #135 and #136 was not continued; the next steps of that section still apply.
 

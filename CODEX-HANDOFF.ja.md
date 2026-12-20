@@ -2,7 +2,63 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
-## 2026-12-12〜13 — Xezim、kirimasim の準備の除外、負のタイミングチェック（最優先でここから再開）
+## 2026-12-19〜20 — C コードのテスト、Nightly の Lyra、Ghost の差（最優先でここから再開）
+
+Claude Code が `b199412ec` の後から main の `dd3aacc44` まで作業しました。コミットはすべて push 済みで、Check はどれも成功しています。この節と英語版は、書いた時点では未コミットです。公開できない情報（非公開 Issue の一覧、Ghost のビルドと実行方法、ローカルパス）は、リポジトリの外の `../kirimasim-tests-work/handoff-20261220/HANDOFF-PRIVATE.md` にあります。**作業の前に必ず読んでください。**
+
+### 行ったこと
+
+- **kirimasim で C コードを実行**（`073df3790`）: ランナーが、C コードを伴う 1,306 本をビルドして実行するようになりました。以前は実行せずに未対応と数えていました。保存済みの記録は kirimasim `9559fb63b20e` で取り直しました。足りないヘッダの名前は kirimasim [#283](https://github.com/kurochan001/kirimasim/issues/283) です。
+- **63 本の原因調査**（`c4e6f66d7`）: C コードをビルドできるのに結果が合わない 63 本を調べました。57 本は、開いている Issue の未実装機能です。新しい原因は kirimasim [#286](https://github.com/kurochan001/kirimasim/issues/286)、[#287](https://github.com/kurochan001/kirimasim/issues/287)、[#288](https://github.com/kurochan001/kirimasim/issues/288) として起票しました。ch35 の 2 本は、読み方が割れるため[台帳](docs/interpretation-splits.md)に加えました。
+- **Nightly [50405477718](https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718)**（12月19日、`c4e6f66d7`）: `lyra-build` だけが失敗しました。ランナーに届いた `uvm-1.2.tar.gz` のチェックサムが違っていたためで、12月16日も同じ原因でした。kirimasim は一致 19,698・不一致 733・未対応 2,431・既知の差 1 で、ローカルの実行と全テストで同じです。
+- **Lyra の取得の取り直し**（`dd3aacc44`）: `lyra-build` は、`bazelisk build --nobuild` でソースを先に取得し、5 回まで試してから 1 回だけビルドします。小さな Bazel プロジェクトでは確かめましたが、**実際の Lyra ではまだ動いていません。**
+- **Ghost の差**: 非公開リポジトリに 4 件を起票しました（#4212、#4213、#4441、#4442）。前の 2 件は修正済みです。
+
+### 現在の状態（2026-12-20 09:35 JST）
+
+- 実行中の Nightly は [50546960610](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610)（`dd3aacc44`）です。icarus・verilator・ghost は終わり、kirimasim・lyra-build・xezim-build は順番待ちです。
+  - Icarus と Verilator は、前回と全テストで同じ結果です。
+  - Ghost は不一致が 7 本から 11 本に増えました。下の「次に行うこと」の 2 を見てください。
+- 日次ベンチマーク [50551174471](https://github.com/kurochan001/kirimasim-tests/actions/runs/50551174471) は計測中です。前回の [50412417997](https://github.com/kurochan001/kirimasim-tests/actions/runs/50412417997) は 25 件中 19 件目で取り消され、`infrastructure_failed` と記録されました。誰が取り消したかは分かっていません。
+- kirimasim の `main` は `18b858aad742` です。#286 と #287 はクローズ、#283 と #288 は開いています。
+- このリポジトリで開いている Issue は #130、#131、#137 です。どれも外部の動きか所有者の判断を待っています。
+
+### 次に行うこと
+
+1. **Nightly 50546960610 の結果を確かめる。**
+   - **Lyra:** `lyra-build` の「Download the sources of Lyra」と「Build Lyra」が通り、4 つの分割と統合の結果がそろうか。取り直しが起きると、ログに `Bazel could not prepare Lyra; trying again` と出ます。
+   - **kirimasim:** 前回の 19,698／733／2,431 と比べます。#286 と #287 の修正で、関係するテストが通るようになるか（配列要素への `force`、ハンドルの `==?`）。
+   - **publish と日次ベンチマーク:** 最後まで終わるか。
+2. **Ghost の後退 4 件を報告する準備をする。** テストは 11 月 14 日から変わっておらず、Ghost の古いビルドでは 4 本とも通り、新しいビルドでは 4 本とも落ちることをローカルで確かめました。最小の再現例と下書きを作り、**所有者に見せてから**非公開リポジトリに起票します。
+   - `ch18/test_disable_soft_size_inline_queue`: `disable soft` の後の `q.size()` が、期待の 2・3 ではなく 5・4 になる。
+   - `ch6/test_nettype_unpacked_union_struct_array_data`: 共用体の配列の解決結果が、期待の 0.75・4.00 ではなく 0.25・1.00 になる。
+   - `ch6/test_user_nettype_resolution_forms`: shortreal の配列の行が `0.75 3.00` ではなく 0 の配列で表示される。
+   - `ch9/test_process_control_wait_disable_parentage`: 最後の `20 p2 child done` が出ない。
+3. **Ghost の記録を次に取り直すとき、テスト 2 本を直す（承認済み）。** 単独では編集しないでください。編集すると、Ghost の合格を根拠にした要求の証拠が古くなります。
+   - `ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`: NULL と大きさ 0 のほかに、矛盾のないポインタと全体の大きさも受け入れます（H.12.3）。
+   - `ch37/test_vpi_variable_driver_load_arrays`: `force svb.y[0]` は 10.6.2 に反します。`assign svb[0] = a` に替え、`svm` をアンパック構造体にします。新旧の Ghost で確認したパッチが `../kirimasim-tests-work/kirimasim-c-triage-20261219/ch37-variable-driver-load-arrays.patch` にあります。直すまで、Ghost がこのテストで不一致になるのは正しい動作です。
+   - 同じ機会を待っているほかの項目（条文の引用の追加など）は、[履歴](docs/history.ja.md)と過去の引き継ぎで確かめます。
+4. **kirimasim の修正を追う。** #283、#288 と #265〜#274 が直ったら、`main` をビルドして C コードのテストを流し直します。保存済みの記録を取り直す時期は、所有者に確認します。
+
+### 所有者の決まりごと
+
+- コミットと push は、頼まれたときだけ行います。承認は 1 回分の変更にだけ有効です。push の前に fetch し、必要なら rebase します。
+- Issue は、本文を所有者に見せて承認を得てから発行します。発行した後の追加コメントも、頼まれたときだけです。
+- Ghost の本当の名前と、市販シミュレータの出力は、公開のファイル・コミット・Issue に書きません。
+- Icarus、Verilator、Xezim、Lyra、slang の上流には起票せず、[差の記録](docs/simulator-differences.ja.md)に書きます。IEEE と Accellera にも連絡しません（#137）。
+- 保存済みの証拠を古くするテストの修正は、所有者が決めます。規格違反のテストの `file:line:` の規則は緩めません。
+- ランナーを変えると、保存済みの記録がすべて古くなります。`tools/suite_results.py` は編集しません。`tools/run_kirimasim.py` を変えたら、要求に対応付けたテストとクロスのテストを流し直します。
+- 日付のある記録は README ではなく `docs/history.md` と `docs/history.ja.md` に書きます。文書は日英の両方を直し、`tools/documentation_languages.py --record` と `--update` を流します。
+- 未追跡の 63 ファイル（`coverage.dat`、`tests/*.sdf` など）は、以前からあるものです。コミットも削除もしません。
+
+### 得た注意点
+
+- **新しい不一致を見たら、まずテストの変更を疑う:** `git diff <前回のスイート> <今回のスイート> -- tests` を見ます。12月19日の Ghost の ch19 と ch38 は、`b199412ec` でテストが厳しくなって見つかった差でした。
+- **Ghost をビルドするとき:** 構文解析器の版が足りなくても、警告だけでビルドが通ります。必要な版を先に確かめます。
+- **VPI の再現例:** 起動ルーチン（`vlog_startup_routines`）から登録できるコールバックは、36.10.2 にある種類だけです。時刻のコールバックは `cbStartOfSimulation` の中で登録します。
+- **テストや coverage の編集と単体テスト:** 同時に行いません。
+
+## 2026-12-12〜13 — Xezim、kirimasim の準備の除外、負のタイミングチェック
 
 Claude Code が main の `875355f57` から `ddb90754d` まで作業し、そのあとにこの引き継ぎを書きました。コミットはすべて push 済みで、`9732ccaf4` 以降の Check はすべて成功しています。12月11日の #135・#136 の作業は進めていません。下の12月11日の節の「次に行うこと」は今も有効です。
 
