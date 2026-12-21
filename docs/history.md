@@ -1351,3 +1351,10 @@ The README describes only the current state, so the following text of README.md 
   Lyra `e6606db171b9` matched all three lines. Xezim 0.11.8 `5b13f04931ea`
   printed `a: 7 7 7`. Icarus Verilog 14.0 devel `eb2f75a2` printed the
   same values for `a` in isolation and rejected `b` and `data` in the full test.
+
+## 2026-12-22
+
+- [Four-state enum membership](composition.md#enum) (suite #163). We kept
+  the expected values and compared all 144 tests with plain case statements
+  in three execution modes. [kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335)
+  tracks the 72 mismatches on declared X/Z values.

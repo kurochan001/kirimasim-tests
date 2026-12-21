@@ -34,6 +34,7 @@
 | クロス検証の不一致対応と次の優先順位 | [日本語](cross-verification-followup.md) | [English](cross-verification-followup.en.md) |
 | kirimasim-testsのFAQ | [日本語](faq.md) | [English](faq.en.md) |
 | kirimasim-testsの用語集 | [日本語](glossary.md) | [English](glossary.en.md) |
+| SystemVerilog の機能を組み合わせた検証 | [日本語](composition.ja.md) | [English](composition.md) |
 | 機能間クロス検証の考え方と実践手順 | [日本語](interaction-verification-method.md) | [English](interaction-verification-method.en.md) |
 | 機能間クロス検証の導入 | [日本語](interaction-verification.md) | [English](interaction-verification.en.md) |
 | Nightly resultsの更新時刻と見方 | [日本語](nightly-results.md) | [English](nightly-results.en.md) |

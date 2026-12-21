@@ -34,6 +34,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Cross-verification failures and follow-up priorities | [English](cross-verification-followup.en.md) | [日本語](cross-verification-followup.md) |
 | kirimasim-tests FAQ | [English](faq.en.md) | [日本語](faq.md) |
 | kirimasim-tests glossary | [English](glossary.en.md) | [日本語](glossary.md) |
+| Checking combinations of SystemVerilog features | [English](composition.md) | [日本語](composition.ja.md) |
 | Feature interaction verification: rationale and practice | [English](interaction-verification-method.en.md) | [日本語](interaction-verification-method.md) |
 | Introducing cross-feature verification | [English](interaction-verification.en.md) | [日本語](interaction-verification.md) |
 | Nightly results: update times and interpretation | [English](nightly-results.en.md) | [日本語](nightly-results.md) |

@@ -1,0 +1,1921 @@
+{
+  "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
+  "binary_sha256": "5c9e000ed8b199fee63d131e6872a299c50eb3ddb9e53d4bb4f36e9d760f7f48",
+  "checker_sha256": "255aca3d1979aa73a72e0d3e027b1069e6931dc38dc448721895c94c8a968dea",
+  "counts": {
+    "known": {
+      "cast_vm": {
+        "match": 72
+      },
+      "cast_native": {
+        "match": 72
+      },
+      "cast_sir": {
+        "match": 72
+      },
+      "case_vm": {
+        "match": 72
+      },
+      "case_native": {
+        "match": 72
+      },
+      "case_sir": {
+        "match": 72
+      }
+    },
+    "xz": {
+      "cast_vm": {
+        "rejected_declared_xz": 72
+      },
+      "cast_native": {
+        "rejected_declared_xz": 72
+      },
+      "cast_sir": {
+        "rejected_declared_xz": 72
+      },
+      "case_vm": {
+        "match": 72
+      },
+      "case_native": {
+        "match": 72
+      },
+      "case_sir": {
+        "match": 72
+      }
+    }
+  },
+  "tests": [
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_known_variable.sv",
+      "inputs_sha256": "efeff2396f16a64553c3d91b90fa85220e83cbc411b133bd89133e9a67dbd806",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_known_function.sv",
+      "inputs_sha256": "f40a16108c65cfc12573aa36f53bfac1a671a2cc9b26edd76d64d2e2c9c10728",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_variable.sv",
+      "inputs_sha256": "1479923213a4f592698ea7298086f9c654a286dbcd9209967c845c4c47eb03bc",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_function.sv",
+      "inputs_sha256": "eb6f4b568ae4d0d40ca9385a5460410a9a2455a6b1e5cdc2149da0c432dc7c62",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_known_variable.sv",
+      "inputs_sha256": "5f62979fef1e7ab01d1ab4751e877337515faa15320b51e5d4bc4f2979c08404",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_known_function.sv",
+      "inputs_sha256": "293af71b9914d11d8e41c4e6cea4e2c75e4d238098d375ecb2913ee341ca9700",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_variable.sv",
+      "inputs_sha256": "0b093526ea0b0f7ed5c81bc1e5741e09cbb11763fc766851dd3c1e3594ae271c",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_function.sv",
+      "inputs_sha256": "fa6d6a8dae4f114ba3638f73d554f702ac820516c65773fb3c1c1be3c9b64fd7",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_known_variable.sv",
+      "inputs_sha256": "843e43bcea199c69225db8ed233a3ae2d869c90a5e0fe4061f0b3b1124520deb",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_known_function.sv",
+      "inputs_sha256": "342c79236ffeaf4e64427a61e60fe458a228d782e7d70345a6de8fc46ee31720",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_variable.sv",
+      "inputs_sha256": "55ac5ff6b96389299a7a6476ae5833da54f1c920bef85625bca39824f66642d7",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_function.sv",
+      "inputs_sha256": "e58ea62f61d8ca08140d7d48df067d1e2f3c2ef7946c62ffb4fd7ba7431e1181",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_known_variable.sv",
+      "inputs_sha256": "e7ca51f479ee8bdc172f3aeb768fec8d7ade46f2ba9137b59706177bacda366d",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_known_function.sv",
+      "inputs_sha256": "b1d8ac7ac90b12a86d402a4131e07744a1b037edd51d326f664d2e14e68a1a62",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_variable.sv",
+      "inputs_sha256": "6c4ed3dbf81e0e5ec56b77bf681fccc86fe59cca4093399386fb7a109eedbbbe",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_function.sv",
+      "inputs_sha256": "a880e65a39bc424b26cc0883cf2ba2e6c9093dbf4d936a8c5c0cfc48ef8eb8eb",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_known_variable.sv",
+      "inputs_sha256": "25e7d2b708c48c334b1b0e40e8fd297515867464c7128131b72fc9ae7da1e75c",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_known_function.sv",
+      "inputs_sha256": "309b6d7ff24b5b1fe77530d9b592d57df04133d079614a36e46cacd179a5bd14",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_variable.sv",
+      "inputs_sha256": "d7ecb71ec141d1303002666cafbebb88d2aa2d07aba3805c21b6b801ccd1be49",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_function.sv",
+      "inputs_sha256": "535fc1fbd3f8f1727abcbdb563a3cf199308278e48db0ef0615d8176b5df5c95",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_known_variable.sv",
+      "inputs_sha256": "4dfda5d2a399427b9809f45c2b57568b0667f324b6a691a49361a51eb2068dcb",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_known_function.sv",
+      "inputs_sha256": "f2f761c10ffb41b29db7a677fb6e2d6310f487bdac0ab87937f4c58f2c910789",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_variable.sv",
+      "inputs_sha256": "91dd4e23c91519393b4499c886468693730549aab5123cb9ea652c38db3224bd",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_function.sv",
+      "inputs_sha256": "0715f55a3e2437ee8abfaf72a572a656374e39853084e18105a1ab2d696e2e91",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_known_variable.sv",
+      "inputs_sha256": "91d821c8e9b2690c15e3944ff607f0426f13e1be4f14c10f9af17978b991ce39",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_known_function.sv",
+      "inputs_sha256": "0d7f266ed0864da0328cb113adec703dc8aa974bf2c6955df1b8166d81949fa1",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_variable.sv",
+      "inputs_sha256": "47281590126f9dace4da0574e22a4f665f3a4c9059b661f37ab9e4d0fdd98143",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_function.sv",
+      "inputs_sha256": "78817c18ccf8a6b863999a0ebb01e229e69d94b051f119d62a83b0f11316d8de",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_known_variable.sv",
+      "inputs_sha256": "28317be155472ddceac9e83e26d09fc64682f75821dbe19e3fde62e55470217a",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_known_function.sv",
+      "inputs_sha256": "5ae7c0608cc6cab6ff7e257f654b9dbf8fc9121a37e0a909256c43f493940431",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_variable.sv",
+      "inputs_sha256": "e9ad33b3ab5dcb9264ee12c5343f1ffbb8c709d8d1e10bc9e3cba08470898f82",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_function.sv",
+      "inputs_sha256": "4342f0a59cd43236f54c6e5d17c7480c0b1e8587fc5ba4e37429c541c770b3d2",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_known_variable.sv",
+      "inputs_sha256": "7423b0f3a909983e4e7c95ef57aaac1466e40e3877309c40e0d828d61d9e3a68",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_known_function.sv",
+      "inputs_sha256": "0c1bc9978bb070fd0a4db30f55a7209391efe6df83167c553512b3c0500066a6",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_variable.sv",
+      "inputs_sha256": "10ac80e94217a92976a5acf7cfc35b4cdf6e56398922005a62d4d0caf58e18e6",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_function.sv",
+      "inputs_sha256": "a8ab77e7caa81e06ed8103fae80306325f72966dc881b004c06660e9df8457e9",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_known_variable.sv",
+      "inputs_sha256": "60980632a85627a53d7f4416b2886e68444180ac6e6edca7bd42fd29109e4c68",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_known_function.sv",
+      "inputs_sha256": "bad8d5fc847677aa25933bfcbb970c210e94fd41b0a206bb07c8a9479f053584",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_variable.sv",
+      "inputs_sha256": "2d90cdf791b8c761f00d49c1337f27e2a6e9ddc9e7406d01f9c110c693e41c16",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_function.sv",
+      "inputs_sha256": "6236f442584d7c620453c51fc6aee068fe4556a07688c8032ce31ac0df0ea876",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_known_variable.sv",
+      "inputs_sha256": "188ee2c782aacfa751498732bbdf6fa8c65feab1968a748ae097fbeacac9b81e",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_known_function.sv",
+      "inputs_sha256": "d41b9c15ed081ec714899fbe352b940b6bc4af98b6ac158717929eaad32d7567",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_variable.sv",
+      "inputs_sha256": "c90912852971c0941ace6ff0650a2f9a55563872be28902be7956b5f782983dd",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_function.sv",
+      "inputs_sha256": "d9f0f8d6d0ab5f55dd39d6529dcd75e737709cae46024495e7e4d2148d96a780",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_known_variable.sv",
+      "inputs_sha256": "24d59392cf5a49cbf43180e4af281998c72d09737cd12f3bdd7bb68992f8cd53",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_known_function.sv",
+      "inputs_sha256": "9ea13c5d37ba9cf162c17e0159bf19c5aadc4a174bf26073daef25f4f165d2e3",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_variable.sv",
+      "inputs_sha256": "54f38eed2259d3ffcf8af5a0588882a681ee95514e967ad64e98c1aae87d6e1c",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_function.sv",
+      "inputs_sha256": "75d6abb57a53627b3146b6f416ce4a4e69c8f8e3748a3e887af6226be8fadc0d",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_known_variable.sv",
+      "inputs_sha256": "a0e9924e26332ededa4c7fc71257829aab99ea7e39635e4ae99451208f54d986",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_known_function.sv",
+      "inputs_sha256": "d7a035f379c4f2b25e6b99d9e9fab88664db134ceb54e4524a23a0b5bfe0ea74",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_variable.sv",
+      "inputs_sha256": "0a73875fdbeacce7f9e06766f6a0e1bcba7247f6ce35b35df8e7935a664d5648",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_function.sv",
+      "inputs_sha256": "1a46b8e1faa6f8c1c24cb313be02f55ba43c0e6dc289c96f6278d70cf7646fd6",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_known_variable.sv",
+      "inputs_sha256": "91d66043d4640fde504871b9cf42aa52e161b823da21fdc5349036277657dd54",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_known_function.sv",
+      "inputs_sha256": "b632a0bf0f30f4d750fe9c850afc11e0025a707e073a75ce5636917bc7e2846b",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_variable.sv",
+      "inputs_sha256": "702e88a990f579b76943ae3cde6d498672ff43a394f8b2518a2ef761763f600e",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_function.sv",
+      "inputs_sha256": "b456c1db9ad7161afd4302cc2e78badbcf4378fe98e6f89e16c6f6d828856cf3",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_known_variable.sv",
+      "inputs_sha256": "1c9f860521b08bfadc606961347c426bdf94fa035788a8b517d067b9abe30a9e",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_known_function.sv",
+      "inputs_sha256": "e1173c06461b8d0c34544570aff1bd7784d5383248cd0ca8a94fa33f801fc8a7",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_variable.sv",
+      "inputs_sha256": "429994a62c7bd09f4704cf5fb49344e60a7998a789db88a1ac8b6ee8ed62a31e",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_function.sv",
+      "inputs_sha256": "0282e577d137959d6a0319ef8046483d0304dfe258154c8cd48bbe91e98cc666",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_known_variable.sv",
+      "inputs_sha256": "8e9c25735cefa04d151ace32dab1f8045504a1e9dd004099d58c05af5c4c7d9e",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_known_function.sv",
+      "inputs_sha256": "99267d3e1173ecf4bef6dd7d38cacba23b3fe5b180ebb50757edeaf0734c27cb",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_variable.sv",
+      "inputs_sha256": "6c170d164ac357a495623ae1ad660835a4c74370c72a7cff2967b9a0415374de",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_function.sv",
+      "inputs_sha256": "3a975280c9cbfc95d3238d6e54b2772b29ed88915589519157555d91d7571559",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_known_variable.sv",
+      "inputs_sha256": "1db234c45021e859bcf4de7196ba6af20df9f086ee6c8617661a4f2409c0a925",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_known_function.sv",
+      "inputs_sha256": "7d91fbb9cbc6022d3a6257d3a0442e2bb1698d6e0698ae618dd737c50e5b2f7e",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_variable.sv",
+      "inputs_sha256": "54b87496bf1d137966a6285ff0b33ac586fd8ef3f7fbc7c9c14429ce0491814d",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_function.sv",
+      "inputs_sha256": "4bae1397e38495327a40895c359de06dc5957c34631ab524a625ed8a4f57fd73",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_known_variable.sv",
+      "inputs_sha256": "f6722611d407f7442312eda50775677abfce6ba4e1a323e4452b52e78e870dba",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_known_function.sv",
+      "inputs_sha256": "57d97435cc243eecb713bb57d9acdfef4af56274e1b50cedf6e0757657a91e75",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_variable.sv",
+      "inputs_sha256": "b9aebf8d9267fa3415713e12bab88cf390180f6ddf3b96e039c836bf99ed85c7",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_function.sv",
+      "inputs_sha256": "253b3aa50da8ee76b2843ed9690789b62ad697ac26cbc4c2ff43435164407302",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_known_variable.sv",
+      "inputs_sha256": "72504c2b3e818ff68427e21c85a355f4401e9463e523fe8c620708378dacba71",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_known_function.sv",
+      "inputs_sha256": "3ddab2517ef5799ad9ed6980da4ba2e563568092ab2ddf092fc1352e6b5584c1",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_variable.sv",
+      "inputs_sha256": "b73b205245647538fd0bf6f6c6b0d7fc97a650316640e4e863f515424f3f416e",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_function.sv",
+      "inputs_sha256": "6bf88f9b8147d5ac1e1285ce878ecc7bf5b13f0fe3223ea28ed0cd206966b2f7",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_known_variable.sv",
+      "inputs_sha256": "961baedd7ad33f19962bb10422f92ae3976cf5836a33a2163d2b3970f0e027b8",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_known_function.sv",
+      "inputs_sha256": "7e78e3165d5cf2daa7170f61925608a762ec2dc2e680c372879def27f4751c84",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_variable.sv",
+      "inputs_sha256": "2409ddf0885f05cd3632d4ea91643398dc198541eb2922dcc29f9f4e89577204",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_function.sv",
+      "inputs_sha256": "bbcbf44ce9648529677e7ef9238ffc21f57c0d344405476d391fdc222770ee11",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_known_variable.sv",
+      "inputs_sha256": "5ef37bb75602cc7638045ef1a857e0494ba8bd7857e9215cc0ec6cecff2aa315",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_known_function.sv",
+      "inputs_sha256": "331a2d6a84c311b9cd178294e3362dff8193165ea9d00c81e019f6649904e8ca",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_variable.sv",
+      "inputs_sha256": "05db6a8d959add7ac20858d884e71ce5e54f6b429fb7e9cd63adc5df68a697d9",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_function.sv",
+      "inputs_sha256": "6d323ab04cdc0aadf8f1e470375fb7e77fec63e9b71a627960dd9d16bb791f74",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_known_variable.sv",
+      "inputs_sha256": "5e19e7a408bc3f6964d6fe9709fa6b525596e5d0d1cc29aa407cf225650364d5",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_known_function.sv",
+      "inputs_sha256": "1515f51bce0a06154ee267ee198aba429e452d872a754769bec02ea589a056c0",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_variable.sv",
+      "inputs_sha256": "50f36d76eb33807b7e2f1658f86dde54f14d4534a33cfcb522a07b3274345f65",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_function.sv",
+      "inputs_sha256": "2ac444949ac242af5276fef0355f88577b413323f7a3b26585d211745183de0a",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_known_variable.sv",
+      "inputs_sha256": "8c53ae1bb6dd31ec75aeec5238bc8617fadb4028c50bfa8db32e5415c2bb4005",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_known_function.sv",
+      "inputs_sha256": "95ebe597d21e344cb2a176e84d7d5011bb6eb92ac7e46309d42873218c3b38c3",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_variable.sv",
+      "inputs_sha256": "051c764668892efb5ff67d415871da4b3e15fff81ccbccf4cdf9ca7fae4428cb",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_function.sv",
+      "inputs_sha256": "f29f9ab5aea84c9e56005ab1adc8d7354ac75669a399cb3d55ae98132feacefc",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_known_variable.sv",
+      "inputs_sha256": "c4d7e3fd89db21003a244097a6895edcffe0cf4bd6c1ff85db42787b812ed65b",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_known_function.sv",
+      "inputs_sha256": "efe11162f5215d3533a871a1c530338dacdf3077f244232f5967ffea5bd5ca4b",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_variable.sv",
+      "inputs_sha256": "14103c48abd0d1bce642e661d7d8ea17706df2b5561b6eacdc585bb9a105e72b",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_function.sv",
+      "inputs_sha256": "15c901c3f0ff846b5f5ab13ae00031934b0794c330084eb377f998e99456ea84",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_known_variable.sv",
+      "inputs_sha256": "18b9f8a4e93cc496e142010393d67560c93044478b4ca889c4e6f6639854eac6",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_known_function.sv",
+      "inputs_sha256": "5d25c00bb9ceb104f43434c0d1c381caf03997b358adb5338de6dc693ff7e1ad",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_variable.sv",
+      "inputs_sha256": "5a535bce6a7e434267feb96d283c4d320d6ab3fb6bbcb5360f07ccc8d25b7bb3",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_function.sv",
+      "inputs_sha256": "095f45f9b53b4e16fe4aedd0456ef61b37d6e6d6e69f01cce41ad028f96e8168",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_known_variable.sv",
+      "inputs_sha256": "2a9badfd3181526ea650e2cf8ab70156e820d5c564e5e89062f308c94a47458a",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_known_function.sv",
+      "inputs_sha256": "6675db4cf67ff53a800fd4a4f6a91cbbf8a0168019424861a7c6fc25e4eec7d6",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_variable.sv",
+      "inputs_sha256": "4cdbfcc70e4b6fd864cf3c46f2ec6ec3d0512410a53252b7a5f2e52631a1aacd",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_function.sv",
+      "inputs_sha256": "861a2f8f24fb130cf8368cf30ce22ea5d651e5b51ac8085ef6c490cf152dd546",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_known_variable.sv",
+      "inputs_sha256": "f05375af06dad3620ee94828c22bd874538f233e44472409cb728b6f2db59b90",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_known_function.sv",
+      "inputs_sha256": "244194809781090d9f779992197e9b1753b417516695276aafc8d630bb11a00f",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_variable.sv",
+      "inputs_sha256": "ed16e6b6ce533ad608fb16469d4e33603ecfd8912c2e250977fddf164415b4ad",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_function.sv",
+      "inputs_sha256": "77bfc69b8a5c9558194916b62e9c52b04b7db467999942b02030212ebd1f26a4",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_known_variable.sv",
+      "inputs_sha256": "2fe6f898cce896a1f42b2dfa13241150a4159ba99652a26886a7f8e0edfbbef8",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_known_function.sv",
+      "inputs_sha256": "8f8869b5b11cb733188f26d33b6cec193ea4efc4d1109d595c9a4b104c2613a2",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_variable.sv",
+      "inputs_sha256": "784e90c1473aea96c79ed998f1c1ee780fd6bd18de435e6c67e84e54c985b26b",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_function.sv",
+      "inputs_sha256": "bcf09361d162c042b8a4d77b582ecde3c05d1075605fc0eab54c8fb682580ced",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_known_variable.sv",
+      "inputs_sha256": "f54a74cd2258257137c06eb9c62864d0784cb0a783d5cdc6b3a76fc1c0012e54",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_known_function.sv",
+      "inputs_sha256": "dfd0460160a17f342a78a0ac307525de30f1bea00b7069ac9b90aab661c91e76",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_variable.sv",
+      "inputs_sha256": "b035cabaa9e34c8d00261715e5078036a2b5e4defdb55960fd76c9837b4cad18",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_function.sv",
+      "inputs_sha256": "b5a3b1ca0f353df0a6bf8405c01b12cef6e910d22f49495a1c49e165ac1c064e",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_known_variable.sv",
+      "inputs_sha256": "fecc2ca75d4bf679548ee9c793ac727d20244b550ddf2e030f91ca8f955749d7",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_known_function.sv",
+      "inputs_sha256": "0b14e54f430875f7be1b61a4f91dacd8ac8b8a955ea688c46ede3fea1bf05c4f",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_variable.sv",
+      "inputs_sha256": "3e69bf9b8362a55768f93079b3d56e2dd5522c703b707e9666fdfc03aee85f15",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_function.sv",
+      "inputs_sha256": "dc72eaa5c6d5335bd1b1d51ba48b75195e0ad1df1833571ca52cc29ca450ba38",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_known_variable.sv",
+      "inputs_sha256": "108166a8518ee7a7a07791b4666cc0ab4e42d0ca5eb814b39637d2f782d89579",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_known_function.sv",
+      "inputs_sha256": "c2ef6b997b4166cce159bd87b74adb241fcc538fdb8a9ee2273f669341cc5bd6",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_variable.sv",
+      "inputs_sha256": "19fada9849ea855dd410358632c5de11dcba636e578539251fa6f33b45c1a932",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_function.sv",
+      "inputs_sha256": "7c8e401dbafc07d11d23cd7c275f3f3d78b8716d9fbaa2d66144dae62486c518",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_known_variable.sv",
+      "inputs_sha256": "4f525eec6fdd7c3c50008ac0202b886fa84f8ce9410c7c0430c088cef99ad8ac",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_known_function.sv",
+      "inputs_sha256": "96cc4980b2c6c07d05fe470dc092232f92860e8f11837d25191a2b01b6820642",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_variable.sv",
+      "inputs_sha256": "a88e0efc135f57d02d4f4453d0b5029d5038a813d6aa0ae23dc673442c32f99a",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_function.sv",
+      "inputs_sha256": "c40ef1049cc51d6de219783dde8a7a2560fa3b9002e748a0caa0fa955270e068",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_known_variable.sv",
+      "inputs_sha256": "fb0f806c44807cee7ca3ca0feba412548a99c4dd45b39823b3e82ea1ac41eea5",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_known_function.sv",
+      "inputs_sha256": "ee4368f9261cdb7074f9601b600eb8b1c41118fd299e978a8024662e2e7232cf",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_variable.sv",
+      "inputs_sha256": "4287b38ce96449c23bacbc43955d57f953f66d31438cc847d2488836d56357a1",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_function.sv",
+      "inputs_sha256": "c8883da5a859d8aaffed6b774235d2bcaec5a19952b9591f8935253eab6154d3",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_known_variable.sv",
+      "inputs_sha256": "58467f6f7022af8f26dfc1fa35e3d7729baf5018b4e6f469f19e1478cf3e56e5",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_known_function.sv",
+      "inputs_sha256": "eae0f54e0fccd29e82a1d0ae4df3df5941802998b069f3bba9c8ac6b1eeeb5e3",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_variable.sv",
+      "inputs_sha256": "93d8d2430f1cd6d210d7363cf21302e873c058f44a200ed7e7ed9b717a0ec37d",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_function.sv",
+      "inputs_sha256": "be3d396118112f0a86ed7303b479f5fc77388300170872ab2be03434e2e5db99",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_known_variable.sv",
+      "inputs_sha256": "1465279ad966b896a7fa5d16ae817caeaa3f998a8e0f55f0cc3df6ad51018bde",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_known_function.sv",
+      "inputs_sha256": "792425d0332e38ace7814d52036b2d6a4da86c20cf55349d3055a5b5994ae13a",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_variable.sv",
+      "inputs_sha256": "2fc7e86928b2755664a1fb64f728fbbb6e5493e98c543187f29ae774fa1f1f75",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_function.sv",
+      "inputs_sha256": "dcacfb1cfae3e46baf171579a1fd2c08c13e5f1327b364bebf3086a48da3a4e0",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_known_variable.sv",
+      "inputs_sha256": "a7516bc168cae8e54df21e51c5d9338cadce7529ab04f14a953c410f7d68af7c",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_known_function.sv",
+      "inputs_sha256": "2b8a3d2a56b21df7637d9533a6fe8c1227bf6af77e6e8a081fefdd1013fa8f5a",
+      "group": "known",
+      "results": {
+        "cast_vm": "match",
+        "cast_native": "match",
+        "cast_sir": "match",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_variable.sv",
+      "inputs_sha256": "f7faf2d21147d64748937469d2c2c7ae3c6516a83e9b6be426a57fa8e00a08e2",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    },
+    {
+      "test": "tests/gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_function.sv",
+      "inputs_sha256": "d9325e8d3d8f84399afcf6ad974858d519e0505e6d8374db370c4b78f44fc369",
+      "group": "xz",
+      "results": {
+        "cast_vm": "rejected_declared_xz",
+        "cast_native": "rejected_declared_xz",
+        "cast_sir": "rejected_declared_xz",
+        "case_vm": "match",
+        "case_native": "match",
+        "case_sir": "match"
+      }
+    }
+  ]
+}

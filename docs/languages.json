@@ -463,14 +463,25 @@
       }
     },
     {
+      "en": "docs/composition.md",
+      "ja": "docs/composition.ja.md",
+      "source": "docs/composition.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "7b61e793fc82264cb7a86c9083063aef236d5134a5e586945dca3f0c3a4d3a9d",
+        "ja": "a9b8fd6f3e8a272e785f16e76df27d95a508f7f9bd549ff77fe1b972b7d62ae4"
+      }
+    },
+    {
       "en": "docs/history.md",
       "ja": "docs/history.ja.md",
       "source": "docs/history.md",
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "1eea7c0b9524b4ffd1c52f29f9d9dc473e54ea1d38a764593e3ff014f15f764d",
-        "ja": "a8e305862b7a3b8b68ee931aefd19d15e15bbc2c58cede89c2499caeed937165"
+        "en": "a45652bbbb5883c1c3c09bc58fb06ffb7abdd29a4c22d10362677e3fbda60d4f",
+        "ja": "aab9e19d74d5088f937a39ef891f87fe68e6cc96bba94a3be9c870286d9c6155"
       }
     },
     {

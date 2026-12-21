@@ -1169,3 +1169,7 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 
 - [#162](https://github.com/kurochan001/kirimasim-tests/issues/162) に対応し、[二次元配列のテスト](../tests/ch10/test_nested_default_assignment_pattern.sv)で内側のパターンを型指定なしに戻しました。10.9 と 10.9.1 により、外側の default は各 `int` まで再帰し、内側のパターンが 7 の最下位ビットで全 32 ビットを埋めます。期待値を `a: -1 -1 -1` に変更し、`b` と `data` の行は維持しました。kirimasim `ff40ec38f617` は 3 行とも一致しました。Ghost と [Verilator 5.052・5.054](simulator-differences.ja.md#verilator-5052) は `a: 7 7 7` と表示し、Icarus Verilog 13.0 は構文エラーになりました。期待値の根拠は規格のみに変更しました。
 - [#162 の追加検証](simulator-differences.ja.md#nested-default-162)で、Lyra `e6606db171b9` は 3 行とも一致しました。Xezim 0.11.8 `5b13f04931ea` は `a: 7 7 7` と表示しました。Icarus Verilog 14.0 devel `eb2f75a2` は `a` 単独で同じ値を表示し、テスト全体では `b` と `data` の宣言で止まりました。
+
+## 2026-12-22
+
+- [4 値の列挙型への所属判定](composition.ja.md#enum)（#163）の期待値を維持し、144 本すべてを 3 方式で通常の case と照合しました。宣言済みの X/Z での不一致 72 本は [kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335) で追跡します。
