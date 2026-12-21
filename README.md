@@ -94,8 +94,8 @@ The suite has **23135 tests** in 38 chapters. 15289 of them are generated. The [
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10569 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3639 |
-| The standard only, with no fixed-release simulator oracle recorded | 8927 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3638 |
+| The standard only, with no fixed-release simulator oracle recorded | 8928 |
 
 6167 tests depend on x or z values (`:fourstate: yes`). 1306 tests include C code. 493 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3150 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
@@ -108,7 +108,7 @@ The suite has **23135 tests** in 38 chapters. 15289 of them are generated. The [
 | 7 | Aggregate data types | 2565 | 419 | 690 | 1456 |
 | 8 | Classes | 648 | 78 | 293 | 277 |
 | 9 | Processes | 775 | 634 | 58 | 83 |
-| 10 | Assignment statements | 1350 | 647 | 121 | 582 |
+| 10 | Assignment statements | 1350 | 647 | 120 | 583 |
 | 11 | Operators and expressions | 3768 | 2338 | 257 | 1173 |
 | 12 | Procedural programming statements | 440 | 216 | 82 | 142 |
 | 13 | Tasks and functions (subroutines) | 812 | 335 | 299 | 178 |

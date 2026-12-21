@@ -167,6 +167,7 @@
 | 26.3 |名前の明示的なインポートは、他のパッケージから同じ名前を提供するワイルドカードインポートより優先されません。明示importを優先しなければならない。| `ch26/test_package_explicit_import_hides_wildcard` |
 | 8.11, 6.23 |"Cannot use 'this' in a static method" は静的メソッドで type(this) を拒否します。type(this)は、クラス内のどこでも、そのクラス自身の型を表す。| `ch8/test_type_this` |
 | 10.6.1, 4.9.2 |`assign`（手続き的連続代入）は、右辺の後続の変化に追従しない（Icarus Verilog 13.0と同様）。| `ch4/test_sched_procedural_assign_deassign` |
+| 10.9, 10.9.1 | Verilator 5.052 と 5.054 は `'{default: '{default: 7}}` で `a: 7 7 7` と表示します。内側のパターンに自己決定の型がないため、外側の default は各 `int` まで再帰します。各ビットに 7 の最下位ビットが入り、期待値は `a: -1 -1 -1` です。 | [`ch10/test_nested_default_assignment_pattern`](../tests/ch10/test_nested_default_assignment_pattern.sv) |
 | 11.5.2, 7.4.5 |また，メモリの不正なアドレスは上位ビットを失い，別の要素が読み込まれ，書き込まれる。| `ch11/test_memory_invalid_address_2state` |
 | 29.7, 29.8 |遅延付きの逐次UDPインスタンスは、遅延が経過する前に出力を変える。2つの遅延を持つと クロックの端で変化し どちらも使わない| `ch29/test_udp_initial_value_not_delayed`, `ch29/test_udp_instance_rise_fall_delay` |
 | 14.16 |net上のクロッキング出力への同期ドライブがnetに伝わらない。ここでは、弱い1と競合する0、およびwand net上のドライブが該当する。| `ch14/test_clocking_output_net_driver` |
@@ -1864,3 +1865,19 @@ ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace
 | 仮定 | `implicit completed`、`strong assumption failed` |
 | 既定の強さのプロパティを否定した cover | `implicit cover matched` |
 | strong を明示したプロパティを否定した cover | `strong cover matched` |
+
+<a id="nested-default-162"></a>
+
+## 二次元配列の入れ子の default（10.9、10.9.1）
+
+[#162](https://github.com/kurochan001/kirimasim-tests/issues/162) の[テスト](../tests/ch10/test_nested_default_assignment_pattern.sv)では、`int a[4][4] = '{default: '{default: 7}};` と書きます。外側の default が各 `int` まで再帰し、各ビットに 7 の最下位ビットが入るので、期待値は `a: -1 -1 -1` です。`typedef int row_t[4];` と宣言して内側を `row_t'{default: 7}` と書くと、外側の default が各行に対応し、`a: 7 7 7` になります。
+
+最下位ビットの効果を確かめるため、初期値を 6 に替えて同じ比較をしました。表の各欄には 7 を使った結果と 6 を使った結果を順に示します。いずれも 16 要素すべてが同じ値でした。
+
+| シミュレータ | 型指定なし | 行型を明示 |
+|---|---|---|
+| kirimasim `ff40ec38f617`、Lyra `e6606db171b9` | −1、0 | 7、6 |
+| Verilator 5.052・5.054、Ghost、Icarus Verilog 14.0 devel `eb2f75a2`、Xezim 0.11.8 `5b13f04931ea` | 7、6 | 7、6 |
+
+テスト全体では kirimasim と Lyra が 3 行とも一致しました。Xezim 0.11.8 は `a: 7 7 7` と表示し、`b` と `data` の行は一致しました。
+Icarus の欄は配列 `a` だけを切り出した結果です。この版では、`b` のスカラー値の default と、固定長の行を持つ動的配列 `data` が未対応です。Icarus 14.0 devel `ca6b8d376` は `a` と `b` の宣言で構文エラーになりました。

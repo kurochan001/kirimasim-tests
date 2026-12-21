@@ -28,8 +28,8 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | --- | ---: |
 | both releases | 1834 |
 | Icarus Verilog 13.0 only | 8735 |
-| Verilator 5.052 or 5.054 only | 3639 |
-| standard only | 8927 |
+| Verilator 5.052 or 5.054 only | 3638 |
+| standard only | 8928 |
 
 <a id="章別"></a>
 
@@ -44,7 +44,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 7 | Aggregate data types | 2565 | 49 | 52.3 | 0 | 1456 |
 | 8 | Classes | 648 | 43 | 15.1 | 0 | 277 |
 | 9 | Processes | 775 | 25 | 31.0 | 0 | 83 |
-| 10 | Assignment statements | 1350 | 18 | 75.0 | 0 | 582 |
+| 10 | Assignment statements | 1350 | 18 | 75.0 | 0 | 583 |
 | 11 | Operators and expressions | 3768 | 42 | 89.7 | 0 | 1173 |
 | 12 | Procedural programming statements | 440 | 20 | 22.0 | 0 | 142 |
 | 13 | Tasks and functions (subroutines) | 812 | 15 | 54.1 | 0 | 178 |

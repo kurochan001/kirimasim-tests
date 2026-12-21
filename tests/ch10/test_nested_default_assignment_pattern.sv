@@ -4,24 +4,23 @@
 :tags: ch10
 :type: simulation
 :lrm: 1800-2023 10.9.1 7.5
-:oracle: spec verilator@5.052
+:oracle: spec
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_nested_default_assignment_pattern.expected
 */
-// IEEE 1800-2023 §10.9.1: in an array assignment pattern, default: gives the
-// value of every element not otherwise listed. The value can itself be an
-// assignment pattern. Giving the inner pattern the row type makes the
-// outer default match each row (10.9.1), so every element of a is 7.
-// By contrast, '{default: 9} on such an array also reaches every
-// element, since 9 is assignable to an element and not to a row. An
-// assignment pattern of rows also initializes a dynamic array of fixed-size
-// arrays (7.5), giving it as many elements as rows.
+// The untyped inner pattern has no self-determined type (10.9). The outer
+// default therefore descends past each unpacked row to each int (10.9.1).
+// An int is a simple bit vector (6.11.1). In that context '{default: 7}
+// assigns the low bit of 7 to each of its 32 bits, giving signed -1.
+// In b the value that reaches each int is the integer 9, so it stays 9.
+// The two explicit rows size the dynamic array data (7.5).
+// Icarus Verilog 13.0 rejects the patterns. Verilator 5.052 and 5.054
+// print 7 for a, as they do when the inner pattern has an explicit row type.
 
 module test_nested_default_assignment_pattern;
-  typedef int row_t[4];
-  int a[4][4] = '{default: row_t'{default: 7}};
+  int a[4][4] = '{default: '{default: 7}};
   int b[2][3] = '{default: 9};
   int data[][2] = '{'{1, 2}, '{3, 4}};
 

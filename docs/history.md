@@ -1335,3 +1335,19 @@ The README describes only the current state, so the following text of README.md 
   31 differed after the build. All 646 gave the same verdicts and reasons
   when run separately. The 492 rows with `mapped=1` belong to the saved
   set of 7,177 requirement witnesses.
+
+## 2026-12-21
+
+- For [#162](https://github.com/kurochan001/kirimasim-tests/issues/162) we restored
+  the untyped inner pattern in [the nested array test](../tests/ch10/test_nested_default_assignment_pattern.sv).
+  Under 10.9 and 10.9.1 the outer default descends to each `int`, where the
+  inner pattern fills all 32 bits with the low bit of 7. The expected line
+  is now `a: -1 -1 -1`. The lines for `b` and `data` are unchanged.
+  kirimasim `ff40ec38f617` matched all three lines. Ghost and
+  [Verilator 5.052 and 5.054](simulator-differences.md#verilator-5052) printed
+  `a: 7 7 7`. Icarus Verilog 13.0 rejected the syntax. The test now records
+  the standard alone as the source of its expected output.
+- In a [follow-up to #162](simulator-differences.md#nested-default-162),
+  Lyra `e6606db171b9` matched all three lines. Xezim 0.11.8 `5b13f04931ea`
+  printed `a: 7 7 7`. Icarus Verilog 14.0 devel `eb2f75a2` printed the
+  same values for `a` in isolation and rejected `b` and `data` in the full test.

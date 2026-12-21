@@ -168,6 +168,7 @@ independent calculations and the limits of Python specification-model mutation c
 | 26.3 | An explicit import of a name does not take precedence over a wildcard import that provides the same name from another package; the explicit import has to win. | `ch26/test_package_explicit_import_hides_wildcard` |
 | 8.11, 6.23 | It rejects type(this) in a static method ("Cannot use 'this' in a static method"); type(this) names the type of the enclosing class anywhere in it. | `ch8/test_type_this` |
 | 10.6.1, 4.9.2 | `assign` (procedural continuous) does not follow later changes of its right-hand side (as Icarus Verilog 13.0). | `ch4/test_sched_procedural_assign_deassign` |
+| 10.9, 10.9.1 | Verilator 5.052 and 5.054 print `a: 7 7 7` for `'{default: '{default: 7}}`. The inner pattern has no type of its own, so the outer default reaches each `int`. Each bit takes the low bit of 7, giving `a: -1 -1 -1`. | [`ch10/test_nested_default_assignment_pattern`](../tests/ch10/test_nested_default_assignment_pattern.sv) |
 | 11.5.2, 7.4.5 | An invalid address of a memory loses its upper bits, so another element is read and written. | `ch11/test_memory_invalid_address_2state` |
 | 29.7, 29.8 | A sequential UDP instance with a delay changes its output before the delay has passed; with two delays it changes at the clock edge and uses neither. | `ch29/test_udp_initial_value_not_delayed`, `ch29/test_udp_instance_rise_fall_delay` |
 | 14.16 | A synchronous drive of a clocking output on a net, here a 0 against a weak 1 and on a wand net, does not reach the net. | `ch14/test_clocking_output_net_driver` |
@@ -1891,3 +1892,30 @@ with a fixed delay of `##1`.
 | Assumption | `implicit completed`, `strong assumption failed` |
 | Negated cover with default strength | `implicit cover matched` |
 | Negated cover with explicit strong | `strong cover matched` |
+
+<a id="nested-default-162"></a>
+
+## Nested array defaults (10.9, 10.9.1)
+
+In [#162](https://github.com/kurochan001/kirimasim-tests/issues/162), the
+[test](../tests/ch10/test_nested_default_assignment_pattern.sv) uses
+`int a[4][4] = '{default: '{default: 7}};`. The outer default reaches
+each `int`, where each bit receives the low bit of 7. The expected line
+is `a: -1 -1 -1`. Giving the inner pattern the row type with
+`typedef int row_t[4];` and `row_t'{default: 7}` makes each row match
+and gives `a: 7 7 7`.
+
+We repeated the initialization with 6 to check which bit reached each
+element. Each pair below gives the values for 7 and 6, in that order.
+All 16 elements agreed within each run.
+
+| Simulator | Untyped | Explicit row type |
+|---|---|---|
+| kirimasim `ff40ec38f617`, Lyra `e6606db171b9` | −1, 0 | 7, 6 |
+| Verilator 5.052 and 5.054, Ghost, Icarus Verilog 14.0 devel `eb2f75a2`, Xezim 0.11.8 `5b13f04931ea` | 7, 6 | 7, 6 |
+
+kirimasim and Lyra matched all three lines of the full test. Xezim 0.11.8
+printed `a: 7 7 7` and matched the lines for `b` and `data`.
+The Icarus row covers the isolated array only. That build rejects the
+scalar default in `b` and the dynamic array of fixed-size rows in `data`.
+Icarus 14.0 devel `ca6b8d376` rejected the syntax of both `a` and `b`.
