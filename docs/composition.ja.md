@@ -38,9 +38,11 @@ python3 tools/compare_enum_casts.py --kirimasim "$KIRIMASIM" --json enum-check.j
 | [kirimasim 0.7.1](../coverage/results/composition-20261222-kirimasim-e7a1e0c8.json) | 6 | 4 | 8 | 0 |
 | [Icarus 13.0](../coverage/results/composition-20261222-icarus13.json) | 2 | 0 | 0 | 16 |
 | [Icarus 14.0 devel](../coverage/results/composition-20261222-icarus14-eb2f75a2.json) | 4 | 0 | 0 | 14 |
-| Verilator 5.054 ([1](../coverage/results/composition-20261222-verilator5.054-seed1.json), [73](../coverage/results/composition-20261222-verilator5.054-seed73.json)) | 11 | 0 | 0 | 7 |
+| Verilator 5.054 ([1](../coverage/results/composition-20261222-verilator5.054-seed1.json), [73](../coverage/results/composition-20261222-verilator5.054-seed73.json)) | 10 | 0 | 0 | 8 |
 | [Xezim 0.11.8](../coverage/results/composition-20261222-xezim-5b13f049.json) | 8 | 10 | 0 | 0 |
 | [Ghost](../coverage/results/composition-20261222-ghost.json) | 10 | 8 | 0 | 0 |
+
+Verilator の既知差分には[キュー内の行参照](simulator-differences.ja.md#queue-row-20261222)も含みます。期待値には規格を使い、2 通りの配置を比較しました。
 
 kirimasim `e7a1e0c8ec14` での不一致 4 本と未対応 8 本を次のように切り分けました。
 
@@ -72,3 +74,59 @@ python3 -m unittest discover -s tools -p 'test_composition_division.py'
 ```
 
 kirimasim は縮小例 2 本とも一致しました。Icarus 14.0 devel `eb2f75a2` とも、20261221000 からの元の RTL 300 本がすべて一致しました。オブジェクトの 300 本もすべて Python モデルと一致しました。[13.0 での観測結果](simulator-differences.ja.md#composition-20261222)は別に記録しています。
+
+<a id="widths"></a>
+
+## フロントエンド更新後の幅の再確認
+
+[幅の検査ツール](../tools/check_composition_widths.py)は小さなモジュールを 88 個生成し、ソースのハッシュと不一致の観測名・値を保存します。`--list` でケース名を調べ、`--case` で一つに絞れます。不一致または未完了の場合は終了コード 1 を返します。
+
+```sh
+python3 tools/check_composition_widths.py --kirimasim "$KIRIMASIM" --json widths.json
+python3 tools/check_composition_widths.py --case sequence_logic_128_forward --print
+```
+
+アサーションは宣言 2 種 × オペランドの型 2 種（`bit`、`logic`）× 幅 7 種（1、7、31、32、63、64、128）× 引数の経路 3 種（名前付き、既定、同じ仮引数型を介した転送）× 式 3 種（加算、減算、左シフト）× 文脈 6 種です。広い仮引数は最大 129 ビットです。独自に選んだ 1,512 項目で、提案書の元の試験とは項目数が同じでも入力が異なるため、不一致数の差から改善率は求められません。
+
+各式で元の幅を超える値を作ります。型付きの 2 項目は連結内の広い仮引数と、広い比較の中の同じ幅の仮引数を調べます。型指定なしの 2 項目はどちらの文脈でも式自身の幅を使います（§16.8、F.4.1.1）。残る 2 項目は明示的キャストの対照例です。更新の検査は初期値 2 種、演算子 2 種、前置・後置、スカラー・選択ビット、型 2 種を組み合わせ、定数評価と手続き内の呼び出しで 1 回ずつ観測します。
+
+| 2026-12-22 の実行 | アサーション一致 | 不一致 | 観測なし | 更新一致 | 不一致 |
+|---|---:|---:|---:|---:|---:|
+| [kirimasim 0.7.1](../coverage/qualification/composition-widths-20261222.json) | 1,008 | 504 | 0 | 60 | 4 |
+| Ghost | 1,260 | 252 | 0 | 60 | 4 |
+| Xezim 0.11.8 | 840 | 672 | 0 | 56 | 8 |
+| Verilator 5.054 | 840 | 96 | 576 | 64 | 0 |
+
+kirimasim `e7a1e0c8ec14` は 4 値 VM、2 値 VM、native 指定、保存した SIR の再実行で、全 88 モジュールの個別結果が同じでした。広い仮引数 252 項目と狭い仮引数 252 項目はすべて不一致で、型指定なしと明示的キャストの対照例はすべて一致しました。更新の不一致 4 件はスカラーの定数評価で、各型の 1 からの後置増加と 0 からの後置減少でした。選択ビットと手続き内の呼び出しは一致しました。他の処理系も同じ生成ソースで別途確認しました。Verilator は既定引数を含む 28 モジュールと 1 ビットのプロパティを含む 4 モジュールをビルドできず、それぞれ 18 項目を観測できませんでした。
+
+<a id="targets"></a>
+
+## 書き込み先と変換
+
+配列の例に続く 11 本です。[クラスのプロパティへの部分代入](../tests/ch10/test_nba_instance_part_rebind.sv)では遅延中にハンドルを変更し、予約時のオブジェクトと位置が使われることを確認します。[プロパティの参照渡し](../tests/ch13/test_ref_class_property_rebind_wait.sv)ではタスク実行中の双方向の更新を確認します。[キュー内の構造体](../tests/ch6/test_cast_queue_record_integral_slice.sv)には整数キャストと添字付き部分書き込みを組み合わせました。[スコープ乱数化の正常例](../tests/ch18/test_scope_randomize_identifier_then_array_write.sv)では添字を決めてから別の代入で使います。不正例 3 本はメンバー、要素、プロパティを直接渡します。この文法制限に固有のエラー要求が台帳にないため、3 本はレビュー済みの対応付けに含めていません。Icarus は正常例の構文も拒否するので、不正例 3 本の診断位置の一致だけでは機能の対応を判断できません。
+
+kirimasim は 10 本が一致しました。未対応の 1 本は[仮想インターフェース経由での動的な部分選択](../tests/ch10/test_nba_virtual_interface_concat_rebind.sv)です。[位置固定の対照例](../tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv)は通ります。[#340](https://github.com/kurochan001/kirimasim/issues/340) で追跡します。算術結果の変換 2 本はシード 20300002522 と 20300003545 の縮小例です。どちらも関数の仮引数を読む前に 2 値型にコピーします。[比較結果](simulator-differences.ja.md#target-capture-20261222)も参照してください。
+
+この 11 本の各実行記録を掲載しています。
+[kirimasim](../coverage/results/composition-targets-20261222-kirimasim-e7a1e0c8.json),
+[Ghost](../coverage/results/composition-targets-20261222-ghost.json),
+[Xezim](../coverage/results/composition-targets-20261222-xezim-5b13f049.json),
+[Icarus 13.0](../coverage/results/composition-targets-20261222-icarus13.json),
+[Icarus 14.0 devel](../coverage/results/composition-targets-20261222-icarus14-eb2f75a2.json),
+[Verilator 5.054 (1)](../coverage/results/composition-targets-20261222-verilator5.054-seed1.json),
+[Verilator 5.054 (73)](../coverage/results/composition-targets-20261222-verilator5.054-seed73.json).
+
+<a id="macro-values"></a>
+
+## ヘッダー単体の検査
+
+[任意実行のヘッダー検査](../tools/test_svdpi_header_preprocessing.py)では C プリプロセッサで有効なマクロ定義を取得します。仮引数名を正規化し、シフト演算子と分離したトークンを区別します。別の C++20 プログラムでは N を 0 から 32 まで変え、数値を Python と照合します。各 N で 1 ビットずつ立てた値と落とした値、交互の 2 パターン、全 0、全 1 の計 68 語を調べます。32 では取り出し用の 2 マクロだけを調べ、31 では移植用の DPI 試験で省いた符号付きの取り出しも C++20 で確認します。
+
+```sh
+cd tools
+export SVDPI_INCLUDE="$KIRIMASIM_INCLUDE"
+python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing.test_numeric_boundaries
+python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing
+```
+
+[ヘッダー別の結果](../coverage/qualification/svdpi-header-preprocessing-20261222.json)では kirimasim、Verilator 5.054、Ghost のすべてで N と入力の全 2,244 組の数値が一致しました。任意検査全体では、kirimasim は 2 マクロの定義と、既存のインポート・エクスポートの表記検査の `XXTERN` で差が出ます。Verilator の差は `SV_MASK` の定義です。数値がすべて一致しても、これらの差は失敗として記録します。

@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1877 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1880 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -210,6 +210,8 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_signal_types_edge_cases`](../../tests/ch6/test_signal_types_edge_cases.sv) | logic, bit, integer and int variables and assignments between them | 6.11 | Icarus Verilog 13.0 ||
 | [`test_type`](../../tests/ch6/test_type.sv) | Assignments between integral types, real conversion and string conversion methods | 6.11 6.16.9 20.5 | Icarus Verilog 13.0 ||
 | [`test_simple_bit_vector_types_and_packed_equivalents`](../../tests/ch6/test_simple_bit_vector_types_and_packed_equivalents.sv) | The integer types with predefined widths are one-dimensional packed bit vectors \[n-1:0\]; packed structures, packed unions and multidimensional packed arrays are not, but each is equivalent to a simple bit vector type of the same width, state and signing, so it can be passed to a ref argument of that type and converted to and from it | 6.11.1 6.22.2 7.4.1 20.7 13.5.2 | standard only | x/z |
+| [`test_bit_formal_after_modulus`](../../tests/ch6/test_bit_formal_after_modulus.sv) | A remainder passed to a bit input gives the same value in three calling contexts | 6.11.2 11.4.3 10.3 9.2.2.2 13.5.1 | standard only | x/z |
+| [`test_byte_formal_after_division`](../../tests/ch6/test_byte_formal_after_division.sv) | A quotient passed to a byte input loses unknown bits in continuous and procedural calls | 6.11.2 11.4.3 10.3 13.5.1 | standard only | x/z |
 | [`test_ieee_compliance_dimensions_twostate`](../../tests/ch6/test_ieee_compliance_dimensions_twostate.sv) | Compliance Test - $dimensions and 2-state conversion | 6.11.2 7.4.1 8 20.7 | Icarus Verilog 13.0 | x/z |
 | [`test_logic_reg_same_type`](../../tests/ch6/test_logic_reg_same_type.sv) | reg and logic denote the same data type, so type references of reg and logic declarations with the same signing and range compare equal, while bit and a different signing do not | 6.11.2 6.23 6.22.1 | Verilator 5.052 ||
 | [`test_longint_edge_cases`](../../tests/ch6/test_longint_edge_cases.sv) | Longint edge cases | 6.11.2 | Icarus Verilog 13.0 ||
@@ -658,6 +660,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_cast_function`](../../tests/ch6/test_cast_function.sv) | Test for IEEE 1800-2023 §6.24.2: $cast system function | 6.24.2 8.16 | Verilator 5.052 ||
 | [`test_cast_function_and_static_enum_coercion`](../../tests/ch6/test_cast_function_and_static_enum_coercion.sv) | $cast as a function returns int and leaves the destination unchanged on failure, while a static enum cast coerces without checking | 6.24.2 6.24.1 | standard only ||
 | [`test_cast_packed_struct_member`](../../tests/ch6/test_cast_packed_struct_member.sv) | , Section 7.2 - $cast with packed struct member access | 6.24.2 7.2.1 | Verilator 5.052 ||
+| [`test_cast_queue_record_integral_slice`](../../tests/ch6/test_cast_queue_record_integral_slice.sv) | A successful integral dynamic cast writes only the selected slice of a queue record | 6.24.2 6.22.4 7.10 11.5.1 | Verilator 5.054 ||
 | [`test_cast_task_enum_value_runtime_error`](../../tests/ch6/test_cast_task_enum_value_runtime_error.sv) | $cast called as a task with a value computed at run time that is not a member of the destination enumeration gives a run-time error and leaves the destination unchanged | 6.24.2 6.19.3 | Verilator 5.052 ||
 | [`test_ch6_extra_cast_task_runtime_error`](../../tests/ch6/test_ch6_extra_cast_task_runtime_error.sv) | An invalid $cast task call is not rejected at compile time; it reports a runtime error and leaves the destination unchanged | 6.24.2 6.19.3 | Verilator 5.052 ||
 | [`test_class_cast_compatibility_dynamic`](../../tests/ch6/test_class_cast_compatibility_dynamic.sv) | $cast between class handles succeeds only when the object is assignment compatible with the destination | 6.24.2 | Verilator 5.052 ||

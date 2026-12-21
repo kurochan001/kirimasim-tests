@@ -106,8 +106,8 @@
   },
   "ch7/test_queue_record_matrix_row_ref_move": {
    "status": "fail",
-   "reason": "output differs: line 1 is 'moved 2 0', expected 'moved 2 80'",
-   "inputs_sha256": "a750cb1f455cfefdfadcf8122bdf1f159f842a8df7ac461d64abeb94e247b080"
+   "reason": "output differs: line 2 is 'moved 2 0', expected 'moved 2 80'",
+   "inputs_sha256": "152bbb80e7096a326a983afa8c70c90eb06e819cfe8bbcb6b2aa27c3220a2371"
   },
   "ch7/test_queue_whole_array_member_ref": {
    "status": "fail",
@@ -119,7 +119,7 @@
    "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65"
   }
  },
- "generated_at": "2026-12-21T21:40:43.003836+00:00",
+ "generated_at": "2026-12-21T22:40:34.380557+00:00",
  "runner_sha256": "e7016be56e7a130bc6c81b115f32759a2b921b0df6e059b8722811b9730838ec",
  "runner_changed": false,
  "configuration": {}

@@ -1363,3 +1363,8 @@ The README describes only the current state, so the following text of README.md 
   both the legal and illegal examples for a structure member initializer
   and a typed sequence actual. The [division reductions](composition.md#division)
   retain both seeds and check the full quotient and remainder with Python.
+- The [width checker](composition.md#widths) recorded 1,512 assertion
+  observations and 64 one-bit updates per mode. [Eleven more examples](composition.md#targets)
+  exercise the targets from step T and two arithmetic conversions.
+  [Header probes](composition.md#macro-values) check values across 33 widths
+  independently of the preprocessor tests.

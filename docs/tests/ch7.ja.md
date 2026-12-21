@@ -435,7 +435,7 @@
 | [`test_illegal_queue_push_front_result_as_value`](../../tests/ch7/test_illegal_queue_push_front_result_as_value.sv) |キューのメソッド push_front () は void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.10.2.6 |規格のみ|規格違反の設計|
 | [`test_illegal_queue_push_back_result_as_value`](../../tests/ch7/test_illegal_queue_push_back_result_as_value.sv) |キューのメソッド push_back () は void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.10.2.7 |規格のみ|規格違反の設計|
 | [`test_queue_size_wait_after_pop`](../../tests/ch7/test_queue_size_wait_after_pop.sv) |キューサイズの変更は、ポップがキューを空にしたときに待ちを解除します| 7.10.2.7 | Verilator 5.052 ||
-| [`test_queue_record_matrix_row_ref_move`](../../tests/ch7/test_queue_record_matrix_row_ref_move.sv) |キューで別の構造体を挿入・削除しても行全体の参照は元の要素を指す| 7.10.3 13.5.2 7.10.2.3 7.10.2.6 | Verilator 5.054 ||
+| [`test_queue_record_matrix_row_ref_move`](../../tests/ch7/test_queue_record_matrix_row_ref_move.sv) |キューで別の構造体を挿入・削除しても行全体の参照は元の要素を指す| 7.10.3 13.5.2 7.10.2.3 7.10.2.6 |規格のみ||
 | [`test_queue_ref_survives_unrelated_pop`](../../tests/ch7/test_queue_ref_survives_unrelated_pop.sv) |最後のキュー要素をポップすると、最初の要素へのリファレンスが保存されます。| 7.10.3 13.5.2 | Verilator 5.052 ||
 | [`test_queue_reference_persistence`](../../tests/ch7/test_queue_reference_persistence.sv) |タスクが保持するキュー要素へのリファレンスは、他のメソッドがキューを変更したときにその要素に残り、要素が削除されたり、キュー全体が割り当てられたときに時代遅れになります。| 7.10.3 13.5.2 7.10.2 |規格のみ||
 | [`test_queue_whole_array_member_ref`](../../tests/ch7/test_queue_whole_array_member_ref.sv) |配列メンバー全体の参照はキュー内の位置が二度変わっても存続する要素を指す| 7.10.3 13.5.2 7.10.2.6 7.10.2.3 | Verilator 5.054 ||

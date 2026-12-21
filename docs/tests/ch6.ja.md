@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1877本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1880本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -210,6 +210,8 @@
 | [`test_signal_types_edge_cases`](../../tests/ch6/test_signal_types_edge_cases.sv) |変数 logic 、 bit 、 integer 、 int とそれらの間の代入| 6.11 | Icarus Verilog 13.0 ||
 | [`test_type`](../../tests/ch6/test_type.sv) |整数型、実変換、文字列変換法の代入| 6.11 6.16.9 20.5 | Icarus Verilog 13.0 ||
 | [`test_simple_bit_vector_types_and_packed_equivalents`](../../tests/ch6/test_simple_bit_vector_types_and_packed_equivalents.sv) |予め定義された幅のあるintegerのタイプは 一次元のpacked bitのベクトルで \[ n-1 : 0 \]ですpacked つの構造、packed つのユニオン、多次元packed つの配列は、同じ幅、状態、符号の単純なbit つのベクトル型に等価であるが、それらはその型のref引数に渡され、それから変換される。| 6.11.1 6.22.2 7.4.1 20.7 13.5.2 |規格のみ| x/z |
+| [`test_bit_formal_after_modulus`](../../tests/ch6/test_bit_formal_after_modulus.sv) |剰余を bit の入力に渡す三つの呼び出し方で同じ値を得る| 6.11.2 11.4.3 10.3 9.2.2.2 13.5.1 |規格のみ| x/z |
+| [`test_byte_formal_after_division`](../../tests/ch6/test_byte_formal_after_division.sv) |除算結果を byte の入力に渡すと連続代入でも手続き内でも不定ビットがゼロになる| 6.11.2 11.4.3 10.3 13.5.1 |規格のみ| x/z |
 | [`test_ieee_compliance_dimensions_twostate`](../../tests/ch6/test_ieee_compliance_dimensions_twostate.sv) |$dimensions 2 状態変換のコンプライアンステスト| 6.11.2 7.4.1 8 20.7 | Icarus Verilog 13.0 | x/z |
 | [`test_logic_reg_same_type`](../../tests/ch6/test_logic_reg_same_type.sv) |regとlogicは同じデータタイプを表し，同じ署名と範囲を持つregとlogicの宣言のタイプ参照は等しいが，bitと異なる署名は等しくない。| 6.11.2 6.23 6.22.1 | Verilator 5.052 ||
 | [`test_longint_edge_cases`](../../tests/ch6/test_longint_edge_cases.sv) |長辺の場合| 6.11.2 | Icarus Verilog 13.0 ||
@@ -658,6 +660,7 @@
 | [`test_cast_function`](../../tests/ch6/test_cast_function.sv) |IEEE 1800-2023 § 6.24.2 のテスト：$cast のシステム関数| 6.24.2 8.16 | Verilator 5.052 ||
 | [`test_cast_function_and_static_enum_coercion`](../../tests/ch6/test_cast_function_and_static_enum_coercion.sv) |関数としての$castはintを返し、失敗時に目的地を変更しないでおく。一方、静的なenumはチェックを行わずに強制的にキャストします。| 6.24.2 6.24.1 |規格のみ||
 | [`test_cast_packed_struct_member`](../../tests/ch6/test_cast_packed_struct_member.sv) |7.2 - $cast packed 構造要素アクセスを持つセクション| 6.24.2 7.2.1 | Verilator 5.052 ||
+| [`test_cast_queue_record_integral_slice`](../../tests/ch6/test_cast_queue_record_integral_slice.sv) |整数への動的キャストが成功するとキュー内の構造体の選択した部分だけが変わる| 6.24.2 6.22.4 7.10 11.5.1 | Verilator 5.054 ||
 | [`test_cast_task_enum_value_runtime_error`](../../tests/ch6/test_cast_task_enum_value_runtime_error.sv) |実行時に計算した値が宛先の列挙型のメンバーでないとき、タスクとして呼び出した $cast は実行時エラーになり、宛先を変えない| 6.24.2 6.19.3 | Verilator 5.052 ||
 | [`test_ch6_extra_cast_task_runtime_error`](../../tests/ch6/test_ch6_extra_cast_task_runtime_error.sv) |コンパイル時に無効な $cast タスクコールは拒否されません。実行時エラーを報告し、格納先は変更しない| 6.24.2 6.19.3 | Verilator 5.052 ||
 | [`test_class_cast_compatibility_dynamic`](../../tests/ch6/test_class_cast_compatibility_dynamic.sv) |クラスハンドル間の $cast は、オブジェクトが目的地と代入が互換性のある場合のみ成功します。| 6.24.2 | Verilator 5.052 ||

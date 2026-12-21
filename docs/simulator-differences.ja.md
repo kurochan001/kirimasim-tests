@@ -1893,3 +1893,23 @@ Icarus の欄は配列 `a` だけを切り出した結果です。この版で�
 - [test_structure_matrix_member_defaults](../tests/ch7/test_structure_matrix_member_defaults.sv) の 3 セルは、既定値 11、22、23 に対して 0、0、0 でした。[test_associative_matrix_member_missing_update](../tests/ch7/test_associative_matrix_member_missing_update.sv) の最初の増加後は、期待値 12、23、23 に対して 0、1、0 でした。タグはどちらも 7 です（§7.2.2、§7.8.7）。
 - [test_pattern_associative_records_array_members](../tests/ch21/test_pattern_associative_records_array_members.sv) と [test_pattern_associative_records_matrix_members](../tests/ch21/test_pattern_associative_records_matrix_members.sv) は `%p` でフィールド名を確認できました。§21.2.1.6 に基づいて調べた有効な列挙名はどちらの組もそろいませんでした。空白と短縮書式 `%0p` の表記は固定していません。
 - [test_svdpi_h_mask_expansion_only](../tests/ch35/test_svdpi_h_mask_expansion_only.sv) は `SV_MASK` のトークンの差を検出します。ヘッダーは符号なしの 16 進定数を使っています（H.10.1.2、I.3）。独立した[数値テスト](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv)は検査した境界で一致しました。
+
+<a id="target-capture-20261222"></a>
+
+## 2026-12-22 — 入力の変換と書き込み先の確定
+
+ローカル比較で見つかったシード 20300002522 と 20300003545 を、2 値型の入力を取る関数の呼び出しに縮小しました（§6.11.2、§13.5.1）。Icarus Verilog 13.0 と 14.0 devel `eb2f75a2` の [test_byte_formal_after_division](../tests/ch6/test_byte_formal_after_division.sv) では、除数が X/Z を含む場合とゼロの場合に連続代入内の呼び出しで全ビットが X のままです。手続き内で同じ呼び出しをするとゼロになり、商を運ぶワイヤを手続き内の呼び出しに渡したときもゼロです。[test_bit_formal_after_modulus](../tests/ch6/test_bit_formal_after_modulus.sv) でもゼロによる剰余演算で同じ差が出ます。連続代入では X、`always_comb` と手続き内ではゼロになります。前後に既知の入力を与えて出力の固定と区別しています。
+
+Verilator 5.054 は初期化シード 1 と 73 で次の結果になりました。
+
+- [test_nba_instance_part_rebind](../tests/ch10/test_nba_instance_part_rebind.sv) は 2 番目のオブジェクトのビット 66 から 62 を変更しました。予約時に選んだ対象は最初のオブジェクトです（§10.4.2）。
+- [test_nba_virtual_interface_concat_rebind](../tests/ch10/test_nba_virtual_interface_concat_rebind.sv) と [test_nba_virtual_interface_fixed_parts_rebind](../tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv) はともに `after 01 80 a2 3d` と表示しました。予約時のハンドルに従うと `after a1 8d 12 34` になります（§10.4.2、§25.9）。
+- スコープ乱数化の引数に[配列要素](../tests/ch18/test_illegal_scope_randomize_array_element.sv)と[クラスのプロパティ](../tests/ch18/test_illegal_scope_randomize_instance_property.sv)を直接渡すと受理し、[構造体メンバー](../tests/ch18/test_illegal_scope_randomize_record_member.sv)は拒否しました。§18.12 の文法でこのリストに指定できるのは変数識別子です。
+
+<a id="queue-row-20261222"></a>
+
+## 2026-12-22 — キューから別の要素を削除した後の行参照
+
+[test_queue_record_matrix_row_ref_move](../tests/ch7/test_queue_record_matrix_row_ref_move.sv) ではタスクが末尾の構造体の行を参照します。呼び出し側が先頭にガードを挿入し、対象の直前にある別の構造体を削除します。対象が存続するので、どちらの操作でも参照が有効です（§7.10.3）。タスクの待機中に呼び出し側が 81 を書き、タスクが 81 を読み、削除後に 99 を書きます。最後に読む値は 99 です。
+
+対象の前に 1 要素置いたとき、Verilator 5.054 はローカルの macOS で 99 を返し、[Ubuntu 24.04 の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/50912629774/job/157160938948)では 81 が残りました。前に 2、3、4 要素置いた個別の試験では macOS でもシード 1、73 の両方で 81 が残りました。回帰テストでは前に 1 要素と 2 要素を置く場合を調べます。どちらも規格を根拠に期待値 99 を維持し、[比較表](composition.ja.md#focused)から参照できるローカルの実行記録に不一致を残します。

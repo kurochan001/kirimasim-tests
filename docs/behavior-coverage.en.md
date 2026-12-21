@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.97%, and execution coverage across all environments is 89.90%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.98%, and execution coverage across all environments is 89.90%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -47,13 +47,20 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T21:40:43.047790+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T21:41:41.125754+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T21:40:41.584850+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T21:40:42.568952+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:42:34.610945+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:44:11.033003+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T21:40:43.003836+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:02:32.723659+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:02:32.782798+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:02:32.735289+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:03:51.392872+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:05:06.687633+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `composition-targets-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:02:32.697630+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -10479,6 +10486,8 @@ Normative role: `mandatory`。
 - [test_gen_wide_values_w129.sv](../tests/gen/ch6/test_gen_wide_values_w129.sv): Reviewed wide_paths.values_case and its bit-mask model against 6.11.2/10.7. This emitted body and every expected line match the reviewed template exactly. Known negative and x sign bits, unsigned top-one values, x/z-to-zero conversion and truncation have separate checked hex outputs; values span 63,64,65,127,128,129,200-bit families. This link observes the named conversion property.
 - [test_gen_wide_values_w200.sv](../tests/gen/ch6/test_gen_wide_values_w200.sv): Reviewed wide_paths.values_case and its bit-mask model against 6.11.2/10.7. This emitted body and every expected line match the reviewed template exactly. Known negative and x sign bits, unsigned top-one values, x/z-to-zero conversion and truncation have separate checked hex outputs; values span 63,64,65,127,128,129,200-bit families. This link observes the named conversion property.
 - [test_dynamic_array_new_size_converts_xz_bits_to_zero.sv](../tests/ch7/test_dynamic_array_new_size_converts_xz_bits_to_zero.sv): Put unknown and high-impedance bits in the sign and low positions and compare the element counts from implicit two-state conversion and an explicit cast.
+- [test_byte_formal_after_division.sv](../tests/ch6/test_byte_formal_after_division.sv): The raw quotient is unknown twice. Each call through the byte formal converts it to zero.
+- [test_bit_formal_after_modulus.sv](../tests/ch6/test_bit_formal_after_modulus.sv): The bit input receives zero after modulus by zero in each of the three contexts.
 
 ### SV2023-6.11.2-EXTRACT-LOGIC-REG-TYPE-IDENTITY
 
@@ -15403,6 +15412,7 @@ Normative role: `mandatory`。
 - [test_cast_dynamic_array.sv](../tests/ch6/test_cast_dynamic_array.sv): Checks success status exactly one and replacement of a class handle stored in a dynamic array element; also checks indexed expression, queue element and class-member array destinations.
 - [test_cast_packed_struct_member.sv](../tests/ch6/test_cast_packed_struct_member.sv): Checks the packed field destination is updated and printed success code is exactly one; the other field checks establish the selected destination, not a copy, is changed.
 - [test_enum_explicit_cast_and_failed_dynamic_cast.sv](../tests/ch6/test_enum_explicit_cast_and_failed_dynamic_cast.sv): Member3 returns exactly one and replaces the enum destination with LOW encoding3.
+- [test_cast_queue_record_integral_slice.sv](../tests/ch6/test_cast_queue_record_integral_slice.sv): A successful cast returns one and changes only the upper nibble of the selected queue record.
 
 ### SV2023-6.24.2-EXTRACT-SINGULAR-CAST-COMPATIBILITY
 
@@ -19314,7 +19324,7 @@ Normative role: `mandatory`。
 
 - [test_queue_ref_survives_unrelated_pop.sv](../tests/ch7/test_queue_ref_survives_unrelated_pop.sv): The reference to the original first element survives a pop of a different element and insertion before it; later delayed write reaches the same element after its index changes.
 - [test_queue_reference_persistence.sv](../tests/ch7/test_queue_reference_persistence.sv): Delayed ref writes distinguish a surviving element after push_front, an element removed by delete, and a second element whose reference becomes outdated after whole-queue concatenation assignment. Task-local outdated values remain accessible but do not update the current queue.
-- [test_queue_record_matrix_row_ref_move.sv](../tests/ch7/test_queue_record_matrix_row_ref_move.sv): Insertion moves the selected element to index 2. A write there is visible to the task. After deletion of a different element the last task write reaches index 1.
+- [test_queue_record_matrix_row_ref_move.sv](../tests/ch7/test_queue_record_matrix_row_ref_move.sv): After an insertion and a deletion before the target, the reference must still write 99 to the same row at both queue positions.
 
 ### SV2023-7.10.3-EXTRACT-WHOLE-ASSIGNMENT-REFERENCE
 
@@ -26418,6 +26428,9 @@ Normative role: `mandatory`。
 - [test_nba_overlapping_wide_selects_capture_targets_and_keep_order.sv](../tests/ch10/test_nba_overlapping_wide_selects_capture_targets_and_keep_order.sv): Verify that each scheduled slice captures the base and value present before the shared locals are reassigned.
 - [test_nba_array_struct_slices_capture_row_base_and_value.sv](../tests/ch10/test_nba_array_struct_slices_capture_row_base_and_value.sv): Capture the row, member offset and replacement at each scheduled write, even as the process reuses all three locals.
 - [test_nba_concatenated_slices_keep_rhs_alignment_at_boundaries.sv](../tests/ch10/test_nba_concatenated_slices_keep_rhs_alignment_at_boundaries.sv): Capture both array locations, each slice base, and the full concatenation value when scheduling the assignment.
+- [test_nba_instance_part_rebind.sv](../tests/ch10/test_nba_instance_part_rebind.sv): A delayed part write reaches the original object at the captured offset and preserves both guard bits.
+- [test_nba_virtual_interface_concat_rebind.sv](../tests/ch10/test_nba_virtual_interface_concat_rebind.sv): The two selected destinations of the first interface receive separate nibbles and the second interface stays intact.
+- [test_nba_virtual_interface_fixed_parts_rebind.sv](../tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv): The delayed update through the captured handle changes both fixed slices in the first instance.
 
 ### SV2023-10.4.2-EXTRACT-NBA-TRIGGERED-WORK
 
@@ -36609,6 +36622,7 @@ Acceptance criterion: Caller/callee ref accesses share storage and observe each 
 Normative role: `mandatory`。
 
 - [test_sched_subroutine_copy_out.sv](../tests/ch4/test_sched_subroutine_copy_out.sv): bump_ref changes actual z3 to33 before a two-unit suspension. Another process sees33 at1 while the task is still active; output x remains1. A value-copy/inout implementation would still show z3.
+- [test_ref_class_property_rebind_wait.sv](../tests/ch13/test_ref_class_property_rebind_wait.sv): Caller and task both observe edits before return and changing the handle leaves the original alias intact.
 
 ### SV2023-13.5.2-EXTRACT-REF-NO-COPY
 
@@ -49864,6 +49878,7 @@ Acceptance criterion: \[std::\]randomize(variable list) \[with block\] randomize
 Normative role: `definition`。
 
 - [test_std_randomize_task_locals.sv](../tests/ch18/test_std_randomize_task_locals.sv): Enumerates the local and module variables of the automatic task and generates the unpacked array, and maintains the non-enumerated state.
+- [test_scope_randomize_identifier_then_array_write.sv](../tests/ch18/test_scope_randomize_identifier_then_array_write.sv): The scope call solves the single constrained index and the following assignment changes only the middle element.
 
 ### SV2023-18.12-EXTRACT-SCOPE-RESULT
 

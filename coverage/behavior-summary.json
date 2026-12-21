@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "73a15ba0513655ce69c92c2e1b7352dfa929708e73d09d6a91d26f8c467e2ba5",
+  "registry_sha256": "8accffdf76a4e037ac031bed0f7da8e560a3ac691c2b70bdba38cd39a2323c7f",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -29,9 +29,9 @@
   "extraction_progress_percent": 99.88256018790369,
   "unmapped": 5,
   "executed": 11087,
-  "executed_reproducible": 3572,
+  "executed_reproducible": 3574,
   "executed_simulated": 10794,
-  "executed_reproducible_simulated": 3279,
+  "executed_reproducible_simulated": 3281,
   "whole_standard_percent": null,
   "whole_standard_executed_percent": null,
   "registered_percent": 99.95945507622446,
@@ -44,7 +44,7 @@
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 28.965293545248134,
+  "provisional_execution_reproducible_percent": 28.981511514758353,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
@@ -54,9 +54,9 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23153,
-    "linked_test_files": 7465,
-    "unlinked_test_files": 15688
+    "suite_test_files": 23164,
+    "linked_test_files": 7473,
+    "unlinked_test_files": 15691
   },
   "collective_requirement_count": 881,
   "requirement_status_counts": {
@@ -132,10 +132,10 @@
       "registered": 720,
       "mapped": 720,
       "executed": 644,
-      "executed_reproducible": 327,
+      "executed_reproducible": 328,
       "design_percent": 100.0,
       "execution_percent": 89.44444444444444,
-      "execution_reproducible_percent": 45.416666666666664,
+      "execution_reproducible_percent": 45.55555555555556,
       "interpretation_pending": 0
     },
     {
@@ -144,10 +144,10 @@
       "registered": 347,
       "mapped": 347,
       "executed": 284,
-      "executed_reproducible": 73,
+      "executed_reproducible": 72,
       "design_percent": 100.0,
       "execution_percent": 81.84438040345822,
-      "execution_reproducible_percent": 21.037463976945244,
+      "execution_reproducible_percent": 20.7492795389049,
       "interpretation_pending": 0
     },
     {
@@ -216,10 +216,10 @@
       "registered": 124,
       "mapped": 124,
       "executed": 94,
-      "executed_reproducible": 40,
+      "executed_reproducible": 41,
       "design_percent": 100.0,
       "execution_percent": 75.80645161290323,
-      "execution_reproducible_percent": 32.25806451612903,
+      "execution_reproducible_percent": 33.064516129032256,
       "interpretation_pending": 0
     },
     {
@@ -276,10 +276,10 @@
       "registered": 323,
       "mapped": 323,
       "executed": 259,
-      "executed_reproducible": 4,
+      "executed_reproducible": 5,
       "design_percent": 100.0,
       "execution_percent": 80.18575851393189,
-      "execution_reproducible_percent": 1.238390092879257,
+      "execution_reproducible_percent": 1.5479876160990713,
       "interpretation_pending": 0
     },
     {
@@ -1078,7 +1078,7 @@
         "file": "composition-20261222-ghost.json",
         "simulator": "ghost",
         "version": "private build 4a50bec71229",
-        "generated_at": "2026-12-21T21:40:43.047790+00:00",
+        "generated_at": "2026-12-21T22:40:34.177308+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
           "SV2023-11.4.3-EXTRACT-DIV",
@@ -1119,7 +1119,7 @@
         "file": "composition-20261222-icarus13.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
-        "generated_at": "2026-12-21T21:41:41.125754+00:00",
+        "generated_at": "2026-12-21T22:41:31.807640+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS"
         ],
@@ -1140,7 +1140,7 @@
         "file": "composition-20261222-icarus14-eb2f75a2.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 14.0 (devel) (eb2f75a)",
-        "generated_at": "2026-12-21T21:40:41.584850+00:00",
+        "generated_at": "2026-12-21T22:40:32.501150+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
           "SV2023-11.4.3-EXTRACT-DIV",
@@ -1163,7 +1163,7 @@
         "file": "composition-20261222-kirimasim-e7a1e0c8.json",
         "simulator": "kirimasim",
         "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
-        "generated_at": "2026-12-21T21:40:42.568952+00:00",
+        "generated_at": "2026-12-21T22:40:33.726165+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
           "SV2023-11.4.3-EXTRACT-DIV",
@@ -1190,7 +1190,7 @@
         "file": "composition-20261222-verilator5.054-seed1.json",
         "simulator": "verilator",
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
-        "generated_at": "2026-12-21T21:42:34.610945+00:00",
+        "generated_at": "2026-12-21T22:42:37.726995+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
           "SV2023-11.4.3-EXTRACT-DIV",
@@ -1198,7 +1198,6 @@
           "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
           "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
           "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
-          "SV2023-7.10.3-EXTRACT-METHOD-SURVIVOR-REFERENCE",
           "SV2023-H.10.1.2-EXTRACT-SIGNED-TEXT",
           "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
           "SV2023-H.11-EXTRACT-NORMALIZATION",
@@ -1212,9 +1211,9 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 17,
+          "pass": 16,
           "fail": 0,
-          "known": 11,
+          "known": 12,
           "unsupported": 0,
           "unreviewed_oracle": 1,
           "stale": 0,
@@ -1227,7 +1226,7 @@
         "file": "composition-20261222-verilator5.054-seed73.json",
         "simulator": "verilator",
         "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
-        "generated_at": "2026-12-21T21:44:11.033003+00:00",
+        "generated_at": "2026-12-21T22:44:27.533637+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
           "SV2023-11.4.3-EXTRACT-DIV",
@@ -1235,7 +1234,6 @@
           "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
           "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
           "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
-          "SV2023-7.10.3-EXTRACT-METHOD-SURVIVOR-REFERENCE",
           "SV2023-H.10.1.2-EXTRACT-SIGNED-TEXT",
           "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
           "SV2023-H.11-EXTRACT-NORMALIZATION",
@@ -1249,9 +1247,9 @@
         ],
         "stale_links": 0,
         "status_counts": {
-          "pass": 17,
+          "pass": 16,
           "fail": 0,
-          "known": 11,
+          "known": 12,
           "unsupported": 0,
           "unreviewed_oracle": 1,
           "stale": 0,
@@ -1264,7 +1262,7 @@
         "file": "composition-20261222-xezim-5b13f049.json",
         "simulator": "xezim",
         "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
-        "generated_at": "2026-12-21T21:40:43.003836+00:00",
+        "generated_at": "2026-12-21T22:40:34.380557+00:00",
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
           "SV2023-11.4.3-EXTRACT-DIV",
@@ -1286,6 +1284,168 @@
           "unreviewed_oracle": 1,
           "stale": 0,
           "not_run": 12297,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 4a50bec71229",
+        "generated_at": "2026-12-21T22:02:32.822914+00:00",
+        "executed": [
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 1,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-21T22:02:32.723659+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 5,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-icarus14-eb2f75a2.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 14.0 (devel) (eb2f75a)",
+        "generated_at": "2026-12-21T22:02:32.782798+00:00",
+        "executed": [
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-kirimasim-e7a1e0c8.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-21T22:02:32.735289+00:00",
+        "executed": [
+          "SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE",
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 5,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-21T22:03:51.392872+00:00",
+        "executed": [
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 1,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-21T22:05:06.687633+00:00",
+        "executed": [
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 1,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-targets-20261222-xezim-5b13f049.json",
+        "simulator": "xezim",
+        "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+        "generated_at": "2026-12-21T22:02:32.697630+00:00",
+        "executed": [
+          "SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE",
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 5,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
           "unmapped": 0,
           "interpretation_pending": 5
         }

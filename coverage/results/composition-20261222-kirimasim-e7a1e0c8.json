@@ -109,7 +109,7 @@
   "ch7/test_queue_record_matrix_row_ref_move": {
    "status": "unsupported",
    "reason": "container of unpacked structures with array members of this type (not implemented yet)",
-   "inputs_sha256": "a750cb1f455cfefdfadcf8122bdf1f159f842a8df7ac461d64abeb94e247b080"
+   "inputs_sha256": "152bbb80e7096a326a983afa8c70c90eb06e819cfe8bbcb6b2aa27c3220a2371"
   },
   "ch7/test_queue_whole_array_member_ref": {
    "status": "unsupported",
@@ -121,7 +121,7 @@
    "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65"
   }
  },
- "generated_at": "2026-12-21T21:40:42.568952+00:00",
+ "generated_at": "2026-12-21T22:40:33.726165+00:00",
  "runner_sha256": "138fd5ff81da12f75777d6ec2e329fea3f72692e3690effc8b5d3816d2fd19c4",
  "runner_changed": false,
  "configuration": {

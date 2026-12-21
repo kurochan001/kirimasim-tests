@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23153 |
+| Tests | 23164 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -28,8 +28,8 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | --- | ---: |
 | both releases | 1836 |
 | Icarus Verilog 13.0 only | 8735 |
-| Verilator 5.052 or 5.054 only | 3647 |
-| standard only | 8935 |
+| Verilator 5.052 or 5.054 only | 3650 |
+| standard only | 8943 |
 
 <a id="章別"></a>
 
@@ -40,19 +40,19 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
-| 6 | Data types | 1877 | 76 | 24.7 | 0 | 826 |
-| 7 | Aggregate data types | 2571 | 49 | 52.5 | 0 | 1460 |
+| 6 | Data types | 1880 | 76 | 24.7 | 0 | 828 |
+| 7 | Aggregate data types | 2571 | 49 | 52.5 | 0 | 1461 |
 | 8 | Classes | 648 | 43 | 15.1 | 0 | 277 |
 | 9 | Processes | 775 | 25 | 31.0 | 0 | 83 |
-| 10 | Assignment statements | 1350 | 18 | 75.0 | 0 | 583 |
+| 10 | Assignment statements | 1353 | 18 | 75.2 | 0 | 586 |
 | 11 | Operators and expressions | 3772 | 42 | 89.8 | 0 | 1173 |
 | 12 | Procedural programming statements | 440 | 20 | 22.0 | 0 | 142 |
-| 13 | Tasks and functions (subroutines) | 812 | 15 | 54.1 | 0 | 178 |
+| 13 | Tasks and functions (subroutines) | 813 | 15 | 54.2 | 0 | 178 |
 | 14 | Clocking blocks | 205 | 15 | 13.7 | 0 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 21 | 10.4 | 0 | 146 |
 | 16 | Assertions | 890 | 69 | 12.9 | 0 | 728 |
 | 17 | Checkers | 142 | 11 | 12.9 | 0 | 93 |
-| 18 | Constrained random value generation | 303 | 44 | 6.9 | 0 | 160 |
+| 18 | Constrained random value generation | 307 | 44 | 7.0 | 0 | 162 |
 | 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
 | 20 | Utility system tasks and system functions | 1091 | 32 | 34.1 | 0 | 375 |
 | 21 | Input/output system tasks and system functions | 1296 | 48 | 27.0 | 0 | 344 |

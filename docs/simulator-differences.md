@@ -1950,3 +1950,53 @@ The following Verilator 5.054 results held with seeds 1 and 73.
   hexadecimal literal (H.10.1.2, I.3). The independent
   [numeric test](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv)
   matches at the tested boundaries.
+
+<a id="target-capture-20261222"></a>
+
+## 2026-12-22 — Input conversion and target capture
+
+Seeds 20300002522 and 20300003545 from the local comparison reduced to
+calls of a function with a two-state input (§6.11.2, §13.5.1). In Icarus
+Verilog 13.0 and 14.0 devel `eb2f75a2`,
+[test_byte_formal_after_division](../tests/ch6/test_byte_formal_after_division.sv)
+keeps all X bits in the continuous call when the divisor contains X/Z or
+is zero. The same call made procedurally gives zero, as does passing a
+wire carrying the quotient to a procedural call.
+[test_bit_formal_after_modulus](../tests/ch6/test_bit_formal_after_modulus.sv)
+shows the same difference for a zero divisor. The continuous call gives
+X. Both `always_comb` and the procedural call give zero. Known inputs
+before or after these events distinguish the conversion from a stuck output.
+
+Verilator 5.054 gave the following results with initialization seeds 1 and 73.
+
+- [test_nba_instance_part_rebind](../tests/ch10/test_nba_instance_part_rebind.sv)
+  changed bits 66 through 62 on the second object. The first object was
+  selected at the time of scheduling (§10.4.2).
+- [test_nba_virtual_interface_concat_rebind](../tests/ch10/test_nba_virtual_interface_concat_rebind.sv)
+  and [test_nba_virtual_interface_fixed_parts_rebind](../tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv)
+  both printed `after 01 80 a2 3d`. The captured handle should have
+  produced `after a1 8d 12 34` (§10.4.2, §25.9).
+- It accepted a direct [array element](../tests/ch18/test_illegal_scope_randomize_array_element.sv)
+  and [class property](../tests/ch18/test_illegal_scope_randomize_instance_property.sv)
+  as arguments of scope randomization. It rejected a direct
+  [record member](../tests/ch18/test_illegal_scope_randomize_record_member.sv).
+  The grammar in §18.12 allows variable identifiers in this list.
+
+<a id="queue-row-20261222"></a>
+
+## 2026-12-22 — A queue row after erasing a different record
+
+In [test_queue_record_matrix_row_ref_move](../tests/ch7/test_queue_record_matrix_row_ref_move.sv),
+the task holds a reference to a row of the last record. The caller inserts
+a guard at the front and removes the record immediately before the target.
+Both methods must preserve the reference because the target survives
+(§7.10.3). The caller writes 81 while the task is waiting. The task sees
+81 and writes 99 after the deletion. The final read must see 99.
+
+With one earlier record, Verilator 5.054 produced 99 locally on macOS.
+[The Ubuntu 24.04 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/50912629774/job/157160938948)
+left 81. Separate probes with two, three or four earlier records also
+left 81 on macOS with seeds 1 and 73. The regression now exercises one
+and two earlier records. We keep 99 for both and use the standard as the
+oracle. The linked local runs in the [comparison table](composition.md#focused)
+record the mismatch.

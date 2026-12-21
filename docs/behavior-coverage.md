@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.97%、全環境での実行確認 89.90%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.98%、全環境での実行確認 89.90%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -47,13 +47,20 @@
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T21:40:43.047790+00:00` / 21/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T21:41:41.125754+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T21:40:41.584850+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T21:40:42.568952+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:42:34.610945+00:00` / 17/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:44:11.033003+00:00` / 17/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T21:40:43.003836+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:02:32.723659+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:02:32.782798+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:02:32.735289+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:03:51.392872+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:05:06.687633+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `composition-targets-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:02:32.697630+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -10479,6 +10486,8 @@ logic , reg , integerとintegerは名前付けられた四状態型である。2
 - [test_gen_wide_values_w129.sv](../tests/gen/ch6/test_gen_wide_values_w129.sv) ： wide_paths.values_caseとそのbitマスクモデルを 6.11.2/10.7と比較しました放出された物体と予想される全ての線は，検討したテンプレートと正確に一致する。既知の負のビットとxの符号ビット，符号なしのトップ1値，x／zから0への変換と切り離しは，別々のチェックされたヘクサ出力を持つ。値は 63,64,65,127,128,129,200 - bit ファミリーをスパンします。このリンクは，名付けられた変換特性を遵守する。
 - [test_gen_wide_values_w200.sv](../tests/gen/ch6/test_gen_wide_values_w200.sv) ： wide_paths.values_caseとそのbitマスクモデルを 6.11.2/10.7と比較しました放出された物体と予想される全ての線は，検討したテンプレートと正確に一致する。既知の負のビットとxの符号ビット，符号なしのトップ1値，x／zから0への変換と切り離しは，別々のチェックされたヘクサ出力を持つ。値は 63,64,65,127,128,129,200 - bit ファミリーをスパンします。このリンクは，名付けられた変換特性を遵守する。
 - [test_dynamic_array_new_size_converts_xz_bits_to_zero.sv](../tests/ch7/test_dynamic_array_new_size_converts_xz_bits_to_zero.sv): サイズの符号位置と下位桁に不定値と高インピーダンスを置き、暗黙の二値化で得た要素数を明示変換と照合する。
+- [test_byte_formal_after_division.sv](../tests/ch6/test_byte_formal_after_division.sv) で商が 2 度不定値になる。byte の仮引数を通すとすべての呼び出しでゼロになる。
+- [test_bit_formal_after_modulus.sv](../tests/ch6/test_bit_formal_after_modulus.sv) の三つの呼び出し方で、ゼロによる剰余演算の後に bit の入力がゼロを受け取る。
 
 ### SV2023-6.11.2-EXTRACT-LOGIC-REG-TYPE-IDENTITY
 
@@ -15403,6 +15412,7 @@ $cast関数は、成功時に格納先を更新し、1を返す。
 - [test_cast_dynamic_array.sv](../tests/ch6/test_cast_dynamic_array.sv)：成功ステータスが厳密に1であることと、動的配列要素に格納したクラスハンドルの置換を検査する。添字付きの式、キュー要素、およびクラスメンバーの配列を格納先とする場合も検査する。
 - [test_cast_packed_struct_member.sv](../tests/ch6/test_cast_packed_struct_member.sv): packed フィールドの目的地が更新され、印刷された成功コードが正確に一つであることをチェックします。選択した場所が変更される コピーではなく
 - [test_enum_explicit_cast_and_failed_dynamic_cast.sv](../tests/ch6/test_enum_explicit_cast_and_failed_dynamic_cast.sv) : Member3は正確に1を返し 目的地enumをLOW encoding3に置き換えます
+- [test_cast_queue_record_integral_slice.sv](../tests/ch6/test_cast_queue_record_integral_slice.sv) でキャストが 1 を返し、選択したキュー要素の上位 4 ビットだけが変わる。
 
 ### SV2023-6.24.2-EXTRACT-SINGULAR-CAST-COMPATIBILITY
 
@@ -19314,7 +19324,7 @@ unpacked 整数値連結代入を通してキューを挿入すると、元の�
 
 - [test_queue_ref_survives_unrelated_pop.sv](../tests/ch7/test_queue_ref_survives_unrelated_pop.sv)：元の最初の要素へのリファレンスは、他の要素のポップとその前の挿入を生き延びる。後の遅延書き込みはインデックスが変更された後に同じ要素に到達します。
 - [test_queue_reference_persistence.sv](../tests/ch7/test_queue_reference_persistence.sv)：push_front 後の生存要素，削除によって削除された要素，全キュー連結代入後に参照が古い二番目の要素を識別する遅延型リファレンス書き込み。タスクローカルの古い値はアクセス可能ですが、現在のキューは更新されません。
-- [test_queue_record_matrix_row_ref_move.sv](../tests/ch7/test_queue_record_matrix_row_ref_move.sv) では挿入により選択した要素の添字が 2 に移る。移動先への書き込みがタスクから見える。別の要素の削除後、タスクの最後の書き込みは添字 1 の要素に届く。
+- [test_queue_record_matrix_row_ref_move.sv](../tests/ch7/test_queue_record_matrix_row_ref_move.sv) では対象より前に要素を挿入してから別の要素を削除し、キュー内のどちらの位置でも同じ行に 99 を書き込めることを確認する。
 
 ### SV2023-7.10.3-EXTRACT-WHOLE-ASSIGNMENT-REFERENCE
 
@@ -26418,6 +26428,9 @@ variable_lvalue\<=オプション遅延またはイベント制御表現を使�
 - [test_nba_overlapping_wide_selects_capture_targets_and_keep_order.sv](../tests/ch10/test_nba_overlapping_wide_selects_capture_targets_and_keep_order.sv): 一つのローカル変数に順に入れた基点と値を、各部分代入が予約時に取り込むことを検査する。
 - [test_nba_array_struct_slices_capture_row_base_and_value.sv](../tests/ch10/test_nba_array_struct_slices_capture_row_base_and_value.sv): 一つの過程で配列の行、メンバー内の基点、書き込む値を順に変更しても、各予約がその時点の値を取り込むことを検査する。
 - [test_nba_concatenated_slices_keep_rhs_alignment_at_boundaries.sv](../tests/ch10/test_nba_concatenated_slices_keep_rhs_alignment_at_boundaries.sv): 二つの対象に異なる行と基点を使う連結代入で、すべての添字と右辺を予約時に取り込むことを確認する。
+- [test_nba_instance_part_rebind.sv](../tests/ch10/test_nba_instance_part_rebind.sv) で遅延付きの部分書き込みが予約時のオブジェクトとオフセットに届き、両端のガードビットが保たれる。
+- [test_nba_virtual_interface_concat_rebind.sv](../tests/ch10/test_nba_virtual_interface_concat_rebind.sv) で最初のインターフェースの二つの選択先が 4 ビットずつ受け取り、もう一つのインターフェースは変化しない。
+- [test_nba_virtual_interface_fixed_parts_rebind.sv](../tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv) で予約時のハンドルを通して遅延更新が最初のインスタンスの二つの固定スライスを書き換える。
 
 ### SV2023-10.4.2-EXTRACT-NBA-TRIGGERED-WORK
 
@@ -36609,6 +36622,7 @@ ref actual は等価型を持たなければなりません。キャスティン
 規定の性質: `mandatory`。
 
 - [test_sched_subroutine_copy_out.sv](../tests/ch4/test_sched_subroutine_copy_out.sv)時bump_ref分変更時点で実際のz3 to33時前に2ユニットの停止が行われていた。プロセスの終了時に他のプロセスが sees33 at1 を実行する。出力 xremains1 を返します。値コピー/入力実装でも z3 を出力する。
+- [test_ref_class_property_rebind_wait.sv](../tests/ch13/test_ref_class_property_rebind_wait.sv) で呼び出し側とタスクの両方が復帰前の更新を観測し、ハンドルを切り替えても元の参照は保たれる。
 
 ### SV2023-13.5.2-EXTRACT-REF-NO-COPY
 
@@ -49864,6 +49878,7 @@ randomize(null) は一時的にオブジェクトのすべてのプロパティ�
 規定の性質: `definition`。
 
 - [test_std_randomize_task_locals.sv](../tests/ch18/test_std_randomize_task_locals.sv): automatic taskの局所・module変数・unpacked配列を列挙して実生成し、非列挙stateを保持。
+- [test_scope_randomize_identifier_then_array_write.sv](../tests/ch18/test_scope_randomize_identifier_then_array_write.sv) でスコープ乱数化が制約された添字を求め、次の代入で中央の要素だけを変更する。
 
 ### SV2023-18.12-EXTRACT-SCOPE-RESULT
 

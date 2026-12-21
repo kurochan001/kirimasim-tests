@@ -1,0 +1,62 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 14.0 (devel) (eb2f75a)",
+ "tests": {
+  "ch10/test_nba_instance_part_rebind": {
+   "status": "known",
+   "reason": "compile failed: tests/ch10/test_nba_instance_part_rebind.sv:37: error: Index expressions don't apply to this type of property.",
+   "inputs_sha256": "cdb9b8ded37c3745d05bb74baa124f48252ce58cdf32f10668439cb3e0302e71"
+  },
+  "ch10/test_nba_virtual_interface_concat_rebind": {
+   "status": "known",
+   "reason": "compile failed: tests/ch10/test_nba_virtual_interface_concat_rebind.sv:38: sorry: A member of a virtual interface can only be written by a procedural assignment (link.high[base+:'sd4]).",
+   "inputs_sha256": "6cd7b40c51ff3dee123f392e51338dbd0751186fa46ec53c8d35a8e33aac66eb"
+  },
+  "ch10/test_nba_virtual_interface_fixed_parts_rebind": {
+   "status": "known",
+   "reason": "compile failed: tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv:36: sorry: A member of a virtual interface can only be written by a procedural assignment (link.high['sd7:'sd4]).",
+   "inputs_sha256": "3e3d8563e94acfc529c295db38ff7e3c6c51c4a0df0c3e338db363d78e7e1329"
+  },
+  "ch13/test_ref_class_property_rebind_wait": {
+   "status": "pass",
+   "inputs_sha256": "25c5dddf7e6a549e51183fd14b4d870a00402d1a39e871f22eada3defb63cf56"
+  },
+  "ch18/test_illegal_scope_randomize_array_element": {
+   "status": "pass",
+   "inputs_sha256": "cf15b9fb03d62c09e999c4312e3ec75147dec0d40e547e5715e8795a52070858"
+  },
+  "ch18/test_illegal_scope_randomize_instance_property": {
+   "status": "pass",
+   "inputs_sha256": "302cfb8a286072f1bdb9d1d4e9d3ad80eb4ce62b07cb92246b7c6417b7d93c81"
+  },
+  "ch18/test_illegal_scope_randomize_record_member": {
+   "status": "pass",
+   "inputs_sha256": "f94193834d5b8d27a1113aa5d834c062845d2750ed6105ba745a0be60500a17e"
+  },
+  "ch18/test_scope_randomize_identifier_then_array_write": {
+   "status": "known",
+   "reason": "compile failed: tests/ch18/test_scope_randomize_identifier_then_array_write.sv:24: syntax error",
+   "inputs_sha256": "333389aa3a31824b8992c8ec682dd90c327d6d5d45732d6a01790666311f0df2"
+  },
+  "ch6/test_bit_formal_after_modulus": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'x 0 0', expected '0 0 0'",
+   "inputs_sha256": "4a6981c38e8c17876bc28b908fcefe606c76a6ff1558819ef03fd819cbb3cd39"
+  },
+  "ch6/test_byte_formal_after_division": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'xxxxxxxx xxxxxxxx 00000000 00000000', expected 'xxxxxxxx 00000000 00000000 00000000'",
+   "inputs_sha256": "7b4f615916175c44f6bcfc4c20b798b4fef3d142d679a3bf7e4b0efb3b2cea45"
+  },
+  "ch6/test_cast_queue_record_integral_slice": {
+   "status": "known",
+   "reason": "compile failed: tests/ch6/test_cast_queue_record_integral_slice.sv:20: sorry: Unpacked structs not supported.",
+   "inputs_sha256": "36c514804fcfa3b0356a1731f11775e88405ac84f550981f47039d0279fa4dbf"
+  }
+ },
+ "generated_at": "2026-12-21T22:02:32.782798+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

@@ -34877,6 +34877,64 @@
               "contains": "prefix=xz low=xzxz size=0 control=0"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_byte_formal_after_division.sv",
+          "observation": "The raw quotient is unknown twice. Each call through the byte formal converts it to zero.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7b4f615916175c44f6bcfc4c20b798b4fef3d142d679a3bf7e4b0efb3b2cea45",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_byte_formal_after_division.sv",
+              "contains": "copy_byte(8'hff / divisor)"
+            },
+            {
+              "file": "tests/ch6/test_byte_formal_after_division.sv",
+              "contains": "copy_byte(raw)"
+            },
+            {
+              "file": "tests/ch6/test_byte_formal_after_division.sv",
+              "contains": "divisor = 0;"
+            },
+            {
+              "file": "tests/ch6/test_byte_formal_after_division.expected",
+              "contains": "00000011 00000011 00000011 00000011"
+            },
+            {
+              "file": "tests/ch6/test_byte_formal_after_division.expected",
+              "contains": "xxxxxxxx 00000000 00000000 00000000"
+            },
+            {
+              "file": "tests/ch6/test_byte_formal_after_division.expected",
+              "contains": "00001111 00001111 00001111 00001111"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch6/test_bit_formal_after_modulus.sv",
+          "observation": "The bit input receives zero after modulus by zero in each of the three contexts.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "4a6981c38e8c17876bc28b908fcefe606c76a6ff1558819ef03fd819cbb3cd39",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_bit_formal_after_modulus.sv",
+              "contains": "wire direct = one(dividend % divisor);"
+            },
+            {
+              "file": "tests/ch6/test_bit_formal_after_modulus.sv",
+              "contains": "always_comb comb = one(dividend % divisor);"
+            },
+            {
+              "file": "tests/ch6/test_bit_formal_after_modulus.expected",
+              "contains": "0 0 0"
+            },
+            {
+              "file": "tests/ch6/test_bit_formal_after_modulus.expected",
+              "contains": "1 1 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -54109,6 +54167,27 @@
               "contains": "success=1 value=3"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_cast_queue_record_integral_slice.sv",
+          "observation": "A successful cast returns one and changes only the upper nibble of the selected queue record.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "36c514804fcfa3b0356a1731f11775e88405ac84f550981f47039d0279fa4dbf",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_cast_queue_record_integral_slice.sv",
+              "contains": "$cast(q[index].data[offset +: 4], value)"
+            },
+            {
+              "file": "tests/ch6/test_cast_queue_record_integral_slice.sv",
+              "contains": "value = 42;"
+            },
+            {
+              "file": "tests/ch6/test_cast_queue_record_integral_slice.expected",
+              "contains": "ok 1 records 7 12 8 a5"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -71720,14 +71799,14 @@
         },
         {
           "test": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
-          "observation": "Insertion moves the selected element to index 2. A write there is visible to the task. After deletion of a different element the last task write reaches index 1.",
+          "observation": "After an insertion and a deletion before the target, the reference must still write 99 to the same row at both queue positions.",
           "reviewed_on": "2026-12-22",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "a750cb1f455cfefdfadcf8122bdf1f159f842a8df7ac461d64abeb94e247b080",
+          "inputs_sha256": "152bbb80e7096a326a983afa8c70c90eb06e819cfe8bbcb6b2aa27c3220a2371",
           "evidence": [
             {
               "file": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
-              "contains": "edit(q[1].grid[1]);"
+              "contains": "edit(q[n].grid[1]);"
             },
             {
               "file": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
@@ -71735,7 +71814,7 @@
             },
             {
               "file": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
-              "contains": "q.delete(1);"
+              "contains": "q.delete(n);"
             },
             {
               "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
@@ -71752,6 +71831,14 @@
             {
               "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
               "contains": "final 80 99 22 35"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
+              "contains": "prefix 1"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
+              "contains": "prefix 2"
             }
           ]
         }
@@ -103887,6 +103974,81 @@
             {
               "file": "tests/ch10/test_nba_concatenated_slices_keep_rhs_alignment_at_boundaries.expected",
               "contains": "left clipped left=a57/627 right=d31/826"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch10/test_nba_instance_part_rebind.sv",
+          "observation": "A delayed part write reaches the original object at the captured offset and preserves both guard bits.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "cdb9b8ded37c3745d05bb74baa124f48252ce58cdf32f10668439cb3e0302e71",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_nba_instance_part_rebind.sv",
+              "contains": "active.data[base +: 5] <= #2 value;"
+            },
+            {
+              "file": "tests/ch10/test_nba_instance_part_rebind.sv",
+              "contains": "active = other;"
+            },
+            {
+              "file": "tests/ch10/test_nba_instance_part_rebind.expected",
+              "contains": "before 200000000000000001 000000000000000012"
+            },
+            {
+              "file": "tests/ch10/test_nba_instance_part_rebind.expected",
+              "contains": "after 254000000000000001 000000000000000012"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch10/test_nba_virtual_interface_concat_rebind.sv",
+          "observation": "The two selected destinations of the first interface receive separate nibbles and the second interface stays intact.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "6cd7b40c51ff3dee123f392e51338dbd0751186fa46ec53c8d35a8e33aac66eb",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_concat_rebind.sv",
+              "contains": "{link.high[base +: 4], link.low[3:0]} <= #2 value;"
+            },
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_concat_rebind.sv",
+              "contains": "link = second;"
+            },
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_concat_rebind.expected",
+              "contains": "before 01 80"
+            },
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_concat_rebind.expected",
+              "contains": "after a1 8d 12 34"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv",
+          "observation": "The delayed update through the captured handle changes both fixed slices in the first instance.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3e3d8563e94acfc529c295db38ff7e3c6c51c4a0df0c3e338db363d78e7e1329",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv",
+              "contains": "{link.high[7:4], link.low[3:0]} <= #2 value;"
+            },
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv",
+              "contains": "link = second;"
+            },
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.expected",
+              "contains": "before 01 80"
+            },
+            {
+              "file": "tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.expected",
+              "contains": "after a1 8d 12 34"
             }
           ]
         }
@@ -154228,6 +154390,39 @@
             {
               "file": "tests/ch4/test_sched_subroutine_copy_out.expected",
               "contains": "t1 x=1 z=33"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch13/test_ref_class_property_rebind_wait.sv",
+          "observation": "Caller and task both observe edits before return and changing the handle leaves the original alias intact.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "25c5dddf7e6a549e51183fd14b4d870a00402d1a39e871f22eada3defb63cf56",
+          "evidence": [
+            {
+              "file": "tests/ch13/test_ref_class_property_rebind_wait.sv",
+              "contains": "edit(active.value);"
+            },
+            {
+              "file": "tests/ch13/test_ref_class_property_rebind_wait.sv",
+              "contains": "active = second;"
+            },
+            {
+              "file": "tests/ch13/test_ref_class_property_rebind_wait.sv",
+              "contains": "first.value = 20;"
+            },
+            {
+              "file": "tests/ch13/test_ref_class_property_rebind_wait.expected",
+              "contains": "first 11 2"
+            },
+            {
+              "file": "tests/ch13/test_ref_class_property_rebind_wait.expected",
+              "contains": "seen 20"
+            },
+            {
+              "file": "tests/ch13/test_ref_class_property_rebind_wait.expected",
+              "contains": "later 25 2"
             }
           ]
         }
@@ -205602,6 +205797,27 @@
             {
               "file": "tests/ch18/test_std_randomize_task_locals.expected",
               "contains": "module variable: ok=1 total=12 step=6"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_scope_randomize_identifier_then_array_write.sv",
+          "observation": "The scope call solves the single constrained index and the following assignment changes only the middle element.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "333389aa3a31824b8992c8ec682dd90c327d6d5d45732d6a01790666311f0df2",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_scope_randomize_identifier_then_array_write.sv",
+              "contains": "std::randomize(index) with { index == 1; };"
+            },
+            {
+              "file": "tests/ch18/test_scope_randomize_identifier_then_array_write.sv",
+              "contains": "data[index] = 9;"
+            },
+            {
+              "file": "tests/ch18/test_scope_randomize_identifier_then_array_write.expected",
+              "contains": "ok 1 index 1 cells 0 9 0"
             }
           ]
         }

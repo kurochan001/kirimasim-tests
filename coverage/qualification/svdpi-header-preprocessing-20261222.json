@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "date": "2026-12-22",
+  "assertion": "tools/test_svdpi_header_preprocessing.py",
+  "assertion_sha256": "9bb189809b54f2c44a520fd2a92afeadb8f1f134d039fb6078c68b083774a60d",
+  "source_clauses": [
+    "H.10.1.2",
+    "I.3"
+  ],
+  "numeric": {
+    "language": "C++20",
+    "n": "0..32",
+    "values_per_n": 68,
+    "mask_n": "0..31",
+    "extraction_n": "0..32"
+  },
+  "headers": [
+    {
+      "simulator": "kirimasim 0.7.1 e7a1e0c8ec14",
+      "svdpi_h_sha256": "fa8db24734800715a034180af23f3dd078b4c08e1d201ee1f60780bb5cb16ebb",
+      "checks": {
+        "test_caller_extern_reaches_the_import_declarations": "pass",
+        "test_import_and_export_macros_use_the_default_extern": "fail",
+        "test_mask_has_the_printed_replacement_list": "fail",
+        "test_numeric_boundaries": "pass",
+        "test_prior_prototype_guard_keeps_caller_import_and_export_macros": "pass",
+        "test_signed_macro_has_the_printed_replacement_list": "fail"
+      }
+    },
+    {
+      "simulator": "Verilator 5.054",
+      "svdpi_h_sha256": "478f1b254420b06f3827df55490a729ec76e106de626d8d0135c35dc37732ff6",
+      "checks": {
+        "test_caller_extern_reaches_the_import_declarations": "pass",
+        "test_import_and_export_macros_use_the_default_extern": "pass",
+        "test_mask_has_the_printed_replacement_list": "fail",
+        "test_numeric_boundaries": "pass",
+        "test_prior_prototype_guard_keeps_caller_import_and_export_macros": "pass",
+        "test_signed_macro_has_the_printed_replacement_list": "pass"
+      }
+    },
+    {
+      "simulator": "Ghost",
+      "svdpi_h_sha256": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506",
+      "checks": {
+        "test_caller_extern_reaches_the_import_declarations": "pass",
+        "test_import_and_export_macros_use_the_default_extern": "pass",
+        "test_mask_has_the_printed_replacement_list": "pass",
+        "test_numeric_boundaries": "pass",
+        "test_prior_prototype_guard_keeps_caller_import_and_export_macros": "pass",
+        "test_signed_macro_has_the_printed_replacement_list": "pass"
+      }
+    }
+  ]
+}

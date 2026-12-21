@@ -15,19 +15,19 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 3 | [Design and verification building blocks](ch3.md) | 166 | 48 |
 | 4 | [Scheduling semantics](ch4.md) | 487 | 386 |
 | 5 | [Lexical conventions](ch5.md) | 533 | 415 |
-| 6 | [Data types](ch6.md) | 1877 | 1213 |
+| 6 | [Data types](ch6.md) | 1880 | 1213 |
 | 7 | [Aggregate data types](ch7.md) | 2571 | 2028 |
 | 8 | [Classes](ch8.md) | 648 | 266 |
 | 9 | [Processes](ch9.md) | 775 | 513 |
-| 10 | [Assignment statements](ch10.md) | 1350 | 1101 |
+| 10 | [Assignment statements](ch10.md) | 1353 | 1101 |
 | 11 | [Operators and expressions](ch11.md) | 3772 | 3184 |
 | 12 | [Procedural programming statements](ch12.md) | 440 | 237 |
-| 13 | [Tasks and functions (subroutines)](ch13.md) | 812 | 552 |
+| 13 | [Tasks and functions (subroutines)](ch13.md) | 813 | 552 |
 | 14 | [Clocking blocks](ch14.md) | 205 | 103 |
 | 15 | [Interprocess synchronization and communication](ch15.md) | 218 | 133 |
 | 16 | [Assertions](ch16.md) | 890 | 199 |
 | 17 | [Checkers](ch17.md) | 142 | 27 |
-| 18 | [Constrained random value generation](ch18.md) | 303 | 57 |
+| 18 | [Constrained random value generation](ch18.md) | 307 | 57 |
 | 19 | [Functional coverage](ch19.md) | 260 | 50 |
 | 20 | [Utility system tasks and system functions](ch20.md) | 1091 | 761 |
 | 21 | [Input/output system tasks and system functions](ch21.md) | 1296 | 1020 |

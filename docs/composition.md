@@ -69,9 +69,12 @@ in the fail column alone says little about support.
 | [kirimasim 0.7.1](../coverage/results/composition-20261222-kirimasim-e7a1e0c8.json) | 6 | 4 | 8 | 0 |
 | [Icarus 13.0](../coverage/results/composition-20261222-icarus13.json) | 2 | 0 | 0 | 16 |
 | [Icarus 14.0 devel](../coverage/results/composition-20261222-icarus14-eb2f75a2.json) | 4 | 0 | 0 | 14 |
-| Verilator 5.054 ([1](../coverage/results/composition-20261222-verilator5.054-seed1.json), [73](../coverage/results/composition-20261222-verilator5.054-seed73.json)) | 11 | 0 | 0 | 7 |
+| Verilator 5.054 ([1](../coverage/results/composition-20261222-verilator5.054-seed1.json), [73](../coverage/results/composition-20261222-verilator5.054-seed73.json)) | 10 | 0 | 0 | 8 |
 | [Xezim 0.11.8](../coverage/results/composition-20261222-xezim-5b13f049.json) | 8 | 10 | 0 | 0 |
 | [Ghost](../coverage/results/composition-20261222-ghost.json) | 10 | 8 | 0 | 0 |
+
+Verilator’s known differences include a [queue row reference](simulator-differences.md#queue-row-20261222)
+checked at two positions with the standard as the oracle.
 
 For kirimasim `e7a1e0c8ec14` the four mismatches and eight unsupported cases
 break down as follows.
@@ -144,3 +147,111 @@ the original 300 RTL programs from 20261221000 also agreed. All 300
 object programs matched the Python model. The
 [13.0 observations](simulator-differences.md#composition-20261222)
 remain separate.
+
+<a id="widths"></a>
+
+## Repeating the width checks after a front-end change
+
+[The width checker](../tools/check_composition_widths.py) generates 88 small
+modules. A source hash and the names and values of failed observations are
+recorded for each. Use `--list` to find case names and `--case` to isolate
+one. A difference or an incomplete run exits with status 1.
+
+```sh
+python3 tools/check_composition_widths.py --kirimasim "$KIRIMASIM" --json widths.json
+python3 tools/check_composition_widths.py --case sequence_logic_128_forward --print
+```
+
+The assertion matrix covers 2 declaration kinds × 2 operand types (`bit`
+and `logic`) × 7 operand widths (1, 7, 31, 32, 63, 64, 128) × 3 routes
+(named, default and forwarding through the same formal type) × 3 expressions
+(add, subtract and left shift) × 6 contexts. The wider formal reaches 129 bits.
+These are 1,512 independently chosen observations. The proposal's original
+matrix has the same count but different inputs, so the two failure counts
+cannot measure a change over time.
+
+Each expression crosses the original width. The two typed checks test a
+wider destination inside a concatenation and a matching destination
+inside a wider comparison. Two untyped checks expect the expression's
+own width in both contexts (§16.8, F.4.1.1). Two explicit casts supply
+controls. The update matrix checks both initial values, both operators,
+prefix and postfix, scalar and selected operands, and both types. It
+observes each once at elaboration and once in a procedural call.
+
+| Run on 2026-12-22 | Assertion matches | Differences | No result | Update matches | Differences |
+|---|---:|---:|---:|---:|---:|
+| [kirimasim 0.7.1](../coverage/qualification/composition-widths-20261222.json) | 1,008 | 504 | 0 | 60 | 4 |
+| Ghost | 1,260 | 252 | 0 | 60 | 4 |
+| Xezim 0.11.8 | 840 | 672 | 0 | 56 | 8 |
+| Verilator 5.054 | 840 | 96 | 576 | 64 | 0 |
+
+For kirimasim `e7a1e0c8ec14` all 88 modules gave the same individual results
+in the four-state VM, the two-state VM, a native request and saved SIR
+replay. All 252 wide and 252 narrow checks differed. Both untyped and
+both explicit controls always passed. The four update differences were
+postfix operations on scalar constants, increment from 1 and decrement
+from 0 for each type. The selected bits and procedural calls passed.
+The other simulators were checked separately with the same generated
+sources. Verilator could not build 28 modules with default arguments and
+four one-bit property modules. Each accounts for 18 unobserved values.
+
+<a id="targets"></a>
+
+## Target selection and conversions
+
+The next eleven tests complement the array examples. A delayed assignment
+to [part of a class property](../tests/ch10/test_nba_instance_part_rebind.sv)
+must use the object and offset captured before a handle switch.
+[Property references](../tests/ch13/test_ref_class_property_rebind_wait.sv)
+are also checked in both directions while the task is live.
+[A queue record](../tests/ch6/test_cast_queue_record_integral_slice.sv)
+combines an integral cast with an indexed part write. A legal
+[scope randomization](../tests/ch18/test_scope_randomize_identifier_then_array_write.sv)
+selects an index before a separate assignment. Three negative examples
+pass a member, element or property directly. The inventory has no separate
+error requirement for this grammar restriction. We keep those three
+outside the reviewed mappings. Icarus rejects the syntax of the positive
+control too, so its three diagnostic matches do not establish support.
+
+kirimasim passed ten tests. The one unsupported case is an
+[indexed part through a virtual interface](../tests/ch10/test_nba_virtual_interface_concat_rebind.sv).
+The [fixed-slice control](../tests/ch10/test_nba_virtual_interface_fixed_parts_rebind.sv)
+passes. See [#340](https://github.com/kurochan001/kirimasim/issues/340).
+The two arithmetic conversions are reductions of seeds 20300002522 and
+20300003545. Both require a two-state input copy before reading a
+function parameter. See the [comparison notes](simulator-differences.md#target-capture-20261222).
+
+Raw results for these eleven tests are available for
+[kirimasim](../coverage/results/composition-targets-20261222-kirimasim-e7a1e0c8.json),
+[Ghost](../coverage/results/composition-targets-20261222-ghost.json),
+[Xezim](../coverage/results/composition-targets-20261222-xezim-5b13f049.json),
+[Icarus 13.0](../coverage/results/composition-targets-20261222-icarus13.json),
+[Icarus 14.0 devel](../coverage/results/composition-targets-20261222-icarus14-eb2f75a2.json),
+[Verilator 5.054 (1)](../coverage/results/composition-targets-20261222-verilator5.054-seed1.json),
+[Verilator 5.054 (73)](../coverage/results/composition-targets-20261222-verilator5.054-seed73.json).
+
+<a id="macro-values"></a>
+
+## Isolated header checks
+
+[The optional header tests](../tools/test_svdpi_header_preprocessing.py)
+read active macro definitions with the C preprocessor. They normalize
+parameter names and keep shift operators distinct from adjacent tokens.
+A separate C++20 program checks numeric values against Python at every
+N from 0 through 32. For each N it uses 68 words covering both polarities
+of each single-bit change, both alternating patterns, zero and all ones.
+At 32 it checks only the two extraction macros. At 31 the C++20 run also
+checks signed extraction, which the portable DPI test leaves out.
+
+```sh
+cd tools
+export SVDPI_INCLUDE="$KIRIMASIM_INCLUDE"
+python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing.test_numeric_boundaries
+python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing
+```
+
+All 2,244 pairs of N and input matched on kirimasim, Verilator 5.054 and
+Ghost ([per-header results](../coverage/qualification/svdpi-header-preprocessing-20261222.json)). In the full optional run kirimasim differed on both macro definitions
+and the existing import/export spelling check for `XXTERN`. Verilator
+differed on the `SV_MASK` definition. Those failures remain visible even
+when every numeric check passes.
