@@ -6,7 +6,7 @@
 <text x="20.0" y="48.0" class="muted" text-anchor="start">latest / peer incremental elapsed; lower is faster; gaps are missing</text>
 <line class="line c-ratio" x1="20" x2="38" y1="70" y2="70"/>
 <circle class="mk c-ratio" cx="29.0" cy="70.0" r="7.5"/>
-<text x="44.0" y="74.0" text-anchor="start">last available latest / verilator: 152.319</text>
+<text x="44.0" y="74.0" text-anchor="start">last available latest / verilator: 152.921</text>
 <line class="grid" x1="64" x2="852" y1="340.0" y2="340.0"/>
 <text x="56.0" y="344.0" class="muted" text-anchor="end">0</text>
 <line class="grid" x1="64" x2="852" y1="290.4" y2="290.4"/>
@@ -20,9 +20,21 @@
 <line class="grid" x1="64" x2="852" y1="92.0" y2="92.0"/>
 <text x="56.0" y="96.0" class="muted" text-anchor="end">200</text>
 <line class="axis" x1="64" x2="852" y1="340" y2="340"/>
-<line class="axis" x1="170.2" x2="170.2" y1="340" y2="344"/>
-<text x="170.2" y="358.0" class="muted" text-anchor="middle">12-06</text>
-<line class="axis" x1="564.2" x2="564.2" y1="340" y2="344"/>
-<text x="564.2" y="358.0" class="muted" text-anchor="middle">12-07</text>
-<circle class="mk c-ratio" cx="458.0" cy="151.1" r="7.5"/>
+<line class="axis" x1="79.3" x2="79.3" y1="340" y2="344"/>
+<text x="79.3" y="358.0" class="muted" text-anchor="middle">12-07</text>
+<line class="axis" x1="192.4" x2="192.4" y1="340" y2="344"/>
+<text x="192.4" y="358.0" class="muted" text-anchor="middle">12-09</text>
+<line class="axis" x1="305.6" x2="305.6" y1="340" y2="344"/>
+<text x="305.6" y="358.0" class="muted" text-anchor="middle">12-11</text>
+<line class="axis" x1="418.8" x2="418.8" y1="340" y2="344"/>
+<text x="418.8" y="358.0" class="muted" text-anchor="middle">12-13</text>
+<line class="axis" x1="532.0" x2="532.0" y1="340" y2="344"/>
+<text x="532.0" y="358.0" class="muted" text-anchor="middle">12-15</text>
+<line class="axis" x1="645.1" x2="645.1" y1="340" y2="344"/>
+<text x="645.1" y="358.0" class="muted" text-anchor="middle">12-17</text>
+<line class="axis" x1="758.3" x2="758.3" y1="340" y2="344"/>
+<text x="758.3" y="358.0" class="muted" text-anchor="middle">12-19</text>
+<polyline class="line c-ratio" points="64.0,151.1 852.0,150.4"/>
+<circle class="mk c-ratio" cx="64.0" cy="151.1" r="7.5"/>
+<circle class="mk c-ratio" cx="852.0" cy="150.4" r="7.5"/>
 </svg>
