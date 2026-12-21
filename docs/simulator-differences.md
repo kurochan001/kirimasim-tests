@@ -1919,3 +1919,34 @@ printed `a: 7 7 7` and matched the lines for `b` and `data`.
 The Icarus row covers the isolated array only. That build rejects the
 scalar default in `b` and the dynamic array of fixed-size rows in `data`.
 Icarus 14.0 devel `ca6b8d376` rejected the syntax of both `a` and `b`.
+
+<a id="composition-20261222"></a>
+
+## 2026-12-22 — Division, matrix defaults and DPI tokens
+
+The two [unsigned division examples](composition.md#division) use the exact
+operands from the original seeds. In Icarus Verilog 13.0,
+[test_unsigned_divmod_seed_20261221040](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv)
+exceeded the 60-second vvp timeout. For
+[test_unsigned_divmod_seed_20261221054](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv)
+the quotient ended in `0787878787878787` instead of `0751d59f503c7766`.
+The remainder agreed. Icarus 14.0 devel `eb2f75a2` and Verilator 5.054
+matched both results for both tests.
+
+The following Verilator 5.054 results held with seeds 1 and 73.
+
+- [test_structure_matrix_member_defaults](../tests/ch7/test_structure_matrix_member_defaults.sv)
+  showed 0, 0, 0 for the three default cells instead of 11, 22, 23.
+  [test_associative_matrix_member_missing_update](../tests/ch7/test_associative_matrix_member_missing_update.sv)
+  showed 0, 1, 0 after the first increment instead of 12, 23, 23.
+  The tag was 7 in each case (§7.2.2, §7.8.7).
+- [test_pattern_associative_records_array_members](../tests/ch21/test_pattern_associative_records_array_members.sv)
+  and [test_pattern_associative_records_matrix_members](../tests/ch21/test_pattern_associative_records_matrix_members.sv)
+  found the field names in `%p`. Neither pair of valid enum names was
+  present as expected by §21.2.1.6. We leave spacing and the compact
+  `%0p` spelling open.
+- [test_svdpi_h_mask_expansion_only](../tests/ch35/test_svdpi_h_mask_expansion_only.sv)
+  reports different tokens for `SV_MASK`. The header uses an unsigned
+  hexadecimal literal (H.10.1.2, I.3). The independent
+  [numeric test](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv)
+  matches at the tested boundaries.

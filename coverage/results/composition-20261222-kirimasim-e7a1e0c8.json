@@ -1,0 +1,130 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
+ "tests": {
+  "ch11/test_constant_function_scalar_one_bit_update": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'post 2 3', expected 'post 0 1'",
+   "inputs_sha256": "93666c2cfeab49f709181b87e88a044038b109e64d57e0797d8b2506c79ea8f4"
+  },
+  "ch11/test_constant_function_selected_one_bit_update": {
+   "status": "pass",
+   "inputs_sha256": "d93d1550c6994458f5d4bae9d5e6cd613a1a23df6981431ea1a5b1e3270bf895"
+  },
+  "ch11/test_unsigned_divmod_seed_20261221040": {
+   "status": "pass",
+   "inputs_sha256": "e629dbb4a49ab286ca9cb4cc7bb9fb59ea003e625f405f32689067fabf0fa7a2"
+  },
+  "ch11/test_unsigned_divmod_seed_20261221054": {
+   "status": "pass",
+   "inputs_sha256": "2ab16ed1c38196aa62da771d5130053b17049b2ecdbba86869135ff14dbf3918"
+  },
+  "ch16/test_illegal_typed_formal_queue_actual": {
+   "status": "unsupported",
+   "reason": "nonintegral sampled operand (not implemented yet)",
+   "inputs_sha256": "ee247c710ce1e774275cca32716f621de3ede9be64cdcaa7362c54843b7d4c42"
+  },
+  "ch16/test_property_formal_cast_sum_width": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'wide=0 narrow=0 untyped=1 cast=1', expected 'wide=1 narrow=1 untyped=1 cast=1'",
+   "inputs_sha256": "bdc7cbb05c7f2d1c9cbb5f7d71479d20427f7bb40daff284558a4457cade1c78"
+  },
+  "ch16/test_sequence_formal_cast_sum_width": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'wide=0 narrow=0 untyped=1 cast=1', expected 'wide=1 narrow=1 untyped=1 cast=1'",
+   "inputs_sha256": "e79289ea179bf3ccf7fb788bc7b0f6414ad985d2c73a25020cdbc28470d52db7"
+  },
+  "ch21/test_pattern_associative_records_array_members": {
+   "status": "unsupported",
+   "reason": "assignment-pattern formatting of this type (not implemented yet)",
+   "inputs_sha256": "c24197039b9c50d581ef3ea6a58d303d11fd6d4c83bcf888b1da5110d5bce8fd"
+  },
+  "ch21/test_pattern_associative_records_matrix_members": {
+   "status": "unsupported",
+   "reason": "container of unpacked structures with array members of this type (not implemented yet)",
+   "inputs_sha256": "94b26bceb614116c6d8dd96047e9397c07103c6c61cc7b37b2dd7fff0e68e354"
+  },
+  "ch35/test_dpi_fixed_formal_descending_negative_index": {
+   "status": "unsupported",
+   "reason": "DPI-C import 'weigh_fixed' (not implemented yet)",
+   "inputs_sha256": "f2f844abaaf6f84c6d97eeac25f27887a4a7f0a8aa7813ff0f80ae624b128881"
+  },
+  "ch35/test_dpi_open_formal_descending_negative_index": {
+   "status": "pass",
+   "inputs_sha256": "fab5174f94057adc19521f8385ada351208061627127a9e7bbd3006d0db7f202"
+  },
+  "ch35/test_dpi_sized_formal_normalized_ranges": {
+   "status": "unsupported",
+   "reason": "DPI-C import 'c_sized' (not implemented yet)",
+   "inputs_sha256": "990fcb51be14d4f77552af17b07d180b20c202e25285f193105d0cd85b1ccb8f"
+  },
+  "ch35/test_dpi_sized_unpacked_array": {
+   "status": "unsupported",
+   "reason": "DPI-C import 'dpi_weigh' (not implemented yet)",
+   "inputs_sha256": "1143698b2713e4219a478fc4405c5fdbec4a7d777605ba873acdda9131ba1700"
+  },
+  "ch35/test_svdpi_h_mask_expansion_only": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'tokens 0', expected 'tokens 1'",
+   "inputs_sha256": "1d73ac68f305efb0ec68d74e12ca3f7f4a06d275b7a720597939ab87fa6558fb"
+  },
+  "ch35/test_svdpi_h_mask_numeric_boundaries": {
+   "status": "pass",
+   "inputs_sha256": "d9b6bbcc5ef1fdd7324a5c168d5143cfdb345a969bcf68f07c51a5f193c26f36"
+  },
+  "ch35/test_svdpi_h_signed_bits_macro_tokens": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'SV_GET_SIGNED_BITS(v, n) tokens: ((uint32_t)((((uint64_t)...', expected 'SV_GET_SIGNED_BITS(v, n) tokens: ((n)==32?(v):(((v)&(1<<(...'",
+   "inputs_sha256": "2cb66e806df15d287665adff7b9490416fffef8cc75765ccfa9dcb33a8894971"
+  },
+  "ch35/test_svdpi_h_sv_mask": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'SV_MASK(N) expands to (~(-1 << (N))) 0', expected 'SV_MASK(N) expands to (~(-1 << (N))) 1'",
+   "inputs_sha256": "bd16d02dd745deeefdcc93993bfcc4c29ac0f667d9aca558d94947ed49c03380"
+  },
+  "ch35/test_svdpi_names_and_signed_bits_macro": {
+   "status": "pass",
+   "inputs_sha256": "aaede1af4bddb92f10545dae3bbbea44e768e9ed111dd1fba17b7309c5f4392c"
+  },
+  "ch7/test_associative_matrix_member_missing_update": {
+   "status": "unsupported",
+   "reason": "container of unpacked structures with array members of this type (not implemented yet)",
+   "inputs_sha256": "5f80d2ee6bab2173d0012895c6a17db3b4e196c071780563beda754a5295579f"
+  },
+  "ch7/test_associative_matrix_row_ref_missing_key": {
+   "status": "unsupported",
+   "reason": "container of unpacked structures with array members of this type (not implemented yet)",
+   "inputs_sha256": "61f949d23804e3d8414f20db5a385d89d9bc3e6aff2563769307e24cdf31d7f9"
+  },
+  "ch7/test_associative_whole_array_member_ref": {
+   "status": "unsupported",
+   "reason": "reference to a fixed-size array that a dynamic array holds (not implemented yet)",
+   "inputs_sha256": "0a516bbfc385ad5096a1fbcfcca048f9ec4e83065bd558db0ee4c6b77faf172c"
+  },
+  "ch7/test_illegal_struct_member_default_not_constant": {
+   "status": "pass",
+   "inputs_sha256": "1f000f41b1a534baf2024b58e9a8204389673464b9a88657f4de49cab96e4024"
+  },
+  "ch7/test_queue_record_matrix_row_ref_move": {
+   "status": "unsupported",
+   "reason": "container of unpacked structures with array members of this type (not implemented yet)",
+   "inputs_sha256": "a750cb1f455cfefdfadcf8122bdf1f159f842a8df7ac461d64abeb94e247b080"
+  },
+  "ch7/test_queue_whole_array_member_ref": {
+   "status": "unsupported",
+   "reason": "reference to a fixed-size array that a dynamic array holds (not implemented yet)",
+   "inputs_sha256": "9142f809dcd4b5bc8eb56c28c4b50a508c0d9a6099b8bf24dec8287b939d056f"
+  },
+  "ch7/test_structure_matrix_member_defaults": {
+   "status": "pass",
+   "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65"
+  }
+ },
+ "generated_at": "2026-12-21T21:40:42.568952+00:00",
+ "runner_sha256": "138fd5ff81da12f75777d6ec2e329fea3f72692e3690effc8b5d3816d2fd19c4",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false
+ }
+}

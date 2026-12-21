@@ -4,7 +4,7 @@
 
 [English](ch7.md) / [日本語](ch7.ja.md)
 
-[すべての章](README.ja.md) .テストは2565本で、そのうち2028本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは2571本で、そのうち2028本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -69,6 +69,7 @@
 | [`test_illegal_packed_struct_member_default`](../../tests/ch7/test_illegal_packed_struct_member_default.sv) |構造 packed のメンバーには 個々のデフォルトメンバー値が ありませんが、構造 unpacked のメンバーは 個々のデフォールトメンバー値を持ちます。| 7.2.2 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_struct_member_default_not_constant`](../../tests/ch7/test_illegal_struct_member_default_not_constant.sv) |構造要素のデフォルト値は定数表現でなければなりません変数はエラーです| 7.2.2 |規格のみ|規格違反の設計|
 | [`test_illegal_union_holding_struct_member_default`](../../tests/ch7/test_illegal_union_holding_struct_member_default.sv) |ユニオンを含む unpacked 構造のメンバーには 個々のデフォルトメンバー値がありません| 7.2.2 |規格のみ|規格違反の設計|
+| [`test_structure_matrix_member_defaults`](../../tests/ch7/test_structure_matrix_member_defaults.sv) |構造体の多次元配列メンバーは変数に明示的な初期値がないときに宣言時の各行の値を取る| 7.2.2 10.9.1 |規格のみ||
 | [`test_illegal_randc_member_in_packed_union`](../../tests/ch7/test_illegal_randc_member_in_packed_union.sv) |乱数の修飾子を持てるのは unpacked 構造体のメンバーだけである;packed 共用体の randc メンバーは違反である| 7.3 |規格のみ|規格違反の設計|
 | [`test_illegal_string_in_untagged_union`](../../tests/ch7/test_illegal_string_in_untagged_union.sv) |動的なタイプはタグ付けされたユニオンのみに属するが タグ付けされていないユニオンには属しません| 7.3 |規格のみ|規格違反の設計|
 | [`test_illegal_struct_packed_dimension_needs_packed`](../../tests/ch7/test_illegal_struct_packed_dimension_needs_packed.sv) |構造体の宣言の後の packed 次元には packed キーワードが必要である;packed 次元を付けた unpacked 構造体は違反である| 7.3 | Verilator 5.054 |規格違反の設計|
@@ -321,6 +322,9 @@
 | [`test_assoc_allocate_on_write_types`](../../tests/ch7/test_assoc_allocate_on_write_types.sv) |存在しない関連性配列要素に書き込むときは、 まず、要素タイプのデフォルトまたは初期値またはネストされた配列を、 増分、メンバー書き込み、文字列連結、ref 引数に割り当てます。| 7.8.7 7.9.1 13.5.2 | Verilator 5.052 ||
 | [`test_assoc_read_modify_defaults_without_ref`](../../tests/ch7/test_assoc_read_modify_defaults_without_ref.sv) |読み込み-修正-書き込みは ref サポートなしでユーザとタイプのデフォルトを使用します| 7.8.7 | Verilator 5.052 |出口コード|
 | [`test_assoc_ref_allocates_before_callee_write`](../../tests/ch7/test_assoc_ref_allocates_before_callee_write.sv) |未知の ref actual は、書き込みをしない呼び出し先の前に割り当てられます。| 7.8.7 7.8 13.5.2 |規格のみ|出口コード|
+| [`test_associative_matrix_member_missing_update`](../../tests/ch7/test_associative_matrix_member_missing_update.sv) |連想配列の未登録キーで構造体の行列の1要素を増やすと既定値から更新される| 7.8.7 7.2.2 7.9.3 11.4.2 |規格のみ||
+| [`test_associative_matrix_row_ref_missing_key`](../../tests/ch7/test_associative_matrix_row_ref_missing_key.sv) |連想配列の未登録キーで行全体を参照渡しすると要素が作られ、別キーを変更しても参照が保たれる| 7.8.7 7.9.11 13.5.2 7.9.3 |規格のみ||
+| [`test_associative_whole_array_member_ref`](../../tests/ch7/test_associative_whole_array_member_ref.sv) |配列メンバー全体を参照渡しすると未登録の構造体が作られ、別キーの増減後も参照が保たれる| 7.8.7 13.5.2 7.2.2 7.9.3 |規格のみ||
 | [`test_assoc_array_methods_basic`](../../tests/ch7/test_assoc_array_methods_basic.sv) |連想配列メソッド: exists/first/next/delete| 7.9 | Verilator 5.052 ||
 | [`test_assoc_array_ops_2`](../../tests/ch7/test_assoc_array_ops_2.sv) |テスト: 連想配列が存在します。first, last, next, prev, delete 操作| 7.9 7.9.3 7.9.4 7.9.5 7.9.6 | Verilator 5.052 ||
 | [`test_assoc_method_edge_cases`](../../tests/ch7/test_assoc_method_edge_cases.sv) |連想配列法のエッジケース| 7.9 | Verilator 5.052 ||
@@ -431,8 +435,10 @@
 | [`test_illegal_queue_push_front_result_as_value`](../../tests/ch7/test_illegal_queue_push_front_result_as_value.sv) |キューのメソッド push_front () は void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.10.2.6 |規格のみ|規格違反の設計|
 | [`test_illegal_queue_push_back_result_as_value`](../../tests/ch7/test_illegal_queue_push_back_result_as_value.sv) |キューのメソッド push_back () は void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.10.2.7 |規格のみ|規格違反の設計|
 | [`test_queue_size_wait_after_pop`](../../tests/ch7/test_queue_size_wait_after_pop.sv) |キューサイズの変更は、ポップがキューを空にしたときに待ちを解除します| 7.10.2.7 | Verilator 5.052 ||
+| [`test_queue_record_matrix_row_ref_move`](../../tests/ch7/test_queue_record_matrix_row_ref_move.sv) |キューで別の構造体を挿入・削除しても行全体の参照は元の要素を指す| 7.10.3 13.5.2 7.10.2.3 7.10.2.6 | Verilator 5.054 ||
 | [`test_queue_ref_survives_unrelated_pop`](../../tests/ch7/test_queue_ref_survives_unrelated_pop.sv) |最後のキュー要素をポップすると、最初の要素へのリファレンスが保存されます。| 7.10.3 13.5.2 | Verilator 5.052 ||
 | [`test_queue_reference_persistence`](../../tests/ch7/test_queue_reference_persistence.sv) |タスクが保持するキュー要素へのリファレンスは、他のメソッドがキューを変更したときにその要素に残り、要素が削除されたり、キュー全体が割り当てられたときに時代遅れになります。| 7.10.3 13.5.2 7.10.2 |規格のみ||
+| [`test_queue_whole_array_member_ref`](../../tests/ch7/test_queue_whole_array_member_ref.sv) |配列メンバー全体の参照はキュー内の位置が二度変わっても存続する要素を指す| 7.10.3 13.5.2 7.10.2.6 7.10.2.3 | Verilator 5.054 ||
 | [`test_queue_refs_outdated_by_bounded_push_and_assignment`](../../tests/ch7/test_queue_refs_outdated_by_bounded_push_and_assignment.sv) |と同じ値を与えるキュー代入は、 push_back は古い要素へのすべてのリファレンスを過去にするが、 push_back はそれらを保持し、 push_front はフルボウンデッドキューでは、最後に削除された要素へのリファレンスのみを過去にします。| 7.10.4 7.10.3 13.5.2 | Verilator 5.052 ||
 | [`test_bounded_queue_assign_discards_beyond_bound`](../../tests/ch7/test_bounded_queue_assign_discards_beyond_bound.sv) |制限されたキューにより長いキュー値を割り当てると、エレメントは制限値まで保持され、それを超えるエレメントは警告と共に削除されます。| 7.10.5 7.10 7.10.4 |規格のみ|出口コード|
 | [`test_bounded_queue_methods_discard_beyond_bound`](../../tests/ch7/test_bounded_queue_methods_discard_beyond_bound.sv) |push_back , push_front，\[，+1 \]の全ての有界キューに挿入と書き込みを行い，無限キューのように行い，警告を与えて，有界の上の要素をドラッグする。| 7.10.5 7.10 | Icarus Verilog 13.0 |出口コード|

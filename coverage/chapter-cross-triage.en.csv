@@ -327,27 +327,27 @@ tests/ch20/test_typename_alias_of_specialized_class.sv",Maintaining the planning
 6,Data types,9,Processes,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,664,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1767,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,Data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1769,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,11,Operators and expressions,M,Modeling licensed,登録済み,14,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,4204,"tests/ch11/test_A_extra_specparam_range.sv
+6,Data types,11,Operators and expressions,M,Modeling licensed,登録済み,14,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,4208,"tests/ch11/test_A_extra_specparam_range.sv
 tests/ch11/test_a8_3_a8_4_constant_primaries.sv
 tests/ch11/test_concatenation_pattern_string_operand_and_replication_once.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,12,Procedural programming statements,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,309,"tests/ch11/test_propagated_operand_sign.sv
 tests/ch11/test_real_equality_is_exact.sv
 tests/ch12/test_do_while_edge_cases.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,3,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,904,"tests/ch10/test_assignment_like_contexts.sv
-tests/ch13/test_evaluation_context_extended.sv
-tests/ch13/test_func_static.sv",Maintaining the planning and execution evidence of existing models.,,
+6,Data types,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,3,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,906,"tests/ch10/test_assignment_like_contexts.sv
+tests/ch11/test_constant_function_scalar_one_bit_update.sv
+tests/ch11/test_constant_function_selected_one_bit_update.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,14,Clocking blocks,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,51,"tests/ch14/test_clocking_output_net_driver.sv
 tests/ch14/test_clocking_output_uses_shadowing_task_local_handle.sv
 tests/ch23/test_module_items_nonport_kinds.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,15,Interprocess synchronization and communication,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,130,"tests/ch15/test_mailbox_typeless_get_type_mismatch_runtime_error.sv
 tests/ch15/test_mailbox_typeless_peek_type_mismatch_runtime_error.sv
 tests/ch15/test_mailbox_typeless_try_type_check.sv",Maintaining the planning and execution evidence of existing models.,,
-6,Data types,16,Assertions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,69,"tests/ch16/test_sva_cast_expression.sv
-tests/ch16/test_value_change_first_tick.sv
-tests/ch23/test_module_items_nonport_kinds.sv",Maintaining the planning and execution evidence of existing models.,,
+6,Data types,16,Assertions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,71,"tests/ch16/test_property_formal_cast_sum_width.sv
+tests/ch16/test_sequence_formal_cast_sum_width.sv
+tests/ch16/test_sva_cast_expression.sv",Maintaining the planning and execution evidence of existing models.,,
 6,Data types,17,Checkers,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 6,Data types,18,Constrained random value generation,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,15,"tests/ch18/test_rand_real_kinds_and_arrays.sv
 tests/ch37/test_vpi_variable_class_member_props.sv
@@ -410,16 +410,16 @@ tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",Maintaining the planning and 
 7,Aggregate data types,9,Processes,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,642,"tests/ch12/test_foreach_block_scope.sv
 tests/ch7/test_array_access.sv
 tests/ch7/test_assignment_forms.sv",Maintaining the planning and execution evidence of existing models.,,
-7,Aggregate data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1296,"tests/ch10/test_assign_lhs_forms.sv
+7,Aggregate data types,10,Assignment statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1297,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_assignment_deep.sv
 tests/ch10/test_contassign_pattern_to_net_array.sv",Maintaining the planning and execution evidence of existing models.,,
-7,Aggregate data types,11,Operators and expressions,M,Modeling licensed,登録済み,10,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,2278,"tests/ch10/test_assign_lhs_forms.sv
+7,Aggregate data types,11,Operators and expressions,M,Modeling licensed,登録済み,10,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,2279,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_contassign_select_of_struct_member.sv
 tests/ch10/test_lvalue_scopes_selects_and_concatenation_forms.sv",Maintaining the planning and execution evidence of existing models.,,
 7,Aggregate data types,12,Procedural programming statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,249,"tests/ch11/test_tagged_union_expression_and_matches_precedence.sv
 tests/ch12/test_foreach_block_scope.sv
 tests/ch12/test_pattern_matching.sv",Maintaining the planning and execution evidence of existing models.,,
-7,Aggregate data types,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,4,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,800,"tests/ch13/test_task_fifo.sv
+7,Aggregate data types,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,4,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,804,"tests/ch13/test_task_fifo.sv
 tests/ch13/test_void_cast_keeps_ref_dynamic_array_argument.sv
 tests/ch37/test_vpi_tf_call_kinds_relations.sv",Maintaining the planning and execution evidence of existing models.,,
 7,Aggregate data types,14,Clocking blocks,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
@@ -437,9 +437,9 @@ tests/gen/ch19/test_gen_cross_cgsample_dynamic_clear_both_arguments_first_2_none
 7,Aggregate data types,20,Utility system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,781,"tests/ch20/test_array_multidim_query.sv
 tests/ch20/test_array_query_fixed_dimensions.sv
 tests/ch20/test_associative_array_query_functions.sv",Maintaining the planning and execution evidence of existing models.,,
-7,Aggregate data types,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,563,"tests/ch21/test_readmem_multidim_packed.sv
-tests/ch21/test_readmemh_address_range.sv
-tests/gen/ch10/test_gen_cross_delay_129_bit_known_one_long_direct.sv",Maintaining the planning and execution evidence of existing models.,,
+7,Aggregate data types,21,Input/output system tasks and system functions,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,565,"tests/ch21/test_pattern_associative_records_array_members.sv
+tests/ch21/test_pattern_associative_records_matrix_members.sv
+tests/ch21/test_readmem_multidim_packed.sv",Maintaining the planning and execution evidence of existing models.,,
 7,Aggregate data types,22,Compiler directives,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,9,"tests/gen/ch22/test_gen_cross_macro_actual_wrap_brace_member_unit.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_simple_member_same.sv
 tests/gen/ch22/test_gen_cross_macro_function_bare_cond_member_elsif.sv",Maintaining the planning and execution evidence of existing models.,,
@@ -616,7 +616,7 @@ tests/ch37/test_vpi_time_queue.sv","The candidates and sources of the citation s
 9,Processes,39,Assertion API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 9,Processes,40,Code coverage control and API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 9,Processes,41,Data read API,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-10,Assignment statements,11,Operators and expressions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1392,"tests/ch10/test_adder_edge_cases.sv
+10,Assignment statements,11,Operators and expressions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,1394,"tests/ch10/test_adder_edge_cases.sv
 tests/ch10/test_assign_compound.sv
 tests/ch10/test_assign_concat.sv",Maintaining the planning and execution evidence of existing models.,,
 10,Assignment statements,12,Procedural programming statements,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,108,"tests/ch37/test_vpi_case_loop_force_stmts.sv
@@ -631,9 +631,9 @@ tests/gen/ch14/test_gen_cross_clock_129_bit_x_local_step_posedge_blocking.sv",Ma
 10,Assignment statements,15,Interprocess synchronization and communication,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,82,"tests/gen/ch14/test_gen_cross_clockevent_129_step_posedge_blocking_blocking_1.sv
 tests/gen/ch14/test_gen_cross_clockevent_129_step_posedge_blocking_nba_1.sv
 tests/gen/ch14/test_gen_cross_clockevent_129_zero_negedge_nba_nba_2.sv",Maintaining the planning and execution evidence of existing models.,,
-10,Assignment statements,16,Assertions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,144,"tests/ch37/test_vpi_module_relations.sv
-tests/gen/ch13/test_gen_cross_deferarg_129_signed_constref_same_task_final_nba.sv
-tests/gen/ch13/test_gen_cross_deferarg_129_signed_input_narrow_function_observed_blocking.sv",Maintaining the planning and execution evidence of existing models.,,
+10,Assignment statements,16,Assertions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,146,"tests/ch16/test_property_formal_cast_sum_width.sv
+tests/ch16/test_sequence_formal_cast_sum_width.sv
+tests/ch37/test_vpi_module_relations.sv",Maintaining the planning and execution evidence of existing models.,,
 10,Assignment statements,17,Checkers,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,27,"tests/gen/ch17/test_gen_cross_checksample_1_interface_named_edge_blocking_posedge_explicit_parity.sv
 tests/gen/ch17/test_gen_cross_checksample_1_interface_positional_after_blocking_posedge_explicit_zero.sv
 tests/gen/ch17/test_gen_cross_checksample_1_interface_wildcard_edge_nba_negedge_explicit_zero.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
@@ -688,14 +688,14 @@ tests/ch37/test_vpi_cont_assign_drivers.sv","The candidates and sources of the c
 11,Operators and expressions,12,Procedural programming statements,M,Modeling licensed,登録済み,2,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,308,"tests/ch11/test_complex_condition_3.sv
 tests/ch11/test_conditional_predicate_terms_and_attribute.sv
 tests/ch11/test_mux_edge_cases.sv",Maintaining the planning and execution evidence of existing models.,,
-11,Operators and expressions,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,543,"tests/ch11/test_bit_reverse.sv
-tests/ch11/test_ct_eval_side_effects.sv
-tests/ch13/test_abs_func.sv",Maintaining the planning and execution evidence of existing models.,,
+11,Operators and expressions,13,Tasks and functions (subroutines),M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,545,"tests/ch11/test_bit_reverse.sv
+tests/ch11/test_constant_function_scalar_one_bit_update.sv
+tests/ch11/test_constant_function_selected_one_bit_update.sv",Maintaining the planning and execution evidence of existing models.,,
 11,Operators and expressions,14,Clocking blocks,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,0,,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
 11,Operators and expressions,15,Interprocess synchronization and communication,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,26,"tests/ch7/test_associative_event_key_identity.sv
 tests/gen/ch15/test_gen_combo_event_conditional_initializer.sv
 tests/gen/ch7/test_gen_event_key_update_alias_add.sv","The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,
-11,Operators and expressions,16,Assertions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,73,"tests/ch11/test_let_declared_in_clocking_block.sv
+11,Operators and expressions,16,Assertions,M,Modeling licensed,登録済み,1,Registered as a chapter pair in a finite model.,The stimulation and observation of the registered model are discussed.,,See existing cross-references.,0,,75,"tests/ch11/test_let_declared_in_clocking_block.sv
 tests/ch11/test_let_sampled_value_clock_from_instance_context.sv
 tests/ch16/test_assertion_dist_as_inside.sv",Maintaining the planning and execution evidence of existing models.,,
 11,Operators and expressions,17,Checkers,R,Reverse and re-examination,未評価,0,The chapter pair alone does not specify the verification objective. The detailed examination of individual interactions is postponed.,Unprepared,,Unprepared,0,,1,tests/ch17/test_checker_declaration_body_forms.sv,"The candidates and sources of the citation search are verified, and the classification into E/C/N is examined.",,

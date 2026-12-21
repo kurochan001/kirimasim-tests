@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "eeece5f770445ed11a14481a4bd1a89a961f60625c009f0116635764641cf450",
+  "registry_sha256": "73a15ba0513655ce69c92c2e1b7352dfa929708e73d09d6a91d26f8c467e2ba5",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -29,9 +29,9 @@
   "extraction_progress_percent": 99.88256018790369,
   "unmapped": 5,
   "executed": 11087,
-  "executed_reproducible": 3558,
+  "executed_reproducible": 3572,
   "executed_simulated": 10794,
-  "executed_reproducible_simulated": 3265,
+  "executed_reproducible_simulated": 3279,
   "whole_standard_percent": null,
   "whole_standard_executed_percent": null,
   "registered_percent": 99.95945507622446,
@@ -44,7 +44,7 @@
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 28.851767758676612,
+  "provisional_execution_reproducible_percent": 28.965293545248134,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
@@ -54,11 +54,11 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23135,
-    "linked_test_files": 7447,
+    "suite_test_files": 23153,
+    "linked_test_files": 7465,
     "unlinked_test_files": 15688
   },
-  "collective_requirement_count": 879,
+  "collective_requirement_count": 881,
   "requirement_status_counts": {
     "pass": 11087,
     "mapped_without_pass": 1240,
@@ -144,10 +144,10 @@
       "registered": 347,
       "mapped": 347,
       "executed": 284,
-      "executed_reproducible": 71,
+      "executed_reproducible": 73,
       "design_percent": 100.0,
       "execution_percent": 81.84438040345822,
-      "execution_reproducible_percent": 20.461095100864554,
+      "execution_reproducible_percent": 21.037463976945244,
       "interpretation_pending": 0
     },
     {
@@ -252,10 +252,10 @@
       "registered": 557,
       "mapped": 557,
       "executed": 448,
-      "executed_reproducible": 49,
+      "executed_reproducible": 50,
       "design_percent": 100.0,
       "execution_percent": 80.43087971274686,
-      "execution_reproducible_percent": 8.797127468581687,
+      "execution_reproducible_percent": 8.976660682226212,
       "interpretation_pending": 0
     },
     {
@@ -480,10 +480,10 @@
       "registered": 143,
       "mapped": 143,
       "executed": 113,
-      "executed_reproducible": 2,
+      "executed_reproducible": 3,
       "design_percent": 100.0,
       "execution_percent": 79.02097902097903,
-      "execution_reproducible_percent": 1.3986013986013985,
+      "execution_reproducible_percent": 2.097902097902098,
       "interpretation_pending": 0
     },
     {
@@ -648,10 +648,10 @@
       "registered": 223,
       "mapped": 223,
       "executed": 210,
-      "executed_reproducible": 3,
+      "executed_reproducible": 12,
       "design_percent": 100.0,
       "execution_percent": 94.17040358744394,
-      "execution_reproducible_percent": 1.345291479820628,
+      "execution_reproducible_percent": 5.381165919282512,
       "interpretation_pending": 0
     },
     {
@@ -660,10 +660,10 @@
       "registered": 147,
       "mapped": 147,
       "executed": 145,
-      "executed_reproducible": 0,
+      "executed_reproducible": 1,
       "design_percent": 100.0,
       "execution_percent": 98.63945578231292,
-      "execution_reproducible_percent": 0.0,
+      "execution_reproducible_percent": 0.6802721088435374,
       "interpretation_pending": 0
     },
     {
@@ -1070,6 +1070,222 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12311,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 4a50bec71229",
+        "generated_at": "2026-12-21T21:40:43.047790+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-21.2.1.6-EXTRACT-COMPACT-PATTERN",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ARRAY",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ENUM",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-STRUCT",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
+          "SV2023-H.10.1.2-EXTRACT-MASK",
+          "SV2023-H.10.1.2-EXTRACT-SIGNED-TEXT",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.11-EXTRACT-NORMALIZATION",
+          "SV2023-H.11.4-EXTRACT-C-LAYOUT",
+          "SV2023-H.2-EXTRACT-RANGES",
+          "SV2023-H.3-EXTRACT-NAMES",
+          "SV2023-H.7.3-EXTRACT-ORDER",
+          "SV2023-H.7.5-EXTRACT-NORMALIZED",
+          "SV2023-H.7.6-EXTRACT-UNPACKED",
+          "SV2023-I.3-EXTRACT-MASK",
+          "SV2023-I.3-EXTRACT-SIGNED-TEXT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 21,
+          "fail": 8,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12298,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-21T21:41:41.125754+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 30,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12296,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-icarus14-eb2f75a2.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 14.0 (devel) (eb2f75a)",
+        "generated_at": "2026-12-21T21:40:41.584850+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 3,
+          "fail": 0,
+          "known": 28,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12296,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-kirimasim-e7a1e0c8.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-21T21:40:42.568952+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.3-EXTRACT-NAMES"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 7,
+          "fail": 6,
+          "known": 0,
+          "unsupported": 17,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12296,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-21T21:42:34.610945+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
+          "SV2023-7.10.3-EXTRACT-METHOD-SURVIVOR-REFERENCE",
+          "SV2023-H.10.1.2-EXTRACT-SIGNED-TEXT",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.11-EXTRACT-NORMALIZATION",
+          "SV2023-H.11.4-EXTRACT-C-LAYOUT",
+          "SV2023-H.2-EXTRACT-RANGES",
+          "SV2023-H.3-EXTRACT-NAMES",
+          "SV2023-H.7.3-EXTRACT-ORDER",
+          "SV2023-H.7.5-EXTRACT-NORMALIZED",
+          "SV2023-H.7.6-EXTRACT-UNPACKED",
+          "SV2023-I.3-EXTRACT-SIGNED-TEXT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 17,
+          "fail": 0,
+          "known": 11,
+          "unsupported": 0,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12298,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-21T21:44:11.033003+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
+          "SV2023-7.10.3-EXTRACT-METHOD-SURVIVOR-REFERENCE",
+          "SV2023-H.10.1.2-EXTRACT-SIGNED-TEXT",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.11-EXTRACT-NORMALIZATION",
+          "SV2023-H.11.4-EXTRACT-C-LAYOUT",
+          "SV2023-H.2-EXTRACT-RANGES",
+          "SV2023-H.3-EXTRACT-NAMES",
+          "SV2023-H.7.3-EXTRACT-ORDER",
+          "SV2023-H.7.5-EXTRACT-NORMALIZED",
+          "SV2023-H.7.6-EXTRACT-UNPACKED",
+          "SV2023-I.3-EXTRACT-SIGNED-TEXT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 17,
+          "fail": 0,
+          "known": 11,
+          "unsupported": 0,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12298,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-20261222-xezim-5b13f049.json",
+        "simulator": "xezim",
+        "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+        "generated_at": "2026-12-21T21:40:43.003836+00:00",
+        "executed": [
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-21.2.1.6-EXTRACT-COMPACT-PATTERN",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ARRAY",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ENUM",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-STRUCT",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
+          "SV2023-H.7.6-EXTRACT-UNPACKED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 10,
+          "fail": 19,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12297,
           "unmapped": 0,
           "interpretation_pending": 5
         }

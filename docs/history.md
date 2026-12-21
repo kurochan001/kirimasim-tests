@@ -1358,3 +1358,8 @@ The README describes only the current state, so the following text of README.md 
   the expected values and compared all 144 tests with plain case statements
   in three execution modes. [kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335)
   tracks the 72 mismatches on declared X/Z values.
+- [Composition checks](composition.md#focused) added 18 examples and ran
+  them with seven existing controls. The two new collective checks require
+  both the legal and illegal examples for a structure member initializer
+  and a typed sequence actual. The [division reductions](composition.md#division)
+  retain both seeds and check the full quotient and remainder with Python.

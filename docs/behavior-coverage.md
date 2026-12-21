@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.85%、全環境での実行確認 89.90%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.97%、全環境での実行確認 89.90%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -47,6 +47,13 @@
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T21:40:43.047790+00:00` / 21/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T21:41:41.125754+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T21:40:41.584850+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T21:40:42.568952+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:42:34.610945+00:00` / 17/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:44:11.033003+00:00` / 17/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T21:40:43.003836+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -15925,6 +15932,7 @@ packed構造は整数値演算／論理演算を符号性でサポートする�
 規定の性質: `mandatory`。
 
 - [test_illegal_struct_member_default_not_constant.sv](../tests/ch7/test_illegal_struct_member_default_not_constant.sv) : アンパックド構造体のメンバ a の既定値を int 変数 x にする struct { int a = x;int b;悪い( 33 行目)でのエラーを求める。局所パラメータ W による定数式の既定値 a = W * 2 と b = 1 を持つ構造体型 ok_t は規格で認められる対照で、初期化子のない変数の値を表示する制御版は Verilator で 6 1 を表示する。区別: メンバの既定値に定数式でない式を許す誤実装は 33 行目でエラーを出さず不合格になる。規格で認められる対照の行は設計の違反を指定行の 1 つに限るためのもので、判定は指定行でエラーが報告されるかを見る。
+- [test_structure_matrix_member_defaults.sv](../tests/ch7/test_structure_matrix_member_defaults.sv) で型の既定値からタグと両方の行の異なる要素を読む。コピーへの書き込み後も元の値は 22 のままとなる。
 
 ### SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS
 
@@ -15937,6 +15945,7 @@ packed構造は整数値演算／論理演算を符号性でサポートする�
 規定の性質: `mandatory`。
 
 - [test_unpacked_struct_defaults_and_net_initializer.sv](../tests/ch7/test_unpacked_struct_defaults_and_net_initializer.sv): 型のメンバ初期化子 a=3 s=hi を持つ cfg_t に全メンバを明示した assignment pattern を与え、c2 が a=9 s=ex になることを表示する。 区別: 明示初期化子より型のメンバ初期化子を優先する実装は c2 a=3 s=hi を出し、c2 a=9 b=2 s=ex と一致しない。
+- [test_structure_matrix_member_defaults.sv](../tests/ch7/test_structure_matrix_member_defaults.sv) で明示的に初期化した変数のタグと対角の要素は 8、31、43 となり、3 か所とも既定値を上書きする。
 
 ### SV2023-7.2.2-EXTRACT-NET-IGNORES-TYPE-INITIALIZER
 
@@ -18205,6 +18214,8 @@ x／zを含む四状態整数指数は無効である。
 規定の性質: `mandatory`。
 
 - [test_assoc_ref_allocates_before_callee_write.sv](../tests/ch7/test_assoc_ref_allocates_before_callee_write.sv): calleeがref formalを読む前、かつ一度も書くことなく、呼出時点ですでにmissing actual elementがnum1/exists1であることを観測する。通常assignmentへの確保はその後のa\[3\]=9とnum2で対照する。
+- [test_associative_matrix_row_ref_missing_key.sv](../tests/ch7/test_associative_matrix_row_ref_missing_key.sv) で直接読んだ後もキー 42 は存在しない。タスクに入ると行に書き込む前から exists は 1 を返す。
+- [test_associative_whole_array_member_ref.sv](../tests/ch7/test_associative_whole_array_member_ref.sv) の参照渡しでキー 42 が登録される。タスクが最初にセルを読むと既定値 12 を得る。別キーを変更しても参照先の更新は双方向に伝わる。
 
 ### SV2023-7.8.7-EXTRACT-INITIALIZE-BEFORE-READ-MODIFY
 
@@ -18325,6 +18336,7 @@ delete(index) は指定されたエントリを削除します。欠けている
 規定の性質: `mandatory`。
 
 - [test_assoc_array_methods.sv](../tests/ch7/test_assoc_array_methods.sv): presentの1とmissingの0をint resultへ受けて==1/==0と表示で検査する。単なるtruthinessと1という固定文字列だけを根拠にしない。
+- [test_associative_matrix_member_missing_update.sv](../tests/ch7/test_associative_matrix_member_missing_update.sv) では未登録のキーが登録される。未登録の要素の \[1\]\[1\] を増やす。既定値の 22 が 23 になり、タグと別の行と隣の要素には既定値が残る。
 
 ### SV2023-7.9.3-EXTRACT-SIGNATURE
 
@@ -18678,6 +18690,7 @@ prev() は、与えられたインデックスの下にある最大の鍵を検�
 合格基準: 3 のサイズは，読み込みとトラヴァースが欠けた後も残る。
 
 - [test_assoc_string_empty_and_reverse_order.sv](../tests/ch7/test_assoc_string_empty_and_reverse_order.sv)：3のサイズは読み取りとトラヴァーサルが失敗した後も残る。
+- [test_associative_matrix_row_ref_missing_key.sv](../tests/ch7/test_associative_matrix_row_ref_missing_key.sv) で利用者が指定した既定値 22 を読み、その後の exists が 0 を返すことを確認する。
 
 ### SV2023-7.9.11-EXTRACT-DEFAULT-NO-METHOD-EFFECT
 
@@ -19275,6 +19288,7 @@ unpacked 整数値連結代入を通してキューを挿入すると、元の�
 
 - [test_queue_ref_survives_unrelated_pop.sv](../tests/ch7/test_queue_ref_survives_unrelated_pop.sv): 自動タスクは、他の要素がポップされ、新しいフロントが挿入される間、キュー要素 ref を保持します。後の書き込みは 元の要素をシフトしたインデックスで変更します
 - [test_queue_reference_persistence.sv](../tests/ch7/test_queue_reference_persistence.sv)：push_front 後の生存要素，削除によって削除された要素，全キュー連結代入後に参照が古い二番目の要素を識別する遅延型リファレンス書き込み。タスクローカルの古い値はアクセス可能ですが、現在のキューは更新されません。
+- [test_queue_whole_array_member_ref.sv](../tests/ch7/test_queue_whole_array_member_ref.sv) ではメンバー全体への参照が 2 回の待機中も有効である。push_front の後で書いた 51 がタスクから見え、タスクが最後に書いた 52 は存続する要素に届く。
 
 ### SV2023-7.10.3-EXTRACT-METHOD-DELETED-REFERENCE
 
@@ -19300,6 +19314,7 @@ unpacked 整数値連結代入を通してキューを挿入すると、元の�
 
 - [test_queue_ref_survives_unrelated_pop.sv](../tests/ch7/test_queue_ref_survives_unrelated_pop.sv)：元の最初の要素へのリファレンスは、他の要素のポップとその前の挿入を生き延びる。後の遅延書き込みはインデックスが変更された後に同じ要素に到達します。
 - [test_queue_reference_persistence.sv](../tests/ch7/test_queue_reference_persistence.sv)：push_front 後の生存要素，削除によって削除された要素，全キュー連結代入後に参照が古い二番目の要素を識別する遅延型リファレンス書き込み。タスクローカルの古い値はアクセス可能ですが、現在のキューは更新されません。
+- [test_queue_record_matrix_row_ref_move.sv](../tests/ch7/test_queue_record_matrix_row_ref_move.sv) では挿入により選択した要素の添字が 2 に移る。移動先への書き込みがタスクから見える。別の要素の削除後、タスクの最後の書き込みは添字 1 の要素に届く。
 
 ### SV2023-7.10.3-EXTRACT-WHOLE-ASSIGNMENT-REFERENCE
 
@@ -28825,6 +28840,8 @@ RHS 表現は，プロセスの外部にある表現である。
 規定の性質: `definition`。
 
 - [test_assign_incr_decr.sv](../tests/ch11/test_assign_incr_decr.sv): b = ++a, b = a++, b = --a, b = a-- と括弧なしの b = b + ++a を実行し、直後の文で a と b をそれぞれ 11/11, 12/11, 11/11, 10/11, 合計12と比較し、不一致ならFAIL行を出す（期待出力はPASS行のみ）。 区別: 前置形が旧値を返す誤実装なら b=10 で 'FAIL: Pre-inc b' が、後置形が新値を返すなら 'FAIL: Post-inc b = 12' が、ブロッキングでなく更新が遅れるなら直後の a 比較で 'FAIL: Pre-inc a = 10' が出力され、括弧を要求する実装なら b + ++a がコンパイルできず期待出力と一致しない。
+- [test_constant_function_scalar_one_bit_update.sv](../tests/ch11/test_constant_function_scalar_one_bit_update.sv) で演算結果を捨て、別の文でスカラーの bit を拡張する。前置・後置とも増加後は 0、減少後は 1 を格納する。
+- [test_constant_function_selected_one_bit_update.sv](../tests/ch11/test_constant_function_selected_one_bit_update.sv) で演算結果を捨て、別の文で選択した bit を拡張する。前置・後置とも増加後は 0、減少後は 1 を格納する。
 
 ### SV2023-11.4.2-EXTRACT-REAL-STEP
 
@@ -28915,6 +28932,8 @@ x／zを含む算術演算子は算術未知値則に従って全てのxの結�
 
 - [test_gen_xz_div_03.sv](../tests/gen/ch11/test_gen_xz_div_03.sv)：発生器ファミリーと発生した刺激／期待線をすべて検討した。独立した文字レベルの計算が オラクル全体に一致する既知の無符号演算子は独立にチェックされた非ゼロの算術結果を与える。未知の演算子とゼロ除数も適用される場合はそれぞれ別のルールに従います。ここでの幅は，宣言されたオペランドと結果の幅が等しいことを意味します。
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv)：bit 63以上のオーバーフロー境界，符号負の値，高ビットを含む算術値を観測し，完全な期待出力／カウンタマッチングを行う。ラベルだけでは推論できません
+- [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv) では 192 bit の被除数を符号なしの 65 bit 値で割り、商の全桁が Python の整数演算（integer の divmod）と一致することを確認する。
+- [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv) では 128 bit の被除数を符号なしの 128 bit 値で割り、商の全桁が Python の整数演算（integer の divmod）と一致することを確認する。
 
 ### SV2023-11.4.3-EXTRACT-DIV-TRUNCATES-ZERO
 
@@ -28968,6 +28987,8 @@ x／zを含む算術演算子は算術未知値則に従って全てのxの結�
 - [test_gen_xz_mod_03.sv](../tests/gen/ch11/test_gen_xz_mod_03.sv)：発生器ファミリーと発生した刺激／期待線をすべて検討した。独立した文字レベルの計算が オラクル全体に一致する既知の無符号演算子は独立にチェックされた非ゼロの算術結果を与える。未知の演算子とゼロ除数も適用される場合はそれぞれ別のルールに従います。ここでの幅は，宣言されたオペランドと結果の幅が等しいことを意味します。
 - [test_gen_xz_mod_04.sv](../tests/gen/ch11/test_gen_xz_mod_04.sv)：発生器ファミリーと発生した刺激／期待線をすべて検討した。独立した文字レベルの計算が オラクル全体に一致する既知の無符号演算子は独立にチェックされた非ゼロの算術結果を与える。未知の演算子とゼロ除数も適用される場合はそれぞれ別のルールに従います。ここでの幅は，宣言されたオペランドと結果の幅が等しいことを意味します。
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv)：bit 63以上のオーバーフロー境界，符号負の値，高ビットを含む算術値を観測し，完全な期待出力／カウンタマッチングを行う。ラベルだけでは推論できません
+- [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv) では 192 bit の剰余を下位ワードより上も含めて Python の整数演算（integer の divmod）と照合する。
+- [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv) では 128 bit の剰余を下位ワードより上も含めて Python の整数演算（integer の divmod）と照合する。
 
 ### SV2023-11.4.3-EXTRACT-MOD-REMAINDER-SIGN
 
@@ -40387,6 +40408,7 @@ F.4.1 の再書き込みを行うと，順序インスタンスは名前解決�
 規定の性質: `mandatory`。
 
 - [test_illegal_typed_formal_queue_actual.sv](../tests/ch16/test_illegal_typed_formal_queue_actual.sv): int の typed formal に int の queue を actual として渡す。 区別: typed formal の actual の cast compatibility を検査しない実装はこの設計を受理する。
+- [test_sequence_formal_cast_sum_width.sv](../tests/ch16/test_sequence_formal_cast_sum_width.sv) では式を渡すと、広い仮引数は桁上がりを残し、狭い仮引数は比較前に切り詰める。対照例も両方通る。
 
 ### SV2023-16.8.1-EXTRACT-EDGE-OPERAND
 
@@ -43484,6 +43506,7 @@ accept_on , reject_on , sync_accept_onとsync_reject_onは再帰的な性質で�
 規定の性質: `mandatory`。
 
 - [test_sequence_formal_arguments_substitution.sv](../tests/ch16/test_sequence_formal_arguments_substitution.sv): property p_typed は bit \[3:0\] の typed formal と sequence 型の formal を持ち、actual の byte 8'ha5 を 4'h5 に cast して sq |-\> (v == 4'h5) を評価する。go=1 の tick 5 で非空虚に 1 回成功する。 区別: typed formal の cast をしない実装は右辺を 4'h5 と比較して失敗し、typed_pass が 0・typed_fail が 1 になる。
+- [test_property_formal_cast_sum_width.sv](../tests/ch16/test_property_formal_cast_sum_width.sv) では式を渡すと、広い仮引数は桁上がりを残し、狭い仮引数は比較前に切り詰める。対照例も両方通る。
 
 ### SV2023-16.12.19-EXTRACT-INPUT-ONLY
 
@@ -58799,6 +58822,7 @@ logic に対しては，0／1強度が一致する場合は記憶法を用い，
 規定の性質: `implementation_defined`。
 
 - [test_compact_pattern_formats_aggregate.sv](../tests/ch21/test_compact_pattern_formats_aggregate.sv): 単一文字列の引用符と短い構造体の両要素を照合する。処理系による表記の選択を許し、長い構造体では通常形式と短縮形式の出力長と内容を観測する。
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv) では %0p の書式処理が前後の目印の間で完了し、元データに変更がないことだけを確認する。短縮した表示の表記は処理系が決める。
 
 ### SV2023-21.2.1.6-EXTRACT-PATTERN-ARRAY
 
@@ -58811,6 +58835,7 @@ logic に対しては，0／1強度が一致する場合は記憶法を用い，
 規定の性質: `mandatory`。
 
 - [test_pattern_print_array_and_packed_struct.sv](../tests/ch21/test_pattern_print_array_and_packed_struct.sv): 3個の4-bit要素からなるunpacked配列は代入パターンとして出力され、省略可能な添字ラベルと空白を除くと、3つの値が順に残る。区別: 配列をベクトルとして出力する、要素を省く、または正規化後もラベルを残すツールは、期待する行と異なる出力になる。
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv) で両方の行列の色を使って二つの構造体を識別する。
 
 ### SV2023-21.2.1.6-EXTRACT-PATTERN-ENUM
 
@@ -58823,6 +58848,8 @@ logic に対しては，0／1強度が一致する場合は記憶法を用い，
 規定の性質: `mandatory`。
 
 - [test_pattern_format_enum_value.sv](../tests/ch21/test_pattern_format_enum_value.sv): 有効な enum 値 ON を名前で、範囲外の mode_t'(9) を基底型 int の未書式表示である 9 で 表示することを確認する。 区別: 範囲外の値も列挙名で出そうとする実装、または有効値も数値で出す実装ではinvalid 行か valid 行が期待と変わる。
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv) で二つの構造体の行列要素に BLUE、GREEN、RED、GOLD の名前が含まれることを確かめる。
+- [test_pattern_associative_records_array_members.sv](../tests/ch21/test_pattern_associative_records_array_members.sv) では二つの構造体から NORTH、SOUTH、EAST、WEST が連想配列全体のパターンに現れる。
 
 ### SV2023-21.2.1.6-EXTRACT-PATTERN-HANDLES
 
@@ -58895,6 +58922,7 @@ unpacked packed 構造値を名前付き要素代入パターンとして出力�
 規定の性質: `mandatory`。
 
 - [test_ch21_extra_pattern_unpacked_struct.sv](../tests/ch21/test_ch21_extra_pattern_unpacked_struct.sv) : シミュレーションで 21.2.1.6 - EXTRACT-PATTERN-STRUCT を観測する。文字列メンバーを含む unpacked 構造は %p でフォーマットされます。空白を取り除いた結果は'{name: "alpha",value: "beta"}です。これは、要素が宣言された名前を持ち、文字列値が引用符で囲まれた代入パターンです。区別: 新規テストで要求の条件を刺激し、規格から導いた期待値と比較します。
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv) で配列全体のパターンにメンバー名 tag と grid が含まれることを確認する。
 
 ### SV2023-21.2.1.6-EXTRACT-SINGULAR-PATTERN
 
@@ -89225,6 +89253,7 @@ packed unpacked 次元範囲を指定しないオープン配列は，一般的�
 規定の性質: `definition`。
 
 - [test_dpi_open_array.sv](../tests/ch35/test_dpi_open_array.sv): 同一unsized unpacked formalを4要素ascendingと5要素descendingへ呼び、各範囲/サイズと合計を比較してgeneric sizeを実観測する。
+- [test_dpi_open_formal_descending_negative_index.sv](../tests/ch35/test_dpi_open_formal_descending_negative_index.sv) ではオープン配列のハンドルが境界 3 と -1 を保持し、最小添字の要素の重みが 1 となる。
 
 ### SV2023-35.5.6.1-EXTRACT-OPEN-IMPORT-ONLY
 
@@ -136839,6 +136868,7 @@ integer変数は，マッピングされたC符号型の符号なしの相当物
 規定の性質: `mandatory`。
 
 - [test_dpi_sized_unpacked_array.sv](../tests/ch35/test_dpi_sized_unpacked_array.sv): ascending/descending両formalで低いSV indexがC0になることを非対称weighted sum300/200で区別し、C0から書くoutput ramp100..103のindexも確認する。
+- [test_dpi_fixed_formal_descending_negative_index.sv](../tests/ch35/test_dpi_fixed_formal_descending_negative_index.sv) では添字 -1 が C のオフセット 0 に対応する。その要素を 10 増やすと重み付きの和は 35 から 45 に増える。
 
 ### SV2023-H.7.7-EXTRACT-TYPES
 
@@ -137593,6 +137623,7 @@ SV_MASK（N）は（-1左シフトN）のビット補数を用い，ヘッダの
 規定の性質: `definition`。
 
 - [test_svdpi_h_sv_mask.sv](../tests/ch35/test_svdpi_h_sv_mask.sv): SV_MASKの置換リストを文字列化して(~(-1 \<\< (N)))と比較し、SV_MASK(5)の型がintであること、SV_MASK(1)/(5)/(31)が0x1/0x1f/0x7fffffffであることを、期待出力の最初の3行と比較する。 区別: 規格と異なる式で書いたマスク（例: ~(0xffffffffU \<\< (N)) や ((1 \<\< (N)) - 1)）では1行目が0に、符号なしの式では2行目も0になり、期待出力と一致しない。
+- [test_svdpi_h_mask_expansion_only.sv](../tests/ch35/test_svdpi_h_mask_expansion_only.sv) で SV_MASK に識別子を渡して展開結果を文字列化し、評価を行わずに置換トークンを確認する。
 
 ### SV2023-H.10.1.2-EXTRACT-NCHUNKS
 
@@ -137629,6 +137660,7 @@ SV_GET_UNSIGNED_BITS(VALUE, N)は、N = 32ならVALUEを変更せずに返し、
 規定の性質: `definition`。
 
 - [test_dpi_svdpi_scalar_and_chunk_types.sv](../tests/ch35/test_dpi_svdpi_scalar_and_chunk_types.sv): c_check_types が SV_GET_UNSIGNED_BITS(0xabcd1234, N) を N=32, 16, 8, 1 で評価し、N=32 では値そのまま 0xabcd1234、N\<32 では下位 N ビットだけを残した 0x1234 0x34 0x0 を出力する。 区別: N=32 の特別扱いがなく VALUE & SV_MASK(32) を計算する実装では 32 ビットシフトのため 0xabcd1234 にならず、マスクのビット数を誤る（N+1 ビットや N-1 ビット残す）実装では 0x1234/0x34/0x0 のいずれかが変わる。
+- [test_svdpi_h_mask_numeric_boundaries.sv](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv) で符号なしの取り出しについて、幅 0、語長の一つ下、語全体がそのまま返る場合を確かめる。
 
 ### SV2023-H.10.1.3-EXTRACT-ARRAY-TYPE
 

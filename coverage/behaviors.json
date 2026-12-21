@@ -55905,6 +55905,39 @@
               "contains": "typedef struct { int a = W * 2; int b = 1; } ok_t;"
             }
           ]
+        },
+        {
+          "test": "tests/ch7/test_structure_matrix_member_defaults.sv",
+          "observation": "Read the tag and distinct cells in both rows from the type defaults. A later write to a copy must leave 22 in the original.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.sv",
+              "contains": "row_t grid [0:1] ="
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.sv",
+              "contains": "record_t other ="
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.sv",
+              "contains": "copy.grid[1][1]++;"
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.expected",
+              "contains": "default 7 11 22 23"
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.expected",
+              "contains": "copy 23 12"
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.expected",
+              "contains": "explicit 8 31 43"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -55912,6 +55945,18 @@
           "section": "7.2.2",
           "blocks": [
             "B003"
+          ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "constant_and_nonconstant_initializers",
+          "observation": "Pair a legal constant matrix default with rejection of a nonconstant member initializer.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "tests": [
+            "tests/ch7/test_illegal_struct_member_default_not_constant.sv",
+            "tests/ch7/test_structure_matrix_member_defaults.sv"
           ]
         }
       ]
@@ -55939,6 +55984,39 @@
             {
               "file": "tests/ch7/test_unpacked_struct_defaults_and_net_initializer.expected",
               "contains": "c2 a=9 b=2 s=ex"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_structure_matrix_member_defaults.sv",
+          "observation": "The tag and two corners of the explicitly initialized variable are 8, 31 and 43, overriding all three member defaults.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.sv",
+              "contains": "row_t grid [0:1] ="
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.sv",
+              "contains": "record_t other ="
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.sv",
+              "contains": "copy.grid[1][1]++;"
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.expected",
+              "contains": "default 7 11 22 23"
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.expected",
+              "contains": "copy 23 12"
+            },
+            {
+              "file": "tests/ch7/test_structure_matrix_member_defaults.expected",
+              "contains": "explicit 8 31 43"
             }
           ]
         }
@@ -66857,6 +66935,92 @@
               "contains": "entry before formal read: num=1 exists=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+          "observation": "The direct read leaves key 42 absent. At entry to the task exists is one before any write to the row.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "61f949d23804e3d8414f20db5a385d89d9bc3e6aff2563769307e24cdf31d7f9",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+              "contains": "edit(items[42].grid[1]);"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+              "contains": "items.exists(42)"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+              "contains": "default:PRESET"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "default 22"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "exists 0"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "entry 1 22"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "live 91"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "alias 90 91"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "final 7 13 93 2"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_associative_whole_array_member_ref.sv",
+          "observation": "The ref actual allocates key 42. Its first read in the task gives default cell 12. Writes cross the alias in both directions while other keys change.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "0a516bbfc385ad5096a1fbcfcca048f9ec4e83065bd558db0ee4c6b77faf172c",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.sv",
+              "contains": "edit(items[42].data);"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.sv",
+              "contains": "items.exists(42)"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.sv",
+              "contains": "items.delete(5);"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.expected",
+              "contains": "before 0"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.expected",
+              "contains": "entry 1 12"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.expected",
+              "contains": "live 50"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.expected",
+              "contains": "alias 50 51"
+            },
+            {
+              "file": "tests/ch7/test_associative_whole_array_member_ref.expected",
+              "contains": "final 7 52 2"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -67508,6 +67672,31 @@
             {
               "file": "tests/ch7/test_assoc_array_methods.expected",
               "contains": "PASS: aa.exists(\"apple\") = 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_associative_matrix_member_missing_update.sv",
+          "observation": "The key changes from absent to present. Increment a missing entry at [1][1]. The default 22 becomes 23 while the tag, other row and adjacent cell keep their defaults.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "5f80d2ee6bab2173d0012895c6a17db3b4e196c071780563beda754a5295579f",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_associative_matrix_member_missing_update.sv",
+              "contains": "table_by_id[42].grid[1][1]++;"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_member_missing_update.sv",
+              "contains": "table_by_id.exists(42)"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_member_missing_update.expected",
+              "contains": "before 0"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_member_missing_update.expected",
+              "contains": "after 1 7 12 23 23"
             }
           ]
         }
@@ -69099,6 +69288,51 @@
             {
               "file": "tests/ch7/test_assoc_string_empty_and_reverse_order.expected",
               "contains": "end=0,0 size=3"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+          "observation": "The first read yields 22 from the user default and the following exists call still yields zero.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "61f949d23804e3d8414f20db5a385d89d9bc3e6aff2563769307e24cdf31d7f9",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+              "contains": "edit(items[42].grid[1]);"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+              "contains": "items.exists(42)"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.sv",
+              "contains": "default:PRESET"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "default 22"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "exists 0"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "entry 1 22"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "live 91"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "alias 90 91"
+            },
+            {
+              "file": "tests/ch7/test_associative_matrix_row_ref_missing_key.expected",
+              "contains": "final 7 13 93 2"
             }
           ]
         }
@@ -71361,6 +71595,39 @@
               "contains": "t=3: q = 5 10 21 30\nwatch1 at 6: r=22\nt=7: q = 5 10 30\nwatch2 at 8: r=11\nt=9: q = 5 10 30 40"
             }
           ]
+        },
+        {
+          "test": "tests/ch7/test_queue_whole_array_member_ref.sv",
+          "observation": "A ref to the entire member stays live through two delays. The task sees 51 written after push_front and its own final write of 52 reaches the surviving element.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9142f809dcd4b5bc8eb56c28c4b50a508c0d9a6099b8bf24dec8287b939d056f",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_queue_whole_array_member_ref.sv",
+              "contains": "edit(q[0].data);"
+            },
+            {
+              "file": "tests/ch7/test_queue_whole_array_member_ref.sv",
+              "contains": "q.push_front(guard);"
+            },
+            {
+              "file": "tests/ch7/test_queue_whole_array_member_ref.sv",
+              "contains": "q.delete(0);"
+            },
+            {
+              "file": "tests/ch7/test_queue_whole_array_member_ref.expected",
+              "contains": "moved 7 50 41"
+            },
+            {
+              "file": "tests/ch7/test_queue_whole_array_member_ref.expected",
+              "contains": "alias 50 51"
+            },
+            {
+              "file": "tests/ch7/test_queue_whole_array_member_ref.expected",
+              "contains": "final 7 50 51 52"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -71448,6 +71715,43 @@
             {
               "file": "tests/ch7/test_queue_reference_persistence.expected",
               "contains": "t=3: q = 5 10 21 30\nwatch1 at 6: r=22\nt=7: q = 5 10 30\nwatch2 at 8: r=11\nt=9: q = 5 10 30 40"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
+          "observation": "Insertion moves the selected element to index 2. A write there is visible to the task. After deletion of a different element the last task write reaches index 1.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "a750cb1f455cfefdfadcf8122bdf1f159f842a8df7ac461d64abeb94e247b080",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
+              "contains": "edit(q[1].grid[1]);"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
+              "contains": "q.push_front(guard);"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.sv",
+              "contains": "q.delete(1);"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
+              "contains": "moved 2 80"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
+              "contains": "inside 80 81"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
+              "contains": "kept 2 82"
+            },
+            {
+              "file": "tests/ch7/test_queue_record_matrix_row_ref_move.expected",
+              "contains": "final 80 99 22 35"
             }
           ]
         }
@@ -114841,6 +115145,64 @@
               "contains": "PASS: Increment/decrement"
             }
           ]
+        },
+        {
+          "test": "tests/ch11/test_constant_function_scalar_one_bit_update.sv",
+          "observation": "Discard the operator result and widen a scalar bit in a later statement. Both forms store 0 after increment and 1 after decrement.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "93666c2cfeab49f709181b87e88a044038b109e64d57e0797d8b2506c79ea8f4",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_constant_function_scalar_one_bit_update.sv",
+              "contains": "x++;"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_scalar_one_bit_update.sv",
+              "contains": "x--;"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_scalar_one_bit_update.sv",
+              "contains": "POST_INC = inc(1);"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_scalar_one_bit_update.expected",
+              "contains": "post 0 1"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_scalar_one_bit_update.expected",
+              "contains": "pre 0 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch11/test_constant_function_selected_one_bit_update.sv",
+          "observation": "Discard the operator result and widen a selected bit in a later statement. Both forms store 0 after increment and 1 after decrement.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d93d1550c6994458f5d4bae9d5e6cd613a1a23df6981431ea1a5b1e3270bf895",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_constant_function_selected_one_bit_update.sv",
+              "contains": "x[1]++;"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_selected_one_bit_update.sv",
+              "contains": "x[1]--;"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_selected_one_bit_update.sv",
+              "contains": "POST_INC = inc(1);"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_selected_one_bit_update.expected",
+              "contains": "post 0 1"
+            },
+            {
+              "file": "tests/ch11/test_constant_function_selected_one_bit_update.expected",
+              "contains": "pre 0 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -115572,6 +115934,56 @@
               "contains": "a / b = 000000003333333333333333"
             }
           ]
+        },
+        {
+          "test": "tests/ch11/test_unsigned_divmod_seed_20261221040.sv",
+          "observation": "The 192-bit numerator divided by a 65-bit unsigned value gives the full quotient from integer divmod.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e629dbb4a49ab286ca9cb4cc7bb9fb59ea003e625f405f32689067fabf0fa7a2",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.sv",
+              "contains": "numer / denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.sv",
+              "contains": "numer % denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.expected",
+              "contains": "q=0000000000000000364e9408dde450596f13a30b96242c37"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.expected",
+              "contains": "r=00000000000000000000000000000000fcb3962ed3b6eca4"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch11/test_unsigned_divmod_seed_20261221054.sv",
+          "observation": "The 128-bit numerator divided by a 128-bit unsigned value gives the full quotient from integer divmod.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "2ab16ed1c38196aa62da771d5130053b17049b2ecdbba86869135ff14dbf3918",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.sv",
+              "contains": "numer / denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.sv",
+              "contains": "numer % denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.expected",
+              "contains": "q=00000000000000000751d59f503c7766"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.expected",
+              "contains": "r=000000000000001482c89dd01be86ab0"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -115811,6 +116223,56 @@
             {
               "file": "tests/ch11/test_arithmetic_wider_than_64_bits.expected",
               "contains": "a % b = 4"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch11/test_unsigned_divmod_seed_20261221040.sv",
+          "observation": "The 192-bit remainder agrees with integer divmod, including bits above the low word.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e629dbb4a49ab286ca9cb4cc7bb9fb59ea003e625f405f32689067fabf0fa7a2",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.sv",
+              "contains": "numer / denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.sv",
+              "contains": "numer % denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.expected",
+              "contains": "q=0000000000000000364e9408dde450596f13a30b96242c37"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221040.expected",
+              "contains": "r=00000000000000000000000000000000fcb3962ed3b6eca4"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch11/test_unsigned_divmod_seed_20261221054.sv",
+          "observation": "The 128-bit remainder agrees with integer divmod, including bits above the low word.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "2ab16ed1c38196aa62da771d5130053b17049b2ecdbba86869135ff14dbf3918",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.sv",
+              "contains": "numer / denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.sv",
+              "contains": "numer % denom"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.expected",
+              "contains": "q=00000000000000000751d59f503c7766"
+            },
+            {
+              "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.expected",
+              "contains": "r=000000000000001482c89dd01be86ab0"
             }
           ]
         }
@@ -168845,6 +169307,31 @@
               "contains": ":expected_stderr_regex: test_illegal_typed_formal_queue_actual\\.sv:27:"
             }
           ]
+        },
+        {
+          "test": "tests/ch16/test_sequence_formal_cast_sum_width.sv",
+          "observation": "With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e79289ea179bf3ccf7fb788bc7b0f6414ad985d2c73a25020cdbc28470d52db7",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_sequence_formal_cast_sum_width.sv",
+              "contains": "sequence wide(logic [1:0] x);"
+            },
+            {
+              "file": "tests/ch16/test_sequence_formal_cast_sum_width.sv",
+              "contains": "narrow(a + b)"
+            },
+            {
+              "file": "tests/ch16/test_sequence_formal_cast_sum_width.sv",
+              "contains": "wide(a + b)"
+            },
+            {
+              "file": "tests/ch16/test_sequence_formal_cast_sum_width.expected",
+              "contains": "wide=1 narrow=1 untyped=1 cast=1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -168852,6 +169339,18 @@
           "section": "16.8.1",
           "blocks": [
             "B003"
+          ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "cast_expression_and_reject_queue",
+          "observation": "Require a valid expression cast and the rejection of an incompatible queue actual.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "tests": [
+            "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
+            "tests/ch16/test_sequence_formal_cast_sum_width.sv"
           ]
         }
       ]
@@ -181197,6 +181696,31 @@
             {
               "file": "tests/ch16/test_sequence_formal_arguments_substitution.expected",
               "contains": "typed passes=1 fails=0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_property_formal_cast_sum_width.sv",
+          "observation": "With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "bdc7cbb05c7f2d1c9cbb5f7d71479d20427f7bb40daff284558a4457cade1c78",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_property_formal_cast_sum_width.sv",
+              "contains": "property wide(logic [1:0] x);"
+            },
+            {
+              "file": "tests/ch16/test_property_formal_cast_sum_width.sv",
+              "contains": "narrow(a + b)"
+            },
+            {
+              "file": "tests/ch16/test_property_formal_cast_sum_width.sv",
+              "contains": "wide(a + b)"
+            },
+            {
+              "file": "tests/ch16/test_property_formal_cast_sum_width.expected",
+              "contains": "wide=1 narrow=1 untyped=1 cast=1"
             }
           ]
         }
@@ -239076,6 +239600,43 @@
               "contains": "aggregate results=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+          "observation": "Only check completion of %0p between literal markers and intact data. Its compact spelling is implementation specific.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "94b26bceb614116c6d8dd96047e9397c07103c6c61cc7b37b2dd7fff0e68e354",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"%p\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"L%0pR\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "has(full, \"BLUE\")"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "fields 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "records 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "markers 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "intact 1 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -239110,6 +239671,43 @@
             {
               "file": "tests/ch21/test_pattern_print_array_and_packed_struct.expected",
               "contains": "array '{1,2,3}"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+          "observation": "Observe two distinct records using colors in both matrices.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "94b26bceb614116c6d8dd96047e9397c07103c6c61cc7b37b2dd7fff0e68e354",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"%p\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"L%0pR\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "has(full, \"BLUE\")"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "fields 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "records 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "markers 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "intact 1 1"
             }
           ]
         }
@@ -239150,6 +239748,76 @@
             {
               "file": "tests/ch21/test_pattern_format_enum_value.expected",
               "contains": "valid=ON"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+          "observation": "Expect the names BLUE, GREEN, RED and GOLD in the matrix elements of the two records.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "94b26bceb614116c6d8dd96047e9397c07103c6c61cc7b37b2dd7fff0e68e354",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"%p\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"L%0pR\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "has(full, \"BLUE\")"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "fields 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "records 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "markers 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "intact 1 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_pattern_associative_records_array_members.sv",
+          "observation": "The two records contribute NORTH, SOUTH, EAST and WEST to the pattern of the entire associative array.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "c24197039b9c50d581ef3ea6a58d303d11fd6d4c83bcf888b1da5110d5bce8fd",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_pattern_associative_records_array_members.sv",
+              "contains": "$sformatf(\"%p\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_array_members.sv",
+              "contains": "has(full, \"NORTH\")"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_array_members.expected",
+              "contains": "fields 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_array_members.expected",
+              "contains": "records 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_array_members.expected",
+              "contains": "markers 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_array_members.expected",
+              "contains": "intact 1 1"
             }
           ]
         }
@@ -239374,6 +240042,43 @@
             {
               "file": "tests/ch21/test_ch21_extra_pattern_unpacked_struct.expected",
               "contains": "record='{name:\"alpha\",value:\"beta\"}"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+          "observation": "The whole-array pattern contains both member names tag and grid.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "94b26bceb614116c6d8dd96047e9397c07103c6c61cc7b37b2dd7fff0e68e354",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"%p\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "$sformatf(\"L%0pR\", items);"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.sv",
+              "contains": "has(full, \"BLUE\")"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "fields 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "records 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "markers 1 1"
+            },
+            {
+              "file": "tests/ch21/test_pattern_associative_records_matrix_members.expected",
+              "contains": "intact 1 1"
             }
           ]
         }
@@ -387446,6 +388151,39 @@
             {
               "file": "tests/ch35/test_dpi_open_array.c",
               "contains": "int dpi_sum(const svOpenArrayHandle a)"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch35/test_dpi_open_formal_descending_negative_index.sv",
+          "observation": "The open handle preserves 3 and -1 as the bounds and gives a weight of one to the low element.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "fab5174f94057adc19521f8385ada351208061627127a9e7bbd3006d0db7f202",
+          "evidence": [
+            {
+              "file": "tests/ch35/test_dpi_open_formal_descending_negative_index.sv",
+              "contains": "weigh_open(input int a[])"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_formal_descending_negative_index.sv",
+              "contains": "data[-1] += 10;"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_formal_descending_negative_index.c",
+              "contains": "svLeft(a, 1) != 3"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_formal_descending_negative_index.c",
+              "contains": "svGetArrElemPtr1(a, i)"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_formal_descending_negative_index.expected",
+              "contains": "before 35"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_formal_descending_negative_index.expected",
+              "contains": "after 45"
             }
           ]
         }
@@ -578003,6 +578741,35 @@
               "contains": "sum += a[i] * (i + 1);"
             }
           ]
+        },
+        {
+          "test": "tests/ch35/test_dpi_fixed_formal_descending_negative_index.sv",
+          "observation": "Index -1 has C offset zero. Changing it by 10 increases the weighted sum from 35 to 45.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "f2f844abaaf6f84c6d97eeac25f27887a4a7f0a8aa7813ff0f80ae624b128881",
+          "evidence": [
+            {
+              "file": "tests/ch35/test_dpi_fixed_formal_descending_negative_index.sv",
+              "contains": "weigh_fixed(input int a[3:-1])"
+            },
+            {
+              "file": "tests/ch35/test_dpi_fixed_formal_descending_negative_index.sv",
+              "contains": "data[-1] += 10;"
+            },
+            {
+              "file": "tests/ch35/test_dpi_fixed_formal_descending_negative_index.c",
+              "contains": "a[i] * (i + 1)"
+            },
+            {
+              "file": "tests/ch35/test_dpi_fixed_formal_descending_negative_index.expected",
+              "contains": "before 35"
+            },
+            {
+              "file": "tests/ch35/test_dpi_fixed_formal_descending_negative_index.expected",
+              "contains": "after 45"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -581360,6 +582127,27 @@
               "contains": "SV_MASK(N) expands to (~(-1 << (N))) 1\nSV_MASK(5) has type int 1\nSV_MASK of 1 5 31 is 0x1 0x1f 0x7fffffff 1\n"
             }
           ]
+        },
+        {
+          "test": "tests/ch35/test_svdpi_h_mask_expansion_only.sv",
+          "observation": "Stringify a symbolic expansion of SV_MASK and check its replacement tokens without evaluating it.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "1d73ac68f305efb0ec68d74e12ca3f7f4a06d275b7a720597939ab87fa6558fb",
+          "evidence": [
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_expansion_only.sv",
+              "contains": "mask_text());"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_expansion_only.c",
+              "contains": "EXPANSION(SV_MASK(width))"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_expansion_only.expected",
+              "contains": "tokens 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -581482,6 +582270,39 @@
             {
               "file": "tests/ch35/test_dpi_svdpi_scalar_and_chunk_types.expected",
               "contains": "SV_GET_UNSIGNED_BITS of 0xabcd1234 with 32 16 8 1: 0xabcd1234 0x1234 0x34 0x0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv",
+          "observation": "Observe zero, the high boundary below a full word, and full-word passthrough of the unsigned extraction.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d9b6bbcc5ef1fdd7324a5c168d5143cfdb345a969bcf68f07c51a5f193c26f36",
+          "evidence": [
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv",
+              "contains": "mask_values());"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv",
+              "contains": "signed_values());"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.c",
+              "contains": "SV_GET_UNSIGNED_BITS(0xfedcba98u, 32)"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.c",
+              "contains": "SV_GET_SIGNED_BITS(0xfedcba98u, 32)"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.expected",
+              "contains": "mask 1"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_mask_numeric_boundaries.expected",
+              "contains": "signed 1"
             }
           ]
         }

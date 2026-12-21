@@ -1881,3 +1881,15 @@ ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace
 
 テスト全体では kirimasim と Lyra が 3 行とも一致しました。Xezim 0.11.8 は `a: 7 7 7` と表示し、`b` と `data` の行は一致しました。
 Icarus の欄は配列 `a` だけを切り出した結果です。この版では、`b` のスカラー値の default と、固定長の行を持つ動的配列 `data` が未対応です。Icarus 14.0 devel `ca6b8d376` は `a` と `b` の宣言で構文エラーになりました。
+
+<a id="composition-20261222"></a>
+
+## 2026-12-22 — 除算、行列の既定値、DPI のトークン
+
+[符号なし除算の 2 例](composition.ja.md#division)は元のシードのオペランドをそのまま使います。Icarus Verilog 13.0 では [test_unsigned_divmod_seed_20261221040](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv) の vvp が制限時間の 60 秒を超えました。[test_unsigned_divmod_seed_20261221054](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv) の商の末尾は期待値 `0751d59f503c7766` に対して `0787878787878787` でした。剰余は一致しました。Icarus 14.0 devel `eb2f75a2` と Verilator 5.054 は 2 例の商と剰余がともに一致しました。
+
+次の Verilator 5.054 の結果はシード 1 と 73 の両方で確認しました。
+
+- [test_structure_matrix_member_defaults](../tests/ch7/test_structure_matrix_member_defaults.sv) の 3 セルは、既定値 11、22、23 に対して 0、0、0 でした。[test_associative_matrix_member_missing_update](../tests/ch7/test_associative_matrix_member_missing_update.sv) の最初の増加後は、期待値 12、23、23 に対して 0、1、0 でした。タグはどちらも 7 です（§7.2.2、§7.8.7）。
+- [test_pattern_associative_records_array_members](../tests/ch21/test_pattern_associative_records_array_members.sv) と [test_pattern_associative_records_matrix_members](../tests/ch21/test_pattern_associative_records_matrix_members.sv) は `%p` でフィールド名を確認できました。§21.2.1.6 に基づいて調べた有効な列挙名はどちらの組もそろいませんでした。空白と短縮書式 `%0p` の表記は固定していません。
+- [test_svdpi_h_mask_expansion_only](../tests/ch35/test_svdpi_h_mask_expansion_only.sv) は `SV_MASK` のトークンの差を検出します。ヘッダーは符号なしの 16 進定数を使っています（H.10.1.2、I.3）。独立した[数値テスト](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv)は検査した境界で一致しました。

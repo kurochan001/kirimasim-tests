@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.85%, and execution coverage across all environments is 89.90%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.97%, and execution coverage across all environments is 89.90%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -47,6 +47,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T21:40:43.047790+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T21:41:41.125754+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T21:40:41.584850+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T21:40:42.568952+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:42:34.610945+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T21:44:11.033003+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T21:40:43.003836+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -15925,6 +15932,7 @@ Acceptance criterion: Eligible structure members may declare default values; the
 Normative role: `mandatory`。
 
 - [test_illegal_struct_member_default_not_constant.sv](../tests/ch7/test_illegal_struct_member_default_not_constant.sv): Sets the default value of member a of the unpacked structure to int variable x. struct { int a = x; int b; } bad; The error is found at (33 line). The structure type ok_t with default values of the constants by local parameter W a = W * 2 and b = 1 is the standardized contrast, while the control version displaying the values of the variables without initialization displays 6 1 in Verilator. Distinguishing observation: A incorrect implementation that allows a non-constant expression to be the default value of a member fails without an error on line 33. The rows of the contradictions recognized by the standard are for limiting the design violation to 1 of the specified rows, and the judgement is to see if the error is reported in the specified rows.
+- [test_structure_matrix_member_defaults.sv](../tests/ch7/test_structure_matrix_member_defaults.sv): Read the tag and distinct cells in both rows from the type defaults. A later write to a copy must leave 22 in the original.
 
 ### SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS
 
@@ -15937,6 +15945,7 @@ Acceptance criterion: An explicit variable declaration initializer suppresses in
 Normative role: `mandatory`。
 
 - [test_unpacked_struct_defaults_and_net_initializer.sv](../tests/ch7/test_unpacked_struct_defaults_and_net_initializer.sv): Give cfg_t with a = 3 s =hi a member initializer of the type with an assignment pattern that explicitly specifies all members, and show that c2 becomes a = 9 s =ex. Distinguishing observation: Implementations that prioritize member initializers of the type over explicit initializers return c2 a = 3 s =hi and do not match c2 a = 9 b = 2 s =ex.
+- [test_structure_matrix_member_defaults.sv](../tests/ch7/test_structure_matrix_member_defaults.sv): The tag and two corners of the explicitly initialized variable are 8, 31 and 43, overriding all three member defaults.
 
 ### SV2023-7.2.2-EXTRACT-NET-IGNORES-TYPE-INITIALIZER
 
@@ -18205,6 +18214,8 @@ Acceptance criterion: A missing associative element is allocated on assignment-t
 Normative role: `mandatory`。
 
 - [test_assoc_ref_allocates_before_callee_write.sv](../tests/ch7/test_assoc_ref_allocates_before_callee_write.sv): Observe that the missing actual element is already num1 / exists1 at the call point before the callee reads the ref formal and never writes it. The secured assignments are compared with the following a \[ 3 \] = 9 and num2.
+- [test_associative_matrix_row_ref_missing_key.sv](../tests/ch7/test_associative_matrix_row_ref_missing_key.sv): The direct read leaves key 42 absent. At entry to the task exists is one before any write to the row.
+- [test_associative_whole_array_member_ref.sv](../tests/ch7/test_associative_whole_array_member_ref.sv): The ref actual allocates key 42. Its first read in the task gives default cell 12. Writes cross the alias in both directions while other keys change.
 
 ### SV2023-7.8.7-EXTRACT-INITIALIZE-BEFORE-READ-MODIFY
 
@@ -18325,6 +18336,7 @@ Acceptance criterion: exists(index) returns one exactly when the entry is presen
 Normative role: `mandatory`。
 
 - [test_assoc_array_methods.sv](../tests/ch7/test_assoc_array_methods.sv): Checks the present 1 and missing 0 as int result and displays == 1 /== 0. It does not rely on mere truthfulness and the fixed string 1.
+- [test_associative_matrix_member_missing_update.sv](../tests/ch7/test_associative_matrix_member_missing_update.sv): The key changes from absent to present. Increment a missing entry at \[1\]\[1\]. The default 22 becomes 23 while the tag, other row and adjacent cell keep their defaults.
 
 ### SV2023-7.9.3-EXTRACT-SIGNATURE
 
@@ -18678,6 +18690,7 @@ Reading a user-default value does not allocate an associative entry.
 Acceptance criterion: After a missing read and traversal, size remains 3.
 
 - [test_assoc_string_empty_and_reverse_order.sv](../tests/ch7/test_assoc_string_empty_and_reverse_order.sv): After a missing read and traversal, size remains 3.
+- [test_associative_matrix_row_ref_missing_key.sv](../tests/ch7/test_associative_matrix_row_ref_missing_key.sv): The first read yields 22 from the user default and the following exists call still yields zero.
 
 ### SV2023-7.9.11-EXTRACT-DEFAULT-NO-METHOD-EFFECT
 
@@ -19275,6 +19288,7 @@ Normative role: `permission`。
 
 - [test_queue_ref_survives_unrelated_pop.sv](../tests/ch7/test_queue_ref_survives_unrelated_pop.sv): An automatic task holds a queue-element ref while another element is popped and a new front inserted; its later write changes the original element at its shifted index.
 - [test_queue_reference_persistence.sv](../tests/ch7/test_queue_reference_persistence.sv): Delayed ref writes distinguish a surviving element after push_front, an element removed by delete, and a second element whose reference becomes outdated after whole-queue concatenation assignment. Task-local outdated values remain accessible but do not update the current queue.
+- [test_queue_whole_array_member_ref.sv](../tests/ch7/test_queue_whole_array_member_ref.sv): A ref to the entire member stays live through two delays. The task sees 51 written after push_front and its own final write of 52 reaches the surviving element.
 
 ### SV2023-7.10.3-EXTRACT-METHOD-DELETED-REFERENCE
 
@@ -19300,6 +19314,7 @@ Normative role: `mandatory`。
 
 - [test_queue_ref_survives_unrelated_pop.sv](../tests/ch7/test_queue_ref_survives_unrelated_pop.sv): The reference to the original first element survives a pop of a different element and insertion before it; later delayed write reaches the same element after its index changes.
 - [test_queue_reference_persistence.sv](../tests/ch7/test_queue_reference_persistence.sv): Delayed ref writes distinguish a surviving element after push_front, an element removed by delete, and a second element whose reference becomes outdated after whole-queue concatenation assignment. Task-local outdated values remain accessible but do not update the current queue.
+- [test_queue_record_matrix_row_ref_move.sv](../tests/ch7/test_queue_record_matrix_row_ref_move.sv): Insertion moves the selected element to index 2. A write there is visible to the task. After deletion of a different element the last task write reaches index 1.
 
 ### SV2023-7.10.3-EXTRACT-WHOLE-ASSIGNMENT-REFERENCE
 
@@ -28825,6 +28840,8 @@ Acceptance criterion: Prefix/postfix increment and decrement are blocking assign
 Normative role: `definition`。
 
 - [test_assign_incr_decr.sv](../tests/ch11/test_assign_incr_decr.sv): b = ++a, b = a++, b = --a, b = a-- and run b = b + ++a without parentheses, and in the immediately following sentence compare a and b with 11/11 , 12/11 , 11/11 , 10/11 and total 12 respectively, and return a FAIL line if there is a difference (the expected output is only the PASS line). Distinguishing observation: If the prefix returns the old value in the incorrect implementation, b = 10 is 'FAIL: Pre-inc b', if the postfix returns the new value, 'FAIL: Post-inc b = 12' is output, if the update is delayed rather than blocking, the immediately following a comparison outputs 'FAIL: Pre-inc a = 10', and if the implementation requires parentheses, b + ++a cannot be compiled and does not match the expected output.
+- [test_constant_function_scalar_one_bit_update.sv](../tests/ch11/test_constant_function_scalar_one_bit_update.sv): Discard the operator result and widen a scalar bit in a later statement. Both forms store 0 after increment and 1 after decrement.
+- [test_constant_function_selected_one_bit_update.sv](../tests/ch11/test_constant_function_selected_one_bit_update.sv): Discard the operator result and widen a selected bit in a later statement. Both forms store 0 after increment and 1 after decrement.
 
 ### SV2023-11.4.2-EXTRACT-REAL-STEP
 
@@ -28915,6 +28932,8 @@ Normative role: `definition`。
 
 - [test_gen_xz_div_03.sv](../tests/gen/ch11/test_gen_xz_div_03.sv): Reviewed generator family and every emitted stimulus/expected line; an independent literal-level calculation matches the whole oracle. Known unsigned operands yield an independently checked nonzero arithmetic result; unknown operands and zero divisors where applicable also follow their separate rules. Width here is the equal declared operand/result width.
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv): Observed arithmetic values include overflow boundaries, signed negatives or high bits above bit 63, with full expected-output/counter matching; no inference from labels alone.
+- [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv): The 192-bit numerator divided by a 65-bit unsigned value gives the full quotient from integer divmod.
+- [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv): The 128-bit numerator divided by a 128-bit unsigned value gives the full quotient from integer divmod.
 
 ### SV2023-11.4.3-EXTRACT-DIV-TRUNCATES-ZERO
 
@@ -28968,6 +28987,8 @@ Normative role: `definition`。
 - [test_gen_xz_mod_03.sv](../tests/gen/ch11/test_gen_xz_mod_03.sv): Reviewed generator family and every emitted stimulus/expected line; an independent literal-level calculation matches the whole oracle. Known unsigned operands yield an independently checked nonzero arithmetic result; unknown operands and zero divisors where applicable also follow their separate rules. Width here is the equal declared operand/result width.
 - [test_gen_xz_mod_04.sv](../tests/gen/ch11/test_gen_xz_mod_04.sv): Reviewed generator family and every emitted stimulus/expected line; an independent literal-level calculation matches the whole oracle. Known unsigned operands yield an independently checked nonzero arithmetic result; unknown operands and zero divisors where applicable also follow their separate rules. Width here is the equal declared operand/result width.
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv): Observed arithmetic values include overflow boundaries, signed negatives or high bits above bit 63, with full expected-output/counter matching; no inference from labels alone.
+- [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv): The 192-bit remainder agrees with integer divmod, including bits above the low word.
+- [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv): The 128-bit remainder agrees with integer divmod, including bits above the low word.
 
 ### SV2023-11.4.3-EXTRACT-MOD-REMAINDER-SIGN
 
@@ -40387,6 +40408,7 @@ Acceptance criterion: Other typed formals require a cast-compatible self-determi
 Normative role: `mandatory`。
 
 - [test_illegal_typed_formal_queue_actual.sv](../tests/ch16/test_illegal_typed_formal_queue_actual.sv): Passes the queue of int as actual to the typed formal of int. Distinguishing observation: Implementations that do not check the cast compatibility of the actual of the typed formal accept this design.
+- [test_sequence_formal_cast_sum_width.sv](../tests/ch16/test_sequence_formal_cast_sum_width.sv): With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.
 
 ### SV2023-16.8.1-EXTRACT-EDGE-OPERAND
 
@@ -43484,6 +43506,7 @@ Acceptance criterion: Typed property formals obey the sequence typed-formal rule
 Normative role: `mandatory`。
 
 - [test_sequence_formal_arguments_substitution.sv](../tests/ch16/test_sequence_formal_arguments_substitution.sv): property p_typed has a typed formal of bit \[ 3:0 \] and a sequence-type formal, and casts byte 8'ha5 of actual into 4'h5 to evaluate sq |-\> (v == 4'h5). The tick go = 1 is successful 1 times in 5 without empty. Distinguishing observation: Implementations of typed formals without cast fail to compare the right-hand side with 4'h5, and typed_pass becomes 0 and typed_fail becomes 1.
+- [test_property_formal_cast_sum_width.sv](../tests/ch16/test_property_formal_cast_sum_width.sv): With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.
 
 ### SV2023-16.12.19-EXTRACT-INPUT-ONLY
 
@@ -58799,6 +58822,7 @@ Acceptance criterion: %0p permits shorter implementation-specific aggregate outp
 Normative role: `implementation_defined`。
 
 - [test_compact_pattern_formats_aggregate.sv](../tests/ch21/test_compact_pattern_formats_aggregate.sv): Check the quotes on the singular string and both elements of the short struct. Allow the tool to choose its representation, and observe the lengths and content of the long struct in both formats.
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv): Only check completion of %0p between literal markers and intact data. Its compact spelling is implementation specific.
 
 ### SV2023-21.2.1.6-EXTRACT-PATTERN-ARRAY
 
@@ -58811,6 +58835,7 @@ Acceptance criterion: %p prints unpacked arrays as legal assignment patterns, po
 Normative role: `mandatory`。
 
 - [test_pattern_print_array_and_packed_struct.sv](../tests/ch21/test_pattern_print_array_and_packed_struct.sv): The unpacked array of three 4-bit elements prints as an assignment pattern whose optional index labels and white space are removed, leaving the three values in order. Distinguishing observation: A tool that printed the array as a vector, omitted an element or kept a label after normalization would change the expected line.
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv): Observe two distinct records using colors in both matrices.
 
 ### SV2023-21.2.1.6-EXTRACT-PATTERN-ENUM
 
@@ -58823,6 +58848,8 @@ Acceptance criterion: Pattern output uses a valid enum value name, otherwise its
 Normative role: `mandatory`。
 
 - [test_pattern_format_enum_value.sv](../tests/ch21/test_pattern_format_enum_value.sv): Confirm that valid enum value ON is displayed by name, while out-of-range mode_t'(9) is displayed as 9, the unformatted representation of base type int. Distinguishing observation: In an implementation that tries to return out-of-range values as enumerated names, or an implementation that expectedly returns valid values as numbers, the invalid or valid row is expected.
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv): Expect the names BLUE, GREEN, RED and GOLD in the matrix elements of the two records.
+- [test_pattern_associative_records_array_members.sv](../tests/ch21/test_pattern_associative_records_array_members.sv): The two records contribute NORTH, SOUTH, EAST and WEST to the pattern of the entire associative array.
 
 ### SV2023-21.2.1.6-EXTRACT-PATTERN-HANDLES
 
@@ -58895,6 +58922,7 @@ Acceptance criterion: %p prints unpacked structures as assignment patterns with 
 Normative role: `mandatory`。
 
 - [test_ch21_extra_pattern_unpacked_struct.sv](../tests/ch21/test_ch21_extra_pattern_unpacked_struct.sv): 21.2.1.6 - EXTRACT-PATTERN-STRUCT are observed in simulation. An unpacked structure with string members is formatted with %p; after white space is removed the result is ' {name: "alpha" ,value: "beta" }, an assignment pattern whose elements carry their declared names and whose string values are quoted. Distinguishing observation: The condition of the requirement is stimulated in the new test and compared with the expected value derived from the standard.
+- [test_pattern_associative_records_matrix_members.sv](../tests/ch21/test_pattern_associative_records_matrix_members.sv): The whole-array pattern contains both member names tag and grid.
 
 ### SV2023-21.2.1.6-EXTRACT-SINGULAR-PATTERN
 
@@ -89225,6 +89253,7 @@ Acceptance criterion: An open array leaves a packed or unpacked dimension range 
 Normative role: `definition`。
 
 - [test_dpi_open_array.sv](../tests/ch35/test_dpi_open_array.sv): The same unsized unpacked formal is called to 4 element ascending and 5 element descending, and the generic size is observed by comparing the sum of each range/size.
+- [test_dpi_open_formal_descending_negative_index.sv](../tests/ch35/test_dpi_open_formal_descending_negative_index.sv): The open handle preserves 3 and -1 as the bounds and gives a weight of one to the low element.
 
 ### SV2023-35.5.6.1-EXTRACT-OPEN-IMPORT-ONLY
 
@@ -136839,6 +136868,7 @@ Acceptance criterion: Unpacked \[L:R\] maps lower actual index to C zero regardl
 Normative role: `mandatory`。
 
 - [test_dpi_sized_unpacked_array.sv](../tests/ch35/test_dpi_sized_unpacked_array.sv) : ascending/descending both formals, asymmetrically weighted sum300 / 200 to distinguish low SV indexes from C0, write output ramp100 from C0.. The index of 103 is also checked.
+- [test_dpi_fixed_formal_descending_negative_index.sv](../tests/ch35/test_dpi_fixed_formal_descending_negative_index.sv): Index -1 has C offset zero. Changing it by 10 increases the weighted sum from 35 to 45.
 
 ### SV2023-H.7.7-EXTRACT-TYPES
 
@@ -137593,6 +137623,7 @@ Acceptance criterion: SV_MASK(N) uses bitwise complement of (-1 shifted left N),
 Normative role: `definition`。
 
 - [test_svdpi_h_sv_mask.sv](../tests/ch35/test_svdpi_h_sv_mask.sv): Stringify the replacement list of SV_MASK and compare it with (~(-1\<\<(N))). Compare the first 3 expected-output lines to show that SV_MASK(5) has type int and that SV_MASK(1) / (5) / (31) yields 0x1 / 0x1f / 0x7fffffff. Distinguishing observation: A mask written with a formula differing from the standard, such as ~(0xffffffffU \< \< (N)) or ((1 \< \< (N)) - 1), makes line 1 give 0. An unsigned expression also makes line 2 give 0, differing from expected output.
+- [test_svdpi_h_mask_expansion_only.sv](../tests/ch35/test_svdpi_h_mask_expansion_only.sv): Stringify a symbolic expansion of SV_MASK and check its replacement tokens without evaluating it.
 
 ### SV2023-H.10.1.2-EXTRACT-NCHUNKS
 
@@ -137629,6 +137660,7 @@ Acceptance criterion: SV_GET_UNSIGNED_BITS(VALUE,N) returns VALUE unchanged for 
 Normative role: `definition`。
 
 - [test_dpi_svdpi_scalar_and_chunk_types.sv](../tests/ch35/test_dpi_svdpi_scalar_and_chunk_types.sv): c_check_types evaluates SV_GET_UNSIGNED_BITS(0xabcd1234, N) with N = 32, 16, 8, 1. For N = 32, it outputs unchanged value 0xabcd1234; for N \< 32, it outputs 0x1234 0x34 0x0, retaining only the lower N bits. Distinguishing observation: An implementation that calculates VALUE & SV_MASK(32) without special handling for N = 32 fails to produce 0xabcd1234 because of the 32-bit shift. An implementation that uses an incorrect mask width (retaining N+1 bits or N-1 bits) changes at least one of 0x1234 / 0x34 / 0x0.
+- [test_svdpi_h_mask_numeric_boundaries.sv](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv): Observe zero, the high boundary below a full word, and full-word passthrough of the unsigned extraction.
 
 ### SV2023-H.10.1.3-EXTRACT-ARRAY-TYPE
 

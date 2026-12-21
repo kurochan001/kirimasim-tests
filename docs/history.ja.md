@@ -1173,3 +1173,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 ## 2026-12-22
 
 - [4 値の列挙型への所属判定](composition.ja.md#enum)（#163）の期待値を維持し、144 本すべてを 3 方式で通常の case と照合しました。宣言済みの X/Z での不一致 72 本は [kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335) で追跡します。
+- [組み合わせの確認](composition.ja.md#focused)に 18 本を追加し、既存の 7 本と併せて実行しました。構造体メンバーの初期値とシーケンスの型付き引数について、正常例と不正例を組にして判定するようにしました。[除算の縮小例](composition.ja.md#division)には両方のシードを残し、商と剰余を全桁 Python で確認します。
