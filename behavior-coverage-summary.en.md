@@ -4,9 +4,9 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[Details of all items](behavior-coverage.en.md) / [Management procedures](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/coverage/README.en.md) / [Interpretation and Re-examination Record](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/requirement-extraction-notes.en.md)
+[Details of all items](behavior-coverage.en.md) / [Management procedures](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/coverage/README.en.md) / [Interpretation and Re-examination Record](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/requirement-extraction-notes.en.md)
 
-The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
+The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
 
 <a id="全規格の要求台帳に対する暫定値"></a>
 
@@ -14,7 +14,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 - Requirement coverage (test design): 99.96% ( 12327/12332 ).
 - Execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.28% (5461/12332). Each requirement counts once if any of these tools confirms it. Of these, 5461 rows are confirmed by a simulator and 0 rows by formal checks alone.
-- Execution coverage across all environments is 80.98% (9986/12332). Of these, 9986 rows are confirmed by a simulator and 0 rows by formal checks alone.
+- Execution coverage across all environments is 81.01% (9990/12332). Of these, 9990 rows are confirmed by a simulator and 0 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. Requirements for unimplemented or unsupported features remain in the denominator.
 - Entries represent occurrences, conditions, and initial observations. The figures remain provisional until semantic duplicates are reviewed. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
 
@@ -41,8 +41,8 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Remains
 
-- There is a record of the path result corresponding to the current input: 9986 line.
-- No record of passed/passout results: 2341 line.
+- There is a record of the path result corresponding to the current input: 9990 line.
+- No record of passed/passout results: 2337 line.
 - Test compatibility not confirmed (except for interpretation reservation): 0 line.
 - Interpretation reservation: 5 line.
 
@@ -52,14 +52,14 @@ Unsupported behavior does not mean that no existing test is available.
 
 ## Execution confirmation rate by simulator
 
-Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
+Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
 
-- `ghost` / `private build cbd7871392c4` : 9982/12332 ( 80.94% )。 Measurement source: `2026-12-19T23:56:27.212153+00:00` / `ghost.json` 。 Failures 21; known mismatches 0; unsupported 1; not run 767; stale evidence 0; unapproved judgment evidence for illegal-design tests 1556 rows.
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1679-gd5d9b7f8)` : 2783/12332 ( 22.57% )。 Measurement source: `2026-12-19T22:37:23.861730+00:00` / `icarus.json` 。 Failures 22; known mismatches 7591; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1166 rows.
-- `kirimasim` / `kirimasim 0.7.0 (commit bbabd4ab5d5e), built with GNU 13.3.0` : 5256/12332 ( 42.62% )。 Measurement source: `2026-12-20T02:10:00.009937+00:00` / `kirimasim.json` 。 Failures 3526; known mismatches 1; unsupported 1245; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1534 rows.
-- `lyra` / `Lyra (commit e6606db171b9)` : 4436/12332 ( 35.97% )。 Measurement source: `2026-12-20T04:55:32.554191+00:00` / `lyra.json` 。 Failures 501; known mismatches 0; unsupported 5216; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
-- `verilator` / `Verilator 5.055 devel rev v5.054-666-g82c52b78` : 3921/12332 ( 31.80% )。 Measurement source: `2026-12-19T23:28:26.841192+00:00` / `verilator.json` 。 Failures 13; known mismatches 6573; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1055 rows.
-- `xezim` / `xezim version 0.11.8 (commit 50678682cbc7)` : 4567/12332 ( 37.03% )。 Measurement source: `2026-12-20T02:04:13.447823+00:00` / `xezim.json` 。 Failures 6245; known mismatches 0; unsupported 35; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 715 rows.
+- `ghost` / `private build f2f5062cfedb` : 9989/12332 ( 81.00% )。 Measurement source: `2026-12-20T23:26:51.116276+00:00` / `ghost.json` 。 Failures 14; known mismatches 0; unsupported 1; not run 767; stale evidence 0; unapproved judgment evidence for illegal-design tests 1556 rows.
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` : 2787/12332 ( 22.60% )。 Measurement source: `2026-12-20T23:46:56.033855+00:00` / `icarus.json` 。 Failures 22; known mismatches 7585; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1168 rows.
+- `kirimasim` / `kirimasim 0.7.0 (commit 1e2a3d39651f), built with GNU 13.3.0` : 5302/12332 ( 42.99% )。 Measurement source: `2026-12-20T23:26:51.993657+00:00` / `kirimasim.json` 。 Failures 3526; known mismatches 1; unsupported 1199; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1534 rows.
+- `lyra` / `Lyra (commit f325bb716d15)` : 4436/12332 ( 35.97% )。 Measurement source: `2026-12-21T03:28:34.801725+00:00` / `lyra.json` 。 Failures 501; known mismatches 0; unsupported 5216; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1409 rows.
+- `verilator` / `Verilator 5.055 devel rev v5.054-669-g5e643a06` : 3921/12332 ( 31.80% )。 Measurement source: `2026-12-21T00:32:11.721627+00:00` / `verilator.json` 。 Failures 13; known mismatches 6573; unsupported 0; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 1055 rows.
+- `xezim` / `xezim version 0.11.8 (commit 5b13f04931ea)` : 4569/12332 ( 37.05% )。 Measurement source: `2026-12-21T02:08:04.686214+00:00` / `xezim.json` 。 Failures 6243; known mismatches 0; unsupported 35; not run 765; stale evidence 0; unapproved judgment evidence for illegal-design tests 715 rows.
 - The result file of the rejection: 0.
 
 <a id="章附属書別登録項目に対する割合"></a>
@@ -71,7 +71,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 3 Design and verification building blocks: test mapping 146/146 ( 100.00% ), execution confirmed 120/146 ( 82.19% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 113/146 ( 77.40% ), interpretation pending 0 rows.
 - 4 Scheduling semantics: test mapping 107/107 ( 100.00% ), execution confirmed 91/107 ( 85.05% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 62/107 ( 57.94% ), interpretation pending 0 rows.
 - 5 Lexical conventions: test mapping 155/155 ( 100.00% ), execution confirmed 132/155 ( 85.16% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 123/155 ( 79.35% ), interpretation pending 0 rows.
-- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 571/720 ( 79.31% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 464/720 ( 64.44% ), interpretation pending 0 rows.
+- 6 Data types: test mapping 720/720 ( 100.00% ), execution confirmed 585/720 ( 81.25% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 464/720 ( 64.44% ), interpretation pending 0 rows.
 - 7 Aggregate data types: test mapping 347/347 ( 100.00% ), execution confirmed 273/347 ( 78.67% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 190/347 ( 54.76% ), interpretation pending 0 rows.
 - 8 Classes: test mapping 255/255 ( 100.00% ), execution confirmed 153/255 ( 60.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 117/255 ( 45.88% ), interpretation pending 0 rows.
 - 9 Processes: test mapping 192/192 ( 100.00% ), execution confirmed 163/192 ( 84.90% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 112/192 ( 58.33% ), interpretation pending 0 rows.
@@ -88,7 +88,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 20 Utility system tasks and system functions: test mapping 320/320 ( 100.00% ), execution confirmed 300/320 ( 93.75% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 134/320 ( 41.88% ), interpretation pending 0 rows.
 - 21 Input/output system tasks and system functions: test mapping 383/383 ( 100.00% ), execution confirmed 360/383 ( 93.99% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 230/383 ( 60.05% ), interpretation pending 0 rows.
 - 22 Compiler directives: test mapping 363/363 ( 100.00% ), execution confirmed 77/363 ( 21.21% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 74/363 ( 20.39% ), interpretation pending 0 rows.
-- 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 197/260 ( 75.77% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 102/260 ( 39.23% ), interpretation pending 0 rows.
+- 23 Modules and hierarchy: test mapping 260/260 ( 100.00% ), execution confirmed 196/260 ( 75.38% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 102/260 ( 39.23% ), interpretation pending 0 rows.
 - 24 Programs: test mapping 29/29 ( 100.00% ), execution confirmed 19/29 ( 65.52% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 6/29 ( 20.69% ), interpretation pending 0 rows.
 - 25 Interfaces: test mapping 63/63 ( 100.00% ), execution confirmed 33/63 ( 52.38% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 22/63 ( 34.92% ), interpretation pending 0 rows.
 - 26 Packages: test mapping 44/44 ( 100.00% ), execution confirmed 26/44 ( 59.09% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 24/44 ( 54.55% ), interpretation pending 0 rows.
@@ -107,7 +107,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - 39 Assertion API : test mapping 95/95 ( 100.00% ), execution confirmed 95/95 ( 100.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 2/95 ( 2.11% ), interpretation pending 0 rows.
 - 40 Code coverage control and API : test mapping 128/128 ( 100.00% ), execution confirmed 126/128 ( 98.44% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 34/128 ( 26.56% ), interpretation pending 0 rows.
 - 41 Data read API : test mapping no registered items, execution confirmed no registered items, confirmed by Icarus Verilog, Verilator or SymbiYosys no registered items, interpretation pending 0 rows.
-- A Formal syntax: test mapping 811/811 ( 100.00% ), execution confirmed 803/811 ( 99.01% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 544/811 ( 67.08% ), interpretation pending 0 rows.
+- A Formal syntax: test mapping 811/811 ( 100.00% ), execution confirmed 794/811 ( 97.90% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 544/811 ( 67.08% ), interpretation pending 0 rows.
 - B Keywords: test mapping 248/248 ( 100.00% ), execution confirmed 0/248 ( 0.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 0/248 ( 0.00% ), interpretation pending 0 rows.
 - C Deprecation: test mapping 20/20 ( 100.00% ), execution confirmed 17/20 ( 85.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 11/20 ( 55.00% ), interpretation pending 0 rows.
 - D Optional system tasks and system functions: test mapping no registered items, execution confirmed no registered items, confirmed by Icarus Verilog, Verilator or SymbiYosys no registered items, interpretation pending 0 rows.

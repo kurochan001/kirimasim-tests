@@ -81441,6 +81441,1854 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-12-21T03:33:41Z",
+   "suite_commit": "ebb2dbee850f549b911123d7347de44bf72eff00",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50689184938",
+   "tests": 23135,
+   "chapters": {
+    "10": 1350,
+    "11": 3768,
+    "12": 440,
+    "13": 812,
+    "14": 205,
+    "15": 218,
+    "16": 888,
+    "17": 142,
+    "18": 303,
+    "19": 260,
+    "20": 1091,
+    "21": 1294,
+    "22": 1332,
+    "23": 624,
+    "24": 235,
+    "25": 289,
+    "26": 273,
+    "27": 295,
+    "28": 423,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 94,
+    "32": 83,
+    "33": 112,
+    "34": 59,
+    "35": 488,
+    "36": 105,
+    "37": 304,
+    "38": 278,
+    "39": 51,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1877,
+    "7": 2565,
+    "8": 648,
+    "9": 775
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)",
+     "counts": {
+      "pass": 12827,
+      "fail": 21,
+      "known": 10015,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       450,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       1034,
+       1877
+      ],
+      "7": [
+       866,
+       2565
+      ],
+      "8": [
+       421,
+       648
+      ],
+      "9": [
+       662,
+       775
+      ],
+      "10": [
+       694,
+       1350
+      ],
+      "11": [
+       2636,
+       3768
+      ],
+      "12": [
+       233,
+       440
+      ],
+      "13": [
+       484,
+       812
+      ],
+      "14": [
+       27,
+       205
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       159,
+       616
+      ],
+      "17": [
+       1,
+       142
+      ],
+      "18": [
+       66,
+       303
+      ],
+      "19": [
+       84,
+       260
+      ],
+      "20": [
+       605,
+       1091
+      ],
+      "21": [
+       848,
+       1294
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       402,
+       624
+      ],
+      "24": [
+       47,
+       235
+      ],
+      "25": [
+       144,
+       289
+      ],
+      "26": [
+       104,
+       273
+      ],
+      "27": [
+       245,
+       295
+      ],
+      "28": [
+       339,
+       423
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       40,
+       74
+      ],
+      "31": [
+       28,
+       94
+      ],
+      "32": [
+       28,
+       83
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       488
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       304
+      ],
+      "38": [
+       74,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 9,
+      "failing": 0,
+      "passing_tests": [
+       "ch10/test_constant_assignment_pattern_members_in_constant_contexts",
+       "ch6/test_illegal_force_class_property",
+       "ch8/test_illegal_local_member_from_subclass",
+       "gen/ch23/test_gen_cross_paramtype_struct_concat_both",
+       "gen/ch23/test_gen_cross_paramtype_struct_narrow_ordered",
+       "gen/ch23/test_gen_cross_paramtype_struct_sized_defparam",
+       "gen/ch23/test_gen_cross_paramtype_struct_ssized_local",
+       "gen/ch23/test_gen_cross_paramtype_struct_sum_default",
+       "gen/ch23/test_gen_cross_paramtype_struct_wide_named"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 12827,
+       "fail": 22,
+       "known": 10013,
+       "unsupported": 1,
+       "not_run": 0
+      },
+      "numerator": 12827,
+      "denominator": 22863,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [],
+      "raw_not_applicable_present": 0,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-669-g5e643a06",
+     "counts": {
+      "pass": 11851,
+      "fail": 27,
+      "known": 10985,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       73,
+       166
+      ],
+      "4": [
+       400,
+       487
+      ],
+      "5": [
+       426,
+       533
+      ],
+      "6": [
+       1094,
+       1877
+      ],
+      "7": [
+       1262,
+       2565
+      ],
+      "8": [
+       496,
+       648
+      ],
+      "9": [
+       327,
+       775
+      ],
+      "10": [
+       478,
+       1350
+      ],
+      "11": [
+       1733,
+       3768
+      ],
+      "12": [
+       263,
+       440
+      ],
+      "13": [
+       566,
+       812
+      ],
+      "14": [
+       159,
+       205
+      ],
+      "15": [
+       84,
+       218
+      ],
+      "16": [
+       260,
+       616
+      ],
+      "17": [
+       67,
+       142
+      ],
+      "18": [
+       181,
+       303
+      ],
+      "19": [
+       129,
+       260
+      ],
+      "20": [
+       659,
+       1091
+      ],
+      "21": [
+       605,
+       1294
+      ],
+      "22": [
+       1259,
+       1332
+      ],
+      "23": [
+       258,
+       624
+      ],
+      "24": [
+       89,
+       235
+      ],
+      "25": [
+       180,
+       289
+      ],
+      "26": [
+       155,
+       273
+      ],
+      "27": [
+       162,
+       295
+      ],
+      "28": [
+       90,
+       423
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       19,
+       94
+      ],
+      "32": [
+       0,
+       83
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       231,
+       488
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       304
+      ],
+      "38": [
+       24,
+       278
+      ],
+      "39": [
+       1,
+       51
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 0,
+      "failing": 0,
+      "passing_tests": [],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 11851,
+       "fail": 29,
+       "known": 10982,
+       "unsupported": 0,
+       "not_run": 0
+      },
+      "numerator": 11851,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.7.0 (commit 1e2a3d39651f), built with GNU 13.3.0",
+     "counts": {
+      "pass": 20982,
+      "fail": 803,
+      "known": 1,
+      "unsupported": 1077
+     },
+     "chapters": {
+      "3": [
+       153,
+       166
+      ],
+      "4": [
+       483,
+       487
+      ],
+      "5": [
+       530,
+       533
+      ],
+      "6": [
+       1760,
+       1877
+      ],
+      "7": [
+       2496,
+       2565
+      ],
+      "8": [
+       614,
+       648
+      ],
+      "9": [
+       752,
+       775
+      ],
+      "10": [
+       1345,
+       1350
+      ],
+      "11": [
+       3680,
+       3768
+      ],
+      "12": [
+       361,
+       440
+      ],
+      "13": [
+       808,
+       812
+      ],
+      "14": [
+       184,
+       205
+      ],
+      "15": [
+       199,
+       218
+      ],
+      "16": [
+       427,
+       616
+      ],
+      "17": [
+       54,
+       142
+      ],
+      "18": [
+       232,
+       303
+      ],
+      "19": [
+       216,
+       260
+      ],
+      "20": [
+       1051,
+       1091
+      ],
+      "21": [
+       1256,
+       1294
+      ],
+      "22": [
+       1325,
+       1332
+      ],
+      "23": [
+       537,
+       624
+      ],
+      "24": [
+       228,
+       235
+      ],
+      "25": [
+       277,
+       289
+      ],
+      "26": [
+       270,
+       273
+      ],
+      "27": [
+       294,
+       295
+      ],
+      "28": [
+       402,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       72,
+       74
+      ],
+      "31": [
+       86,
+       94
+      ],
+      "32": [
+       77,
+       83
+      ],
+      "33": [
+       92,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       300,
+       488
+      ],
+      "36": [
+       40,
+       105
+      ],
+      "37": [
+       17,
+       304
+      ],
+      "38": [
+       153,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 343,
+      "failing": 72,
+      "passing_tests": [
+       "ch10/test_assignment_like_contexts",
+       "ch10/test_nested_default_assignment_pattern",
+       "ch11/test_inside_nested_unpacked_arrays",
+       "ch15/test_bounded_mailboxes_complete_two_serial_round_trips",
+       "ch20/test_bits_empty_dynamic_is_zero",
+       "ch21/test_format_string_unpacked_byte_array_order",
+       "ch21/test_sformat_format_expression_forms",
+       "ch21/test_sscanf_sources_and_string_targets",
+       "ch21/test_swrite_unpacked_byte_array_order",
+       "ch5/test_string_literal_cast_justification",
+       "ch5/test_string_literal_to_unpacked_byte_array",
+       "ch6/test_aggregate_dynamic_cast_incompatible",
+       "ch6/test_bitstream_array_to_packed_order",
+       "ch6/test_bitstream_cast_destination_layout",
+       "ch6/test_bitstream_cast_dynamic_array_size_mismatch_runtime_error",
+       "ch6/test_bitstream_cast_source_orders",
+       "ch6/test_cast_function_and_static_enum_coercion",
+       "ch6/test_cast_packed_struct_member",
+       "ch6/test_cast_task_enum_value_runtime_error",
+       "ch6/test_cast_unpacked_struct_bits_round_trip",
+       "ch6/test_ch6_extra_cast_task_runtime_error",
+       "ch6/test_member_access_cast",
+       "ch6/test_param_declaration_forms_aggregates_selects",
+       "ch6/test_type_identity_per_instance_cast",
+       "ch7/test_array_method_index_argument",
+       "ch7/test_array_whole_slice_equality_operations",
+       "ch7/test_assoc_array_assign",
+       "ch7/test_associative_array_copy_order_and_delete",
+       "ch7/test_nested_rows_resize_dynamic_target_and_respect_queue_bound",
+       "ch7/test_queue_of_fixed_rows_copies_into_fixed_array_by_position",
+       "ch8/test_class_property_queue_initializers_keep_element_types",
+       "ch8/test_member_access_chain",
+       "ch9/test_timed_nested_fork_conditionals_keep_activation_formals",
+       "gen/ch11/test_gen_array_conditional_w129_dynamic_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w129_dynamic_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w129_dynamic_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w129_dynamic_record_resize",
+       "gen/ch11/test_gen_array_conditional_w129_queue_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w129_queue_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w129_queue_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w129_queue_record_resize",
+       "gen/ch11/test_gen_array_conditional_w31_dynamic_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w31_dynamic_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w31_dynamic_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w31_dynamic_record_resize",
+       "gen/ch11/test_gen_array_conditional_w31_queue_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w31_queue_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w31_queue_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w31_queue_record_resize",
+       "gen/ch11/test_gen_array_conditional_w33_dynamic_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w33_dynamic_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w33_dynamic_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w33_dynamic_record_resize",
+       "gen/ch11/test_gen_array_conditional_w33_queue_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w33_queue_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w33_queue_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w33_queue_record_resize",
+       "gen/ch11/test_gen_array_conditional_w65_dynamic_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w65_dynamic_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w65_dynamic_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w65_dynamic_record_resize",
+       "gen/ch11/test_gen_array_conditional_w65_queue_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w65_queue_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w65_queue_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w65_queue_record_resize",
+       "gen/ch11/test_gen_array_conditional_w7_dynamic_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w7_dynamic_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w7_dynamic_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w7_dynamic_record_resize",
+       "gen/ch11/test_gen_array_conditional_w7_queue_record_all_different",
+       "gen/ch11/test_gen_array_conditional_w7_queue_record_all_equal",
+       "gen/ch11/test_gen_array_conditional_w7_queue_record_mixed",
+       "gen/ch11/test_gen_array_conditional_w7_queue_record_resize",
+       "gen/ch20/test_gen_array_shape_dynamic_bits_w128",
+       "gen/ch20/test_gen_array_shape_dynamic_bits_w129",
+       "gen/ch20/test_gen_array_shape_dynamic_bits_w32",
+       "gen/ch20/test_gen_array_shape_dynamic_bits_w33",
+       "gen/ch20/test_gen_array_shape_dynamic_bits_w64",
+       "gen/ch20/test_gen_array_shape_dynamic_bits_w65",
+       "gen/ch20/test_gen_array_shape_queue_bits_w128",
+       "gen/ch20/test_gen_array_shape_queue_bits_w129",
+       "gen/ch20/test_gen_array_shape_queue_bits_w32",
+       "gen/ch20/test_gen_array_shape_queue_bits_w33",
+       "gen/ch20/test_gen_array_shape_queue_bits_w64",
+       "gen/ch20/test_gen_array_shape_queue_bits_w65",
+       "gen/ch20/test_gen_wide_array_shape_dynamic_bits_w255",
+       "gen/ch20/test_gen_wide_array_shape_dynamic_bits_w256",
+       "gen/ch20/test_gen_wide_array_shape_dynamic_bits_w257",
+       "gen/ch20/test_gen_wide_array_shape_dynamic_bits_w511",
+       "gen/ch20/test_gen_wide_array_shape_dynamic_bits_w512",
+       "gen/ch20/test_gen_wide_array_shape_dynamic_bits_w513",
+       "gen/ch20/test_gen_wide_array_shape_queue_bits_w255",
+       "gen/ch20/test_gen_wide_array_shape_queue_bits_w256",
+       "gen/ch20/test_gen_wide_array_shape_queue_bits_w257",
+       "gen/ch20/test_gen_wide_array_shape_queue_bits_w511",
+       "gen/ch20/test_gen_wide_array_shape_queue_bits_w512",
+       "gen/ch20/test_gen_wide_array_shape_queue_bits_w513",
+       "gen/ch5/test_gen_cross_agglit_default_real_param",
+       "gen/ch5/test_gen_cross_agglit_last_type_neg_param",
+       "gen/ch5/test_gen_cross_agglit_member_fill1_param"
+      ],
+      "failing_tests": [
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_function",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'"
+       ],
+       [
+        "gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_variable",
+        "fail",
+        "output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'"
+       ]
+      ],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 20982,
+       "fail": 801,
+       "known": 0,
+       "unsupported": 1079,
+       "not_run": 0
+      },
+      "numerator": 20982,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "fail"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "fail"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit f325bb716d15)",
+     "counts": {
+      "pass": 19764,
+      "fail": 1042,
+      "known": 0,
+      "unsupported": 2057
+     },
+     "chapters": {
+      "3": [
+       133,
+       166
+      ],
+      "4": [
+       365,
+       487
+      ],
+      "5": [
+       521,
+       533
+      ],
+      "6": [
+       1802,
+       1877
+      ],
+      "7": [
+       2370,
+       2565
+      ],
+      "8": [
+       631,
+       648
+      ],
+      "9": [
+       753,
+       775
+      ],
+      "10": [
+       1321,
+       1350
+      ],
+      "11": [
+       3625,
+       3768
+      ],
+      "12": [
+       429,
+       440
+      ],
+      "13": [
+       804,
+       812
+      ],
+      "14": [
+       189,
+       205
+      ],
+      "15": [
+       208,
+       218
+      ],
+      "16": [
+       437,
+       616
+      ],
+      "17": [
+       51,
+       142
+      ],
+      "18": [
+       254,
+       303
+      ],
+      "19": [
+       218,
+       260
+      ],
+      "20": [
+       1024,
+       1091
+      ],
+      "21": [
+       1075,
+       1294
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       567,
+       624
+      ],
+      "24": [
+       226,
+       235
+      ],
+      "25": [
+       270,
+       289
+      ],
+      "26": [
+       264,
+       273
+      ],
+      "27": [
+       290,
+       295
+      ],
+      "28": [
+       167,
+       423
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       12,
+       94
+      ],
+      "32": [
+       0,
+       83
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       296,
+       488
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       304
+      ],
+      "38": [
+       1,
+       278
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 1,
+      "failing": 0,
+      "passing_tests": [
+       "ch10/test_nested_default_assignment_pattern"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 19764,
+       "fail": 1041,
+       "known": 0,
+       "unsupported": 2057,
+       "not_run": 0
+      },
+      "numerator": 19764,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "unsupported"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "unsupported"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "ghost": {
+     "name": "Ghost",
+     "version": "private build f2f5062cfedb",
+     "counts": {
+      "pass": 22853,
+      "fail": 7,
+      "known": 2,
+      "unsupported": 1
+     },
+     "special_results": {
+      "ch37/test_vpi_program_array_interface_port_relation": "contested",
+      "ch37/test_vpi_program_scalar_interface_port_relation": "contested",
+      "ch5/test_tool_system_function_raw_simulation_time": "not_applicable"
+     },
+     "chapters": {
+      "3": [
+       166,
+       166
+      ],
+      "4": [
+       487,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1877,
+       1877
+      ],
+      "7": [
+       2565,
+       2565
+      ],
+      "8": [
+       648,
+       648
+      ],
+      "9": [
+       775,
+       775
+      ],
+      "10": [
+       1350,
+       1350
+      ],
+      "11": [
+       3768,
+       3768
+      ],
+      "12": [
+       440,
+       440
+      ],
+      "13": [
+       812,
+       812
+      ],
+      "14": [
+       205,
+       205
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       616,
+       616
+      ],
+      "17": [
+       142,
+       142
+      ],
+      "18": [
+       303,
+       303
+      ],
+      "19": [
+       260,
+       260
+      ],
+      "20": [
+       1091,
+       1091
+      ],
+      "21": [
+       1294,
+       1294
+      ],
+      "22": [
+       1332,
+       1332
+      ],
+      "23": [
+       622,
+       624
+      ],
+      "24": [
+       235,
+       235
+      ],
+      "25": [
+       289,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       295,
+       295
+      ],
+      "28": [
+       423,
+       423
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       74,
+       74
+      ],
+      "31": [
+       90,
+       94
+      ],
+      "32": [
+       83,
+       83
+      ],
+      "33": [
+       112,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       488,
+       488
+      ],
+      "36": [
+       105,
+       105
+      ],
+      "37": [
+       301,
+       304
+      ],
+      "38": [
+       278,
+       278
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       46,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 6,
+      "failing": 2,
+      "passing_tests": [
+       "ch18/test_disable_soft_size_inline_queue",
+       "ch19/test_cg_with_construction_freezes_filter",
+       "ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice",
+       "ch6/test_nettype_unpacked_union_struct_array_data",
+       "ch6/test_user_nettype_resolution_forms",
+       "ch9/test_process_control_wait_disable_parentage"
+      ],
+      "failing_tests": [
+       [
+        "ch23/test_23_extra_upward_data_stop",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch23/test_syntax_port_expression_and_explicit_ports",
+        "fail",
+        "output differs"
+       ]
+      ],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 22854,
+       "fail": 8,
+       "known": 0,
+       "unsupported": 0,
+       "not_run": 0
+      },
+      "numerator": 22854,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "observed",
+        "profile": "O",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "simulation reported an error",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "pass",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "simulation reported an error",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    },
+    "xezim": {
+     "name": "Xezim",
+     "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+     "counts": {
+      "pass": 17272,
+      "fail": 5559,
+      "known": 0,
+      "unsupported": 32
+     },
+     "chapters": {
+      "3": [
+       109,
+       166
+      ],
+      "4": [
+       462,
+       487
+      ],
+      "5": [
+       499,
+       533
+      ],
+      "6": [
+       1488,
+       1877
+      ],
+      "7": [
+       2361,
+       2565
+      ],
+      "8": [
+       365,
+       648
+      ],
+      "9": [
+       697,
+       775
+      ],
+      "10": [
+       1136,
+       1350
+      ],
+      "11": [
+       3335,
+       3768
+      ],
+      "12": [
+       294,
+       440
+      ],
+      "13": [
+       606,
+       812
+      ],
+      "14": [
+       144,
+       205
+      ],
+      "15": [
+       163,
+       218
+      ],
+      "16": [
+       239,
+       616
+      ],
+      "17": [
+       60,
+       142
+      ],
+      "18": [
+       174,
+       303
+      ],
+      "19": [
+       110,
+       260
+      ],
+      "20": [
+       977,
+       1091
+      ],
+      "21": [
+       861,
+       1294
+      ],
+      "22": [
+       1298,
+       1332
+      ],
+      "23": [
+       359,
+       624
+      ],
+      "24": [
+       80,
+       235
+      ],
+      "25": [
+       207,
+       289
+      ],
+      "26": [
+       149,
+       273
+      ],
+      "27": [
+       194,
+       295
+      ],
+      "28": [
+       256,
+       423
+      ],
+      "29": [
+       48,
+       148
+      ],
+      "30": [
+       29,
+       74
+      ],
+      "31": [
+       44,
+       94
+      ],
+      "32": [
+       52,
+       83
+      ],
+      "33": [
+       18,
+       112
+      ],
+      "34": [
+       53,
+       59
+      ],
+      "35": [
+       120,
+       488
+      ],
+      "36": [
+       37,
+       105
+      ],
+      "37": [
+       36,
+       304
+      ],
+      "38": [
+       184,
+       278
+      ],
+      "39": [
+       8,
+       51
+      ],
+      "40": [
+       20,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 1,
+      "failing": 0,
+      "passing_tests": [
+       "ch25/test_extern_forkjoin_disable_interface_and_module"
+      ],
+      "failing_tests": [],
+      "added": 0,
+      "added_passing": 0,
+      "removed": 0
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 17272,
+       "fail": 5559,
+       "known": 0,
+       "unsupported": 31,
+       "not_run": 0
+      },
+      "numerator": 17272,
+      "denominator": 22862,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "fail",
+        "reason": "unexpected interpretation observation",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "fail"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "unexpected interpretation observation",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "fail"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [],
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [],
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22863,
+      "expected_core": 22863
+     }
+    }
+   }
   }
  ]
 }

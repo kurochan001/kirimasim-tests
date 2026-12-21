@@ -4,22 +4,22 @@
 
 [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) の[夜間ワークフロー](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)がこのブランチを更新します。毎晩、main ブランチのシミュレーションテストを各シミュレータで実行し、結果を `history.json` に追加して、以下の図を生成します。スイート総数には形式検証専用テストも含みます。各シミュレータの行はシミュレーションテストの集計です。ローカル実行の結果も取り込むことができ、`local` と表示します。出力と指定された検査が期待結果に一致する場合、または不正な設計が必要な診断付きで拒否される場合に、テストを「一致」と数えます。各ステータスの意味はスイートの README を参照してください。
 
-最新の実行: 2026-12-20 05:09 UTC、スイートのコミット [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441)、テスト23135件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610)。
+最新の実行: 2026-12-21 03:33 UTC、スイートのコミット [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00)、テスト23135件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/50689184938)。
 
 ## シミュレータごとの最新結果
 
 各行と章別表の各列には、そのシミュレータの最新の実行記録を使います。実行日時、スイートのコミット、テスト数は異なる場合があります。古い結果の日時はそのまま保持し、最新の実行に含まれる結果としては扱いません。
 
-緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
+緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
 
 | シミュレータ | バージョン | 実行 (UTC) | スイート | 取り込み元 | 一致 (pass) | 不一致 (fail) | 既知の差異 (known) | 未対応 (unsupported) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1679-gd5d9b7f8) | 2026-12-20 05:09 | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | nightly | 12818 (56.1%) | 21 | 10024 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-666-g82c52b78 | 2026-12-20 05:09 | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | nightly | 11851 (51.8%) | 27 | 10985 | 0 |
-| kirimasim | kirimasim 0.7.0 (commit bbabd4ab5d5e), built with GNU 13.3.0 | 2026-12-20 05:09 | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | nightly | 20711 (90.6%) | 731 | 1 | 1420 |
-| Lyra | Lyra (commit e6606db171b9) | 2026-12-20 05:09 | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | nightly | 19763 (86.4%) | 1043 | 0 | 2057 |
-| Ghost | private build cbd7871392c4 | 2026-12-20 05:09 | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | nightly | 22849 (99.9%) | 11 | 2 | 1 |
-| Xezim | xezim version 0.11.8 (commit 50678682cbc7) | 2026-12-20 05:09 | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | nightly | 17271 (75.5%) | 5560 | 0 | 32 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2) | 2026-12-21 03:33 | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | nightly | 12827 (56.1%) | 21 | 10015 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-669-g5e643a06 | 2026-12-21 03:33 | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | nightly | 11851 (51.8%) | 27 | 10985 | 0 |
+| kirimasim | kirimasim 0.7.0 (commit 1e2a3d39651f), built with GNU 13.3.0 | 2026-12-21 03:33 | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | nightly | 20982 (91.8%) | 803 | 1 | 1077 |
+| Lyra | Lyra (commit f325bb716d15) | 2026-12-21 03:33 | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | nightly | 19764 (86.4%) | 1042 | 0 | 2057 |
+| Ghost | private build f2f5062cfedb | 2026-12-21 03:33 | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | nightly | 22853 (100.0%) | 7 | 2 | 1 |
+| Xezim | xezim version 0.11.8 (commit 5b13f04931ea) | 2026-12-21 03:33 | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | nightly | 17272 (75.5%) | 5559 | 0 | 32 |
 
 Ghost：規格の別解釈と一致した 2 件（既知の差異の内数）、他ツール固有で適用対象外の 1 件（未対応の内数）。履歴の総数・分母は維持し、READMEの進捗図では別区分で表示します。
 
@@ -29,70 +29,144 @@ Ghost：規格の別解釈と一致した 2 件（既知の差異の内数）、
 
 | シミュレータ | 規格適合一致 | 不一致 / 既知 / 未対応 / 欠測 | D / O / 異常 / 未対応 / 欠測 | N/A |
 | --- | ---: | --- | --- | ---: |
-| Icarus Verilog | 12818/22863 (56.1%) | 22 / 10022 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
+| Icarus Verilog | 12827/22863 (56.1%) | 22 / 10013 / 1 / 0 | 0 / 0 / 1 / 1 / 0 | 0 |
 | Verilator | 11851/22862 (51.8%) | 29 / 10982 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
-| kirimasim | 20711/22862 (90.6%) | 729 / 0 / 1422 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Lyra | 19763/22862 (86.4%) | 1042 / 0 / 2057 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Ghost | 22850/22862 (99.9%) | 12 / 0 / 0 / 0 | 0 / 1 / 1 / 0 / 0 | 1 |
-| Xezim | 17271/22862 (75.5%) | 5560 / 0 / 31 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| kirimasim | 20982/22862 (91.8%) | 801 / 0 / 1079 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Lyra | 19764/22862 (86.4%) | 1041 / 0 / 2057 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Ghost | 22854/22862 (100.0%) | 8 / 0 / 0 / 0 | 0 / 1 / 1 / 0 / 0 | 1 |
+| Xezim | 17272/22862 (75.5%) | 5559 / 0 / 31 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 
 D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。個別の判定と指紋は history.json と latest/*.json にあります。
 
 Ghost は正式公開前に参加している匿名のシミュレータです。現在公開しているのはテスト結果のみです。名称、ソースコード、ビルドログは非公開で、ビルドIDには実行ファイルのハッシュを使用します。
 
-![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261220T050952)
+![期待結果に一致するテスト数](charts/overview.ja.svg?v=20261221T033341)
 
-![一致したテストの割合](charts/rate.ja.svg?v=20261220T050952)
+![一致したテストの割合](charts/rate.ja.svg?v=20261221T033341)
 
 ## 最新の実行での変化
 
 同じシミュレータの前回実行では一致せず今回は一致したテストと、前回は一致したものの今回は一致しなくなったテストです。スイートに追加されたテストの件数は上の表に示します。
 
+### Icarus Verilog
+
+新たに一致（9件）: `ch10/test_constant_assignment_pattern_members_in_constant_contexts`, `ch6/test_illegal_force_class_property`, `ch8/test_illegal_local_member_from_subclass`, `gen/ch23/test_gen_cross_paramtype_struct_concat_both`, `gen/ch23/test_gen_cross_paramtype_struct_narrow_ordered`, `gen/ch23/test_gen_cross_paramtype_struct_sized_defparam`, `gen/ch23/test_gen_cross_paramtype_struct_ssized_local`, `gen/ch23/test_gen_cross_paramtype_struct_sum_default`, `gen/ch23/test_gen_cross_paramtype_struct_wide_named`
+
 ### kirimasim
 
-新たに一致（1013件）: `ch10/test_assignment_like_continuous_and_procedural`, `ch10/test_assignment_like_port_connections`, `ch10/test_assignment_like_subroutine_arguments`, `ch10/test_assignment_pattern_variable_and_net_lvalues`, `ch10/test_illegal_lhs_pattern_real_member_not_bitstream`, `ch10/test_illegal_typed_lhs_pattern_real_member_not_bitstream`, `ch10/test_lhs_pattern_unpacked_member_controls`, `ch10/test_syntax_assignment_pattern_forms`, `ch10/test_typed_lhs_pattern_unpacked_member_controls`, `ch10/test_unpacked_array_concat_rules`, `ch10/test_unpacked_concatenation_to_subarray`, `ch11/test_case_equality_operand_types`, `ch11/test_equality_class_interface_chandle_handles`, `ch11/test_illegal_let_chandle_typed_formal`, `ch11/test_let_basic`, `ch11/test_let_binds_in_declaration_scope_local_and_package`, `ch11/test_let_call`, `ch11/test_let_expr`, `ch11/test_let_expression_constant_and_runtime`, `ch11/test_let_expressions`, `ch11/test_let_hierarchy_complex`, `ch11/test_let_module_param`, `ch11/test_let_nested`, `ch11/test_let_parameterized`, `ch11/test_let_sampled_value_clock_from_instance_context`, `ch11/test_let_signed64_minmax`, `ch11/test_let_signed_addsub`, `ch11/test_let_substitution_preserves_actual_expression_and_result_precedence`, `ch11/test_syntax_let_declaration_and_argument_forms`, `ch11/test_syntax_let_typed_formal_ports`, `ch13/test_function_return_type_event`, `ch15/test_event_compare_arguments`, `ch15/test_event_merge`, `ch15/test_event_null_compare`, `ch15/test_event_null_waiter_queue`, `ch15/test_named_event_alias_queue_and_triggered_wait`, `ch15/test_syntax_wait_order_forms`, `ch15/test_wait_order`, `ch15/test_wait_order_first_triggered`, `ch15/test_wait_order_later_event_ignores_earlier_trigger`, `ch16/test_property_declaration_and_argument_forms`, `ch16/test_untyped_formal_arguments`, `ch18/test_rand_join_depth_one_nonterminals`, `ch18/test_rand_join_interleaving`, `ch18/test_rand_join_length_bias`, `ch18/test_rand_join_three_productions`, `ch18/test_randsequence_break_in_loop`, `ch18/test_randsequence_code_block_scopes`, `ch18/test_randsequence_control`, `ch18/test_randsequence_if_case`, `ch18/test_randsequence_production_arguments`, `ch18/test_randsequence_production_heads_rules_and_weights`, `ch18/test_randsequence_recursive_code`, `ch18/test_randsequence_repeat_break`, `ch18/test_randsequence_result_syntactic_order`, `ch18/test_randsequence_return_aborts_production`, `ch18/test_randsequence_return_values`, `ch18/test_randsequence_statement_and_production_list_elements`, `ch18/test_randsequence_ungenerated_result_observation`, `ch18/test_randsequence_weights`, `ch18/test_thread_order_independence`, `ch23/test_instance_before_definition_connection_kinds`, `ch23/test_port_limit_and_port_type_kinds`, `ch27/test_generate_let_advanced`, `ch38/test_vpi_force_release_fixed_memory_word_keeps_other_words_independent`, `ch6/test_event_rebinding_retains_old_wait`, `ch6/test_event_variable_alias_null`, `ch7/test_array_argument_fixed_dynamic_queue_compatibility`, `ch7/test_array_assign_resize_concat_source_slice_overlap`, `ch7/test_array_invalid_index_read_handles_real_string`, `ch7/test_array_locator_first_last_by_range_and_min_tie`, `ch7/test_array_map_method`, `ch7/test_array_method`, `ch7/test_array_method_corner`, `ch7/test_array_method_index_argument_class_assoc_nested`, `ch7/test_array_method_index_argument_without_iterator`, `ch7/test_array_methods_2`, `ch7/test_array_methods_edge_cases`, `ch7/test_array_ordering_methods`, `ch7/test_array_ordering_methods_with_and_iterator`, `ch7/test_array_reduction_with_clause`, `ch7/test_array_shuffle`, `ch7/test_array_shuffle_2`, `ch7/test_comb_array_reduce_sort`, `ch7/test_dynamic_array_methods`, `ch7/test_dynamic_to_fixed_array_size_mismatch_runtime_error`, `ch7/test_ieee1800_2023_array_method_corner`, `ch7/test_illegal_unique_index_without_with_struct_elements`, `ch7/test_illegal_unique_without_with_struct_elements`, `ch7/test_map_element_types_and_index_names`, `ch7/test_map_result_to_same_array`, `ch7/test_map_result_type_range_and_keys`, `ch7/test_map_selects_order_and_empty`, `ch7/test_memory_array_ops`, `ch7/test_queue_assign`, `ch7/test_queue_dimension_and_array_operations`, `ch7/test_queue_ordering`, `ch7/test_queue_to_fixed_array_size_mismatch_runtime_error`, `ch7/test_sort_rsort_shuffle_reverse`, `ch9/test_process_control_statement_forms`、ほか913件
+新たに一致（343件）: `ch10/test_assignment_like_contexts`, `ch10/test_nested_default_assignment_pattern`, `ch11/test_inside_nested_unpacked_arrays`, `ch15/test_bounded_mailboxes_complete_two_serial_round_trips`, `ch20/test_bits_empty_dynamic_is_zero`, `ch21/test_format_string_unpacked_byte_array_order`, `ch21/test_sformat_format_expression_forms`, `ch21/test_sscanf_sources_and_string_targets`, `ch21/test_swrite_unpacked_byte_array_order`, `ch5/test_string_literal_cast_justification`, `ch5/test_string_literal_to_unpacked_byte_array`, `ch6/test_aggregate_dynamic_cast_incompatible`, `ch6/test_bitstream_array_to_packed_order`, `ch6/test_bitstream_cast_destination_layout`, `ch6/test_bitstream_cast_dynamic_array_size_mismatch_runtime_error`, `ch6/test_bitstream_cast_source_orders`, `ch6/test_cast_function_and_static_enum_coercion`, `ch6/test_cast_packed_struct_member`, `ch6/test_cast_task_enum_value_runtime_error`, `ch6/test_cast_unpacked_struct_bits_round_trip`, `ch6/test_ch6_extra_cast_task_runtime_error`, `ch6/test_member_access_cast`, `ch6/test_param_declaration_forms_aggregates_selects`, `ch6/test_type_identity_per_instance_cast`, `ch7/test_array_method_index_argument`, `ch7/test_array_whole_slice_equality_operations`, `ch7/test_assoc_array_assign`, `ch7/test_associative_array_copy_order_and_delete`, `ch7/test_nested_rows_resize_dynamic_target_and_respect_queue_bound`, `ch7/test_queue_of_fixed_rows_copies_into_fixed_array_by_position`, `ch8/test_class_property_queue_initializers_keep_element_types`, `ch8/test_member_access_chain`, `ch9/test_timed_nested_fork_conditionals_keep_activation_formals`, `gen/ch11/test_gen_array_conditional_w129_dynamic_record_all_different`, `gen/ch11/test_gen_array_conditional_w129_dynamic_record_all_equal`, `gen/ch11/test_gen_array_conditional_w129_dynamic_record_mixed`, `gen/ch11/test_gen_array_conditional_w129_dynamic_record_resize`, `gen/ch11/test_gen_array_conditional_w129_queue_record_all_different`, `gen/ch11/test_gen_array_conditional_w129_queue_record_all_equal`, `gen/ch11/test_gen_array_conditional_w129_queue_record_mixed`, `gen/ch11/test_gen_array_conditional_w129_queue_record_resize`, `gen/ch11/test_gen_array_conditional_w31_dynamic_record_all_different`, `gen/ch11/test_gen_array_conditional_w31_dynamic_record_all_equal`, `gen/ch11/test_gen_array_conditional_w31_dynamic_record_mixed`, `gen/ch11/test_gen_array_conditional_w31_dynamic_record_resize`, `gen/ch11/test_gen_array_conditional_w31_queue_record_all_different`, `gen/ch11/test_gen_array_conditional_w31_queue_record_all_equal`, `gen/ch11/test_gen_array_conditional_w31_queue_record_mixed`, `gen/ch11/test_gen_array_conditional_w31_queue_record_resize`, `gen/ch11/test_gen_array_conditional_w33_dynamic_record_all_different`, `gen/ch11/test_gen_array_conditional_w33_dynamic_record_all_equal`, `gen/ch11/test_gen_array_conditional_w33_dynamic_record_mixed`, `gen/ch11/test_gen_array_conditional_w33_dynamic_record_resize`, `gen/ch11/test_gen_array_conditional_w33_queue_record_all_different`, `gen/ch11/test_gen_array_conditional_w33_queue_record_all_equal`, `gen/ch11/test_gen_array_conditional_w33_queue_record_mixed`, `gen/ch11/test_gen_array_conditional_w33_queue_record_resize`, `gen/ch11/test_gen_array_conditional_w65_dynamic_record_all_different`, `gen/ch11/test_gen_array_conditional_w65_dynamic_record_all_equal`, `gen/ch11/test_gen_array_conditional_w65_dynamic_record_mixed`, `gen/ch11/test_gen_array_conditional_w65_dynamic_record_resize`, `gen/ch11/test_gen_array_conditional_w65_queue_record_all_different`, `gen/ch11/test_gen_array_conditional_w65_queue_record_all_equal`, `gen/ch11/test_gen_array_conditional_w65_queue_record_mixed`, `gen/ch11/test_gen_array_conditional_w65_queue_record_resize`, `gen/ch11/test_gen_array_conditional_w7_dynamic_record_all_different`, `gen/ch11/test_gen_array_conditional_w7_dynamic_record_all_equal`, `gen/ch11/test_gen_array_conditional_w7_dynamic_record_mixed`, `gen/ch11/test_gen_array_conditional_w7_dynamic_record_resize`, `gen/ch11/test_gen_array_conditional_w7_queue_record_all_different`, `gen/ch11/test_gen_array_conditional_w7_queue_record_all_equal`, `gen/ch11/test_gen_array_conditional_w7_queue_record_mixed`, `gen/ch11/test_gen_array_conditional_w7_queue_record_resize`, `gen/ch20/test_gen_array_shape_dynamic_bits_w128`, `gen/ch20/test_gen_array_shape_dynamic_bits_w129`, `gen/ch20/test_gen_array_shape_dynamic_bits_w32`, `gen/ch20/test_gen_array_shape_dynamic_bits_w33`, `gen/ch20/test_gen_array_shape_dynamic_bits_w64`, `gen/ch20/test_gen_array_shape_dynamic_bits_w65`, `gen/ch20/test_gen_array_shape_queue_bits_w128`, `gen/ch20/test_gen_array_shape_queue_bits_w129`, `gen/ch20/test_gen_array_shape_queue_bits_w32`, `gen/ch20/test_gen_array_shape_queue_bits_w33`, `gen/ch20/test_gen_array_shape_queue_bits_w64`, `gen/ch20/test_gen_array_shape_queue_bits_w65`, `gen/ch20/test_gen_wide_array_shape_dynamic_bits_w255`, `gen/ch20/test_gen_wide_array_shape_dynamic_bits_w256`, `gen/ch20/test_gen_wide_array_shape_dynamic_bits_w257`, `gen/ch20/test_gen_wide_array_shape_dynamic_bits_w511`, `gen/ch20/test_gen_wide_array_shape_dynamic_bits_w512`, `gen/ch20/test_gen_wide_array_shape_dynamic_bits_w513`, `gen/ch20/test_gen_wide_array_shape_queue_bits_w255`, `gen/ch20/test_gen_wide_array_shape_queue_bits_w256`, `gen/ch20/test_gen_wide_array_shape_queue_bits_w257`, `gen/ch20/test_gen_wide_array_shape_queue_bits_w511`, `gen/ch20/test_gen_wide_array_shape_queue_bits_w512`, `gen/ch20/test_gen_wide_array_shape_queue_bits_w513`, `gen/ch5/test_gen_cross_agglit_default_real_param`, `gen/ch5/test_gen_cross_agglit_last_type_neg_param`, `gen/ch5/test_gen_cross_agglit_member_fill1_param`、ほか243件
+
+一致しなくなったテスト（72件）:
+
+- `gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000 guard=10...', expected 'other ok=1 value=0x1011000100101111110100100011z guard=10...'
+- `gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=10011001100101101000010101010000 guard=1...', expected 'other ok=1 value=0x10110001001011111101001000110z guard=1...'
+- `gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=100110011001011010000101010100001 guard=...', expected 'other ok=1 value=0x101100010010111111010010001101z guard=...'
+- `gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100110010110100001010101000010110100...', expected 'other ok=1 value=0x10110001001011111101001000110101000101...'
+- `gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'
+- `gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'
+- `gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'
+- `gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'
+- `gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'
+- `gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'
+- `gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'
+- `gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'
+- `gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'
+- `gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'
+- `gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_function`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=4', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=4'
+- `gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_variable`: 不一致 (fail) — output differs: line 4 is 'other ok=0 value=1001100 guard=1001100 evaluations=0', expected 'other ok=1 value=0x1011z guard=1001100 evaluations=0'
 
 ### Lyra
 
-新たに一致（52件）: `ch16/test_A_extra_repetitions`, `ch16/test_A_extra_throughout`, `ch16/test_a2_10_assertion_variable_and_sequence_atom`, `ch16/test_abort_condition_sampling`, `ch16/test_abort_operators_accept_and_reject`, `ch16/test_ch16_sim_prop_async_abort`, `ch16/test_ch16_sim_prop_inherited_always`, `ch16/test_ch16_sim_prop_inherited_eventually`, `ch16/test_concurrent_assertion_names_and_control`, `ch16/test_default_disable_iff_nested_module`, `ch16/test_first_match_antecedent`, `ch16/test_followed_by_dual_forms`, `ch16/test_implicit_always_attempts`, `ch16/test_nonoverlapped_implication_expansion`, `ch16/test_nonvacuous_always_eventually`, `ch16/test_nonvacuous_evaluation_forms`, `ch16/test_nonvacuous_followed_by_nexttime`, `ch16/test_nonvacuous_not_and_abort`, `ch16/test_nonvacuous_until_forms`, `ch16/test_property_abort`, `ch16/test_property_abort_nesting`, `ch16/test_property_always_ranges`, `ch16/test_property_binary_operator_forms`, `ch16/test_property_declaration_and_argument_forms`, `ch16/test_property_declaration_names_and_clock`, `ch16/test_property_keeps_realtime_samples_in_one_assertion_context`, `ch16/test_property_mutual_recursion`, `ch16/test_property_nexttime_eventually`, `ch16/test_property_operator_precedence_one_tick`, `ch16/test_property_operator_precedence_temporal`, `ch16/test_property_precedence_if_case_and_abort`, `ch16/test_property_strong_unbounded_operators`, `ch16/test_property_temporal_operator_forms`, `ch16/test_property_until`, `ch16/test_property_until_strong_forms`, `ch16/test_recursive_properties`, `ch16/test_recursive_property_abort_operators`, `ch16/test_recursive_property_time_advance`, `ch16/test_sequence_goto_nonconsecutive`, `ch16/test_sequence_local_formal_arguments`, `ch16/test_sequence_local_formal_assignment`, `ch16/test_sequence_local_variable_initialization`, `ch16/test_sequence_operator_and_delay_forms`, `ch16/test_sequence_operator_precedence`, `ch16/test_sequence_operator_precedence_table`, `ch16/test_sequence_ports_and_instances`, `ch16/test_sva_property_grammar_forms`, `ch16/test_sva_typed_formal_assignment`, `ch16/test_zero_repetition_no_sample`, `ch19/test_cg_sample_from_contexts`, `ch21/test_evcd_real_ports_use_sixteen_significant_digits`, `ch6/test_dollar_cycle_delay_and_actual`
-
-一致しなくなったテスト（2件）:
-
-- `ch13/test_constant_function_call_constant_argument_forms`: 不一致 (fail) — output differs (exit 139): line 1 is missing, expected 'u5: W=5 S=9 B=15 T=12 bits=5 kind=0'
-- `ch16/test_nonvacuous_if_nonoverlap_instance_disable`: 不一致 (fail) — error: internal error: LowerSequenceExpr: a property operator stands where the grammar admits only a sequence (LRM 16.7) (in unit 'test_nonvacuous_if_nonoverlap_instance_disable')
+新たに一致（1件）: `ch10/test_nested_default_assignment_pattern`
 
 ### Ghost
 
-一致しなくなったテスト（4件）:
+新たに一致（6件）: `ch18/test_disable_soft_size_inline_queue`, `ch19/test_cg_with_construction_freezes_filter`, `ch38/test_vpi_time_callback_rejects_zero_delay_start_after_entering_time_slice`, `ch6/test_nettype_unpacked_union_struct_array_data`, `ch6/test_user_nettype_resolution_forms`, `ch9/test_process_control_wait_disable_parentage`
 
-- `ch18/test_disable_soft_size_inline_queue`: 不一致 (fail) — output differs
-- `ch6/test_nettype_unpacked_union_struct_array_data`: 不一致 (fail) — output differs
-- `ch6/test_user_nettype_resolution_forms`: 不一致 (fail) — output differs
-- `ch9/test_process_control_wait_disable_parentage`: 不一致 (fail) — output differs
+一致しなくなったテスト（2件）:
+
+- `ch23/test_23_extra_upward_data_stop`: 不一致 (fail) — output differs
+- `ch23/test_syntax_port_expression_and_explicit_ports`: 不一致 (fail) — output differs
 
 ### Xezim
 
-新たに一致（1件）: `ch38/test_vpi_printf_reports_formatted_length_and_encoding_error`
+新たに一致（1件）: `ch25/test_extern_forkjoin_disable_interface_and_module`
 
 ## 章別の結果
 
-各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/dd3aacc4422e804890fc857e36fb9fa0ae990441/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
+各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/ebb2dbee850f549b911123d7347de44bf72eff00/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
 
-![章別の一致テスト数](charts/chapters.ja.svg?v=20261220T050952)
+![章別の一致テスト数](charts/chapters.ja.svg?v=20261221T033341)
 
 ## シミュレータごとの推移
 
-![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261220T050952)
+![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20261221T033341)
 
-![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261220T050952)
+![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20261221T033341)
 
-![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261220T050952)
+![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20261221T033341)
 
-![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261220T050952)
+![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20261221T033341)
 
-![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261220T050952)
+![Ghost：ステータス別の結果](charts/status-ghost.ja.svg?v=20261221T033341)
 
-![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20261220T050952)
+![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20261221T033341)
 
 ## 最近の実行
 
@@ -100,6 +174,7 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 
 | 実行 (UTC) | スイート | テスト数 | Icarus Verilog | Verilator | kirimasim | Lyra | Ghost | Xezim |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2026-12-21 03:33](https://github.com/kurochan001/kirimasim-tests/actions/runs/50689184938) | [`ebb2dbe`](https://github.com/kurochan001/kirimasim-tests/commit/ebb2dbee850f549b911123d7347de44bf72eff00) | 23135 | 12827 (+9 −0) `14.0 devel eb2f75a` | 11851 `5.055 devel 5e643a0` | 20982 (+343 −72) `1e2a3d396` | 19764 (+1 −0) `f325bb716` | 22853 (+6 −2) `private build f2f5062cfedb` | 17272 (+1 −0) `5b13f0493` |
 | [2026-12-20 05:09](https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610) | [`dd3aacc`](https://github.com/kurochan001/kirimasim-tests/commit/dd3aacc4422e804890fc857e36fb9fa0ae990441) | 23135 | 12818 `14.0 devel d5d9b7f` | 11851 `5.055 devel 82c52b7` | 20711 (+1013 −0) `bbabd4ab5` | 19763 (+52 −2) `e6606db17` | 22849 (+0 −4) `private build cbd7871392c4` | 17271 (+1 −0) `50678682c` |
 | [2026-12-19 00:19](https://github.com/kurochan001/kirimasim-tests/actions/runs/50405477718) | [`c4e6f66`](https://github.com/kurochan001/kirimasim-tests/commit/c4e6f66d788b3581bd983c11c731b50e777d5115) | 23135 | 12818 (+0 −1) `14.0 devel eace79c` | 11851 (+26 −0) `5.055 devel 3dd6e3d` | 19698 (+525 −0) `039052772` | — | 22853 (+1 −3) `private build 2a2a0f411ffd` | 17270 (+60 −5) `0ea8aed6e` |
 | [2026-12-18 04:30](https://github.com/kurochan001/kirimasim-tests/actions/runs/50177507455) | [`7330ad3`](https://github.com/kurochan001/kirimasim-tests/commit/7330ad3f353d5c266af02c16185d0e93f4a05fbe) | 23135 | 12819 (+6 −0) `14.0 devel 9ec699c` | 11825 (+1 −0) `5.055 devel e818d24` | 19174 `795504b5c` | 19713 (+1 −0) `269630710` | 22855 `private build 455f709efb59` | 17215 (+42 −0) `66e498c5a` |
@@ -129,7 +204,6 @@ Ghost は正式公開前に参加している匿名のシミュレータです�
 | [2026-11-29 06:49](https://github.com/kurochan001/kirimasim-tests/actions/runs/46207649437) | [`5c7536c`](https://github.com/kurochan001/kirimasim-tests/commit/5c7536c02631eb065fa8f6ceed329aed33a249c7) | 18188 | 10978 (+412 −0) `14.0 devel a2f4a3a` | 9836 (+421 −0) `5.055 devel 664f884` | 14380 (+906 −1) `1c4a60c23` | 14696 (+814 −0) `8984c1560` | — | — |
 | [2026-11-28 04:02](https://github.com/kurochan001/kirimasim-tests/actions/runs/46096069152) | [`1fca5f3`](https://github.com/kurochan001/kirimasim-tests/commit/1fca5f36c37be669d42975bbd9fea38de70e5e16) | 17164 | 10566 (+12 −0) | 9415 (+22 −0) `5.055 devel f56b100` | 13475 (+11 −0) `9f825f60b` | — | — | — |
 | [2026-11-27 05:02](https://github.com/kurochan001/kirimasim-tests/actions/runs/45927477463) | [`fcaeb42`](https://github.com/kurochan001/kirimasim-tests/commit/fcaeb425934d56b79c76332d8dc15c3a9092afa9) | 17120 | 10554 | 9393 (+6 −0) `5.055 devel 43872a4` | 13464 `b1ad0cb96` | — | — | — |
-| [2026-11-26 06:35](https://github.com/kurochan001/kirimasim-tests/actions/runs/45741415976) | [`3cf9bee`](https://github.com/kurochan001/kirimasim-tests/commit/3cf9bee18ef7b1b3794016cd528cfbb774a2d0fc) | 17114 | 10554 (+88 −0) `14.0 devel 24acba1` | 9387 (+97 −0) `5.055 devel f01db86` | 13464 (+96 −0) `8a20a6d93` | 13882 (+139 −0) `d55cec646` | 16597 (+180 −2) `private build ca9735e98154` | — |
 
 ## ファイル
 

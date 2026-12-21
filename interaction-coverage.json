@@ -66245,8 +66245,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build cbd7871392c4",
-      "generated_at": "2026-12-19T23:56:27.212153+00:00",
+      "version": "private build f2f5062cfedb",
+      "generated_at": "2026-12-20T23:26:51.116276+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -69865,8 +69865,8 @@
     {
       "source": "results/icarus.json",
       "simulator": "icarus",
-      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1679-gd5d9b7f8)",
-      "generated_at": "2026-12-19T22:37:23.861730+00:00",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)",
+      "generated_at": "2026-12-20T23:46:56.033855+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -72942,18 +72942,18 @@
         },
         "parameter_override_type": {
           "case_statuses": {
-            "pass": 36,
+            "pass": 42,
             "fail": 0,
-            "known": 8,
+            "known": 2,
             "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 101,
+              "passed": 116,
               "total": 120,
-              "missing": 19
+              "missing": 4
             }
           },
           "mandatory_witnesses": {
@@ -72963,7 +72963,7 @@
             "tests/gen/ch23/test_gen_cross_paramtype_range_ssized_ordered.sv": "pass",
             "tests/gen/ch23/test_gen_cross_paramtype_int_ssized_named.sv": "pass",
             "tests/gen/ch23/test_gen_cross_paramtype_logic_sum_local.sv": "pass",
-            "tests/gen/ch23/test_gen_cross_paramtype_struct_sized_defparam.sv": "known",
+            "tests/gen/ch23/test_gen_cross_paramtype_struct_sized_defparam.sv": "pass",
             "tests/gen/ch23/test_gen_cross_paramtype_srange_sized_both.sv": "pass"
           },
           "provenance_problem": "",
@@ -73485,8 +73485,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.7.0 (commit bbabd4ab5d5e), built with GNU 13.3.0",
-      "generated_at": "2026-12-20T02:10:00.009937+00:00",
+      "version": "kirimasim 0.7.0 (commit 1e2a3d39651f), built with GNU 13.3.0",
+      "generated_at": "2026-12-20T23:26:51.993657+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -74547,35 +74547,35 @@
         },
         "class_method_reference": {
           "case_statuses": {
-            "pass": 34,
+            "pass": 36,
             "fail": 0,
             "known": 0,
-            "unsupported": 2,
+            "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 197,
+              "passed": 202,
               "total": 202,
-              "missing": 5
+              "missing": 0
             },
             "3": {
-              "passed": 91,
+              "passed": 99,
               "total": 99,
-              "missing": 8
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
             "tests/gen/ch8/test_gen_cross_class_method_1_bit_known_direct_function_ref_3.sv": "pass",
-            "tests/gen/ch8/test_gen_cross_class_method_129_logic_z_base_virtual_task_const_ref_3.sv": "unsupported",
+            "tests/gen/ch8/test_gen_cross_class_method_129_logic_z_base_virtual_task_const_ref_3.sv": "pass",
             "tests/gen/ch8/test_gen_cross_class_method_65_logic_x_base_nonvirtual_function_input_1.sv": "pass",
             "tests/gen/ch8/test_gen_cross_class_method_33_bit_x_base_virtual_function_ref_0.sv": "pass",
             "tests/gen/ch8/test_gen_cross_class_method_32_logic_known_base_nonvirtual_task_ref_3.sv": "pass",
             "tests/gen/ch8/test_gen_cross_class_method_64_logic_known_direct_task_input_1.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "function_loop_return": {
           "case_statuses": {
@@ -77074,18 +77074,18 @@
         },
         "aggregate_literal_key": {
           "case_statuses": {
-            "pass": 40,
+            "pass": 48,
             "fail": 0,
             "known": 0,
-            "unsupported": 8,
+            "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 82,
+              "passed": 104,
               "total": 104,
-              "missing": 22
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
@@ -77098,15 +77098,15 @@
             "tests/gen/ch5/test_gen_cross_agglit_type_default_fillx_assign.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         }
       }
     },
     {
       "source": "results/lyra.json",
       "simulator": "lyra",
-      "version": "Lyra (commit e6606db171b9)",
-      "generated_at": "2026-12-20T04:55:32.554191+00:00",
+      "version": "Lyra (commit f325bb716d15)",
+      "generated_at": "2026-12-21T03:28:34.801725+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -80725,8 +80725,8 @@
     {
       "source": "results/verilator.json",
       "simulator": "verilator",
-      "version": "Verilator 5.055 devel rev v5.054-666-g82c52b78",
-      "generated_at": "2026-12-19T23:28:26.841192+00:00",
+      "version": "Verilator 5.055 devel rev v5.054-669-g5e643a06",
+      "generated_at": "2026-12-21T00:32:11.721627+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -84345,8 +84345,8 @@
     {
       "source": "results/xezim.json",
       "simulator": "xezim",
-      "version": "xezim version 0.11.8 (commit 50678682cbc7)",
-      "generated_at": "2026-12-20T02:04:13.447823+00:00",
+      "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+      "generated_at": "2026-12-21T02:08:04.686214+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {

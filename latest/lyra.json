@@ -1,9 +1,9 @@
 {
  "name": "Lyra",
- "version": "Lyra (commit e6606db171b9)",
- "time": "2026-12-20T05:09:52Z",
- "suite_commit": "dd3aacc4422e804890fc857e36fb9fa0ae990441",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610",
+ "version": "Lyra (commit f325bb716d15)",
+ "time": "2026-12-21T03:33:41Z",
+ "suite_commit": "ebb2dbee850f549b911123d7347de44bf72eff00",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50689184938",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -199,7 +199,7 @@
   "ch10/test_nba_select": "pass",
   "ch10/test_nba_then_event_control_same_step": "pass",
   "ch10/test_nba_verification": "pass",
-  "ch10/test_nested_default_assignment_pattern": "fail",
+  "ch10/test_nested_default_assignment_pattern": "pass",
   "ch10/test_net_alias_simple": "pass",
   "ch10/test_net_decl_assign_delay_is_driver_delay": "pass",
   "ch10/test_net_decl_assign_resolution": "pass",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 19763,
-   "fail": 1042,
+   "pass": 19764,
+   "fail": 1041,
    "known": 0,
    "unsupported": 2057,
    "not_run": 0
   },
-  "numerator": 19763,
+  "numerator": 19764,
   "denominator": 22862,
   "complete": true,
   "interpretation": {
