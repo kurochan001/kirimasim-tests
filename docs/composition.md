@@ -270,8 +270,9 @@ python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing
 ```
 
 All 2,244 pairs of N and input matched on kirimasim, Verilator 5.054 and
-Ghost ([per-header results](../coverage/qualification/svdpi-header-preprocessing-20261222.json)). In the full optional run kirimasim differed on both macro definitions
-and the existing import/export spelling check for `XXTERN`. Verilator
+Ghost ([per-header results](../coverage/qualification/svdpi-header-preprocessing-20261222.json)). Both kirimasim builds differed on the two macro definitions. The
+`XXTERN` declaration check failed at `e7a1e0c8e` and passed at `c4081323f`.
+Verilator
 differed on the `SV_MASK` definition. Those failures remain visible even
 when every numeric check passes.
 
@@ -404,16 +405,21 @@ are subsets of the full run. The latter also include eight existing controls.
 | `e7a1e0c8e` | 22 | 25 | 21,257 | 640 | 1,004 | 1 |
 | [`112ca85b5`](../coverage/results/composition-open-output-20261222-kirimasim-112ca85b5.json) | 37 | 42 | 21,371 | 563 | 967 | 1 |
 | [`cd76fe861`](../coverage/results/composition-recheck-20261222-kirimasim-cd76fe861.json) | 38 | 44 | 21,388 | 546 | 967 | 1 |
+| [`c4081323f`](../coverage/results/composition-recheck-20261222-kirimasim-c4081323f.json) | 38 | 44 | 21,416 | 518 | 967 | 1 |
 
 After [#342](https://github.com/kurochan001/kirimasim/issues/342), both
 prohibited calls were rejected at their call sites and the legal control
-still passed. Of the 131 gains over `e7a1e0c8e`, 94 were previously failing
-and 37 were unsupported. No previous pass was lost. These totals include
+still passed. Of the 159 gains from `e7a1e0c8e` to `c4081323f`, 122 were
+previously failing and 37 were unsupported. No previous pass was lost. These totals include
 unrelated simulator changes. The three remaining focused failures check
-`SV_MASK` twice and `SV_GET_SIGNED_BITS` once. The two headers at
-`e7a1e0c8e` and `cd76fe861` have identical `svdpi.h` contents, and all 2,244
-numeric checks passed again. The separate header test still found the
-`XXTERN` declaration difference.
+`SV_MASK` twice and `SV_GET_SIGNED_BITS` once. All 2,244 numeric
+[header checks](#macro-values) passed again at `c4081323f`.
+
+On the same revision the simulator's composition tests gave the expected
+results for 8,485 legal and 1,979 illegal combinations. The DPI checks
+passed 48 fixed and 66 open array designs and rejected 45 invalid calls
+with unsized outputs. The checks for 6,240 assertion arguments, 792 enum
+membership cases and 96 record shapes also passed.
 
 To repeat the full comparison run the command below once per build using
 a separate output file. The recorded input digest hashes the UTF-8 lines
@@ -426,30 +432,30 @@ python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
 
 <a id="random-checkpoint"></a>
 
-## Random comparison through 18:57 JST on 2026-12-22
+## Random comparison through 20:19 JST on 2026-12-22
 
-The [first 555 complete batches](../coverage/qualification/composition-random-20261222.json)
+The [622 completed batches](../coverage/qualification/composition-random-20261222.json)
 pin [kirimasim `e7a1e0c8e`](https://github.com/kurochan001/kirimasim/blob/e7a1e0c8e/tools/random_programs.py)
 and [suite `f56cbf556`](https://github.com/kurochan001/kirimasim-tests/blob/f56cbf556/tools/run_random_cross.py).
-Batch 0 used 300 seeds starting at 20261222000. Batches 1 through 554
-each used 180 consecutive seeds, covering 20300000000 through 20300099719.
+Batch 0 used 300 seeds starting at 20261222000. Batches 1 through 621
+each used 180 consecutive seeds, covering 20300000000 through 20300111779.
 
-- All 100,020 RTL programs agreed between the VM, native request, saved
-  SIR and equivalent spelling on the VM. All 100,020 object programs
+- All 112,080 RTL programs agreed between the VM, native request, saved
+  SIR and equivalent spelling on the VM. All 112,080 object programs
   matched the independent Python model in the three execution modes.
 - A separate comparison used each batch's first seed with 22 suite models,
-  six cases per model and eight vectors per case. All 73,260 cases passed.
-- Batch 0 and every fifth batch also used Icarus 13.0. Of 20,100 RTL
-  programs, 20,049 matched, 35 differed, nine stopped on a `vvp` assertion
-  and seven reached the 120-second timeout.
+  six cases per model and eight vectors per case. All 82,104 cases passed.
+- Every fifth batch from 0 through 615 also used Icarus 13.0. Of 22,440 RTL
+  programs, 22,382 matched, 39 differed, 11 stopped on a `vvp` assertion
+  and eight reached the 120-second timeout.
 
-We replayed all 51 exceptions with Icarus 14.0 devel `eb2f75a2`.
-Twenty-two matched. In each of the other 29, the first differing field
+We replayed all 58 exceptions with Icarus 14.0 devel `eb2f75a2`.
+Twenty-six matched. In each of the other 32, the first differing field
 came from a continuous assignment containing division or remainder. At
 the same sample we assigned the same right-hand side to a variable with
 the same type in the procedure. Both Icarus versions then agreed with
 kirimasim on that field. This control checks the first discrepancy only.
-The same 51 replays against `cd76fe861` produced the same split. The
+The same 58 replays against `c4081323f` produced the same split. The
 record includes each seed, source hashes and outcomes.
 
 To replay batch 0 set `KIRIMASIM_SOURCE` to the simulator checkout and

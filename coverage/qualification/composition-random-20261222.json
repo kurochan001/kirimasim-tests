@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T18:57:39+09:00",
+  "as_of": "2026-12-22T20:19:20+09:00",
   "revisions": {
     "kirimasim": "e7a1e0c8ec14e071816d09c5d89eeeda22cd0157",
     "kirimasim_tests": "f56cbf5567636cf3741ff3b8a2789df846c74e6c",
@@ -7,22 +7,22 @@
     "icarus_devel": "14.0-eb2f75a2"
   },
   "batches": {
-    "completed": 555,
+    "completed": 622,
     "first_seed": 20261222000,
     "first_count": 300,
     "next_seed": 20300000000,
     "subsequent_count": 180,
-    "last_seed": 20300099719,
+    "last_seed": 20300111779,
     "icarus_first_batch": 0,
     "icarus_batch_stride": 5,
-    "icarus_last_batch": 550
+    "icarus_last_batch": 615
   },
   "rtl": {
-    "compared": 100020,
+    "compared": 112080,
     "execution_disagreements": 0
   },
   "objects": {
-    "compared": 100020,
+    "compared": 112080,
     "python_disagreements": 0
   },
   "cross": {
@@ -52,20 +52,20 @@
     ],
     "cases_per_batch": 132,
     "vectors_per_case": 8,
-    "matches": 73260,
+    "matches": 82104,
     "other": 0
   },
   "icarus13": {
-    "compared": 20100,
-    "matches": 20049,
-    "differences": 35,
-    "assertions": 9,
-    "timeouts": 7
+    "compared": 22440,
+    "matches": 22382,
+    "differences": 39,
+    "assertions": 11,
+    "timeouts": 8
   },
   "icarus14_rechecks": {
-    "compared": 51,
-    "matches": 22,
-    "differences": 29
+    "compared": 58,
+    "matches": 26,
+    "differences": 32
   },
   "exceptions": [
     {
@@ -651,6 +651,80 @@
       "field": "time",
       "kirimasim": "15",
       "observed13": "3"
+    },
+    {
+      "seed": 20300100646,
+      "icarus13": "difference",
+      "icarus14": "difference",
+      "rtl_sha256": "915e4c907d02d566ed763a84c273e3c3c32983a5f8067fd4db72a9a33efc7498",
+      "alternative_sha256": "68d62ba155e30331bfb0abc5ef27abe033d9fceea46dffa14c51fbac2568bc1e",
+      "first_line": 1,
+      "field": "d23",
+      "kirimasim": "0",
+      "observed13": "x",
+      "procedural13": "0",
+      "procedural14": "0",
+      "observed14": "x"
+    },
+    {
+      "seed": 20300104292,
+      "icarus13": "vvp_assertion",
+      "icarus14": "match",
+      "rtl_sha256": "bbdd2017a71697c7b879a9e49b8ab83fc64e0764910d4b9c1ab158329e5a10bd",
+      "alternative_sha256": "f501c5ce4255a1174f9e76741d3b34afd791882d209a598464b22a73a83bb202"
+    },
+    {
+      "seed": 20300104326,
+      "icarus13": "difference",
+      "icarus14": "difference",
+      "rtl_sha256": "3b76da6d0964855b7079c850b6836ce79b695586ab1a812e523a204d681b56ee",
+      "alternative_sha256": "a071a3d5a46ff2315523a4faf8f1a4929a3f7396ac671358993320bb72c1953e",
+      "first_line": 1,
+      "field": "d12",
+      "kirimasim": "3ffffffed0f753fc7597895",
+      "observed13": "00000000000000000000000",
+      "procedural13": "3ffffffed0f753fc7597895",
+      "procedural14": "3ffffffed0f753fc7597895",
+      "observed14": "00000000000000000000000"
+    },
+    {
+      "seed": 20300105186,
+      "icarus13": "difference",
+      "icarus14": "difference",
+      "rtl_sha256": "5467960a970fabda948319d03592c6557cf6ae244863a649ec7afc14cda87769",
+      "alternative_sha256": "878ad39533807043f744b2561b165caa8310451b24e067bc05ae6dfef515e59d",
+      "first_line": 4,
+      "field": "d14",
+      "kirimasim": "00008000",
+      "observed13": "00000000",
+      "procedural13": "00008000",
+      "procedural14": "00008000",
+      "observed14": "00000000"
+    },
+    {
+      "seed": 20300106023,
+      "icarus13": "difference",
+      "icarus14": "match",
+      "rtl_sha256": "fe7c2dfa0c1f72020105b961ae25ae198c8d6db11cce4ade9361585700f658cc",
+      "alternative_sha256": "764c5c9a8413aadcf4c2efe8a8fa1d18acaedab684f50a014f300f4d7620dc44",
+      "first_line": 2,
+      "field": "g5[0]",
+      "kirimasim": "xxxxxxxxxxxxxxxxxx",
+      "observed13": "1cd901feb8a95bf438"
+    },
+    {
+      "seed": 20300106195,
+      "icarus13": "vvp_assertion",
+      "icarus14": "match",
+      "rtl_sha256": "a2a06bdf3e2708e70c986779cdd303391886b39b53d2ac7a6ddfa8e2bc25b0b0",
+      "alternative_sha256": "82cadac22ed61b0134d0c2d6fafc4ddca6152cd6c6675cc7d72d74ab885dac4a"
+    },
+    {
+      "seed": 20300107026,
+      "icarus13": "vvp_timeout",
+      "icarus14": "match",
+      "rtl_sha256": "9062e3c742ea4fc0053eb1e211c3406f1e0c1bc587bf00da90ecbb3b1b226637",
+      "alternative_sha256": "f2aa61e81bbb36ebd664daeca0486c7d6852438b28c652c2f74d86fa06b14c49"
     }
   ]
 }

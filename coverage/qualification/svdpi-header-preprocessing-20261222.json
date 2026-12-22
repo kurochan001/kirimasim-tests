@@ -28,6 +28,18 @@
       }
     },
     {
+      "simulator": "kirimasim 0.7.1 c4081323f49d",
+      "svdpi_h_sha256": "f1b86f495cf69d8acd4e5478889412ad76c32312b1f616a4761af0445c8bfe5d",
+      "checks": {
+        "test_caller_extern_reaches_the_import_declarations": "pass",
+        "test_import_and_export_macros_use_the_default_extern": "pass",
+        "test_mask_has_the_printed_replacement_list": "fail",
+        "test_numeric_boundaries": "pass",
+        "test_prior_prototype_guard_keeps_caller_import_and_export_macros": "pass",
+        "test_signed_macro_has_the_printed_replacement_list": "fail"
+      }
+    },
+    {
       "simulator": "Verilator 5.054",
       "svdpi_h_sha256": "478f1b254420b06f3827df55490a729ec76e106de626d8d0135c35dc37732ff6",
       "checks": {

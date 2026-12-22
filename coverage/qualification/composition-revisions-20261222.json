@@ -72,6 +72,28 @@
         "unsupported": 0,
         "known": 0
       }
+    },
+    "c4081323f": {
+      "commit": "c4081323f49d007ed6c771d6c6b7663e188c1fc2",
+      "version": "kirimasim 0.7.1 (commit c4081323f49d), built with AppleClang 21.0.0.21000503",
+      "all": {
+        "pass": 21416,
+        "fail": 518,
+        "unsupported": 967,
+        "known": 1
+      },
+      "focused": {
+        "pass": 44,
+        "fail": 3,
+        "unsupported": 0,
+        "known": 0
+      },
+      "added": {
+        "pass": 38,
+        "fail": 1,
+        "unsupported": 0,
+        "known": 0
+      }
     }
   },
   "added_tests": [
@@ -167,115 +189,156 @@
   "status_order": [
     "e7a1e0c8e",
     "112ca85b5",
-    "cd76fe861"
+    "cd76fe861",
+    "c4081323f"
   ],
   "changed_statuses": {
     "ch10/test_nba_virtual_interface_concat_rebind": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch11/test_constant_function_scalar_one_bit_update": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "ch13/test_function_in_assertion": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch16/test_property_formal_cast_sum_width": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "ch16/test_property_int_formal_one_element_queue": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch16/test_sequence_formal_cast_sum_width": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "ch16/test_sequence_int_formal_one_element_queue": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch16/test_sva_array_bitselect": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch21/test_pattern_associative_records_array_members": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch21/test_pattern_associative_records_matrix_members": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch35/test_35_extra_H_9_5_vpi_printf": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch35/test_dpi_dynamic_array_actual": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch35/test_dpi_fixed_formal_descending_negative_index": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch35/test_dpi_input_inout_semantics": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch35/test_dpi_packed_dims_linearized_row_major": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch35/test_dpi_sized_formal_normalized_ranges": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch35/test_dpi_sized_unpacked_array": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch35/test_dpi_unsigned_atoms_and_packed_by_reference": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch35/test_dpi_wysiwyg_formal_types": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch36/test_36_extra_timing_check_not_systf": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "ch36/test_vpi_routines_mcd_files": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch36/test_vpi_routines_print_and_flush": [
+      "fail",
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch36/test_vpi_routines_simulation_callbacks": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch36/test_vpi_routines_systf_and_userdata": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch36/test_vpi_systf_registry_iteration": [
+      "fail",
       "fail",
       "fail",
       "pass"
@@ -283,19 +346,89 @@
     "ch36/test_vpi_user_h_record_members": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "ch36/test_vpi_user_h_type_declarations": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "ch36/test_vpi_user_h_type_guards": [
       "fail",
       "pass",
+      "pass",
+      "pass"
+    ],
+    "ch37/test_vpi_callback_objects": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch37/test_vpi_null_reference_relations": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_array_get_formats": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_array_put_formats": [
+      "fail",
+      "fail",
+      "fail",
       "pass"
     ],
     "ch38/test_vpi_flush_exposes_live_console_and_current_log_bytes": [
+      "fail",
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch38/test_vpi_get_array_static": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_get_cb_info": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_get_cb_info_value_change": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_get_systf_info": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_get_systf_info_function_types": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_get_value_array": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_get_value_array_user_buffers": [
+      "fail",
       "fail",
       "fail",
       "pass"
@@ -303,49 +436,143 @@
     "ch38/test_vpi_mcd_close_channels": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_files": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_flush": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_name_buffer": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_name_flush_fopen": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_open_reuse": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_printf_channels": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_mcd_printf_signature_format": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch38/test_vpi_printf_return_counts": [
+      "fail",
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch38/test_vpi_put_array_raw": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_put_array_target": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_put_value_array": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_put_value_array_every_format": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_put_value_array_formats": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_put_value_array_order": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_register_cb_structure": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_removed_value_callback_disappears_from_iteration": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_systf_compile_and_call_phases": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_systf_function_result_kinds": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_systf_info_fields": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_userdata_compiletf": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_userdata_failures": [
+      "fail",
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_userdata_per_call": [
+      "fail",
       "fail",
       "fail",
       "pass"
@@ -353,475 +580,570 @@
     "ch38/test_vpi_vprintf_flush_mcd": [
       "fail",
       "fail",
+      "pass",
       "pass"
     ],
     "ch7/test_associative_matrix_member_missing_update": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch7/test_associative_matrix_row_ref_missing_key": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch7/test_associative_whole_array_member_ref": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch7/test_dpi_open_output_fixed_controls": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "ch7/test_illegal_dynamic_array_to_dpi_open_output": [
       "unsupported",
       "fail",
+      "pass",
       "pass"
     ],
     "ch7/test_illegal_queue_to_dpi_open_output": [
       "unsupported",
       "fail",
+      "pass",
       "pass"
     ],
     "ch7/test_queue_record_matrix_row_ref_move": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "ch7/test_queue_whole_array_member_ref": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch16/test_gen_cross_assertquery_countones_xall_concurrent_clocked_settled": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch16/test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_1_mixed_descending_resize": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_3_positive_ascending_resize": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_5_positive_ascending_resize": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_dynamic_input_1_positive_ascending_stable": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_dynamic_input_3_positive_ascending_stable": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_dynamic_input_5_positive_descending_stable": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_queue_inout_1_positive_descending_resize": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_queue_inout_3_positive_ascending_resize": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_queue_inout_5_positive_ascending_stable": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_queue_input_1_mixed_ascending_stable": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_queue_input_3_mixed_descending_stable": [
       "unsupported",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch35/test_gen_cross_dpi_array_queue_input_5_positive_ascending_resize": [
       "unsupported",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_function": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_variable": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_function": [
       "fail",
       "pass",
+      "pass",
       "pass"
     ],
     "gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_variable": [
       "fail",
+      "pass",
       "pass",
       "pass"
     ]
