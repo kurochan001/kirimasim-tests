@@ -1289,6 +1289,71 @@
         }
       },
       {
+        "file": "composition-recheck-20261222-kirimasim-c0d876873.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-22T00:43:50.935687+00:00",
+        "executed": [
+          "SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE",
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS",
+          "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.3-EXTRACT-NAMES"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 13,
+          "fail": 4,
+          "known": 0,
+          "unsupported": 18,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12291,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-recheck-20261222-kirimasim-e7a1e0c8e.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-22T00:21:29.113216+00:00",
+        "executed": [
+          "SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE",
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS",
+          "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.3-EXTRACT-NAMES"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 12,
+          "fail": 6,
+          "known": 0,
+          "unsupported": 17,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12291,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
         "file": "composition-targets-20261222-ghost.json",
         "simulator": "ghost",
         "version": "private build 4a50bec71229",
