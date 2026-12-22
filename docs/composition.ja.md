@@ -183,3 +183,18 @@ for name in json.load(open(p))["tests"]:
 以下の 6 回は引数に関する 8 本だけを比較しました。Verilator は両シードとも固定長配列と実数キューを呼び出し位置で拒否し、イベントを渡す 2 本を受理しました。正常例 3 本は実行できませんでした。Icarus は不正な呼び出しに達する前に停止するか、キューの変換に対応していません。`known` という判定だけでは意図した型エラーを確認できません。
 
 [Verilator 5.054 (1)](../coverage/results/composition-arguments-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-arguments-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-arguments-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-arguments-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-arguments-20261222-ghost.json) · [Xezim](../coverage/results/composition-arguments-20261222-xezim-5b13f049.json)
+
+<a id="open-output"></a>
+
+## サイズ未指定の DPI 出力
+
+[元の拒否テスト](https://github.com/kurochan001/kirimasim-tests/blob/483b61270/tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv)には C 実装がありませんでした。動的配列の入力に対応すると、最初の正常な呼び出しでシンボルを解決できず、その後の不正な呼び出しの受理を見落とす可能性がありました。そこで次の 3 本で[同じ C 関数](../tests/ch7/dpi_open_output_controls.c)を使います。
+
+- [正常例](../tests/ch7/test_dpi_open_output_fixed_controls.sv)は動的配列とキューをオープン配列の入力に渡します。戻り値の 301 と 207 で長さと先頭要素を確かめます。出力では、C から**固定長**の配列 4 要素に 40 から 43 を書き戻します。
+- 不正例 2 本では正常な呼び出しの後、`output int a[]` に[動的配列](../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv)または[キュー](../tests/ch7/test_illegal_queue_to_dpi_open_output.sv)を渡し、最後の呼び出し位置に診断を求めます。7.7 はサイズ未指定の次元を持つ DPI 仮引数が `output` の場合にこの制約を課します。`inout` と固定長仮引数はこの試験の対象外です。
+
+[kirimasim `112ca85b5`](../coverage/results/composition-open-output-20261222-kirimasim-112ca85b5.json) では [#341](https://github.com/kurochan001/kirimasim/issues/341) のキューのサンプリング 2 本と新しい正常例が通り、47 本中 42 本が一致しました。DPI の字句検査 3 本に差があり、不正な呼び出し 2 本が受理されました（[#342](https://github.com/kurochan001/kirimasim/issues/342)）。47 本を再実行するには、[44 本のコマンド](#arguments)の `p` にこの 47 本の結果ファイルを指定します。
+
+ほかの処理系ではこの DPI の 3 本を実行しました。Verilator の両シードと Ghost はすべて一致しました。Xezim は不正な呼び出しを両方とも受理し、Icarus はそれらの呼び出しに到達しませんでした。
+
+[Verilator 5.054 (1)](../coverage/results/composition-open-output-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-open-output-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-open-output-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-open-output-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-open-output-20261222-ghost.json) · [Xezim](../coverage/results/composition-open-output-20261222-xezim-5b13f049.json)

@@ -1,0 +1,25 @@
+{
+ "simulator": "xezim",
+ "name": "Xezim",
+ "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+ "tests": {
+  "ch7/test_dpi_open_output_fixed_controls": {
+   "status": "pass",
+   "inputs_sha256": "058461fae6b10656d068d0f988c1f3414302c5d0cf54c552eb2df4e900a8bc60"
+  },
+  "ch7/test_illegal_dynamic_array_to_dpi_open_output": {
+   "status": "fail",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "6370f1915484ee5946c2fd9fe2986a04cb6d5f88ece0ee413fa053e70de4e997"
+  },
+  "ch7/test_illegal_queue_to_dpi_open_output": {
+   "status": "fail",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "3c84fdc22ce8dab3073cd62a699cf905bc2943eb53d3b921aba438e7c4b4ea24"
+  }
+ },
+ "generated_at": "2026-12-22T06:55:37.461792+00:00",
+ "runner_sha256": "e7016be56e7a130bc6c81b115f32759a2b921b0df6e059b8722811b9730838ec",
+ "runner_changed": false,
+ "configuration": {}
+}

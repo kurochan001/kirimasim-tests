@@ -4,7 +4,7 @@
 
 [English](ch7.md) / [日本語](ch7.ja.md)
 
-[All chapters](README.md). 2571 tests, 2028 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 2573 tests, 2028 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -251,7 +251,9 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_array_args_by_value_ref`](../../tests/ch7/test_array_args_by_value_ref.sv) | Arrays passed by value are copied, also dynamic arrays, queues and associative arrays, while a ref argument is the caller's array | 7.7 7.9.10 13.5.2 13.5.1 | Verilator 5.052 ||
 | [`test_array_argument_fixed_dynamic_queue_compatibility`](../../tests/ch7/test_array_argument_fixed_dynamic_queue_compatibility.sv) | array actual arguments follow the rules of array assignment: a fixed-size formal takes fixed arrays with other ranges and dynamic arrays or queues of the same size, and an unsized dynamic or queue formal takes fixed, dynamic and queue actuals of any size, elements matching from left to right | 7.7 7.6 | standard only ||
 | [`test_dpi_open_and_unsized_packed`](../../tests/ch7/test_dpi_open_and_unsized_packed.sv) | an open unpacked formal takes a dynamic array by its size and range, and the single unsized packed formal takes the actual's full width | 7.7 | standard only | DPI |
-| [`test_illegal_dynamic_array_to_dpi_open_output`](../../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv) | a dynamic array cannot be the actual argument of a DPI import formal argument that has an unsized dimension and the direction output | 7.7 | standard only | illegal design |
+| [`test_dpi_open_output_fixed_controls`](../../tests/ch7/test_dpi_open_output_fixed_controls.sv) | An open DPI output accepts a fixed array alongside dynamic and queue inputs | 7.7 35.5.6.1 | Verilator 5.054 | DPI |
+| [`test_illegal_dynamic_array_to_dpi_open_output`](../../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv) | a dynamic array cannot be the actual argument of a DPI import formal argument that has an unsized dimension and the direction output | 7.7 35.5.6.1 | Verilator 5.054 | illegal design, DPI |
+| [`test_illegal_queue_to_dpi_open_output`](../../tests/ch7/test_illegal_queue_to_dpi_open_output.sv) | A queue cannot be passed to a DPI output with an unsized dimension | 7.7 35.5.6.1 | Verilator 5.054 | illegal design, DPI |
 | [`test_2d_assoc_methods`](../../tests/ch7/test_2d_assoc_methods.sv) | Test: 2D associative array methods (.exists, .first, .next, .delete) | 7.8 7.9 | Verilator 5.052 ||
 | [`test_assoc_array`](../../tests/ch7/test_assoc_array.sv) | Associative arrays | 7.8 7.9.1 7.9.2 7.9.3 | Verilator 5.052 ||
 | [`test_assoc_array_2`](../../tests/ch7/test_assoc_array_2.sv) | Associative array with string and int keys: lookup, size, exists, delete | 7.8 7.9 | Verilator 5.052 ||

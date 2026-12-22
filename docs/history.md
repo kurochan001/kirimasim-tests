@@ -1379,3 +1379,7 @@ The README describes only the current state, so the following text of README.md 
   from support for sampling a queue. We corrected one rejection test and
   added seven controls. The 44-test run at `efc4dcdb1` had 39 matches, two
   unsupported samples and three differences in DPI macro tokens.
+- [DPI output direction](composition.md#open-output) now has a working C
+  control and separate dynamic array and queue rejections. At `112ca85b5`
+  both assertion queue checks passed. We filed kirimasim #342 for the two
+  accepted DPI calls.

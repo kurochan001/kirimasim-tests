@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.99%, and execution coverage across all environments is 89.91%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.01%, and execution coverage across all environments is 89.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11088/12332 ( 89.91% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11089/12332 ( 89.92% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -61,6 +61,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `composition-arguments-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:19:47.211106+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:20:05.635662+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T04:19:31.053300+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T06:55:37.540641+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T06:55:37.002564+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T06:55:37.002977+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-kirimasim-112ca85b5.json`: `kirimasim 0.7.1 (commit 112ca85b526c), built with AppleClang 21.0.0.21000503` / `2026-12-22T06:59:33.847370+00:00` / 31/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T06:55:45.151049+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T06:55:53.107155+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `composition-open-output-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T06:55:37.461792+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `composition-recheck-20261222-kirimasim-c0d876873.json`: `kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:43:50.935687+00:00` / 13/12332 execution checked; 1 entries refer to older inputs.
 - `composition-recheck-20261222-kirimasim-e7a1e0c8e.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:21:29.113216+00:00` / 12/12332 execution checked; 1 entries refer to older inputs.
 - `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -94,7 +101,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 468 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 469 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -103,7 +110,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 execution checked; 94 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 execution checked; 95 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
@@ -122,7 +129,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 1 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 2 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -17679,6 +17686,7 @@ Acceptance criterion: DPI open unpacked formal dimensions follow dynamic-array/q
 Normative role: `mandatory`。
 
 - [test_dpi_open_and_unsized_packed.sv](../tests/ch7/test_dpi_open_and_unsized_packed.sv): an imported function with the open unpacked formal int a\[\] is called with a three-element dynamic array; the C side reads dimension 1 and prints size 3 and range \[0:2\], as for a native open array. Distinguishing observation: a tool that does not pass a dynamic array to an open unpacked DPI formal cannot run the call or prints another size or range.
+- [test_dpi_open_output_fixed_controls.sv](../tests/ch7/test_dpi_open_output_fixed_controls.sv): Both source lengths and first elements reach the C function. The open output copies four distinct values into the fixed array.
 
 ### SV2023-7.7-EXTRACT-DYNAMIC-FORMAL-FIXED-ACTUAL
 
@@ -17718,7 +17726,7 @@ Normative role: `mandatory`。
 
 ### SV2023-7.7-EXTRACT-NO-DYNAMIC-DPI-OUTPUT
 
-`7.7` / `error` / Test mapped; execution unconfirmed
+`7.7` / `error` / Execution confirmed
 
 A dynamic array or queue actual cannot be passed to a DPI output formal with unsized dimensions.
 
@@ -17726,7 +17734,9 @@ Acceptance criterion: A dynamic array or queue actual cannot be passed to a DPI 
 
 Normative role: `mandatory`。
 
-- [test_illegal_dynamic_array_to_dpi_open_output.sv](../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv): Even with the same DPI import open temporary argument, fill(f) passing show(d) of input and a fixed-length array is valid, but only the line of dynamic array fill(d) to the open temporary argument of output is an error. Distinguishing observation: In an implementation that allows dynamic arrays in the unsized dimension of output, fill(d) passes and the error on line 37 of: expected_stderr_regex: is not generated.
+- [test_illegal_dynamic_array_to_dpi_open_output.sv](../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv): The dynamic array binds to the open input. The same array is rejected only at the open output call.
+- [test_illegal_queue_to_dpi_open_output.sv](../tests/ch7/test_illegal_queue_to_dpi_open_output.sv): The queue binds to the open input. The same queue is rejected only at the open output call.
+- [test_dpi_open_output_fixed_controls.sv](../tests/ch7/test_dpi_open_output_fixed_controls.sv): Both source lengths and first elements reach the C function. The open output copies four distinct values into the fixed array.
 
 ### SV2023-7.7-EXTRACT-UNSIZED-FORMAL-DIMENSION
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "2a98cc02d39aba2ba38e8aca9d79adc7257269bde19a56c2a40f21915a973662",
+  "registry_sha256": "a642974f2728402319085fe83ffc5a3203a94a0fe254b203f6aa8c18b7d87283",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -28,23 +28,23 @@
   "denominator_reviewed": true,
   "extraction_progress_percent": 99.88256018790369,
   "unmapped": 5,
-  "executed": 11088,
-  "executed_reproducible": 3575,
-  "executed_simulated": 10795,
-  "executed_reproducible_simulated": 3282,
+  "executed": 11089,
+  "executed_reproducible": 3577,
+  "executed_simulated": 10796,
+  "executed_reproducible_simulated": 3284,
   "whole_standard_percent": null,
   "whole_standard_executed_percent": null,
   "registered_percent": 99.95945507622446,
   "metric_policy_version": 3,
   "whole_standard_status": "provisional",
   "provisional_design_percent": 99.95945507622446,
-  "provisional_execution_percent": 89.91242296464483,
+  "provisional_execution_percent": 89.92053194939993,
   "reproducible_simulators": [
     "icarus",
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 28.98962049951346,
+  "provisional_execution_reproducible_percent": 29.00583846902368,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
@@ -54,14 +54,14 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23172,
-    "linked_test_files": 7481,
+    "suite_test_files": 23174,
+    "linked_test_files": 7483,
     "unlinked_test_files": 15691
   },
-  "collective_requirement_count": 881,
+  "collective_requirement_count": 882,
   "requirement_status_counts": {
-    "pass": 11088,
-    "mapped_without_pass": 1239,
+    "pass": 11089,
+    "mapped_without_pass": 1238,
     "unmapped": 0,
     "interpretation_pending": 5
   },
@@ -143,11 +143,11 @@
       "title": "Aggregate data types",
       "registered": 347,
       "mapped": 347,
-      "executed": 284,
-      "executed_reproducible": 72,
+      "executed": 285,
+      "executed_reproducible": 74,
       "design_percent": 100.0,
-      "execution_percent": 81.84438040345822,
-      "execution_reproducible_percent": 20.7492795389049,
+      "execution_percent": 82.13256484149856,
+      "execution_reproducible_percent": 21.32564841498559,
       "interpretation_pending": 0
     },
     {
@@ -1458,6 +1458,181 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 4a50bec71229",
+        "generated_at": "2026-12-22T06:55:37.540641+00:00",
+        "executed": [
+          "SV2023-7.7-EXTRACT-DPI-UNPACKED-OPEN"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-22T06:55:37.002564+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 2,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-icarus14-eb2f75a2.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 14.0 (devel) (eb2f75a)",
+        "generated_at": "2026-12-22T06:55:37.002977+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 2,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-kirimasim-112ca85b5.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit 112ca85b526c), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-22T06:59:33.847370+00:00",
+        "executed": [
+          "SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE",
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-21.2.1.6-EXTRACT-COMPACT-PATTERN",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ARRAY",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ENUM",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-STRUCT",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS",
+          "SV2023-6.24.3-EXTRACT-BITSTREAM-EXPLICIT-CAST",
+          "SV2023-6.24.3-EXTRACT-DYNAMIC-SOURCE-INCLUDED",
+          "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
+          "SV2023-7.10.3-EXTRACT-METHOD-SURVIVOR-REFERENCE",
+          "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
+          "SV2023-7.7-EXTRACT-DPI-UNPACKED-OPEN",
+          "SV2023-7.8.7-EXTRACT-ALLOCATE-ON-WRITE-REF",
+          "SV2023-7.9.11-DEFAULT-NO-ALLOCATION",
+          "SV2023-7.9.3-EXTRACT-EXISTS-RESULT",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.11-EXTRACT-NORMALIZATION",
+          "SV2023-H.11.4-EXTRACT-C-LAYOUT",
+          "SV2023-H.2-EXTRACT-RANGES",
+          "SV2023-H.3-EXTRACT-NAMES",
+          "SV2023-H.7.3-EXTRACT-ORDER",
+          "SV2023-H.7.5-EXTRACT-NORMALIZED",
+          "SV2023-H.7.6-EXTRACT-UNPACKED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 31,
+          "fail": 5,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 3,
+          "stale": 0,
+          "not_run": 12288,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-22T06:55:45.151049+00:00",
+        "executed": [
+          "SV2023-7.7-EXTRACT-DPI-UNPACKED-OPEN",
+          "SV2023-7.7-EXTRACT-NO-DYNAMIC-DPI-OUTPUT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-22T06:55:53.107155+00:00",
+        "executed": [
+          "SV2023-7.7-EXTRACT-DPI-UNPACKED-OPEN",
+          "SV2023-7.7-EXTRACT-NO-DYNAMIC-DPI-OUTPUT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-open-output-20261222-xezim-5b13f049.json",
+        "simulator": "xezim",
+        "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+        "generated_at": "2026-12-22T06:55:37.461792+00:00",
+        "executed": [
+          "SV2023-7.7-EXTRACT-DPI-UNPACKED-OPEN"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 1,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
         }
@@ -5873,14 +6048,14 @@
           "SV2023-N.2-EXTRACT-UNIFORM-STORAGE",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 468,
+        "stale_links": 469,
         "status_counts": {
           "pass": 3079,
           "fail": 0,
-          "known": 7279,
+          "known": 7278,
           "unsupported": 0,
           "unreviewed_oracle": 182,
-          "stale": 332,
+          "stale": 333,
           "not_run": 1455,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -16017,14 +16192,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 94,
+        "stale_links": 95,
         "status_counts": {
           "pass": 9930,
           "fail": 1,
           "known": 0,
           "unsupported": 1,
-          "unreviewed_oracle": 1551,
-          "stale": 70,
+          "unreviewed_oracle": 1550,
+          "stale": 71,
           "not_run": 774,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -21743,14 +21918,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 1,
+        "stale_links": 2,
         "status_counts": {
           "pass": 5129,
           "fail": 3529,
           "known": 1,
-          "unsupported": 1372,
+          "unsupported": 1371,
           "unreviewed_oracle": 1530,
-          "stale": 1,
+          "stale": 2,
           "not_run": 765,
           "unmapped": 0,
           "interpretation_pending": 5

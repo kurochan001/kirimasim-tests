@@ -1,0 +1,25 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch7/test_dpi_open_output_fixed_controls": {
+   "status": "pass",
+   "inputs_sha256": "058461fae6b10656d068d0f988c1f3414302c5d0cf54c552eb2df4e900a8bc60"
+  },
+  "ch7/test_illegal_dynamic_array_to_dpi_open_output": {
+   "status": "pass",
+   "inputs_sha256": "6370f1915484ee5946c2fd9fe2986a04cb6d5f88ece0ee413fa053e70de4e997"
+  },
+  "ch7/test_illegal_queue_to_dpi_open_output": {
+   "status": "pass",
+   "inputs_sha256": "3c84fdc22ce8dab3073cd62a699cf905bc2943eb53d3b921aba438e7c4b4ea24"
+  }
+ },
+ "generated_at": "2026-12-22T06:55:53.107155+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 4a50bec71229",
+ "tests": {
+  "ch7/test_dpi_open_output_fixed_controls": {
+   "status": "pass",
+   "inputs_sha256": "058461fae6b10656d068d0f988c1f3414302c5d0cf54c552eb2df4e900a8bc60"
+  },
+  "ch7/test_illegal_dynamic_array_to_dpi_open_output": {
+   "status": "pass",
+   "inputs_sha256": "6370f1915484ee5946c2fd9fe2986a04cb6d5f88ece0ee413fa053e70de4e997"
+  },
+  "ch7/test_illegal_queue_to_dpi_open_output": {
+   "status": "pass",
+   "inputs_sha256": "3c84fdc22ce8dab3073cd62a699cf905bc2943eb53d3b921aba438e7c4b4ea24"
+  }
+ },
+ "generated_at": "2026-12-22T06:55:37.540641+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "4a50bec712291ab8dbb4a87222a6d0bee740b7cdd9c71680074bc34749b30cf3",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": false
+ }
+}

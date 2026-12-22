@@ -16,7 +16,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 4 | [Scheduling semantics](ch4.md) | 487 | 386 |
 | 5 | [Lexical conventions](ch5.md) | 533 | 415 |
 | 6 | [Data types](ch6.md) | 1881 | 1213 |
-| 7 | [Aggregate data types](ch7.md) | 2571 | 2028 |
+| 7 | [Aggregate data types](ch7.md) | 2573 | 2028 |
 | 8 | [Classes](ch8.md) | 648 | 266 |
 | 9 | [Processes](ch9.md) | 775 | 513 |
 | 10 | [Assignment statements](ch10.md) | 1353 | 1101 |

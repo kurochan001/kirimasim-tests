@@ -28223,6 +28223,7 @@
     "SV2023-7.6-EXTRACT-FIXED-TARGET-COUNT": "5c6ea212f3bc7196b1b4fa321224d0660bb141b59300b08b8f43d7a69d827467",
     "SV2023-7.6-EXTRACT-OUTER-KIND-RELAXATION": "f8e274859fc5127dc3f19122aff5e44db823e1a1b22cc2d00edb28f959114919",
     "SV2023-7.6-EXTRACT-UNPACKED-ELEMENT-EQUIVALENCE": "99966ea5ff7bd3fdf5f4d7b8585f4759da5ec662160fea2bf378b05e347bd8ac",
+    "SV2023-7.7-EXTRACT-NO-DYNAMIC-DPI-OUTPUT": "c067bf6ebfcd07e2f821ca82940e642ac6faf355e374273d6801269771ea6060",
     "SV2023-7.8-EXTRACT-ASSOCIATIVE-DECLARATION": "5bb4c24f80333fd83a3b37ef8199ba14df21819625747cde49cc75ada2204fa8",
     "SV2023-7.8-EXTRACT-LOOKUP-KEY-ORDER": "a89e92c4088f4f9dd46fc017fd4dfd34929abf8cce88bdc0456222cedc996440",
     "SV2023-7.8-EXTRACT-RETAIN-ENTRIES-AND-ORDER": "d7bc2404822c333ce4fd3e6cfdde2468e349edbb2546a0594588840c07059e64",
@@ -44811,5 +44812,5 @@
     "P",
     "Q"
   ],
-  "reason": "IEEE 1800-2023 6.22.4, 6.24.3, 16.8.1 and 16.12.18 allow a single int in a queue to supply all 32 bits of an int formal. Keep the expression control. Use a real queue for rejection and add paired sequence and property checks for a one-element int queue, a fixed pair and an event."
+  "reason": "Monotonic additions of requirements, mappings or completed investigations, recorded by --update"
 }

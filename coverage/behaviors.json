@@ -64307,6 +64307,55 @@
               "contains": "unpacked size=3 left=0 right=2"
             }
           ]
+        },
+        {
+          "test": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+          "observation": "Both source lengths and first elements reach the C function. The open output copies four distinct values into the fixed array.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "058461fae6b10656d068d0f988c1f3414302c5d0cf54c552eb2df4e900a8bc60",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": ":dpi_c: @dpi_open_output_controls.c"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "import \"DPI-C\" function int show(input int a []);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "import \"DPI-C\" function void fill(output int a []);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "first = show(d);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "second = show(q);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "fill(f);"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "100 * svSize(a, 1) + *first"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "*slot = 40 + i;"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.expected",
+              "contains": "inputs 301 207"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.expected",
+              "contains": "fixed 40 41 42 43"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -64481,22 +64530,140 @@
       "checks": [
         {
           "test": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
-          "observation": "同じ DPI import の open 仮引数でも、input の show(d) と固定長配列を渡す fill(f) は合法で、output の open 仮引数への動的配列 fill(d) の行だけがエラーになる。 区別: output の unsized 次元に動的配列を許す実装では fill(d) が通り、:expected_stderr_regex: の 37 行目のエラーが出ない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4e7afe9849f591a5810b2035fe3adcf5f047dd8852bd8c3eb09ec1a8a1acff6e",
+          "observation": "The dynamic array binds to the open input. The same array is rejected only at the open output call.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "6370f1915484ee5946c2fd9fe2986a04cb6d5f88ece0ee413fa053e70de4e997",
           "evidence": [
             {
               "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
-              "contains": "  import \"DPI-C\" function void fill(output int a []);"
+              "contains": ":dpi_c: @dpi_open_output_controls.c"
             },
             {
               "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
-              "contains": "    fill(d);   // illegal: dynamic array for an output open array formal"
+              "contains": ":expected_stderr_regex: test_illegal_dynamic_array_to_dpi_open_output\\.sv:31:"
             },
             {
               "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
-              "contains": ":expected_stderr_regex: test_illegal_dynamic_array_to_dpi_open_output\\.sv:37:"
+              "contains": "import \"DPI-C\" function int show(input int a []);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
+              "contains": "import \"DPI-C\" function void fill(output int a []);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
+              "contains": "seen = show(d);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
+              "contains": "fill(f);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
+              "contains": "fill(d);   // illegal"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "100 * svSize(a, 1) + *first"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "*slot = 40 + i;"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+          "observation": "The queue binds to the open input. The same queue is rejected only at the open output call.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3c84fdc22ce8dab3073cd62a699cf905bc2943eb53d3b921aba438e7c4b4ea24",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": ":dpi_c: @dpi_open_output_controls.c"
+            },
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": ":expected_stderr_regex: test_illegal_queue_to_dpi_open_output\\.sv:31:"
+            },
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": "import \"DPI-C\" function int show(input int a []);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": "import \"DPI-C\" function void fill(output int a []);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": "seen = show(q);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": "fill(f);"
+            },
+            {
+              "file": "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+              "contains": "fill(q);   // illegal"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "100 * svSize(a, 1) + *first"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "*slot = 40 + i;"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+          "observation": "Both source lengths and first elements reach the C function. The open output copies four distinct values into the fixed array.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "058461fae6b10656d068d0f988c1f3414302c5d0cf54c552eb2df4e900a8bc60",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": ":dpi_c: @dpi_open_output_controls.c"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "import \"DPI-C\" function int show(input int a []);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "import \"DPI-C\" function void fill(output int a []);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "first = show(d);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "second = show(q);"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.sv",
+              "contains": "fill(f);"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "100 * svSize(a, 1) + *first"
+            },
+            {
+              "file": "tests/ch7/dpi_open_output_controls.c",
+              "contains": "*slot = 40 + i;"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.expected",
+              "contains": "inputs 301 207"
+            },
+            {
+              "file": "tests/ch7/test_dpi_open_output_fixed_controls.expected",
+              "contains": "fixed 40 41 42 43"
             }
           ]
         }
@@ -64506,6 +64673,19 @@
           "section": "7.7",
           "blocks": [
             "B022"
+          ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "legal_inputs_fixed_output_and_both_rejections",
+          "observation": "Require the working C imports and independent rejection of the dynamic array and queue at the open output calls.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "tests": [
+            "tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv",
+            "tests/ch7/test_illegal_queue_to_dpi_open_output.sv",
+            "tests/ch7/test_dpi_open_output_fixed_controls.sv"
           ]
         }
       ]

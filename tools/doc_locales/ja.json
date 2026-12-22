@@ -26936,6 +26936,14 @@
     "ZXQPH0QXZ : The cast reads the single ZXQPH1QXZ in the queue before and after a change.": "ZXQPH0QXZ でキュー内の 1 個の整数（ZXQPH1QXZ）を変更前と変更後にキャストする。",
     "Both values preserve the sign.": "どちらも符号が保たれる。",
     "ZXQPH0QXZ : The entire dynamic source supplies one ZXQPH1QXZ at each conversion.": "ZXQPH0QXZ では変換のたびに動的な変換元の全体から 1 個の整数（ZXQPH1QXZ）を取得する。",
-    "Both calls leave the queue size unchanged.": "どちらの変換もキューの要素数を変えない。"
+    "Both calls leave the queue size unchanged.": "どちらの変換もキューの要素数を変えない。",
+    "A queue cannot be passed to a ZXQPH0QXZ output with an unsized dimension": "サイズ未指定の次元を持つ ZXQPH0QXZ の出力引数にキューを渡すことはできない",
+    "An open ZXQPH0QXZ output accepts a fixed array alongside dynamic and queue inputs": "ZXQPH0QXZ のオープン配列に対し、固定長配列を出力、動的配列とキューを入力として渡せる",
+    "ZXQPH0QXZ : The dynamic array binds to the open input.": "ZXQPH0QXZ では動的配列をオープン配列の入力に渡せる。",
+    "The same array is rejected only at the open output call.": "同じ配列を出力に渡す呼び出しだけを拒否する。",
+    "ZXQPH0QXZ : The queue binds to the open input.": "ZXQPH0QXZ ではキューをオープン配列の入力に渡せる。",
+    "The same queue is rejected only at the open output call.": "同じキューを出力に渡す呼び出しだけを拒否する。",
+    "ZXQPH0QXZ : Both source lengths and first elements reach the C function.": "ZXQPH0QXZ では入力 2 つの長さと先頭要素が C 関数に届く。",
+    "The open output copies four distinct values into the fixed array.": "オープン配列の出力から異なる 4 値を固定長配列に書き戻す。"
   }
 }

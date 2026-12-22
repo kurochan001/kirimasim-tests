@@ -4,7 +4,7 @@
 
 [English](ch7.md) / [日本語](ch7.ja.md)
 
-[すべての章](README.ja.md) .テストは2571本で、そのうち2028本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは2573本で、そのうち2028本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -251,7 +251,9 @@
 | [`test_array_args_by_value_ref`](../../tests/ch7/test_array_args_by_value_ref.sv) |値で渡された配列はコピーされます。動的配列、キュー、連想配列も同様です。ref 引数は呼び出し者の配列です。| 7.7 7.9.10 13.5.2 13.5.1 | Verilator 5.052 ||
 | [`test_array_argument_fixed_dynamic_queue_compatibility`](../../tests/ch7/test_array_argument_fixed_dynamic_queue_compatibility.sv) |配列の実引数は配列代入の規則に従う。固定サイズの仮引数は、範囲が異なる固定配列や同サイズの動的配列／キューを受け取る。サイズ未指定の動的配列／キューの仮引数は、任意サイズの固定配列・動的配列・キューを受け取り、要素を左から右へ対応付ける| 7.7 7.6 |規格のみ||
 | [`test_dpi_open_and_unsized_packed`](../../tests/ch7/test_dpi_open_and_unsized_packed.sv) |オープンなunpacked仮引数は、動的配列をそのサイズと範囲で受け取り、単一のサイズ未指定packed仮引数は、実引数の全幅を受け取る| 7.7 |規格のみ| DPI |
-| [`test_illegal_dynamic_array_to_dpi_open_output`](../../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv) |サイズ未指定の次元とoutput方向を持つDPIのimport仮引数には、動的配列を実引数として渡せない| 7.7 |規格のみ|規格違反の設計|
+| [`test_dpi_open_output_fixed_controls`](../../tests/ch7/test_dpi_open_output_fixed_controls.sv) |DPI のオープン配列に対し、固定長配列を出力、動的配列とキューを入力として渡せる| 7.7 35.5.6.1 | Verilator 5.054 | DPI |
+| [`test_illegal_dynamic_array_to_dpi_open_output`](../../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv) |サイズ未指定の次元とoutput方向を持つDPIのimport仮引数には、動的配列を実引数として渡せない| 7.7 35.5.6.1 | Verilator 5.054 |規格違反の設計、DPI|
+| [`test_illegal_queue_to_dpi_open_output`](../../tests/ch7/test_illegal_queue_to_dpi_open_output.sv) |サイズ未指定の次元を持つ DPI の出力引数にキューを渡すことはできない| 7.7 35.5.6.1 | Verilator 5.054 |規格違反の設計、DPI|
 | [`test_2d_assoc_methods`](../../tests/ch7/test_2d_assoc_methods.sv) |テスト: 2D 連想配列メソッド (.exists,.first,.next,.delete)| 7.8 7.9 | Verilator 5.052 ||
 | [`test_assoc_array`](../../tests/ch7/test_assoc_array.sv) |連想配列| 7.8 7.9.1 7.9.2 7.9.3 | Verilator 5.052 ||
 | [`test_assoc_array_2`](../../tests/ch7/test_assoc_array_2.sv) |文字列と int キーを持つ連想配列: lookup, size, exists, delete| 7.8 7.9 | Verilator 5.052 ||

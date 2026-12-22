@@ -6,7 +6,7 @@
 
 [Requirement-coverage aggregation](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](../coverage/test-matching/) / [Content check errors](existing-test-matching-review-20261022.en.md)
 
-The reference candidates are listed from the citation section for all 23172 tests. The test which has registered the demand response based on stimulus and expected result is 7481 tests, and the test which is not registered is 15691 tests.
+The reference candidates are listed from the citation section for all 23174 tests. The test which has registered the demand response based on stimulus and expected result is 7483 tests, and the test which is not registered is 15691 tests.
 
 The mapping based on the verification content of all tests is not complete. The list of candidates is an automatic process and does not represent approval of the match. The number of registered units is the number of units that correspond to at least one requirement, and not the number of completed verification of each test. Multiple observations of one test and the response of another test verifying the same requirement are recorded in sequence.
 
@@ -43,7 +43,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 - ch4 : All 487 tests, registered 134 tests, unregistered 353 tests.
 - ch5 : All 533 tests, registered 349 tests, unregistered 184 tests.
 - ch6 : All 1881 tests, registered 475 tests, unregistered 1406 tests.
-- ch7 : All 2571 tests, registered 363 tests, unregistered 2208 tests.
+- ch7 : All 2573 tests, registered 365 tests, unregistered 2208 tests.
 - ch8 : All 648 tests, registered 266 tests, unregistered 382 tests.
 - ch9 : All 775 tests, registered 187 tests, unregistered 588 tests.
 - ch10 : All 1353 tests, registered 169 tests, unregistered 1184 tests.

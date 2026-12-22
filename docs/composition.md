@@ -356,3 +356,36 @@ tests. Icarus stops before the invalid calls or lacks the queue conversion.
 A `known` result alone cannot confirm a type error.
 
 [Verilator 5.054 (1)](../coverage/results/composition-arguments-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-arguments-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-arguments-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-arguments-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-arguments-20261222-ghost.json) · [Xezim](../coverage/results/composition-arguments-20261222-xezim-5b13f049.json)
+
+<a id="open-output"></a>
+
+## Unsized DPI outputs
+
+The [original negative test](https://github.com/kurochan001/kirimasim-tests/blob/483b61270/tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv)
+omitted the C implementation. After support for dynamic inputs landed, the
+first legal call failed to resolve its symbol. That could hide acceptance
+of a later illegal call. Three tests now use [the same C functions](../tests/ch7/dpi_open_output_controls.c).
+
+- [Legal calls](../tests/ch7/test_dpi_open_output_fixed_controls.sv) pass
+  a dynamic array and a queue to the open input. The values 301 and 207
+  encode both lengths and first elements. C writes 40 through 43 into a
+  **fixed** four-element array via the open output.
+- The two negative tests also make legal calls, then pass a
+  [dynamic array](../tests/ch7/test_illegal_dynamic_array_to_dpi_open_output.sv)
+  or a [queue](../tests/ch7/test_illegal_queue_to_dpi_open_output.sv)
+  to `output int a[]`. Both need a diagnostic on that last call. Section
+  7.7 restricts this direction when the DPI formal has an unsized dimension.
+  These cases do not test `inout` or sized formals.
+
+[kirimasim `112ca85b5`](../coverage/results/composition-open-output-20261222-kirimasim-112ca85b5.json) passed both queue samples from
+[#341](https://github.com/kurochan001/kirimasim/issues/341) and the new
+legal control. Of 47 tests, 42 passed. Three DPI token checks differed and
+both prohibited calls ran ([#342](https://github.com/kurochan001/kirimasim/issues/342)).
+To repeat all 47 use the [44-test command](#arguments) with the linked
+47-test file as `p`.
+
+The other runs cover just these three DPI tests. Both Verilator runs
+and Ghost passed all three. Xezim accepted both illegal calls. Icarus
+did not reach those calls.
+
+[Verilator 5.054 (1)](../coverage/results/composition-open-output-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-open-output-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-open-output-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-open-output-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-open-output-20261222-ghost.json) · [Xezim](../coverage/results/composition-open-output-20261222-xezim-5b13f049.json)
