@@ -194,6 +194,7 @@ observes each once at elaboration and once in a procedural call.
 | Run on 2026-12-22 | Assertion matches | Differences | No result | Update matches | Differences |
 |---|---:|---:|---:|---:|---:|
 | [kirimasim 0.7.1](../coverage/qualification/composition-widths-20261222.json) | 1,008 | 504 | 0 | 60 | 4 |
+| [kirimasim `c0d876873`](../coverage/qualification/composition-widths-20261222-c0d876873.json) | 1,512 | 0 | 0 | 64 | 0 |
 | Ghost | 1,260 | 252 | 0 | 60 | 4 |
 | Xezim 0.11.8 | 840 | 672 | 0 | 56 | 8 |
 | Verilator 5.054 | 840 | 96 | 576 | 64 | 0 |
@@ -207,6 +208,11 @@ from 0 for each type. The selected bits and procedural calls passed.
 The other simulators were checked separately with the same generated
 sources. Verilator could not build 28 modules with default arguments and
 four one-bit property modules. Each accounts for 18 unobserved values.
+
+After [#336](https://github.com/kurochan001/kirimasim/issues/336) and
+[#337](https://github.com/kurochan001/kirimasim/issues/337), we compared
+source hashes for all 88 modules. The same 1,576 observations matched
+in each of the four modes at `c0d876873` with slang `56f69139b`.
 
 <a id="targets"></a>
 
@@ -268,3 +274,34 @@ Ghost ([per-header results](../coverage/qualification/svdpi-header-preprocessing
 and the existing import/export spelling check for `XXTERN`. Verilator
 differed on the `SV_MASK` definition. Those failures remain visible even
 when every numeric check passes.
+
+<a id="recheck"></a>
+
+## Rechecking fixed inputs
+
+We ran all 22,893 simulation tests at each revision. The runner, configuration
+and input hashes matched. Each linked file contains a 37-test extract of
+that run, covering the 18 initial tests, 11 target and conversion tests,
+the division by one test and seven existing controls. The first three
+columns of counts cover the 30 additions. The last four include the entire
+suite, including the controls.
+
+| kirimasim | Added pass | Added fail | Added unsupported | All pass | All fail | All unsupported | All known |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [`e7a1e0c8e`](../coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json) | 17 | 4 | 9 | 21,251 | 640 | 1,001 | 1 |
+| [`c0d876873`](../coverage/results/composition-recheck-20261222-kirimasim-c0d876873.json) | 20 | 1 | 9 | 21,326 | 565 | 1,001 | 1 |
+
+At `c0d876873` only 75 results changed. All went from fail to pass,
+including 72 existing enum tests, the scalar constant update and the two
+typed assertion tests. The remaining mismatch among the additions was the
+[`SV_MASK` expansion](#macro-values). Reproduce the 37 tests with the
+same build for both the executable and the headers.
+
+```sh
+python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
+  --include "$KIRIMASIM_INCLUDE" --json recheck.json -j 3 \
+  $(python3 -c 'import json
+p = "coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json"
+for name in json.load(open(p))["tests"]:
+    print("tests/" + name + ".sv")')
+```

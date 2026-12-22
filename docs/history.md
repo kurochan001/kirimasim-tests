@@ -1372,3 +1372,6 @@ The README describes only the current state, so the following text of README.md 
   gave 864 matches at `76cc86356` with identical inputs. The
   [division check](composition.md#division) now covers two more seeds,
   comparing a continuous quotient with procedural evaluation.
+- [Rechecking 22,893 simulations](composition.md#recheck) at `c0d876873`
+  gave 75 more matches than at `e7a1e0c8e`. Each mode passed all 1,576
+  observations in the width check.

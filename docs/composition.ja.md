@@ -97,11 +97,14 @@ python3 tools/check_composition_widths.py --case sequence_logic_128_forward --pr
 | 2026-12-22 の実行 | アサーション一致 | 不一致 | 観測なし | 更新一致 | 不一致 |
 |---|---:|---:|---:|---:|---:|
 | [kirimasim 0.7.1](../coverage/qualification/composition-widths-20261222.json) | 1,008 | 504 | 0 | 60 | 4 |
+| [kirimasim `c0d876873`](../coverage/qualification/composition-widths-20261222-c0d876873.json) | 1,512 | 0 | 0 | 64 | 0 |
 | Ghost | 1,260 | 252 | 0 | 60 | 4 |
 | Xezim 0.11.8 | 840 | 672 | 0 | 56 | 8 |
 | Verilator 5.054 | 840 | 96 | 576 | 64 | 0 |
 
 kirimasim `e7a1e0c8ec14` は 4 値 VM、2 値 VM、native 指定、保存した SIR の再実行で、全 88 モジュールの個別結果が同じでした。広い仮引数 252 項目と狭い仮引数 252 項目はすべて不一致で、型指定なしと明示的キャストの対照例はすべて一致しました。更新の不一致 4 件はスカラーの定数評価で、各型の 1 からの後置増加と 0 からの後置減少でした。選択ビットと手続き内の呼び出しは一致しました。他の処理系も同じ生成ソースで別途確認しました。Verilator は既定引数を含む 28 モジュールと 1 ビットのプロパティを含む 4 モジュールをビルドできず、それぞれ 18 項目を観測できませんでした。
+
+[#336](https://github.com/kurochan001/kirimasim/issues/336) と [#337](https://github.com/kurochan001/kirimasim/issues/337) の修正後、全 88 モジュールのソースのハッシュが同じことを確認しました。`c0d876873`（slang `56f69139b`）では、4 方式それぞれで 1,576 項目のすべてが一致しました。
 
 <a id="targets"></a>
 
@@ -134,3 +137,25 @@ python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing
 ```
 
 [ヘッダー別の結果](../coverage/qualification/svdpi-header-preprocessing-20261222.json)では kirimasim、Verilator 5.054、Ghost のすべてで N と入力の全 2,244 組の数値が一致しました。任意検査全体では、kirimasim は 2 マクロの定義と、既存のインポート・エクスポートの表記検査の `XXTERN` で差が出ます。Verilator の差は `SV_MASK` の定義です。数値がすべて一致しても、これらの差は失敗として記録します。
+
+<a id="recheck"></a>
+
+## 同じ入力での再検証
+
+各版でシミュレーション 22,893 本を実行し、ランナー、設定、入力ハッシュの一致を確認しました。リンク先は全件の実行記録から抽出した 37 本です。最初の 18 本、書き込み先と型変換の 11 本、1 で割る試験 1 本に、既存の対照 7 本を加えました。件数の最初の 3 列は追加 30 本、後の 4 列は対照も含む全件です。
+
+| kirimasim | 追加の一致 | 追加の不一致 | 追加の未対応 | 全体の一致 | 全体の不一致 | 全体の未対応 | 全体の既知差分 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [`e7a1e0c8e`](../coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json) | 17 | 4 | 9 | 21,251 | 640 | 1,001 | 1 |
+| [`c0d876873`](../coverage/results/composition-recheck-20261222-kirimasim-c0d876873.json) | 20 | 1 | 9 | 21,326 | 565 | 1,001 | 1 |
+
+`c0d876873` で変わったのは既存の列挙型 72 本、定数関数でのスカラー更新 1 本、型付きアサーション 2 本の計 75 本で、すべて不一致から一致に変わりました。追加分で唯一残った不一致は [`SV_MASK` の展開](#macro-values)です。37 本を再実行するには実行ファイルとヘッダーを同じビルドから指定します。
+
+```sh
+python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
+  --include "$KIRIMASIM_INCLUDE" --json recheck.json -j 3 \
+  $(python3 -c 'import json
+p = "coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json"
+for name in json.load(open(p))["tests"]:
+    print("tests/" + name + ".sv")')
+```

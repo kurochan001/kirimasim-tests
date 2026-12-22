@@ -1,0 +1,1699 @@
+{
+  "version": "kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503",
+  "totals": {
+    "vm": {
+      "pass_count": 1576,
+      "mismatch_count": 0,
+      "unobserved_count": 0
+    },
+    "vm2": {
+      "pass_count": 1576,
+      "mismatch_count": 0,
+      "unobserved_count": 0
+    },
+    "native": {
+      "pass_count": 1576,
+      "mismatch_count": 0,
+      "unobserved_count": 0
+    },
+    "sir": {
+      "pass_count": 1576,
+      "mismatch_count": 0,
+      "unobserved_count": 0
+    }
+  },
+  "cases": [
+    {
+      "name": "sequence_bit_1_named",
+      "observations": 18,
+      "source_sha256": "ef9392fc374dee0874c36237275942f6842f3b5ef6e5c20c0ca7438361fa5091",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_1_default",
+      "observations": 18,
+      "source_sha256": "fe9db9f7c095f3f46b548e4d8722c3422d8b09ab3aecb11c4ead5561e7f3cf22",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_1_forward",
+      "observations": 18,
+      "source_sha256": "e13c44ed6a2a41e80d27495586e6ec06e9e30b03cddeec097284ab1b54af8902",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_7_named",
+      "observations": 18,
+      "source_sha256": "5ba973f76f1f17a1a63621c7891557d4488a8aced1b1f12d7eb02c4ca9da2e20",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_7_default",
+      "observations": 18,
+      "source_sha256": "6ffff980b7a63abdffb8a463206cf5a4b191acc3d57e5ecfab302cdfcf12552a",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_7_forward",
+      "observations": 18,
+      "source_sha256": "1bb6d23baf3cc7e2f112f753d345b09e161866342e3c8cd67ecde36e7845f4ea",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_31_named",
+      "observations": 18,
+      "source_sha256": "032fba6d9a3a781f3c90814c449e7a1d04a1b054f8241c8e6580ab21ead81f4c",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_31_default",
+      "observations": 18,
+      "source_sha256": "74580d40f051424333d4ff71a23d64c64f254db7fb9f7317bbe0ecdf6ea92a89",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_31_forward",
+      "observations": 18,
+      "source_sha256": "8cdf6b3191bf13f2fb080921fde191f5b27333b0a50651132bc3d8de94452cf9",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_32_named",
+      "observations": 18,
+      "source_sha256": "ed0d2dfe7849b87fee1d76d8138a512637b33c0b584e27a1efcab4c9475529d9",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_32_default",
+      "observations": 18,
+      "source_sha256": "c758abbbf78e45d9f88c72b2a8a27c79b4c6e2b167a42ee237571d76fce97218",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_32_forward",
+      "observations": 18,
+      "source_sha256": "1622f08b52ebacdc4cdc6a90a98944c7c84be901d5e1f82a8858c5d0c2786980",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_63_named",
+      "observations": 18,
+      "source_sha256": "1569d18128e057d20ffe4be2fe094a6261de768ea112d5bf6dac067e4c76a321",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_63_default",
+      "observations": 18,
+      "source_sha256": "90d139f913548f7705dd626103a218d95a791ccd75270070f4c02f0124e5cdae",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_63_forward",
+      "observations": 18,
+      "source_sha256": "9a7cc2a7c09fe55223aa37bbabf2f52f099a1ca67ce1270390d7f97598099693",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_64_named",
+      "observations": 18,
+      "source_sha256": "3a5861c90a95560e821e051de1fc69523cf97adace758b2abf35154eeb7c0deb",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_64_default",
+      "observations": 18,
+      "source_sha256": "6254c41de2d18544b0aacb74fcac0f1d4ed41c4997d3ca3ac822dc45eccd627c",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_64_forward",
+      "observations": 18,
+      "source_sha256": "7ca4480b843ac6cb9a80a16b4265439475011e87596df9b866c273adfdd5c29d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_128_named",
+      "observations": 18,
+      "source_sha256": "231d4c4c7e4ffb3a5db5e9e2fdd72ae933665bfec2543c77e876dd0a2fdf1d25",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_128_default",
+      "observations": 18,
+      "source_sha256": "d629d2476631ec87a7d3118a9b75461804f16ef9199e5e3952c1456ae868fc05",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_bit_128_forward",
+      "observations": 18,
+      "source_sha256": "d2174ba2045018d67559317b5370cf2bf05242c8a9530628173196afff914314",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_1_named",
+      "observations": 18,
+      "source_sha256": "17b1f1bf45c53faf9ab0f4dee2c71f65db6668fba82d82764d16b6aef56693e8",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_1_default",
+      "observations": 18,
+      "source_sha256": "552c6bde4df039ab9a0e994e8c1b2f55f1d53f214c1fde5b057c60ec46aebf6d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_1_forward",
+      "observations": 18,
+      "source_sha256": "e91bb2253b57c6885327e566c859ef1bb4b93c949138177aa85a34f744caccb8",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_7_named",
+      "observations": 18,
+      "source_sha256": "99499d782fa7aab1243948827ccd102969df2c0d25f17ccec484ef611ec47f5d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_7_default",
+      "observations": 18,
+      "source_sha256": "b163d6f1962a6d46f96c62ea39bbd704b7d924cadb1c5d93e9f2790b8305660a",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_7_forward",
+      "observations": 18,
+      "source_sha256": "6360aa6aa4aa60d011aa3fba988c94b2db335143344fd0ef55f0dddccaaf9fb0",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_31_named",
+      "observations": 18,
+      "source_sha256": "21b66269669b2d94c99723582ab09d012d6dc92b9524b790355f31ce7a42fb71",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_31_default",
+      "observations": 18,
+      "source_sha256": "c278a159ecf6981c6e13dd3c27e5581299d20f9d366798f641b478e268ac0b50",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_31_forward",
+      "observations": 18,
+      "source_sha256": "f0d395aa1f097dbacce9bb08bf35bde05d8d619841d3c4f4f399dd49a2bc8b4d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_32_named",
+      "observations": 18,
+      "source_sha256": "4e0a98095140b94367ca2eb03968d044224700ee98c8faedc1ed396a49266ab7",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_32_default",
+      "observations": 18,
+      "source_sha256": "b585f175ffbb5fe0ddee0932ee70b6e8800c294650c1105639a6bc702163fcb5",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_32_forward",
+      "observations": 18,
+      "source_sha256": "de3765f020ba51bf8e015dcb39af9cc96a158d3ff2b6126365d3d153178cb7dd",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_63_named",
+      "observations": 18,
+      "source_sha256": "25c1282295a2e4abe1d1bc201c9fc443db43c5b794a2e9761c11a1680c53ef20",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_63_default",
+      "observations": 18,
+      "source_sha256": "5d2722aa855f226077f2e895c5574507ac668cbe2930a8fd213f6ff10df83138",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_63_forward",
+      "observations": 18,
+      "source_sha256": "33935c370f33a2e708d88d55a20959ef90ff711efc699d0689bc8fabfdbbe865",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_64_named",
+      "observations": 18,
+      "source_sha256": "efe1490f4bae5f7042c814b3686e3d33f2ee60233458d7f56269f8f27f114ecd",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_64_default",
+      "observations": 18,
+      "source_sha256": "f2786c4ad7992a92cbd50a14801aa62c48bc6eaff3c61ee5d66366722099a5c4",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_64_forward",
+      "observations": 18,
+      "source_sha256": "6f824c2cff907389b335540990d95197061a20fb33e420f3566425d3545fe52a",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_128_named",
+      "observations": 18,
+      "source_sha256": "3538c4209fd7630e9caab90bd55d3e9fc9e567d28a489be2eceb3d5f9820a528",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_128_default",
+      "observations": 18,
+      "source_sha256": "b4465c78e6064bf41309fae332d5f1f70ad7b4475e42e22d1a9a03011d762ed8",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "sequence_logic_128_forward",
+      "observations": 18,
+      "source_sha256": "03a64f2868b5973c5586b02796f3f2346bec6ceab68d92c9481e090f770b91db",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_1_named",
+      "observations": 18,
+      "source_sha256": "b88c04d24ba485825ca46ce242e646f0d92730a96795327768c92bdac3d127a9",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_1_default",
+      "observations": 18,
+      "source_sha256": "d351ea05cb8f959aeb3d98a403ac2a0be5422e8f691a00c1dac18d6683b6221c",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_1_forward",
+      "observations": 18,
+      "source_sha256": "23133a8b2a00d0dcb1d617b4106504bb461b148b1701a47eda79d23000057438",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_7_named",
+      "observations": 18,
+      "source_sha256": "df6e6bb01310ccf90d2eacca7f8d1141db16b66ec3a4f5ac2a906f0a2b640f1a",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_7_default",
+      "observations": 18,
+      "source_sha256": "9a73e34a4e1c0144b7731082f222cdea3e82dcb8e7418f7bdef0016707f8d3f3",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_7_forward",
+      "observations": 18,
+      "source_sha256": "30c55d5355a7bb48cab4947f155a1c170595adcad8597626d085737d6f98331a",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_31_named",
+      "observations": 18,
+      "source_sha256": "ce064f076e3e39f1bc1d730e97f67fc11861e6ca11eeb79905b136c397ac3161",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_31_default",
+      "observations": 18,
+      "source_sha256": "a11ff37227bfedb6b869d1e486eca462f02f1ca3640127d56c3abc84b15adbb8",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_31_forward",
+      "observations": 18,
+      "source_sha256": "afcde73d7f4ae82ee71e6b59d5c0fa613be8fd7e400249ee83638145a62bbd4d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_32_named",
+      "observations": 18,
+      "source_sha256": "ebf30505dc98e453fd919af7407eccfaea0b94459ac050bc9419a3c863c7e478",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_32_default",
+      "observations": 18,
+      "source_sha256": "700685dca1168e10f30cb65cf937c04fe2d3b0aa2be548d15e6b4da1954fbcc9",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_32_forward",
+      "observations": 18,
+      "source_sha256": "086cd2c70ac2608a02858a9d93a2c538470e96c44298f4c3d6374e54cc60dace",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_63_named",
+      "observations": 18,
+      "source_sha256": "d5c530992728f400d49427eb9abab92a3e155a3bed3e5a3314a7797c3e470112",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_63_default",
+      "observations": 18,
+      "source_sha256": "781b0ff8d50e561aef3bfade28bcc64ed6ba6d82e072c89dc1afcbfc8ca7970f",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_63_forward",
+      "observations": 18,
+      "source_sha256": "daf2739bcabfafe258a9af51c0a7ad5b582722632b26ad200133462711bcf4c8",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_64_named",
+      "observations": 18,
+      "source_sha256": "53f5c445fe42b78c3af3b75bcdbab7f74ee8786e47938db46ad0b3113633a3a6",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_64_default",
+      "observations": 18,
+      "source_sha256": "5b8e8abaaf7fdbe874f7de17f6041e333fb36126d3b178fae4e6905f2f9c4e9e",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_64_forward",
+      "observations": 18,
+      "source_sha256": "61df33087b7828c704579743fb3db58ae4c69f8e8036ad2eab4e23d1e5c82787",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_128_named",
+      "observations": 18,
+      "source_sha256": "ed6017acfb283b2f4b8f74902f73cd2fbd97181cf3c0b7ca1b0f62e1025be350",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_128_default",
+      "observations": 18,
+      "source_sha256": "706bb754021e733d57729227c0b82444e02e7dbf8dd547ec53d591a2112e18ec",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_bit_128_forward",
+      "observations": 18,
+      "source_sha256": "c0b18ddb3c231fec12cd159a277add08d90743ff7936be49f5411e84f1b609f1",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_1_named",
+      "observations": 18,
+      "source_sha256": "11020b9a54f5ebde633ed44df997c26df0436581c490ee6783930fdd2cb9e41e",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_1_default",
+      "observations": 18,
+      "source_sha256": "3e03c8d4d574c9b42469e2b6b0a740e3199a90ee31ec2ac1be4fe59f9cc78973",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_1_forward",
+      "observations": 18,
+      "source_sha256": "3c7aa389235e8522b51f09c3f3ce60245d354c58b16671108991e1e59c1c4ac5",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_7_named",
+      "observations": 18,
+      "source_sha256": "2d4d3f3a4a4729b0d728266a1264ca63023bbe779e796b39558e0166410009ec",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_7_default",
+      "observations": 18,
+      "source_sha256": "4ec06fc7f80dbad4199c514a807fb1f5caf8ebffc49d5915e00df83f535d5390",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_7_forward",
+      "observations": 18,
+      "source_sha256": "0789d0cae6c2fa69a1b1135c7a2f683308c1f68f71b26b9f269c46e04dcc1610",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_31_named",
+      "observations": 18,
+      "source_sha256": "925368417b7c1d194a45902575add2cffc3f63583d58041475cb768ca757aa73",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_31_default",
+      "observations": 18,
+      "source_sha256": "62dc76b2cf17b34ac6737d0520a64bbed85ca7c5cefc45ce1cd7cb678564d8c5",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_31_forward",
+      "observations": 18,
+      "source_sha256": "6c3387e397356905199b2d54deda89b9f2c2c1fe882f1ccf80afd4cc8326b3d0",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_32_named",
+      "observations": 18,
+      "source_sha256": "da154421e8b4bc068a1304ebd7c3236664aa1389bd2e67eb0a80ec189b9d3009",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_32_default",
+      "observations": 18,
+      "source_sha256": "e29ce1e932d038e2864c50ac3a2b3c2774534b9f253855a5717559a344fad9ac",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_32_forward",
+      "observations": 18,
+      "source_sha256": "6d555aa20044552deadaeb13d7c25d131aef07c39d456cb3397d18b439b9539d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_63_named",
+      "observations": 18,
+      "source_sha256": "27221e2d3b8a14b2e7ff780d144547b23b5526f247a3db5f5aa972c820cd205b",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_63_default",
+      "observations": 18,
+      "source_sha256": "e2437b4a5c74f9e6f12c0044ce8b3742f23d938f05766ed94b41e69bfdc5a852",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_63_forward",
+      "observations": 18,
+      "source_sha256": "704319ea1458a75b36bdc48e629879024c1ca5c191ced70c254b98eca1b1d179",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_64_named",
+      "observations": 18,
+      "source_sha256": "b51921a62f5a234d3fd7fd7a9ad3691c24d6840bd042338de23d2b7301ca8ac0",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_64_default",
+      "observations": 18,
+      "source_sha256": "2c063fde70870d0a4d67b6868a6fd9198b47047b65c3322d8d3cab09685571ec",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_64_forward",
+      "observations": 18,
+      "source_sha256": "87dff9d3d00f29cfc718505af6eb98bcd87a89a4eb8e930e4ff2dad62c2cc0c6",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_128_named",
+      "observations": 18,
+      "source_sha256": "4552aa23d24acb4dc82e8176c22466f4992be625a84071fa65ef7f5baedbca96",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_128_default",
+      "observations": 18,
+      "source_sha256": "57e4dddfa36907c9af1bf6cddfb349541a5530fe44e94cf37250972b6d047e22",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "property_logic_128_forward",
+      "observations": 18,
+      "source_sha256": "57c8b97bb35b7a30fc2ed0ec115b142ce567603f3e110bd9eb5ce3e4190cb160",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "update_bit_scalar",
+      "observations": 16,
+      "source_sha256": "cf7865d19f9a120144caf77039c37704a0c83073370de72af241e4dcfc2bdc26",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "update_bit_selected",
+      "observations": 16,
+      "source_sha256": "faa5e9763b78275ce619a785b34e3efb893c6adb7c4dac01a406582d68000d5d",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "update_logic_scalar",
+      "observations": 16,
+      "source_sha256": "b97cbf7947edcbd3a7c41f822ca1aa31b4120a641e5d3ceaaa38ca483b32b2f0",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    },
+    {
+      "name": "update_logic_selected",
+      "observations": 16,
+      "source_sha256": "9a0f155b6c3b209f5bdebb92ae166f24fb4075712dfd8922d597ab3e9f9aab73",
+      "results": {
+        "vm": {
+          "mismatches": {}
+        },
+        "vm2": {
+          "mismatches": {}
+        },
+        "native": {
+          "mismatches": {}
+        },
+        "sir": {
+          "mismatches": {}
+        }
+      }
+    }
+  ]
+}
