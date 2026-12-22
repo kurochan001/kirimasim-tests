@@ -1,9 +1,9 @@
 {
  "name": "Xezim",
- "version": "xezim version 0.11.8 (commit 50678682cbc7)",
- "time": "2026-12-20T05:09:52Z",
- "suite_commit": "dd3aacc4422e804890fc857e36fb9fa0ae990441",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50546960610",
+ "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+ "time": "2026-12-21T03:33:41Z",
+ "suite_commit": "ebb2dbee850f549b911123d7347de44bf72eff00",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50689184938",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -3535,7 +3535,7 @@
   "ch25/test_broadcast_read_updates_only_addressed_bank": "pass",
   "ch25/test_comb_interface_modport": "pass",
   "ch25/test_comb_vif_array": "pass",
-  "ch25/test_extern_forkjoin_disable_interface_and_module": "fail",
+  "ch25/test_extern_forkjoin_disable_interface_and_module": "pass",
   "ch25/test_extern_forkjoin_without_definition_runtime_error": "fail",
   "ch25/test_extern_interface_program_headers_wildcard": "fail",
   "ch25/test_files_interface_in_other_file": "pass",
@@ -22871,13 +22871,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 17271,
-   "fail": 5560,
+   "pass": 17272,
+   "fail": 5559,
    "known": 0,
    "unsupported": 31,
    "not_run": 0
   },
-  "numerator": 17271,
+  "numerator": 17272,
   "denominator": 22862,
   "complete": true,
   "interpretation": {
