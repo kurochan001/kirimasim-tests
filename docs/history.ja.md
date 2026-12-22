@@ -1175,3 +1175,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - [4 値の列挙型への所属判定](composition.ja.md#enum)（#163）の期待値を維持し、144 本すべてを 3 方式で通常の case と照合しました。宣言済みの X/Z での不一致 72 本は [kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335) で追跡します。
 - [組み合わせの確認](composition.ja.md#focused)に 18 本を追加し、既存の 7 本と併せて実行しました。構造体メンバーの初期値とシーケンスの型付き引数について、正常例と不正例を組にして判定するようにしました。[除算の縮小例](composition.ja.md#division)には両方のシードを残し、商と剰余を全桁 Python で確認します。
 - [幅の検査](composition.ja.md#widths)で実行方式ごとにアサーション 1,512 項目と 1 ビット更新 64 項目を記録しました。[追加 11 本](composition.ja.md#targets)は step T の書き込み先と算術変換 2 件を調べます。[ヘッダーの検査](composition.ja.md#macro-values)はプリプロセッサの試験と独立に 33 通りの幅で数値を確認します。
+- kirimasim #335 の対応後に[列挙型への所属判定](composition.ja.md#enum)を再検証し、`76cc86356` で同一入力の 864 回がすべて一致しました。[除算の試験](composition.ja.md#division)にはさらに 2 シードを取り込み、連続代入の商と手続き内での評価を比較しました。

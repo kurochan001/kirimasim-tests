@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "8accffdf76a4e037ac031bed0f7da8e560a3ac691c2b70bdba38cd39a2323c7f",
+  "registry_sha256": "2c9073d94d86a1fd7be3af1e35b6c762cb5d5471d9fc633d2090424c3d083163",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -54,8 +54,8 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23164,
-    "linked_test_files": 7473,
+    "suite_test_files": 23165,
+    "linked_test_files": 7474,
     "unlinked_test_files": 15691
   },
   "collective_requirement_count": 881,

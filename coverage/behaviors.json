@@ -116146,6 +116146,47 @@
               "contains": "r=000000000000001482c89dd01be86ab0"
             }
           ]
+        },
+        {
+          "test": "tests/ch11/test_continuous_division_by_selected_one.sv",
+          "observation": "Division by one preserves the entire 64-, 65- and 70-bit values in continuous assignments and procedural expressions. A two-bit divisor of three gives the quotient from integer divmod.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "1f17cb3d9a7222c82a0b22205c7af2525d7515058d20667f8a5656c673a94b78",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.sv",
+              "contains": "a64 / one[0]"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.sv",
+              "contains": "a65 / one[0]"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.sv",
+              "contains": "a70 / a70[14]"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.sv",
+              "contains": "a70 / a70[15:14]"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.expected",
+              "contains": "w64 d7f5d4825faa4570 d7f5d4825faa4570"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.expected",
+              "contains": "w65 157f5d4825faa4570 157f5d4825faa4570"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.expected",
+              "contains": "w70 2424e17f6e425fcbee 2424e17f6e425fcbee 000000000000000000"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.expected",
+              "contains": "by3 0c0c4b2a7a161feea4 000000000000000002"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -116435,6 +116476,31 @@
             {
               "file": "tests/ch11/test_unsigned_divmod_seed_20261221054.expected",
               "contains": "r=000000000000001482c89dd01be86ab0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch11/test_continuous_division_by_selected_one.sv",
+          "observation": "For the same 70-bit dividend the selected divisors one and three give remainders zero and two.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "1f17cb3d9a7222c82a0b22205c7af2525d7515058d20667f8a5656c673a94b78",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.sv",
+              "contains": "a70 % a70[14]"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.sv",
+              "contains": "a70 % a70[15:14]"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.expected",
+              "contains": "w70 2424e17f6e425fcbee 2424e17f6e425fcbee 000000000000000000"
+            },
+            {
+              "file": "tests/ch11/test_continuous_division_by_selected_one.expected",
+              "contains": "by3 0c0c4b2a7a161feea4 000000000000000002"
             }
           ]
         }

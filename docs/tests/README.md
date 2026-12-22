@@ -20,7 +20,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 8 | [Classes](ch8.md) | 648 | 266 |
 | 9 | [Processes](ch9.md) | 775 | 513 |
 | 10 | [Assignment statements](ch10.md) | 1353 | 1101 |
-| 11 | [Operators and expressions](ch11.md) | 3772 | 3184 |
+| 11 | [Operators and expressions](ch11.md) | 3773 | 3184 |
 | 12 | [Procedural programming statements](ch12.md) | 440 | 237 |
 | 13 | [Tasks and functions (subroutines)](ch13.md) | 813 | 552 |
 | 14 | [Clocking blocks](ch14.md) | 205 | 103 |

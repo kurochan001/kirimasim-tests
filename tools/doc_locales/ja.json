@@ -26912,6 +26912,10 @@
     "A scope randomize argument cannot be an instance property": "スコープ乱数化の引数にインスタンスのプロパティは指定できない",
     "A delayed concatenation with fixed slices keeps the original virtual interface": "固定スライスへの遅延付き連結代入は元の仮想インターフェースを使う",
     "ZXQPH0QXZ : The delayed update through the captured handle changes both fixed slices in the first instance.": "ZXQPH0QXZ で予約時のハンドルを通して遅延更新が最初のインスタンスの二つの固定スライスを書き換える。",
-    "ZXQPH0QXZ : After an insertion and a deletion before the target, the reference must still write ZXQPH1QXZ to the same row at both queue positions.": "ZXQPH0QXZ では対象より前に要素を挿入してから別の要素を削除し、キュー内のどちらの位置でも同じ行に ZXQPH1QXZ を書き込めることを確認する。"
+    "ZXQPH0QXZ : After an insertion and a deletion before the target, the reference must still write ZXQPH1QXZ to the same row at both queue positions.": "ZXQPH0QXZ では対象より前に要素を挿入してから別の要素を削除し、キュー内のどちらの位置でも同じ行に ZXQPH1QXZ を書き込めることを確認する。",
+    "Continuous and procedural unsigned division by a selected ZXQPH0QXZ preserve the full dividend when the ZXQPH1QXZ is one": "選択した ZXQPH0QXZ が 1 のとき、連続代入と手続き内のどちらでもその ZXQPH1QXZ による符号なし除算で被除数の全桁を保つ",
+    "ZXQPH0QXZ : Division by one preserves the entire ZXQPH1QXZ -, ZXQPH2QXZ - and ZXQPH3QXZ - ZXQPH4QXZ values in continuous assignments and procedural expressions.": "ZXQPH0QXZ で 1 で割ると、連続代入と手続き内の式の両方で ZXQPH1QXZ、ZXQPH2QXZ、ZXQPH3QXZ ZXQPH4QXZ の値を全桁保つ。",
+    "A two- ZXQPH0QXZ divisor of three gives the quotient from ZXQPH1QXZ divmod.": "2 ZXQPH0QXZ の除数 3 に対する商は整数演算（ZXQPH1QXZ の divmod）と一致する。",
+    "ZXQPH0QXZ : For the same ZXQPH1QXZ - ZXQPH2QXZ dividend the selected divisors one and three give remainders zero and two.": "ZXQPH0QXZ では同じ ZXQPH1QXZ ZXQPH2QXZ の被除数を選択した値 1 と 3 で割ると、剰余がそれぞれ 0 と 2 になる。"
   }
 }

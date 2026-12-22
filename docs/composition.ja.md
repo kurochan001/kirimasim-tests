@@ -25,7 +25,9 @@ python3 tools/compare_enum_casts.py --kirimasim "$KIRIMASIM" --json enum-check.j
 | 既知値 | 72 | 72 | 72 |
 | 宣言済みの X/Z と 1 ビット違いの入力 | 72 | 0 | 72 |
 
-4 行目でキャストが完全一致する値を拒否して `HIGH` が残り、次の不一致でもその値を維持します。比較ツールは、それ以外の項目がすべて一致した場合だけこの差に分類します。原本 144 本は Ghost と Xezim 0.11.8 ですべて一致しました。Icarus 14.0 devel `eb2f75a2` は 96 本で列挙型へのキャスト、残る 48 本でアンパック構造体を受け付けませんでした。[kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335) で、値の仕様が X/Z を一律に拒否する点の再検討を依頼しました。
+`e7a1e0c8ec14` では 4 行目でキャストが完全一致する値を拒否して `HIGH` が残り、次の不一致でもその値を維持します。比較ツールは、それ以外の項目がすべて一致した場合だけこの差に分類します。原本 144 本は Ghost と Xezim 0.11.8 ですべて一致しました。Icarus 14.0 devel `eb2f75a2` は 96 本で列挙型へのキャスト、残る 48 本でアンパック構造体を受け付けませんでした。
+
+[kirimasim #335 での決定](https://github.com/kurochan001/kirimasim/issues/335)と[改訂後の値の仕様](https://github.com/kurochan001/kirimasim/blob/76cc86356/docs/spec/VALUE_SEMANTICS.ja.md)では、4 値の全ビットを照合して列挙型への所属を判定します。[`76cc86356` での再検証](../coverage/qualification/enum-runtime-20261222-76cc86356.json)では、比較ツールと 144 本の入力のハッシュが前回と同じことを確認しました。2 つの入力区分の双方でキャストと通常の case が 3 方式すべてで一致しました（合計 864 回）。生成済みテストと期待値はすべて維持しました。
 
 <a id="focused"></a>
 
@@ -74,6 +76,8 @@ python3 -m unittest discover -s tools -p 'test_composition_division.py'
 ```
 
 kirimasim は縮小例 2 本とも一致しました。Icarus 14.0 devel `eb2f75a2` とも、20261221000 からの元の RTL 300 本がすべて一致しました。オブジェクトの 300 本もすべて Python モデルと一致しました。[13.0 での観測結果](simulator-differences.ja.md#composition-20261222)は別に記録しています。
+
+[選択した 1 で割る試験](../tests/ch11/test_continuous_division_by_selected_one.sv)は、シード 20300009788 と 20300009857 の縮小例です。1 時間単位待ってから、連続代入の結果と手続き内で評価した同じ除算を比較します。どちらも被除数の全桁を保つのが期待値です。64 ビットの被除数と 3 で割る場合を対照にしました。単体テストは 3 個のリテラルを読み、選択したビット、桁数をそろえた商と剰余を Python の整数演算で確認します。[Icarus の結果](simulator-differences.ja.md#selected-one)も記録しました。
 
 <a id="widths"></a>
 

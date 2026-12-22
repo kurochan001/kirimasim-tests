@@ -28947,6 +28947,7 @@ x／zを含む算術演算子は算術未知値則に従って全てのxの結�
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv)：bit 63以上のオーバーフロー境界，符号負の値，高ビットを含む算術値を観測し，完全な期待出力／カウンタマッチングを行う。ラベルだけでは推論できません
 - [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv) では 192 bit の被除数を符号なしの 65 bit 値で割り、商の全桁が Python の整数演算（integer の divmod）と一致することを確認する。
 - [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv) では 128 bit の被除数を符号なしの 128 bit 値で割り、商の全桁が Python の整数演算（integer の divmod）と一致することを確認する。
+- [test_continuous_division_by_selected_one.sv](../tests/ch11/test_continuous_division_by_selected_one.sv) で 1 で割ると、連続代入と手続き内の式の両方で 64、65、70 bit の値を全桁保つ。2 bit の除数 3 に対する商は整数演算（integer の divmod）と一致する。
 
 ### SV2023-11.4.3-EXTRACT-DIV-TRUNCATES-ZERO
 
@@ -29002,6 +29003,7 @@ x／zを含む算術演算子は算術未知値則に従って全てのxの結�
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv)：bit 63以上のオーバーフロー境界，符号負の値，高ビットを含む算術値を観測し，完全な期待出力／カウンタマッチングを行う。ラベルだけでは推論できません
 - [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv) では 192 bit の剰余を下位ワードより上も含めて Python の整数演算（integer の divmod）と照合する。
 - [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv) では 128 bit の剰余を下位ワードより上も含めて Python の整数演算（integer の divmod）と照合する。
+- [test_continuous_division_by_selected_one.sv](../tests/ch11/test_continuous_division_by_selected_one.sv) では同じ 70 bit の被除数を選択した値 1 と 3 で割ると、剰余がそれぞれ 0 と 2 になる。
 
 ### SV2023-11.4.3-EXTRACT-MOD-REMAINDER-SIGN
 

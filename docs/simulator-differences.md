@@ -2000,3 +2000,15 @@ left 81 on macOS with seeds 1 and 73. The regression now exercises one
 and two earlier records. We keep 99 for both and use the standard as the
 oracle. The linked local runs in the [comparison table](composition.md#focused)
 record the mismatch.
+
+<a id="selected-one"></a>
+
+## 2026-12-22 — Continuous division by one
+
+In [test_continuous_division_by_selected_one](../tests/ch11/test_continuous_division_by_selected_one.sv),
+Icarus 13.0 and 14.0 devel `eb2f75a2` returned zero for the 65- and 70-bit
+continuous quotients. In both versions the same expressions evaluated
+procedurally preserved the dividends `157f5d4825faa4570` and
+`2424e17f6e425fcbee`. The 64-bit control, division by three and both
+remainders matched. The complete output matched with kirimasim 0.7.1,
+Verilator 5.054 (seeds 1 and 73), Ghost and Xezim 0.11.8.

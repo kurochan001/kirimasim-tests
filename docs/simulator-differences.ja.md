@@ -1913,3 +1913,9 @@ Verilator 5.054 は初期化シード 1 と 73 で次の結果になりました
 [test_queue_record_matrix_row_ref_move](../tests/ch7/test_queue_record_matrix_row_ref_move.sv) ではタスクが末尾の構造体の行を参照します。呼び出し側が先頭にガードを挿入し、対象の直前にある別の構造体を削除します。対象が存続するので、どちらの操作でも参照が有効です（§7.10.3）。タスクの待機中に呼び出し側が 81 を書き、タスクが 81 を読み、削除後に 99 を書きます。最後に読む値は 99 です。
 
 対象の前に 1 要素置いたとき、Verilator 5.054 はローカルの macOS で 99 を返し、[Ubuntu 24.04 の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/50912629774/job/157160938948)では 81 が残りました。前に 2、3、4 要素置いた個別の試験では macOS でもシード 1、73 の両方で 81 が残りました。回帰テストでは前に 1 要素と 2 要素を置く場合を調べます。どちらも規格を根拠に期待値 99 を維持し、[比較表](composition.ja.md#focused)から参照できるローカルの実行記録に不一致を残します。
+
+<a id="selected-one"></a>
+
+## 2026-12-22 — 連続代入での 1 による除算
+
+[test_continuous_division_by_selected_one](../tests/ch11/test_continuous_division_by_selected_one.sv) で、Icarus 13.0 と 14.0 devel `eb2f75a2` は連続代入で求めた 65 ビットと 70 ビットの商を 0 としました。手続き内で同じ式を評価すると、どちらの版でも被除数 `157f5d4825faa4570` と `2424e17f6e425fcbee` がそのまま得られました。64 ビットの対照例、3 で割った商、両方の剰余は一致しました。kirimasim 0.7.1、Verilator 5.054（シード 1 と 73）、Ghost、Xezim 0.11.8 は全出力が一致しました。

@@ -46,13 +46,18 @@ of saved SIR. A native request can still use the VM for some operations.
 | Known values | 72 | 72 | 72 |
 | Declared X/Z and a one-bit miss | 72 | 0 | 72 |
 
-On line four the cast rejects the exact encoding and leaves `HIGH` in place.
+In `e7a1e0c8ec14` the cast on line four rejects the exact encoding and leaves `HIGH` in place.
 The following miss preserves that value. The checker recognizes this outcome
 only if all other fields also agree. Ghost and Xezim 0.11.8 matched all 144
 original tests. Icarus 14.0 devel `eb2f75a2` stopped at the enum cast in 96 tests and
 at the unpacked structure in the other 48.
-[kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335) asks
-the team to revisit the unconditional rejection in its value specification.
+
+The [decision in kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335)
+and the [updated value specification](https://github.com/kurochan001/kirimasim/blob/76cc86356/docs/spec/VALUE_SEMANTICS.md)
+use exact four-state membership. The [recheck at `76cc86356`](../coverage/qualification/enum-runtime-20261222-76cc86356.json)
+used the same checker and identical hashes for all 144 inputs. Both groups
+now match in all three execution modes, with 864 matches across the two
+forms. We kept every generated test and expected value unchanged.
 
 <a id="focused"></a>
 
@@ -147,6 +152,14 @@ the original 300 RTL programs from 20261221000 also agreed. All 300
 object programs matched the Python model. The
 [13.0 observations](simulator-differences.md#composition-20261222)
 remain separate.
+
+[Division by a selected one](../tests/ch11/test_continuous_division_by_selected_one.sv)
+reduces seeds 20300009788 and 20300009857. It samples a continuous assignment
+and evaluates the same division procedurally after one time unit. Both
+forms must retain the full dividend. A 64-bit input and a divisor of three
+serve as controls. The unit test reads the three literals and checks the
+selected bits, the padded quotients and the remainders using Python integers.
+See the [Icarus results](simulator-differences.md#selected-one).
 
 <a id="widths"></a>
 

@@ -1368,3 +1368,7 @@ The README describes only the current state, so the following text of README.md 
   exercise the targets from step T and two arithmetic conversions.
   [Header probes](composition.md#macro-values) check values across 33 widths
   independently of the preprocessor tests.
+- [Rechecking enum membership](composition.md#enum) after kirimasim #335
+  gave 864 matches at `76cc86356` with identical inputs. The
+  [division check](composition.md#division) now covers two more seeds,
+  comparing a continuous quotient with procedural evaluation.

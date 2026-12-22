@@ -28947,6 +28947,7 @@ Normative role: `definition`。
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv): Observed arithmetic values include overflow boundaries, signed negatives or high bits above bit 63, with full expected-output/counter matching; no inference from labels alone.
 - [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv): The 192-bit numerator divided by a 65-bit unsigned value gives the full quotient from integer divmod.
 - [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv): The 128-bit numerator divided by a 128-bit unsigned value gives the full quotient from integer divmod.
+- [test_continuous_division_by_selected_one.sv](../tests/ch11/test_continuous_division_by_selected_one.sv): Division by one preserves the entire 64-, 65- and 70-bit values in continuous assignments and procedural expressions. A two-bit divisor of three gives the quotient from integer divmod.
 
 ### SV2023-11.4.3-EXTRACT-DIV-TRUNCATES-ZERO
 
@@ -29002,6 +29003,7 @@ Normative role: `definition`。
 - [test_arithmetic_wider_than_64_bits.sv](../tests/ch11/test_arithmetic_wider_than_64_bits.sv): Observed arithmetic values include overflow boundaries, signed negatives or high bits above bit 63, with full expected-output/counter matching; no inference from labels alone.
 - [test_unsigned_divmod_seed_20261221040.sv](../tests/ch11/test_unsigned_divmod_seed_20261221040.sv): The 192-bit remainder agrees with integer divmod, including bits above the low word.
 - [test_unsigned_divmod_seed_20261221054.sv](../tests/ch11/test_unsigned_divmod_seed_20261221054.sv): The 128-bit remainder agrees with integer divmod, including bits above the low word.
+- [test_continuous_division_by_selected_one.sv](../tests/ch11/test_continuous_division_by_selected_one.sv): For the same 70-bit dividend the selected divisors one and three give remainders zero and two.
 
 ### SV2023-11.4.3-EXTRACT-MOD-REMAINDER-SIGN
 
