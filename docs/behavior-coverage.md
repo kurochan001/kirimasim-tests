@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.98%、全環境での実行確認 89.90%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 28.99%、全環境での実行確認 89.91%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11087/12332 (89.90%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11088/12332 (89.91%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -47,15 +47,22 @@
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
-- `composition-recheck-20261222-kirimasim-c0d876873.json`: `kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:43:50.935687+00:00` / 13/12332 動作確認、古い入力との対応 0 件。
-- `composition-recheck-20261222-kirimasim-e7a1e0c8e.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:21:29.113216+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 動作確認、古い入力との対応 1 件。
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 動作確認、古い入力との対応 1 件。
+- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 動作確認、古い入力との対応 1 件。
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 動作確認、古い入力との対応 1 件。
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 動作確認、古い入力との対応 1 件。
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 動作確認、古い入力との対応 1 件。
+- `composition-arguments-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T04:19:31.101007+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `composition-arguments-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T04:19:31.119052+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `composition-arguments-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T04:19:31.162217+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `composition-arguments-20261222-kirimasim-efc4dcdb1.json`: `kirimasim 0.7.1 (commit efc4dcdb1adc), built with AppleClang 21.0.0.21000503` / `2026-12-22T04:19:34.388567+00:00` / 30/12332 動作確認、古い入力との対応 0 件。
+- `composition-arguments-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:19:47.211106+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `composition-arguments-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:20:05.635662+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `composition-arguments-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T04:19:31.053300+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
+- `composition-recheck-20261222-kirimasim-c0d876873.json`: `kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:43:50.935687+00:00` / 13/12332 動作確認、古い入力との対応 1 件。
+- `composition-recheck-20261222-kirimasim-e7a1e0c8e.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:21:29.113216+00:00` / 12/12332 動作確認、古い入力との対応 1 件。
 - `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `composition-targets-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:02:32.723659+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `composition-targets-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:02:32.782798+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -87,7 +94,7 @@
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 動作確認、古い入力との対応 467 件。
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 動作確認、古い入力との対応 468 件。
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -96,7 +103,7 @@
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 動作確認、古い入力との対応 93 件。
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 動作確認、古い入力との対応 94 件。
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 動作確認、古い入力との対応 8 件。
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 動作確認、古い入力との対応 3 件。
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 動作確認、古い入力との対応 1 件。
@@ -115,7 +122,7 @@
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 動作確認、古い入力との対応 1 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -15519,6 +15526,7 @@ unpacked配列にビットストリームをキャストすると，要素は左
 規定の性質: `permission`。
 
 - [test_bitstream_array_to_packed_order.sv](../tests/ch6/test_bitstream_array_to_packed_order.sv): size24bitに一致するeligible2state packed/unpacked array間の明示castを両方向に実行し全3byteを比較する。
+- [test_integer_queue_single_element_bitstream.sv](../tests/ch6/test_integer_queue_single_element_bitstream.sv) でキュー内の 1 個の整数（integer）を変更前と変更後にキャストする。どちらも符号が保たれる。
 
 ### SV2023-6.24.3-EXTRACT-CLASS-ACCESS-RESTRICTION
 
@@ -15579,10 +15587,11 @@ unpacked配列にビットストリームをキャストすると，要素は左
 規定の性質: `mandatory`。
 
 - [test_bitstream_cast_destination_layout.sv](../tests/ch6/test_bitstream_cast_destination_layout.sv) ： ソース構造はbyte 、 2エントリintキューとshortintを持っています88-bit packedの値は5a 00000001 00000002 beefとなり、中央の動的サイズのキューが全体として含まれる。区別: 動的な変換元項目を省くか、その最初のエントリだけを含めるツールは、短い値や異なる値を出力し、格納先を満たせない。
+- [test_integer_queue_single_element_bitstream.sv](../tests/ch6/test_integer_queue_single_element_bitstream.sv) では変換のたびに動的な変換元の全体から 1 個の整数（integer）を取得する。どちらの変換もキューの要素数を変えない。
 
 ### SV2023-6.24.3-EXTRACT-FIXED-SIZE-MISMATCH
 
-`6.24.3` / `error` / テスト対応あり・実行未確認
+`6.24.3` / `error` / 実行確認あり
 
 これは、コンパイル時に、ソースとデストリビューションの両方がunpackedの場合に起こるエラーである。
 
@@ -15591,6 +15600,8 @@ unpacked配列にビットストリームをキャストすると，要素は左
 規定の性質: `mandatory`。
 
 - [test_illegal_bitstream_cast_fixed_size_mismatch.sv](../tests/ch6/test_illegal_bitstream_cast_fixed_size_mismatch.sv): 24 ビットの unpacked 配列 t3 を 32 ビットの int へ bit-stream cast した行を刺激し、コンパイル時の拒否を要求する。 区別: 固定サイズの不一致（24 対 32）を実行時まで遅らせる実装や受理する実装は、この行で規格どおりに拒否しない。
+- [test_illegal_sequence_int_formal_array_actual.sv](../tests/ch16/test_illegal_sequence_int_formal_array_actual.sv) のシーケンスはリテラルを受け付ける。固定長の unpacked 配列は 64 ビット、仮引数は 32 ビットなので、配列を渡す呼び出しは拒否する。
+- [test_illegal_property_int_formal_array_actual.sv](../tests/ch16/test_illegal_property_int_formal_array_actual.sv) のプロパティはリテラルを受け付ける。固定長の unpacked 配列は 64 ビット、仮引数は 32 ビットなので、配列を渡す呼び出しは拒否する。
 
 ### SV2023-6.24.3-EXTRACT-GREEDY-FIRST-DYNAMIC
 
@@ -40425,8 +40436,14 @@ F.4.1 の再書き込みを行うと，順序インスタンスは名前解決�
 
 規定の性質: `mandatory`。
 
-- [test_illegal_typed_formal_queue_actual.sv](../tests/ch16/test_illegal_typed_formal_queue_actual.sv): int の typed formal に int の queue を actual として渡す。 区別: typed formal の actual の cast compatibility を検査しない実装はこの設計を受理する。
 - [test_sequence_formal_cast_sum_width.sv](../tests/ch16/test_sequence_formal_cast_sum_width.sv) では式を渡すと、広い仮引数は桁上がりを残し、狭い仮引数は比較前に切り詰める。対照例も両方通る。
+- [test_illegal_typed_formal_queue_actual.sv](../tests/ch16/test_illegal_typed_formal_queue_actual.sv) のシーケンスはリテラルを受け付ける。実数キューは bit ストリーム型に該当しないため、もう一方の呼び出しは拒否する。
+- [test_illegal_sequence_int_formal_array_actual.sv](../tests/ch16/test_illegal_sequence_int_formal_array_actual.sv) のシーケンスはリテラルを受け付ける。固定長の unpacked 配列は 64 ビット、仮引数は 32 ビットなので、配列を渡す呼び出しは拒否する。
+- [test_illegal_sequence_int_formal_event_actual.sv](../tests/ch16/test_illegal_sequence_int_formal_event_actual.sv) のシーケンスはリテラルを受け付ける。イベントは integer に変換できないため、もう一方の呼び出しは拒否する。
+- [test_sequence_int_formal_one_element_queue.sv](../tests/ch16/test_sequence_int_formal_one_element_queue.sv) のシーケンスはクロックの各立ち上がりで、要素が 1 個の整数（integer）キューを読む。最初は成功し、要素を変更した後の 2 回目は失敗する。
+- [test_illegal_property_int_formal_array_actual.sv](../tests/ch16/test_illegal_property_int_formal_array_actual.sv) のプロパティはリテラルを受け付ける。固定長の unpacked 配列は 64 ビット、仮引数は 32 ビットなので、配列を渡す呼び出しは拒否する。
+- [test_illegal_property_int_formal_event_actual.sv](../tests/ch16/test_illegal_property_int_formal_event_actual.sv) のプロパティはリテラルを受け付ける。イベントは integer に変換できないため、もう一方の呼び出しは拒否する。
+- [test_property_int_formal_one_element_queue.sv](../tests/ch16/test_property_int_formal_one_element_queue.sv) のプロパティはクロックの各立ち上がりで、要素が 1 個の整数（integer）キューを読む。最初は成功し、要素を変更した後の 2 回目は失敗する。
 
 ### SV2023-16.8.1-EXTRACT-EDGE-OPERAND
 
@@ -43525,6 +43542,7 @@ accept_on , reject_on , sync_accept_onとsync_reject_onは再帰的な性質で�
 
 - [test_sequence_formal_arguments_substitution.sv](../tests/ch16/test_sequence_formal_arguments_substitution.sv): property p_typed は bit \[3:0\] の typed formal と sequence 型の formal を持ち、actual の byte 8'ha5 を 4'h5 に cast して sq |-\> (v == 4'h5) を評価する。go=1 の tick 5 で非空虚に 1 回成功する。 区別: typed formal の cast をしない実装は右辺を 4'h5 と比較して失敗し、typed_pass が 0・typed_fail が 1 になる。
 - [test_property_formal_cast_sum_width.sv](../tests/ch16/test_property_formal_cast_sum_width.sv) では式を渡すと、広い仮引数は桁上がりを残し、狭い仮引数は比較前に切り詰める。対照例も両方通る。
+- [test_property_int_formal_one_element_queue.sv](../tests/ch16/test_property_int_formal_one_element_queue.sv) のプロパティはクロックの各立ち上がりで、要素が 1 個の整数（integer）キューを読む。最初は成功し、要素を変更した後の 2 回目は失敗する。
 
 ### SV2023-16.12.19-EXTRACT-INPUT-ONLY
 

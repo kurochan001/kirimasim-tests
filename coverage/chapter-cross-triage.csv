@@ -345,9 +345,9 @@ tests/ch23/test_module_items_nonport_kinds.sv",既存モデルの計画・実行
 6,データ型,15,プロセス間の同期と通信,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,130,"tests/ch15/test_mailbox_typeless_get_type_mismatch_runtime_error.sv
 tests/ch15/test_mailbox_typeless_peek_type_mismatch_runtime_error.sv
 tests/ch15/test_mailbox_typeless_try_type_check.sv",既存モデルの計画・実行証跡を維持する,,
-6,データ型,16,アサーション,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,71,"tests/ch16/test_property_formal_cast_sum_width.sv
-tests/ch16/test_sequence_formal_cast_sum_width.sv
-tests/ch16/test_sva_cast_expression.sv",既存モデルの計画・実行証跡を維持する,,
+6,データ型,16,アサーション,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,73,"tests/ch16/test_property_formal_cast_sum_width.sv
+tests/ch16/test_property_int_formal_one_element_queue.sv
+tests/ch16/test_sequence_formal_cast_sum_width.sv",既存モデルの計画・実行証跡を維持する,,
 6,データ型,17,チェッカー,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 6,データ型,18,制約付き乱数値の生成,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,15,"tests/ch18/test_rand_real_kinds_and_arrays.sv
 tests/ch37/test_vpi_variable_class_member_props.sv

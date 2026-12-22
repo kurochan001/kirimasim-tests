@@ -28467,7 +28467,7 @@
     "SV2023-16.8-EXTRACT-CONSTANT-DELAY-ACTUAL": "f1ac08423e53276d39bdc5c1e288aba0f7df507e46a52381695988816d3f3ac9",
     "SV2023-16.8-EXTRACT-DOLLAR-ACTUAL": "315f0102cc6b8ad42696ecb7ec7a1d081b15dd00662401bbfcac179e470b8237",
     "SV2023-16.8-EXTRACT-NO-CYCLIC-DEPENDENCY": "76b475520695d6cec78c85dd56cbbd2284f0afb7a530f9c0d72764f43b5619bd",
-    "SV2023-16.8.1-EXTRACT-DATA-CAST": "18a7eb0c51186e8e403062d65d66ece7f2d869a28317675ca0d3f2144c16504b",
+    "SV2023-16.8.1-EXTRACT-DATA-CAST": "8e7299d47105b57c3484f48e867097e4976c5f553bff5b60c050977b82469bc0",
     "SV2023-16.8.1-EXTRACT-EVENT-FORMAL": "56f5b27ae0e30cc1318b66ea60e475d9f52755207b82005945f48acda8b5ff21",
     "SV2023-16.8.1-EXTRACT-SEQUENCE-FORMAL": "ced8d43d2aa1e6144e80f1ff0ea211a4f1b693086627e51ae50068182323b536",
     "SV2023-16.8.1-EXTRACT-TYPED-DELAY-BOUND": "deee3937731cc8e4a51930e197362b384ed2a9ccbe4134d5169c5ddab04783d6",
@@ -44811,5 +44811,5 @@
     "P",
     "Q"
   ],
-  "reason": "Monotonic additions of requirements, mappings or completed investigations, recorded by --update"
+  "reason": "IEEE 1800-2023 6.22.4, 6.24.3, 16.8.1 and 16.12.18 allow a single int in a queue to supply all 32 bits of an int formal. Keep the expression control. Use a real queue for rejection and add paired sequence and property checks for a one-element int queue, a fixed pair and an event."
 }

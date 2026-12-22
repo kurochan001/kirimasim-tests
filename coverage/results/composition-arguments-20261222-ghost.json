@@ -1,0 +1,49 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 4a50bec71229",
+ "tests": {
+  "ch16/test_illegal_property_int_formal_array_actual": {
+   "status": "pass",
+   "inputs_sha256": "aa7a28d19c6c0e09f158c509d319b9fe625f522641f0cd587aecd7608d0566cd"
+  },
+  "ch16/test_illegal_property_int_formal_event_actual": {
+   "status": "pass",
+   "inputs_sha256": "9c674b5a1ad653d2b1589e59ab11c02d1f228931bdc0024affac9fbca2ecdff1"
+  },
+  "ch16/test_illegal_sequence_int_formal_array_actual": {
+   "status": "pass",
+   "inputs_sha256": "3df23f91f29bf77ce332cb00f6b398567d71aa9a0b8b780e9bdb864efb5917bb"
+  },
+  "ch16/test_illegal_sequence_int_formal_event_actual": {
+   "status": "pass",
+   "inputs_sha256": "1833a6f54b3f3adbcd82b6dab7535a04413d5bfa3e038353b49da63730f85716"
+  },
+  "ch16/test_illegal_typed_formal_queue_actual": {
+   "status": "pass",
+   "inputs_sha256": "177d7e13dadf8e99eacc429d913c936117ddaece24b5f1dfc5344bff172798a3"
+  },
+  "ch16/test_property_int_formal_one_element_queue": {
+   "status": "fail",
+   "reason": "output differs (exit 1)",
+   "inputs_sha256": "01f8106f57df8a81b2baf4e26b2ec39fb2367b98cc014e1e65620c17f87408b4"
+  },
+  "ch16/test_sequence_int_formal_one_element_queue": {
+   "status": "fail",
+   "reason": "output differs (exit 1)",
+   "inputs_sha256": "7709115850920a2e98c5829d9680f0f8b558cb4d6ed2bca68ff29df3412badb1"
+  },
+  "ch6/test_integer_queue_single_element_bitstream": {
+   "status": "pass",
+   "inputs_sha256": "2529117f29133da2c388141924fa26fc28dcee55332a5a8918ed8622d3984eba"
+  }
+ },
+ "generated_at": "2026-12-22T04:19:31.101007+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "4a50bec712291ab8dbb4a87222a6d0bee740b7cdd9c71680074bc34749b30cf3",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae",
+  "negative_timing_qualified": false
+ }
+}

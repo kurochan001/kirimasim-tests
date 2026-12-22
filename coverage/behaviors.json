@@ -54510,6 +54510,35 @@
               "contains": "packed=12ab34 restored=fe,dc,ba"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+          "observation": "The cast reads the single integer in the queue before and after a change. Both values preserve the sign.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "2529117f29133da2c388141924fa26fc28dcee55332a5a8918ed8622d3984eba",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+              "contains": "q.push_back(37);"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+              "contains": "q[0] = -2;"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+              "contains": "int'(q)"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.expected",
+              "contains": "first 37 1"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.expected",
+              "contains": "second -2 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -54698,6 +54727,35 @@
               "contains": "src=5a0000000100000002beef"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+          "observation": "The entire dynamic source supplies one integer at each conversion. Both calls leave the queue size unchanged.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "2529117f29133da2c388141924fa26fc28dcee55332a5a8918ed8622d3984eba",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+              "contains": "q.push_back(37);"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+              "contains": "q[0] = -2;"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.sv",
+              "contains": "int'(q)"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.expected",
+              "contains": "first 37 1"
+            },
+            {
+              "file": "tests/ch6/test_integer_queue_single_element_bitstream.expected",
+              "contains": "second -2 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -54732,6 +54790,56 @@
             {
               "file": "tests/ch6/test_illegal_bitstream_cast_fixed_size_mismatch.sv",
               "contains": ":expected_stderr_regex: test_illegal_bitstream_cast_fixed_size_mismatch\\.sv:38:"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+          "observation": "The sequence accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3df23f91f29bf77ce332cb00f6b398567d71aa9a0b8b780e9bdb864efb5917bb",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_sequence_int_formal_array_actual\\.sv:29:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": "int q[0:1];"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+          "observation": "The property accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "aa7a28d19c6c0e09f158c509d319b9fe625f522641f0cd587aecd7608d0566cd",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_property_int_formal_array_actual\\.sv:29:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": "int q[0:1];"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
             }
           ]
         }
@@ -169553,23 +169661,6 @@
       "modality": "mandatory",
       "checks": [
         {
-          "test": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
-          "observation": "int の typed formal に int の queue を actual として渡す。 区別: typed formal の actual の cast compatibility を検査しない実装はこの設計を受理する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "ee247c710ce1e774275cca32716f621de3ede9be64cdcaa7362c54843b7d4c42",
-          "evidence": [
-            {
-              "file": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
-              "contains": "a_bad: assert property (@(posedge clk) s(q));   // illegal"
-            },
-            {
-              "file": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
-              "contains": ":expected_stderr_regex: test_illegal_typed_formal_queue_actual\\.sv:27:"
-            }
-          ]
-        },
-        {
           "test": "tests/ch16/test_sequence_formal_cast_sum_width.sv",
           "observation": "With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.",
           "reviewed_on": "2026-12-22",
@@ -169593,6 +169684,189 @@
               "contains": "wide=1 narrow=1 untyped=1 cast=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
+          "observation": "The sequence accepts a literal and rejects the other call because a queue of real values is not a bit-stream type.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "177d7e13dadf8e99eacc429d913c936117ddaece24b5f1dfc5344bff172798a3",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_typed_formal_queue_actual\\.sv:29:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
+              "contains": "real q[$];"
+            },
+            {
+              "file": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+          "observation": "The sequence accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3df23f91f29bf77ce332cb00f6b398567d71aa9a0b8b780e9bdb864efb5917bb",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_sequence_int_formal_array_actual\\.sv:29:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": "int q[0:1];"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_sequence_int_formal_event_actual.sv",
+          "observation": "The sequence accepts a literal and rejects the other call because an event has no conversion to an integer.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "1833a6f54b3f3adbcd82b6dab7535a04413d5bfa3e038353b49da63730f85716",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_event_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_sequence_int_formal_event_actual\\.sv:30:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_event_actual.sv",
+              "contains": "event q;"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_event_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_sequence_int_formal_event_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_sequence_int_formal_one_element_queue.sv",
+          "observation": "The sequence reads a one-element integer queue at each clock edge. The first check succeeds and the second fails after the element changes.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7709115850920a2e98c5829d9680f0f8b558cb4d6ed2bca68ff29df3412badb1",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_sequence_int_formal_one_element_queue.sv",
+              "contains": "q.push_back(37);"
+            },
+            {
+              "file": "tests/ch16/test_sequence_int_formal_one_element_queue.sv",
+              "contains": "q[0] = -2;"
+            },
+            {
+              "file": "tests/ch16/test_sequence_int_formal_one_element_queue.sv",
+              "contains": "accepts(q)) hits++; else misses++;"
+            },
+            {
+              "file": "tests/ch16/test_sequence_int_formal_one_element_queue.expected",
+              "contains": "first 1 0"
+            },
+            {
+              "file": "tests/ch16/test_sequence_int_formal_one_element_queue.expected",
+              "contains": "second 1 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+          "observation": "The property accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "aa7a28d19c6c0e09f158c509d319b9fe625f522641f0cd587aecd7608d0566cd",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_property_int_formal_array_actual\\.sv:29:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": "int q[0:1];"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_illegal_property_int_formal_event_actual.sv",
+          "observation": "The property accepts a literal and rejects the other call because an event has no conversion to an integer.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9c674b5a1ad653d2b1589e59ab11c02d1f228931bdc0024affac9fbca2ecdff1",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_event_actual.sv",
+              "contains": ":expected_stderr_regex: test_illegal_property_int_formal_event_actual\\.sv:30:"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_event_actual.sv",
+              "contains": "event q;"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_event_actual.sv",
+              "contains": "a_ok: assert property (@(posedge clk) accepts(37));"
+            },
+            {
+              "file": "tests/ch16/test_illegal_property_int_formal_event_actual.sv",
+              "contains": "a_bad: assert property (@(posedge clk) accepts(q));"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+          "observation": "The property reads a one-element integer queue at each clock edge. The first check succeeds and the second fails after the element changes.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "01f8106f57df8a81b2baf4e26b2ec39fb2367b98cc014e1e65620c17f87408b4",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+              "contains": "q.push_back(37);"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+              "contains": "q[0] = -2;"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+              "contains": "accepts(q)) hits++; else misses++;"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.expected",
+              "contains": "first 1 0"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.expected",
+              "contains": "second 1 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -169612,6 +169886,28 @@
           "tests": [
             "tests/ch16/test_illegal_typed_formal_queue_actual.sv",
             "tests/ch16/test_sequence_formal_cast_sum_width.sv"
+          ]
+        },
+        {
+          "id": "sequence_int_actual_compatibility",
+          "observation": "Use a single integer in the queue and reject an event and a fixed-size array with two integers.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "tests": [
+            "tests/ch16/test_illegal_sequence_int_formal_array_actual.sv",
+            "tests/ch16/test_illegal_sequence_int_formal_event_actual.sv",
+            "tests/ch16/test_sequence_int_formal_one_element_queue.sv"
+          ]
+        },
+        {
+          "id": "property_int_actual_compatibility",
+          "observation": "Use a single integer in the queue and reject an event and a fixed-size array with two integers.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "tests": [
+            "tests/ch16/test_illegal_property_int_formal_array_actual.sv",
+            "tests/ch16/test_illegal_property_int_formal_event_actual.sv",
+            "tests/ch16/test_property_int_formal_one_element_queue.sv"
           ]
         }
       ]
@@ -181982,6 +182278,35 @@
             {
               "file": "tests/ch16/test_property_formal_cast_sum_width.expected",
               "contains": "wide=1 narrow=1 untyped=1 cast=1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+          "observation": "The property reads a one-element integer queue at each clock edge. The first check succeeds and the second fails after the element changes.",
+          "reviewed_on": "2026-12-22",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "01f8106f57df8a81b2baf4e26b2ec39fb2367b98cc014e1e65620c17f87408b4",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+              "contains": "q.push_back(37);"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+              "contains": "q[0] = -2;"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.sv",
+              "contains": "accepts(q)) hits++; else misses++;"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.expected",
+              "contains": "first 1 0"
+            },
+            {
+              "file": "tests/ch16/test_property_int_formal_one_element_queue.expected",
+              "contains": "second 1 1"
             }
           ]
         }

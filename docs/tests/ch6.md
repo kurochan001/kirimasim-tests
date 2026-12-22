@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1880 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1881 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -675,6 +675,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_illegal_bitstream_cast_fixed_size_mismatch`](../../tests/ch6/test_illegal_bitstream_cast_fixed_size_mismatch.sv) | a bit-stream cast between fixed-size types of different sizes, one of them unpacked, is a compile-time error | 6.24.3 | standard only | illegal design |
 | [`test_illegal_bitstream_cast_to_assoc_array`](../../tests/ch6/test_illegal_bitstream_cast_to_assoc_array.sv) | an associative array type cannot be the destination type of a bit-stream cast | 6.24.3 | standard only | illegal design |
 | [`test_illegal_bitstream_cast_to_class`](../../tests/ch6/test_illegal_bitstream_cast_to_class.sv) | a class type cannot be the destination type of a bit-stream cast | 6.24.3 | standard only | illegal design |
+| [`test_integer_queue_single_element_bitstream`](../../tests/ch6/test_integer_queue_single_element_bitstream.sv) | Casting an int queue with one element to an int preserves the sign and value | 6.24.3 6.22.4 | standard only ||
 | [`test_parameterized_data_types`](../../tests/ch6/test_parameterized_data_types.sv) | Type definitions in a parameterized virtual class give parameterized data types, specialized by the class parameters where they are used through the class scope operator | 6.25 8.25 8.23 | Verilator 5.052 ||
 | [`test_parameterized_typedef_specializations`](../../tests/ch6/test_parameterized_typedef_specializations.sv) | Class parameter specializations create different typedef widths and expose explicit default parameters | 6.25 8.25.1 | Verilator 5.052 ||
 

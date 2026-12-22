@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1880本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1881本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -675,6 +675,7 @@
 | [`test_illegal_bitstream_cast_fixed_size_mismatch`](../../tests/ch6/test_illegal_bitstream_cast_fixed_size_mismatch.sv) |固定サイズの型の間に bit -ストリームをキャストすると、そのうちの一つが unpacked となる。| 6.24.3 |規格のみ|規格違反の設計|
 | [`test_illegal_bitstream_cast_to_assoc_array`](../../tests/ch6/test_illegal_bitstream_cast_to_assoc_array.sv) |関連性配列タイプは bit -ストリームキャストの 目的地タイプにはなりません| 6.24.3 |規格のみ|規格違反の設計|
 | [`test_illegal_bitstream_cast_to_class`](../../tests/ch6/test_illegal_bitstream_cast_to_class.sv) |クラスタイプは bit -ストリームキャストの ターゲットタイプにはなりません| 6.24.3 |規格のみ|規格違反の設計|
+| [`test_integer_queue_single_element_bitstream`](../../tests/ch6/test_integer_queue_single_element_bitstream.sv) |要素が 1 個の int キューを int に変換すると符号と値が保たれる| 6.24.3 6.22.4 |規格のみ||
 | [`test_parameterized_data_types`](../../tests/ch6/test_parameterized_data_types.sv) |クラスパラメータを用いた仮想クラスの型定義は，クラスパラメーターによって特化したパラメータ化データ型を与える。| 6.25 8.25 8.23 | Verilator 5.052 ||
 | [`test_parameterized_typedef_specializations`](../../tests/ch6/test_parameterized_typedef_specializations.sv) |クラスパラメータの特化は異なる typedef 幅を生成し、明示的なデフォルトパラメータを暴露します。| 6.25 8.25.1 | Verilator 5.052 ||
 

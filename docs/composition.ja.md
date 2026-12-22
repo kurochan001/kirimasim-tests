@@ -54,7 +54,7 @@ kirimasim `e7a1e0c8ec14` での不一致 4 本と未対応 8 本を次のよう�
 - 2 つのインポートには添字が 3 から −1 の同じ配列を渡します。[オープン配列](../tests/ch35/test_dpi_open_formal_descending_negative_index.sv)は両端の添字を保ち、35、45 の順に返します。[固定長の仮引数](../tests/ch35/test_dpi_fixed_formal_descending_negative_index.sv)は未対応です。[#339](https://github.com/kurochan001/kirimasim/issues/339) で追跡します。
 - [SV_MASK のトークン](../tests/ch35/test_svdpi_h_mask_expansion_only.c)と既存の[符号付きマクロの展開](../tests/ch35/test_svdpi_h_signed_bits_macro_tokens.c)には差があります。[数値の確認](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.c)は通ります。マスクは 0、1、30、31、ビット N の両値は 0、1、30、語全体の取り出しは符号の有無とも 32 を調べました。C で 32 の直接のマスクと、符号ビットへの符号付きシフトを避けています。[#271](https://github.com/kurochan001/kirimasim/issues/271) で追跡します。
 
-対照試験 7 本のうち 2 本は、定数でないメンバー初期値と型の合わないキュー引数の拒否を調べます。各要求について正常・不正の両方を同じ実行で確認します。残り 5 本は DPI のマクロ、固定長インポートと添字の対応を調べます。次のコマンドで 25 本を再実行できます。変数には実行ファイルとヘッダーのディレクトリを指定します。不一致があると終了コードは 1 です。
+対照試験 7 本のうち 2 本は、定数でないメンバー初期値と当初のキュー引数の拒否を調べました。キューについては[不正とする条件を訂正](#arguments)しました。当時の入力を再現するには、テスト側の `4c95b1ca5` を使います。残り 5 本は DPI のマクロ、固定長インポートと添字の対応を調べます。次のコマンドで 25 本を再実行できます。変数には実行ファイルとヘッダーのディレクトリを指定します。不一致があると終了コードは 1 です。
 
 ```sh
 python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
@@ -149,7 +149,7 @@ python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing
 | [`e7a1e0c8e`](../coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json) | 17 | 4 | 9 | 21,251 | 640 | 1,001 | 1 |
 | [`c0d876873`](../coverage/results/composition-recheck-20261222-kirimasim-c0d876873.json) | 20 | 1 | 9 | 21,326 | 565 | 1,001 | 1 |
 
-`c0d876873` で変わったのは既存の列挙型 72 本、定数関数でのスカラー更新 1 本、型付きアサーション 2 本の計 75 本で、すべて不一致から一致に変わりました。追加分で唯一残った不一致は [`SV_MASK` の展開](#macro-values)です。37 本を再実行するには実行ファイルとヘッダーを同じビルドから指定します。
+`c0d876873` で変わったのは既存の列挙型 72 本、定数関数でのスカラー更新 1 本、型付きアサーション 2 本の計 75 本で、すべて不一致から一致に変わりました。追加分で唯一残った不一致は [`SV_MASK` の展開](#macro-values)です。この 37 本の再実行には、テスト側の `4c95b1ca5` と、同じビルドの実行ファイルとヘッダーを使います。[更新後の実行](#arguments)には訂正したキューの試験が含まれます。
 
 ```sh
 python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
@@ -159,3 +159,27 @@ p = "coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json"
 for name in json.load(open(p))["tests"]:
     print("tests/" + name + ".sv")')
 ```
+
+<a id="arguments"></a>
+
+## 型付き引数とキューのサンプリング
+
+キュー実引数の拒否を求めた試験を訂正しました。`int` キューはビットストリーム型で、要素が 1 個なら `int` と同じ 32 ビットです。IEEE 1800-2023 の 6.22.4 と 6.24.3 で定義される変換は、シーケンスとプロパティの引数の型を検査する際にも考慮します（16.8.1、16.12.18）。空のキューや複数要素の場合は変換時のサイズが別の問題になります。元の試験はクロックの立ち上がりがなく、型だけからサイズの不一致を確定できませんでした。
+
+- [拒否を確認する試験](../tests/ch16/test_illegal_typed_formal_queue_actual.sv)では、ビットストリームを作れない `real` のキューを使います。ほかに 2 要素の固定長整数配列（64 ビット）と `event` をそれぞれシーケンスとプロパティに渡します。5 本ともリテラルを渡す正常な呼び出しを併記し、不正な呼び出しの行で診断を求めます。
+- [明示的キャスト](../tests/ch6/test_integer_queue_single_element_bitstream.sv)では 1 要素のキューから 37、−2 の順に読みます。[シーケンス](../tests/ch16/test_sequence_int_formal_one_element_queue.sv)と[プロパティ](../tests/ch16/test_property_int_formal_one_element_queue.sv)では同じ値を 2 回のクロックで読み、最初は成功、次は失敗のアクションを実行します。各エッジの後で両方の回数を確認します。
+
+[直前の 37 本](#recheck)から 1 本を訂正し、7 本を追加しました。[kirimasim `efc4dcdb1`](../coverage/results/composition-arguments-20261222-kirimasim-efc4dcdb1.json) は 44 本中 39 本が一致しました。不正な呼び出し 5 本と明示的キャストはすべて通りました。キューのサンプリング 2 本は未対応（[#341](https://github.com/kurochan001/kirimasim/issues/341)）で、[DPI マクロの字句検査](#macro-values) 3 本が不一致です。先に追加した 30 本では `SV_MASK` の字句検査を除く 29 本が一致し、コンテナ内の行、固定長 DPI インポート、仮想インターフェース経由の更新も通りました。
+
+```sh
+python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
+  --include "$KIRIMASIM_INCLUDE" --json recheck.json -j 3 \
+  $(python3 -c 'import json
+p = "coverage/results/composition-arguments-20261222-kirimasim-efc4dcdb1.json"
+for name in json.load(open(p))["tests"]:
+    print("tests/" + name + ".sv")')
+```
+
+以下の 6 回は引数に関する 8 本だけを比較しました。Verilator は両シードとも固定長配列と実数キューを呼び出し位置で拒否し、イベントを渡す 2 本を受理しました。正常例 3 本は実行できませんでした。Icarus は不正な呼び出しに達する前に停止するか、キューの変換に対応していません。`known` という判定だけでは意図した型エラーを確認できません。
+
+[Verilator 5.054 (1)](../coverage/results/composition-arguments-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-arguments-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-arguments-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-arguments-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-arguments-20261222-ghost.json) · [Xezim](../coverage/results/composition-arguments-20261222-xezim-5b13f049.json)

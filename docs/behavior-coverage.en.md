@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Management procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.98%, and execution coverage across all environments is 89.90%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 28.99%, and execution coverage across all environments is 89.91%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11087/12332 ( 89.90% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11088/12332 ( 89.91% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -47,15 +47,22 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
-- `composition-recheck-20261222-kirimasim-c0d876873.json`: `kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:43:50.935687+00:00` / 13/12332 execution checked; 0 entries refer to older inputs.
-- `composition-recheck-20261222-kirimasim-e7a1e0c8e.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:21:29.113216+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 execution checked; 1 entries refer to older inputs.
+- `composition-arguments-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T04:19:31.101007+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `composition-arguments-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T04:19:31.119052+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `composition-arguments-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T04:19:31.162217+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `composition-arguments-20261222-kirimasim-efc4dcdb1.json`: `kirimasim 0.7.1 (commit efc4dcdb1adc), built with AppleClang 21.0.0.21000503` / `2026-12-22T04:19:34.388567+00:00` / 30/12332 execution checked; 0 entries refer to older inputs.
+- `composition-arguments-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:19:47.211106+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `composition-arguments-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:20:05.635662+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `composition-arguments-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T04:19:31.053300+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `composition-recheck-20261222-kirimasim-c0d876873.json`: `kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:43:50.935687+00:00` / 13/12332 execution checked; 1 entries refer to older inputs.
+- `composition-recheck-20261222-kirimasim-e7a1e0c8e.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:21:29.113216+00:00` / 12/12332 execution checked; 1 entries refer to older inputs.
 - `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:02:32.723659+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:02:32.782798+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -87,7 +94,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 467 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 468 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -96,7 +103,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 execution checked; 93 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 execution checked; 94 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
@@ -115,7 +122,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 1 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -15519,6 +15526,7 @@ Acceptance criterion: A source bit-stream value may be explicitly cast to an eli
 Normative role: `permission`。
 
 - The explicit cast between the eligible2state packed / unpacked arrays matching [test_bitstream_array_to_packed_order.sv](../tests/ch6/test_bitstream_array_to_packed_order.sv): size24bit is performed in both directions and all 3byte are compared.
+- [test_integer_queue_single_element_bitstream.sv](../tests/ch6/test_integer_queue_single_element_bitstream.sv): The cast reads the single integer in the queue before and after a change. Both values preserve the sign.
 
 ### SV2023-6.24.3-EXTRACT-CLASS-ACCESS-RESTRICTION
 
@@ -15579,10 +15587,11 @@ Acceptance criterion: All dynamically sized source data are included in the stre
 Normative role: `mandatory`。
 
 - [test_bitstream_cast_destination_layout.sv](../tests/ch6/test_bitstream_cast_destination_layout.sv): the source struct holds a byte, a two-entry int queue and a shortint; its 88-bit packed value is 5a 00000001 00000002 beef, so the dynamically sized queue in the middle is included in full. Distinguishing observation: a tool that omits a dynamic source item or includes only its first entry prints a shorter or different value and cannot fill the destination.
+- [test_integer_queue_single_element_bitstream.sv](../tests/ch6/test_integer_queue_single_element_bitstream.sv): The entire dynamic source supplies one integer at each conversion. Both calls leave the queue size unchanged.
 
 ### SV2023-6.24.3-EXTRACT-FIXED-SIZE-MISMATCH
 
-`6.24.3` / `error` / Test mapped; execution unconfirmed
+`6.24.3` / `error` / Execution confirmed
 
 Different fixed source/destination sizes are a compile-time error when either type is unpacked.
 
@@ -15591,6 +15600,8 @@ Acceptance criterion: Different fixed source/destination sizes are a compile-tim
 Normative role: `mandatory`。
 
 - [test_illegal_bitstream_cast_fixed_size_mismatch.sv](../tests/ch6/test_illegal_bitstream_cast_fixed_size_mismatch.sv): exercise a line that applies a bit-stream cast from 24-bit unpacked array t3 to 32-bit int, and require compile-time rejection. Distinguishing observation: Implementations that delay or accept a fixed-size mismatch (24 to 32) until execution are not rejected as specified on this line.
+- [test_illegal_sequence_int_formal_array_actual.sv](../tests/ch16/test_illegal_sequence_int_formal_array_actual.sv): The sequence accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.
+- [test_illegal_property_int_formal_array_actual.sv](../tests/ch16/test_illegal_property_int_formal_array_actual.sv): The property accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.
 
 ### SV2023-6.24.3-EXTRACT-GREEDY-FIRST-DYNAMIC
 
@@ -40425,8 +40436,14 @@ Acceptance criterion: Other typed formals require a cast-compatible self-determi
 
 Normative role: `mandatory`。
 
-- [test_illegal_typed_formal_queue_actual.sv](../tests/ch16/test_illegal_typed_formal_queue_actual.sv): Passes the queue of int as actual to the typed formal of int. Distinguishing observation: Implementations that do not check the cast compatibility of the actual of the typed formal accept this design.
 - [test_sequence_formal_cast_sum_width.sv](../tests/ch16/test_sequence_formal_cast_sum_width.sv): With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.
+- [test_illegal_typed_formal_queue_actual.sv](../tests/ch16/test_illegal_typed_formal_queue_actual.sv): The sequence accepts a literal and rejects the other call because a queue of real values is not a bit-stream type.
+- [test_illegal_sequence_int_formal_array_actual.sv](../tests/ch16/test_illegal_sequence_int_formal_array_actual.sv): The sequence accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.
+- [test_illegal_sequence_int_formal_event_actual.sv](../tests/ch16/test_illegal_sequence_int_formal_event_actual.sv): The sequence accepts a literal and rejects the other call because an event has no conversion to an integer.
+- [test_sequence_int_formal_one_element_queue.sv](../tests/ch16/test_sequence_int_formal_one_element_queue.sv): The sequence reads a one-element integer queue at each clock edge. The first check succeeds and the second fails after the element changes.
+- [test_illegal_property_int_formal_array_actual.sv](../tests/ch16/test_illegal_property_int_formal_array_actual.sv): The property accepts a literal and rejects the other call because the fixed unpacked array contains 64 bits and the formal has 32.
+- [test_illegal_property_int_formal_event_actual.sv](../tests/ch16/test_illegal_property_int_formal_event_actual.sv): The property accepts a literal and rejects the other call because an event has no conversion to an integer.
+- [test_property_int_formal_one_element_queue.sv](../tests/ch16/test_property_int_formal_one_element_queue.sv): The property reads a one-element integer queue at each clock edge. The first check succeeds and the second fails after the element changes.
 
 ### SV2023-16.8.1-EXTRACT-EDGE-OPERAND
 
@@ -43525,6 +43542,7 @@ Normative role: `mandatory`。
 
 - [test_sequence_formal_arguments_substitution.sv](../tests/ch16/test_sequence_formal_arguments_substitution.sv): property p_typed has a typed formal of bit \[ 3:0 \] and a sequence-type formal, and casts byte 8'ha5 of actual into 4'h5 to evaluate sq |-\> (v == 4'h5). The tick go = 1 is successful 1 times in 5 without empty. Distinguishing observation: Implementations of typed formals without cast fail to compare the right-hand side with 4'h5, and typed_pass becomes 0 and typed_fail becomes 1.
 - [test_property_formal_cast_sum_width.sv](../tests/ch16/test_property_formal_cast_sum_width.sv): With an expression actual, the wide formal preserves the carry, the narrow formal truncates before comparison and both controls succeed.
+- [test_property_int_formal_one_element_queue.sv](../tests/ch16/test_property_int_formal_one_element_queue.sv): The property reads a one-element integer queue at each clock edge. The first check succeeds and the second fails after the element changes.
 
 ### SV2023-16.12.19-EXTRACT-INPUT-ONLY
 

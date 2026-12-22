@@ -1177,3 +1177,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - [幅の検査](composition.ja.md#widths)で実行方式ごとにアサーション 1,512 項目と 1 ビット更新 64 項目を記録しました。[追加 11 本](composition.ja.md#targets)は step T の書き込み先と算術変換 2 件を調べます。[ヘッダーの検査](composition.ja.md#macro-values)はプリプロセッサの試験と独立に 33 通りの幅で数値を確認します。
 - kirimasim #335 の対応後に[列挙型への所属判定](composition.ja.md#enum)を再検証し、`76cc86356` で同一入力の 864 回がすべて一致しました。[除算の試験](composition.ja.md#division)にはさらに 2 シードを取り込み、連続代入の商と手続き内での評価を比較しました。
 - [全 22,893 本の再検証](composition.ja.md#recheck)で、`c0d876873` は `e7a1e0c8e` より一致が 75 本増えました。幅の検査は各方式とも 1,576 項目すべてが一致しました。
+- [型付き引数の試験](composition.ja.md#arguments)でキャスト適合性とキューのサンプリングへの対応を区別しました。拒否テスト 1 本を訂正し 7 本を追加しました。`efc4dcdb1` の 44 本は一致 39 本、キューの未対応 2 本、DPI マクロの字句の差 3 本です。

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "2c9073d94d86a1fd7be3af1e35b6c762cb5d5471d9fc633d2090424c3d083163",
+  "registry_sha256": "2a98cc02d39aba2ba38e8aca9d79adc7257269bde19a56c2a40f21915a973662",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -28,23 +28,23 @@
   "denominator_reviewed": true,
   "extraction_progress_percent": 99.88256018790369,
   "unmapped": 5,
-  "executed": 11087,
-  "executed_reproducible": 3574,
-  "executed_simulated": 10794,
-  "executed_reproducible_simulated": 3281,
+  "executed": 11088,
+  "executed_reproducible": 3575,
+  "executed_simulated": 10795,
+  "executed_reproducible_simulated": 3282,
   "whole_standard_percent": null,
   "whole_standard_executed_percent": null,
   "registered_percent": 99.95945507622446,
   "metric_policy_version": 3,
   "whole_standard_status": "provisional",
   "provisional_design_percent": 99.95945507622446,
-  "provisional_execution_percent": 89.90431397988972,
+  "provisional_execution_percent": 89.91242296464483,
   "reproducible_simulators": [
     "icarus",
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 28.981511514758353,
+  "provisional_execution_reproducible_percent": 28.98962049951346,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
@@ -54,14 +54,14 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23165,
-    "linked_test_files": 7474,
+    "suite_test_files": 23172,
+    "linked_test_files": 7481,
     "unlinked_test_files": 15691
   },
   "collective_requirement_count": 881,
   "requirement_status_counts": {
-    "pass": 11087,
-    "mapped_without_pass": 1240,
+    "pass": 11088,
+    "mapped_without_pass": 1239,
     "unmapped": 0,
     "interpretation_pending": 5
   },
@@ -131,11 +131,11 @@
       "title": "Data types",
       "registered": 720,
       "mapped": 720,
-      "executed": 644,
-      "executed_reproducible": 328,
+      "executed": 645,
+      "executed_reproducible": 329,
       "design_percent": 100.0,
-      "execution_percent": 89.44444444444444,
-      "execution_reproducible_percent": 45.55555555555556,
+      "execution_percent": 89.58333333333333,
+      "execution_reproducible_percent": 45.69444444444444,
       "interpretation_pending": 0
     },
     {
@@ -1102,7 +1102,7 @@
           "SV2023-I.3-EXTRACT-MASK",
           "SV2023-I.3-EXTRACT-SIGNED-TEXT"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 21,
           "fail": 8,
@@ -1123,7 +1123,7 @@
         "executed": [
           "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 1,
           "fail": 0,
@@ -1146,7 +1146,7 @@
           "SV2023-11.4.3-EXTRACT-DIV",
           "SV2023-11.4.3-EXTRACT-MOD"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 3,
           "fail": 0,
@@ -1173,7 +1173,7 @@
           "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
           "SV2023-H.3-EXTRACT-NAMES"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 7,
           "fail": 6,
@@ -1209,14 +1209,14 @@
           "SV2023-H.7.6-EXTRACT-UNPACKED",
           "SV2023-I.3-EXTRACT-SIGNED-TEXT"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 16,
           "fail": 0,
           "known": 12,
           "unsupported": 0,
-          "unreviewed_oracle": 1,
-          "stale": 0,
+          "unreviewed_oracle": 0,
+          "stale": 1,
           "not_run": 12298,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -1245,14 +1245,14 @@
           "SV2023-H.7.6-EXTRACT-UNPACKED",
           "SV2023-I.3-EXTRACT-SIGNED-TEXT"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 16,
           "fail": 0,
           "known": 12,
           "unsupported": 0,
-          "unreviewed_oracle": 1,
-          "stale": 0,
+          "unreviewed_oracle": 0,
+          "stale": 1,
           "not_run": 12298,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -1275,7 +1275,7 @@
           "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
           "SV2023-H.7.6-EXTRACT-UNPACKED"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 10,
           "fail": 19,
@@ -1284,6 +1284,180 @@
           "unreviewed_oracle": 1,
           "stale": 0,
           "not_run": 12297,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 4a50bec71229",
+        "generated_at": "2026-12-22T04:19:31.101007+00:00",
+        "executed": [
+          "SV2023-6.24.3-EXTRACT-BITSTREAM-EXPLICIT-CAST",
+          "SV2023-6.24.3-EXTRACT-DYNAMIC-SOURCE-INCLUDED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 2,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 1,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-22T04:19:31.119052+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 5,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-icarus14-eb2f75a2.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 14.0 (devel) (eb2f75a)",
+        "generated_at": "2026-12-22T04:19:31.162217+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 5,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-kirimasim-efc4dcdb1.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit efc4dcdb1adc), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-22T04:19:34.388567+00:00",
+        "executed": [
+          "SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE",
+          "SV2023-11.4.2-EXTRACT-INCREMENT-FORMS",
+          "SV2023-11.4.3-EXTRACT-DIV",
+          "SV2023-11.4.3-EXTRACT-MOD",
+          "SV2023-13.5.2-EXTRACT-REF-IMMEDIATE-VISIBILITY",
+          "SV2023-16.12.18-EXTRACT-TYPED-SEQUENCE-RULES",
+          "SV2023-18.12-EXTRACT-SCOPE-RANDOMIZE",
+          "SV2023-21.2.1.6-EXTRACT-COMPACT-PATTERN",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ARRAY",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-ENUM",
+          "SV2023-21.2.1.6-EXTRACT-PATTERN-STRUCT",
+          "SV2023-35.5.6.1-EXTRACT-OPEN-DEFINITION",
+          "SV2023-6.11.2-EXTRACT-FOUR-TO-TWO-STATE",
+          "SV2023-6.24.2-EXTRACT-FUNCTION-SUCCESS",
+          "SV2023-6.24.3-EXTRACT-BITSTREAM-EXPLICIT-CAST",
+          "SV2023-6.24.3-EXTRACT-DYNAMIC-SOURCE-INCLUDED",
+          "SV2023-7.10.3-EXTRACT-HELD-ELEMENT-REFERENCE",
+          "SV2023-7.10.3-EXTRACT-METHOD-SURVIVOR-REFERENCE",
+          "SV2023-7.2.2-EXTRACT-EXPLICIT-OVERRIDES-DEFAULTS",
+          "SV2023-7.8.7-EXTRACT-ALLOCATE-ON-WRITE-REF",
+          "SV2023-7.9.11-DEFAULT-NO-ALLOCATION",
+          "SV2023-7.9.3-EXTRACT-EXISTS-RESULT",
+          "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
+          "SV2023-H.11-EXTRACT-NORMALIZATION",
+          "SV2023-H.11.4-EXTRACT-C-LAYOUT",
+          "SV2023-H.2-EXTRACT-RANGES",
+          "SV2023-H.3-EXTRACT-NAMES",
+          "SV2023-H.7.3-EXTRACT-ORDER",
+          "SV2023-H.7.5-EXTRACT-NORMALIZED",
+          "SV2023-H.7.6-EXTRACT-UNPACKED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 30,
+          "fail": 4,
+          "known": 0,
+          "unsupported": 1,
+          "unreviewed_oracle": 2,
+          "stale": 0,
+          "not_run": 12290,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-22T04:19:47.211106+00:00",
+        "executed": [
+          "SV2023-6.24.3-EXTRACT-FIXED-SIZE-MISMATCH"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-22T04:20:05.635662+00:00",
+        "executed": [
+          "SV2023-6.24.3-EXTRACT-FIXED-SIZE-MISMATCH"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 1,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "composition-arguments-20261222-xezim-5b13f049.json",
+        "simulator": "xezim",
+        "version": "xezim version 0.11.8 (commit 5b13f04931ea)",
+        "generated_at": "2026-12-22T04:19:31.053300+00:00",
+        "executed": [
+          "SV2023-6.24.3-EXTRACT-BITSTREAM-EXPLICIT-CAST",
+          "SV2023-6.24.3-EXTRACT-DYNAMIC-SOURCE-INCLUDED"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 2,
+          "fail": 3,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12322,
           "unmapped": 0,
           "interpretation_pending": 5
         }
@@ -1308,14 +1482,14 @@
           "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
           "SV2023-H.3-EXTRACT-NAMES"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 13,
           "fail": 4,
           "known": 0,
-          "unsupported": 18,
+          "unsupported": 17,
           "unreviewed_oracle": 1,
-          "stale": 0,
+          "stale": 1,
           "not_run": 12291,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -1340,7 +1514,7 @@
           "SV2023-H.10.1.2-EXTRACT-UNSIGNED",
           "SV2023-H.3-EXTRACT-NAMES"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 12,
           "fail": 6,
@@ -5699,14 +5873,14 @@
           "SV2023-N.2-EXTRACT-UNIFORM-STORAGE",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 467,
+        "stale_links": 468,
         "status_counts": {
           "pass": 3079,
           "fail": 0,
           "known": 7279,
           "unsupported": 0,
-          "unreviewed_oracle": 183,
-          "stale": 331,
+          "unreviewed_oracle": 182,
+          "stale": 332,
           "not_run": 1455,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -15843,14 +16017,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 93,
+        "stale_links": 94,
         "status_counts": {
           "pass": 9930,
           "fail": 1,
           "known": 0,
           "unsupported": 1,
-          "unreviewed_oracle": 1552,
-          "stale": 69,
+          "unreviewed_oracle": 1551,
+          "stale": 70,
           "not_run": 774,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -21569,14 +21743,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 0,
+        "stale_links": 1,
         "status_counts": {
           "pass": 5129,
           "fail": 3529,
           "known": 1,
-          "unsupported": 1373,
+          "unsupported": 1372,
           "unreviewed_oracle": 1530,
-          "stale": 0,
+          "stale": 1,
           "not_run": 765,
           "unmapped": 0,
           "interpretation_pending": 5

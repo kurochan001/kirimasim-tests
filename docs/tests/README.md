@@ -15,7 +15,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 3 | [Design and verification building blocks](ch3.md) | 166 | 48 |
 | 4 | [Scheduling semantics](ch4.md) | 487 | 386 |
 | 5 | [Lexical conventions](ch5.md) | 533 | 415 |
-| 6 | [Data types](ch6.md) | 1880 | 1213 |
+| 6 | [Data types](ch6.md) | 1881 | 1213 |
 | 7 | [Aggregate data types](ch7.md) | 2571 | 2028 |
 | 8 | [Classes](ch8.md) | 648 | 266 |
 | 9 | [Processes](ch9.md) | 775 | 513 |
@@ -25,7 +25,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 13 | [Tasks and functions (subroutines)](ch13.md) | 813 | 552 |
 | 14 | [Clocking blocks](ch14.md) | 205 | 103 |
 | 15 | [Interprocess synchronization and communication](ch15.md) | 218 | 133 |
-| 16 | [Assertions](ch16.md) | 890 | 199 |
+| 16 | [Assertions](ch16.md) | 896 | 199 |
 | 17 | [Checkers](ch17.md) | 142 | 27 |
 | 18 | [Constrained random value generation](ch18.md) | 307 | 57 |
 | 19 | [Functional coverage](ch19.md) | 260 | 50 |

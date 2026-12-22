@@ -115,9 +115,9 @@ break down as follows.
   32 and a signed shift into the sign bit in C. See
   [#271](https://github.com/kurochan001/kirimasim/issues/271).
 
-The seven controls include the rejected nonconstant member initializer
-and incompatible queue argument. For each of these requirements the
-suite now checks the valid and invalid forms in the same run. The five
+The seven controls include a nonconstant member initializer and the
+original queue argument. The latter had an [incorrect rejection criterion](#arguments).
+Use suite revision `4c95b1ca5` to reproduce the historical inputs. The five
 DPI controls check macros, sized imports and range conventions.
 To repeat the 25 tests, point the two variables at the binary and the
 directory containing its headers. The command exits with status 1 for
@@ -294,8 +294,9 @@ suite, including the controls.
 At `c0d876873` only 75 results changed. All went from fail to pass,
 including 72 existing enum tests, the scalar constant update and the two
 typed assertion tests. The remaining mismatch among the additions was the
-[`SV_MASK` expansion](#macro-values). Reproduce the 37 tests with the
-same build for both the executable and the headers.
+[`SV_MASK` expansion](#macro-values). Use suite revision `4c95b1ca5` for these 37 tests and the same build
+for the executable and headers. The [updated run](#arguments) uses the
+corrected queue test.
 
 ```sh
 python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
@@ -305,3 +306,53 @@ p = "coverage/results/composition-recheck-20261222-kirimasim-e7a1e0c8e.json"
 for name in json.load(open(p))["tests"]:
     print("tests/" + name + ".sv")')
 ```
+
+<a id="arguments"></a>
+
+## Typed arguments and queue sampling
+
+We corrected the negative test for a queue actual. An `int` queue is a
+bit-stream type. With one element it can supply exactly 32 bits to an
+`int`. IEEE 1800-2023 §§6.22.4 and 6.24.3 admit that conversion when
+checking the type of a sequence or property argument (§§16.8.1 and
+16.12.18). An empty or longer queue would raise a separate question of
+size at conversion. The original test had no clock edges and could not
+establish a size error from the argument type alone.
+
+- The [negative test](../tests/ch16/test_illegal_typed_formal_queue_actual.sv)
+  now uses a queue of `real` elements, which cannot form that bit stream.
+  Separate tests pass a fixed array of two integers (64 bits) or an
+  `event` to each kind of declaration. All five include a legal literal
+  call and require a diagnostic at the invalid call.
+- The [explicit cast](../tests/ch6/test_integer_queue_single_element_bitstream.sv)
+  reads 37 and then −2 from a queue of length one. The
+  [sequence](../tests/ch16/test_sequence_int_formal_one_element_queue.sv)
+  and [property](../tests/ch16/test_property_int_formal_one_element_queue.sv)
+  read the same queue values on two edges. The success action must run
+  once, then the failure action once. Both counts are observed after
+  each edge.
+
+The [previous set](#recheck) now has one corrected input and seven new
+tests. [kirimasim `efc4dcdb1`](../coverage/results/composition-arguments-20261222-kirimasim-efc4dcdb1.json) matched 39 of 44. All five invalid
+calls and the explicit cast passed. The two queue samples reported
+unsupported ([#341](https://github.com/kurochan001/kirimasim/issues/341)).
+Three [DPI token checks](#macro-values) differed. All 30 earlier additions
+except the `SV_MASK` token check passed, including the container rows,
+fixed DPI import and virtual interface update.
+
+```sh
+python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
+  --include "$KIRIMASIM_INCLUDE" --json recheck.json -j 3 \
+  $(python3 -c 'import json
+p = "coverage/results/composition-arguments-20261222-kirimasim-efc4dcdb1.json"
+for name in json.load(open(p))["tests"]:
+    print("tests/" + name + ".sv")')
+```
+
+The six other runs below cover only the eight argument tests. Both
+Verilator runs rejected the fixed pairs and the real queue at the call
+site, accepted both event arguments and could not run the three positive
+tests. Icarus stops before the invalid calls or lacks the queue conversion.
+A `known` result alone cannot confirm a type error.
+
+[Verilator 5.054 (1)](../coverage/results/composition-arguments-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-arguments-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-arguments-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-arguments-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-arguments-20261222-ghost.json) · [Xezim](../coverage/results/composition-arguments-20261222-xezim-5b13f049.json)

@@ -1375,3 +1375,7 @@ The README describes only the current state, so the following text of README.md 
 - [Rechecking 22,893 simulations](composition.md#recheck) at `c0d876873`
   gave 75 more matches than at `e7a1e0c8e`. Each mode passed all 1,576
   observations in the width check.
+- [Typed arguments](composition.md#arguments) now distinguish cast compatibility
+  from support for sampling a queue. We corrected one rejection test and
+  added seven controls. The 44-test run at `efc4dcdb1` had 39 matches, two
+  unsupported samples and three differences in DPI macro tokens.

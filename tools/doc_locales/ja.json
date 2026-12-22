@@ -26916,6 +26916,26 @@
     "Continuous and procedural unsigned division by a selected ZXQPH0QXZ preserve the full dividend when the ZXQPH1QXZ is one": "選択した ZXQPH0QXZ が 1 のとき、連続代入と手続き内のどちらでもその ZXQPH1QXZ による符号なし除算で被除数の全桁を保つ",
     "ZXQPH0QXZ : Division by one preserves the entire ZXQPH1QXZ -, ZXQPH2QXZ - and ZXQPH3QXZ - ZXQPH4QXZ values in continuous assignments and procedural expressions.": "ZXQPH0QXZ で 1 で割ると、連続代入と手続き内の式の両方で ZXQPH1QXZ、ZXQPH2QXZ、ZXQPH3QXZ ZXQPH4QXZ の値を全桁保つ。",
     "A two- ZXQPH0QXZ divisor of three gives the quotient from ZXQPH1QXZ divmod.": "2 ZXQPH0QXZ の除数 3 に対する商は整数演算（ZXQPH1QXZ の divmod）と一致する。",
-    "ZXQPH0QXZ : For the same ZXQPH1QXZ - ZXQPH2QXZ dividend the selected divisors one and three give remainders zero and two.": "ZXQPH0QXZ では同じ ZXQPH1QXZ ZXQPH2QXZ の被除数を選択した値 1 と 3 で割ると、剰余がそれぞれ 0 と 2 になる。"
+    "ZXQPH0QXZ : For the same ZXQPH1QXZ - ZXQPH2QXZ dividend the selected divisors one and three give remainders zero and two.": "ZXQPH0QXZ では同じ ZXQPH1QXZ ZXQPH2QXZ の被除数を選択した値 1 と 3 で割ると、剰余がそれぞれ 0 と 2 になる。",
+    "An ZXQPH0QXZ formal in a sequence rejects a queue of real values": "シーケンスの ZXQPH0QXZ 仮引数に実数のキューを渡すとエラーになる",
+    "An ZXQPH0QXZ formal in a sequence rejects a fixed array of two ZXQPH1QXZ elements": "シーケンスの ZXQPH0QXZ 仮引数に ZXQPH1QXZ の要素を 2 個持つ固定長配列を渡すとエラーになる",
+    "An ZXQPH0QXZ formal in a sequence rejects an event": "シーケンスの ZXQPH0QXZ 仮引数にイベントを渡すとエラーになる",
+    "An ZXQPH0QXZ formal in a sequence reads a queue with one ZXQPH1QXZ at each edge": "シーケンスの ZXQPH0QXZ 仮引数が各エッジで要素が 1 個の ZXQPH1QXZ キューを読み取る",
+    "An ZXQPH0QXZ formal in a property rejects a fixed array of two ZXQPH1QXZ elements": "プロパティの ZXQPH0QXZ 仮引数に ZXQPH1QXZ の要素を 2 個持つ固定長配列を渡すとエラーになる",
+    "An ZXQPH0QXZ formal in a property rejects an event": "プロパティの ZXQPH0QXZ 仮引数にイベントを渡すとエラーになる",
+    "An ZXQPH0QXZ formal in a property reads a queue with one ZXQPH1QXZ at each edge": "プロパティの ZXQPH0QXZ 仮引数が各エッジで要素が 1 個の ZXQPH1QXZ キューを読み取る",
+    "Casting an ZXQPH0QXZ queue with one element to an ZXQPH1QXZ preserves the sign and value": "要素が 1 個の ZXQPH0QXZ キューを ZXQPH1QXZ に変換すると符号と値が保たれる",
+    "ZXQPH0QXZ : The sequence accepts a literal and rejects the other call because a queue of real values is not a ZXQPH1QXZ -stream type.": "ZXQPH0QXZ のシーケンスはリテラルを受け付ける。実数キューは ZXQPH1QXZ ストリーム型に該当しないため、もう一方の呼び出しは拒否する。",
+    "ZXQPH0QXZ : The sequence accepts a literal and rejects the other call because the fixed ZXQPH1QXZ array contains ZXQPH2QXZ bits and the formal has ZXQPH3QXZ .": "ZXQPH0QXZ のシーケンスはリテラルを受け付ける。固定長の ZXQPH1QXZ 配列は ZXQPH2QXZ ビット、仮引数は ZXQPH3QXZ ビットなので、配列を渡す呼び出しは拒否する。",
+    "ZXQPH0QXZ : The sequence accepts a literal and rejects the other call because an event has no conversion to an ZXQPH1QXZ .": "ZXQPH0QXZ のシーケンスはリテラルを受け付ける。イベントは ZXQPH1QXZ に変換できないため、もう一方の呼び出しは拒否する。",
+    "ZXQPH0QXZ : The sequence reads a one-element ZXQPH1QXZ queue at each clock edge.": "ZXQPH0QXZ のシーケンスはクロックの各立ち上がりで、要素が 1 個の整数（ZXQPH1QXZ）キューを読む。",
+    "The first check succeeds and the second fails after the element changes.": "最初は成功し、要素を変更した後の 2 回目は失敗する。",
+    "ZXQPH0QXZ : The property accepts a literal and rejects the other call because the fixed ZXQPH1QXZ array contains ZXQPH2QXZ bits and the formal has ZXQPH3QXZ .": "ZXQPH0QXZ のプロパティはリテラルを受け付ける。固定長の ZXQPH1QXZ 配列は ZXQPH2QXZ ビット、仮引数は ZXQPH3QXZ ビットなので、配列を渡す呼び出しは拒否する。",
+    "ZXQPH0QXZ : The property accepts a literal and rejects the other call because an event has no conversion to an ZXQPH1QXZ .": "ZXQPH0QXZ のプロパティはリテラルを受け付ける。イベントは ZXQPH1QXZ に変換できないため、もう一方の呼び出しは拒否する。",
+    "ZXQPH0QXZ : The property reads a one-element ZXQPH1QXZ queue at each clock edge.": "ZXQPH0QXZ のプロパティはクロックの各立ち上がりで、要素が 1 個の整数（ZXQPH1QXZ）キューを読む。",
+    "ZXQPH0QXZ : The cast reads the single ZXQPH1QXZ in the queue before and after a change.": "ZXQPH0QXZ でキュー内の 1 個の整数（ZXQPH1QXZ）を変更前と変更後にキャストする。",
+    "Both values preserve the sign.": "どちらも符号が保たれる。",
+    "ZXQPH0QXZ : The entire dynamic source supplies one ZXQPH1QXZ at each conversion.": "ZXQPH0QXZ では変換のたびに動的な変換元の全体から 1 個の整数（ZXQPH1QXZ）を取得する。",
+    "Both calls leave the queue size unchanged.": "どちらの変換もキューの要素数を変えない。"
   }
 }

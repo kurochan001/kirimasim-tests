@@ -1,28 +1,30 @@
 /*
 :name: test_illegal_typed_formal_queue_actual
-:description: a typed sequence formal of type int is bound to a queue actual, which is not cast compatible with int
+:description: An int formal in a sequence rejects a queue of real values (IEEE 1800-2023 Section 16.8.1)
 :tags: ch16
 :type: elaboration
-:lrm: 1800-2023 16.8.1
-:oracle: spec
+:lrm: 1800-2023 16.8.1 6.22.4 6.24.3
+:oracle: spec verilator@5.054
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
-:should_fail_because: the instance of s in a_bad passes the queue q to the formal x of type int
-:expected_stderr_regex: test_illegal_typed_formal_queue_actual\.sv:27:
+:should_fail_because: a queue of real values is not a bit-stream type
+:expected_stderr_regex: test_illegal_typed_formal_queue_actual\.sv:29:
 */
-// IEEE 1800-2023 §16.8.1: the self-determined type of the actual of a typed
-// formal, other than a sequence or event formal, shall be cast compatible
-// with the type of the formal. A queue of int is not cast compatible with
-// int, so the instance in a_bad is illegal. The sequence itself is legal.
+// IEEE 1800-2023 §16.8.1 requires a cast-compatible actual.
+// A queue of real elements is not a bit-stream type (§6.24.3).
+// Use the same declaration with a legal actual before the failing call.
+// Icarus Verilog 13.0 cannot parse the assertion declaration. That does
+// not establish rejection of the actual argument.
 
 module test_illegal_typed_formal_queue_actual;
-  logic clk = 0, a = 1;
-  int q[$];
+  bit clk;
+  real q[$];
 
-  sequence s(int x);
-    a ##1 (x == 1);
+  sequence accepts(int x);
+    x == 37;
   endsequence
 
-  a_bad: assert property (@(posedge clk) s(q));   // illegal
+  a_ok: assert property (@(posedge clk) accepts(37));
+  a_bad: assert property (@(posedge clk) accepts(q));
 endmodule
