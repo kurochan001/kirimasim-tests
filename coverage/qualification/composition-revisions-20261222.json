@@ -1,0 +1,829 @@
+{
+  "suite_commit": "46859c37117c2e71a1fdff4bade42e1dfdc51423",
+  "runner_sha256": "138fd5ff81da12f75777d6ec2e329fea3f72692e3690effc8b5d3816d2fd19c4",
+  "configuration": {
+    "negative_timing_qualified": true
+  },
+  "input_count": 22902,
+  "inputs_sha256": "33ed5e5649648deaf7a109ed7529f5107247034c75c50e7665357d7c459d612c",
+  "revisions": {
+    "e7a1e0c8e": {
+      "commit": "e7a1e0c8ec14e071816d09c5d89eeeda22cd0157",
+      "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503",
+      "all": {
+        "pass": 21257,
+        "fail": 640,
+        "unsupported": 1004,
+        "known": 1
+      },
+      "focused": {
+        "pass": 25,
+        "fail": 6,
+        "unsupported": 16,
+        "known": 0
+      },
+      "added": {
+        "pass": 22,
+        "fail": 4,
+        "unsupported": 13,
+        "known": 0
+      }
+    },
+    "112ca85b5": {
+      "commit": "112ca85b526c01df7c1fb88d8e909925d1741ab5",
+      "version": "kirimasim 0.7.1 (commit 112ca85b526c), built with AppleClang 21.0.0.21000503",
+      "all": {
+        "pass": 21371,
+        "fail": 563,
+        "unsupported": 967,
+        "known": 1
+      },
+      "focused": {
+        "pass": 42,
+        "fail": 5,
+        "unsupported": 0,
+        "known": 0
+      },
+      "added": {
+        "pass": 37,
+        "fail": 2,
+        "unsupported": 0,
+        "known": 0
+      }
+    },
+    "cd76fe861": {
+      "commit": "cd76fe861de2c3d8a14ef3c6079486aeda44e83b",
+      "version": "kirimasim 0.7.1 (commit cd76fe861de2), built with AppleClang 21.0.0.21000503",
+      "all": {
+        "pass": 21388,
+        "fail": 546,
+        "unsupported": 967,
+        "known": 1
+      },
+      "focused": {
+        "pass": 44,
+        "fail": 3,
+        "unsupported": 0,
+        "known": 0
+      },
+      "added": {
+        "pass": 38,
+        "fail": 1,
+        "unsupported": 0,
+        "known": 0
+      }
+    }
+  },
+  "added_tests": [
+    "ch10/test_nba_instance_part_rebind",
+    "ch10/test_nba_virtual_interface_concat_rebind",
+    "ch10/test_nba_virtual_interface_fixed_parts_rebind",
+    "ch11/test_constant_function_scalar_one_bit_update",
+    "ch11/test_constant_function_selected_one_bit_update",
+    "ch11/test_continuous_division_by_selected_one",
+    "ch11/test_unsigned_divmod_seed_20261221040",
+    "ch11/test_unsigned_divmod_seed_20261221054",
+    "ch13/test_ref_class_property_rebind_wait",
+    "ch16/test_illegal_property_int_formal_array_actual",
+    "ch16/test_illegal_property_int_formal_event_actual",
+    "ch16/test_illegal_sequence_int_formal_array_actual",
+    "ch16/test_illegal_sequence_int_formal_event_actual",
+    "ch16/test_property_formal_cast_sum_width",
+    "ch16/test_property_int_formal_one_element_queue",
+    "ch16/test_sequence_formal_cast_sum_width",
+    "ch16/test_sequence_int_formal_one_element_queue",
+    "ch18/test_illegal_scope_randomize_array_element",
+    "ch18/test_illegal_scope_randomize_instance_property",
+    "ch18/test_illegal_scope_randomize_record_member",
+    "ch18/test_scope_randomize_identifier_then_array_write",
+    "ch21/test_pattern_associative_records_array_members",
+    "ch21/test_pattern_associative_records_matrix_members",
+    "ch35/test_dpi_fixed_formal_descending_negative_index",
+    "ch35/test_dpi_open_formal_descending_negative_index",
+    "ch35/test_svdpi_h_mask_expansion_only",
+    "ch35/test_svdpi_h_mask_numeric_boundaries",
+    "ch6/test_bit_formal_after_modulus",
+    "ch6/test_byte_formal_after_division",
+    "ch6/test_cast_queue_record_integral_slice",
+    "ch6/test_integer_queue_single_element_bitstream",
+    "ch7/test_associative_matrix_member_missing_update",
+    "ch7/test_associative_matrix_row_ref_missing_key",
+    "ch7/test_associative_whole_array_member_ref",
+    "ch7/test_dpi_open_output_fixed_controls",
+    "ch7/test_illegal_queue_to_dpi_open_output",
+    "ch7/test_queue_record_matrix_row_ref_move",
+    "ch7/test_queue_whole_array_member_ref",
+    "ch7/test_structure_matrix_member_defaults"
+  ],
+  "focused_tests": [
+    "ch10/test_nba_instance_part_rebind",
+    "ch10/test_nba_virtual_interface_concat_rebind",
+    "ch10/test_nba_virtual_interface_fixed_parts_rebind",
+    "ch11/test_constant_function_scalar_one_bit_update",
+    "ch11/test_constant_function_selected_one_bit_update",
+    "ch11/test_continuous_division_by_selected_one",
+    "ch11/test_unsigned_divmod_seed_20261221040",
+    "ch11/test_unsigned_divmod_seed_20261221054",
+    "ch13/test_ref_class_property_rebind_wait",
+    "ch16/test_illegal_property_int_formal_array_actual",
+    "ch16/test_illegal_property_int_formal_event_actual",
+    "ch16/test_illegal_sequence_int_formal_array_actual",
+    "ch16/test_illegal_sequence_int_formal_event_actual",
+    "ch16/test_illegal_typed_formal_queue_actual",
+    "ch16/test_property_formal_cast_sum_width",
+    "ch16/test_property_int_formal_one_element_queue",
+    "ch16/test_sequence_formal_cast_sum_width",
+    "ch16/test_sequence_int_formal_one_element_queue",
+    "ch18/test_illegal_scope_randomize_array_element",
+    "ch18/test_illegal_scope_randomize_instance_property",
+    "ch18/test_illegal_scope_randomize_record_member",
+    "ch18/test_scope_randomize_identifier_then_array_write",
+    "ch21/test_pattern_associative_records_array_members",
+    "ch21/test_pattern_associative_records_matrix_members",
+    "ch35/test_dpi_fixed_formal_descending_negative_index",
+    "ch35/test_dpi_open_formal_descending_negative_index",
+    "ch35/test_dpi_sized_formal_normalized_ranges",
+    "ch35/test_dpi_sized_unpacked_array",
+    "ch35/test_svdpi_h_mask_expansion_only",
+    "ch35/test_svdpi_h_mask_numeric_boundaries",
+    "ch35/test_svdpi_h_signed_bits_macro_tokens",
+    "ch35/test_svdpi_h_sv_mask",
+    "ch35/test_svdpi_names_and_signed_bits_macro",
+    "ch6/test_bit_formal_after_modulus",
+    "ch6/test_byte_formal_after_division",
+    "ch6/test_cast_queue_record_integral_slice",
+    "ch6/test_integer_queue_single_element_bitstream",
+    "ch7/test_associative_matrix_member_missing_update",
+    "ch7/test_associative_matrix_row_ref_missing_key",
+    "ch7/test_associative_whole_array_member_ref",
+    "ch7/test_dpi_open_output_fixed_controls",
+    "ch7/test_illegal_dynamic_array_to_dpi_open_output",
+    "ch7/test_illegal_queue_to_dpi_open_output",
+    "ch7/test_illegal_struct_member_default_not_constant",
+    "ch7/test_queue_record_matrix_row_ref_move",
+    "ch7/test_queue_whole_array_member_ref",
+    "ch7/test_structure_matrix_member_defaults"
+  ],
+  "status_order": [
+    "e7a1e0c8e",
+    "112ca85b5",
+    "cd76fe861"
+  ],
+  "changed_statuses": {
+    "ch10/test_nba_virtual_interface_concat_rebind": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch11/test_constant_function_scalar_one_bit_update": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch13/test_function_in_assertion": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch16/test_property_formal_cast_sum_width": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch16/test_property_int_formal_one_element_queue": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch16/test_sequence_formal_cast_sum_width": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch16/test_sequence_int_formal_one_element_queue": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch16/test_sva_array_bitselect": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch21/test_pattern_associative_records_array_members": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch21/test_pattern_associative_records_matrix_members": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_35_extra_H_9_5_vpi_printf": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch35/test_dpi_dynamic_array_actual": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_fixed_formal_descending_negative_index": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_input_inout_semantics": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_packed_dims_linearized_row_major": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_sized_formal_normalized_ranges": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_sized_unpacked_array": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_unsigned_atoms_and_packed_by_reference": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch35/test_dpi_wysiwyg_formal_types": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch36/test_36_extra_timing_check_not_systf": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch36/test_vpi_routines_mcd_files": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch36/test_vpi_routines_print_and_flush": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch36/test_vpi_user_h_record_members": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch36/test_vpi_user_h_type_declarations": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch36/test_vpi_user_h_type_guards": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "ch38/test_vpi_flush_exposes_live_console_and_current_log_bytes": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_close_channels": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_files": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_flush": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_name_buffer": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_name_flush_fopen": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_open_reuse": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_printf_channels": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_mcd_printf_signature_format": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_printf_return_counts": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch38/test_vpi_vprintf_flush_mcd": [
+      "fail",
+      "fail",
+      "pass"
+    ],
+    "ch7/test_associative_matrix_member_missing_update": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch7/test_associative_matrix_row_ref_missing_key": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch7/test_associative_whole_array_member_ref": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch7/test_dpi_open_output_fixed_controls": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch7/test_illegal_dynamic_array_to_dpi_open_output": [
+      "unsupported",
+      "fail",
+      "pass"
+    ],
+    "ch7/test_illegal_queue_to_dpi_open_output": [
+      "unsupported",
+      "fail",
+      "pass"
+    ],
+    "ch7/test_queue_record_matrix_row_ref_move": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "ch7/test_queue_whole_array_member_ref": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch16/test_gen_cross_assertquery_countones_xall_concurrent_clocked_settled": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch16/test_gen_cross_assertquery_countzero_two_concurrent_clocked_settled": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_1_mixed_descending_resize": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_3_positive_ascending_resize": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_5_positive_ascending_resize": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_dynamic_input_1_positive_ascending_stable": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_dynamic_input_3_positive_ascending_stable": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_dynamic_input_5_positive_descending_stable": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_queue_inout_1_positive_descending_resize": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_queue_inout_3_positive_ascending_resize": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_queue_inout_5_positive_ascending_stable": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_queue_input_1_mixed_ascending_stable": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_queue_input_3_mixed_descending_stable": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch35/test_gen_cross_dpi_array_queue_input_5_positive_ascending_resize": [
+      "unsupported",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_signed_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_signed_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_signed_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_unsigned_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_unsigned_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w129_unsigned_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_signed_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_signed_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_signed_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_unsigned_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_unsigned_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w31_unsigned_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_signed_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_signed_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_signed_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_unsigned_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_unsigned_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w32_unsigned_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_signed_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_signed_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_signed_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_unsigned_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_unsigned_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w33_unsigned_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_signed_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_signed_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_signed_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_unsigned_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_unsigned_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w65_unsigned_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_signed_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_signed_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_signed_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_unsigned_array_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_unsigned_record_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_function": [
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "gen/ch6/test_gen_enum_runtime_w7_unsigned_scalar_xz_variable": [
+      "fail",
+      "pass",
+      "pass"
+    ]
+  }
+}

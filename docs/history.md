@@ -1383,3 +1383,7 @@ The README describes only the current state, so the following text of README.md 
   control and separate dynamic array and queue rejections. At `112ca85b5`
   both assertion queue checks passed. We filed kirimasim #342 for the two
   accepted DPI calls.
+- [The 22,902-test comparison](composition.md#fixed-revisions) found 131
+  additional matches and no lost passes between `e7a1e0c8e` and `cd76fe861`.
+  The [random comparison](composition.md#random-checkpoint) records
+  100,020 seeds and the 51 Icarus rechecks.

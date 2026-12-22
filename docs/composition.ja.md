@@ -198,3 +198,50 @@ for name in json.load(open(p))["tests"]:
 ほかの処理系ではこの DPI の 3 本を実行しました。Verilator の両シードと Ghost はすべて一致しました。Xezim は不正な呼び出しを両方とも受理し、Icarus はそれらの呼び出しに到達しませんでした。
 
 [Verilator 5.054 (1)](../coverage/results/composition-open-output-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-open-output-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-open-output-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-open-output-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-open-output-20261222-ghost.json) · [Xezim](../coverage/results/composition-open-output-20261222-xezim-5b13f049.json)
+
+<a id="fixed-revisions"></a>
+
+## DPI 修正後の比較
+
+[テスト側の `46859c371`](https://github.com/kurochan001/kirimasim-tests/tree/46859c371) のシミュレーション 22,902 本を固定し、各版の Release ビルドとそのヘッダーで実行しました。[比較記録](../coverage/qualification/composition-revisions-20261222.json)には判定が変わった全件を掲載しています。追加 39 本と、そこに既存の対照 8 本を加えた対象 47 本は、全体の内数です。
+
+| kirimasim | 追加 39 本中の一致 | 対象 47 本中の一致 | 全体の一致 | 全体の不一致 | 未対応 | 既知差分 |
+|---|---:|---:|---:|---:|---:|---:|
+| `e7a1e0c8e` | 22 | 25 | 21,257 | 640 | 1,004 | 1 |
+| [`112ca85b5`](../coverage/results/composition-open-output-20261222-kirimasim-112ca85b5.json) | 37 | 42 | 21,371 | 563 | 967 | 1 |
+| [`cd76fe861`](../coverage/results/composition-recheck-20261222-kirimasim-cd76fe861.json) | 38 | 44 | 21,388 | 546 | 967 | 1 |
+
+[#342](https://github.com/kurochan001/kirimasim/issues/342) の修正後、不正な呼び出し 2 本は該当行で拒否され、正常例も引き続き通りました。`e7a1e0c8e` から一致に変わった 131 本は、以前の不一致 94 本と未対応 37 本です。以前の一致からの後退はありません。この数字には今回の提案以外の本体変更も含みます。対象 47 本で不一致の 3 本は、`SV_MASK` の字句を調べる 2 本と `SV_GET_SIGNED_BITS` の字句を調べる 1 本です。`e7a1e0c8e` と `cd76fe861` で `svdpi.h` の内容は同じで、数値 2,244 通りは再検査でもすべて一致しました。ヘッダー単体ではほかに `XXTERN` の宣言に差があります。
+
+全件を再比較するには、出力ファイルを分けて次のコマンドを各版で実行します。入力全体のハッシュは、ID 順に並べた `test_id inputs_sha256` の各行を空白 1 個で区切り、各行末に LF を付けて UTF-8 で計算します。
+
+```sh
+python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
+  --include "$KIRIMASIM_INCLUDE" --json full.json -j 3
+```
+
+<a id="random-checkpoint"></a>
+
+## 2026 年 12 月 22 日 18 時 57 分（日本時間）までのランダム比較
+
+[最初の完了済み 555 回分](../coverage/qualification/composition-random-20261222.json)は、[kirimasim `e7a1e0c8e`](https://github.com/kurochan001/kirimasim/blob/e7a1e0c8e/tools/random_programs.py) と[テスト側の `f56cbf556`](https://github.com/kurochan001/kirimasim-tests/blob/f56cbf556/tools/run_random_cross.py) を固定して実行しました。バッチ 0 は 20261222000 から 300 シード、バッチ 1〜554 は各 180 シードで 20300000000〜20300099719 を順に使いました。
+
+- RTL は 100,020 本すべてで VM、native 指定、保存 SIR、VM での等価な別表記が一致しました。オブジェクトのプログラムは 100,020 本すべてが 3 方式で独立した Python モデルと一致しました。
+- 各バッチの先頭シードを使い、テスト側の 22 モデルで各 6 ケース、各 8 ベクトルを別に比較しました。73,260 ケースすべてが一致しました。
+- 0 から 5 バッチおきに Icarus 13.0 とも比較しました。RTL 20,100 本のうち一致 20,049 本、不一致 35 本、`vvp` の内部アサーション停止 9 本、120 秒での時間切れ 7 本でした。
+
+この 51 本を Icarus 14.0 devel `eb2f75a2` で再実行すると、22 本が一致しました。残る 29 本はすべて、最初に差の出たフィールドが除算または剰余を含む連続代入でした。同じ時点で同じ右辺を手続き内から同じ型の変数に代入すると、そのフィールドは Icarus の両版で kirimasim と一致しました。この対照で調べたのは最初の差だけです。kirimasim を `cd76fe861` に替えても、同じ 51 本の再実行結果は同じ内訳でした。比較記録には各シード、ソースのハッシュ、判定を残しています。
+
+バッチ 0 を再実行するには `KIRIMASIM_SOURCE` に本体のソースディレクトリ、`IVERILOG` にコンパイラの実行ファイルを指定します。差のある 1 本を調べるには `--first` にそのシード、`--count` に 1 を指定します。Icarus と比較しないバッチは `--iverilog` を省きます。
+
+```sh
+python3 "$KIRIMASIM_SOURCE/tools/random_programs.py" \
+  --kirimasim "$KIRIMASIM" --first 20261222000 --count 300 --jobs 3 \
+  --iverilog "$IVERILOG" --out differences
+
+python3 tools/run_random_cross.py --seed 20261222000 --output cross-check \
+  --cases 132 --vectors 8 --jobs 3 --kirimasim "$KIRIMASIM" \
+  --commit e7a1e0c8ec14e071816d09c5d89eeeda22cd0157 \
+  --models $(PYTHONPATH=tools python3 -c 'from random_cross_models import SUPPORTED_PROFILES; print(*SUPPORTED_PROFILES)') \
+  --time-budget 180
+```

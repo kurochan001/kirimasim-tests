@@ -389,3 +389,81 @@ and Ghost passed all three. Xezim accepted both illegal calls. Icarus
 did not reach those calls.
 
 [Verilator 5.054 (1)](../coverage/results/composition-open-output-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-open-output-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-open-output-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-open-output-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-open-output-20261222-ghost.json) · [Xezim](../coverage/results/composition-open-output-20261222-xezim-5b13f049.json)
+
+<a id="fixed-revisions"></a>
+
+## Comparison after the DPI fix
+
+We ran the same 22,902 simulations from [suite `46859c371`](https://github.com/kurochan001/kirimasim-tests/tree/46859c371)
+with each release build and its own headers. The [comparison record](../coverage/qualification/composition-revisions-20261222.json)
+lists every changed status. The 39 new tests and the 47 focused tests
+are subsets of the full run. The latter also include eight existing controls.
+
+| kirimasim | New pass / 39 | Focused pass / 47 | All pass | All fail | Unsupported | Known |
+|---|---:|---:|---:|---:|---:|---:|
+| `e7a1e0c8e` | 22 | 25 | 21,257 | 640 | 1,004 | 1 |
+| [`112ca85b5`](../coverage/results/composition-open-output-20261222-kirimasim-112ca85b5.json) | 37 | 42 | 21,371 | 563 | 967 | 1 |
+| [`cd76fe861`](../coverage/results/composition-recheck-20261222-kirimasim-cd76fe861.json) | 38 | 44 | 21,388 | 546 | 967 | 1 |
+
+After [#342](https://github.com/kurochan001/kirimasim/issues/342), both
+prohibited calls were rejected at their call sites and the legal control
+still passed. Of the 131 gains over `e7a1e0c8e`, 94 were previously failing
+and 37 were unsupported. No previous pass was lost. These totals include
+unrelated simulator changes. The three remaining focused failures check
+`SV_MASK` twice and `SV_GET_SIGNED_BITS` once. The two headers at
+`e7a1e0c8e` and `cd76fe861` have identical `svdpi.h` contents, and all 2,244
+numeric checks passed again. The separate header test still found the
+`XXTERN` declaration difference.
+
+To repeat the full comparison run the command below once per build using
+a separate output file. The recorded input digest hashes the UTF-8 lines
+`test_id inputs_sha256`, sorted by ID with one space and a final LF per line.
+
+```sh
+python3 tools/run_kirimasim.py --kirimasim "$KIRIMASIM" \
+  --include "$KIRIMASIM_INCLUDE" --json full.json -j 3
+```
+
+<a id="random-checkpoint"></a>
+
+## Random comparison through 18:57 JST on 2026-12-22
+
+The [first 555 complete batches](../coverage/qualification/composition-random-20261222.json)
+pin [kirimasim `e7a1e0c8e`](https://github.com/kurochan001/kirimasim/blob/e7a1e0c8e/tools/random_programs.py)
+and [suite `f56cbf556`](https://github.com/kurochan001/kirimasim-tests/blob/f56cbf556/tools/run_random_cross.py).
+Batch 0 used 300 seeds starting at 20261222000. Batches 1 through 554
+each used 180 consecutive seeds, covering 20300000000 through 20300099719.
+
+- All 100,020 RTL programs agreed between the VM, native request, saved
+  SIR and equivalent spelling on the VM. All 100,020 object programs
+  matched the independent Python model in the three execution modes.
+- A separate comparison used each batch's first seed with 22 suite models,
+  six cases per model and eight vectors per case. All 73,260 cases passed.
+- Batch 0 and every fifth batch also used Icarus 13.0. Of 20,100 RTL
+  programs, 20,049 matched, 35 differed, nine stopped on a `vvp` assertion
+  and seven reached the 120-second timeout.
+
+We replayed all 51 exceptions with Icarus 14.0 devel `eb2f75a2`.
+Twenty-two matched. In each of the other 29, the first differing field
+came from a continuous assignment containing division or remainder. At
+the same sample we assigned the same right-hand side to a variable with
+the same type in the procedure. Both Icarus versions then agreed with
+kirimasim on that field. This control checks the first discrepancy only.
+The same 51 replays against `cd76fe861` produced the same split. The
+record includes each seed, source hashes and outcomes.
+
+To replay batch 0 set `KIRIMASIM_SOURCE` to the simulator checkout and
+`IVERILOG` to the compiler executable. For one exception set `--first`
+to its seed and `--count` to 1. Omit `--iverilog` on the other batches.
+
+```sh
+python3 "$KIRIMASIM_SOURCE/tools/random_programs.py" \
+  --kirimasim "$KIRIMASIM" --first 20261222000 --count 300 --jobs 3 \
+  --iverilog "$IVERILOG" --out differences
+
+python3 tools/run_random_cross.py --seed 20261222000 --output cross-check \
+  --cases 132 --vectors 8 --jobs 3 --kirimasim "$KIRIMASIM" \
+  --commit e7a1e0c8ec14e071816d09c5d89eeeda22cd0157 \
+  --models $(PYTHONPATH=tools python3 -c 'from random_cross_models import SUPPORTED_PROFILES; print(*SUPPORTED_PROFILES)') \
+  --time-budget 180
+```
