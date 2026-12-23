@@ -4,9 +4,9 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/299a23484ff38e824114ddc8169848fdd3af4910/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/299a23484ff38e824114ddc8169848fdd3af4910/docs/requirement-extraction-notes.md)
+[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94/docs/requirement-extraction-notes.md)
 
-割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/299a23484ff38e824114ddc8169848fdd3af4910/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
+割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
 
 <a id="provisional-values-for-the-full-standard-requirement-registry"></a>
 
@@ -22,11 +22,11 @@
 
 ## 既存テストの集計状況
 
-- 全 23165 本のうち、要求との対応を登録済みのテストは 7474 本。未登録は 15691 本です。
+- 全 23174 本のうち、要求との対応を登録済みのテストは 7483 本。未登録は 15691 本です。
 - 上記の網羅率は、刺激と期待結果を確認して要求との対応を登録した分だけを計上しています。 未登録の既存テストも検証に役立ちますが、その貢献はまだ割合に反映できていません。
 - 登録済み本数は少なくとも一つの要求との対応がある本数で、テスト全体のレビュー完了数ではありません。
 
-- 複数テストで分担する要求は 881 行。各グループの全テストが同じ実行回で成功した場合だけ、要求全体の実行成功に数えます。
+- 複数テストで分担する要求は 882 行。各グループの全テストが同じ実行回で成功した場合だけ、要求全体の実行成功に数えます。
 
 <a id="definite-value"></a>
 
@@ -52,13 +52,14 @@
 
 ## シミュレータ別の実行確認率
 
-各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/299a23484ff38e824114ddc8169848fdd3af4910/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
+各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
 
-- `ghost` / `private build c46dd9d55ed2`: 9989/12332 (81.00%)。 計測元: `2026-12-22T03:52:16.923667+00:00` / `ghost.json`。 失敗 16、既知不一致 0、未対応 1、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1554 行。
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)`: 2787/12332 (22.60%)。 計測元: `2026-12-22T03:16:39.286090+00:00` / `icarus.json`。 失敗 22、既知不一致 7586、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1167 行。
-- `kirimasim` / `kirimasim 0.7.1 (commit efc4dcdb1adc), built with GNU 13.3.0`: 5569/12332 (45.16%)。 計測元: `2026-12-22T04:07:01.263818+00:00` / `kirimasim.json`。 失敗 3288、既知不一致 1、未対応 1169、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1535 行。
-- `verilator` / `Verilator 5.055 devel rev v5.054-681-gd0b4a4a4`: 3928/12332 (31.85%)。 計測元: `2026-12-22T03:47:00.335157+00:00` / `verilator.json`。 失敗 13、既知不一致 6566、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1055 行。
-- `xezim` / `xezim version 0.11.8 (commit b82321cd0897)`: 4607/12332 (37.36%)。 計測元: `2026-12-22T04:14:30.464131+00:00` / `xezim.json`。 失敗 6205、既知不一致 0、未対応 35、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 715 行。
+- `ghost` / `private build dca5c0d955d0`: 9989/12332 (81.00%)。 計測元: `2026-12-23T00:48:29.060226+00:00` / `ghost.json`。 失敗 16、既知不一致 0、未対応 1、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1554 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)`: 2787/12332 (22.60%)。 計測元: `2026-12-23T00:09:17.015460+00:00` / `icarus.json`。 失敗 22、既知不一致 7587、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1166 行。
+- `kirimasim` / `kirimasim 0.7.1 (commit 053feadaa250), built with GNU 13.3.0`: 6006/12332 (48.70%)。 計測元: `2026-12-23T00:44:38.292836+00:00` / `kirimasim.json`。 失敗 2845、既知不一致 1、未対応 1171、未実行 766、古い証跡 0、規格違反テストの判定根拠が未承認 1538 行。
+- `lyra` / `Lyra (commit bf6ca2bb34d6)`: 4465/12332 (36.21%)。 計測元: `2026-12-23T03:13:22.267543+00:00` / `lyra.json`。 失敗 495、既知不一致 0、未対応 5194、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1408 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-682-gf838e6bb`: 3928/12332 (31.85%)。 計測元: `2026-12-23T01:23:21.909221+00:00` / `verilator.json`。 失敗 13、既知不一致 6567、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1054 行。
+- `xezim` / `xezim version 0.11.8 (commit a3a3ff9e1b38)`: 4656/12332 (37.76%)。 計測元: `2026-12-23T02:06:29.174422+00:00` / `xezim.json`。 失敗 6147、既知不一致 0、未対応 35、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 724 行。
 - 不採用の結果ファイル: 0 件。
 
 <a id="by-chapter-and-appendix-percentage-of-registered-items"></a>
