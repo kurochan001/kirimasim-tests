@@ -1443,5 +1443,20 @@ The README describes only the current state, so the following text of README.md 
 - 259 English headings in 44 translated pages and 41 dictionary entries for
   the headings of six generated reports were rewritten where the machine
   translation was wrong or unnatural. The anchors in the Japanese pages and
-  the links in this repository follow the new headings. The text below the
-  headings was not revised.
+  the links in this repository follow the new headings.
+- The body text of translated English pages was checked against the Japanese
+  source, and about 2,200 lines in 50 pages were corrected where the machine
+  translation was wrong or unnatural. These are the guides, such as
+  [creating verification items and test scenarios from specifications](spec-to-verification-method.en.md),
+  [from requirements to tests](requirements-to-tests-method.en.md),
+  [requirement extraction](requirement-extraction.en.md) and its
+  [notes](requirement-extraction-notes.en.md), the
+  [SVA reference evaluator and formal verification](sva-reference-formal-verification.en.md) and
+  [interaction verification](interaction-verification.en.md), and the dated
+  records of October and November. The figures and decisions of the records are unchanged.
+  The text of the generated reports (`behavior-coverage`,
+  `interaction-coverage`, `p1-combination-regressions` and others) is still
+  machine translated and was not revised.
+- In 11 Japanese pages, 104 lines, mostly table rows, were corrected where the
+  change to two languages on 2026-11-01 had wrongly translated English terms,
+  tool output or reasons. Terms and quoted output are as in the original text again.

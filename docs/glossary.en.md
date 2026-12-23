@@ -103,7 +103,7 @@ See [Nightly](nightly-results.en.md), the [result format](../tools/suite_results
 | Provisional / confirmed / denominator | Measurement over registered rows / measurement after interpretation, duplicate and requirement-unit reconciliation and denominator approval / the requirement set used in the ratio. See current reports for status. |
 | Interpretation hold | An unresolved standard interpretation retained in provisional denominators. Do not approve test mappings before resolving it. |
 | Collective witness / AND group / `check_groups` | Tests jointly covering one requirement, all of which must pass in the same environment/run. Alternative groups use OR. |
-| Baseline | A record detecting removed/changed requirements, mappings and collective evidence. Review reasons before updating it. |
+| Baseline | A record detecting removed/changed requirements, mappings and set-level evidence. Review reasons before updating it. |
 
 See the [summary](behavior-coverage-summary.en.md), [measurement rules](../coverage/README.en.md), [method](requirements-to-tests-method.en.md) and [mapping inventory](test-requirement-matching.en.md).
 
@@ -166,7 +166,7 @@ See the [guide](sva-reference-formal-verification.en.md), [boundary sweep](sva-f
 | VPI | Verilog Procedural Interface for C observation/manipulation of simulation objects/events. `:vpi_c:` identifies test C code. |
 | Evidence / snapshot | A record of inputs, versions, settings, execution and judgment / all results from that run. |
 | SHA-256 / input fingerprint / runner fingerprint | Content identities / identities of test, expectations and related inputs / identities of runner and normalization code. Matching hashes do not prove semantic correctness. |
-| Stale evidence | Results no longer matching current inputs/runners. Earlier success cannot simply become current execution confirmation. |
+| Stale evidence | Results no longer matching current inputs/runners. Earlier success does not simply count as current verified execution. |
 | Generated test / generator | A test written under `tests/gen/` / Python deriving inputs and expectations from a standard-based reference. Update generated files through generators. |
 | Lint / unit tests / CI | Mechanical header/format checks / checks of individual tool functions / continuous execution of configured checks. Interpret success together with checked scope. |
 

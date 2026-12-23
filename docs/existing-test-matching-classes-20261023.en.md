@@ -4,29 +4,29 @@
 
 [English](existing-test-matching-classes-20261023.en.md) / [日本語](existing-test-matching-classes-20261023.md)
 
-> Counts, percentages, and pending statuses in this document record their respective work dates.
-> The current value is [Aggregated Summary](behavior-coverage-summary.en.md); the approval history for the denominator and interpretations is in
-> See [Results of requirement extraction](requirement-extraction.en.md).
+> The counts, percentages and hold states in this document are those at the time of each piece of work.
+> For the current values, see the [generated summary](behavior-coverage-summary.en.md); for the approval history of the denominator and the interpretations,
+> see the [results of the requirement extraction](requirement-extraction.en.md).
 
-[Current coverage](behavior-coverage-summary.en.md) / [Comparison ledger for all tests](test-requirement-matching.en.md) / [Previous control-statement/loop mapping](existing-test-matching-control-flow-20261023.en.md)
+[Current coverage](behavior-coverage-summary.en.md) / [Matching ledger of all tests](test-requirement-matching.en.md) / [Previous control-statement/loop mapping](existing-test-matching-control-flow-20261023.en.md)
 
 <a id="今回の進捗"></a>
 
 ## Progress in this round
 
-Compared the relevant text of Chapter 8 in the supplied IEEE 1800-2023 against the complete stimulus and expected output of each test. Scope includes handles, constructors, static members, this, copies, inheritance, virtual dispatch, pure prototypes, and casts. The support is not based on the existence of the filename or declaration alone.
+Compared the relevant text of Chapter 8 in the supplied IEEE 1800-2023 against the complete stimulus and expected output of each test. Scope includes handles, constructors, static members, this, copies, inheritance, virtual dispatch, pure prototypes, and casts. A file name or the mere presence of a declaration was not taken as grounds for a mapping.
 
 - Tests registered as mapping to at least one requirement: increased from 813 to 858 (45 added out of 3,923 total).
-- Mapped requirements: 698 → 725 rows (27 added). The new match base is 92.
+- Mapped requirements: 698 → 725 rows (27 added). There are 92 new mapping rationales.
 - Execution-verified requirements: 624 → 651 rows (27 added).
 - Provisional requirement coverage (test design): 5.89% (725/12,319).
-- The provisional execution confirmation rate is 5.28% ( 651/12,319 ).
-- Finalized values: both design and execution remain unfinalized. Denominator approval, deduplication, and pending interpretations remain outstanding.
+- Provisional verified-execution rate: **5.28% (651/12,319)**.
+- Confirmed values: both design and execution are still undetermined. Denominator approval, deduplication, and pending interpretations remain outstanding.
 - Tests without even one registered mapping: 3,065. Mappings based on verification content for every case remain incomplete.
 
 Registered test counts mean tests with at least one mapped observation, not files whose every observation/requirement has been fully reviewed. AI performed the review; it is not independently verified by a person.
 
-Test inputs, expected values, citations, runners, and requirement definitions are unchanged. All 12,319 line definitions, conventional support, set evidence, and judgment records, and previously uncommitted changes are retained.
+Test inputs, expected values, citations, runners, and requirement definitions are unchanged. The definitions of all 12,319 rows, the existing mappings, set-level evidence and decision records, and the earlier uncommitted changes were kept.
 
 <a id="採用した観測と集合証拠"></a>
 
@@ -38,21 +38,21 @@ Test inputs, expected values, citations, runners, and requirement definitions ar
 
 [test_typed_constructor_into_base_handle.sv](../tests/ch8/test_typed_constructor_into_base_handle.sv) assigns `child::new(7)` to a base-typed target and checks the child constructor's value 17 and virtual read's value 34. [test_class_static_2.sv](../tests/ch8/test_class_static_2.sv) checks count0 before the first new, 1/3 after construction, and id1/2/3 for each instance, distinguishing static reinitialization from shared instance properties.
 
-Added new set-level evidence for the following 3 requirements. Requirements with set-level evidence total 24 rows. Requires all members of the group to succeed in the same saved run.
+Added new set-level evidence for the following 3 requirements. Requirements with set-level evidence total 24 rows. All members of a group have to succeed in the same saved run.
 
-- 8.4 HANDLE-ASSIGNMENT: same-type handle/null assignment in `test_class_null_comparison` and shared changes through aliases in `test_class_basics`. Both are successful in the all suite results of Icarus / Verilator.
-- 8.7 CONSTRUCTOR-ARGUMENTS: Omission default for `test_class_new_args` and runtime property actual for `test_class_copy_2`. Both succeed in the same saved full-suite Verilator result.
-- 8.20 VIRTUAL-LATEST-OVERRIDE: contrast `test_method_virtual`'s most recent multilevel override / inherited virtual body with static selection of the same-named nonvirtual method in `test_method_initial_extends`. Both succeed in the same saved full-suite Verilator result. The Icarus known is not converted to success.
+- 8.4 HANDLE-ASSIGNMENT: same-type handle/null assignment in `test_class_null_comparison` and shared changes through aliases in `test_class_basics`. Both succeed in the full-suite results of Icarus and of Verilator.
+- 8.7 CONSTRUCTOR-ARGUMENTS: the default for an omitted argument in `test_class_new_args`, and a run-time property as the actual argument in `test_class_copy_2`. Both succeed in the same saved full-suite Verilator result.
+- 8.20 VIRTUAL-LATEST-OVERRIDE: contrast `test_method_virtual`'s most recent multilevel override / inherited virtual body with static selection of the same-named nonvirtual method in `test_method_initial_extends`. Both succeed in the same saved full-suite Verilator result. The `known` result on Icarus is not counted as a success.
 
-Simulators were not rerun. Because the inputs were unchanged, compared the saved Icarus 13.0 / Verilator 5.052 execution results for all 3,912 tests against the current input hashes. Partial runs for subsequent additions/citation changes are also retained. 3,923 partial results are not treated as reruns of all tests, and partial successes of different runs are not synthesized into a set of proofs.
+Simulators were not rerun. Because the inputs were unchanged, compared the saved Icarus 13.0 / Verilator 5.052 execution results for all 3,912 tests against the current input hashes. Partial runs for subsequent additions/citation changes are also retained. Partial results are not treated as a rerun of all 3,923 tests, and partial successes of different runs are not combined into set-level evidence.
 
 <a id="m29自作copyメソッドと規格の浅いコピーの混同"></a>
 
 ## M29: confusing a custom copy method with standard shallow copying
 
-The copy / shallow_copy / deep_copy / clone methods in [test_class_copy_corner.sv](../tests/ch8/test_class_copy_corner.sv), [test_class_copy_2.sv](../tests/ch8/test_class_copy_2.sv), and [test_class_copy_3.sv](../tests/ch8/test_class_copy_3.sv) are user methods implemented with ordinary constructor calls and field assignments. Sharing nested handles in a custom method does not prove that `new source` shares them as the standard specifies. Constructor/declaration-initializer nonexecution and dynamic-class duplication are also unverified.
+The copy / shallow_copy / deep_copy / clone methods in [test_class_copy_corner.sv](../tests/ch8/test_class_copy_corner.sv), [test_class_copy_2.sv](../tests/ch8/test_class_copy_2.sv), and [test_class_copy_3.sv](../tests/ch8/test_class_copy_3.sv) are user methods implemented with ordinary constructor calls and field assignments. Sharing nested handles in a custom method does not prove that `new source` shares them as the standard specifies. That constructors and declaration initializers are not executed, and that the dynamic class is duplicated, is not verified either.
 
-The clone of `test_class_copy_corner` is a base type return, but the caller orig is a derivative type. This alone does not verify dispatch through a base-type handle. `test_class_copy_2` does observe a call to Dog.copy through the base type, but its citations do not include 8.20, so only the constructor and chained-member observations were mapped in this round.
+The clone of `test_class_copy_corner` returns the base type, but orig, on which it is called, has the derived type. This alone does not verify dispatch through a base-type handle. `test_class_copy_2` does observe a call to Dog.copy through the base type, but its citations do not include 8.20, so only the constructor and chained-member observations were mapped in this round.
 
 [test_copy_obj.sv](../tests/ch8/test_copy_obj.sv) checks shared changes through aliases and independence after a later new. Because `new source` is unused and there is no 8.4 citation for handle assignment, left citation clarification as remaining work.
 
@@ -72,9 +72,9 @@ Constructor/declaration-initializer counts or side effects are unobserved, so an
 
 The static get_count/reset in [test_class_static_members.sv](../tests/ch8/test_class_static_members.sv) is not called. Property sharing is verified, but method declarations alone are not behavioral evidence for 8.10.
 
-Even in tests that actually call static methods, the separation of argument/local variables by recurrence or simultaneous activation is not observed. Left the requirement that static class-method qualification does not give arguments/locals static lifetime pending.
+Even in tests that actually call static methods, the separation of arguments and local variables under recursion or concurrent activation is not observed. Left the requirement that static class-method qualification does not give arguments/locals static lifetime pending.
 
-InitTest in [test_class_static_corner.sv](../tests/ch8/test_class_static_corner.sv) checks one initializer display, but never constructs an InitTest object with new. Used separate tests with cumulative counts and independent ids as evidence detecting reinitialization per new. [test_static_method_through_null_handle.sv](../tests/ch8/test_static_method_through_null_handle.sv) is also access to a static member, and not a verification of a specified operation forbidden to access a nonstatic member/virtual method from null.
+InitTest in [test_class_static_corner.sv](../tests/ch8/test_class_static_corner.sv) checks that the initializer prints once, but no InitTest object is ever created with new. Used separate tests with cumulative counts and independent ids as evidence detecting reinitialization per new. [test_static_method_through_null_handle.sv](../tests/ch8/test_static_method_through_null_handle.sv) also accesses a static member; it does not verify access to a nonstatic member or virtual method through null, which the standard prohibits.
 
 <a id="m32default引数implicit-constructor初期化順序の区別"></a>
 
@@ -82,17 +82,17 @@ InitTest in [test_class_static_corner.sv](../tests/ch8/test_class_static_corner.
 
 Some tests display “Default constructor” but call an explicitly declared `function new` using default arguments. For implicit constructors, used [test_method_class.sv](../tests/ch8/test_method_class.sv), which creates Calculator without a declared new and executes a method.
 
-[test_class_multilevel_inheritance.sv](../tests/ch8/test_class_multilevel_inheritance.sv) overwrites the base value in the derived body. A final total alone cannot verify base-constructor execution or ordering. An example that only succeeds with correctly placed initial super.new also cannot distinguish an implementation incorrectly accepting a later call. Used the previously described 41 → 43 → 430 ordering, distinguishing successful acceptance of standard-compliant syntax from observation of the order.
+[test_class_multilevel_inheritance.sv](../tests/ch8/test_class_multilevel_inheritance.sv) overwrites the base value in the derived body. A final total alone cannot verify base-constructor execution or ordering. An example in which a super.new correctly written first merely succeeds does not differ from an implementation that wrongly accepts a later call either. For the order, the 41 → 43 → 430 described above was used, which keeps acceptance of legal syntax apart from observation of the order.
 
-There are valid observations for this property access, return values, and method selection; value-parameter / localparam selection in the same row remains unobserved. Registered observations distinguishing shadowing of formals/properties under INNER-SCOPE-SHADOW, leaving the broader compound row pending.
+There are valid observations of property access, return values and method selection through this, but the selection of a value parameter or localparam, which the same row includes, is unobserved. Registered observations distinguishing shadowing of formals/properties under INNER-SCOPE-SHADOW, leaving the broader compound row pending.
 
 <a id="m33仮想呼び出しの対照と複合条件の不足"></a>
 
 ## M33: insufficient virtual-call controls and compound conditions
 
-Virtual declarations or direct calls through derived types alone do not establish runtime lookup through a base-type handle. Even tests with calls from the base type may not have a static selection of nonvirtual or a re-declaration property selection. Did not register the complete compound 8.14 row; assigned the set evidence above to latest-override 8.20.
+Virtual declarations or direct calls through derived types alone do not establish runtime lookup through a base-type handle. Some tests that do call through the base type lack the contrast with static selection of a nonvirtual method or the selection of a redeclared property. Did not register the complete compound 8.14 row; assigned the set evidence above to latest-override 8.20.
 
-Observing that a base method marked `:initial` remains nonvirtual does not verify the form that marks a derived method `:initial` to override a nonvirtual base method. Tests with ordinary Animal as the base do not verify abstract-type variable rules.
+Observing that a base method marked `:initial` remains nonvirtual was not taken to verify the form in which a derived method marked `:initial` overrides a nonvirtual base method. Tests with ordinary Animal as the base were not counted for the rules on variables of an abstract type.
 
 There are strong observations for static separation of parameterized classes, but broader compound requirements for sharing through nonparameterized bases, type identity across package/module instances, and type/value-type conditions remain pending.
 
@@ -108,13 +108,13 @@ Standard-compliant uses in [test_final_class_and_method.sv](../tests/ch8/test_fi
 
 ## M35: missing cast null literals, failure states, and task forms
 
-The null source of [test_dynamic_cast.sv](../tests/ch8/test_dynamic_cast.sv) is the value of the null substituted in the Base type variable. This differs from passing a literal null directly. Together with [test_class_cast_edge_cases.sv](../tests/ch8/test_class_cast_edge_cases.sv), mapped checked downcasts and upcasts of compatible actual objects, but the following remain unobserved.
+The null source of [test_dynamic_cast.sv](../tests/ch8/test_dynamic_cast.sv) is a variable of type Base to which null was assigned. This differs from passing a literal null directly. Together with [test_class_cast_edge_cases.sv](../tests/ch8/test_class_cast_edge_cases.sv), mapped checked downcasts and upcasts of compatible actual objects, but the following remain unobserved.
 
 - Failure when a source with an incompatible static type is null.
-- Place a sentinel handle in the destination and verify it remains unchanged after failure.
-- The cast in task form and the diagnostics in case of failure are described.
+- a sentinel handle in the destination, checked to be unchanged after the failure.
+- the cast in task form, and the diagnostic on failure.
 
-[test_class_compare.sv](../tests/ch8/test_class_compare.sv) does not prove their equivalence, even if there is a comparison by means of == between custom equals and handles. Continued reads through live aliases do not establish observation of GC for unreachable objects.
+[test_class_compare.sv](../tests/ch8/test_class_compare.sv) compares handles with a custom equals and with ==, but does not execute ===/!==, so it was not taken as evidence that these are equivalent. Being able to keep reading through a live alias does not mean that garbage collection of an unreachable object was observed.
 
 <a id="記録と検査"></a>
 

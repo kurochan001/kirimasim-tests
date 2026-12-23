@@ -4,67 +4,67 @@
 
 [English](requirement-extraction.en.md) / [日本語](requirement-extraction.md)
 
-2026-10-22, the document verification and registration of the requirements of the standard material provided has been completed. Inconsistent statements within the material were also extracted, and reconsideration of 2026-10-24 and 2026-10-28 resolved the interpretation holds. Merged 21 duplicate rows at 2026-10-28 and approved the denominator. Mapping all tests remains in progress.
+On 2026-10-22, the review of every clause of the supplied standard and the registration of its requirements were completed. Statements that are inconsistent within the standard were recorded as well, and the re-examinations of 2026-10-24 and 2026-10-28 resolved the interpretation holds. On 2026-10-28, 21 duplicate rows were merged and the denominator was approved. Mapping tests to all requirements continues.
 
 <a id="確認範囲と結果"></a>
 
 ## Scope and results
 
-- The chapter 1–41 of this paper and the appendix A–Q: 1,740/1,740 section ( 100% ) are included.
-- Normative part: 1,703/1,703 clauses (100%). The 37 informative clauses have also been reviewed.
-- Source block: 15,846/15,846 ( 100% ). The requirements, headings, explanations, examples, and references to other sections are classified.
-- Registration: 12,332 rows (accepted denominator). The extraction was done with 12,319 rows, the 12,214 added rows and the initial 105 rows; the denominator review merged 21 duplicate rows, giving 12,298. Rows that mixed an accepted and a rejected form were then split: 7 on 2026-11-14 and 27 on 2026-11-15.
-- Pending interpretations: 0. Of the initial 46 issues, 42 clauses, and 49 rows, resolved 27 issues at 2026-10-24 and the remaining 19 issues, 20 clauses, and 21 rows at 2026-10-28. [Interpretation and Re-examination Record](requirement-extraction-notes.en.md).
-- Normative clauses without pending interpretations: 1,703/1,703 clauses (100%).
-- Denominator acceptance: `approved` (2026-10-28, AI review; not an independent review or approval by a person). [Approval grounds and limits](denominator-review-20261028.en.md).
+- Clauses 1–41 and Annexes A–Q: **1,740/1,740 clauses (100%)**.
+- Normative part: **1,703/1,703 clauses (100%)**. The 37 informative clauses have been reviewed too.
+- Source blocks: **15,846/15,846 (100%)**, classified as requirements, headings, explanations, examples or references to other clauses.
+- Registered: **12,332 rows (approved denominator)**. The extraction ended with 12,319 rows: 12,214 added to the initial 105. The denominator review merged 21 duplicate rows, giving 12,298. Rows that mixed an accepted and a rejected form were then split: 7 on 2026-11-14 and 27 on 2026-11-15.
+- Interpretation holds: **0**. Of the initial 46 questions (42 clauses, 49 rows), 27 were resolved on 2026-10-24 and the remaining 19 (20 clauses, 21 rows) on 2026-10-28. See the [record of interpretations and re-examinations](requirement-extraction-notes.en.md).
+- Normative clauses without an interpretation hold: **1,703/1,703 clauses (100%)**.
+- Approval of the denominator: `approved` (2026-10-28, AI review; not an independent review or approval by a person). See the [grounds and limits of the approval](denominator-review-20261028.en.md).
 
-Scope also includes parent headings' own introductory text, footnotes, grammar alternatives/omission conditions, table values, VPI diagram relations/multiplicities, API types/return values, formula boundaries, and C headers/algorithms. PDF images were also compared with the areas that could be misunderstood by text alone, such as formulas and diagrams, and the verification method was recorded in the audit log. Chapter 41 confirms the explanation of the discontinuation and does not have any current actions. Informative Annexes D, E, O, P, and Q are not included in the normative-requirement denominator. Annex C has different normative/informative designations in the summary and main text; use the main text's normative designation.
+The scope also includes the introductory text of parent headings, footnotes, the alternatives and omission conditions of the grammar, table values, the relations and multiplicities of VPI diagrams, the types and return values of APIs, the boundaries of formulas, and C headers and algorithms. Places that could be misread from the text alone, such as formulas, figures and tables, were also compared with images of the PDF, and the method of checking is recorded in the audit ledger. Clause 41 was confirmed to describe only a removed feature, with no current behavior. The informative Annexes D, E, O, P and Q are not in the denominator of normative requirements. For Annex C, the overview and the text differ on whether it is normative; the text, which says normative, was followed.
 
 <a id="2026-10-24の台帳見直し"></a>
 
 ## Ledger review of 2026-10-24
 
-The line which was registered in the test as not observable was corrected to observable without changing the meaning. The requirement ID and the source block are unchanged, so the registration line (12,319) is unchanged. The denominator identifier (SHA-256) has been updated because the requirement statement and the class have changed. The reference values are rewritten with reasons.
+Rows that had been registered in a form that tests cannot observe were changed to an observable form without changing their meaning. The requirement IDs and source blocks stayed the same, so the number of rows (12,319) did not change. Because the text and kind of requirements changed, the identifier of the denominator (SHA-256) was updated, and the baseline was rewritten with a reason.
 
-- 503 reserved-word rows: 248 rows from Annex B, 248 edition-specific reservation rows from 22.14.x, and 7 edition-set rows (6 VERSION-SET rows and NOCONFIG-BASE).
-  - A spelling's reserved status can be observed only by rejection when it is used as an unescaped identifier. Therefore, changed the kind from a positive case to a test of a standard violation (5.6).
-  - The keyword set when not writing `begin_keywords` is implementation dependent (22.14), so I write it as a refusal within the scope of the version specified.
-  - The latter part of the Annex B row (edition selection and escaped-identifier rules) overlaps existing 5.6.1 and 22.14 rows, so it remains assigned to those rows.
-  - The 22.14.9 row stating “1800-2017 and 1800-2023 add no new reserved words” is unchanged because it contains a condition that is difficult to observe.
-- 46 pending interpretation issues:
-  - The 27 argument was resolved as having a decisive basis within the standard. Supporting evidence consists of normative headers (Annexes I/K/M), API and syntax/table definitions, and formulas uniquely restorable consistently with text or other expressions defining the same concept.
-  - Rewrote resolved issues' requirement text using the adopted interpretations and completed 22 clauses.
-  - The judgement is made by the agent for analysis and another agent for verification attempts to refute it. This is not an official correction or interpretation of IEEE.
-  - At this point, kept 19 issues pending because normative statements materially conflict. The judgement of each argument at the time is left in [Interpretation and Re-examination Record](requirement-extraction-notes.en.md).
+- **503 rows on reserved words**: 248 rows of Annex B, 248 rows on the words reserved in each edition in 22.14.x, and 7 rows on the set of each edition (6 VERSION-SET rows and NOCONFIG-BASE).
+  - That a word "is reserved" can be observed only by its rejection when the spelling is used as an unescaped identifier. The kind was therefore changed from a positive case to a standard-violation test (5.6).
+  - The set of keywords without `begin_keywords` is implementation-dependent (22.14), so these rows are written as a rejection inside a region that names the edition.
+  - The second half of the Annex B rows (the rules for naming an edition and for escaped identifiers) overlaps existing rows of 5.6.1 and 22.14 and is left to those rows.
+  - The row of 22.14.9 that says "1800-2017 and 1800-2023 add no new reserved words" was not changed, because it contains a condition that is hard to observe.
+- **46 questions on interpretation hold**:
+  - 27 were judged to have decisive grounds inside the standard and were resolved. The grounds are normative headers (Annexes I/K/M), definitions of APIs, syntax and tables, and formulas that can be restored consistently with the text or with other expressions that define the same concept.
+  - The requirements of the resolved questions were rewritten with the adopted interpretations, and 22 clauses were completed.
+  - An analysis agent made each decision, and a separate verification agent tried to refute it. These are not official corrections or interpretations by IEEE.
+  - At this point, 19 questions where normative statements really conflict stayed on hold. The decision at the time on each question is kept in the [record of interpretations and re-examinations](requirement-extraction-notes.en.md).
 
 <a id="2026-10-28の分母レビュー"></a>
 
 ## The denominator review of 2026-10-28
 
-The interpretation of the remaining 19 argument and 21 line is resolved based on the basis of this article or the explicit policy choice. Consolidated the duplicate 21 row, restored the source of the block unit to the 89 row of the initial row, and accepted the 12,298 requirement as a denominator. Retain 3 rows with clause-level sources only. For the interpretation adopted, the duplicate candidates retained, and the limits of the citations, see [Denominator review](denominator-review-20261028.en.md).
+The interpretation of the remaining 19 questions (21 rows) was resolved from the grounds in the text or by an explicit choice of policy. 21 duplicate rows were merged, sources in blocks were restored for 89 of the initial rows, and the 12,298 requirements were approved as the denominator. Three rows are kept with a clause as their only source. The adopted interpretations, the possible duplicates that were kept and the limits of the sources are described in the [denominator review](denominator-review-20261028.en.md).
 
-The 100% above is the percentage of the document that has been checked and classified in each section and block. This is not a representation of the test coverage of all specification operations 100%.
+The 100% above is the share of the clauses and blocks of the standard that have been read and classified. It does not mean 100% test coverage of all behavior in the standard.
 
-The registration line contains the occurrences of the same requirement in separate sections, the verification items by condition, and the specific observation cases of the initial phase. The 12,319 row at the time of extraction was a provisional number of registrations. The validated denominator is 12,332 rows: the 12,298 rows left after duplicates were merged, plus the 34 rows from the splits of 2026-11-14 and 2026-11-15. The 12,214 rows in the additional extraction are all bidirectional to the source block. Of the initial 105 rows, 92 had only clause-level supporting sources; these were reviewed in the denominator review above.
+The rows include repeated occurrences of the same requirement in other clauses, verification items for separate conditions, and specific observation cases from the first phase. The 12,319 rows at the time of the extraction were a provisional count. The approved denominator is 12,332 rows: the 12,298 rows left after duplicates were merged, plus the 34 rows from the splits of 2026-11-14 and 2026-11-15. All of the 12,214 rows added by the extraction are linked with source blocks in both directions. Of the initial 105 rows, 92 had only a clause as their source; they were checked in the denominator review described above.
 
-`coverage/behaviors.json`'s `denominator_review.state` is `approved`. Merely reading every clause does not automatically approve the behavioral-coverage denominator for the entire standard. If a new interpretation issue arises, suspend mapping approval for that row and return the affected clause to `in_progress`. Display material review, denominator approval, test mappings, and verified execution separately.
+The `denominator_review.state` of `coverage/behaviors.json` is `approved`. Reading every clause does not by itself approve the denominator of the behavioral coverage of the whole standard. If a new interpretation hold arises, stop approving mappings for its row and return the clause to `in_progress`. The states of the source review, the approval of the denominator, the test mappings and the confirmed execution are shown separately.
 
-When requirement extraction finished, before further existing-test comparisons, 94 rows had test mappings and 85 rows had recorded passes for the current inputs. The unconfirmed match does not mean that the case does not exist in the existing test. This task does not add a test. See [Current design and execution coverage by environment](behavior-coverage-summary.en.md).
+When the extraction was finished, before more existing tests were matched, 94 rows had test mappings and 85 had recorded passes for the current inputs. An unconfirmed mapping does not mean that no existing test contains the case. This work added no tests. See the [current design coverage and confirmed execution by environment](behavior-coverage-summary.en.md).
 
 <a id="保存先と更新"></a>
 
 ## Where the results are kept, and how to update them
 
-- [Requirement ledger](../coverage/behaviors.json): stable ID, behavior, pass criteria, normative classification, sources, and test mappings.
-- [Source check](../coverage/requirement-audit.json): classification of all clauses/blocks, mappings to requirements, and figure/table review methods.
-- [Index of references](../coverage/requirement-source-index.json): The hash and physical page and row position of the original, each section, each block.
-- [Clause ledger](../coverage/standard-sections.json): normative/informative status, clause status, and review rationale.
-- [Interpretation and Re-examination Record](requirement-extraction-notes.en.md): Sources and influences of 46 argument, and guidance to the judgment of 2026-10-24 and 2026-10-28.
-- [Management procedures](../coverage/README.en.md): Test matching, evidence updating, and denominator management method.
+- [Requirement ledger](../coverage/behaviors.json): stable IDs, behavior, acceptance criteria, whether normative, sources and test mappings.
+- [Source audit](../coverage/requirement-audit.json): classification of all clauses and blocks, their mapping to requirements, and how figures and tables were checked.
+- [Source index](../coverage/requirement-source-index.json): hashes of the original, of each clause and of each block, with physical pages and line positions.
+- [Clause ledger](../coverage/standard-sections.json): normative or informative, the state of each clause and the grounds of the review.
+- [Record of interpretations and re-examinations](requirement-extraction-notes.en.md): sources and effects of the 46 questions, and a guide to the decisions of 2026-10-24 and 2026-10-28.
+- [Management procedure](../coverage/README.en.md): how to map tests, update evidence and manage the denominator.
 
-The original is `IEEE_Std_1800-2023_SystemVerilog.pdf` in a data directory outside the repository (default is `IEEE_1800-2023_SystemVerilog` next to the repository, changed by the environment variable `IEEE1800_SOURCE`). The PDF 1,354 pages are used as a reference for the location, and the cache of the specification text itself is not copied to the repository.
+The original is `IEEE_Std_1800-2023_SystemVerilog.pdf` in a source directory outside the repository (by default `IEEE_1800-2023_SystemVerilog` next to the repository; the environment variable `IEEE1800_SOURCE` changes it). Positions refer to the 1,354 pages of the PDF. No cache of the text of the standard is copied into the repository.
 
-Verify command:
+Commands for the check:
 
 ```sh
 python3 tools/behavior_coverage.py --check --require-source-reviewed \
@@ -74,4 +74,4 @@ python3 -m unittest discover -s tools -p 'test_behavior_coverage.py'
 python3 -m unittest discover -s tools -p 'test_requirement_audit.py'
 ```
 
-CI also requires all materials to be reviewed and uses baselines to detect removal of reviewed clauses. `--require-complete` requires all of interpretation, denominator approval, test mappings, and successful execution. The denominator and interpretation are approved, but the requirements for non-match and no record of pass results remain, so it will fail as intended at this time. The audit is a confirmation by AI, and the success of the mechanical inspection does not prove the correctness of the standard interpretation or the approval of an independent person.
+CI also requires that every clause has been reviewed, and uses the baseline to detect a change that drops a reviewed clause. `--require-complete` demands all of these: interpretations, denominator, test mappings and successful execution. The interpretations and the denominator are approved, but requirements without a mapping or a recorded pass remain, so it currently fails as intended. The audit was done by an AI. A successful mechanical check proves neither that the interpretation of the standard is correct nor that an independent person approved it.

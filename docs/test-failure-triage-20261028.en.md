@@ -4,35 +4,35 @@
 
 [English](test-failure-triage-20261028.en.md) / [日本語](test-failure-triage-20261028.md)
 
-> The following is the triage record before correction. Test-side issues #6–#12 and #15–#19 are
-> [46 tests correction](test-side-fixes-20261028.en.md) 13 and 14 are #.
-> [Fixed runner selection](runner-selection-20261028.en.md) is supported.
+> This is the triage record from before the corrections. Issues #6–#12 and #15–#19 on the test side were
+> handled in the [corrections of 46 tests](test-side-fixes-20261028.en.md), and #13 and #14 in the
+> [corrected runner selection](runner-selection-20261028.en.md).
 
-Scope: These are the 40 test-side cases among 176 failures from running 7,740 tests with kirimasim `a2420294`. 39 tests is confirmed, 1 tests is likely.
+Scope: the 40 test-side cases among the 176 failures of a run of 7,740 tests with kirimasim `a2420294`. 39 are confirmed and 1 is likely.
 
-- Suite: `b83d0ffd` ( 2026-10-28 )
+- Suite: `b83d0ffd` (2026-10-28)
 - Results: local run records (JSON, 7,740 tests, 462 failures)
 - Related: [Re-analysis of failures](https://github.com/kurochan001/kirimasim/blob/main/docs/history/kirimasim_failure_analysis_2026-10-28.md) and [Triage outside slang](https://github.com/kurochan001/kirimasim/blob/main/docs/history/kirimasim_nonslang_triage_2026-10-28.md) in kirimasim
 
-> This record is a record of judgment. The fixes are collected in `docs/test-side-fixes-20261028.md`, and
-> The test and expected values were corrected according to the paragraphs of the standard.
+> This page records the decisions. The fixes are collected in `docs/test-side-fixes-20261028.md`;
+> the tests and expected values were corrected on the basis of the clauses of the standard.
 
 <a id="1-issue-別の件数"></a>
 
 ## 1. Counts by issue
 
-| Issue |Content|Number of cases|
+| Issue |Content|Number of tests|
 |---:|---|---:|
-| #6 |Initial assignment of checker, always_comb internal declaration (5 tests)| 5 |
+| #6 |Assignment in an initial of a checker, declaration inside always_comb (5 tests)| 5 |
 | #7 |Deferred-assertion action is an assignment (3 tests)| 3 |
 | #8 |severity / `$fatal` / clocking regexes (5 tests)| 5 |
-| #9 |readmemh start/finish (1 tests)| 1 |
-| #10 |specparam / program signal / checker delay (3 tests)| 3 |
-| #15 |The syntax is contrary to the grammar ( 6 tests ).| 6 |
+| #9 |readmemh start/finish (1 test)| 1 |
+| #10 |specparam / program signal / delay inside a checker (3 tests)| 3 |
+| #15 |Syntax that violates the grammar (6 tests)| 6 |
 | #16 |Multiclock, unique, angle-bracket include, module inside interface, modport and use before declaration (7 tests)| 7 |
 | #17 |`$future_gclk`, `local`, virtual interface ports, `out`, and soft unions (6 tests)| 6 |
 | #18 |real / shortreal / event in array queries (3 tests)| 3 |
-| #19 |Use `1'b1[*]` for property (1 tests)| 1 |
+| #19 |`1'b1[*]` used in a property (1 test)| 1 |
 
 <a id="2-1-本ずつの記録"></a>
 
@@ -87,13 +87,13 @@ Scope: These are the 40 test-side cases among 176 failures from running 7,740 te
 
 - Expectation changes belong in a separate PR citing the standard clause and explaining why the current expectation violates it.
 - Do not mix fixes to the test design itself (checker initial, grammar, modport, etc.) with `src/` changes in the same PR.
-- Finalize the 1 likely tests (`ch17/test_checker_always_statement_kinds`) after rewriting their declarations into checker bodies.
-- Issue #13 (formal tests incorrectly run by simulation runners) and #14 (classification order in kirimasim) were addressed in [Fixed runner selection](runner-selection-20261028.en.md).
-- Addressed test-side #6–#12 and #15–#19 in [Test-side fixes](test-side-fixes-20261028.en.md).
+- Settle the one likely test (`ch17/test_checker_always_statement_kinds`) after rewriting it so that the declaration is in the checker body.
+- Issue #13 (formal tests incorrectly run by simulation runners) and #14 (classification order in kirimasim) were handled in the [corrected runner selection](runner-selection-20261028.en.md).
+- #6–#12 and #15–#19 on the test side were handled in the [test-side fixes](test-side-fixes-20261028.en.md).
 
 <a id="4-関連"></a>
 
 ## 4. Related
 
-- A draft candidate report to upstream slang is in `docs/notes/slang-*-issue-draft.md` of kirimasim. It has not yet been posted to the slang repository.
+- Drafts of possible reports to upstream slang are in `docs/notes/slang-*-issue-draft.md` of kirimasim. They have not been posted to the slang repository.
 - The 286 tests with “no `:expected_stdout:`” break down into 268 formal / 16 unsupported / 2 requiring test maintenance. Separate from these 40 tests.

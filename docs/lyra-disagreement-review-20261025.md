@@ -72,18 +72,18 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 | テスト | kirimasim | Lyra の結果 |
 | --- | --- | --- |
 | `ch11/test_conditional_real_shortreal_branch_promotion` | 不一致 |行1は'3.5 1.5 1.0 16777217.0 16777217.0'だが、期待値は'3.5 1.5 1.0 16777216.0 16777217.0'|
-| `ch16/test_deferred_assertion_default_error` | 不一致 |次に一致するメッセージがない：'(?i) \\ A(?![ \\ s \\ S]* test_deferred_assertion_default_error \\ .sv: 34 :)(?=[ \\ s \\ S]*error[^ \\ n]*…|
+| `ch16/test_deferred_assertion_default_error` | 不一致 | '(?i)\\A(?![\\s\\S]*test_deferred_assertion_default_error\\.sv:34:)(?=[\\s\\S]*error[^\\n]*… に一致するメッセージがない |
 | `ch18/test_disable_soft_direct_reference` | 未対応 |行1は'ok=1 x=2 y=7 size=3 n=3'だが、期待値は'ok=1 x=2 y=7 size=3 n=5'|
 | `ch18/test_rand_mode_array_element` | 未対応 |行3は'modes after a.rand_mode(0)=001'だが、期待値は'modes after a.rand_mode(0)=000'|
 | `ch18/test_soft_priority_layers` | 未対応 |行4は'container over held object: h1.v=3'だが、期待値は'container over held object: h1.v=7'|
 | `ch19/test_cg_bins_value_resolution` | 未対応 |行2は'p1=7 p2=3: cp1 0.00, cp2 0.00'だが、期待値は'p1=7 p2=3: cp1 50.00, cp2 50.00'|
 | `ch19/test_cg_coverpoint_type_resolution` | 未対応 |行1は'v=4: 50.00'だが、期待値は'v=4: 25.00'|
-| `ch19/test_cg_derived_option_override` | 未対応 |2号線は'derived: at_least 1, auto_bin_max 4, cp 0/4'時 予定は'de時 at_least 1 , auto_bin_max 4号線は1/4時|
+| `ch19/test_cg_derived_option_override` | 未対応 | 行2は'derived: at_least 1, auto_bin_max 4, cp 0/4'だが、期待値は'derived: at_least 1, auto_bin_max 4, cp 1/4… |
 | `ch19/test_cg_warned_bin_elements_removed` | 未対応 |行1は'u=2: cs 2/6, ct 0/1'だが、期待値は'u=2: cs 0/2, ct 0/1'|
 | `ch19/test_cg_zero_denominator_items` | 未対応 |行2は'cz: inst 100.00 (0/0), type 0.00'だが、期待値は'cz: inst 100.00 (0/0), type 100.00'|
 | `ch19/test_option_member_defaults` | 未対応 |行17は'  real_interval 1.00'だが、期待値は'  real_interval 0.25'|
-| `ch20/test_associative_array_query_functions` | 未対応 |診断の抜粋（原文）：line 1 is 'a4: left=0 right=15 low=2 high=9 increment=15 size=2' , expected ' a4 : left = 0 right = 15 low = 2 high = 9 i…|
-| `ch23/test_empty_named_connection_ignores_default` | 未対応 |行1は"omitted: 0111, .q(): xxxx, .q(4'h3): 0011, ordered and em..."で、期待値は" omitted: 0111, .q(): zzzz,…です。|
+| `ch20/test_associative_array_query_functions` | 未対応 | 行1は'a4: left=0 right=15 low=2 high=9 increment=15 size=2'だが、期待値は'a4: left=0 right=15 low=2 high=9 i… |
+| `ch23/test_empty_named_connection_ignores_default` | 未対応 | 行1は"omitted: 0111, .q(): xxxx, .q(4'h3): 0011, ordered and em..."だが、期待値は"omitted: 0111, .q(): zzzz,… |
 | `ch25/test_interface_specify_terminal` | 未対応 |行1は't=12: o=1'だが、期待値は't=12: o=0'|
 | `ch31/test_timing_check_conditions_timestamps_and_notifiers` | 未対応 |行1は't=16 setup=0 hold=0 z=z'だが、期待値は't=16 setup=1 hold=1 z=z'|
 | `ch31/test_timing_condition_forms_x_lsb` | 未対応 |行1は'en:'だが、期待値は'en: 20'|
@@ -91,10 +91,10 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 | `ch31/test_timing_edge_control_specifier` | 未対応 |行1は'edge[01] notifier:'だが、期待値は'edge[01] notifier: 40:1'|
 | `ch31/test_timing_edge_descriptors_all` | 未対応 |行1は'edge[01]:'だが、期待値は'edge[01]: 11'|
 | `ch31/test_timing_fullskew_event_based` | 未対応 |行1は'timer-based:'だが、期待値は'timer-based: 15 48'|
-| `ch31/test_timing_nochange` | 未対応 |行1は'd inside: offsets 0 and 0: 0, offsets 2 and -1: 0'で、期待値は' d inside: offsets 0 and 0: 1, offsets…です。|
-| `ch31/test_timing_nochange_offset_directions` | 未対応 |診断の抜粋（原文）：line 1 is 'd at 25: (0,0) 0 (0,2) 0 (-2,0) 0 (2,0) 0 (0,-2) 0' , expected 'd at 25 : ( 0,0 ) 1 ( 0,2 ) 1 ( -2,0 ) 1 ( 2 …|
+| `ch31/test_timing_nochange` | 未対応 | 行1は'd inside: offsets 0 and 0: 0, offsets 2 and -1: 0'だが、期待値は'd inside: offsets 0 and 0: 1, offsets… |
+| `ch31/test_timing_nochange_offset_directions` | 未対応 | 行1は'd at 25: (0,0) 0 (0,2) 0 (-2,0) 0 (2,0) 0 (0,-2) 0'だが、期待値は'd at 25: (0,0) 1 (0,2) 1 (-2,0) 1 (2… |
 | `ch31/test_timing_nochange_window_endpoints` | 未対応 |行1は'end: n1=0 n2=0'だが、期待値は'15: n1=1'|
-| `ch31/test_timing_notifier_x_and_z` | 未対応 |行2は'after the first violation: nx known:  no, nz=z'で、期待値は' after the first violation: nx known: yes…です。|
+| `ch31/test_timing_notifier_x_and_z` | 未対応 | 行2は'after the first violation: nx known:  no, nz=z'だが、期待値は'after the first violation: nx known: yes… |
 | `ch31/test_timing_recovery_removal_recrem` | 未対応 |行1は'$recovery:'だが、期待値は'$recovery: 12 90'|
 | `ch31/test_timing_recrem_all_arguments` | 未対応 |行1は'42: rst_n=0 drst=z clk=1 dclk=z'だが、期待値は'42: rst_n=0 drst=0 clk=1 dclk=1'|
 | `ch31/test_timing_recrem_windows` | 未対応 |行1が欠落している。期待値は'10: n=1'|
@@ -113,7 +113,7 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 | `ch31/test_timing_width_period_notifier` | 未対応 |行1が欠落している。期待値は'23: width notifier=1 period notifier=0'|
 | `ch31/test_timing_width_threshold_limit_edges` | 未対応 |行1は'$width limit 5 threshold 2:'だが、期待値は'$width limit 5 threshold 2: 33 44'|
 | `ch31/test_timing_window_endpoints_zero_limits` | 未対応 |行1は'$setup limit 3:'だが、期待値は'$setup limit 3: 30'|
-| `ch33/test_config_binding_descends_through_children` | 不一致 |行2は'test_config_binding_descends_through_children.m2.u_leaf: ...'で、期待値は' test_config_binding_descen…です。|
+| `ch33/test_config_binding_descends_through_children` | 不一致 | 行2は'test_config_binding_descends_through_children.m2.u_leaf: ...'だが、期待値は'test_config_binding_descen… |
 | `ch33/test_config_cell_parameter` | 不一致 |行1は'u1=1 u2=1'だが、期待値は'u1=5 u2=5'|
 | `ch33/test_config_defparam_precedence` | 合格 |行1は'm.P=5 m.c.Q=6'だが、期待値は'm.P=9 m.c.Q=6'|
 | `ch33/test_config_design_top` | 合格 |行1は'cfg_stray elaborated'だが、期待値は'top: test_config_design_top'|
@@ -121,7 +121,7 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 | `ch33/test_config_hierarchical` | 不一致 |行1は'm1 leaf: aa, m2 leaf: aa'だが、期待値は'm1 leaf: aa, m2 leaf: bb'|
 | `ch33/test_config_instance_deep_path` | 合格 |行1は'm1.leaf=aa m2.leaf=aa leaf=aa'だが、期待値は'm1.leaf=aa m2.leaf=bb leaf=aa'|
 | `ch33/test_config_instance_use` | 合格 |行1は'u1=aa u2=aa'だが、期待値は'u1=aa u2=bb'|
-| `ch33/test_config_library_binding_format` | 合格 |行3は'test_config_library_binding_format.u2.show: work.cfg_lib_a'で、期待値は' test_config_library_binding_…です。|
+| `ch33/test_config_library_binding_format` | 合格 | 行3は'test_config_library_binding_format.u2.show: work.cfg_lib_a'だが、期待値は'test_config_library_binding_… |
 | `ch33/test_config_parameter_override` | 合格 |行1は'WIDTH=16'だが、期待値は'WIDTH=32'|
 | `ch33/test_config_use_config_suffix` | 不一致 |行1は'm1 leaf: aa, m2 leaf: aa'だが、期待値は'm1 leaf: aa, m2 leaf: bb'|
 | `ch33/test_config_use_without_library` | 合格 |行1は'u1=aa u2=aa u3=cc'だが、期待値は'u1=aa u2=bb u3=dd'|
@@ -134,8 +134,8 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 | `ch6/test_string_functions_comprehensive` | 合格 |行36は'  FAIL: "-456".atoi() = -456 (expected 0)'だが、期待値は'  PASS: "-456".atoi() = 0'|
 | `ch6/test_string_ops_edge_cases` | 合格 |行16は'Test 16 FAIL: atoi of "-100" = -100 (expected 0)'だが、期待値は'Test 16 PASS: atoi of "-100" = 0'|
 | `ch7/test_assoc_array_unknown_index` | 未対応 |行1は"aa[3'bzzz] = a8"だが、期待値は"aa[3'bzzz] = xx"|
-| `ch7/test_assoc_invalid_write_reports_diagnostic` | 未対応 |'(?i:\\bwarn(?:ing)?\\b\|%Warning-)' にマッチするメッセージはありません|
-| `ch7/test_assoc_missing_read_reports_diagnostic` | 未対応 |'(?i:\\bwarn(?:ing)?\\b\|%Warning-)' にマッチするメッセージはありません|
+| `ch7/test_assoc_invalid_write_reports_diagnostic` | 未対応 | '(?i:\\bwarn(?:ing)?\\b\|%Warning-)' に一致するメッセージがない |
+| `ch7/test_assoc_missing_read_reports_diagnostic` | 未対応 | '(?i:\\bwarn(?:ing)?\\b\|%Warning-)' に一致するメッセージがない |
 
 <a id="rejects-standard-compliant-code-28-tests"></a>
 
@@ -153,22 +153,22 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 | `ch16/test_untyped_formal_arguments` | 未対応 |アサーション項目構文のポート宣言が必要|
 | `ch17/test_checker_context_inference` | 未対応 |この文脈には推論クロックがない|
 | `ch17/test_checker_package_context` | 未対応 |この文脈には推論クロックがない|
-| `ch19/test_cg_inheritance_args_and_cross` | 不一致 |'vf' の再定義 [-Wredefinition]|
-| `ch21/test_evcd_dumpports_files_defaults_and_control_scope` | 不一致 |'logic[472:1]'から 'string'への暗黙の変換はありません;明示的な型変換は存在する。キャストを忘れていないか？|
-| `ch21/test_evcd_dumpportslimit_named_by_variables` | 不一致 |'logic[400:1]'から 'string'への暗黙の変換はありません;明示的な型変換は存在する。キャストを忘れていないか？|
+| `ch19/test_cg_inheritance_args_and_cross` | 不一致 | 'vf'の再定義 [-Wredefinition] |
+| `ch21/test_evcd_dumpports_files_defaults_and_control_scope` | 不一致 | 'logic[472:1]'から'string'への暗黙の変換はない。明示的な変換は存在する。キャストを忘れていないか？ |
+| `ch21/test_evcd_dumpportslimit_named_by_variables` | 不一致 | 'logic[400:1]'から'string'への暗黙の変換はない。明示的な変換は存在する。キャストを忘れていないか？ |
 | `ch23/test_interconnect_primitive_broadcast_input` | 不一致 |netポート接続の外でinterconnect net 'connection'を参照できない|
 | `ch23/test_interconnect_primitive_terminal` | 不一致 |netポート接続の外でinterconnect net 't'を参照できない|
 | `ch25/test_interface_abstract_methods_and_broadcast` | 不一致 |modport 'am_bus.caller'を介して'value'にアクセスできない|
-| `ch32/test_sdf_mtm_spec` | 未対応 |空の引数は許可されていません|
-| `ch32/test_sdf_scale_factors` | 未対応 |空の引数は許可されていません|
-| `ch32/test_sdf_scale_type_members` | 未対応 |空の引数は許可されていません|
-| `ch35/test_dpi_canonical_partsel_get_keeps_bits` | 未対応 |プログラムのリンクが失敗しました|
+| `ch32/test_sdf_mtm_spec` | 未対応 | 空の引数は許されない |
+| `ch32/test_sdf_scale_factors` | 未対応 | 空の引数は許されない |
+| `ch32/test_sdf_scale_type_members` | 未対応 | 空の引数は許されない |
+| `ch35/test_dpi_canonical_partsel_get_keeps_bits` | 未対応 | プログラムのリンクに失敗した |
 | `ch35/test_dpi_dynamic_array_actual` | 未対応 |'int$[$]'型の値を'int$[]'型に代入できない|
 | `ch6/test_interconnect_net_alias` | 未対応 |netポート接続の外でinterconnect net 'src'を参照できない|
 | `ch6/test_nettype_alias_resolution_and_empty_drivers` | 不一致 |ポートのユーザー定義nettype 'voltage'は、接続先の'alias_two'と一致しない|
 | `ch6/test_nettype_rename_matches` | 不一致 |ポートのユーザー定義nettype 'volt_net'は、接続先の'volt_alias'と一致しない|
-| `ch6/test_nettype_resolution` | 不一致 |ユーザ定義のネットタイプのネットにフォースとリリースは適用できません|
-| `ch6/test_user_nettype_resolution_forms` | 不一致 |net 'arr' はユーザ定義の nettype で部分的にドライブできません|
+| `ch6/test_nettype_resolution` | 不一致 | ユーザー定義nettypeのネットには、forceとreleaseを適用できない |
+| `ch6/test_user_nettype_resolution_forms` | 不一致 | ユーザー定義nettypeのネット'arr'は、部分的に駆動できない |
 | `ch7/test_assoc_narrow_prev_next_overflow` | 不一致 |'bit[7:0]'型の引数を、等価でない型'int'の'ref'ポートに接続している|
 | `ch7/test_assoc_traversal_narrow_index` | 不一致 |'bit[7:0]'型の引数を、等価でない型'int'の'ref'ポートに接続している|
 
@@ -271,15 +271,15 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 
 | テスト | kirimasim | Lyra の結果 |
 | --- | --- | --- |
-| `ch11/test_equality_class_interface_chandle_handles` | 未対応 |エラー：内部エラー：FoldIntegral：整数型の値がないにもかかわらず整数型演算wildcard_equalが構築されている…|
-| `ch16/test_recursive_properties` | 未対応 |エラー：内部エラー：LowerPropertyExpr：フロントエンドが、h…ではなく不正なアサーション式を報告する|
-| `ch18/test_unique_array_slice_single` | 未対応 |エラー: 内部エラー: アクセスパス: 要素とコンポーネントのみが参照で渡せます (LRM 13.5.2 ) 、 a...|
-| `ch19/test_cg_cross_with_expression` | 未対応 |エラー：内部エラー：ProcessLowerer::DeclareProceduralVar：手続き変数のシンボルが既に対応付けられている（単位…|
-| `ch19/test_cg_option_levels_readback` | 未対応 |エラー：内部エラー：mir verify：単位'test_cg_option_levels_readback'のクラス'cg'の'__declare_type'、as…|
+| `ch11/test_equality_class_interface_chandle_handles` | 未対応 | error: internal error: FoldIntegral: the integral operation wildcard_equal is built over no integral value whe… |
+| `ch16/test_recursive_properties` | 未対応 | error: internal error: LowerPropertyExpr: the front end reports a malformed assertion expression rather than h… |
+| `ch18/test_unique_array_slice_single` | 未対応 | error: internal error: access path: only an element and a component may be passed by reference (LRM 13.5.2), a… |
+| `ch19/test_cg_cross_with_expression` | 未対応 | error: internal error: ProcessLowerer::DeclareProceduralVar: procedural variable symbol already mapped (in uni… |
+| `ch19/test_cg_option_levels_readback` | 未対応 | error: internal error: mir verify: '__declare_type' of class 'cg' in unit 'test_cg_option_levels_readback', as… |
 | `ch29/test_udp_instance_array_delays` | 合格 |クラッシュ（シグナル11）|
 | `ch29/test_udp_instance_strength_and_array_range` | 未対応 |クラッシュ（シグナル11）|
-| `ch3/test_name_spaces` | 合格 |エラー: 内部エラー: hir::DesignElementOf: インスタンス化されるユニットは設計要素です（ユニット' test_na…）。|
-| `ch35/test_dpi_context_scope_of_declaration` | 未対応 |エラー: 内部エラー: AST- \> HIR コール: この DPI インポートを宣言するスコープは現在のスコープスタックにありません (i...|
+| `ch3/test_name_spaces` | 合格 | error: internal error: hir::DesignElementOf: a unit that is instantiated is a design element (in unit 'test_na… |
+| `ch35/test_dpi_context_scope_of_declaration` | 未対応 | error: internal error: AST->HIR call: the scope declaring this DPI import is not on the current scope stack (i… |
 | `ch8/test_super_new_default` | 未対応 |クラッシュ（シグナル11）|
 
 <a id="illegal-code-rejected-at-a-different-location-5-tests"></a>
@@ -288,8 +288,8 @@ config の12本は Lyra が config を、タイミングチェックの28本は 
 
 | テスト | kirimasim | Lyra の結果 |
 | --- | --- | --- |
-| `ch16/test_illegal_property_instance_flattened_not_legal` | 不一致 |'test_illegal_property_instance_flattened_not_legal\\.sv:30:' にマッチするエラーはありません;1つ目は../..27:5: エラー...|
-| `ch16/test_illegal_recursive_property_negated` | 不一致 |'test_illegal_recursive_property_negated\\.sv:32:' にマッチするエラーはありません;1つ目は../..29:33：エラー：recursiv…|
-| `ch16/test_illegal_sequence_local_output_unassigned` | 不一致 |'test_illegal_sequence_local_output_unassigned\\.sv:(29\|34):' にマッチするエラーはありません;1つ目は../..28:37 : エラー...|
-| `ch25/test_illegal_modport_prototype_argument_count` | 不一致 |'test_illegal_modport_prototype_argument_count\\.sv:30:' にマッチするエラーはありません;1つ目は../..26:16：エラー：de…|
-| `ch25/test_illegal_modport_prototype_type_not_matching` | 不一致 |'test_illegal_modport_prototype_type_not_matching\\.sv:31:' にマッチするエラーはありません;1つ目は../..27:32: エラー:...|
+| `ch16/test_illegal_property_instance_flattened_not_legal` | 不一致 | 'test_illegal_property_instance_flattened_not_legal\\.sv:30:' に一致するエラーがない。最初のエラーは ../..27:5: error… |
+| `ch16/test_illegal_recursive_property_negated` | 不一致 | 'test_illegal_recursive_property_negated\\.sv:32:' に一致するエラーがない。最初のエラーは ../..29:33: error: recursiv… |
+| `ch16/test_illegal_sequence_local_output_unassigned` | 不一致 | 'test_illegal_sequence_local_output_unassigned\\.sv:(29\|34):' に一致するエラーがない。最初のエラーは ../..28:37: err… |
+| `ch25/test_illegal_modport_prototype_argument_count` | 不一致 | 'test_illegal_modport_prototype_argument_count\\.sv:30:' に一致するエラーがない。最初のエラーは ../..26:16: error: de… |
+| `ch25/test_illegal_modport_prototype_type_not_matching` | 不一致 | 'test_illegal_modport_prototype_type_not_matching\\.sv:31:' に一致するエラーがない。最初のエラーは ../..27:32: error:… |

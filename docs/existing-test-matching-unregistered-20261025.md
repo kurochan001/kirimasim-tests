@@ -86,7 +86,7 @@
 | 5.8 `TIME-NUMERIC-FORM` | [test_time_literal_units_and_fraction](../tests/ch5/test_time_literal_units_and_fraction.sv) | `fs/ps/ns/us/ms/s`の6単位と固定小数点`3.5ns` |iverilog + verilator|
 | 11.4.6 `RIGHT-ONLY-WILDCARD` | [test_wildcard_lhs_unknown](../tests/ch11/test_wildcard_lhs_unknown.sv) | LHSのx/z（非ワイルド）、RHSの`?`/x/zがLHSの0/1/x/zに一致、既知不一致による0確定 |iverilog|
 | 20.7 `DIMENSION-NUMBERING`、`PREDEFINED-INTEGER-DIMENSION`、`DIMENSIONS`、`UNPACKED-DIMENSIONS` | [test_array_query_functions](../tests/ch20/test_array_query_functions.sv) | 4次元配列の次元番号、typedef展開、整数型の単一packed次元、packed/unpacked/動的/string/realの次元数 |verilator|
-| 20.7 `ARRAY-QUERY-SYNTAX`、`CONSTANT-ARRAY-QUERY`、`INCREMENT`、`RIGHT-BOUND`、`INVALID-DIMENSION` | [test_array_query_types_and_invalid](../tests/ch20/test_array_query_types_and_invalid.sv) | 型引数、定数式、空キュー/動的配列の-1、無効次元の全x |スペック|
+| 20.7 `ARRAY-QUERY-SYNTAX`、`CONSTANT-ARRAY-QUERY`、`INCREMENT`、`RIGHT-BOUND`、`INVALID-DIMENSION` | [test_array_query_types_and_invalid](../tests/ch20/test_array_query_types_and_invalid.sv) | 型引数、定数式、空キュー/動的配列の-1、無効次元の全x | spec |
 
 - **5.6.1**：Icarus 13.0は1文字名`\#`を特別な名前として誤解析するため、`#`は`\a#b`の内部で刺激しています。他の93文字は単独名で宣言し、文字コードを連結表示して1文字ずつ解決を確認します。
 - **5.7.1**：既存テストは`'0`/`'1`だけだったため、`'x`/`'z`と33/65ビットの文脈、自己決定幅1を追加しました。

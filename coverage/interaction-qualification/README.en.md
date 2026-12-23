@@ -4,7 +4,7 @@
 
 [English](README.en.md) / [日本語](README.md)
 
-This directory stores records of fixed-version verification-source selection, independent recalculation, minimal examples, fault injection, and build-version checks. See [ `interaction-results/` ](../interaction-results/) for regression runs matching the current inputs and [Interaction verification report](../../docs/interaction-coverage.en.md) for qualification status. The number of normal and fault conditions of the auxiliary evidence is not added to the number of suites that pass and the requirement coverage. The record of the input hash that has become old is kept as a history, and the re-verification is recorded separately without being written over to the new hash. The "latest" build is the one at the time of verification of each record. Please check the commit and the time.
+This directory keeps the records of selecting confirmation sources among the pinned releases, independent recalculation, minimal examples, fault injection and builds. For regression runs with the current inputs, see [`interaction-results/`](../interaction-results/); for what has been fulfilled, see the [interaction verification report](../../docs/interaction-coverage.en.md). The numbers of normal and fault conditions in this auxiliary evidence are not added to the passes of the suite or to the requirement coverage. A record whose input hash is out of date stays as history: it is not rewritten to the new hash, and a new check is recorded separately. "Latest" build means the latest at the time of each record, so check its commit and date.
 
 <a id="current-evidence-checkpoint"></a>
 
@@ -57,107 +57,107 @@ Original failures and introduction-time uncommitted-build records below remain h
 
 ## Choosing which fixed release confirms a result
 
-`20261029-query/` is a JSON with pre-confirm and re-execution in Icarus Verilog 13.0. The first run executed 132 cases for the additional 3 models; the following 5 runs executed 60 cases for the bit-vector-function model. The match counts for these 60 cases are 54, 52, 55, 56, 53, and 54, respectively; 51 cases matched in all 6 runs. Results varied for 9 concatenation/replication-expression cases wider than 64 whose argument width is not a multiple of 32.
+`20261029-query/` contains the JSON of a preliminary check and reruns with Icarus Verilog 13.0. The first run executed the 132 cases of three additional models, and the next five runs the 60 cases of the bit-vector function model. The numbers of matches among these 60 cases were 54, 52, 55, 56, 53 and 54 in order; 51 cases matched in all six runs. The results varied for 9 cases of concatenation or replication wider than 64 bits whose argument width is not a multiple of 32.
 
-Do not register the Oracle of Icarus on this 9 item. The 2 value case that matches both seeds of Verilator is verified by Verilator, and the rest is maintained as the expected value based on the specification. It is not a record to exclude from the denominator of the model or to relax the expected value.
+No Icarus oracle is registered for these 9 cases. The 2-state cases that matched with both seeds of Verilator use Verilator as their confirmation source, and the others keep the expected value based on the standard. This record is not a reason to remove cases from the denominator of the model or to relax expected values.
 
-Later, in [Ubuntu 24.04 environment for Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/40893253924), `$countones` differences also appeared in 12 cases that had matched in the local 6 runs. [Failed line excerpt](20261029-query-linux-check.log) is saved with the commit and job URL from that time. The argument widths of the 12 added cases are 2, 33, and 34 bits. Together with the preceding 9 cases, no Icarus oracle is registered for the 21 cases whose argument width after concatenation/replication is not a multiple of 32. Mark the remaining 39 cases as verified with Icarus. The 12 item is classified as a 4 value case and is excluded from the verification object of Verilator. Do not relabel it as verified with Verilator; retain standard-only status.
+Later, in the [Ubuntu 24.04 environment of Check](https://github.com/kurochan001/kirimasim-tests/actions/runs/40893253924), `$countones` also differed in 12 cases that had matched in the six local runs. An [excerpt of the failing lines](20261029-query-linux-check.log) is saved with the commit and the URL of the job. The argument widths of these 12 cases are 2, 33 and 34 bits. Together with the earlier 9, no Icarus oracle is registered for the 21 cases whose argument width after concatenation or replication is not a multiple of 32. The remaining 39 cases count as confirmed with Icarus. The 12 cases are classified as 4-state and are not checked with Verilator. They are not relabeled as confirmed with Verilator and stay standard-only.
 
-JSON preserves the input hash before adding the oracle metadata and the difference comment. Do not use for current run coverage. Rerun against the current source and save the results separately in [ `interaction-results/` ](../interaction-results/). Do not overwrite the hash of JSON to the current value.
+The JSON keeps the input hashes from before the oracle metadata and the comments about the differences were added. It is not used for the current execution coverage. Results for the current sources are made by a new run and saved separately in [`interaction-results/`](../interaction-results/). Do not rewrite the hashes of the old JSON to the current values.
 
 <a id="複合シフト代入の確認"></a>
 
 ## Checking compound shift assignments
 
-[ `20261030-compound-shift.json` ](20261030-compound-shift.json) stores the upstream commit of kirimasim checked at execution start, binary fingerprints before/after the build, independent expected-value checks, fault injection evaluating the left-hand-side index 2 times, and detailed output for both seeds of 2 Verilator part-select cases. The source of the fault injection is not adopted for the regression test, but for the detection confirmation. This file will not be added to your current pass score. Rerun the check if the input changes.
+[`20261030-compound-shift.json`](20261030-compound-shift.json) contains the upstream commit of kirimasim confirmed at the start of the run, the fingerprints of the binary before and after the build, the independent comparison method for the expected values, a fault injection that evaluates the index on the left-hand side twice, and the detailed output of two part-select cases of Verilator with both seeds. The source of the fault injection only confirms detection and is not used as a regression test. Do not add this file to the current number of passes. Repeat the check if the inputs change.
 
 <a id="集合所属判定の確認"></a>
 
 ## Checking set membership
 
-[ `20261030-inside.json` ](20261030-inside.json) contains evidence of the kirimasim build version and binary fingerprint checked immediately before execution, a 2/3-bit minimal example comparing arrays/individual enumeration/direct comparison, bit / logic and signedness controls, and fault injection that reads only the first individually enumerated element. The implementation inconsistency and the inspector fault detection are saved separately and are not added to the normal execution coverage. The current regression result is `interaction-results/cross27-*.json`.
+[`20261030-inside.json`](20261030-inside.json) is evidence of the build and binary fingerprint of kirimasim confirmed just before the run, a minimal 2/3-bit example that compares an array, individual enumeration and direct comparison, control conditions for bit/logic and signedness, and a fault injection that reads only the first element of the individual enumeration. The mismatch of the implementation and the detection of a fault by the checker are saved separately and are not added to the ordinary execution coverage. The current regression results are `interaction-results/cross27-*.json`.
 
-[ `20261030-inside-fc4cc356.json` ](20261030-inside-fc4cc356.json) is a re-verification of the same day. The binary fingerprint of the build of the upstream main `fc4cc356` verified just before execution, the rerun of the 2 minimum instance above, the additional minimum instance with the value and number of elements changed on the left, the same comparison evaluated as a constant, the output of the kirimasim of the handwritten test [ `test_inside_array_set_mixed_sign_width` ](../../tests/ch11/test_inside_array_set_mixed_sign_width.sv) and the output in the seed 1 and 73 of the Verilator 5.052 are saved. In the additional minimal examples, array-form results shift in opposite directions for left-hand sides `111` and `011`, showing that the array's signed elements are sign-extended for comparison. The comparison evaluated as a constant is as expected.
+[`20261030-inside-fc4cc356.json`](20261030-inside-fc4cc356.json) is a second check on the same day. It contains the build and binary fingerprint of upstream main `fc4cc356` confirmed just before the run, a rerun of the two minimal examples above, additional minimal examples with other values on the left and other numbers of elements, the same comparison evaluated as a constant, and the output of the handwritten test [`test_inside_array_set_mixed_sign_width`](../../tests/ch11/test_inside_array_set_mixed_sign_width.sv) with kirimasim and with seeds 1 and 73 of Verilator 5.052. In the additional examples, the result of the array form is wrong in opposite directions for `111` and `011` on the left, which shows that the signed elements of the array are sign-extended for the comparison. The comparison evaluated as a constant gives the expected value.
 
 <a id="範囲指定の確認"></a>
 
 ## Checking range specifications
 
-[ `20261030-range.json` ](20261030-range.json) is the verification record of `membership_range@1`. The binary fingerprint of the build of the upstream main `f303beca`, which was verified just before execution, the independent expected value comparison method, a small example of the range with `$` as the endpoint, and the output in the seed 1 and 73 of the kirimasim and Verilator 5.052 are saved. kirimasim is as expected, while Verilator is the same result but different from the expected value for both seeds. The number of cases of output changes is also recorded for the 7 type of fault injections, which replaced one rule of the reference model by an error one by one. The fault injection is for the detection power verification, and it is not added to the normal suite or execution coverage. The current regression result is `interaction-results/cross28-*.json`.
+[`20261030-range.json`](20261030-range.json) is the confirmation record of `membership_range@1`. It contains the build and binary fingerprint of upstream main `f303beca` confirmed just before the run, the independent comparison method for the expected values, a small example of a range with `$` as an endpoint, and its output with kirimasim and with seeds 1 and 73 of Verilator 5.052. kirimasim gives the expected values; Verilator gives the same result with both seeds, and it differs from the expected value. For seven fault injections, each replacing one rule of the reference model with a wrong one, the number of cases whose output changes is recorded too. The fault injections confirm the power of detection and are not added to the ordinary suite or the execution coverage. The current regression results are `interaction-results/cross28-*.json`.
 
 <a id="case-insideの確認"></a>
 
 ## Checking case inside
 
-[ `20261030-case-inside.json` ](20261030-case-inside.json) is the verification record of `case_inside_selection@1`. Stores the build version/binary fingerprint of upstream main `f303beca` checked immediately before execution, independent expected-value checks, a 2/3-bit minimal example comparing a signed-array item with an equal-valued item and its kirimasim output, kirimasim output from the mismatching generated test, and the minimal example's build failure with Verilator 5.052. The number of cases where the observation changes is also recorded for the 7 type of fault injections which replaced the rules of the reference model one by one with errors. The fault injection is for the detection power verification, and it is not added to the normal suite or execution coverage. The current regression result is `interaction-results/cross29-*.json`.
+[`20261030-case-inside.json`](20261030-case-inside.json) is the confirmation record of `case_inside_selection@1`. It contains the build and binary fingerprint of upstream main `f303beca` confirmed just before the run, the independent comparison method for the expected values, a minimal 2/3-bit example that compares an item of a signed array with an item of the same value and its output with kirimasim, the output of kirimasim for the generated tests that did not match, and the fact that the minimal example could not be built with Verilator 5.052. For seven fault injections, each replacing one rule of the reference model with a wrong one, the number of cases whose observation changes is recorded too. The fault injections confirm the power of detection and are not added to the ordinary suite or the execution coverage. The current regression results are `interaction-results/cross29-*.json`.
 
 <a id="イベントorとiffの確認"></a>
 
 ## Checking event OR and iff
 
-[ `20261031-event-iff.json` ](20261031-event-iff.json) is the verification record of `event_or_iff@1`. On kirimasim `17b7192b4f05`, whose version was checked against upstream main, all 4 selected lines agreed; all 7 error types were detected through output differences: confusing conditions, incorrectly conditioning both terms, omitting the right term, waking on a condition, rejecting a mix of known 1 and X, omitting repeated named-event triggers, and making NBA immediate. The original generator, the verification tool, the fingerprint of the SV and the expected values, each change and the judgement are saved. The fault injection is not added to the number of items and the execution coverage of the normal suite.
+[`20261031-event-iff.json`](20261031-event-iff.json) is the confirmation record of `event_or_iff@1`. With kirimasim `17b7192b4f05`, whose version was compared with upstream main, all 4 selected rows matched. All seven kinds of mistakes were detected as differences of the output: mixing up the conditions, applying a condition to both terms, dropping the right-hand term, waking up on a condition, rejecting a mix of known 1 and X, dropping a repeated trigger of a named event, and making the NBA immediate. The original generator, the checking tool, the fingerprints of the generated SV and expected values, and each change with its verdict are saved. Fault injections are not added to the number of tests of the ordinary suite or to the execution coverage.
 
-Immediately before rechecking, fetch/build the latest upstream and confirm version agreement, then run as follows. Please specify a new filename without overwriting the past evidence.
+To check again, fetch and build the latest upstream just before the run, confirm that the versions agree, and run the following. Specify a new file name and do not overwrite earlier evidence.
 
 ```sh
 python3 tools/qualify_event_iff.py --kirimasim BIN --commit VERIFIED_COMMIT \
   --json coverage/interaction-qualification/NEW-event-iff.json
 ```
 
-The common save executions are `interaction-results/cross30-kirimasim-17b7192b.json` and `interaction-results/event-or-iff-20261031-*.json`.
+The ordinary saved runs are `interaction-results/cross30-kirimasim-17b7192b.json` and `interaction-results/event-or-iff-20261031-*.json`.
 
 <a id="キュー要素の参照の確認"></a>
 
 ## Checking references to queue elements
 
-[ `20261031-queue-ref.json` ](20261031-queue-ref.json) is the verification record of `queue_element_reference@1`. With kirimasim `29ad73153518` whose build was checked against upstream main, 4 selected positive controls matched, and 8 fault types were detected: selecting the wrong element, passing by value, replacing a method with whole-object assignment, omitting writes, incorrectly retaining references after whole-object assignment, writing from a deleted reference into the current queue, omitting capacity limits, and converting logic input to bit. Syntax errors, non-supported, and abnormal termination are not counted as fault detection. Saves build and binary, generator, verification tool, SV and expected value fingerprint, changes and judgements. The fault injection is not added to the normal execution coverage.
+[`20261031-queue-ref.json`](20261031-queue-ref.json) is the confirmation record of `queue_element_reference@1`. With kirimasim `29ad73153518`, whose build was compared with upstream main, the 4 selected positive controls matched, and eight kinds of mistakes were detected: selecting the wrong element, passing by value, replacing a method with an assignment of the whole queue, dropping a write, wrongly keeping a reference after an assignment of the whole queue, writing through a deleted reference into the current queue, dropping the capacity limit, and turning a logic input into bit. Syntax errors, unsupported features and abnormal termination do not count as detected faults. The build and the binary, the generator, the checking tool, the fingerprints of the SV and expected values, and the changes with their verdicts are saved. Fault injections are not added to the ordinary execution coverage.
 
-After you get the latest upstream and build and compare the versions, you can specify a new save location and run again.
+After fetching and building the latest upstream and comparing the versions, this can be run again with a new output file.
 
 ```sh
 python3 tools/qualify_queue_ref.py --kirimasim BIN --commit VERIFIED_COMMIT \
   --json coverage/interaction-qualification/NEW-queue-ref.json
 ```
 
-The common save executions are `interaction-results/cross31-kirimasim-29ad7315.json` and `interaction-results/queue-ref-20261031-*.json`. [ `20261031-queue-ref-verilator.json` ](20261031-queue-ref-verilator.json) records a rerun of the fixed version with identical options for 1 bounded-concatenation assignment cases that the normal runner recorded as producing no output. The build was successful and both seeds ended with SIGBUS. The source code has not been checked.
+The ordinary saved runs are `interaction-results/cross31-kirimasim-29ad7315.json` and `interaction-results/queue-ref-20261031-*.json`. [`20261031-queue-ref-verilator.json`](20261031-queue-ref-verilator.json) records a rerun of the pinned release with the same options for one case, an assignment of a concatenation to a bounded queue, which the ordinary runner had recorded as giving no output. The build succeeded, and both seeds ended with SIGBUS. The source code was not examined.
 
 <a id="引数の結合と添字変更の確認"></a>
 
 ## Checking argument binding and index changes
 
-[ `20261031-binding.json` ](20261031-binding.json) is the verification record of `argument_binding_index@1`. On kirimasim `a08e3489b8ab`, whose build version was checked against upstream main, all 4 selected positive controls agreed; detected all 8 error types: binding to the wrong element, passing ref by value, omitting ref writes, passing const ref by value, passing input by reference, omitting a later parent update, converting logic to bit, and corrupting guard elements. Syntax errors, unsupported behavior, and abnormal termination do not count as detection; detection is confirmed by output differences after normal termination. Save fingerprints of binaries, generators, verification tools, created SV and expected values, together with each mutation site and judgment. Failure injection is not added to the normal suite or execution coverage.
+[`20261031-binding.json`](20261031-binding.json) is the confirmation record of `argument_binding_index@1`. With kirimasim `a08e3489b8ab`, whose build was compared with upstream main, the 4 selected positive controls matched, and eight kinds of mistakes were detected: binding to the wrong element, passing ref by value, dropping a write to ref, passing const ref by value, turning input into a reference, dropping a later update of the parent, turning logic into bit, and corrupting guard elements. Syntax errors, unsupported features and abnormal termination do not count as detection; only a difference of the output after normal termination does. The fingerprints of the binary, the generator, the checking tool, the generated SV and the expected values, and each change with its verdict are saved. Fault injections are not added to the ordinary suite or the execution coverage.
 
-After you get the latest upstream and build and compare the versions, you can specify a new save location and run again.
+After fetching and building the latest upstream and comparing the versions, this can be run again with a new output file.
 
 ```sh
 python3 tools/qualify_binding.py --kirimasim BIN --commit VERIFIED_COMMIT \
   --json coverage/interaction-qualification/NEW-binding.json
 ```
 
-The common save executions are `interaction-results/cross32-kirimasim-a08e3489.json` and `interaction-results/binding-20261031-*.json`.
+The ordinary saved runs are `interaction-results/cross32-kirimasim-a08e3489.json` and `interaction-results/binding-20261031-*.json`.
 
 <a id="mailboxのclassハンドルと別名経由の更新"></a>
 
 ## Mailbox class handles and updates through aliases
 
-[ `20261101-mailbox.json` ](20261101-mailbox.json) is an auxiliary record of [ `mailbox_class_alias` ](../../docs/interaction-verification.en.md#mailboxのclassハンドルと別名経由の更新). With fixed Verilator 5.052, the required 6 known-value, typed cases matched as normal controls; output differences after normal termination detected 19 fault types, including FIFO, shared handles, bidirectional updates, capacity/null, and independence of separate mailboxes. Compilation errors and abnormal termination are not counted as fault detection. Typeless and X/Z are not subject to this fault injection.
+[`20261101-mailbox.json`](20261101-mailbox.json) is the auxiliary record of [`mailbox_class_alias`](../../docs/interaction-verification.en.md#mailboxのclassハンドルと別名経由の更新). With the pinned Verilator 5.052, the six mandatory cases with known values and typed mailboxes matched as normal controls, and 19 kinds of mistakes were detected as differences of the output after normal termination. They concern the FIFO order, shared handles, updates in both directions, capacity and null, the independence of separate mailboxes and so on. A compile error or abnormal termination alone does not count as a detected fault. Typeless mailboxes and X/Z are outside this fault injection.
 
-[ `20261101-mailbox-build.json` ](20261101-mailbox-build.json) records the upstream commit, build version, and binary fingerprint of kirimasim checked immediately before the full regression, and preservation of the inputs/result categories of the existing 2,292 cases. [ `20261101-mailbox-prior-digests.json` ](20261101-mailbox-prior-digests.json) records the fingerprint of not changing the conventional product, save execution, model planning, and aggregation results. The auxiliary record is not added to the normal pass number.
+[`20261101-mailbox-build.json`](20261101-mailbox-build.json) records the upstream commit, build and binary fingerprint of kirimasim confirmed just before the full regression, and that the inputs and result categories of the earlier 2,292 cases were kept. [`20261101-mailbox-prior-digests.json`](20261101-mailbox-prior-digests.json) records fingerprints showing that the earlier generated files, saved runs, model plans and totals did not change. Auxiliary records are not added to the ordinary number of passes.
 
 ```sh
 python3 tools/qualify_mailbox.py --verilator verilator --seed 1 \
   --output coverage/interaction-qualification/NEW-mailbox.json
 ```
 
-Please specify a new file as the output destination, which will not overwrite existing evidence.
+Specify a new output file that does not overwrite existing evidence.
 
 <a id="イベント変数の再結合と登録済み待機の保持"></a>
 
 ## Rebinding of event variables and retention of registered waits
 
-[ `20261101-event-rebind-build.json` ](20261101-event-rebind-build.json) records agreement between the upstream and built versions of kirimasim used to run [ `event_rebinding` ](../../docs/interaction-verification.en.md#イベント変数の再結合と登録済み待機の保持), binary immutability, successful syntax and semantic analysis for 27 cases, and preservation of the inputs and result categories of the existing 2,328 cases. [ `20261101-event-rebind-prior-digests.json` ](20261101-event-rebind-prior-digests.json) fingerprints the existing 6,786 generated files, plans for 54 models, 157 saved runs, and existing model aggregates.
+[`20261101-event-rebind-build.json`](20261101-event-rebind-build.json) is the record for [`event_rebinding`](../../docs/interaction-verification.en.md#イベント変数の再結合と登録済み待機の保持): the upstream version and the build of kirimasim agree, the binary did not change, the syntax and semantic analysis of the 27 cases succeeded, and the inputs and result categories of the earlier 2,328 cases were kept. [`20261101-event-rebind-prior-digests.json`](20261101-event-rebind-prior-digests.json) contains the fingerprints of the earlier 6,786 generated files, the plans of 54 models, 157 saved runs and the totals of the earlier models.
 
-The behavior is unsupported by kirimasim and fails to build with fixed Icarus / Verilator, so there is no record that SystemVerilog fault injection ran successfully. The observational sensitivity to abstract errors of the 13 species confirmed by the independent reference model is not added to the number of fault detections in the run.
+kirimasim does not support this behavior, and the pinned Icarus and Verilator fail to build it, so there is no record of a fault injection that ran in SystemVerilog. The sensitivity of the observations to 13 kinds of abstract mistakes, confirmed with the independent reference model, is not added to the number of faults detected in execution either.
 
 <a id="dpiの書戻しとnbaの確認"></a>
 

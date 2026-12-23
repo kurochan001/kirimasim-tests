@@ -43,10 +43,10 @@
 
 | 判定 | 件数 |
 |---|---:|
-|対応| 67 |
-|weak| 13 |
-|誤り| 0 |
-|確認できない| 0 |
+| supported | 67 |
+| weak | 13 |
+| wrong | 0 |
+| unverifiable | 0 |
 
 主な weak は I.3 の `const svOpenArrayHandle`（61リンクに波及）と、附属書Aの 文法代替を1つしか使っていないテストです。ABIの型・引数順は強く観測できて いるため、リンク自体は維持し、限界をここに記録します。
 
@@ -56,9 +56,9 @@
 
 | 判定 | 件数 |
 |---|---:|
-|検証済み| 1,129 |
-|部分的| 3 |
-|欠落| 0 |
+| covered | 1,129 |
+| partial | 3 |
+| missing | 0 |
 
 partial は `36.7 INCLUDE-HEADERS` の2テストと、`36.12.2.1 BOUND-RETARGET` の 1テストです。さらに、既存のmapped要求に対する**リンクの欠落**が15件見つかり ました（COMPATIBILITY-DEFINE 5、K.2-COMPATIBILITY 5、BOUND-RETARGET 5）。 照合キットは未対応要求しか受け付けないため、これらは台帳ポリシーの変更なし には追加できません。
 
@@ -68,10 +68,10 @@ partial は `36.7 INCLUDE-HEADERS` の2テストと、`36.12.2.1 BOUND-RETARGET`
 
 | 判定 | 件数 |
 |---|---:|
-|対応| 38 |
-|weak| 12 |
-|誤り| 0 |
-|確認できない| 0 |
+| supported | 38 |
+| weak | 12 |
+| wrong | 0 |
+| unverifiable | 0 |
 
 weak 12件は「要求の一部の条件だけを刺激している」型です。例: deferred assertion のmature後flush、future sampled value、`and`/`intersect`の左結合連鎖、ranged sequenceの空・非空両分岐など。
 
@@ -81,10 +81,10 @@ weak 12件は「要求の一部の条件だけを刺激している」型です�
 
 | 判定 | 件数 |
 |---|---:|
-|strong| 107 |
-|受け入れられる| 134 |
-|weak| 19 |
-|不備あり| 0 |
+| strong | 107 |
+| acceptable | 134 |
+| weak | 19 |
+| broken | 0 |
 
 weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ルックアップ表1件など （重複あり）。参照RTLがPython評価器を呼ぶ例は0件でした。
 
@@ -117,7 +117,7 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
 | 定数参照のformalケース | 14件 | 定義上定数（end-of-word、静的グラフ解析など） |
 | 附属書Aの文法代替 | 6/23リンク | 1テストが正例1代替のみ |
 | ch16の部分刺激 | 12/50リンク | 追加の対照ケースが必要 |
-|スペックのみのオラクルのテスト| 1,372テスト / 4,559要求 | シミュレータ出力を未記録。一括blessはしない |
+| spec-only oracleのテスト | 1,372テスト / 4,559要求 | シミュレータ出力を未記録。一括blessはしない |
 
 <a id="structure-of-the-execution-confirmation-rate"></a>
 

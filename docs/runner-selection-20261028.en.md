@@ -4,39 +4,39 @@
 
 [English](runner-selection-20261028.en.md) / [日本語](runner-selection-20261028.md)
 
-Fix records for Issue #13, “Simulation runners run :type: formal tests,” and Issue #14, “run_kirimasim.py checks no-expected-output before unsupported.” The target is suite `b83d0ffd` (7,740 tests).
+Record of the corrections for issue #13 (the simulation runners also run formal tests) and issue #14 (run_kirimasim.py checks for a missing expected output before it checks for unsupported). They apply to suite `b83d0ffd` (7,740 tests).
 
 <a id="1-変更内容"></a>
 
 ## 1. Changes
 
-- Excluded `:type: formal` from the default test selections in `run_kirimasim.py`, `run_icarus.py`, `run_verilator.py`, and `run_lyra.py`. Exclude even if you have explicitly specified a test. Formal tests have `:formal_case:` and are executed only by `tools/run_sby.py`. `:type: elaboration` continues to run in simulation as before.
-- `run_kirimasim.py` checks `error: unsupported:` before “no expected value.” When the expectation is specific to another simulator (for example, `:expected_stdout_verilator:` only), classify it as `known` (known difference), counting it as neither failure nor match.
-- `run_ghost.py`, `run_sby.py`, and `suite_results.py` have not been changed.
+- The default test selection of `run_kirimasim.py`, `run_icarus.py`, `run_verilator.py` and `run_lyra.py` no longer includes `:type: formal`. Such tests are also skipped when they are named explicitly. Formal tests have `:formal_case:`, and only `tools/run_sby.py` runs them. `:type: elaboration` still runs in simulation as before.
+- `run_kirimasim.py` checks for `error: unsupported:` before "no expected value". If the expected value is only for another simulator (for example, only `:expected_stdout_verilator:`), the result is `known` (a known difference), which counts as neither a failure nor a match.
+- `run_ghost.py`, `run_sby.py` and `suite_results.py` were not changed.
 
 <a id="2-再分類される件数"></a>
 
 ## 2. Number of reclassified items
 
-|Classification|Number of cases|
+|Classification|Tests|
 |---|---:|
-|Formal tests excluded from simulation| 268 |
-|Tests classified as `unsupported` while still lacking expected values| 16 |
-|`known` test with expected values specific to other simulators| 2 |
+|Formal tests no longer selected for simulation| 268 |
+|Tests without an expected value that become `unsupported`| 16 |
+|`known` tests with an expected value only for another simulator| 2 |
 
-The kirimasim run for 2026-10-28 had 462 failing tests. Of these, 286 tests are `no :expected_stdout:`: 268 formal, 16 unsupported, and 2 requiring test maintenance. After fixing, this 286 tests will be removed from the simulation failures. The test-side 40 tests is recorded in `docs/test-failure-triage-20261028.md` of the remaining fail 176 tests.
+The kirimasim run of 2026-10-28 had 462 failures. For 286 of these the reason was `no :expected_stdout:`: 268 formal tests, 16 unsupported tests and 2 tests that needed maintenance. With the correction, these 286 no longer count as simulation failures. Of the remaining 176 failures, 40 were caused by the tests and are recorded in `docs/test-failure-triage-20261028.md`.
 
 <a id="3-実行証跡の扱い"></a>
 
 ## 3. Handling of execution evidence
 
-Because `runner_digest()` in `tools/suite_results.py` includes `run_<simulator>.py` in the hash, changing runner files makes saved execution evidence stale. This round's Icarus / Verilator changes affect only test selection in `main()`; the `run()` evaluation logic (output comparison, classification of code that violates the standard, exit codes, and diagnostics) is unchanged.
+`runner_digest()` in `tools/suite_results.py` includes `run_<simulator>.py` in its hash, so a changed runner file makes saved execution evidence stale. The changes to Icarus and Verilator affect only the test selection in `main()`; the judgment in `run()` (output comparison, handling of code that violates the standard, exit codes and diagnostics) is the same.
 
-Therefore, only `runner_sha256` was refreshed for the 37 snapshots of Icarus/Verilator used by `coverage/behavior-summary.json`. The state, `inputs_sha256`, version of the simulator, and runtime have not changed.
+Therefore only the `runner_sha256` of the 37 Icarus and Verilator snapshots used by `coverage/behavior-summary.json` was updated. The statuses, `inputs_sha256`, simulator versions and execution times were not changed.
 
-- Ghost: evidence is reused unchanged because the executable hash is unchanged.
-- SymbiYosys: evidence is reused unchanged because `run_sby.py` and `suite_results.py` are unchanged.
-- kirimasim / Lyra: official execution evidence contains no currently adopted snapshot.
+- Ghost: the hash of the executed file does not change, so the evidence is used as it is.
+- SymbiYosys: `run_sby.py` and `suite_results.py` were not changed, so the evidence is used as it is.
+- kirimasim / Lyra: the official execution evidence contains no snapshot in use.
 
 <a id="4-再現検証"></a>
 

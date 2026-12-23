@@ -4,24 +4,24 @@
 
 [English](spec-to-verification-method.en.md) / [日本語](spec-to-verification-method.md)
 
-This paper generalizes [Extracting requirements from the PDF of IEEE 1800-2023 and verifying them with tests](requirements-to-tests-method.en.md) as a method of creating test scenarios from logic design specifications (product specification, IP specification, register map, protocol specification). The original procedure is based on the results of actual use of the original procedure in the standard test suite (full extraction of requirements, comparison, new tests, independent reviews, measurements). This has not yet been applied to semiconductor specifications.
+This document generalizes [Extracting requirements from the PDF of IEEE 1800-2023 and verifying them with tests](requirements-to-tests-method.en.md) into a way to create test scenarios from logic design specifications (product specifications, IP specifications, register maps and protocol specifications). It builds on what was learned by using the original procedure on the test suite of the standard: extracting every requirement, matching, new tests, independent review and measurement. It has not yet been applied to a semiconductor specification.
 
 In scope and out of scope:
 
-- The objective is to verify logical functions. The RTL verification of pre‐silicon and the post‐silicon verification of the function are included.
-- Excluded: Setup/hold analysis by STA, evaluation of AC/DC characteristics, quantitative evaluation of voltage and power, and production test using ATE. The ATPG pattern generated from the netlist and the fault model is also excluded.
+- **In scope**: verification of logic functions. This includes pre-silicon RTL verification and the part of post-silicon verification that checks functions.
+- **Out of scope**: setup/hold analysis with STA, evaluation of AC/DC characteristics, quantitative evaluation of voltage and power, and production tests on ATE. ATPG patterns generated from a netlist and a fault model are also out of scope.
 
 <a id="1-原則"></a>
 
 ## 1. Principles
 
-- The expected value is determined first from the specification. Do not copy RTL or simulator output into expected values. Expected values come from a reference model built from the specification or are derived directly from the specification.
-- The requirements are written in an observable form. For each 1 requirement(s), define an observation point that can determine correctness: ports, registers, interrupts, transactions, or assertions on internal signals.
-- Use as evidence only checks whose results change for incorrect implementations. The test that cannot specifically answer the question "what observation would change if the action was implemented incorrectly" is not considered as proof of the requirement.
-- The authors and reviewers are separated. The test scenario and the requirements are reviewed by a reviewer who is not the author of the test scenario, and only those that pass are included in the test log. I will reject anything uncertain.
-- The evidence is linked to the version and the execution condition. A recorded pass is valid only when versions of RTL, testbench, and reference model, configurations/parameters, test inputs, tool versions/options, and seeds match.
-- Do not copy the specification text. In the notebook and tests, write the requirements in your own words, and quote the version and paragraphs of the specification. If the specification is confidential, first determine the environment and scope in which AI can be used.
-- The correct aggregation is preferred over the protection of the numerical value. Withdraw mappings found to be incorrect and record the reasons.
+- **Decide the expected value from the specification first.** Do not copy the output of the RTL or a simulator into the expected value. The expected value comes from a reference model built from the specification or is derived directly from the specification.
+- **Write requirements in an observable form.** For every requirement, decide the observation point that shows whether it is met: a port, a register, an interrupt, a transaction or an assertion on an internal signal.
+- **Use as evidence only checks whose result changes with a wrong implementation.** If a check cannot answer specifically "if this behavior were implemented wrongly, which observation would change, and how?", it is not evidence for the requirement.
+- **Separate authors from reviewers.** A reviewer other than the author checks the mapping between test scenarios and requirements for counterexamples in the specification and for oversights. Only mappings that pass go into the ledger. Reject anything uncertain.
+- **Tie evidence to versions and execution conditions.** A recorded pass is valid only when the versions of the RTL, testbench and reference model, the configuration and parameters, the test inputs, the tool versions and options, and the seed all correspond.
+- **Do not reproduce the text of the specification.** In the ledger and the tests, write requirements in your own words and cite the version and paragraph of the specification. If the specification is confidential, first decide in which environment and for which parts AI may be used.
+- **Prefer correct totals to preserving a number.** Withdraw a mapping that turns out to be wrong and record the reason.
 
 <a id="2-元の手順との対応"></a>
 
@@ -29,17 +29,17 @@ In scope and out of scope:
 
 |Original procedure (IEEE 1800-2023)|Generalized procedure|
 | --- | --- |
-|PDF and source blocks of the standard|Version and paragraph of specification ID (including diagrams, timing diagrams, register tables)|
-|Requirement ledger (`behaviors.json`)|Requirement ledger (JSON / YAML / requirements-management tool)|
-|`kind`: Positive test / Standard-violation test / Boundary|Function, anomalous input, boundary, reset and initialization, configuration, timing, performance|
-|Clause citations through the test's `:lrm:`|Requirement ID attached to tests, checkers, and coverage items|
-|Expected output file compared to output|Pass/fail evaluation using reference-model-based scoreboards, checkers, and assertions|
-|Record of test conditions and observations|The functional coverage obtained by the monitor. Record that conditions are reached and link those records to pass/fail evaluation|
-|Icarus 13.0 and Verilator 5.052 (5.054 for the tests added while the pin moves) comparison (`:oracle:`)|Cross-check reference models, multiple simulators, formal verification, and FPGA prototypes|
+|PDF and source blocks of the standard|Version of the specification and paragraph IDs (including figures, timing diagrams and register tables)|
+|Requirement ledger (`behaviors.json`)|Requirement ledger (JSON, YAML or a requirements-management tool)|
+|`kind`: positive test, standard-violation test or boundary|Function, abnormal input, boundary, reset and initialization, configuration, timing, performance|
+|Clause citations in the test's `:lrm:`|Requirement IDs attached to tests, checkers and coverage items|
+|Expected output file and output comparison|Pass/fail judgment by scoreboards based on a reference model, checkers and assertions|
+|Record of test conditions and observations|Functional coverage collected by monitors. It records that a condition was reached and is linked to the pass/fail judgment|
+|Checks with Icarus 13.0 and Verilator 5.052 (5.054 for tests added while the pin moves) (`:oracle:`)|Cross-checks between a reference model, several simulators, formal verification and an FPGA prototype|
 |Generated tests for header constants and reserved words|Generated tests from register maps, opcode tables, pin-multiplexing tables, and error-code tables|
-|Pending interpretation|Issue records for specification ambiguities and contradictions. Can ask the author for clarification|
-|Input hash and runner hash|Input of the test, commit of RTL, version of the tool, seed|
-|The preliminary requirements coverage (test design) and execution confirmation rate.|Requirement coverage (mapping rate and pass rate). Weight by importance|
+|Deferred interpretation|Issue record for an ambiguity or contradiction in the specification. The author can be asked|
+|Hashes of the inputs and the runner|Test inputs, commit of the RTL, tool versions and seed|
+|Provisional requirement coverage (test design) and verified-execution rate|Requirement coverage (mapping rate and pass rate), weighted by importance|
 
 <a id="3-全体の流れ"></a>
 
@@ -65,53 +65,53 @@ Specification ─> A. Ingestion (edition, paragraph IDs, hashes)
 
 |Input|Handling|
 | --- | --- |
-|Product specifications and IP specifications|The version and revision history are fixed. Assign stable ID to paragraphs|
+|Product and IP specifications|Pin the version and the revision history. Give each paragraph a stable ID|
 |Register map|Prefer machine-readable originals (IP-XACT, SystemRDL, spreadsheets). Less prone to misreading than PDF tables|
-|Protocol specification (standard, internal)|Pin the version. Distinguish conformance requirements from optional features|
-|Time diagram and state transition diagram|Assign each figure a ID and map it to its key points in text|
-|Errata and design-decision records|The references are treated as the same as the specification.|
-|RTL, testbenches, existing tests/assertions/coverage|The object of the comparison. Fix Commit|
+|Protocol specifications (standard or internal)|Pin the version. Distinguish compliance requirements from optional features|
+|Timing diagrams and state transition diagrams|Give each figure an ID and link it to its main points written as text|
+|Errata and records of design decisions|Treat them as sources, like the specification|
+|RTL, testbenches, and existing tests, assertions and coverage|These are what requirements are matched with. Pin the commit|
 
 <a id="42-ツール"></a>
 
 ### 4.2 Tools
 
-- At least 2 independent verification sources: reference models (C, Python, SystemC), multiple simulators, formal tools, and similar sources.
-- Requirement-ledger/proposal checker: serving the same role as [Reference kit](../tools/matching_kit/README.md) in the original procedure, mechanically check requirement ID, observation points, and evidence existence.
-- The result of the regression is saved with the commit of RTL, the hash of the test input, the version of the tool, and the seed.
+- At least two independent sources of confirmation, such as a reference model (C, Python or SystemC), several simulators and formal verification tools.
+- A mechanism that checks the requirement ledger and the proposed mappings. Like the [matching kit](../tools/matching_kit/README.md) of the original procedure, it checks mechanically that requirement IDs, observation points and evidence exist.
+- A mechanism that saves regression results together with the commit of the RTL, the hash of the test inputs, the tool versions and the seed.
 
 <a id="43-要求台帳の形式"></a>
 
 ### 4.3 Requirement-ledger format
 
-The requirement for line 1 must have at least the following items (see Appendix A for examples).
+Each requirement is one row and has at least the following items (Appendix A has examples).
 
 |Item|Content|
 | --- | --- |
-| `id` |Stable ID. Even if the version of the specification changes, if the meaning is the same, it will not change.|
-| `source` |Name, version, section, paragraph of the specification (diagram ID)|
-| `kind` |Function/Abnormal input/Boundaries/Reset/Initialization/Configuration/Timing/Performance|
+| `id` |Stable ID. It does not change when the version of the specification changes, as long as the meaning is the same|
+| `source` |Name, version, section and paragraph of the specification (figure or table ID)|
+| `kind` |Function, abnormal input, boundary, reset and initialization, configuration, timing or performance|
 | `priority` |Importance and safety level (such as ASIL)|
-| `behavior` / `acceptance` |Requirements and observable criteria for success|
-| `observation_point` |Where to observe what.|
-| `configuration` |Configuration, parameters, and product variants assumed|
-| `issue` |Unsolved ambiguity (forbids approval of correspondence if there is one)|
+| `behavior` / `acceptance` |The requirement and its observable acceptance criteria|
+| `observation_point` |What is observed, and where|
+| `configuration` |The configuration, parameters and product variants that the requirement assumes|
+| `issue` |Unresolved ambiguity (while there is one, no mapping may be approved)|
 | `checks` |Mapped verification assets and evidence (empty means unmapped)|
 
 <a id="5-段階a仕様の取り込み"></a>
 
 ## 5. Stage A: Specification import
 
-1. Fixes the version of the specification and records the hash of the file.
-2. Assign stable ID to clauses, paragraphs, figures, and tables; record each paragraph's hash. This text cannot be stored in the notebook.
-3. All paragraphs are categorized into one of the following categories: Requirements, Explanations, Examples, References, Headings. The paragraph of the requirement records which line of the requirement it corresponds to, and also points to the paragraph from the requirement line. In this two-way response, unclassified paragraphs and unregistered corresponding parts are detected mechanically. The errors in the parsing of the requirements contained in a single paragraph and the errors in the classification itself are reviewed separately.
-4. When the specification is revised, the changes in the hash paragraphs and their impact on the referenced requirements, diagrams, and verification assets are re-verified. Include paragraphs where the meaning changes when the reference is changed.
+1. Pin the version of the specification and record the hash of the file.
+2. Give sections, paragraphs, figures and tables stable IDs, and record the hash of each paragraph. Do not put the text itself into the ledger.
+3. Classify every paragraph as a requirement, an explanation, an example, a reference or a heading. For a requirement paragraph, record which requirement rows it corresponds to, and let those rows point back to the paragraph. This two-way link makes it possible to detect unclassified paragraphs and missing links mechanically. Requirements missed when a paragraph is split, and wrong classifications, need a separate review.
+4. When the specification is revised, recheck the paragraphs whose hash changed and the effect on the requirements, figures and verification assets that refer to them. Include paragraphs whose meaning changes because something they refer to changed.
 
 Notes for each type of specification:
 
-- Register map: Requirements fields (offset, width, reset value, access type, handling of reserved bits) 1 line by line. Extract from machine-readable originals and record disagreements with PDF as issues.
-- Protocol specification: Specifies the types of transactions, handshake rules, order rules, error response, timeout. Distinguish between "can do" (optional function) and "must do".
-- IP Specification: Description of the microarchitecture (description of the implementation) and the requirements for the behavior that can be observed from the outside are separated. Exclude the former from verification, or handle it separately through internal assertions.
+- **Register maps**: make each field (offset, width, reset value, access type, handling of reserved bits) one requirement row. Extract the fields from a machine-readable original and record differences from the PDF as issues.
+- **Protocol specifications**: treat transaction types, handshake rules, ordering rules, error responses and timeouts separately. Distinguish "may" (an optional feature) from "shall".
+- **Internal IP specifications**: separate descriptions of the microarchitecture (how it is implemented) from requirements on behavior that can be observed from outside. Leave the former out of verification, or handle it separately with internal assertions.
 
 <a id="6-段階b要求の抽出"></a>
 
@@ -121,34 +121,34 @@ Notes for each type of specification:
 
 ### 6.1 Unit of a requirement
 
-The 1 row is "1 conditions or 1 observations". Divide sentences that describe multiple conditions.
+One row is one condition or one observation. Split a sentence that states several conditions.
 
 <a id="62-書き方の規則"></a>
 
 ### 6.2 Writing rules
 
-This is a generalization of what was found when we looked at the logs in the original procedure.
+These rules generalize what was learned when the ledger of the original procedure was reviewed.
 
-- The observing form is written. Example: "Ignore writes to reserved bits" means "Compare the same initial state and write values of other fields, with the reserved bit set to 0 and 1, and verify that there is no difference in the observations of other fields or external behavior." Check reserved-bit read values separately and use them as expected values only when the specification defines them.
-- Do not mix normal-operation and error-case requirements in 1 row(s). The "X is accepted, Y is an error response" is divided into 2 lines.
-- Explicitly state the variation allowed by the specification. The scope of latency, the freedom of order of responses, the arbitration method, etc. You should only expect a single value if the specification specifies it.
-- The premises of the configuration and implementation dependence are fixed by acceptance conditions. Example: "In the configuration of depth=N of FIFO", "If the upper limit of the burst length is set".
-- Separate usage rules (software/system obligations) from device behavior. For example, “software must not write until initialization completes” is not a device requirement.
-- The rows that overlap with the existing requirements are not added. If the same requirement appears in multiple sections, it is grouped in a 1 line and has multiple citations.
-- Remember requirements for behavior immediately after reset and for initialization. The reset value, the output during the reset, and the first action after the reset is unset.
+- **Write in an observable form.** For example, write "writes to reserved bits are ignored" as "from the same initial state and with the same values written to the other fields, compare writing 0 and writing 1 to the reserved bit, and confirm that the observations of the other fields and of the external behavior do not differ". Check the value read from a reserved bit separately, and make it an expected value only where the specification defines it.
+- **Do not mix normal and abnormal cases in one row.** Split "X is accepted and Y gives an error response" into two rows.
+- **State the freedom that the specification allows**, such as the range of the latency, the freedom in the order of responses and the arbitration method. Expect a single value only where the specification decides it.
+- **Fix assumptions about configuration and implementation in the acceptance criteria.** Examples: "in a configuration with a FIFO depth of N", "when an upper limit of the burst length is set".
+- **Separate rules of use (obligations of the software or the system) from the behavior of the device.** For example, "software must not write until initialization completes" is not a requirement on the device.
+- **Do not add rows that repeat the meaning of an existing requirement.** If the same requirement appears in several sections, keep one row with several sources.
+- **Do not forget the requirements for initialization and for the time just after reset**: reset values, outputs during reset and the first behavior after reset is released.
 
 <a id="7-段階c曖昧さの管理"></a>
 
 ## 7. Stage C: Managing ambiguity
 
-- If the description does not fit in the specification, or is undefined, the difference between the figure and the text is a problem, and `issue` is added to the corresponding requirement line. The validation asset is not mapped to the row until the problem is resolved.
-- Use one of the following grounds for resolution.
-  - Answer from the author of the specification
-  - Record of design decisions
-  - Decisive grounds within the specification (machine-readable register definition, syntax and table definition, etc.)
-- Do not treat issues supported only by inference as resolved.
-- After the problem is solved, the requirement is rewritten with the new interpretation and the reasons are recorded. Track whether this is incorporated into specification revisions or errata.
-- The internal specifications can be verified by the author, and the problem can be resolved faster and more certainly than the original procedure (standard without official error table). Issue records can also indicate specification quality.
+- Write an issue record for descriptions that contradict each other, for undefined cases and for differences between a figure and the text, and add `issue` to the requirement rows concerned. Do not map verification assets to such a row until the issue is resolved.
+- Base a resolution on one of the following.
+  - An answer from the author of the specification
+  - A record of a design decision
+  - Decisive grounds inside the specification (such as a machine-readable register definition, a syntax definition or a table)
+- Do not treat an issue as resolved when its grounds are only a guess.
+- After a resolution, rewrite the requirement with the adopted interpretation and record the grounds. Also track whether the specification was revised or an erratum was issued.
+- For an internal specification the author can be asked, so issues are resolved faster and more reliably than in the original procedure, whose standard has no official list of errata. The issue records also serve as a measure of the quality of the specification.
 
 <a id="8-段階d既存の検証資産との照合"></a>
 
@@ -158,34 +158,34 @@ This is a generalization of what was found when we looked at the logs in the ori
 
 ### 8.1 What to match
 
-Map existing tests, checkers (scoreboards), assertions, functional-coverage items, and formal properties to requirements.
+Map existing tests, checkers (scoreboards), assertions, functional coverage items and properties of formal verification to the requirements.
 
 <a id="82-基準"></a>
 
 ### 8.2 Criteria
 
-1. The `behavior` and `acceptance` of the requirement and the corresponding paragraphs and diagrams of the specification are read.
-2. Read verification assets' stimuli, checker comparisons, assertion expressions, and coverage definitions.
-3. The following cases are registered for the corresponding.
-   - There are stimuli that generate all conditions of the demand and observations that confirm the reaching of those conditions.
-   - Comparisons or assertions can detect results that violate the requirement. The functional coverage is used to confirm the reaching of the condition, and the checker is matched to the judgment of the correct result.
-4. The following is not evidence.
-   - Only test name and description
-   - All I know is that the signals were moving.
-   - Assertions that always succeed or yield only vacuous passes, such as implications whose antecedents never occur
-   - Comparison with only true inputs
-   - The test only looks at the number of objects, and does not look at the identity of the objects.
-   - Comparison dependent on the fact that the specification does not determine the order
-5. If 1 asset observes only some conditions, use a AND set when multiple assets can jointly cover all conditions. Otherwise, keep it pending and record the reason.
-6. Record stimulus locations (test/sequence sites), condition-reachability observation locations (monitors/coverage-item names), and judgment locations (checker comparisons/assertion names) as strings or identifiers in the evidence.
+1. Read the `behavior` and `acceptance` of the requirement and the paragraphs, figures and tables of the specification that it cites.
+2. Read the verification asset itself: the stimulus of the test, what the checker compares, the expression of the assertion and the definition of the coverage.
+3. Register a mapping only in the following case.
+   - There is a stimulus that produces every condition of the requirement, and an observation that confirms that the conditions were reached.
+   - A comparison or an assertion can detect a result that violates the requirement. Use functional coverage to confirm that a condition was reached, and map a checker for the judgment of the correct result.
+4. Do not use the following as evidence.
+   - A test name or a description alone
+   - The mere fact that signals changed
+   - Assertions that always hold, and assertions that end only in vacuous passes (for example, the antecedent of an implication never occurs)
+   - A comparison whose inputs only ever make it true
+   - A check that looks only at the number of objects and not at which objects they are
+   - A comparison that depends on an order that the specification does not define
+5. If one asset observes only some of the conditions, form an AND set when several assets together cover all of them. Otherwise defer the mapping and record the reason.
+6. In the evidence, record as strings or identifiers where the stimulus is (the place in the test or sequence), where the reached condition is observed (the monitor or coverage item) and where the judgment is made (the comparison of the checker or the name of the assertion).
 
-The hit of the functional coverage is the record that observes the condition. Passing a requirement also requires its checker to be enabled and response comparison/assertion evaluation to complete. See also [Sections 4.8 and 4.11 of the Accellera UVM 1.2 User’s Guide](https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf) for this distinction.
+A hit in functional coverage records that a condition was observed. For a requirement to pass, its checker must also have been enabled, and the comparison of the response or the evaluation of the assertion must have completed. On this distinction, see also [Sections 4.8 and 4.11 of the Accellera UVM 1.2 User’s Guide](https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf).
 
 <a id="83-実績からの目安"></a>
 
 ### 8.3 What to expect from past results
 
-In the original procedure, approximately 6 to 15% of the uncompliant requirements were adopted by comparison with existing tests. The main reason is that there is no existing test to stimulate the condition of the requirement in the first place. First, we verify the compatibility with existing tests, and we plan to fill the gap with a new test scenario.
+In the original procedure, matching with existing tests covered only about 6 to 15% of the unmapped requirements. The main reason is that no existing test stimulates the condition of the requirement in the first place. Plan to check the existing tests first and to fill what is missing with new test scenarios.
 
 <a id="9-段階eテストシナリオの作成"></a>
 
@@ -195,153 +195,153 @@ In the original procedure, approximately 6 to 15% of the uncompliant requirement
 
 ### 9.1 How to choose a method
 
-|Content of the requirement|Mode|
+|Content of the requirement|Method|
 | --- | --- |
-|The values listed in the table (reset value of the register, access type, opcode, error code, pin multiplexing)|Encompass with generator (9.4)|
-|Actions that occur in a specific procedure (initialization procedure, specific sequence, error recovery)|Direct test|
-|Multiple combinations of operations (data width, burst, parallel transactions)|Constrained random testing and functional coverage linked to requirement ID|
-|Properties that should always be true (handshake rules, exclusion control, FIFO overflow prevention)|The functional model is described in SVA and verified by simulation or formal verification.|
-|Response to abnormal input (incorrect address, protocol violation, writing of reserved value)|Direct test and checker to verify response|
-|Timing (number of cycles, timeout)|Checkers and assertions with permitted ranges|
+|Values enumerated in a table (reset values and access types of registers, opcodes, error codes, pin multiplexing)|Cover them with a generator (9.4)|
+|Behavior in a specific procedure (initialization, a specific sequence, error recovery)|Directed test|
+|Behavior with many combinations (data widths, bursts, concurrent transactions)|Constrained random tests, with functional coverage linked to requirement IDs|
+|Properties that must always hold (handshake rules, mutual exclusion, no FIFO overflow)|Write them in SVA and check them in simulation or with formal verification|
+|Responses to abnormal input (invalid address, protocol violation, writing a reserved value)|Directed test and a checker that confirms the response|
+|Timing (number of cycles, timeouts)|Checkers and assertions with an allowed range|
 
 <a id="92-参照モデル"></a>
 
 ### 9.2 Reference model
 
-- Build it solely from the specification, without looking at RTL. Separate the author of the reference model from the author of RTL.
-- The reference model itself is also subject to review. Maintain traceability to specification paragraphs.
-- Requirements that do not require cycle accuracy are abstracted at the transaction level.
-- When counting multiple reference implementations or simulators as proof of match, make sure they do not share components (front-end, library, model of the source). If shared, the agreement on that part is not independently supported. In the original procedure, the 2 simulators added to the comparison used the same front-end and made the same errors in terms of priority of operators, etc.
+- Build it from the specification alone, without looking at the RTL. The author of the reference model and the author of the RTL are different.
+- The reference model itself is also reviewed. Make it traceable to the paragraphs of the specification.
+- Abstract requirements that need no cycle accuracy to the transaction level.
+- Before counting agreement between several reference implementations or simulators as support, check that they do not share components (a front end, a library or a model they were generated from). If they do, their agreement on that part is not independent support. In the original procedure, two simulators added to the comparison used the same front end and made the same mistakes, for example in operator precedence.
 
 <a id="93-チェッカーと期待値"></a>
 
 ### 9.3 Checkers and expected values
 
-- Accepts the margins (latency, order) allowed by the specification.
-- Specifies the handling of X (unknown value), reset, and configuration differences.
-- The expected value is written first and verified by simulation. The differences are checked first against the specification and the expected values, and if the error is still on the RTL side, it is recorded as a bug. The expected value is not adjusted to match the output of RTL.
+- Accept the freedom that the specification allows (latency, order).
+- State how X (unknown values), the time during reset and differences between configurations are handled.
+- Write the expected value first and confirm it in simulation. When there is a difference, first recheck the specification and the expected value. If the RTL is still wrong, record a bug. Never adjust the expected value to the output of the RTL.
 
 <a id="94-表形式の仕様は生成器で作る"></a>
 
 ### 9.4 Specifications in tables are covered with a generator
 
-This generalizes the original procedure's verification of header constants and reserved words.
+This generalizes how the original procedure verified header constants and reserved words.
 
-- The reference model of the generator is made from the specification table (if there is a machine-readable original). Check consistency between tables within the generator: field widths sum to the register width, offsets do not overlap, and per-version additions sum to the complete set.
+- Build the reference model of the generator from the tables of the specification (from the machine-readable original, if there is one). Check inside the generator that the tables agree with each other: for example, that the field widths add up to the register width, that offsets do not overlap, and that the additions of each version add up to the whole.
 - For registers, cover the following.
   - Reset value
   - Writes and readback for each access type (RW, RO, WO, W1C, W1S, RC)
   - Handling of reserved bits
-  - Response to access to undefined address
-  - Byte-enable
-- It also generates cases of anomalies (writing to a no-write field, addresses outside the range). Derive expected responses (error response, ignored operation, interrupt) from the specification.
-- The criteria for determining the product (expected value, position of error response) are determined automatically by the generator. Don't fix it by hand.
+  - Response to an access to an undefined address
+  - Byte enables
+- Generate abnormal cases too (writes to fields that must not be written, addresses out of range). Decide the expected response (an error response, no effect or an interrupt) from the specification.
+- The generator decides the judgment criteria of its output (expected values and the positions of error responses). Do not edit them by hand.
 
 <a id="95-構成とバリアント"></a>
 
 ### 9.5 Configurations and variants
 
-- Attach configuration preconditions to requirements and run regressions for each configuration.
-- Requirements that are not applied by the configuration are recorded as "out of scope for that configuration" instead of being excluded from the denominator.
+- Give each requirement its configuration assumptions, and run the regression for each configuration.
+- Record a requirement that does not apply in some configuration as "out of scope for this configuration" instead of removing it from the denominator.
 
 <a id="96-再現性"></a>
 
 ### 9.6 Reproducibility
 
-Record versions of RTL, testbench, and reference model; configurations/parameters; test inputs; tool versions/options; and seeds with every execution result.
+Record with every result the versions of the RTL, testbench and reference model, the configuration and parameters, the test inputs, the tool versions and options, and the seed.
 
 <a id="10-段階f独立レビュー"></a>
 
 ## 10. Stage F: Independent review
 
-- Test evaluation: reviewers independently derive expected values (reference-model output and checker criteria) from the specification and compare them. Also check that stimuli meet specification preconditions (negative tests contain only the intended violation), behavior is deterministic, and configuration assumptions are correct. A test that cannot derive the expected value from the specification is a defect.
-- The decision of the comparison: It is adopted only when the stimulus causes all the conditions of the requirement and the decision can be distinguished from the misrealisation. Reject uncertain cases.
-- Fault injection (mutation): deliberately corrupt RTL operators, constants, or conditions at 1 site(s) at a time, and check that checkers or assertions detect the faults. The undetectable mutation is either the weakness of the test scenario or the inobservable difference (equivalent mutation).
-- Large mechanical schemes: We will make a summary decision based on the results of comparison with independently extracted values (e.g., the machine-readable original of the register map and the table of PDF read by another method).
-- Horizontal expansion: When a reviewer finds a certain type of defect, he checks all the adopted cases from the same point of view. In the original procedure, we checked the 3 tests which was defective due to an error in a declaration, and found the same error in the adopted 1 tests and the existing 7 tests.
+- **Judging a test**: the reviewer derives the expected value (the output of the reference model or the criteria of the checker) from the specification and compares it. The reviewer also checks that the stimulus meets the preconditions of the specification (an abnormal test contains only the intended violation), that the behavior is deterministic and that the assumed configuration is right. A test whose expected value cannot be derived from the specification is defective.
+- **Judging a mapping**: accept it only if the stimulus produces every condition of the requirement and the judgment distinguishes a wrong implementation. Reject it when in doubt.
+- **Fault injection (mutation)**: make one operator, constant or condition of the RTL wrong at a time, and check that a checker or an assertion detects it. A mutation that is not detected shows either a weakness of the test scenario or a difference that cannot be observed (an equivalent mutation).
+- **Large numbers of mechanical proposals**: these may be judged together, based on a comparison with values extracted independently (for example, the machine-readable original of a register map and the table of the PDF read by another method).
+- **Looking for the same defect elsewhere**: when a reviewer finds a certain kind of defect, all accepted work is inspected for it. In the original procedure, three tests were defective because of a mistake in a declaration. The inspection that followed found the same mistake in one accepted test and seven existing tests.
 
-In the original procedure's independent reviews, 30 of 624 new tests were defective (about 5%), and 166 of 2,215 comparison proposals were rejected (about 7%). The only error in the expected value itself was 4 tests. Most issues concern expected values containing unspecified values, stimuli failing specification preconditions, incorrect violation-detection locations, or metadata errors. The reviewer is not only required to recalculate the expected values, but also to verify these.
+In the original procedure, independent review found 30 of 624 new tests defective (about 5%) and rejected 166 of 2,215 proposed mappings (about 7%). Only four of the defects were a wrong expected value. Most were expected values that included something the specification does not define, stimuli that did not meet the preconditions of the specification, wrong positions for detecting a violation, or wrong metadata. Have reviewers check these points as well, not only recalculate the expected values.
 
-This is a generalized checklist of the actual holes found in the verification of the original procedure.
+This checklist generalizes the holes that were actually found while verifying with the original procedure.
 
 |Hole|Countermeasures|
 | --- | --- |
-|The error is hidden by comparison with a decrease in type and width (cut-off, omission of signedness).|Compares the entire width, detecting values outside the range|
-|The stimulation is only on one side of the condition (only true, only when increasing, only one direction).|Add contrasting cases|
-|Compares counts without checking which elements they identify|Compare with object identifier and value|
-|Undefined names or values are treated as defaults, allowing faults to pass undetected|We also check that the defined function is defined.|
-|Depends on matters unspecified by the standard/specification, such as ordering, implementation-dependent widths, or naming|Check against the allowed range, or do not observe it|
-|In the test to detect violations, we do not look at whether the location or reason of the diagnosis corresponds to the violation (rejecting for other reasons also passes).|The diagnosis is compared with the location and reason, and the rejection for other reasons is not counted as evidence.|
-|The test that you put the violation in, it's overlaid with another unintended violation.|The violation is 1, and the inputs excluding it are verified to meet the specification prerequisites.|
-|The comments and marks attached to the test are in themselves a violation of the specification.|The specifications are used to determine where the notes can be placed.|
-|The stimulus itself is invalid because of the implicit language and specifications (type of declaration, reset value, handling of reserved fields).|Explicit without default|
-|The metadata ( dependence on 4 value, indeterminism, object composition ) is not consistent with the real state, and the choice of the execution environment and the judgment method is wrong.|The metadata is checked mechanically against the actual state.|
-|Assertions that produce only vacuous passes|Verify that the antecedent occurs and that consequent evaluation and judgment complete|
-|The test depends on undefined behavior and implementation dependency.|Defer the mapping|
-|Does not examine structure, such as unions, guards, or overlapping registers|The structure itself is examined by adding a test.|
+|A comparison that drops part of the type or width (truncation, overlooked signedness) hides an error|Compare the full width and detect values out of range|
+|Only one side of a condition is stimulated (only true, only increasing, only one direction)|Add the contrasting case|
+|Only the number is compared, not which elements they are|Match the identifiers and values of the objects|
+|An undefined name or value is treated as a default, and the check passes without checking anything|Also check that it is defined|
+|The check depends on something the standard or specification does not define (order, implementation-dependent widths, naming)|Judge with an allowed range, or do not observe it|
+|A test that detects a violation does not check that the position or reason of the diagnostic fits the violation (a rejection for another reason also passes)|Match the position and reason of the diagnostic, and do not count a rejection for another reason as evidence|
+|A test with a deliberate violation contains another, unintended violation|Use one violation, and check that the input without it meets the preconditions of the specification|
+|A note attached to the test (a comment or a marker) itself violates the specification|Check in the specification where notes may be placed|
+|An implicit default of the language or the specification (kind of declaration, reset value, handling of reserved fields) makes the stimulus itself illegal|Write it explicitly instead of relying on the default|
+|The metadata (dependence on 4-state values, nondeterminism, target configuration) differs from the facts, so the wrong environment or judgment method is chosen|Check the metadata mechanically against the facts|
+|An assertion ends only in vacuous passes|Confirm that the antecedent occurred and that the consequent was evaluated and judged|
+|The check relies on undefined or implementation-dependent behavior|Do not register the mapping|
+|The structure (unions, guards, overlapping registers) is not observed|Add a check that observes the structure itself|
 
 <a id="11-段階g統合回帰計測"></a>
 
 ## 11. Stage G: Integration, regression and measurement
 
-1. Remove defective tests and tests without a judgment.
-2. The adopted response is integrated into the table. The merge is tied to the input of the test at that time and the commit of RTL.
-3. Run regression and save the results for each version. The results of partial execution are not synthesized with the total result. The AND set is considered to pass only if all tests in the group pass in the same run. In regression, resources (memory, time) are limited per test. Sometimes a test that violates the rules causes the validation tool to crash and stop the entire regression. In the original procedure, the simulator failed to stop recursion in 1 tests containing standard violations, exhausting execution-environment memory (16GB) and halting that night's regression.
-4. I will measure and report.
+1. Remove defective tests and tests without a verdict.
+2. Merge the accepted mappings into the ledger. The merge is tied to the test inputs and the commit of the RTL at that time.
+3. Run the regression and save the results for each version. Do not combine the results of a partial run with those of a full run. An AND set passes only if all tests of the group pass in the same run. Limit the resources (memory and time) of each test in the regression, because a test with a violation can make a verification tool run away and stop the whole regression. In the original procedure, one test with code that violates the standard sent a simulator into endless recursion. It used up the 16 GB of memory of the machine and stopped that night's regression.
+4. Measure and report.
 
 |Metric|Meaning|
 | --- | --- |
-|Requirement mapping rate|Proportion of requirements mapped to verification assets (test-design stage)|
-|Pass rate of requirement|Proportion of requirements with passing evidence matching the version (test-execution stage)|
-|Breakdown by importance|Mapping and pass rates by safety level and importance|
-|Unsolved problems|Number of ambiguities and days until resolution|
-|Fault-injection detection rate|Proportion of mutations detected (excluding equivalent mutations).|
+|Requirement mapping rate|Share of the requirements with a mapped verification asset (test design stage)|
+|Requirement pass rate|Share of the requirements with passing evidence for the matching version (test execution stage)|
+|Breakdown by importance|Mapping and pass rates for each safety level and importance|
+|Unresolved issues|Number of ambiguities and days until they are resolved|
+|Detection rate of fault injection|Share of the mutations that were detected (without equivalent mutations)|
 
-- If all requirements are counted with the same weight, the values in many rows (e.g., fields in the register) that are mechanically generated from the table will move significantly. Always include either importance-weighted values or a breakdown by kind.
-- The requirements coverage is a supplement to the code coverage and function coverage, not a substitute for them. Uses 3 in a row to determine the sign-off.
-- The two‐way tracking table of requirements and verification required by functional safety and aviation standards can be outputted from the table as it is.
+- If every requirement has the same weight, the many rows generated mechanically from tables (such as register fields) move the value a lot. Always add either a value weighted by importance or a breakdown by kind.
+- Requirement coverage complements code coverage and functional coverage; it does not replace them. Consider all three together for sign-off.
+- Make it possible to output the two-way traceability table between requirements and verification, which functional safety and avionics standards demand, directly from the ledger.
 
 <a id="12-並列化とaiの使い方"></a>
 
 ## 12. Parallelization and the use of AI
 
-In the original procedure, we divided the AI agents into authors and reviewers, and moved them in parallel by section.
+In the original procedure, AI agents were divided into authors and reviewers and worked in parallel on separate ranges.
 
-- The requirements are divided into the scope of responsibility by the unit (about several hundred requirements) without dividing the sections in the order of the sections of the specification.
-- The authors (the ones responsible for comparing and creating tests) and the reviewers are placed in groups for each section. Reviewers must read specifications and assets themselves, rather than accepting creators' explanations at face value.
-- Keep comparison proposals, judgments, and created-test lists in append-only files. You can stop and resume.
-- Estimated consumption (observed with the original procedure): 1 creation/review pairs used approximately (50–65) × 10,000 tokens; 1 reviewers used approximately (15–40) × 10,000 tokens. A verification-only run over 13 ranges used approximately 560 × 10,000 tokens (about 43 × 10,000 per 1 range(s)). The parallelization is consumed in a short time, so we start by reducing the number of sections.
-- If you are handling a confidential specification, you should first check the environment in which you can use AI (in your company, the handling of data storage and learning).
+- Divide the requirements into ranges in the order of the sections of the specification, without splitting a section (a few hundred requirements each).
+- For each range, pair an author (matching and writing tests) with a reviewer. The reviewer does not take the author's explanation on trust but reads the specification and the assets.
+- Keep the proposed mappings, the verdicts and the list of new tests in append-only files. The work can then be stopped and resumed.
+- Tokens used in the original procedure: about 500,000 to 650,000 for one pair of author and reviewer, and about 150,000 to 400,000 for one reviewer. A round with verification only over 13 ranges used about 5.6 million (about 430,000 per range). Parallel work uses them up in a short time, so start with a small number of ranges.
+- For a confidential specification, first confirm in which environment AI may be used (inside the company, and how data is stored or used for training).
 
 <a id="13-導入の進め方"></a>
 
 ## 13. How to introduce the method
 
-1. Pilot: 1 Perform a series of procedures on a IP. For example, a small IP with a register block and a 1 bus interface. The process is carried out in the following order: extraction of requirements, comparison with existing assets, generation tests, independent reviews, and measurements.
-2. Evaluation: Check the following points.
-   - Missed requirements during extraction, and whether paragraph classification detected them
-   - Adoption rate of references
+1. **Pilot**: carry out the whole procedure on one IP, for example a small one with a register block and one bus interface. Proceed from the extraction of requirements to matching with existing assets, generated tests, independent review and measurement.
+2. **Evaluation**: check the following points.
+   - Requirements missed in the extraction (did the classification of paragraphs detect them?)
+   - Acceptance rate of the matching
    - Number of bugs and specification issues found by new tests
-   - Fault-injection detection rate
-   - Human and AI effort
-3. Expand: Commonize the format, checklist, and generator of the logbook, and extend it to other IP.
-4. Feedback to the specification: use issue records and the list of unobservable requirements to improve how the specification is written.
+   - Detection rate of fault injection
+   - Effort of people and AI
+3. **Rollout**: make the ledger format, the checklists and the generators common, and extend them to other IPs.
+4. **Feedback to the specification**: use the issue records and the list of requirements that cannot be observed to improve how specifications are written.
 
 <a id="14-限界"></a>
 
 ## 14. Limits
 
-- The electrical characteristics, the quantitative evaluation of the operating frequency and the power consumption, and the analog circuit are excluded. The latency and timeout of the cycle units specified in the function specification are included in the object.
-- For designs with large state spaces, formal verification may not finish because of state explosion. Supplement with constrained random testing and coverage.
-- If the reference model itself is wrong, the same error as RTL is missed. The reference model needs independent review and traceability to the specification.
-- This review of AI is not human endorsement. The person responsible and the method are clearly stated in the logbook and the report.
-- The 100% response rate of a requirement does not prove that it covers all the actions of the specification. The coverage of the combination is evaluated separately by functional coverage and formal verification.
+- Electrical characteristics, quantitative evaluation of operating frequency and power, and analog circuits are out of scope. Latencies and timeouts in cycles that a functional specification defines are in scope.
+- For a design with a large state space, formal verification may not finish because of state explosion. Complement it with constrained random tests and coverage.
+- If the reference model itself is wrong, an identical error in the RTL is missed. The reference model needs an independent review and traceability to the specification.
+- A review by an AI is not approval by a person. State who reviewed what, and how, in the ledger and the reports.
+- A mapping rate of 100% does not prove that all behavior of the specification is covered. Evaluate the coverage of combinations separately with functional coverage and formal verification.
 
 <a id="付録a記録の例"></a>
 
 ## Appendix A: Examples of records
 
-Requirement line (YAML):
+A requirement row (YAML):
 
 ```yaml
 id: UART-REG-LCR-WLS-RESET
@@ -355,7 +355,7 @@ configuration: all
 checks: []
 ```
 
-The reference scheme (JSON, same as `propose.py add` in the original procedure):
+A proposed mapping (JSON, in the same form as `propose.py add` in the original procedure):
 
 ```json
 {"requirement_id": "UART-REG-LCR-WLS-RESET",
@@ -370,16 +370,16 @@ The reference scheme (JSON, same as `propose.py add` in the original procedure):
 
 ## Appendix B: Correspondence with the tools used in the original procedure
 
-|Original Tool|Generalized role|
+|Original tool|Role in the generalized procedure|
 | --- | --- |
-| `tools/requirement_source.py` |Read the specification paragraph with the hash ID|
-| `coverage/requirement-audit.json` |The two‐way response between the classification of all paragraphs and the requirements.|
-| `tools/matching_kit/propose.py` |Receive and immediately check comparison proposals (requirement ID citations, observation points, existing evidence, and existing holds).|
-| `tools/matching_kit/merge.py` |Integrate only accepted mappings into the ledger|
-| `tools/matching_kit/runsim.py` |Displays matches with execution in multiple verification points (simulator, reference model)|
-| `generators/` |Generated tests from tabular specifications|
-| `tools/behavior_coverage.py` |Ledger checks, measurements, baselines for detecting regressions, and history|
-| `tools/review_sample.py` |A person checks a random sample per stratum of the expectations an AI checked, which bounds the error rate of each stratum|
-| `tools/interpretation_splits.py` |A ledger of items where the specification reads two ways and the expectation follows one reading (linked to the issue tickets)|
-| `tools/sv2023_features.py` |A ledger of the features added by a revision of the specification and the tests that use them|
-| `tools/metamorphic.py` |Compares the outputs before and after a transform that keeps the meaning, to find defects of the verification tool or hidden dependencies of a test without relying on expectations|
+| `tools/requirement_source.py` |Reads paragraphs of the specification with their IDs and hashes|
+| `coverage/requirement-audit.json` |Classification of all paragraphs and their two-way links with the requirements|
+| `tools/matching_kit/propose.py` |Accepts proposed mappings and checks them at once (cited requirement IDs, observation points, whether the evidence exists, existing holds)|
+| `tools/matching_kit/merge.py` |Merges only the accepted mappings into the ledger|
+| `tools/matching_kit/runsim.py` |Runs a test on several sources of confirmation (simulators, reference model) and shows whether they match|
+| `generators/` |Tests generated from specifications in table form|
+| `tools/behavior_coverage.py` |Checks of the ledger, measurement, baseline (to detect regressions) and history|
+| `tools/review_sample.py` |A person checks a random sample of each stratum of the expected values that an AI checked. This gives an upper bound on the error rate of each stratum|
+| `tools/interpretation_splits.py` |Ledger of the items where the specification can be read in two ways and the expected value follows one of them (linked to the issue records)|
+| `tools/sv2023_features.py` |Ledger of the features added by a revision of the specification and of the tests that use them|
+| `tools/metamorphic.py` |Compares the output before and after a change that keeps the meaning, to find defects of a verification tool or hidden dependencies of a test without relying on expected values|

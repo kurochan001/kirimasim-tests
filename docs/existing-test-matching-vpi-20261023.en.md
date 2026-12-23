@@ -4,68 +4,68 @@
 
 [English](existing-test-matching-vpi-20261023.en.md) / [日本語](existing-test-matching-vpi-20261023.md)
 
-> Counts, percentages, and pending statuses in this document record their respective work dates.
-> The current value is [Aggregated Summary](behavior-coverage-summary.en.md); the approval history for the denominator and interpretations is in
-> See [Results of requirement extraction](requirement-extraction.en.md).
+> The counts, percentages and hold states in this document are those at the time of each piece of work.
+> For the current values, see the [generated summary](behavior-coverage-summary.en.md); for the approval history of the denominator and the interpretations,
+> see the [results of the requirement extraction](requirement-extraction.en.md).
 
-[Current aggregates](behavior-coverage-summary.en.md) / [Mapping registry](test-requirement-matching.en.md) / [Progress and observations on accumulation](existing-test-matching-review-20261022.en.md)
+[Current aggregates](behavior-coverage-summary.en.md) / [Mapping registry](test-requirement-matching.en.md) / [Cumulative progress and findings](existing-test-matching-review-20261022.en.md)
 
-Repeated existing-test mapping until provisional design requirement coverage exceeded 10%. The final value is 10.081987% (1,242/12,319 requirement). The rounded value for display is 10.08%. In fixed denominator 12,319, the 1,232 line goes beyond 10%. The final audit excluded insufficient provisional coverage and confirmed additional evidence, resulting in the 1,242 line. This is a provisional value for the requirement registry before the duplication sort, and not the proportion of all input combinations tested or the standard fit rate of a single simulator.
+Existing tests were matched repeatedly until the provisional requirement coverage (test design) exceeded 10%. The final value is **10.081987% (1,242/12,319 requirements)**, displayed as **10.08%**. With the fixed denominator of 12,319, 10% is exceeded from 1,232 rows. The final audit removed insufficient provisional mappings and confirmed additional evidence, which gave 1,242 rows. This is a provisional value for the requirement ledger before duplicates are merged; it is neither the share of all input combinations that were tried nor the conformity of a single simulator.
 
 <a id="最終結果"></a>
 
 ## Final results
 
 - Mapped requirements: 810 → 1,242 rows (432 added).
-- Added mapping evidence: 442 entries, 55 tests. The test with at least one corresponding is 975 tests → 1,030 tests.
+- Added mapping evidence: 442 entries, 55 tests. The number of tests with at least one mapping rose from 975 to **1,030**.
 - Of all 3,938 tests, 2,908 lack registered mappings. The mapping based on the verification content of all tests is still incomplete.
 - Provisional requirement coverage (test design): 6.58% → 10.08%.
 - Requirements with recorded pass results for the current inputs: 718 rows → 754 rows (36 additional rows).
-- Provisional execution verification coverage: 5.83% → 6.12% (754/12,319).
-- Finalized values: both design and execution remain unfinalized. Denominator approval, semantic deduplication and resolution of interpretation issues remain outstanding.
-- Set-level evidence: 50 → 55 requirements. This 5 requirement also handles all members as AND.
+- Provisional verified-execution rate: 5.83% → 6.12% (754/12,319).
+- Confirmed values: both design and execution are still undetermined. Denominator approval, semantic deduplication and resolution of interpretation issues remain outstanding.
+- Set-level evidence: 50 → 55 requirements. The 5 new ones also require all members (AND).
 - Decisions to hold mappings: added 39 entries; the ledger grew from 465 entries across 345 files to 504 entries across 372 files.
 
-The scope is the checked observations in 57 tests with added mappings or recorded pending decisions. 55 This does not mean that all functions of the tests have been examined. Codex (AI) performed this work; it is not independently verified by a person.
+The scope is the checked observations in 57 tests with added mappings or recorded pending decisions. It does not mean that every function of the 55 tests was examined closely. Codex (AI) performed this work; it is not independently verified by a person.
 
 <a id="照合の反復と採用基準"></a>
 
 ## Repeated matching and acceptance criteria
 
-First, we checked the variables, net, parameter, type name, and attribute, and proceeded to the 866 line. There are 942 lines for type information, unpacked / packed arrays, structures, and memory; 1,028 for ports, subroutines, clocking, and selects; 1,096 for generate, hierarchy, classes, and constraints; and 1,179 for properties/sequences, let, and statements. Finally checked dynamic prefix, frame, interface, VPI API, and IO declaration, and confirmed attainment at 1,242 rows after the final audit. Reviewed provisional registrations in the final audit; excluded 3 cases using incorrect sources, substituting API, or failing to identify the parent. Added final post-audit measurements to history and retained all history predating this work.
+Variables, nets, parameters, type names and attributes were checked first, which brought the count to 866 rows. Type information, unpacked/packed arrays, structures and memories brought it to 942 rows; ports, subroutines, clocking and selects to 1,028; generate, hierarchy, classes and constraints to 1,096; properties, sequences, let and statements to 1,179. The last group was dynamic prefixes, frames, interfaces, the VPI API and IO declarations, and the goal was confirmed at 1,242 rows after the final audit. Reviewed provisional registrations in the final audit; 3 cases that used a wrong source, substituted another API or did not identify the parent were left out of the final count. Added final post-audit measurements to history and retained all history predating this work.
 
-Read `IEEE_Std_1800-2023_SystemVerilog.pdf` in the supplied materials and the relevant extracted-text clauses; checked relation diagrams by rendering PDF. The API, properties and relations called by the C helper are linked to the SV stimulus and the actual expected-output values. The requirement ID, acceptance criteria, and denominator have not been changed to increase the count. The display of mere quotations, definitions only, or fixed labels only is not adopted. Also avoid treating a single read of vpiType as coverage of general group membership in the figure.
+Read `IEEE_Std_1800-2023_SystemVerilog.pdf` in the supplied materials and the relevant extracted-text clauses; checked relation diagrams by rendering PDF. The API, properties and relations called by the C helper are linked to the SV stimulus and the actual expected-output values. Requirement IDs, acceptance criteria and the denominator were not changed to raise the count. Mere citations, definitions alone, and output of fixed labels alone were not accepted. Also avoid treating a single read of vpiType as coverage of general group membership in the figure.
 
 For example, verified the following actual retrieval results.
 
 - Net/variable signedness, widths, bounds, initial values, array-element names/full names/indices, and parent-handle identity.
-- Stepwise Element traversal of multidimensional packed arrays, Index order from the inside, and flag differences between direct struct members and grandchildren.
+- Element traversal of multidimensional packed arrays one level at a time, the order of Index from the inside, and the difference in flags between direct struct members and members one level further down.
 - typedef names, alias targets, names and values of enum constants, typespec member types and defaults, and both NULL bounds and size0 for empty ranges.
 - Port order, names, directions, widths and high/low connections; both NULL handles and size0 for a null formal.
 - Clocking-block default skews and individual IO skew/edge; virtual-prefix Actual when null and after assignment.
 - Actual class/constraint names and declaration order, extern-prototype position, static keyword, solve order, and dist kinds/ranges/weights.
 - Property/sequence operators and operand order, strong/weak, clock names, let actual-argument order, and defaults for omitted arguments.
 - Assignment LHS/RHS, blocking and compound operators, actual delay values, and the targets of force/release/assign/deassign.
-- Difference between automatic variable and declaration from frame, all 3 values of allocation scheme, conditional values of HasActual.
+- The difference between automatic variables reached from a frame and their declarations, all 3 values of the allocation scheme, and the values of HasActual under each condition.
 - Actual routine pointer, NULL, and user data in VPI registration information; scaled time; writes through negative/descending multi-indices and reads on the SV side.
 
 <a id="追加したand集合証拠"></a>
 
 ## Added AND-set evidence
 
-- Indexed access to 37.11: requires single index and multi-index 2 tests.
-- The 37.19 constant select: constant/variable index and static/dynamic parent conditions are shared by the 2 tests.
+- Indexed access of 37.11: needs 2 tests, one for a single index and one for a multi-index.
+- The 37.19 constant select: 2 tests divide the conditions constant/variable index and static/dynamic parent between them.
 - bit-select constant in 37.58: 2 tests divide coverage between index conditions and propagation from a nonconstant parent select.
-- The 37.34 constraint order: the declaration position of the external prototype and the actual content order of the internal item are shared by the 2 tests.
+- The 37.34 constraint order: 2 tests divide the declaration position of the extern prototype and the actual order of the inner items between them.
 - 37.48 clocking defaults: 2 tests jointly cover block/IO input/output skews and edges.
 
-The execution confirmation is only available if all members are fresh passes in the same simulator and execution snapshot. Do not combine partial successes from different runs. Design mappings and execution success are distinguished too.
+Execution counts as confirmed only if every member is a fresh pass in the same snapshot of the same simulator. Do not combine partial successes from different runs. Design mappings and execution success are distinguished too.
 
 <a id="m59nullそのものを検査していない"></a>
 
 ## M59: does not check NULL itself
 
-The else in `test_vpi_parameters`’s `if (left && right)` yields no range even when only one side is NULL. Some nettype/virtual-interface/interface-typespec helpers convert both NULL handles and valid handles named NULL to the same none. The 0 case/default expressions also do not distinguish an iterator that immediately ends its scan on a non-NULL result. These are not used to prove the obligation of "both boundaries NULL" and "With/Expr/Parent/iterator is NULL". For empty typespec ranges, one-sided absence has a distinct display and size0 is also read, so accepted that requirement.
+The else in `test_vpi_parameters`’s `if (left && right)` yields no range even when only one side is NULL. Some nettype/virtual-interface/interface-typespec helpers convert both NULL handles and valid handles named NULL to the same none. Zero expressions for case/default are not distinguished from an iterator that immediately ends its scan on a non-NULL result. These were not used as evidence for the obligations "both bounds are NULL" and "With/Expr/Parent/iterator is NULL". For empty typespec ranges, a missing bound on one side is displayed differently and size 0 is read as well, so the test was accepted for that requirement.
 
 <a id="m60存在や個数だけでは取得対象が正しいといえない"></a>
 
@@ -77,41 +77,41 @@ Many child relations and do-while of control statements only check for the exist
 
 ## M61: the cited clause number does not match the supplied 2023 edition
 
-`test_vpi_delay_expressions` describes 37.75 as continuous assignment and 37.80 as primitives, but in the supplied PDF they are Do-while/foreach and Callback, respectively. The corresponding models are 37.47 and 37.35. The get_time citation in `test_vpi_time_queue` is also 38.11, and the supplied edition defines API as 38.13. In this case, we have not changed the citation to preserve the existing metadata and input hash, and we have reserved the correspondence to that section. If the reference number is corrected, it is also necessary to retrieve evidence for the input after the update.
+`test_vpi_delay_expressions` describes 37.75 as continuous assignment and 37.80 as primitives, but in the supplied PDF they are Do-while/foreach and Callback, respectively. The corresponding models are 37.47 and 37.35. The get_time citation in `test_vpi_time_queue` is also 38.11, and the supplied edition defines API as 38.13. This time the citations were left unchanged so that the existing metadata and input hashes stay valid, and the mapping to these clauses is on hold. If the numbers are corrected, new evidence is needed for the changed input.
 
 <a id="m62複合要求の一部を行全体へ広げない"></a>
 
 ## M62: do not extend part of a compound requirement to the whole row
 
-Separately checked every scalar/vector kind; parent and leaf flags of packed arrays; element counts from bit width and range products; all typespec-unwind endpoints; range order including queues; struct and union member types; DPI import/export/pure/context; function size versus return-variable size; and class exclusions for static/automatic/event/built-in items. Partial observations are not assigned to the entire complex row. Restrict mappings to individual supported figure property/relation rows or AND sets. Even if the constraint is non-extern, the mere display of `!= vpiExternAcc` as 0 does not prove the actual value 0.
+Separately checked every scalar/vector kind; parent and leaf flags of packed arrays; element counts from bit width and range products; all typespec-unwind endpoints; range order including queues; struct and union member types; DPI import/export/pure/context; function size versus return-variable size; and class exclusions for static/automatic/event/built-in items. Partial observations are not mapped as they are to a whole compound row. Mappings are limited to individual rows for a property or relation in the figure that does hold, or to AND sets. For a non-extern constraint, too, printing 0 for `!= vpiExternAcc` does not prove that the value obtained is 0.
 
 <a id="m63object-idの64bit値を検査していない"></a>
 
 ## M63: does not check the 64-bit value of an object ID
 
-`test_vpi_class_obj_id.c` uses `vpi_get(vpiObjId, ...)` and `PLI_INT32`. Low-part comparison cannot verify the standard's 64bit property, so Object ID rows were not registered. The class-variable→typespec relation in which the same test retrieves named items was accepted as a separate observation.
+`test_vpi_class_obj_id.c` uses `vpi_get(vpiObjId, ...)` and `PLI_INT32`. Comparing the low part cannot verify the standard's 64bit property, so Object ID rows were not registered. The class-variable→typespec relation in which the same test retrieves named items was accepted as a separate observation.
 
 <a id="m64kindに合わないlhs問い合わせ"></a>
 
 ## M64: an LHS query inappropriate for the object kind
 
-`test_vpi_case_loop_force_stmts.c`'s describe_stmt performs a Lhs query to all statements before switching. It also queries case/foreach/do-while without LHS, so move the queries inside branches for the corresponding kinds. In this comparison, stimulus and helper were not changed, and the observation of non-NULL only of do-while was not accepted.
+`test_vpi_case_loop_force_stmts.c`'s describe_stmt makes the Lhs query for every statement before the switch. It also queries case/foreach/do-while without LHS, so move the queries inside branches for the corresponding kinds. In this matching, the stimulus and the helper were not changed, and an observation that only checks non-NULL for do-while was not accepted.
 
 <a id="実行証跡保全検査"></a>
 
 ## Execution evidence, preservation and checks
 
-Original simulation tests were not rerun. Compared the saved Icarus 13.0 / Verilator 5.052 and partial-run results against the current input SHA-256 and runner identifier. The 36 line has increased execution confirmation among the new 432 lines. Known, unsupported, and stale results are not treated as passes. The difference between execution verification coverage over 754 rows and design requirement coverage over 1,242 rows includes these unsuccessful cases.
+Original simulation tests were not rerun. Compared the saved Icarus 13.0 / Verilator 5.052 and partial-run results against the current input SHA-256 and runner identifier. Of the 432 new rows, 36 gained confirmed execution. Known, unsupported, and stale results are not treated as passes. The difference between verified-execution rate over 754 rows and design requirement coverage over 1,242 rows includes these unsuccessful cases.
 
-Mechanically compared and preserved 12,319 requirement definitions, denominator identifier, material-audit results, existing checks/check_groups, and pending assessments. There are no changes to existing tests, expectations, metadata, C helper, and runners, and no new tests are added. Denominator SHA-256 is `d9e94724b317c8668673f4f4883c4923bf94caad46d79ba7c79e1fd16302e6ac`; the measurement-rule version is 3.
+Mechanically compared and preserved 12,319 requirement definitions, denominator identifier, material-audit results, existing checks/check_groups, and pending assessments. Existing tests, expected values, metadata, C helpers and runners were not changed, and no tests were added. Denominator SHA-256 is `d9e94724b317c8668673f4f4883c4923bf94caad46d79ba7c79e1fd16302e6ac`; the measurement-rule version is 3.
 
-The 74 test of the management tool, the hash of the supply document, the consistency of the requirement compliance, the judgment table, the saved execution trace, the catalogue, the statistics, the depth, the product, the metadata, and the diff were carried out. The 2,908 unregistered tests and 504 pending entries remain for future mapping and are not considered complete.
+The 74 tests of the management tools were run, and the following were checked for consistency: hashes of the supplied documents, requirement mappings, the decision ledger, saved evidence of runs, the catalog, statistics, depth, generated files, metadata, and the diff. The 2,908 unregistered tests and 504 holds are not treated as complete; they remain for the next matching.
 
 <a id="今回追加した対応の索引"></a>
 
 ## Index of mappings added in this round
 
-The following indexes the 442 additions. The complete ID of each request is followed by `SV2023-`. The stimulus, expectation output, C anchor, input SHA-256, and the person and date are in the checks of [behaviors.json](../coverage/behaviors.json). Indexing does not mean that the entire file has been checked.
+The following is an index of the 442 additions. The full ID of each requirement starts with `SV2023-`. Stimulus, expected output, C anchor, input SHA-256, reviewer and date are in the checks of [behaviors.json](../coverage/behaviors.json). The index does not mean that a whole file was examined closely.
 
 - [test_vpi_array_var](../tests/ch37/test_vpi_array_var.sv) / [C](../tests/ch37/test_vpi_array_var.c): `37.17-EXTRACT-ARRAY-SIZE`, `37.17-EXTRACT-DIAGRAM-039`, `37.17-EXTRACT-DIAGRAM-040`, `37.17-EXTRACT-DIAGRAM-041`, `37.17-EXTRACT-DIAGRAM-045`, `37.17-EXTRACT-DIAGRAM-046`, `37.17-EXTRACT-DIAGRAM-074`, `37.17-EXTRACT-DIAGRAM-075`, `37.17-EXTRACT-DIAGRAM-076`, `37.17-EXTRACT-VARIABLE-ARRAY-INDICES`.
 - [test_vpi_attribute_object](../tests/ch37/test_vpi_attribute_object.sv) / [C](../tests/ch37/test_vpi_attribute_object.c): `37.83-EXTRACT-DIAGRAM-001`, `37.83-EXTRACT-DIAGRAM-049`, `37.83-EXTRACT-DIAGRAM-050`, `37.83-EXTRACT-DIAGRAM-053`.

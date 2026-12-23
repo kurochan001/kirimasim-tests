@@ -4,11 +4,11 @@
 
 [English](lyra-disagreement-review-20261025.en.md) / [日本語](lyra-disagreement-review-20261025.md)
 
-[Differences between simulators and the standard](simulator-differences.md) / [How to view Nightly results](nightly-results.en.md) / [Procedure book](requirements-to-tests-method.en.md)
+[Differences between simulators and the standard](simulator-differences.md) / [How to view Nightly results](nightly-results.en.md) / [Procedures](requirements-to-tests-method.en.md)
 
-Lyra is used as a comparison simulator in nightly runs, rather than for `:oracle:` (Sections 7.1 and 12 of [Procedure book](requirements-to-tests-method.en.md)). The results were used as a reason to revise the expected values.
+Lyra is not used for `:oracle:`; it runs every night as a simulator for comparison (Sections 7.1 and 12 of the [procedures](requirements-to-tests-method.en.md)). Its results were used here as an occasion to review expected values.
 
-The scope is the 194 tests that Lyra (fixed commit `7e2c604b9ab2`) could execute but that did not produce the expected results, out of 1,314 tests whose expected values are based on the standard alone (`:oracle: spec`). Used the scheduled nightly results from 2026-10-25 ([Run 40135271002](https://github.com/kurochan001/kirimasim-tests/actions/runs/40135271002), suite commit `c87448b`). kirimasim results are also shown alongside. However, Lyra and kirimasim share the slang frontend, so their agreement on parsing or elaboration is not independent corroboration.
+The scope is the 194 tests that Lyra (fixed commit `7e2c604b9ab2`) could execute but that did not produce the expected results, out of 1,314 tests whose expected values are based on the standard alone (`:oracle: spec`). The data are the scheduled nightly results of 2026-10-25 ([Run 40135271002](https://github.com/kurochan001/kirimasim-tests/actions/runs/40135271002), suite commit `c87448b`). kirimasim results are also shown alongside. However, Lyra and kirimasim share the slang frontend, so their agreement on parsing or elaboration is not independent corroboration.
 
 <a id="まとめ"></a>
 
@@ -16,48 +16,48 @@ The scope is the 194 tests that Lyra (fixed commit `7e2c604b9ab2`) could execute
 
 |Classification|Test count|Results of the review|
 | --- | ---: | --- |
-|Output disagreements| 65 |Faulty test judgments in 2 tests (listed below; fixed). The other errors were due to the lack of implementation or errors on the Lyra side, and all the expected values were correct in the verified rules.|
-|Rejecting standard code (compilation error)| 28 |Most are slang diagnostics. Every case checked had a correct test; slang was too strict.|
-|Acceptance of standard-violating code| 86 |No simulator rejects the design at the expected location. The only reason is to verify AI, so it is a priority to review.|
-|Internal error crash| 10 |Lyra side problem|
-|Illegal code rejected at a different location| 5 |Lyra side problem|
+| Output mismatch | 65 | Two tests with a faulty pass condition (below, corrected). The rest are missing features or errors on the Lyra side; for every rule that was checked, the expected value was right |
+| Rejection of legal code (compilation error) | 28 | Most are slang diagnostics. In every case that was checked the test was right and slang was too strict |
+| Acceptance of illegal code | 86 | No simulator rejects the design at the expected place. The only grounds are the check by an AI, so these have priority for review |
+| Internal error or crash | 10 | A problem on the Lyra side |
+| Illegal code rejected at a different place | 5 | A problem on the Lyra side |
 
-No test found the expected output to be incorrect.
+No test was found whose expected output is wrong.
 
 <a id="見つかったテストの不備判定の正規表現が書式に依存している"></a>
 
 ## Test defect found: the assessment regex depends on formatting
 
-`:expected_stderr_regex:` in the following 2 tests requires `error` to precede the location (`ファイル:行:`) on the same line. This is the format used by Icarus Verilog (`ERROR: ファイル:行: …`) and Verilator (`%Error: ファイル:行: …`). kirimasim and Lyra are the formats of clang (`ファイル:行: error: …`), with the location coming first. The message format of severity tasks is left to the tool (20.10). The commentary of the test also says that "the text is not compared."
+In the following 2 tests, `:expected_stderr_regex:` required `error` to come before the location (`file:line:`) on the same line. That is the format of Icarus Verilog (`ERROR: file:line: …`) and Verilator (`%Error: file:line: …`). kirimasim and Lyra use the clang format (`file:line: error: …`), with the location first. The format of the messages of severity tasks is left to the tool (20.10), and the comments of these tests also say that the text is not compared.
 
 |Test| `:oracle:` |Status|
 | --- | --- | --- |
-| `ch16/test_deferred_assertion_default_error` | `spec` |kirimasim reports errors only on lines 43 and 44 as expected, but formatting causes a mismatch. The same applies to Lyra|
-| `ch16/test_immediate_assertion_default_error` | `spec verilator@5.052` |Same writing. Neither Lyra nor kirimasim implements `$assertcontrol`, so these cases are not yet listed.|
+| `ch16/test_deferred_assertion_default_error` | `spec` |kirimasim reports errors only on lines 43 and 44 as expected, but the format causes a mismatch. The same applies to Lyra|
+| `ch16/test_immediate_assertion_default_error` | `spec verilator@5.052` | Written in the same way. Lyra and kirimasim do not implement `$assertcontrol`, so the problem had not shown up yet |
 
-On 2026-10-25, corrected the regular expression to accept either order (either `error[^\n]*ファイル:行:` or `ファイル:行:[^\n]*error`). The required and forbidden lines are not changed. I have also corrected the comments, so that the line numbers do not move.
+On 2026-10-25 the regular expression was changed to accept either order (`error[^\n]*file:line:` or `file:line:[^\n]*error`). The lines that are required and forbidden did not change. The comments were corrected as well, without moving the line numbers.
 
 - Reran 2 tests with Icarus Verilog 13.0 and Verilator 5.052 (seed 1/73), recorded in `coverage/results/regex-refinement-20261025-*.json`.
-- `test_immediate_assertion_default_error` matches Verilator 5.052 as described in `:oracle:`. All 2 tests on Icarus 13.0 remain known.
+- `test_immediate_assertion_default_error` matches Verilator 5.052 as described in `:oracle:`. Both tests remain known on Icarus 13.0.
 - `test_deferred_assertion_default_error` now agrees on kirimasim.
-- The ledger’s 3 rationales citing the regex line, and their input hashes, were refreshed.
+- The grounds of 3 ledger rows that cite the line of the regular expression, and their input hashes, were updated.
 
 <a id="規格で確かめた規則"></a>
 
 ## Rules checked against the standard
 
-For the following output mismatches and rejections of standard-compliant code, checked the standard's text and concluded that the tests and expected values are correct.
+For the following output mismatches and rejections of legal code, the text of the standard was checked, and the test and its expected value were found to be right.
 
-|Test|Rationale|Judgment|
+|Test|Rationale|Result|
 | --- | --- | --- |
-| `ch11/test_conditional_real_shortreal_branch_promotion` | 11.4.11、6.12 |shortreal is single precision, hence 16777216.0. Lyra and kirimasim retain double precision|
-| `ch4/test_reactive_region_set_order` | 4.5 |Active regions are processed first, so the module side records first|
-| `ch6/test_string_atoreal_scan_rules` | 6.16.10、5.7.2 |We can use the underline of the real constant 10.25|
-|4 tests, including `atoi("-12")`| 6.16.9 |atoi does not interpret a sign, so the result is 0. kirimasim behaves as expected|
+| `ch11/test_conditional_real_shortreal_branch_promotion` | 11.4.11, 6.12 |shortreal is single precision, hence 16777216.0. Lyra and kirimasim retain double precision|
+| `ch4/test_reactive_region_set_order` | 4.5 |Active regions are processed first, so the module side records its value first|
+| `ch6/test_string_atoreal_scan_rules` | 6.16.10, 5.7.2 | A real constant may contain underscores, so the result is 10.25 |
+|4 tests, including `atoi("-12")`| 6.16.9 |atoi does not interpret a sign, so the result is 0. kirimasim gives the expected value|
 | `ch19/test_option_member_defaults` | 19.7.1 |Of covergroup type options, only real_interval becomes a coverpoint default|
-|`ch11/test_stream_item_order_struct_union_object_assoc` and 1 tests| 11.4.14.1 |Non-bit-stream structures, unions and classes also have rules for ordering their elements. The slang diagnostic that it is not a bit-stream type is too strict.|
-| `ch11/test_concatenation_pattern_string_operand_and_replication` | 11.4.12.2 |If there is a string operand, the other is implicitly converted to a string|
-|3 interconnect tests| 6.6.8、23.3.3.7.2 |The interconnect is used for terminal connections and net_alias.|
+| `ch11/test_stream_item_order_struct_union_object_assoc` and 1 other test | 11.4.14.1 | For structures, unions and classes that are not bit-stream types, there is a rule that orders them element by element. The slang diagnostic "not a bit-stream type" is too strict |
+| `ch11/test_concatenation_pattern_string_operand_and_replication` | 11.4.12.2 |If one operand is a string, the others are implicitly converted to string|
+| 3 interconnect tests | 6.6.8, 23.3.3.7.2 | An interconnect can be used for terminal connections and in net_alias |
 
 The 12 config-test mismatches occur because Lyra does not implement config; the 28 timing-check mismatches occur because Lyra does not implement timing checks.
 

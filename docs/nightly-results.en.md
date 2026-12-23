@@ -323,7 +323,7 @@ For feature interactions, publish separately writes `interaction-coverage.md` an
 
 Publication generates `README.md` in English and `README.ja.md` in Japanese, with matching English/Japanese charts. The three coverage Markdown reports use Japanese `.md` and English `.en.md` filenames with language-switch links. Both versions use the same recorded results; publication does not rerun a simulator or change the raw JSON. These additional files appear on the public branch after publication using the updated tools completes.
 
-Main includes fixed-release runs, partial reruns, local full-suite Ghost results and local kirimasim runs; Nightly executes development versions. Commits, scope and versions differ, so their percentages are not results under identical conditions. Collective evidence requires every member in the same run.
+Main includes fixed-release runs, partial reruns, local full-suite Ghost results and local kirimasim runs; Nightly executes development versions. Commits, scope and versions differ, so their percentages are not results under identical conditions. Set-level evidence requires every member in the same run.
 
 <a id="更新されていないときの確認順"></a>
 

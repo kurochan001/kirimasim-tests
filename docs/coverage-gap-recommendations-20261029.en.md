@@ -4,9 +4,9 @@
 
 [English](coverage-gap-recommendations-20261029.en.md) / [日本語](coverage-gap-recommendations-20261029.md)
 
-Scope: Suite: 7,744 tests; denominator: 12,298 rows. Counts are as of 2026-10-29, after fixes for Issues #6–#19, 2 tests added from this investigation, and 2 FST tests. The 2 tests in FST have no registered requirement mappings, so requirement-mapping and verified-execution counts are unchanged. See [Added scope](fst-tests-20261029.md). Subsequent counts and tool-support descriptions record the state at this investigation. For current values, see [Summary of the aggregate](behavior-coverage-summary.en.md) and [Tests per clause](coverage-depth.md).
+Scope: suite of **7,744 tests**, denominator of **12,298 rows**. Counts are as of 2026-10-29, after fixes for Issues #6–#19, the addition of 2 tests from this investigation and 2 FST tests. The 2 FST tests have no registered requirement mappings, so requirement-mapping and verified-execution counts are unchanged. See [Added scope](fst-tests-20261029.md). Subsequent counts and tool-support descriptions record the state at this investigation. For current values, see the [generated summary](behavior-coverage-summary.en.md) and [Tests per clause](coverage-depth.md).
 
-See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary](interaction-verification.en.md#保存実行の概要) for subsequent cross-feature additions. Unmapped requirements in this investigation and unsupported interaction-run cases have different denominators and meanings.
+See the [introductory guide](interaction-verification.en.md) and [Saved-run summary](interaction-verification.en.md#保存実行の概要) for subsequent cross-feature additions. Unmapped requirements in this investigation and unsupported interaction-run cases have different denominators and meanings.
 
 <a id="結論"></a>
 
@@ -14,8 +14,8 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 - Every one of the 1,010 leaf clauses counted in per-clause test statistics is directly cited by at least 2 tests. This means the minimum test count was met for the target main-text clauses in Chapters 3–40; it does not mean all requirements in every clause, excluded clauses, or annexes are covered.
 - Priority is given to clusters of unmatched rows that can be tested, rows that have been matched but have no record of the pass result, and rows that have only standard expected values and are validated by other tools or reference models.
-- Checking existing tests with `behavior_coverage.py --candidates <clause>` before adding new ones is the most cost-effective approach. Of the original 6 candidates, 5 were already observed by existing tests, so mapped them through links rather than creating new tests.
-- Actually added 2 new tests for attribute namespaces and combined-file compilation units, which existing tests did not observe.
+- Checking existing tests with `behavior_coverage.py --candidates <clause>` before adding new ones is the most cost-effective approach. Of the original 6 candidates, 5 were already observed by existing tests, so they were mapped by adding links instead of writing new tests.
+- The tests actually added are 2, for attribute namespaces and combined-file compilation units, which existing tests did not observe.
 
 <a id="1-現在の指標"></a>
 
@@ -25,19 +25,19 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 |---|---:|
 |Register line (denominator)| 12,298 |
 |Requirement mappings| 10,986 |
-|Unsupported| 1,312 |
-|Execution verification| 7,330 |
+|Unmapped| 1,312 |
+|Verified execution| 7,330 |
 |Mapped, no recorded passes| 3,656 |
-|Clauses with only standard-only tests| 201 |
+|Clauses whose tests are all standard-only| 201 |
 |Clauses with at most 2 tests| 120 |
-|Clauses with only 1 tests| 0 |
+| Clauses with only 1 test | 0 |
 |Unregistered existing tests| 2,434 / 7,744 |
 
 <a id="2-章別の内訳"></a>
 
 ## 2. Per-chapter breakdown
 
-|Chapter|Total|Mapping|Unsupported|Mapped, no evidence|Execution verification|
+|Chapter|Total|Mapped|Unmapped|Mapped, no evidence|Verified execution|
 |---:|---:|---:|---:|---:|---:|
 | 2 Normative references | 2 | 0 | 2 | 0 | 0 |
 | 3 Design and verification building blocks | 146 | 119 | 27 | 7 | 112 |
@@ -96,7 +96,7 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 ## 3. Clauses with mapped tests but no recorded pass (top 25)
 
-|Clause|Total|Mapping|No evidence|Execution|
+|Clause|Total|Mapped|No evidence|Executed|
 |---|---:|---:|---:|---:|
 | 37.16 Nets | 119 | 113 | 108 | 5 |
 | L.2 Source code | 87 | 85 | 85 | 0 |
@@ -128,7 +128,7 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 ## 4. Clauses with the most unmapped requirements (top 25)
 
-|Clause|Total|Mapping|Unsupported|Execution|
+|Clause|Total|Mapped|Unmapped|Executed|
 |---|---:|---:|---:|---:|
 | 34.4 Protect pragma directives | 36 | 1 | 35 | 1 |
 | 34.5.11.2 Description | 21 | 0 | 21 | 0 |
@@ -162,19 +162,19 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 |Candidate|Clause|Original objective|Result|
 |---|---:|---|---|
-| `ch20/test_assertion_control_tasks.sv` | 20.11 | control type 0–11、mask、counter |Many existing `test_assertcontrol_*` tests exist; `test_assertcontrol_callbacks_system` already observes unchanged counters. Mapped through links|
-| `ch23/test_port_net_collapsing.sv` | 23.3.3.7 |tri0 / tri1 /supply collapsing|The existing `test_port_collapse_internal_tri0_tri1` / `..._supply` has already been observed in 4 cells of the same type. Mapped through links|
+| `ch20/test_assertion_control_tasks.sv` | 20.11 | control types 0–11, mask, counter |Many existing `test_assertcontrol_*` tests exist; `test_assertcontrol_callbacks_system` already observes unchanged counters. **Covered by adding links**|
+| `ch23/test_port_net_collapsing.sv` | 23.3.3.7 |tri0 / tri1 / supply collapsing|The existing `test_port_collapse_internal_tri0_tri1` / `..._supply` already observe 4 cells of the same type. **Covered by adding links**|
 | `ch28/test_bufif_notif_truth_tables.sv` | 28.6 |bufif/notif truth tables|Unmapped rows: 0. Existing tests already observe the behavior; execution evidence is missing. No new test needed|
 | `ch28/test_mos_switch_strengths.sv` | 28.7 |MOS truth table and strengths|Unmapped rows: 0. Existing tests already observe the behavior; execution evidence is missing. No new test needed|
 | `ch18/test_constraint_guards.sv` | 18.5.12 |Guard 0/1/E/R logic|Unmapped rows: 0. Existing tests already observe the behavior; execution evidence is missing. No new test needed|
-| `ch19/test_coverage_option_levels.sv` | 19.7 / 19.7.1 |option / type_option permission level|Many unmapped rows concern prohibitions and cannot be observed by positive tests. The ledger kind is also normal, so a decision is needed between reclassifying as illegal and leaving the interpretation pending. Pending|
+| `ch19/test_coverage_option_levels.sv` | 19.7 / 19.7.1 |Levels at which option / type_option are permitted|Many of the unmapped rows are about levels where the option is prohibited, which a positive test cannot observe. The ledger kind is also normal, so it has to be decided whether to reclassify it as illegal or to put the interpretation on hold. **On hold**|
 
 <a id="51-既存テストへのリンク"></a>
 
 ### 5.1 Links to existing tests
 
-- `test_port_collapse_internal_tri0_tri1.sv` → `COLLAPSE-4-4`（tri0/tri0）、`COLLAPSE-5-5`（tri1/tri1）
-- `test_port_collapse_internal_supply.sv` → `COLLAPSE-7-7`（supply0/supply0）、`COLLAPSE-8-8`（supply1/supply1）
+- `test_port_collapse_internal_tri0_tri1.sv` → `COLLAPSE-4-4` (tri0/tri0), `COLLAPSE-5-5` (tri1/tri1)
+- `test_port_collapse_internal_supply.sv` → `COLLAPSE-7-7` (supply0/supply0), `COLLAPSE-8-8` (supply1/supply1)
 - `test_assertcontrol_callbacks_system.sv` → `COUNTERS-UNAFFECTED`
 
 <a id="52-新規に追加したテスト"></a>
@@ -183,16 +183,16 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 |Test|Clause|Content|Verification|
 |---|---:|---|---|
-| `tests/ch3/test_attribute_namespace.sv` | 3.13 |Apply the same attribute name marker to a module, variable, and net; verify `x=2` without name conflicts|Both Icarus 13.0 and Verilator 5.052 pass|
+| `tests/ch3/test_attribute_namespace.sv` | 3.13 |Gives the same attribute name, marker, to a module, a variable and a net and checks `x=2` without a name conflict|Both Icarus 13.0 and Verilator 5.052 pass|
 | `tests/ch3/test_compilation_unit_shared_across_files.sv` | 3.12.1 |Compile 2 files on the same command line and verify that one file's `$unit` variable and function are visible from the other, producing `unit=42`|Both Icarus 13.0 and Verilator 5.052 pass|
 
-|Metric|Before Adding|After addition|
+|Metric|Before|After|
 |---|---:|---:|
 |Requirement mappings| 10,984 | **10,986** |
-|Unsupported| 1,314 | **1,312** |
-|Execution verification| 7,328 | **7,330** |
+|Unmapped| 1,314 | **1,312** |
+|Verified execution| 7,328 | **7,330** |
 |Test mapping rate| 89.32% | **89.33%** |
-|Execution verification coverage| 59.59% | **59.60%** |
+|Verified-execution rate| 59.59% | **59.60%** |
 
 Execution evidence for the 2 added tests is recorded in `coverage/results/coverage-tests-20261029-icarus13.json` and `...-verilator.json`.
 
@@ -200,18 +200,18 @@ Execution evidence for the 2 added tests is recorded in `coverage/results/covera
 
 ## 6. Where to add new tests next
 
-These clauses have remaining unsupported rows and appear observable in positive simulations. 2 tests for 3.12.1 / 3.13 have been added; the remaining scope concerns other namespace rules.
+These clauses still have unmapped rows and look observable in a positive simulation. 2 tests for 3.12.1 / 3.13 have been added; what remains are the other rules of name spaces.
 
-|Clause|Unsupported|Examples of tests to add|Intended tools|
+|Clause|Unmapped|Examples of tests to add|Intended tools|
 |---|---:|---|---|
-| 3.12.1 / 3.13 | 12 |Remaining namespace rules, PLI unit iterator|Icarus / Verilator (PLI requires confirmation)|
+| 3.12.1 / 3.13 | 12 |Remaining namespace rules, PLI unit iterator|Icarus / Verilator (PLI to be confirmed)|
 | 13.4 / 13.4.1 | 12 |void / implicit call, return type range, unused return value| Icarus / Verilator |
-| N.2 | 8 |`$dist_*` seed updates, ranges, and argument validation|Needs confirmation|
+| N.2 | 8 |`$dist_*` seed updates, ranges, and argument validation|To be confirmed|
 | 32.4.4 | 8 | SDF interconnect annotation | Icarus |
-| 33.3.1 | 8 |Library map files and path resolution|Needs confirmation|
+| 33.3.1 | 8 |Library map files and path resolution|To be confirmed|
 | 12.4.2.1 | 7 |unique / priority violation reporting and flushing| Icarus / Verilator |
 | 20.10.1 | 7 |Elaboration severity and generate conditions| Icarus / Verilator |
-| 14.16 / 14.14 | 11 | synchronous drive、global clocking |Needs confirmation|
+| 14.16 / 14.14 | 11 | Synchronous drives, global clocking | To be confirmed |
 | 10.8 | 6 |Propagation of assignment-like context| Icarus / Verilator |
 | 8.29 | 5 |Class-object new/delete and weak references| Verilator |
 
@@ -219,7 +219,7 @@ These clauses have remaining unsupported rows and appear observable in positive 
 
 ## 7. Clusters that need evidence more than new tests
 
-|Chapter|Mapped, no evidence|Mapping policy|
+|Chapter|Mapped, no evidence|Approach|
 |---|---:|---|
 | 37 VPI object model diagrams | 1,385 |Review existing tests by chapter and record expected values for pinned simulators|
 | 16 Assertions | 325 |Review existing tests by chapter and record expected values for pinned simulators|
@@ -246,12 +246,12 @@ These clauses have remaining unsupported rows and appear observable in positive 
 
 |Domain|Unmapped / no evidence|Reason|
 |---|---:|---|
-|Clause 34: protected envelopes|209 Not supported|Icarus ignores pragma, Verilator discards base64|
-|Chapter 40 coverage API|46 Not supported|Target tools have implementation/observation limitations. Does not mean the entire chapter is unimplemented|
-|Chapter 37/38 VPI|187 Not supported|Icarus exposes a limited object model|
-|H / Chapter 35 DPI|Before/after 60|`svdpi_src.h` absent; deprecated DPI unimplemented|
-|Chapter 31 timing checks|26 Not supported|Icarus unsupported; Verilator ignores specify|
-|Chapter 19 covergroup|39 Not supported|Icarus is a syntax error. Verilator 5.052 retains differences from the standard in bins, options, and coverage calculation ([Simulator differences](simulator-differences.md#verilator-5052))|
+|Clause 34: protected envelopes|209 unmapped|Icarus ignores pragma, Verilator reads and discards base64|
+|Chapter 40 coverage API|46 unmapped|Target tools have implementation/observation limitations. Does not mean the entire chapter is unimplemented|
+|Chapter 37/38 VPI|187 unmapped|Icarus exposes a limited object model|
+|H / Chapter 35 DPI|About 60|`svdpi_src.h` absent; deprecated DPI unimplemented|
+|Chapter 31 timing checks|26 unmapped|Not supported by Icarus; Verilator ignores specify|
+|Chapter 19 covergroup|39 unmapped|Icarus reports a syntax error. Verilator 5.052 retains differences from the standard in bins, options, and coverage calculation ([Simulator differences](simulator-differences.md#verilator-5052))|
 
 <a id="9-再現"></a>
 
@@ -272,5 +272,5 @@ python3 tools/coverage_depth.py --check --minimum-tests 2
 
 - Figures are based on saved evidence as of 2026-10-29. Some Ghost evidence is stale for modified tests.
 - “Unmapped” means no registered requirement mapping, not absence of tests.
-- For areas difficult to verify by execution on target tools (such as 34/40/37/38/31/H), state unsupported features and observation limits explicitly. This does not mean verification is impossible under the specification. If a corresponding tool or independent reference model is available, the verification method is reconsidered.
+- For areas difficult to verify by execution on target tools (such as 34/40/37/38/31/H), state unsupported features and observation limits explicitly. This does not mean verification is impossible under the specification. If a corresponding tool or independent reference model is available, the verification method is to be reconsidered.
 - Confirm simulator support for additions by executing them and checking for `unsupported` before finalizing.

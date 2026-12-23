@@ -119,8 +119,8 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 |---|---:|---:|---|
 | directive構文 | 43 | 2 | キーワード値と既定値が読めない／20 語は未実装 |
 | envelope構造 | 24 | 2 | 復号器が無く、平文置換も delimiter 検査も起きない |
-|鍵ブロック| 26 | 0 | 鍵ストアが無い。key_block + data_block は Verilator でも失敗 |
-|ダイジェスト| 38 | 0 | digest_* は Verilator で全滅、Icarus は無視 |
+| key block | 26 | 0 | 鍵ストアが無い。key_block + data_block は Verilator でも失敗 |
+| digest | 38 | 0 | digest_* は Verilator で全滅、Icarus は無視 |
 | 暗号化/encoding | 51 | 1 | 暗号器も復号器も無い。base64 以外は未対応 |
 | 可視性 | 17 | 0 | 暗号化出力が存在しない |
 | エラー | 9 | 0 | 誤り条件に到達できない。規格はメッセージを定めない |

@@ -212,7 +212,7 @@ The [README progress chart](../README.md#test-progress) combines passing evidenc
 
 Illegal-design tests can falsely pass through unsupported-syntax rejection. Their Icarus/Verilator execution evidence therefore requires reviewed fixed-release oracles. Nightly Match counts do not directly become confirmed requirements.
 
-Execution alone does not enter the numerator. For illustration, among 60 mapped requirements, 40 with admissible passes, ten with fail and ten with unsupported yield 40 execution-confirmed requirements. This differs from runner invocations or test-file counts. A union across environments means each counted requirement has admissible evidence; it [does not combine parts of one AND group across runs](#q19-can-partial-successes-from-different-simulators-satisfy-an-and-group).
+Execution alone does not enter the numerator. For illustration, among 60 mapped requirements, 40 with admissible passes, ten with fail and ten with unsupported yield 40 requirements with verified execution. This differs from runner invocations or test-file counts. A union across environments means each counted requirement has admissible evidence; it [does not combine parts of one AND group across runs](#q19-can-partial-successes-from-different-simulators-satisfy-an-and-group).
 
 Per-simulator rows also include saved runs of narrow subsets. Read the source, version and not-run counts; a low fraction does not mean the tool produced incorrect behavior for every remaining requirement.
 
