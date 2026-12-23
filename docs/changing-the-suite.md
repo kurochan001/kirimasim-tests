@@ -20,7 +20,7 @@ This guide lists what to update, and which checks to run, after a change to a te
 | A runner (`tools/run_*.py`), `tools/suite_results.py` or `tools/normalize_output.py` | Decide whether the change is worth new runs: it invalidates every saved result of that simulator, or of all simulators for the two shared files | Run the affected tests again, save the new results, then all of the updates |
 | A handwritten document | Change both languages, with the same headings in the same order | `documentation_languages.py` with `--update`, `--record` and `--check` |
 | A new document | Write both pages and register them in [`docs/languages.json`](languages.json) ([format](../tools/doc_locales/README.md#手書き文書の更新)) | The same three commands |
-| A diagram in `docs/diagrams/` | Change `<name>.en.svg` and `<name>.ja.svg` together and look at both. No check compares them | Nothing, unless a page changed too |
+| A diagram in `docs/diagrams/` | If [`draw_diagrams.py`](../tools/draw_diagrams.py) draws it, change the script and run it with `--update`; add `--png DIR` for previews. Otherwise change `<name>.en.svg` and `<name>.ja.svg` together. Look at both | Nothing, unless a page changed too. The unit tests notice a stale drawing. `test-anatomy` shows a real test, so it also needs `--update` when that test changes |
 | Generated reports, catalogs or README tables | Nothing by hand: change their source and run the tool | The tool that writes them |
 
 <a id="手書きのテストを追加する"></a>

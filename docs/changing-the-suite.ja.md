@@ -20,7 +20,7 @@
 | ランナー（`tools/run_*.py`）、`tools/suite_results.py`、`tools/normalize_output.py` | 再実行に見合う変更かを先に判断する。そのシミュレータの保存結果がすべて無効になる。共通の2ファイルでは全シミュレータの分が無効になる | 影響するテストを再実行して結果を保存し、更新をすべて実行 |
 | 手書きの資料 | 日英の両方を直し、見出しの構成と順番をそろえる | `documentation_languages.py`を`--update`、`--record`、`--check`の順に実行 |
 | 新しい資料 | 両言語のページを書き、[`docs/languages.json`](languages.json)に登録する（[書式](../tools/doc_locales/README.ja.md#手書き文書の更新)） | 同じ三つのコマンドを実行 |
-| `docs/diagrams/`の図 | `<名前>.en.svg`と`<名前>.ja.svg`を一緒に直し、両方を目で確かめる。二つを比べる検査はない | ページも変えた場合だけ、資料と同じ手順 |
+| `docs/diagrams/`の図 | [`draw_diagrams.py`](../tools/draw_diagrams.py)で描く図は、スクリプトを直して`--update`で実行する（`--png DIR`を付けるとプレビューも出る）。それ以外は`<名前>.en.svg`と`<名前>.ja.svg`を一緒に直す。どちらも両言語の図を目で確かめる | ページも変えた場合だけ、資料と同じ手順。図が古いままなら単体テストが気付く。`test-anatomy`は実際のテストを載せているので、そのテストを変えたときも`--update`が要る |
 | 生成された報告・カタログ・READMEの表 | 手では直さず、元のデータを直してツールを実行する | その資料を書き出すツールを実行 |
 
 <a id="add-a-handwritten-test"></a>

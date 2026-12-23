@@ -488,6 +488,7 @@ tools/review_sample.py          抽き取りレビューの標本・判定の取
 tools/interpretation_splits.py  読み方が割れるテストの台帳の検査と資料の生成
 tools/sv2023_features.py        1800-2023で加わった機能の台帳の検査と資料の生成
 tools/metamorphic.py            意味を変えない変換をしたテストと元のテストの出力の比較
+tools/draw_diagrams.py          docs/diagrams/の図のうちスクリプトで描くものの生成
 tools/suite_stats.py            テスト集計と両言語のREADMEの表の更新
 tools/suite_catalog.py          docs/tests/のカタログ生成
 tools/coverage_depth.py         docs/coverage-depth.mdの生成

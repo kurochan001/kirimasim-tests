@@ -1436,5 +1436,7 @@ The README describes only the current state, so the following text of README.md 
   [random comparison](random-cross-verification.en.md#verification-process) and the
   [steps of a change](changing-the-suite.md). New tables compare the
   [runners](../README.md#running-the-suite), Check with Nightly, the result
-  statuses, the measures of coverage and the formal jobs. No test, expected
-  result or saved run changed.
+  statuses, the measures of coverage and the formal jobs.
+  [`draw_diagrams.py`](../tools/draw_diagrams.py) draws the six diagrams in
+  both languages from one geometry. No test, expected result or saved run
+  changed.

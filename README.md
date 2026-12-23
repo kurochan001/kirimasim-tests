@@ -547,6 +547,7 @@ tools/review_sample.py          draws the sample for the human review, records v
 tools/interpretation_splits.py  checks the ledger of contested readings and writes its report
 tools/sv2023_features.py        checks the ledger of the features added by 1800-2023 and writes its report
 tools/metamorphic.py            compares a test with a copy transformed without changing its meaning
+tools/draw_diagrams.py          draws the paired diagrams of docs/diagrams/ that have a script
 tools/suite_stats.py            counts the tests and keeps both README language versions' tables
 tools/suite_catalog.py          writes the catalog of the tests, docs/tests/
 tools/coverage_depth.py         writes docs/coverage-depth.md, the depth report
