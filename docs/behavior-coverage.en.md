@@ -112,7 +112,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9930/12332 execution checked; 95 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9926/12332 execution checked; 99 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
@@ -131,7 +131,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 2 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 6 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -311,7 +311,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 4 entries refer to older inputs.
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
+- `test-fix-20261223-ghost.json`: `private build a64904786773` / `2026-12-23T03:19:17.765872+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `test-fix-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T03:19:17.474209+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `test-fix-20261223-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0` / `2026-12-23T03:19:32.803620+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `test-fix-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.519050+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `test-fix-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.520665+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 execution checked; 7 entries refer to older inputs.
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -99792,7 +99797,7 @@ Acceptance criterion: Struct/union/class variable driver/load iteration includes
 
 Normative role: `mandatory`。
 
-- [test_vpi_variable_driver_load_arrays.sv](../tests/ch37/test_vpi_variable_driver_load_arrays.sv): The struct variables svw, svm and svb each iterate the force that drives the whole variable (svw), the member svm.x and the bit-select svb.y\[0\], printed as their left-hand sides. Distinguishing observation: A tool that reports drivers only for the whole struct prints NULL or no line for svm and svb, so the nested member and bit-select contributions are missing.
+- [test_vpi_variable_driver_load_arrays.sv](../tests/ch37/test_vpi_variable_driver_load_arrays.sv): The struct variables svw, svm and svb each iterate one driver: the force on the whole variable svw, the force on the member svm.x and the continuous assignment to the bit-select svb\[0\], printed as their left-hand sides. Distinguishing observation: A tool that reports only drivers of the whole struct prints a count of 0 for svm and svb, so the nested member and bit-select contributions are missing.
 
 ### SV2023-37.21-EXTRACT-DIAGRAM-001
 

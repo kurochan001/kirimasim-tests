@@ -433352,9 +433352,9 @@
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
           "observation": "The array variable av iterates two drivers with left-hand sides av[0] and av[1] and two loads with right-hand sides av[0] and av[1]. 区別: A tool that returns only whole-array drivers prints 0 or one entry instead of the two element drivers and loads.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "947c9646690a51a0bc50299e4bfce2cd879128e3a627d58f20c9d4db7ea93a28",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
@@ -433387,18 +433387,34 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
-          "observation": "The struct variables svw, svm and svb each iterate the force that drives the whole variable (svw), the member svm.x and the bit-select svb.y[0], printed as their left-hand sides. 区別: A tool that reports drivers only for the whole struct prints NULL or no line for svm and svb, so the nested member and bit-select contributions are missing.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "947c9646690a51a0bc50299e4bfce2cd879128e3a627d58f20c9d4db7ea93a28",
+          "observation": "The struct variables svw, svm and svb each iterate one driver: the force on the whole variable svw, the force on the member svm.x and the continuous assignment to the bit-select svb[0], printed as their left-hand sides. 区別: A tool that reports only drivers of the whole struct prints a count of 0 for svm and svb, so the nested member and bit-select contributions are missing.",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
           "evidence": [
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
+              "contains": "    force svw = 32'h0000000A;"
+            },
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
               "contains": "    force svm.x = 32'sd4;"
             },
             {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
+              "contains": "  assign svb[0] = a;"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.expected",
+              "contains": "drivers of svw (1): svw"
+            },
+            {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.expected",
               "contains": "drivers of svm (1): svm.x"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.expected",
+              "contains": "drivers of svb (1): svb[0]"
             }
           ]
         }
@@ -433665,9 +433681,9 @@
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
           "observation": "The driver of the variable bit v[2] is one continuous assignment bit, printed as vpiContAssignBit with vpiOffset 2. 区別: A tool that returns the whole continuous assignment or no driver prints another type or offset, and one that reports the bit without its offset prints a different number.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "947c9646690a51a0bc50299e4bfce2cd879128e3a627d58f20c9d4db7ea93a28",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
@@ -433898,9 +433914,9 @@
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
           "observation": "The load of the variable bit v[2] is one continuous assignment bit of assign ov = v[2], printed as vpiContAssignBit with vpiOffset 0. 区別: A tool that returns the whole continuous assignment or no load prints another type or offset for the load of v[2].",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "947c9646690a51a0bc50299e4bfce2cd879128e3a627d58f20c9d4db7ea93a28",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",

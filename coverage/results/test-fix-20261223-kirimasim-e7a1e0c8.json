@@ -1,0 +1,18 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0",
+ "tests": {
+  "ch37/test_vpi_variable_driver_load_arrays": {
+   "status": "fail",
+   "reason": "C build failed: test_vpi_variable_driver_load_arrays.c:23: ‘vpiDecompile’ undeclared (first use in this function); did you mean ‘vpiCompile’?",
+   "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25"
+  }
+ },
+ "generated_at": "2026-12-23T03:19:32.803620+00:00",
+ "runner_sha256": "138fd5ff81da12f75777d6ec2e329fea3f72692e3690effc8b5d3816d2fd19c4",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false
+ }
+}

@@ -1403,3 +1403,12 @@ The README describes only the current state, so the following text of README.md 
   [ledger](interpretation-splits.en.md), which has 87 entries
   ([the two readings](virtual-interface-event-control-interpretation.en.md)).
   The tests and their expectations stay as they are.
+- [`test_vpi_variable_driver_load_arrays`](../tests/ch37/test_vpi_variable_driver_load_arrays.sv) forced a
+  bit-select of a variable, which 10.6.2 forbids. The bit-select of the
+  structure now has a continuous assignment as its driver, and the structure
+  whose member is forced is unpacked. The expected line for the bit-select
+  names `svb[0]`. The corrected test was recorded alone
+  (`coverage/results/test-fix-20261223-*.json`): Ghost passes, Icarus Verilog
+  13.0 and Verilator 5.054 stay known, and kirimasim still lacks
+  `vpiDecompile` ([#266](https://github.com/kurochan001/kirimasim/issues/266)). The four requirements of 37.21 that rest on
+  this test were reviewed again, and requirement coverage is unchanged.

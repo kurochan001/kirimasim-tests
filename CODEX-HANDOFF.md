@@ -34,9 +34,9 @@ Claude Code worked on main from after `b199412ec` to `dd3aacc44`. Every commit i
    - `ch6/test_nettype_unpacked_union_struct_array_data`: the resolved array of unions is 0.25 and 1.00 instead of 0.75 and 4.00.
    - `ch6/test_user_nettype_resolution_forms`: the line of the shortreal array shows arrays of zeros instead of `0.75 3.00`.
    - `ch9/test_process_control_wait_disable_parentage`: the last line, `20 p2 child done`, is missing.
-3. **Correct two tests with the next re-save of Ghost's results (approved).** Do not edit them on their own: an edit makes stale the evidence of requirements that rest on a Ghost pass.
+3. **Correct one test with the next re-save of Ghost's results (approved).** Do not edit it on its own: an edit makes stale the evidence of requirements that rest on a Ghost pass.
    - `ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`: besides NULL and size 0, accept a consistent pointer with the full size (H.12.3).
-   - `ch37/test_vpi_variable_driver_load_arrays`: `force svb.y[0]` violates 10.6.2. Use `assign svb[0] = a` instead and make `svm` an unpacked structure. A patch checked on an older and a newer Ghost is in `../kirimasim-tests-work/kirimasim-c-triage-20261219/ch37-variable-driver-load-arrays.patch`. Until then, Ghost is right to differ on this test.
+   - `ch37/test_vpi_variable_driver_load_arrays` was the second one. It was corrected on December 23 at the owner's request, together with a [record of this test alone](coverage/results/test-fix-20261223-ghost.json), so no evidence was lost. Do not apply the earlier patch from `../kirimasim-tests-work/` again.
    - Look for other items that wait for the same occasion, such as added clause citations, in the [history](docs/history.md) and the earlier handoffs.
 4. **Follow the kirimasim fixes.** When #283, #288 and #265 to #274 are fixed, build `main` and run the tests with C code again. Ask the owner when to take the saved records again.
 

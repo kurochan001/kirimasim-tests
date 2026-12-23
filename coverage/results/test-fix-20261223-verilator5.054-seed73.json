@@ -1,0 +1,18 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev v5.054",
+ "tests": {
+  "ch37/test_vpi_variable_driver_load_arrays": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_variable_driver_load_arrays.sv:53:8: Unsupported or unknown PLI call: '$vt_vl'",
+   "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25"
+  }
+ },
+ "generated_at": "2026-12-23T03:19:17.520665+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

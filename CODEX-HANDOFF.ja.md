@@ -34,9 +34,9 @@ Claude Code が `b199412ec` の後から main の `dd3aacc44` まで作業しま
    - `ch6/test_nettype_unpacked_union_struct_array_data`: 共用体の配列の解決結果が、期待の 0.75・4.00 ではなく 0.25・1.00 になる。
    - `ch6/test_user_nettype_resolution_forms`: shortreal の配列の行が `0.75 3.00` ではなく 0 の配列で表示される。
    - `ch9/test_process_control_wait_disable_parentage`: 最後の `20 p2 child done` が出ない。
-3. **Ghost の記録を次に取り直すとき、テスト 2 本を直す（承認済み）。** 単独では編集しないでください。編集すると、Ghost の合格を根拠にした要求の証拠が古くなります。
+3. **Ghost の記録を次に取り直すとき、テスト 1 本を直す（承認済み）。** 単独では編集しないでください。編集すると、Ghost の合格を根拠にした要求の証拠が古くなります。
    - `ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`: NULL と大きさ 0 のほかに、矛盾のないポインタと全体の大きさも受け入れます（H.12.3）。
-   - `ch37/test_vpi_variable_driver_load_arrays`: `force svb.y[0]` は 10.6.2 に反します。`assign svb[0] = a` に替え、`svm` をアンパック構造体にします。新旧の Ghost で確認したパッチが `../kirimasim-tests-work/kirimasim-c-triage-20261219/ch37-variable-driver-load-arrays.patch` にあります。直すまで、Ghost がこのテストで不一致になるのは正しい動作です。
+   - もう 1 本の `ch37/test_vpi_variable_driver_load_arrays` は、所有者の依頼で 12 月 23 日に直しました。[このテスト 1 本だけの記録](coverage/results/test-fix-20261223-ghost.json)も同時に取ったので、失われた証拠はありません。`../kirimasim-tests-work/` にある以前のパッチは、もう当てないでください。
    - 同じ機会を待っているほかの項目（条文の引用の追加など）は、[履歴](docs/history.ja.md)と過去の引き継ぎで確かめます。
 4. **kirimasim の修正を追う。** #283、#288 と #265〜#274 が直ったら、`main` をビルドして C コードのテストを流し直します。保存済みの記録を取り直す時期は、所有者に確認します。
 

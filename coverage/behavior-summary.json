@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "a642974f2728402319085fe83ffc5a3203a94a0fe254b203f6aa8c18b7d87283",
+  "registry_sha256": "ba29cbb0206e2313b5648265675c9514927288763881d61d1c6ec163e475b05b",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -10890,19 +10890,15 @@
           "SV2023-37.20-EXTRACT-DIAGRAM-012",
           "SV2023-37.20-EXTRACT-DIAGRAM-013",
           "SV2023-37.20-EXTRACT-MEMORY-METHODS",
-          "SV2023-37.21-EXTRACT-ARRAY-DRIVER-LOAD",
-          "SV2023-37.21-EXTRACT-COMPOSITE-DRIVER-LOAD",
           "SV2023-37.21-EXTRACT-DIAGRAM-001",
           "SV2023-37.21-EXTRACT-DIAGRAM-002",
           "SV2023-37.21-EXTRACT-DIAGRAM-003",
           "SV2023-37.21-EXTRACT-DIAGRAM-004",
           "SV2023-37.21-EXTRACT-DIAGRAM-005",
-          "SV2023-37.21-EXTRACT-DIAGRAM-006",
           "SV2023-37.21-EXTRACT-DIAGRAM-007",
           "SV2023-37.21-EXTRACT-DIAGRAM-008",
           "SV2023-37.21-EXTRACT-DIAGRAM-009",
           "SV2023-37.21-EXTRACT-DIAGRAM-010",
-          "SV2023-37.21-EXTRACT-DIAGRAM-011",
           "SV2023-37.22-EXTRACT-DIAGRAM-001",
           "SV2023-37.22-EXTRACT-DIAGRAM-002",
           "SV2023-37.22-EXTRACT-DIAGRAM-003",
@@ -16294,14 +16290,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 95,
+        "stale_links": 99,
         "status_counts": {
-          "pass": 9930,
+          "pass": 9926,
           "fail": 1,
           "known": 0,
           "unsupported": 1,
           "unreviewed_oracle": 1550,
-          "stale": 71,
+          "stale": 75,
           "not_run": 774,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -22020,14 +22016,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 2,
+        "stale_links": 6,
         "status_counts": {
           "pass": 5129,
-          "fail": 3529,
+          "fail": 3525,
           "known": 1,
           "unsupported": 1371,
           "unreviewed_oracle": 1530,
-          "stale": 2,
+          "stale": 6,
           "not_run": 765,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -25759,19 +25755,119 @@
         }
       },
       {
+        "file": "test-fix-20261223-ghost.json",
+        "simulator": "ghost",
+        "version": "private build a64904786773",
+        "generated_at": "2026-12-23T03:19:17.765872+00:00",
+        "executed": [
+          "SV2023-37.21-EXTRACT-ARRAY-DRIVER-LOAD",
+          "SV2023-37.21-EXTRACT-COMPOSITE-DRIVER-LOAD",
+          "SV2023-37.21-EXTRACT-DIAGRAM-006",
+          "SV2023-37.21-EXTRACT-DIAGRAM-011"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fix-20261223-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+        "generated_at": "2026-12-23T03:19:17.474209+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fix-20261223-kirimasim-e7a1e0c8.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0",
+        "generated_at": "2026-12-23T03:19:32.803620+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 4,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fix-20261223-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev v5.054",
+        "generated_at": "2026-12-23T03:19:17.519050+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fix-20261223-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev v5.054",
+        "generated_at": "2026-12-23T03:19:17.520665+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
         "file": "test-fixes-20261112-icarus13.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-11T23:50:40.175858+00:00",
         "executed": [],
-        "stale_links": 3,
+        "stale_links": 7,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 50,
+          "known": 46,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 3,
+          "stale": 7,
           "not_run": 12274,
           "unmapped": 0,
           "interpretation_pending": 5

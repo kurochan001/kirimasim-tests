@@ -1,6 +1,6 @@
 /*
 :name: test_vpi_variable_driver_load_arrays
-:description: Driver and load iteration of an array variable includes the drivers and loads of its elements, of a struct variable includes the forces on the whole variable, a member and a bit-select, and of a variable bit gives the continuous assignment bit as its driver and load (IEEE 1800-2023 Section 37.21)
+:description: Driver and load iteration of an array variable includes the drivers and loads of its elements, of a struct variable includes the forces on the whole variable and on a member and the continuous assignment to a bit-select, and of a variable bit gives the continuous assignment bit as its driver and load (IEEE 1800-2023 Section 37.21)
 :tags: ch37
 :type: simulation
 :lrm: 1800-2023 37.21 37.47 10.3.1 10.6
@@ -18,10 +18,14 @@
 // any portion of the array to which a handle can be obtained. A continuous
 // assignment and a continuous assignment bit are members of both groups
 // (§37.21 diagram, §37.47). The test drives the elements of av and reads them,
-// forces svw as a whole, svm.x and svb.y[0], and drives the vector v as a
-// whole and reads v[2]; the application prints the left-hand side of each
-// driver and the right-hand side of each load, and the type and vpiOffset of
-// the continuous assignment bits that drive and load v[2].
+// forces svw as a whole and the member svm.x, assigns the bit-select svb[0]
+// continuously, and drives the vector v as a whole and reads v[2]; the
+// application prints the left-hand side of each driver and the right-hand side
+// of each load, and the type and vpiOffset of the continuous assignment bits
+// that drive and load v[2].
+// A force shall not name a bit-select or part-select of a variable (§10.6.2),
+// so the bit-select has a continuous assignment as its driver, and svm is an
+// unpacked structure, whose member x is a singular variable.
 // The application reads the index of a bit of v through the vpiIndex relation,
 // with vpi_handle or the first object of vpi_iterate (§37.17 detail 13), and
 // takes its integer value. Until 2026-11-12 it called vpi_get(vpiIndex, ...),
@@ -30,12 +34,14 @@
 module test_vpi_variable_driver_load_arrays;
   logic a = 1'b1, b = 1'b0;
   logic av [0:1];
-  struct packed { int x; logic [1:0] y; } svw, svm, svb;
+  struct packed { int x; logic [1:0] y; } svw, svb;
+  struct { int x; logic [1:0] y; } svm;
   logic [3:0] v;
   wire o0, o1, ov;
 
   assign av[0] = a;
   assign av[1] = b;
+  assign svb[0] = a;
   assign o0 = av[0];
   assign o1 = av[1];
   assign v = {2'b00, a, b};
@@ -44,10 +50,8 @@ module test_vpi_variable_driver_load_arrays;
   initial begin
     force svw = 32'h0000000A;
     force svm.x = 32'sd4;
-    force svb.y[0] = 1'b1;
     #1 $vt_vl;
     release svw;
     release svm.x;
-    release svb.y[0];
   end
 endmodule

@@ -1,0 +1,19 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build a64904786773",
+ "tests": {
+  "ch37/test_vpi_variable_driver_load_arrays": {
+   "status": "pass",
+   "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25"
+  }
+ },
+ "generated_at": "2026-12-23T03:19:17.765872+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "a649047867732c633e6fbdc2c27448b7422840ee4d18bebcf9ad19c286b00ecf",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+  "negative_timing_qualified": false
+ }
+}
