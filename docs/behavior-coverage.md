@@ -125,6 +125,11 @@
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `inferred-formals-20261223-ghost.json`: `private build 21e088d167b7` / `2026-12-23T11:17:57.455870+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `inferred-formals-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T11:17:57.276734+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `inferred-formals-20261223-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0` / `2026-12-23T11:17:57.318081+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `inferred-formals-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403001+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `inferred-formals-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403455+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
@@ -44806,6 +44811,7 @@ $inferred_disable 1'b0 は適用可能なスコープ内のデフォルトの非
 規定の性質: `definition`。
 
 - [test_inferred_disable_default_and_none.sv](../tests/ch16/test_inferred_disable_default_and_none.sv): トップモジュールにはdefault disable iff rstがあるため、p_fail(1'b0)に対するアサーションはティック5と25では無効になり、15と35では失敗します。一方、topの外で宣言され、デフォルトのdisableを持たないip_subのインスタンスu1では、1'b0が得られ、4つのティックすべてで失敗します。区別: topスコープで1'b0を返すツールでは、top_fails 4になります。2 親デフォルトをインスタンスに到達させたり、パッケージに置き換えたりするツールはサブ失敗を引き起こします。
+- [test_inferred_disable_property_operand.sv](../tests/ch16/test_inferred_disable_property_operand.sv): property は、既定値が $inferred_disable の仮引数 r をオペランドとして使い（q |-\> !r）、自分の disable iff (1'b0) を持つ。r の実引数を省いたインスタンスは、要求があり default disable iff の rst が 1 である 15 と 45 のエッジで失敗し、rst を渡したインスタンスと同じ結果になる。区別: 推論した条件を disable iff だけに渡し、オペランドを 0 と読むツールは、省いたインスタンスの失敗を報告しない。
 
 ### SV2023-16.14.7-EXTRACT-INFERRED-PLACEMENT
 
@@ -46258,6 +46264,9 @@ checkerの出力は、Reactive領域で実行される、仮引数から実引�
 規定の性質: `permission`。
 
 - [test_checker_context_inference.sv](../tests/ch17/test_checker_context_inference.sv): clock/resetを省略したinstanceから呼出しscopeのdefault clocking/disableを取得。sig low15はresetで抑止、25/35だけ失敗。
+- [test_checker_inferred_disable_operand.sv](../tests/ch17/test_checker_inferred_disable_operand.sv): checker は、既定値が $inferred_disable の仮引数 reset を、アサーション（req |-\> !reset）と cover property（!reset throughout req ##1 done）のオペランドとして使う。クロックとリセットを省いたインスタンスは、リセット中の要求を 1 回、リセットを含まない転送を 2 回数え、両方を渡したインスタンスと同じ結果になる。区別: これらの式で推論したリセットを 0 と読むツールは、リセット中の要求を数えず、転送を 4 回数える。
+- [test_checker_inferred_disable_in_procedure.sv](../tests/ch17/test_checker_inferred_disable_in_procedure.sv): checker の always_ff 手続きは、既定値が $inferred_disable の仮引数 reset を読み、最後のリセットからのクロックエッジを数える。default disable iff (rst) のスコープにあるインスタンスは 3、続いて 2 と数え、rst を渡したインスタンスと同じ結果になる。default disable iff のないモジュールのインスタンスはすべてのエッジを数え、5、続いて 8 になる。区別: 手続きで推論したリセットを 0 と読むツールは、最初のインスタンスでも 5 と 8 になる。
+- [test_checker_inferred_clock_in_procedure.sv](../tests/ch17/test_checker_inferred_clock_in_procedure.sv): checker の always_ff 手続きのイベント制御は、既定値が $inferred_clock の仮引数 clock である。default clocking が posedge clk のモジュールにあるインスタンスは 5 回動き、posedge clk を渡したインスタンスと同じ結果になる。default clocking が posedge slow_clk のモジュールにあるインスタンスは 2 回動く。区別: 推論したクロックを手続きに渡さないツールは手続きを一度も動かさず、イベント数を 0 と表示する。別のスコープのクロックを使うツールは、違う回数を表示する。
 
 ### SV2023-17.5-EXTRACT-ALWAYS-KINDS
 

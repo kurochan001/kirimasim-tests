@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "ba29cbb0206e2313b5648265675c9514927288763881d61d1c6ec163e475b05b",
+  "registry_sha256": "f871c7106bb1429179bce23d347be0ea69eefc520ab6d9848d4cc19e65f82f33",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -54,8 +54,8 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23174,
-    "linked_test_files": 7483,
+    "suite_test_files": 23178,
+    "linked_test_files": 7487,
     "unlinked_test_files": 15691
   },
   "collective_requirement_count": 882,
@@ -16588,6 +16588,101 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12326,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "inferred-formals-20261223-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 21e088d167b7",
+        "generated_at": "2026-12-23T11:17:57.455870+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 2,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "inferred-formals-20261223-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+        "generated_at": "2026-12-23T11:17:57.276734+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 2,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "inferred-formals-20261223-kirimasim-e7a1e0c8.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0",
+        "generated_at": "2026-12-23T11:17:57.318081+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 2,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "inferred-formals-20261223-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev v5.054",
+        "generated_at": "2026-12-23T11:17:57.403001+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 2,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "inferred-formals-20261223-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev v5.054",
+        "generated_at": "2026-12-23T11:17:57.403455+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 2,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
         }

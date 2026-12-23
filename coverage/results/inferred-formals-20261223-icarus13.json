@@ -1,0 +1,31 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch16/test_inferred_disable_property_operand": {
+   "status": "known",
+   "reason": "compile failed: tests/ch16/test_inferred_disable_property_operand.sv:40: syntax error",
+   "inputs_sha256": "3e29b3fa97940790cce8690e735a25b0704e2e5aba73a7e32ed328d50acec37d"
+  },
+  "ch17/test_checker_inferred_clock_in_procedure": {
+   "status": "known",
+   "reason": "compile failed: tests/ch17/test_checker_inferred_clock_in_procedure.sv:34: syntax error",
+   "inputs_sha256": "87687cfd9f17b11fe38439bfe7e95aba347020c5e3b7637b0a104a0a518655f1"
+  },
+  "ch17/test_checker_inferred_disable_in_procedure": {
+   "status": "known",
+   "reason": "compile failed: tests/ch17/test_checker_inferred_disable_in_procedure.sv:33: syntax error",
+   "inputs_sha256": "a8bc283a9b3d2aa2007cfdef5e1126feca2b1acd9f84427918f8f3786fa28ab2"
+  },
+  "ch17/test_checker_inferred_disable_operand": {
+   "status": "known",
+   "reason": "compile failed: tests/ch17/test_checker_inferred_disable_operand.sv:36: syntax error",
+   "inputs_sha256": "81e599c819cd53cd5ac0345caa142719d72c56be0379522cbfb98974b7e21eca"
+  }
+ },
+ "generated_at": "2026-12-23T11:17:57.276734+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

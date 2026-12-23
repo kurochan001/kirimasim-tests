@@ -125,6 +125,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `inferred-formals-20261223-ghost.json`: `private build 21e088d167b7` / `2026-12-23T11:17:57.455870+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `inferred-formals-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T11:17:57.276734+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `inferred-formals-20261223-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0` / `2026-12-23T11:17:57.318081+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `inferred-formals-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403001+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `inferred-formals-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403455+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -44806,6 +44811,7 @@ Acceptance criterion: $inferred_disable returns the applicable in-scope default 
 Normative role: `definition`。
 
 - [test_inferred_disable_default_and_none.sv](../tests/ch16/test_inferred_disable_default_and_none.sv): the top module has default disable iff rst, so its assertion on p_fail(1'b0) is disabled at the ticks 5 and 25 and fails at 15 and 35, while the instance u1 of ip_sub, declared outside top and with no default disable, gets 1'b0 and fails at all four ticks Distinguishing observation: a tool that returned 1'b0 in the top scope would make top_fails 4; a tool that let the parent default reach the instance or substituted it in the package would make sub failures 2
+- [test_inferred_disable_property_operand.sv](../tests/ch16/test_inferred_disable_property_operand.sv): The property uses its formal r, which defaults to $inferred_disable, as an operand (q |-\> !r) and has its own disable iff (1'b0). The instance without an actual for r fails at the edges at 15 and 45, where rst of the default disable iff is 1 with a request, like the instance that passes rst. Distinguishing observation: A tool that gives the inferred condition only to a disable iff and reads the operand as 0 reports no failure for the inferred instance.
 
 ### SV2023-16.14.7-EXTRACT-INFERRED-PLACEMENT
 
@@ -46258,6 +46264,9 @@ Acceptance criterion: Checker formals may use context-value functions as default
 Normative role: `permission`。
 
 - [test_checker_context_inference.sv](../tests/ch17/test_checker_context_inference.sv): Called from an instance that omitted clock/reset and obtained the default clocking/disable of the scope. sig low15 was suppressed by reset, only 25/35 failed.
+- [test_checker_inferred_disable_operand.sv](../tests/ch17/test_checker_inferred_disable_operand.sv): The checker uses its formal reset, which defaults to $inferred_disable, as an operand of an assertion (req |-\> !reset) and of a cover property (!reset throughout req ##1 done). The instance that leaves out the clock and the reset counts one request in reset and two transfers without a reset, like the instance that passes both. Distinguishing observation: A tool that reads the inferred reset as 0 in these expressions counts no request in reset and four transfers.
+- [test_checker_inferred_disable_in_procedure.sv](../tests/ch17/test_checker_inferred_disable_in_procedure.sv): An always_ff procedure of the checker reads the formal reset, which defaults to $inferred_disable, and counts the clock edges since the last reset. The instance in the scope of default disable iff (rst) counts 3 and then 2, like the instance that passes rst, and the instance in a module without a default disable iff counts every edge, 5 and then 8. Distinguishing observation: A tool that reads the inferred reset as 0 in the procedure counts 5 and 8 in the first instance too.
+- [test_checker_inferred_clock_in_procedure.sv](../tests/ch17/test_checker_inferred_clock_in_procedure.sv): The event control of an always_ff procedure of the checker is the formal clock, which defaults to $inferred_clock. The instance in the module whose default clocking is posedge clk runs 5 times, like the instance that passes posedge clk, and the instance in the module whose default clocking is posedge slow_clk runs 2 times. Distinguishing observation: A tool that does not give the inferred clock to the procedure never runs it and prints 0 events, and one that takes the clock of another scope prints other counts.
 
 ### SV2023-17.5-EXTRACT-ALWAYS-KINDS
 

@@ -1,0 +1,33 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev v5.054",
+ "tests": {
+  "ch16/test_inferred_disable_property_operand": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch16/test_inferred_disable_property_operand.sv:43:37: Unsupported: property variable default value",
+   "inputs_sha256": "3e29b3fa97940790cce8690e735a25b0704e2e5aba73a7e32ed328d50acec37d"
+  },
+  "ch17/test_checker_inferred_clock_in_procedure": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch17/test_checker_inferred_clock_in_procedure.sv:34:53: Unsupported: IEEE 1800-2005 reserved word not implemented: '$inferred_clock'",
+   "inputs_sha256": "87687cfd9f17b11fe38439bfe7e95aba347020c5e3b7637b0a104a0a518655f1"
+  },
+  "ch17/test_checker_inferred_disable_in_procedure": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch17/test_checker_inferred_disable_in_procedure.sv:33:52: Unsupported: checker port variable default value",
+   "inputs_sha256": "a8bc283a9b3d2aa2007cfdef5e1126feca2b1acd9f84427918f8f3786fa28ab2"
+  },
+  "ch17/test_checker_inferred_disable_operand": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch17/test_checker_inferred_disable_operand.sv:37:38: Unsupported: IEEE 1800-2005 reserved word not implemented: '$inferred_clock'",
+   "inputs_sha256": "81e599c819cd53cd5ac0345caa142719d72c56be0379522cbfb98974b7e21eca"
+  }
+ },
+ "generated_at": "2026-12-23T11:17:57.403455+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

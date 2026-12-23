@@ -39,6 +39,7 @@ Claude Code worked on main from after `b199412ec` to `dd3aacc44`. Every commit i
    - `ch37/test_vpi_variable_driver_load_arrays` was the second one. It was corrected on December 23 at the owner's request, together with a [record of this test alone](coverage/results/test-fix-20261223-ghost.json), so no evidence was lost. Do not apply the earlier patch from `../kirimasim-tests-work/` again.
    - Look for other items that wait for the same occasion, such as added clause citations, in the [history](docs/history.md) and the earlier handoffs.
 4. **Follow the kirimasim fixes.** When #283, #288 and #265 to #274 are fixed, build `main` and run the tests with C code again. Ask the owner when to take the saved records again.
+5. **Four tests of December 23 fail on Ghost until private issue #4513 is fixed.** They are `ch16/test_inferred_disable_property_operand` and `ch17/test_checker_inferred_{clock_in_procedure,disable_in_procedure,disable_operand}`. The Nightly will show them as Ghost differences. After the fix, run them again and save the record as a new file.
 
 ### Rules of the owner
 

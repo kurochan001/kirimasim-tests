@@ -89,13 +89,13 @@ Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **2
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23174 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23178 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10571 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3657 |
-| The standard only, with no fixed-release simulator oracle recorded | 8946 |
+| The standard only, with no fixed-release simulator oracle recorded | 8950 |
 
 6169 tests depend on x or z values (`:fourstate: yes`). 1313 tests include C code. 500 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
@@ -114,8 +114,8 @@ The suite has **23174 tests** in 38 chapters. 15289 of them are generated. The [
 | 13 | Tasks and functions (subroutines) | 813 | 335 | 300 | 178 |
 | 14 | Clocking blocks | 205 |  | 134 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 3 | 69 | 146 |
-| 16 | Assertions | 896 | 32 | 133 | 731 |
-| 17 | Checkers | 142 |  | 49 | 93 |
+| 16 | Assertions | 897 | 32 | 133 | 732 |
+| 17 | Checkers | 145 |  | 49 | 96 |
 | 18 | Constrained random value generation | 307 | 4 | 141 | 162 |
 | 19 | Functional coverage | 260 |  | 72 | 188 |
 | 20 | Utility system tasks and system functions | 1091 | 553 | 163 | 375 |

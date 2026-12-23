@@ -186923,6 +186923,31 @@
               "contains": "top failures 2, sub failures 4"
             }
           ]
+        },
+        {
+          "test": "tests/ch16/test_inferred_disable_property_operand.sv",
+          "observation": "The property uses its formal r, which defaults to $inferred_disable, as an operand (q |-> !r) and has its own disable iff (1'b0). The instance without an actual for r fails at the edges at 15 and 45, where rst of the default disable iff is 1 with a request, like the instance that passes rst. 区別: A tool that gives the inferred condition only to a disable iff and reads the operand as 0 reports no failure for the inferred instance.",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "3e29b3fa97940790cce8690e735a25b0704e2e5aba73a7e32ed328d50acec37d",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_inferred_disable_property_operand.sv",
+              "contains": "property no_request_in_reset(q, r = $inferred_disable);"
+            },
+            {
+              "file": "tests/ch16/test_inferred_disable_property_operand.sv",
+              "contains": "disable iff (1'b0) q |-> !r;"
+            },
+            {
+              "file": "tests/ch16/test_inferred_disable_property_operand.sv",
+              "contains": "a_inferred: assert property (no_request_in_reset(req))"
+            },
+            {
+              "file": "tests/ch16/test_inferred_disable_property_operand.expected",
+              "contains": "inferred: failures at 15 45"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -192487,6 +192512,89 @@
             {
               "file": "tests/ch17/test_checker_context_inference.expected",
               "contains": "t=25 the checked signal is low"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch17/test_checker_inferred_disable_operand.sv",
+          "observation": "The checker uses its formal reset, which defaults to $inferred_disable, as an operand of an assertion (req |-> !reset) and of a cover property (!reset throughout req ##1 done). The instance that leaves out the clock and the reset counts one request in reset and two transfers without a reset, like the instance that passes both. 区別: A tool that reads the inferred reset as 0 in these expressions counts no request in reset and four transfers.",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "81e599c819cd53cd5ac0345caa142719d72c56be0379522cbfb98974b7e21eca",
+          "evidence": [
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_operand.sv",
+              "contains": "logic reset = $inferred_disable,"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_operand.sv",
+              "contains": "req |-> !reset)"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_operand.sv",
+              "contains": "!reset throughout req ##1 done)"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_operand.expected",
+              "contains": "inferred: 1 request in reset, 2 transfers"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch17/test_checker_inferred_disable_in_procedure.sv",
+          "observation": "An always_ff procedure of the checker reads the formal reset, which defaults to $inferred_disable, and counts the clock edges since the last reset. The instance in the scope of default disable iff (rst) counts 3 and then 2, like the instance that passes rst, and the instance in a module without a default disable iff counts every edge, 5 and then 8. 区別: A tool that reads the inferred reset as 0 in the procedure counts 5 and 8 in the first instance too.",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "a8bc283a9b3d2aa2007cfdef5e1126feca2b1acd9f84427918f8f3786fa28ab2",
+          "evidence": [
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_in_procedure.sv",
+              "contains": "logic reset = $inferred_disable,"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_in_procedure.sv",
+              "contains": "if (reset) n <= 0;"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_in_procedure.sv",
+              "contains": "default disable iff (rst);"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_in_procedure.expected",
+              "contains": "50: inferred 3, explicit 3, no default 5"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_disable_in_procedure.expected",
+              "contains": "80: inferred 2, explicit 2, no default 8"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch17/test_checker_inferred_clock_in_procedure.sv",
+          "observation": "The event control of an always_ff procedure of the checker is the formal clock, which defaults to $inferred_clock. The instance in the module whose default clocking is posedge clk runs 5 times, like the instance that passes posedge clk, and the instance in the module whose default clocking is posedge slow_clk runs 2 times. 区別: A tool that does not give the inferred clock to the procedure never runs it and prints 0 events, and one that takes the clock of another scope prints other counts.",
+          "reviewed_on": "2026-12-23",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "87687cfd9f17b11fe38439bfe7e95aba347020c5e3b7637b0a104a0a518655f1",
+          "evidence": [
+            {
+              "file": "tests/ch17/test_checker_inferred_clock_in_procedure.sv",
+              "contains": "event clock = $inferred_clock,"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_clock_in_procedure.sv",
+              "contains": "always_ff @(clock) begin"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_clock_in_procedure.sv",
+              "contains": "default clocking @(posedge slow_clk); endclocking"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_clock_in_procedure.expected",
+              "contains": "inferred: 5 events, last 5"
+            },
+            {
+              "file": "tests/ch17/test_checker_inferred_clock_in_procedure.expected",
+              "contains": "other: 2 events, last 3"
             }
           ]
         }

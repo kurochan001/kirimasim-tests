@@ -1,0 +1,33 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0",
+ "tests": {
+  "ch16/test_inferred_disable_property_operand": {
+   "status": "unsupported",
+   "reason": "effectful sampled operand (not implemented yet)",
+   "inputs_sha256": "3e29b3fa97940790cce8690e735a25b0704e2e5aba73a7e32ed328d50acec37d"
+  },
+  "ch17/test_checker_inferred_clock_in_procedure": {
+   "status": "unsupported",
+   "reason": "checker instance (not implemented yet)",
+   "inputs_sha256": "87687cfd9f17b11fe38439bfe7e95aba347020c5e3b7637b0a104a0a518655f1"
+  },
+  "ch17/test_checker_inferred_disable_in_procedure": {
+   "status": "unsupported",
+   "reason": "checker instance (not implemented yet)",
+   "inputs_sha256": "a8bc283a9b3d2aa2007cfdef5e1126feca2b1acd9f84427918f8f3786fa28ab2"
+  },
+  "ch17/test_checker_inferred_disable_operand": {
+   "status": "unsupported",
+   "reason": "checker instance (not implemented yet)",
+   "inputs_sha256": "81e599c819cd53cd5ac0345caa142719d72c56be0379522cbfb98974b7e21eca"
+  }
+ },
+ "generated_at": "2026-12-23T11:17:57.318081+00:00",
+ "runner_sha256": "138fd5ff81da12f75777d6ec2e329fea3f72692e3690effc8b5d3816d2fd19c4",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false
+ }
+}

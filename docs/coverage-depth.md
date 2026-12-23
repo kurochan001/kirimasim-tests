@@ -14,13 +14,13 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23174 |
+| Tests | 23178 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
 | Clauses with at least two direct tests | 1095/1095 |
 | Clauses with one test | 0 |
-| Clauses with two tests or fewer | 122 |
+| Clauses with two tests or fewer | 121 |
 | Clauses with only standard-only tests | 254 |
 | Clauses with one test and only a standard-only test | 0 |
 
@@ -29,7 +29,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | both releases | 1836 |
 | Icarus Verilog 13.0 only | 8735 |
 | Verilator 5.052 or 5.054 only | 3657 |
-| standard only | 8946 |
+| standard only | 8950 |
 
 <a id="章別"></a>
 
@@ -50,8 +50,8 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 13 | Tasks and functions (subroutines) | 813 | 15 | 54.2 | 0 | 178 |
 | 14 | Clocking blocks | 205 | 15 | 13.7 | 0 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 21 | 10.4 | 0 | 146 |
-| 16 | Assertions | 896 | 69 | 13.0 | 0 | 731 |
-| 17 | Checkers | 142 | 11 | 12.9 | 0 | 93 |
+| 16 | Assertions | 897 | 69 | 13.0 | 0 | 732 |
+| 17 | Checkers | 145 | 11 | 13.2 | 0 | 96 |
 | 18 | Constrained random value generation | 307 | 44 | 7.0 | 0 | 162 |
 | 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
 | 20 | Utility system tasks and system functions | 1091 | 32 | 34.1 | 0 | 375 |

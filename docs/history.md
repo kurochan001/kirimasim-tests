@@ -1412,3 +1412,17 @@ The README describes only the current state, so the following text of README.md 
   13.0 and Verilator 5.054 stay known, and kirimasim still lacks
   `vpiDecompile` ([#266](https://github.com/kurochan001/kirimasim/issues/266)). The four requirements of 37.21 that rest on
   this test were reviewed again, and requirement coverage is unchanged.
+- Four new tests leave a formal to its default `$inferred_disable` or
+  `$inferred_clock` (16.14.7, 17.4) and use it outside a `disable iff` and the
+  clock of an assertion: as an operand in a
+  [property](../tests/ch16/test_inferred_disable_property_operand.sv) and in the
+  [assertions of a checker](../tests/ch17/test_checker_inferred_disable_operand.sv),
+  and in an `always_ff` procedure of a checker as the
+  [reset](../tests/ch17/test_checker_inferred_disable_in_procedure.sv) and as the
+  [clock](../tests/ch17/test_checker_inferred_clock_in_procedure.sv). Each test
+  has an instance with explicit arguments as its control. No simulator passes
+  them yet (`coverage/results/inferred-formals-20261223-*.json`): Icarus Verilog
+  13.0, Verilator 5.054 and kirimasim 0.7.1 do not support the constructs, and
+  Ghost is right only in the controls. The expected output of the same tests
+  with every argument written out was confirmed on Ghost. Requirement coverage
+  is unchanged.

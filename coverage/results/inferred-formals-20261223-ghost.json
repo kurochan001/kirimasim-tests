@@ -1,0 +1,35 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 21e088d167b7",
+ "tests": {
+  "ch16/test_inferred_disable_property_operand": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "3e29b3fa97940790cce8690e735a25b0704e2e5aba73a7e32ed328d50acec37d"
+  },
+  "ch17/test_checker_inferred_clock_in_procedure": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "87687cfd9f17b11fe38439bfe7e95aba347020c5e3b7637b0a104a0a518655f1"
+  },
+  "ch17/test_checker_inferred_disable_in_procedure": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "a8bc283a9b3d2aa2007cfdef5e1126feca2b1acd9f84427918f8f3786fa28ab2"
+  },
+  "ch17/test_checker_inferred_disable_operand": {
+   "status": "fail",
+   "reason": "output differs",
+   "inputs_sha256": "81e599c819cd53cd5ac0345caa142719d72c56be0379522cbfb98974b7e21eca"
+  }
+ },
+ "generated_at": "2026-12-23T11:17:57.455870+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "21e088d167b7fb0016c3e2082d0742ab3850be9526db2edddccb5256ee7a10f5",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+  "negative_timing_qualified": false
+ }
+}

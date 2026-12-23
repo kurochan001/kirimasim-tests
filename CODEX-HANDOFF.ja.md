@@ -39,6 +39,7 @@ Claude Code が `b199412ec` の後から main の `dd3aacc44` まで作業しま
    - もう 1 本の `ch37/test_vpi_variable_driver_load_arrays` は、所有者の依頼で 12 月 23 日に直しました。[このテスト 1 本だけの記録](coverage/results/test-fix-20261223-ghost.json)も同時に取ったので、失われた証拠はありません。`../kirimasim-tests-work/` にある以前のパッチは、もう当てないでください。
    - 同じ機会を待っているほかの項目（条文の引用の追加など）は、[履歴](docs/history.ja.md)と過去の引き継ぎで確かめます。
 4. **kirimasim の修正を追う。** #283、#288 と #265〜#274 が直ったら、`main` をビルドして C コードのテストを流し直します。保存済みの記録を取り直す時期は、所有者に確認します。
+5. **12 月 23 日に追加したテスト 4 本は、非公開の Issue #4513 が直るまで Ghost で落ちます。** `ch16/test_inferred_disable_property_operand` と `ch17/test_checker_inferred_{clock_in_procedure,disable_in_procedure,disable_operand}` です。Nightly には Ghost の不一致として出ます。直ったら流し直し、記録を新しいファイルに保存します。
 
 ### 所有者の決まりごと
 

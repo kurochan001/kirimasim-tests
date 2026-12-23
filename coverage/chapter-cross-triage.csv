@@ -869,10 +869,10 @@ tests/ch36/test_vpi_systf_task_function_places.sv",引用探索の候補とソ�
 14,クロッキングブロック,15,プロセス間の同期と通信,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,25,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/gen/ch14/test_gen_cross_clockevent_129_step_posedge_blocking_blocking_1.sv
 tests/gen/ch14/test_gen_cross_clockevent_129_step_posedge_blocking_nba_1.sv",既存モデルの計画・実行証跡を維持する,,
-14,クロッキングブロック,16,アサーション,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,65,"tests/ch14/test_global_clocking_lookup_at_assertion.sv
+14,クロッキングブロック,16,アサーション,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,68,"tests/ch14/test_global_clocking_lookup_at_assertion.sv
 tests/ch16/test_changing_gclk_sampled_expression_value.sv
 tests/ch16/test_clocking_block_assertions.sv",既存モデルの計画・実行証跡を維持する,,
-14,クロッキングブロック,17,チェッカー,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,31,"tests/ch16/test_default_clocking_assertion_clocks.sv
+14,クロッキングブロック,17,チェッカー,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,33,"tests/ch16/test_default_clocking_assertion_clocks.sv
 tests/ch17/test_checker_concurrent_assertion.sv
 tests/ch17/test_checker_context_inference.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 14,クロッキングブロック,18,制約付き乱数値の生成,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
@@ -946,7 +946,7 @@ tests/ch38/test_vpi_value_change_event.sv",引用探索の候補とソースを�
 15,プロセス間の同期と通信,39,アサーションAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 15,プロセス間の同期と通信,40,コードカバレッジの制御とAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 15,プロセス間の同期と通信,41,データ読出しAPI,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-16,アサーション,17,チェッカー,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,44,"tests/ch16/test_ch16_sim_checker_history.sv
+16,アサーション,17,チェッカー,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,47,"tests/ch16/test_ch16_sim_checker_history.sv
 tests/ch16/test_concurrent_assertion_places_and_kinds.sv
 tests/ch16/test_default_clocking_assertion_clocks.sv",既存モデルの計画・実行証跡を維持する,,
 16,アサーション,18,制約付き乱数値の生成,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,2,"tests/ch16/test_assertion_dist_as_inside.sv
