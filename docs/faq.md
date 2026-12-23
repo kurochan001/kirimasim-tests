@@ -38,7 +38,17 @@ SystemVerilogのシミュレータがIEEE 1800-2023の規定どおりに動く�
 
 ### Q2. どこから読み始めればよいですか
 
-実行するなら[Running the suite](../README.ja.md#running-the-suite)、個別のテストを探すなら[テストカタログ](tests/README.ja.md)、結果を読むなら[Nightlyの見方](nightly-results.md)から始めてください。規格の要求からテスト・証跡までの対応を知りたい場合は[要求からテストへの手順](requirements-to-tests-method.md)に全体の流れがあります。
+| したいこと | 最初に読むもの |
+| --- | --- |
+| 全体の構成を知る | [スイートの全体像](../README.ja.md#how-the-suite-fits-together) |
+| テストを1本読む | [Q49](#q49-read-a-real-test)。実際のテストの図がある |
+| テストを探す | 章別の[カタログ](tests/README.ja.md)か、[引用条項の一覧](tests/clauses.ja.md) |
+| テストを実行する | [スイートの実行](../README.ja.md#running-the-suite) |
+| 結果を読む | [Nightlyの見方](nightly-results.md)と[Q9](#q9-what-do-match-differ-known-difference-and-unsupported-mean) |
+| 何が検証済みかを知る | [Q15](#q15-is-the-nightly-match-rate-requirement-coverage)と[Q16](#q16-how-do-design-and-execution-coverage-differ)、次に[要求の集計](behavior-coverage-summary.md) |
+| 規格からテストを作る方法を知る | [要求からテストへの手順](requirements-to-tests-method.md) |
+| テストや資料を変える | [スイートの変更手順](changing-the-suite.ja.md) |
+| 不一致を報告する | [Q27](#q27-what-should-i-check-and-where-should-i-report-a-mismatch) |
 
 <a id="q3-can-i-run-just-one-test"></a>
 
@@ -85,6 +95,15 @@ Icarus・Verilator・kirimasim・Lyra・Ghost・[Xezim](../README.ja.md#xezim)�
 
 固定バージョンはoracleに記録した期待結果を継続して再現するため、開発版は機能追加や回帰を追うためです。`iverilog@13.0`の確認を別リリースへ読み替えたり、Nightlyで一致しただけでその固定バージョンの確認済みとしたりはしません。Verilatorのoracleを登録するときは初期値の乱数seedを変えて照合します。通常のCheckは既定のseed 1で実行します。[期待値の決め方](../README.ja.md#where-the-expected-outputs-come-from)と[ワークフロー](../README.ja.md#workflows)を参照してください。
 
+| | Check | Nightly |
+| --- | --- | --- |
+| 調べること | 期待結果を確かめた固定版と、スイートが今も合うか | 各シミュレータの今の対応状況 |
+| 開始 | スイートを変える`main`へのpushとpull request、または手動 | 毎日04:23（日本時間）、または手動 |
+| シミュレータ | Icarus VerilogとVerilatorの固定版 | Icarus Verilog・Verilator・kirimasim・Lyra・Xezimの最新の開発版と、Ghostの非公開ビルド |
+| テスト | Icarus Verilogはformal以外の全テスト、Verilatorはそのリリースを`:oracle:`に持つテスト | formal以外の全テスト |
+| 失敗する条件 | そのリリースを`:oracle:`に持つテストの不一致、[整合性の検査](changing-the-suite.ja.md#run-the-checks)か単体テストの失敗 | kirimasimで前回一致したテストの不一致・未対応、ランダム比較で有効な合格でないケース、結果を出さずに止まったジョブ |
+| 結果の場所 | 実行のログと要約 | [`results`ブランチ](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) |
+
 <a id="q7-does-any-error-make-an-illegal-design-test-pass"></a>
 
 ### Q7. 規格違反のコードなら、何らかのエラーが出れば合格ですか
@@ -106,6 +125,16 @@ Icarus・Verilator・kirimasim・Lyra・Ghost・[Xezim](../README.ja.md#xezim)�
 ### Q9. Match、Differ、Known difference、Unsupportedは何が違いますか
 
 Matchは期待結果との一致、Differは判定条件の不一致です。Icarusは`iverilog@13.0`がないテストの不一致をKnown differenceに数えます。Verilatorでこの判定に使うのは`verilator@5.052`で、`verilator@5.054`だけのテストの不一致もKnown differenceです。kirimasimでも、使える共通・専用の期待出力がなく、他ツール専用の期待出力だけがある場合はKnown differenceになります。Unsupportedはランナーが認識する未対応機能や実行できないテストの区分です。未対応と認識されないコンパイル失敗がDifferになる場合もあります。ランナーによって区分の条件が異なるので、同じ列名の件数だけで比較せず、[結果の定義](../README.ja.md#result-statuses)と個別ログを確認してください。
+
+| 区分 | JSONの値 | Nightlyの一致率の分子 | Nightlyの一致率の分母 | 最初に見るもの |
+| --- | --- | --- | --- | --- |
+| Match | `pass` | 入る | 入る | – |
+| Differ | `fail` | 入らない | 入る | 実行のartifactにある`reason`、次に引用条項 |
+| Known difference | `known` | 入らない | 入る | テストの`:oracle:`と[差異一覧](simulator-differences.ja.md) |
+| Unsupported | `unsupported` | 入らない | 入る | 理由に書かれた、足りない機能か実行条件 |
+| 結果なし | 記録なし | 入らない | 入らない | ジョブが終わったかと、実行したsuite commit |
+
+進捗図の[規格適合テスト一致率](#q16-how-do-design-and-execution-coverage-differ)は、分母が違います。
 
 Matchには規格違反のコードを適切に拒否した結果も含みます。また、Icarus・Verilatorの端末の要約は、その固定バージョンoracleが付いたテストを分母にします。`--json`ではoracle未登録でも判定に一致すれば`pass`となり、Nightlyはその結果も数えます。`NOW MATCHES`はIcarusランナーがこの一致を知らせる表示で、oracleの自動認定ではありません。
 
@@ -157,6 +186,8 @@ mainは現在のテスト・ツールと保存済み証跡、resultsはNightly�
 
 ### Q15. Nightlyの一致率と要求カバレッジは同じですか
 
+![説明用の例。要求カバレッジは要求を数え、登録した100件のうち60件にレビュー済みのテスト、40件に成功の記録がある。Nightlyの一致率はテストを数え、10本のうち8本が一致すれば80%になる。](diagrams/coverage-measures.ja.svg)
+
 分母が異なります。Nightlyの一致率はテスト本数に対する割合です。要求カバレッジは、規格から抽出した要求・条件・観測の登録行に対し、レビュー済みの対応やパス結果の記録がある割合です。1本のテストが複数要求に対応する場合も、1要求を複数テストで分担する場合もあります。[集計概要](behavior-coverage-summary.md)と[計測規則](../coverage/README.md#計測の意味)を参照してください。
 
 第19章のcovergroupを試すテストの件数とも異なります。covergroupはSVの機能カバレッジ機能そのものを試す対象で、そのbinのヒット数をこの要求台帳のPASS数へ転記する仕組みではありません。何を数える割合かを、指標名と対象集合で確認してください。
@@ -166,6 +197,14 @@ mainは現在のテスト・ツールと保存済み証跡、resultsはNightly�
 ### Q16. 要求カバレッジ（テスト設計）と実行確認率は何が違いますか
 
 要求カバレッジ（テスト設計）は、観測点をレビューしてテストを対応付けた要求の割合です。実行確認率は、現在の入力とランナーに対応する有効な成功記録がある要求の割合です。たとえば100件の要求のうち、60件にテストを対応付け、40件に成功記録があれば、それぞれ60%と40%です。
+
+| 指標 | 数えるもの | 分子 | 分母 | 見る場所 |
+| --- | --- | --- | --- | --- |
+| 要求カバレッジ（テスト設計） | 要求 | レビュー済みのテストを対応付けた要求 | 登録した全要求 | [集計概要](behavior-coverage-summary.md) |
+| 実行確認率 | 要求 | 有効な成功記録がある要求 | 登録した全要求 | [集計概要](behavior-coverage-summary.md) |
+| Nightlyの一致率 | テスト | 一致したテスト | その回に結果があるテスト | [Nightlyの報告](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md) |
+| 規格適合テスト一致率 | テストと二つのVPIプローブ | 一致したもの | 解釈が分かれるテストと、適用されないツール固有のケースを除いたもの | [進捗図](../README.ja.md#テストの進捗) |
+| 引用の深さ | 節ごとのテスト数 | – | 対象の節 | [深さの報告](coverage-depth.ja.md) |
 
 [集計概要](behavior-coverage-summary.md)には、Icarus Verilog・Verilator・SymbiYosysに限定した実行確認率と、全環境での実行確認率を併記します。前者はkirimasim、Lyra、Xezim、Ghostを含みません。どちらも同じ要求を重複して数えず、分母は共通です。SymbiYosysのformal検査は参照モデルとRTLモデルを比較するため、formalだけで確認した要求はシミュレータで確認した要求と分けて示します。
 
@@ -217,6 +256,13 @@ mainは現在のテスト・ツールと保存済み証跡、resultsはNightly�
 
 BMCは指定した有限深度まで、PDRは対象の安全性について有限深度に限定しない証明です。このスイートのシーケンスPDRでは、固定した式・数値パラメータ・入力条件での一致を確認します。任意の式や整数パラメータへの一般化ではありません。また、有限入力を結果表に展開するモデルのソルバー深度と、意味論上のサンプル数も区別します。[結果と証明範囲の説明](sva-reference-formal-verification.md)を参照してください。
 
+| ジョブ | PASSの意味 | FAILの意味 | 分からないこと |
+| --- | --- | --- | --- |
+| BMC（`_bmc`） | 設定した深度までに反例がない | 二つのモデルが食い違う入力が見つかった | その深度より先の動作 |
+| PDR（`_prove`） | 入力の長さによらず、二つのモデルが一致する | 反例が見つかった | 別の式・パラメータ・入力条件 |
+| cover（`_cover`） | 目標に到達でき、その例がある | 到達例が見つからなかった | 全入力での正しさ |
+| 意図的な誤り（`_mutant_bmc`） | この誤りを検査が見逃す | 期待どおり。検査が誤りを見つけた | ほかの誤りも見つかること |
+
 実際の`first_match_tie`は、同じtickに二つのシーケンスが終わる場合の一致数を比較します。`first_match_tie_bmc`のPASSは深度8まで、`first_match_tie_prove`のPASSは式とパラメータを固定したモデルに許した0/1入力系列について、長さの上限を置かない一致です。`first_match_tie_cover`のPASSは一致数2への到達例があるという意味です。`first_match_tie_mutant_bmc`のFAILは、二つの一致を一つに潰す意図的な誤りの反例です。[実レポートの4行と反例の読み方](sva-reference-formal-verification.md#read-the-results-of-the-correct-model-and-the-intentionally-wrong-model)を参照してください。
 
 一般的なモードの定義は[SBYのoptionsリファレンス](https://symbiyosys.readthedocs.io/en/latest/reference.html#options-section)を参照してください。証明はモデルの入力・初期状態・仮定を前提とし、任意の4値SVAやシミュレータ全体を証明した記録ではありません。
@@ -245,6 +291,8 @@ BMCは指定した有限深度まで、PDRは対象の安全性について有�
 
 刺激・期待値・診断条件・関連ファイルが変わると、以前のパス結果の記録との入力ハッシュが合わなくなります。内容を規格と再照合し、対応・観測の根拠を見直したうえで、固定バージョンシミュレータの再実行を別の記録として保存します。ハッシュだけを現在値へ書き換えて、過去の実行を現在の成功にはしません。[台帳の更新手順](../coverage/README.md#日常の更新)と[修正記録の例](nightly-suite-corrections-20261027.md)を参照してください。
 
+変更の種類ごとの更新と検査は、[スイートの変更手順](changing-the-suite.ja.md)にまとめています。
+
 <a id="q25-may-i-change-only-an-expectation-under-testsgen"></a>
 
 ### Q25. `tests/gen/`の期待値だけを直してもよいですか
@@ -266,6 +314,8 @@ python3 generators/generate.py --check
 <a id="q27-what-should-i-check-and-where-should-i-report-a-mismatch"></a>
 
 ### Q27. 不一致を見つけたら、何を確認し、どこへ報告しますか
+
+![まずFailを再現する。原因がテストかランナーにあればkirimasim-testsへ、シミュレータの不具合と確認できればシミュレータのリポジトリへ。未確定なら結果を保存して調査を続ける。](diagrams/failure-triage.ja.svg)
 
 スイートのコミット、シミュレータの版、テストと関連入力、引数、実出力・診断・終了コードを揃え、同じ条件で再現させます。引用条文と期待値、テストコードが規格に適合するか、診断判定も確認し、原因が分かる最小例へ絞ります。期待値が規格の二つの読み方の一方に従うテストは[読み方が割れるテスト](interpretation-splits.md)に載っているので、そこも確認してください。テストの誤りは[このスイートのIssue](https://github.com/kurochan001/kirimasim-tests/issues)で管理し、シミュレータ側の原因とは分けます。
 
@@ -567,6 +617,8 @@ Nightlyの既定は13個のままです。Nightlyは合計96件・各8ベクト�
 ### Q49. 実在する短いテストは、どの順に読めば期待値を説明できますか
 
 [test_declaration_initialization_is_not_driver.sv](../tests/ch10/test_declaration_initialization_is_not_driver.sv)は、宣言時の初期化が、その後の入力変化に追従するドライバではないことを確認する24行のテストです。
+
+![テストの24行に、読む順の番号を付けた図。目的と条項、期待出力の根拠、入力と操作、観測、期待出力の五つ。期待する2行はentry=7とafter_source_change=7。](diagrams/test-anatomy.ja.svg)
 
 1. **目的と規格。** 冒頭の`:description:`と説明コメントを読み、`:lrm: 1800-2023 10.5`の宣言時初期化を確認します。`:type: simulation`なので、このテストは標準出力を比較します。
 2. **入力と操作。** `int source = 5;`に対し、`int captured = source + 2;`が一度だけ値を取り込みます。その後`initial`内で`source = 40;`に変えます。

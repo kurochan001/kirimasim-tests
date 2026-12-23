@@ -49,6 +49,7 @@ Claude Code が `b199412ec` の後から main の `dd3aacc44` まで作業しま
 - Icarus、Verilator、Xezim、Lyra、slang の上流には起票せず、[差の記録](docs/simulator-differences.ja.md)に書きます。IEEE と Accellera にも連絡しません（#137）。
 - 保存済みの証拠を古くするテストの修正は、所有者が決めます。規格違反のテストの `file:line:` の規則は緩めません。
 - ランナーを変えると、保存済みの記録がすべて古くなります。`tools/suite_results.py` は編集しません。`tools/run_kirimasim.py` を変えたら、要求に対応付けたテストとクロスのテストを流し直します。
+- 変更の種類ごとの更新の順番と検査は、[スイートの変更手順](docs/changing-the-suite.ja.md)にあります。
 - 日付のある記録は README ではなく `docs/history.md` と `docs/history.ja.md` に書きます。文書は日英の両方を直し、`tools/documentation_languages.py --record` と `--update` を流します。
 - 未追跡の 63 ファイル（`coverage.dat`、`tests/*.sdf` など）は、以前からあるものです。コミットも削除もしません。
 

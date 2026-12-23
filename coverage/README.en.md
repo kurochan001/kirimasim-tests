@@ -45,6 +45,8 @@ Nightly is scheduled to start daily at 04:23 JST. Results are published after al
 
 ## Meaning of measurement
 
+![An example. Requirement coverage counts requirements: of 100 registered, 60 have a reviewed test and 40 have passing evidence. The Nightly match rate counts tests: 8 of 10 match, so it is 80 percent.](../docs/diagrams/coverage-measures.en.svg)
+
 A runtime-error test must identify the operation and its observable error. For simulator diagnostics, record the expected output and the exact diagnostic pattern. For VPI, cite the fixture's `vpi_chk_error` level check and the corresponding expected output. When a property query permits a correct answer without side effects, also cite the decision that accepts either result. A reviewed, pinned simulator version remains required for witnesses that reject an illegal design. A requirement with both an output behavior and a rejection can use an all-members group. That group must contain a rejection or runtime diagnostic witness as well as its output witnesses.
 
 [Numerator/denominator examples](../docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) distinguish mapped requirements, mere execution and admissible passes. For collective requirements, check [why all member tests must pass in one run](../docs/faq.en.md#q19-can-partial-successes-from-different-simulators-satisfy-an-and-group).

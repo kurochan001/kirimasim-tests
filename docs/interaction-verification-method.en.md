@@ -166,6 +166,17 @@ Fixing the order of factors and levels makes the selection reproducible. The alg
 
 Use `groups` for factors that act together through shared state, conversion order or priority. Examples include width × state type × X/Z and capacity × initial size × operation. Choose these groups from risk and specification rationale instead of applying higher-strength coverage indiscriminately to every factor. For interactions not adequately represented at strength 3, add higher-strength groups or explicit mandatory scenarios.
 
+Three factors with two levels each show the effect. All combinations need eight rows. The selector returns these four, and every pair of levels of two different factors occurs in at least one row:
+
+| Row | width | state | update |
+| ---: | --- | --- | --- |
+| 1 | 32 | bit | blocking |
+| 2 | 32 | logic | nonblocking |
+| 3 | 33 | bit | nonblocking |
+| 4 | 33 | logic | blocking |
+
+For example, width 33 with logic is in row 4, and width 33 with nonblocking is in row 3. The combination of all three, 33 with logic and nonblocking, is in no row. Add it as an anchor or a group when it matters.
+
 The following minimal example exercises only the selector. It does not generate an executable testbench.
 
 ```python

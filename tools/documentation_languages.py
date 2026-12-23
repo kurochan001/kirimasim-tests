@@ -107,7 +107,11 @@ def indexes(data,root=locale.ROOT):
                   ('- Nightlyの結果を読む：[緑でもDifferが残る理由](faq.md#q11-why-can-nightly-be-green-with-differ-results) → [版・日時と結果の確認手順](nightly-results.md#read-a-result-row)。'
                    if japanese else '- Read Nightly: [why green can coexist with Differ](faq.en.md#q11-why-can-nightly-be-green-with-differ-results) → [check versions, dates and outcomes](nightly-results.en.md#read-a-result-row).'),
                   ('- 何が検証済みか調べる：[設計と実行確認の違い](faq.md#q16-how-do-design-and-execution-coverage-differ) → [要求の集計](behavior-coverage-summary.md)／[章間表](chapter-cross-matrix.md)。'
-                   if japanese else '- Find what is verified: [design versus confirmed execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) → [requirement summary](behavior-coverage-summary.en.md) / [chapter matrix](chapter-cross-matrix.en.md).'), '']
+                   if japanese else '- Find what is verified: [design versus confirmed execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) → [requirement summary](behavior-coverage-summary.en.md) / [chapter matrix](chapter-cross-matrix.en.md).'),
+                  ('- 全体の構成を知る：[構成図と検査の種類](../README.ja.md#how-the-suite-fits-together) → [目的別の入口](faq.md#q2-where-should-i-start)。'
+                   if japanese else '- See the whole suite: [diagram and kinds of checks](../README.md#how-the-suite-fits-together) → [where to start for each purpose](faq.en.md#q2-where-should-i-start).'),
+                  ('- テストや資料を変える：[変えたものから探す](changing-the-suite.ja.md#start-from-what-you-changed) → [更新する順番](changing-the-suite.ja.md#regenerate-the-reports)と[検査](changing-the-suite.ja.md#run-the-checks)。'
+                   if japanese else '- Change a test or a document: [start from what you changed](changing-the-suite.md#start-from-what-you-changed) → [update order](changing-the-suite.md#regenerate-the-reports) and [checks](changing-the-suite.md#run-the-checks).'), '']
         headings={'guides':('Guides and technical references','ガイド・技術資料'),
                   'generated':('Generated reports and catalogs','自動生成レポート・カタログ'),
                   'history':('Historical records','過去の作業・測定記録')}

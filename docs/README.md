@@ -17,6 +17,8 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 - Read one test: [walk through a real short test](faq.en.md#q49-read-a-real-test) → [test catalog](tests/README.md).
 - Read Nightly: [why green can coexist with Differ](faq.en.md#q11-why-can-nightly-be-green-with-differ-results) → [check versions, dates and outcomes](nightly-results.en.md#read-a-result-row).
 - Find what is verified: [design versus confirmed execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) → [requirement summary](behavior-coverage-summary.en.md) / [chapter matrix](chapter-cross-matrix.en.md).
+- See the whole suite: [diagram and kinds of checks](../README.md#how-the-suite-fits-together) → [where to start for each purpose](faq.en.md#q2-where-should-i-start).
+- Change a test or a document: [start from what you changed](changing-the-suite.md#start-from-what-you-changed) → [update order](changing-the-suite.md#regenerate-the-reports) and [checks](changing-the-suite.md#run-the-checks).
 
 <a id="ガイド技術資料"></a>
 
@@ -34,6 +36,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Cross-verification failures and follow-up priorities | [English](cross-verification-followup.en.md) | [日本語](cross-verification-followup.md) |
 | kirimasim-tests FAQ | [English](faq.en.md) | [日本語](faq.md) |
 | kirimasim-tests glossary | [English](glossary.en.md) | [日本語](glossary.md) |
+| Changing the suite | [English](changing-the-suite.md) | [日本語](changing-the-suite.ja.md) |
 | Checking combinations of SystemVerilog features | [English](composition.md) | [日本語](composition.ja.md) |
 | Feature interaction verification: rationale and practice | [English](interaction-verification-method.en.md) | [日本語](interaction-verification-method.md) |
 | Introducing cross-feature verification | [English](interaction-verification.en.md) | [日本語](interaction-verification.md) |

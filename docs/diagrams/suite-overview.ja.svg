@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" role="img" aria-labelledby="title desc" xml:lang="ja">
+  <title id="title">スイート全体の構成</title>
+  <desc id="desc">IEEE 1800-2023 の条項から、手書きのテスト・生成したテスト・要求の台帳を作ります。シミュレータごとのランナーが同じテストを同じ期待結果と照合します。結果の用途は 3 つです。Check は変更のたびに固定版で確認し、Nightly は開発版の結果を results ブランチに記録し、保存した実行記録は要求カバレッジの証拠になります。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#5b7088"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="638" rx="22" fill="#f4f7fb" stroke="#c7d3df" stroke-width="2"/>
+  <g fill="none" stroke="#5b7088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 424 104 V 126 H 152 V 150" marker-end="url(#arrow)"/>
+    <path d="M 424 126 V 150" marker-end="url(#arrow)"/>
+    <path d="M 424 126 H 696 V 150" marker-end="url(#arrow)"/>
+    <path d="M 152 236 V 274" marker-end="url(#arrow)"/>
+    <path d="M 424 236 V 274" marker-end="url(#arrow)"/>
+    <path d="M 288 354 V 378 H 152 V 402" marker-end="url(#arrow)"/>
+    <path d="M 288 378 H 424 V 402" marker-end="url(#arrow)"/>
+    <path d="M 424 378 H 696 V 402" marker-end="url(#arrow)"/>
+    <path d="M 152 490 V 526" marker-end="url(#arrow)"/>
+    <path d="M 424 490 V 526" marker-end="url(#arrow)"/>
+    <path d="M 696 490 V 526" marker-end="url(#arrow)"/>
+    <path d="M 818 196 H 850 V 573 H 826" marker-end="url(#arrow)"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif">
+    <rect x="200" y="24" width="448" height="80" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="424.0" y="60.1" font-size="21" font-weight="700" fill="#172d46">IEEE 1800-2023</text>
+    <text x="424.0" y="84.1" font-size="16" fill="#314b65">条項が期待結果を決める</text>
+    <rect x="30" y="156" width="244" height="80" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="152.0" y="192.6" font-size="21" font-weight="700" fill="#172d46">手書きのテスト</text>
+    <text x="152.0" y="215.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">tests/chNN/</text>
+    <rect x="302" y="156" width="244" height="80" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="424.0" y="192.6" font-size="21" font-weight="700" fill="#172d46">生成したテスト</text>
+    <text x="424.0" y="215.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">tests/gen/chNN/</text>
+    <rect x="574" y="156" width="244" height="80" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="696.0" y="193.1" font-size="21" font-weight="700" fill="#172d46">要求の台帳</text>
+    <text x="696.0" y="215.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="14" fill="#314b65">coverage/behaviors.json</text>
+    <rect x="30" y="280" width="516" height="74" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="288.0" y="313.1" font-size="21" font-weight="700" fill="#172d46">ランナー：シミュレータごとに 1 本</text>
+    <text x="288.0" y="337.1" font-size="16" fill="#314b65">同じテストを同じ期待結果と照合する</text>
+    <rect x="30" y="408" width="244" height="82" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="152.0" y="445.6" font-size="21" font-weight="700" fill="#172d46">Check</text>
+    <text x="152.0" y="468.6" font-size="15" fill="#314b65">固定版。変更のたびに実行</text>
+    <rect x="302" y="408" width="244" height="82" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="424.0" y="445.6" font-size="21" font-weight="700" fill="#172d46">Nightly</text>
+    <text x="424.0" y="468.6" font-size="15" fill="#314b65">開発版。毎日実行</text>
+    <rect x="574" y="408" width="244" height="82" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="696.0" y="446.1" font-size="21" font-weight="700" fill="#172d46">保存した実行記録</text>
+    <text x="696.0" y="468.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="14" fill="#314b65">coverage/results/*.json</text>
+    <rect x="30" y="532" width="244" height="82" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="152.0" y="569.6" font-size="21" font-weight="700" fill="#172d46">合否</text>
+    <text x="152.0" y="592.6" font-size="15" fill="#314b65">変更に矛盾がないか</text>
+    <rect x="302" y="532" width="244" height="82" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="424.0" y="569.6" font-size="21" font-weight="700" fill="#172d46">results ブランチ</text>
+    <text x="424.0" y="592.6" font-size="15" fill="#314b65">図表とテスト別の結果</text>
+    <rect x="574" y="532" width="244" height="82" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="696.0" y="568.5" font-size="18" font-weight="700" fill="#172d46">要求カバレッジ</text>
+    <text x="696.0" y="591.5" font-size="15" fill="#314b65">何を検証できたか</text>
+  </g>
+</svg>

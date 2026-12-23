@@ -17,6 +17,8 @@
 - 初めてテストを1本読む：[実在する短いテストの読み解き](faq.md#q49-read-a-real-test) → [テストカタログ](tests/README.ja.md)。
 - Nightlyの結果を読む：[緑でもDifferが残る理由](faq.md#q11-why-can-nightly-be-green-with-differ-results) → [版・日時と結果の確認手順](nightly-results.md#read-a-result-row)。
 - 何が検証済みか調べる：[設計と実行確認の違い](faq.md#q16-how-do-design-and-execution-coverage-differ) → [要求の集計](behavior-coverage-summary.md)／[章間表](chapter-cross-matrix.md)。
+- 全体の構成を知る：[構成図と検査の種類](../README.ja.md#how-the-suite-fits-together) → [目的別の入口](faq.md#q2-where-should-i-start)。
+- テストや資料を変える：[変えたものから探す](changing-the-suite.ja.md#start-from-what-you-changed) → [更新する順番](changing-the-suite.ja.md#regenerate-the-reports)と[検査](changing-the-suite.ja.md#run-the-checks)。
 
 <a id="guides-and-technical-references"></a>
 
@@ -34,6 +36,7 @@
 | クロス検証の不一致対応と次の優先順位 | [日本語](cross-verification-followup.md) | [English](cross-verification-followup.en.md) |
 | kirimasim-testsのFAQ | [日本語](faq.md) | [English](faq.en.md) |
 | kirimasim-testsの用語集 | [日本語](glossary.md) | [English](glossary.en.md) |
+| スイートの変更手順 | [日本語](changing-the-suite.ja.md) | [English](changing-the-suite.md) |
 | SystemVerilog の機能を組み合わせた検証 | [日本語](composition.ja.md) | [English](composition.md) |
 | 機能間クロス検証の考え方と実践手順 | [日本語](interaction-verification-method.md) | [English](interaction-verification-method.en.md) |
 | 機能間クロス検証の導入 | [日本語](interaction-verification.md) | [English](interaction-verification.en.md) |

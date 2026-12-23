@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 610" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Reading one real test</title>
+  <desc id="desc">The source of test_declaration_initialization_is_not_driver.sv with five numbered points: the purpose and the clause, the origin of the expected output, the input and the operation, the observation, and the comparison with the expected file, whose two lines are entry=7 and after_source_change=7.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#5b7088"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="608" rx="22" fill="#f4f7fb" stroke="#c7d3df" stroke-width="2"/>
+  <g fill="none" stroke="#5b7088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 284 492 V 514" marker-end="url(#arrow)"/>
+    <path d="M 512 553 H 554" marker-end="url(#arrow)"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif">
+    <rect x="24" y="22" width="520" height="470" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="60" y="46.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">/*</text>
+    <text x="60" y="64.6" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:name: test_declaration_initialization_is_not_driver</text>
+    <rect x="54" y="70.2" width="482" height="17.6" rx="3" fill="#e6f0ff"/>
+    <circle cx="41" cy="79.0" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="82.8" font-size="11" font-weight="700" fill="#ffffff">1</text>
+    <text x="60" y="83.2" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:description: Static variable initialization occurs before in…</text>
+    <text x="60" y="101.8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:tags: ch10</text>
+    <text x="60" y="120.4" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:type: simulation</text>
+    <rect x="54" y="126.0" width="482" height="17.6" rx="3" fill="#e6f0ff"/>
+    <circle cx="41" cy="134.8" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="138.6" font-size="11" font-weight="700" fill="#ffffff">1</text>
+    <text x="60" y="139.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:lrm: 1800-2023 10.5</text>
+    <rect x="54" y="144.6" width="482" height="17.6" rx="3" fill="#fff3df"/>
+    <circle cx="41" cy="153.4" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="157.2" font-size="11" font-weight="700" fill="#ffffff">2</text>
+    <text x="60" y="157.6" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:oracle: spec iverilog@13.0 verilator@5.052</text>
+    <rect x="54" y="163.2" width="482" height="17.6" rx="3" fill="#fff3df"/>
+    <circle cx="41" cy="172.0" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="175.79999999999998" font-size="11" font-weight="700" fill="#ffffff">2</text>
+    <text x="60" y="176.2" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:spec_check: ai</text>
+    <text x="60" y="194.8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:fourstate: no</text>
+    <text x="60" y="213.4" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:nondeterministic: no</text>
+    <rect x="54" y="219.0" width="482" height="17.6" rx="3" fill="#eef2f7"/>
+    <circle cx="41" cy="227.8" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="231.6" font-size="11" font-weight="700" fill="#ffffff">5</text>
+    <text x="60" y="232.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">:expected_stdout: @test_declaration_initialization_is_not_dri…</text>
+    <text x="60" y="250.6" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">*/</text>
+    <text x="60" y="269.2" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">// IEEE 1800-2023 10.5: The initialized variable captures the…</text>
+    <text x="60" y="287.8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">// once; changing its source cannot continuously drive it.</text>
+    <text x="60" y="325.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">module test_declaration_initialization_is_not_driver;</text>
+    <rect x="54" y="330.6" width="482" height="17.6" rx="3" fill="#e1f5ef"/>
+    <circle cx="41" cy="339.4" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="343.20000000000005" font-size="11" font-weight="700" fill="#ffffff">3</text>
+    <text x="60" y="343.6" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">  int source = 5;</text>
+    <rect x="54" y="349.2" width="482" height="17.6" rx="3" fill="#e1f5ef"/>
+    <circle cx="41" cy="358.0" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="361.8" font-size="11" font-weight="700" fill="#ffffff">3</text>
+    <text x="60" y="362.2" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">  int captured = source + 2;</text>
+    <text x="60" y="380.8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">  initial begin</text>
+    <rect x="54" y="386.4" width="482" height="17.6" rx="3" fill="#efe9fa"/>
+    <circle cx="41" cy="395.2" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="399.0" font-size="11" font-weight="700" fill="#ffffff">4</text>
+    <text x="60" y="399.4" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">    $display("entry=%0d", captured);</text>
+    <rect x="54" y="405.0" width="482" height="17.6" rx="3" fill="#e1f5ef"/>
+    <circle cx="41" cy="413.8" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="417.6" font-size="11" font-weight="700" fill="#ffffff">3</text>
+    <text x="60" y="418.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">    source = 40;</text>
+    <rect x="54" y="423.6" width="482" height="17.6" rx="3" fill="#efe9fa"/>
+    <circle cx="41" cy="432.4" r="8.4" fill="#3d5f87"/>
+    <text x="41" y="436.20000000000005" font-size="11" font-weight="700" fill="#ffffff">4</text>
+    <text x="60" y="436.6" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">    #1 $display("after_source_change=%0d", captured);</text>
+    <text x="60" y="455.2" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">  end</text>
+    <text x="60" y="473.8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="12" fill="#24384f">endmodule</text>
+    <rect x="562" y="22" width="294" height="86" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <rect x="562" y="22" width="8" height="86" rx="4" fill="#e6f0ff" stroke="#a9bed3" stroke-width="1"/>
+    <circle cx="594" cy="53" r="13" fill="#3d5f87"/>
+    <text x="594" y="58.5" font-size="16" font-weight="700" fill="#ffffff">1</text>
+    <text x="616" y="59" text-anchor="start" font-size="18" font-weight="700" fill="#172d46">Purpose and clause</text>
+    <text x="616" y="86" text-anchor="start" font-size="15" fill="#314b65">What it checks, and the rule</text>
+    <rect x="562" y="118" width="294" height="86" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <rect x="562" y="118" width="8" height="86" rx="4" fill="#fff3df" stroke="#a9bed3" stroke-width="1"/>
+    <circle cx="594" cy="149" r="13" fill="#3d5f87"/>
+    <text x="594" y="154.5" font-size="16" font-weight="700" fill="#ffffff">2</text>
+    <text x="616" y="155" text-anchor="start" font-size="18" font-weight="700" fill="#172d46">Basis of the result</text>
+    <text x="616" y="182" text-anchor="start" font-size="15" fill="#314b65">Who and what confirmed it</text>
+    <rect x="562" y="214" width="294" height="86" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <rect x="562" y="214" width="8" height="86" rx="4" fill="#e1f5ef" stroke="#a9bed3" stroke-width="1"/>
+    <circle cx="594" cy="245" r="13" fill="#3d5f87"/>
+    <text x="594" y="250.5" font-size="16" font-weight="700" fill="#ffffff">3</text>
+    <text x="616" y="251" text-anchor="start" font-size="18" font-weight="700" fill="#172d46">Input and operation</text>
+    <text x="616" y="278" text-anchor="start" font-size="15" fill="#314b65">5 first, 40 assigned later</text>
+    <rect x="562" y="310" width="294" height="86" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <rect x="562" y="310" width="8" height="86" rx="4" fill="#efe9fa" stroke="#a9bed3" stroke-width="1"/>
+    <circle cx="594" cy="341" r="13" fill="#3d5f87"/>
+    <text x="594" y="346.5" font-size="16" font-weight="700" fill="#ffffff">4</text>
+    <text x="616" y="347" text-anchor="start" font-size="18" font-weight="700" fill="#172d46">Observation</text>
+    <text x="616" y="374" text-anchor="start" font-size="15" fill="#314b65">Printed before and after</text>
+    <rect x="562" y="406" width="294" height="86" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <rect x="562" y="406" width="8" height="86" rx="4" fill="#eef2f7" stroke="#a9bed3" stroke-width="1"/>
+    <circle cx="594" cy="437" r="13" fill="#3d5f87"/>
+    <text x="594" y="442.5" font-size="16" font-weight="700" fill="#ffffff">5</text>
+    <text x="616" y="443" text-anchor="start" font-size="18" font-weight="700" fill="#172d46">Expected output</text>
+    <text x="616" y="470" text-anchor="start" font-size="15" fill="#314b65">A file next to the test</text>
+    <rect x="24" y="520" width="488" height="66" rx="12" fill="#eef2f7" stroke="#a9b9ca" stroke-width="1.5"/>
+    <text x="44" y="547" text-anchor="start" font-size="15" font-weight="700" fill="#172d46">Expected:</text>
+    <text x="134" y="547" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="14" fill="#24384f">entry=7</text>
+    <text x="134" y="569" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="14" fill="#24384f">after_source_change=7</text>
+    <rect x="562" y="520" width="294" height="66" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="709.0" y="548.5" font-size="18" font-weight="700" fill="#172d46">Same two lines: match</text>
+    <text x="709.0" y="571.5" font-size="15" fill="#314b65">42 on line 2 would differ</text>
+  </g>
+</svg>

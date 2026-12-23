@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">How the suite fits together</title>
+  <desc id="desc">The clauses of IEEE 1800-2023 decide the handwritten tests, the generated tests and the requirement registry. One runner per simulator runs the tests and compares them with the same expected results. The results are used in three ways: Check verifies the fixed releases on every change, Nightly records the development versions on the results branch, and saved runs become the evidence for requirement coverage.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#5b7088"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="638" rx="22" fill="#f4f7fb" stroke="#c7d3df" stroke-width="2"/>
+  <g fill="none" stroke="#5b7088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 424 104 V 126 H 152 V 150" marker-end="url(#arrow)"/>
+    <path d="M 424 126 V 150" marker-end="url(#arrow)"/>
+    <path d="M 424 126 H 696 V 150" marker-end="url(#arrow)"/>
+    <path d="M 152 236 V 274" marker-end="url(#arrow)"/>
+    <path d="M 424 236 V 274" marker-end="url(#arrow)"/>
+    <path d="M 288 354 V 378 H 152 V 402" marker-end="url(#arrow)"/>
+    <path d="M 288 378 H 424 V 402" marker-end="url(#arrow)"/>
+    <path d="M 424 378 H 696 V 402" marker-end="url(#arrow)"/>
+    <path d="M 152 490 V 526" marker-end="url(#arrow)"/>
+    <path d="M 424 490 V 526" marker-end="url(#arrow)"/>
+    <path d="M 696 490 V 526" marker-end="url(#arrow)"/>
+    <path d="M 818 196 H 850 V 573 H 826" marker-end="url(#arrow)"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif">
+    <rect x="200" y="24" width="448" height="80" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="424.0" y="60.1" font-size="21" font-weight="700" fill="#172d46">IEEE 1800-2023</text>
+    <text x="424.0" y="84.1" font-size="16" fill="#314b65">The clauses decide the expected results</text>
+    <rect x="30" y="156" width="244" height="80" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="152.0" y="192.6" font-size="21" font-weight="700" fill="#172d46">Handwritten tests</text>
+    <text x="152.0" y="215.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">tests/chNN/</text>
+    <rect x="302" y="156" width="244" height="80" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="424.0" y="192.6" font-size="21" font-weight="700" fill="#172d46">Generated tests</text>
+    <text x="424.0" y="215.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">tests/gen/chNN/</text>
+    <rect x="574" y="156" width="244" height="80" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="696.0" y="193.1" font-size="21" font-weight="700" fill="#172d46">Requirements</text>
+    <text x="696.0" y="215.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="14" fill="#314b65">coverage/behaviors.json</text>
+    <rect x="30" y="280" width="516" height="74" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="288.0" y="313.1" font-size="21" font-weight="700" fill="#172d46">Runners: one per simulator</text>
+    <text x="288.0" y="337.1" font-size="16" fill="#314b65">The same tests, the same expected results</text>
+    <rect x="30" y="408" width="244" height="82" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="152.0" y="445.6" font-size="21" font-weight="700" fill="#172d46">Check</text>
+    <text x="152.0" y="468.6" font-size="15" fill="#314b65">Fixed releases, each change</text>
+    <rect x="302" y="408" width="244" height="82" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="424.0" y="445.6" font-size="21" font-weight="700" fill="#172d46">Nightly</text>
+    <text x="424.0" y="468.6" font-size="15" fill="#314b65">Development versions, daily</text>
+    <rect x="574" y="408" width="244" height="82" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="696.0" y="446.1" font-size="21" font-weight="700" fill="#172d46">Saved runs</text>
+    <text x="696.0" y="468.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="14" fill="#314b65">coverage/results/*.json</text>
+    <rect x="30" y="532" width="244" height="82" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="152.0" y="569.6" font-size="21" font-weight="700" fill="#172d46">Pass or fail</text>
+    <text x="152.0" y="592.6" font-size="15" fill="#314b65">Is the change consistent?</text>
+    <rect x="302" y="532" width="244" height="82" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="424.0" y="569.6" font-size="21" font-weight="700" fill="#172d46">results branch</text>
+    <text x="424.0" y="592.6" font-size="15" fill="#314b65">Charts, per-test results</text>
+    <rect x="574" y="532" width="244" height="82" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="696.0" y="568.5" font-size="18" font-weight="700" fill="#172d46">Requirement coverage</text>
+    <text x="696.0" y="591.5" font-size="15" fill="#314b65">What has been verified?</text>
+  </g>
+</svg>

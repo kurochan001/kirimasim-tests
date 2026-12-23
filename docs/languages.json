@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "b07c9a47fe1367e242892f61306014d074dbbcccdd5c703388f5cc85b96ab138",
-        "ja": "16842f206287137731ec8f45d144ac2534274a6305bf1d6c5036001ba4c8b418"
+        "en": "3506d89851e856bf2ef8923efb6d280da82b6f894df9ba00664eac99c71f9d35",
+        "ja": "1bca22c11aed5d11ff636962fcd19e94af608fc673e88688b8a8c218c6953e74"
       }
     },
     {
@@ -42,8 +42,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "f784226c17fbc1a5e1d29014b7e3b7de8a04d60430cdb92b2b6a3ee27593017c",
-        "ja": "52adf75553122dcb5d4434dc9f73c57ef015bb70dd3ba3993a698a1ca03bdd25"
+        "en": "fd0a0292edb5cb792d511b4b485ed01b224823adbea6598dde2eb3796ae83a5b",
+        "ja": "47d7082f6e1d0eeb75bcf69ba42590c2191ec385367530609cb9466702d8b1f0"
       }
     },
     {
@@ -53,8 +53,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "073c7f78e1e7ed438913a9b85308fa0cc59db6a38ab3709d0aa629d3ef5f20ee",
-        "ja": "be8931c476618fb89134dfcd1a83182e2bf2f68fb06b383106dc141f54a92c59"
+        "en": "0efc02ccb976776473630b1aa9ac59e37d1386797677242edfafed99cda94194",
+        "ja": "6846d01721a838777d43841766cfe0589e1dcbf1ef28e070028d9532a704c4de"
       }
     },
     {
@@ -374,8 +374,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "1d54c44b96b2d22763a1fcf9f289e57f4c4ba79c75f6bd264aeec42801ff0bf4",
-        "ja": "0abcd253b4ae92d95bfb377583dd687a220a2cb4cfcf9870c9cdf04c9f0cc451"
+        "en": "6b16b72c0098df29d1b8592ef99ceee2bab1505990c372f95d4feb3f31bb42d9",
+        "ja": "75eeaee0e2b61bb7094949268677140f78b3091ad393ca0cf1999e82fd2b28a0"
       }
     },
     {
@@ -463,6 +463,17 @@
       }
     },
     {
+      "en": "docs/changing-the-suite.md",
+      "ja": "docs/changing-the-suite.ja.md",
+      "source": "docs/changing-the-suite.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "2deb8913ab12cf85d1e159921f9ffc5828395d6fb92937b3c435cc283c348314",
+        "ja": "54e7c633c98859492693c648da42279740f28a18816433d97365331e5adeb3d3"
+      }
+    },
+    {
       "en": "docs/composition.md",
       "ja": "docs/composition.ja.md",
       "source": "docs/composition.md",
@@ -480,8 +491,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "60326d52668ac58d7ed63caf10db65f79d95de85ee8dcafafc30ef7e72ef2c0e",
-        "ja": "30f2d6c4c2b249c6fd4977e6916a46a1162c514ee72a24ab1e379c81e4ff0070"
+        "en": "137eab909454bf9b1f52510cb8e8ff32ab727dca79f190e938e1c612e4c5264a",
+        "ja": "8c8f35c2bd32a151bd288abfa19858bbb4e5883a8be0d6766758c7febb8f1fb4"
       }
     },
     {
@@ -498,8 +509,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "9d40585bb2ef0a69d97aa40b6b984671615075af78a8dd03ffda7d5171944ebe",
-        "ja": "9a97639303bf67383d0a546756d5c8a92ad54e2f609e8fa036e05d26dced8110"
+        "en": "733a67d53f01c9bb8557d124c05ac09036ce6555bae7df4d7342eb64d2da37bc",
+        "ja": "9ff654890e6774dff1de9c53c0dd9acfd2429c920f8130b36118c28c583afcdd"
       }
     },
     {
@@ -626,8 +637,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "cc17408c7bfb5fb13546167a1624f5516a03916a3fae54f1ddd918fe81f5170c",
-        "ja": "ca2108155d16c0d16241ade37954d67826ecdcbb668e0791abee3e9df478ce18"
+        "en": "25844dcb7dcb68383936917005a57a97a8472496dcbf21470e263fa20d793014",
+        "ja": "f0b1ebc0c2f6869d5f83f87341faf1e83559876ca0742a759ff9632cf9a57f7b"
       }
     },
     {

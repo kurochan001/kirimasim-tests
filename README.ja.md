@@ -71,6 +71,26 @@ Icarus Verilog、Verilator、kirimasim、
 
 独立した[日次・週次速度ベンチマーク](docs/daily-benchmark.ja.md)で**日次25種類・週次の大規模3種類**を実行します。kirimasimとIcarus 14 develの最新コミットを各回の開始時に一度解決して固定します。双方が変化するため、kirimasimの固定基準版・Icarus 13・Verilatorとの比較とケース別結果は[詳細・生データ・推移](https://github.com/kurochan001/kirimasim-tests/blob/benchmark-results/README.ja.md)に残します。機能Nightlyとは別のワークフローと履歴です。週に1回、ほかの10条件（クラス、動的配列、interface、real演算、force/release、遅延、specifyのパス、ファイル出力、VCD/FSTの波形）を[別枠](docs/daily-benchmark.ja.md#別枠holdout報告のみ)として測り、報告だけします。kirimasimの調整には使わず、総合グラフにも入れません。
 
+<a id="how-the-suite-fits-together"></a>
+
+## スイートの全体像
+
+![IEEE 1800-2023の条項から、テストと要求の台帳を作る。シミュレータごとのランナーが同じテストを同じ期待結果と照合し、結果をCheck・Nightly・保存した実行記録の三つに使う。](docs/diagrams/suite-overview.ja.svg)
+
+このスイートでは、数種類の検査を組み合わせています。検査ごとに、期待結果の出どころと、結果を何に数えるかが違います。
+
+| 検査の種類 | 答える問い | 期待結果の出どころ | 何に数えるか |
+| --- | --- | --- | --- |
+| [合法な設計](#how-a-test-is-judged)（`tests/chNN/`） | 出力が引用条項に従うか | 条項。可能なら固定版で確認 | テスト数・一致率・要求カバレッジ |
+| [不正な設計](#how-a-test-is-judged)（`:should_fail_because:`） | 意図した理由で拒否するか | 条項とエラーの位置 | 同上 |
+| [生成したテスト](#generated-tests)（`tests/gen/`） | 一つの規則が、多数の小さな変形や機能の組合せでも成り立つか | 条項から書いたPythonの参照モデル | 同上。機能の交差には[専用の報告](docs/interaction-verification.md)もある |
+| [フォーマルテスト](#symbiyosys)（`:type: formal`） | SVAの規則を別々に書いた二つのモデルが、対象範囲の全入力で一致するか | もう一方のモデル | テスト数と要求カバレッジ。シミュレータの一致率には数えない |
+| [ランダム比較](docs/random-cross-verification.md) | ほかの値や操作順でも一致するか | Pythonの参照モデル | 数えない。kirimasimで有効な合格でないケースがあると、そのNightlyジョブが失敗する |
+| [メタモルフィック検査](docs/metamorphic.md) | 意味を変えない変換をしても出力が同じか | なし。2回の実行どうしを比べる | 数えない |
+| [抽き取りレビュー](docs/review-sample.md) | 誤った期待結果がどれだけあり得るか | 規格を読む人 | 数えない。誤り率の上限を求める |
+
+テストや資料を変えるときは、[スイートの変更手順](docs/changing-the-suite.ja.md)に従ってください。変更の種類ごとに、更新するものと実行する検査をまとめています。
+
 <a id="contents"></a>
 
 ## 収録内容
@@ -425,6 +445,8 @@ generators/oracles.txt          各生成テストの期待出力を再現した
 docs/simulator-differences.ja.md   Icarus Verilog 13.0・Verilator 5.052（と5.054）と規格との差
 docs/slang-reference.md         固定版slangによる参考判定の実行方法と判定の意味
 docs/review-candidates.md       見直す期待結果の一覧の作り方と読み方
+docs/changing-the-suite.ja.md   テストや資料を変えた後の更新と検査
+docs/diagrams/                  資料に使う図（日英）
 docs/history.ja.md              以前の作業の記録・測定・確認結果
 docs/README.ja.md               日英の全資料への入口
 docs/generators.ja.md           全生成器の件数と観測対象
@@ -570,8 +592,8 @@ Icarus VerilogとVerilatorが標準出力に出すため、取り除きます。
 シグナルで終わった実行（クラッシュ）は、期待出力を出した後でも不合格です。
 シグナルで終わったコンパイラも不合格です。不正な設計を拒否したことにはなりません。
 各段階には制限時間があります。Icarus VerilogはコンパイルとVPIのビルドが300秒、実行が60秒、
-Verilatorはビルドが900秒、実行が60秒、kirimasimは120秒、Lyraは300秒、XezimはVPIのビルドと実行がそれぞれ120秒です。
-Ghostの実行時間の上限は通常90秒で、[33ビット符号なし動的配列の積制約テスト](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv)は180秒です。
+Verilatorはビルドが900秒、実行が60秒、kirimasimはCのビルドが60秒、実行が120秒、Lyraは300秒、XezimはVPIのビルドと実行がそれぞれ120秒です。
+Ghostの上限はCのビルドが60秒、実行が通常90秒で、[33ビット符号なし動的配列の積制約テスト](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv)は180秒です。
 Nightlyでは並列実行中に繰り返し時間切れになったため、[制約ブロックの全形式](tests/ch18/test_constraint_block_all_forms.sv)と
 [8ビット符号付き動的配列の和制約](tests/gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail.sv)の2件も暫定的に180秒としています。
 超えた段階は「timed out」として不合格です。Icarus・Verilator・kirimasim・Lyra・Xezimは、テスト処理中の予期しない例外をそのテストの失敗として記録し、次へ進みます。Ghostでは予期しない例外が起きると実行全体が止まることがあります。実行スクリプトが記録する理由には、
@@ -606,6 +628,8 @@ sv-testsの実行スクリプトはこれらのフィールドを知らず、Sys
 <a id="where-the-expected-outputs-come-from"></a>
 
 ### 期待出力の決め方
+
+![条項から期待出力を決める。固定版のIcarus Verilog、次に固定版のVerilatorを2種類のシードで実行して確認する。どちらも再現しなければspecだけとする。](docs/diagrams/oracle-decision.ja.svg)
 
 まず引用条項から期待出力を決め、その後にIcarus Verilog 13.0で実行します。
 
@@ -714,6 +738,20 @@ Verilator の合否は結果 JSON のケース別 `status` で確認します。
 | `TEST ...` | 指定したテストだけを実行。どのシミュレーションランナーも明示指定でも`:type: formal`を除外する。Verilatorの既定は`verilator@5.052`があるテスト、`--all`はformal以外の全テスト。Icarus・kirimasim・Lyra・Ghost・Xezimの既定もformal以外の全テスト |
 | `-j N`、`--jobs N` | 同時にN本を実行（既定：1） |
 | `--json FILE` | 各テストの結果をFILEにも保存（`tools/suite_results.py`） |
+
+ランナーによって、選ぶテスト、使えるCインターフェース、一致しないテストの分類が違います。時間はテスト1本ごとの上限（秒）です。
+
+| シミュレータ | ランナー | 既定で実行するテスト | DPI | VPI | 時間の上限 | `fail`にしない不一致 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Icarus Verilog](#icarus-verilog) | `run_icarus.py` | formal以外の全テスト | なし | あり | VPIのビルド300、コンパイル300、実行60 | `:oracle:`に`iverilog@13.0`がなければ`known` |
+| [Verilator](#verilator) | `run_verilator.py` | `verilator@5.052`があるテスト。`--all`でformal以外の全テスト | あり | ユーザー定義システムタスクを除く | ビルド900、実行60 | `:oracle:`に`verilator@5.052`がなければ`known` |
+| [kirimasim](#kirimasim) | `run_kirimasim.py` | formal以外の全テスト | あり | あり | Cのビルド60、実行120 | 未対応の構文・実行条件は`unsupported`。他のシミュレータ専用の期待出力しかなければ`known` |
+| [Lyra](#lyra) | `run_lyra.py` | formal以外の全テスト | あり | なし | 300 | 未対応の構文と、`:vpi_c:`のある全テストは`unsupported` |
+| [Xezim](#xezim) | `run_xezim.py` | formal以外の全テスト | あり | あり | VPIのビルド120、実行120 | 未対応の構文・実行条件は`unsupported` |
+| [Ghost](#ghost) | `run_ghost.py` | formal以外の全テスト | あり | あり | Cのビルド60、実行90 | 未対応の実行条件は`unsupported` |
+| [SymbiYosys](#symbiyosys) | `run_sby.py` | `:type: formal`だけ | – | – | フォーマルジョブごとに`--timeout`（既定30） | なし |
+
+上限を長くした少数のテストは[合否の判定方法](#how-a-test-is-judged)に示します。
 
 以下の5つのランナーは、実行条件のメタデータを表の形式で渡します。[Ghostランナー](#ghost)は非公開の実行プロファイルも読み込みます。
 
@@ -1101,25 +1139,10 @@ python3 tools/new_test.py ch9 test_illegal_always_comb_delay --lrm "9.2.2.2" --i
 [`coverage/behaviors.json`](coverage/behaviors.json)に記録します。
 条項の引用から要求カバレッジを推測せず、未レビューの要求は未レビューのまま見えるようにします。
 
-テスト追加後は、両言語のREADMEの表、カタログ、引用条項のページを更新し、メタデータを確認します。
-チェック用ワークフローと同じ手順です。
-
-```sh
-python3 tools/suite_stats.py --update
-python3 tools/suite_catalog.py --update
-python3 tools/coverage_depth.py --update
-python3 tools/behavior_coverage.py --update
-python3 tools/requirement_matching.py --update
-python3 tools/interpretation_splits.py --update
-python3 tools/sv2023_features.py --update
-python3 tools/interaction_coverage.py --update
-python3 tools/chapter_cross_matrix.py --update
-python3 tools/chapter_cross_triage.py --update
-python3 tools/combination_gaps.py --update
-python3 tools/generator_catalog.py --update
-python3 tools/documentation_languages.py --update
-python3 tools/lint_metadata.py
-```
+テストを追加・変更した後は、決まった順番で[報告を再生成](docs/changing-the-suite.ja.md#regenerate-the-reports)し、
+チェック用ワークフローと同じ[検査を実行](docs/changing-the-suite.ja.md#run-the-checks)します。
+[スイートの変更手順](docs/changing-the-suite.ja.md)では、要求に対応付けたテスト、保存する実行結果、
+生成器、ランナー、資料の扱いも説明しています。
 
 手書き資料は日英の両方を更新してから、
 `python3 tools/documentation_languages.py --record`と`--check`を実行してください。

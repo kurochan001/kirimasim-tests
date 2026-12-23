@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" role="img" aria-labelledby="title desc" xml:lang="ja">
+  <title id="title">変更してから push するまで</title>
+  <desc id="desc">手書きのテストか生成器を変えたら、固定版で実行し、要求との対応付けをレビューします。資料を変えたら、日英の両方を更新します。どの場合も、続けて報告を再生成し、検査を実行してから push します。Check ワークフローが同じ検査を繰り返します。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#5b7088"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="638" rx="22" fill="#f4f7fb" stroke="#c7d3df" stroke-width="2"/>
+  <g fill="none" stroke="#5b7088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 162 108 V 144" marker-end="url(#arrow)"/>
+    <path d="M 440 108 V 144" marker-end="url(#arrow)"/>
+    <path d="M 718 108 V 144" marker-end="url(#arrow)"/>
+    <path d="M 301 228 V 266" marker-end="url(#arrow)"/>
+    <path d="M 301 350 V 388" marker-end="url(#arrow)"/>
+    <path d="M 718 228 V 388" marker-end="url(#arrow)"/>
+    <path d="M 237 472 V 510" marker-end="url(#arrow)"/>
+    <path d="M 440 558 H 474" marker-end="url(#arrow)"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif">
+    <rect x="34" y="24" width="256" height="84" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="162.0" y="62.6" font-size="21" font-weight="700" fill="#172d46">手書きのテスト</text>
+    <text x="162.0" y="85.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">tests/chNN/</text>
+    <rect x="312" y="24" width="256" height="84" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="440.0" y="62.6" font-size="21" font-weight="700" fill="#172d46">生成器</text>
+    <text x="440.0" y="85.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">generators/*.py</text>
+    <rect x="590" y="24" width="256" height="84" rx="12" fill="#e6f0ff" stroke="#789cc7" stroke-width="1.5"/>
+    <text x="718.0" y="62.6" font-size="21" font-weight="700" fill="#172d46">資料</text>
+    <text x="718.0" y="85.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono', 'DejaVu Sans Mono', monospace" xml:space="preserve" style="white-space:pre" font-size="15" fill="#314b65">README, docs/</text>
+    <rect x="34" y="150" width="534" height="78" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="301.0" y="185.1" font-size="21" font-weight="700" fill="#172d46">固定版で実行する</text>
+    <text x="301.0" y="209.1" font-size="16" fill="#314b65">結果をJSONで保存する</text>
+    <rect x="590" y="150" width="256" height="78" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="718.0" y="185.6" font-size="21" font-weight="700" fill="#172d46">日英の両方</text>
+    <text x="718.0" y="208.6" font-size="15" fill="#314b65">見出しと内容をそろえる</text>
+    <rect x="34" y="272" width="534" height="78" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="301.0" y="307.1" font-size="21" font-weight="700" fill="#172d46">要求との対応付けをレビュー</text>
+    <text x="301.0" y="331.1" font-size="16" fill="#314b65">対応付け済みのテストは変更のたびに見直す</text>
+    <rect x="34" y="394" width="812" height="78" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="440.0" y="429.1" font-size="21" font-weight="700" fill="#172d46">報告を再生成する</text>
+    <text x="440.0" y="453.1" font-size="16" fill="#314b65">各ツールの --update、続けて資料の --record</text>
+    <rect x="34" y="516" width="406" height="84" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="237.0" y="554.1" font-size="21" font-weight="700" fill="#172d46">検査を実行する</text>
+    <text x="237.0" y="578.1" font-size="16" fill="#314b65">CI と同じ検査</text>
+    <rect x="480" y="516" width="366" height="84" rx="12" fill="#e1f5ef" stroke="#659c91" stroke-width="1.5"/>
+    <text x="663.0" y="554.1" font-size="21" font-weight="700" fill="#172d46">Push</text>
+    <text x="663.0" y="578.1" font-size="16" fill="#314b65">Check ワークフローが繰り返す</text>
+  </g>
+</svg>

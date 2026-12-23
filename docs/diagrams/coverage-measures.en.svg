@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Requirement coverage and the Nightly match rate</title>
+  <desc id="desc">An example with invented numbers. Of 100 registered requirements, 60 have a reviewed test, so design coverage is 60 percent, and 40 have passing evidence, so execution coverage is 40 percent. Separately, of 10 tests with results, 8 match, 1 is a known difference and 1 is unsupported, so the Nightly match rate is 80 percent. The two rates count different things.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#5b7088"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="488" rx="22" fill="#f4f7fb" stroke="#c7d3df" stroke-width="2"/>
+  <g fill="none" stroke="#5b7088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif">
+    <rect x="24" y="22" width="832" height="250" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <rect x="24" y="290" width="832" height="176" rx="12" fill="#ffffff" stroke="#a9bed3" stroke-width="1.5"/>
+    <text x="48" y="56" text-anchor="start" font-size="21" font-weight="700" fill="#172d46">Requirement coverage counts requirements</text>
+    <text x="48" y="80" text-anchor="start" font-size="15" fill="#314b65">Example: 100 registered requirements</text>
+    <text x="48" y="125" text-anchor="start" font-size="16" fill="#314b65">Registered</text>
+    <path d="M 300 102 H 736.0 Q 740.0 102 740.0 106 V 132 Q 740.0 136 736.0 136 H 300 Z" fill="#c3d2e4"/>
+    <text x="314" y="125" text-anchor="start" font-size="15" fill="#314b65">denominator of both rates</text>
+    <text x="750.0" y="125" text-anchor="start" font-size="16" font-weight="700" fill="#172d46">100</text>
+    <text x="48" y="179" text-anchor="start" font-size="16" fill="#314b65">With a reviewed test</text>
+    <path d="M 300 156 H 560.0 Q 564.0 156 564.0 160 V 186 Q 564.0 190 560.0 190 H 300 Z" fill="#789cc7"/>
+    <text x="574.0" y="179" text-anchor="start" font-size="16" font-weight="700" fill="#172d46">design 60%</text>
+    <text x="48" y="233" text-anchor="start" font-size="16" fill="#314b65">With passing evidence</text>
+    <path d="M 300 210 H 472.0 Q 476.0 210 476.0 214 V 240 Q 476.0 244 472.0 244 H 300 Z" fill="#2f5f99"/>
+    <text x="486.0" y="233" text-anchor="start" font-size="16" font-weight="700" fill="#172d46">execution 40%</text>
+    <text x="48" y="324" text-anchor="start" font-size="21" font-weight="700" fill="#172d46">The Nightly match rate counts tests</text>
+    <text x="48" y="348" text-anchor="start" font-size="15" fill="#314b65">Example: 10 tests with results, 1 of them a known difference and 1 unsupported</text>
+    <rect x="48" y="366" width="622" height="36" rx="3" fill="#8fc0b4"/>
+    <text x="359.0" y="390" font-size="17" font-weight="700" fill="#172d46">8</text>
+    <rect x="672" y="366" width="76" height="36" rx="3" fill="#dcc08f"/>
+    <text x="710.0" y="390" font-size="17" font-weight="700" fill="#172d46">1</text>
+    <rect x="750" y="366" width="76" height="36" rx="3" fill="#c9d1da"/>
+    <text x="788.0" y="390" font-size="17" font-weight="700" fill="#172d46">1</text>
+    <text x="48" y="428" text-anchor="start" font-size="18" font-weight="700" fill="#172d46">match: 8 / 10 = 80%</text>
+    <rect x="430" y="413" width="16" height="16" rx="3" fill="#dcc08f"/>
+    <text x="454" y="426" text-anchor="start" font-size="15" fill="#314b65">known difference</text>
+    <rect x="620" y="413" width="16" height="16" rx="3" fill="#c9d1da"/>
+    <text x="644" y="426" text-anchor="start" font-size="15" fill="#314b65">unsupported</text>
+  </g>
+</svg>

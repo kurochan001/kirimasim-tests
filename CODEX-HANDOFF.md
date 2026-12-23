@@ -49,6 +49,7 @@ Claude Code worked on main from after `b199412ec` to `dd3aacc44`. Every commit i
 - File nothing upstream for Icarus, Verilator, Xezim, Lyra or slang; record it in the [differences](docs/simulator-differences.md). Do not contact IEEE or Accellera (#137).
 - The owner decides on test corrections that make saved evidence stale. The `file:line:` rule of the illegal tests is not relaxed.
 - A change to a runner makes all its saved records stale. Do not edit `tools/suite_results.py`. After a change to `tools/run_kirimasim.py`, run the mapped tests and the cross tests again.
+- The order of the updates and the checks for each kind of change are in [changing the suite](docs/changing-the-suite.md).
 - Dated records go to `docs/history.md` and `docs/history.ja.md`, not to the README. Change both languages of a document, then run `tools/documentation_languages.py --record` and `--update`.
 - The 63 untracked files (`coverage.dat`, `tests/*.sdf` and others) were there before. Neither commit nor delete them.
 

@@ -45,6 +45,8 @@ Combine standard review, hand-calculated boundaries and [reference/runner regres
 
 ## Verification process
 
+![The seed and profile fix the concrete stimuli. The simulator runs the SystemVerilog design and the Python reference computes the expected output. Only a match is a valid pass; anything else is kept, replayed and reviewed.](diagrams/random-cross-flow.en.svg)
+
 1. **Choose legal conditions.** Allocate approximately equal case counts to supported profiles; the seed selects order and legal parameters.
    The [generator and reference module](../tools/random_cross_models.py) define scope and constraints.
 2. **Materialize values and history.** For each arithmetic value, choose a boundary candidate with probability 1/4:
@@ -177,8 +179,14 @@ python3 tools/run_random_cross.py \
 
 ## Limits and verdicts
 
-Nightly defaults to 96 cases, 8 vectors/operations per case, 4 workers, 5 seconds per case and 120 seconds for comparison execution.
-CLI caps are 256 cases, 32 vectors/operations, 8 workers, 30 seconds per case and 600 seconds overall.
+| Setting | Nightly default | Largest value of the CLI |
+| --- | ---: | ---: |
+| Cases | 96 | 256 |
+| Vectors or operations per case | 8 | 32 |
+| Workers (`--jobs`) | 4 | 8 |
+| Seconds per case (`--timeout`) | 5 | 30 |
+| Seconds for all comparisons (`--time-budget`) | 120 | 600 |
+
 Cases not started before the overall deadline become `not_run`; a running case that times out becomes `fail`.
 Build time is outside that comparison budget; the complete additional Nightly step has a 15-minute limit.
 

@@ -1426,3 +1426,15 @@ The README describes only the current state, so the following text of README.md 
   Ghost is right only in the controls. The expected output of the same tests
   with every argument written out was confirmed on Ghost. Requirement coverage
   is unchanged.
+- New documentation: [changing the suite](changing-the-suite.md) lists what to
+  update and which check notices each kind of change, taken from a trial with
+  one change per copy. Six diagrams in two languages show the
+  [whole suite](../README.md#how-the-suite-fits-together), the
+  [choice of the oracle](../README.md#where-the-expected-outputs-come-from),
+  [requirement coverage and the match rate](faq.en.md#q15-is-the-nightly-match-rate-requirement-coverage),
+  [one real test](faq.en.md#q49-read-a-real-test), a
+  [random comparison](random-cross-verification.en.md#verification-process) and the
+  [steps of a change](changing-the-suite.md). New tables compare the
+  [runners](../README.md#running-the-suite), Check with Nightly, the result
+  statuses, the measures of coverage and the formal jobs. No test, expected
+  result or saved run changed.

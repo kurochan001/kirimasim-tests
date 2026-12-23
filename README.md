@@ -82,6 +82,26 @@ Equal-weight geometric mean of `kirimasim incremental elapsed / Icarus 14 devel 
 
 Independent [daily and weekly speed benchmarks](docs/daily-benchmark.md) run **25 daily designs and 3 larger weekly designs**. Resolve both latest kirimasim and latest Icarus 14 devel once per campaign, then freeze both commits. Both projects change; comparisons with fixed baseline kirimasim, Icarus 13 and Verilator, plus individual cases, remain in the [details, raw data and trends](https://github.com/kurochan001/kirimasim-tests/tree/benchmark-results#readme). The workflow and history are separate from functional Nightly. A weekly [holdout](docs/daily-benchmark.md#holdout-reported-only) of ten further conditions (classes, dynamic arrays, interfaces, real arithmetic, force/release, delays, specify paths, file output and VCD/FST waveforms) is measured and reported only: it is not used to tune kirimasim and is not in the overall graph.
 
+<a id="スイートの全体像"></a>
+
+## How the suite fits together
+
+![The clauses of IEEE 1800-2023 decide the tests and the requirement registry. One runner per simulator compares the same tests with the same expected results. Check, Nightly and saved runs use the results in three ways.](docs/diagrams/suite-overview.en.svg)
+
+The suite combines several kinds of checks. They differ in where the expected result comes from and in what their results count towards.
+
+| Kind of check | Question it answers | Expected result comes from | Counts towards |
+| --- | --- | --- | --- |
+| [Legal designs](#how-a-test-is-judged) (`tests/chNN/`) | Does the output follow the cited clauses? | The clauses, confirmed with a fixed release where possible | Test totals, match rate and requirement coverage |
+| [Illegal designs](#how-a-test-is-judged) (`:should_fail_because:`) | Is the design rejected for the intended reason? | The clauses and the place of the error | The same |
+| [Generated tests](#generated-tests) (`tests/gen/`) | Does a rule hold for many small variations and for combined features? | A Python reference model written from the clauses | The same; the crosses also have [their own report](docs/interaction-verification.en.md) |
+| [Formal tests](#symbiyosys) (`:type: formal`) | Do two separately written models of an SVA rule agree for every input in scope? | The other model | Test totals and requirement coverage, not the match rates of the simulators |
+| [Random comparisons](docs/random-cross-verification.en.md) | Do further values and operation sequences also agree? | A Python reference model | Nothing here; a kirimasim case that is not a valid pass fails its Nightly job |
+| [Metamorphic checks](docs/metamorphic.en.md) | Does the output stay the same after a change that keeps the meaning? | None: two runs are compared with each other | Nothing here |
+| [Sampled human review](docs/review-sample.en.md) | How many expected results could be wrong? | A person reading the standard | Nothing here; it bounds the error rate |
+
+To change a test or a document, follow [changing the suite](docs/changing-the-suite.md). It lists what to update and which check to run for each kind of change.
+
 <a id="収録内容"></a>
 
 ## Contents
@@ -484,6 +504,8 @@ generators/oracles.txt          which releases produce each generated test's out
 docs/simulator-differences.md   where Icarus Verilog 13.0 and Verilator 5.052 (and 5.054) differ from the standard
 docs/slang-reference.en.md      how the pinned slang is run as a reference, and what its verdicts mean
 docs/review-candidates.en.md    how the list of expected results to review is made and read
+docs/changing-the-suite.md      what to update and check after a change to a test or document
+docs/diagrams/                  the diagrams of these documents, in English and Japanese
 docs/history.md                 records of earlier work, measurements and checks
 docs/README.md                  bilingual document index
 docs/generators.md              complete generated-test inventory and observation scopes
@@ -646,8 +668,8 @@ output first. A compiler that a signal ends fails as well: it did not reject
 an illegal design. Every step has a time limit: with Icarus Verilog, 300
 seconds for the compilation and for the VPI build and 60 seconds for the run;
 with Verilator, 900 seconds for the build and 60 seconds for the run; with
-kirimasim, 120 seconds; with Lyra, 300 seconds; with Xezim, 120 seconds for the
-VPI build and 120 seconds for the run. Ghost allows 90 seconds per
+kirimasim, 60 seconds for the C build and 120 seconds for the run; with Lyra, 300 seconds; with Xezim, 120 seconds for the
+VPI build and 120 seconds for the run. Ghost allows 60 seconds for the C build and 90 seconds per
 simulation, or 180 seconds for the [33-bit unsigned dynamic array product constraint test](tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv).
 Nightly temporarily allows 180 seconds each for [constraint block forms](tests/ch18/test_constraint_block_all_forms.sv)
 and the [8-bit signed dynamic array sum constraint](tests/gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail.sv)
@@ -690,6 +712,8 @@ the SystemVerilog file, so such a test fails there.
 <a id="期待出力の決め方"></a>
 
 ### Where the expected outputs come from
+
+![The expected output is decided from the clauses. The fixed Icarus Verilog release, then the fixed Verilator release with two seeds, may confirm it. Otherwise the oracle is spec alone.](docs/diagrams/oracle-decision.en.svg)
 
 Each expected output is decided from the cited clauses of the standard first.
 The test is then run with Icarus Verilog 13.0:
@@ -821,6 +845,20 @@ The simulation runners need Python 3.10 or later, and have these options in comm
 | `TEST ...` | Run only these test files. Every simulation runner excludes `:type: formal`, even when explicitly named. Verilator defaults to tests tagged `verilator@5.052`; `--all` selects all non-formal tests. Icarus, kirimasim, Lyra, Ghost and Xezim default to all non-formal tests |
 | `-j N`, `--jobs N` | Run N tests at once (default: 1) |
 | `--json FILE` | Also write the result of every test to FILE (see `tools/suite_results.py`) |
+
+The runners differ in the tests they select, the C interfaces they can use and how they classify a test that does not match. Times are limits per test, in seconds.
+
+| Simulator | Runner | Tests run by default | DPI | VPI | Time limits | A mismatch that is not `fail` |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Icarus Verilog](#icarus-verilog) | `run_icarus.py` | all non-formal | no | yes | VPI build 300, compile 300, run 60 | `known` without `iverilog@13.0` in `:oracle:` |
+| [Verilator](#verilator) | `run_verilator.py` | those with `verilator@5.052`; all non-formal with `--all` | yes | without user-defined system tasks | build 900, run 60 | `known` without `verilator@5.052` in `:oracle:` |
+| [kirimasim](#kirimasim) | `run_kirimasim.py` | all non-formal | yes | yes | C build 60, run 120 | `unsupported` construct or setup; `known` when only another simulator has an expectation |
+| [Lyra](#lyra) | `run_lyra.py` | all non-formal | yes | no | 300 | `unsupported` construct, or any test with `:vpi_c:` |
+| [Xezim](#xezim) | `run_xezim.py` | all non-formal | yes | yes | VPI build 120, run 120 | `unsupported` construct or setup |
+| [Ghost](#ghost) | `run_ghost.py` | all non-formal | yes | yes | C build 60, run 90 | `unsupported` setup |
+| [SymbiYosys](#symbiyosys) | `run_sby.py` | only `:type: formal` | – | – | `--timeout`, 30 by default, for each formal job | none |
+
+[How a test is judged](#how-a-test-is-judged) lists the few tests with a longer limit.
 
 The five runners below pass setup metadata using these options. The [Ghost runner](#ghost) also reads its private runtime profile.
 
@@ -1319,26 +1357,10 @@ For each newly reviewed behavior, record its requirement and observation in
 cases. Keep unreviewed requirements visible rather than inferring behavioral
 coverage from the clause citation.
 
-After adding tests, update the tables of both README language versions, the
-catalog of the tests and the page of the clauses they cite, and check the
-metadata, as the check workflow does:
-
-```sh
-python3 tools/suite_stats.py --update
-python3 tools/suite_catalog.py --update
-python3 tools/coverage_depth.py --update
-python3 tools/behavior_coverage.py --update
-python3 tools/requirement_matching.py --update
-python3 tools/interpretation_splits.py --update
-python3 tools/sv2023_features.py --update
-python3 tools/interaction_coverage.py --update
-python3 tools/chapter_cross_matrix.py --update
-python3 tools/chapter_cross_triage.py --update
-python3 tools/combination_gaps.py --update
-python3 tools/generator_catalog.py --update
-python3 tools/documentation_languages.py --update
-python3 tools/lint_metadata.py
-```
+After adding or changing a test, [regenerate the reports](docs/changing-the-suite.md#regenerate-the-reports)
+in the order given there and [run the checks](docs/changing-the-suite.md#run-the-checks) of the check
+workflow. [Changing the suite](docs/changing-the-suite.md) also covers mapped tests, saved
+results, generators, runners and documents.
 
 Update both language versions of handwritten documents, then run
 `python3 tools/documentation_languages.py --record` and `--check`. See the

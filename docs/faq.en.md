@@ -38,7 +38,17 @@ It tests whether SystemVerilog simulators follow IEEE 1800-2023. Small designs r
 
 ### Q2. Where should I start?
 
-Use [Running the suite](../README.md#running-the-suite) to execute tests, the [catalog](tests/README.md) to find individual tests, and the [Nightly guide](nightly-results.en.md) to read results. The [requirements-to-tests method](requirements-to-tests-method.en.md) explains the path from standard requirements to tests and evidence.
+| You want to | Start with |
+| --- | --- |
+| See how the parts fit together | [How the suite fits together](../README.md#how-the-suite-fits-together) |
+| Read one test | [Q49](#q49-read-a-real-test), with a diagram of a real test |
+| Find a test | The [catalog](tests/README.md) by chapter, or the [cited clauses](tests/clauses.md) |
+| Run tests | [Running the suite](../README.md#running-the-suite) |
+| Read results | The [Nightly guide](nightly-results.en.md) and [Q9](#q9-what-do-match-differ-known-difference-and-unsupported-mean) |
+| Know what has been verified | [Q15](#q15-is-the-nightly-match-rate-requirement-coverage) and [Q16](#q16-how-do-design-and-execution-coverage-differ), then the [requirement summary](behavior-coverage-summary.en.md) |
+| Know how tests come from the standard | [From requirements to tests](requirements-to-tests-method.en.md) |
+| Change a test or a document | [Changing the suite](changing-the-suite.md) |
+| Report a mismatch | [Q27](#q27-what-should-i-check-and-where-should-i-report-a-mismatch) |
 
 <a id="q3-まず1本だけ実行できますか"></a>
 
@@ -85,6 +95,15 @@ Its expectation is standard-derived, but no fixed-release confirmation is record
 
 Fixed releases reproduce recorded oracle results; development versions track new support and regressions. A different release does not inherit `iverilog@13.0`, and a Nightly match is not confirmation by that fixed release. Oracle verification uses two initialization seeds. The routine Verilator Check jobs run with the default seed of 1. See [expectations](../README.md#where-the-expected-outputs-come-from) and [workflows](../README.md#workflows).
 
+| | Check | Nightly |
+| --- | --- | --- |
+| Question | Does the suite still agree with the releases it was confirmed with? | How do the simulators do today? |
+| Starts | On a push to `main` or a pull request that changes the suite, or by hand | Every day at 04:23 JST, or by hand |
+| Simulators | Fixed releases of Icarus Verilog and Verilator | Latest development versions of Icarus Verilog, Verilator, kirimasim, Lyra and Xezim, and a private build of Ghost |
+| Tests | Icarus Verilog: all non-formal tests; Verilator: the tests that list the release | All non-formal tests |
+| Fails when | A test that lists the release does not match, or a [consistency check](changing-the-suite.md#run-the-checks) or unit test fails | A kirimasim test that matched before now fails or is unsupported, a random comparison is not a valid pass, or a job stops without results |
+| Results | The log and summary of the run | The [`results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) |
+
 <a id="q7-規格違反のコードなら何らかのエラーが出れば合格ですか"></a>
 
 ### Q7. Does any error make an illegal-design test pass?
@@ -106,6 +125,16 @@ This suite uses the fixed Verilator oracle for tests that do not depend on X/Z. 
 ### Q9. What do Match, Differ, Known difference and Unsupported mean?
 
 Match meets the expected result; Differ fails a judgment condition. Icarus records a mismatch as Known difference without `iverilog@13.0`. Verilator does the same without `verilator@5.052`, including when the test lists only `verilator@5.054`. kirimasim also uses it when only another simulator's expectation exists, without a common or kirimasim-specific expectation. Unsupported identifies recognized unsupported features or test kinds the runner cannot execute. An unrecognized unsupported-feature build failure may instead be Differ. Compare [definitions](../README.md#result-statuses) and individual logs, not just similarly named columns.
+
+| Status | In JSON | Nightly match rate: numerator | Nightly match rate: denominator | Look at this first |
+| --- | --- | --- | --- | --- |
+| Match | `pass` | yes | yes | – |
+| Differ | `fail` | no | yes | The `reason` in the run's artifact, then the cited clause |
+| Known difference | `known` | no | yes | The `:oracle:` of the test and the [difference list](simulator-differences.md) |
+| Unsupported | `unsupported` | no | yes | The missing feature or setup that the reason names |
+| No result | absent | no | no | Whether the job finished, and the suite commit of the run |
+
+The [normative test match rate](#q16-how-do-design-and-execution-coverage-differ) of the progress chart uses a different denominator.
 
 Match includes correctly rejected illegal designs. Terminal summaries for Icarus/Verilator use fixed-oracle tests as their denominator; `--json` can record `pass` for a mechanically matching test without an oracle, and Nightly counts it. Icarus prints `NOW MATCHES` for such matches; this does not automatically certify an oracle.
 
@@ -157,6 +186,8 @@ main contains current tests, tools and saved evidence; results represents publis
 
 ### Q15. Is the Nightly match rate requirement coverage?
 
+![An example. Requirement coverage counts requirements: of 100 registered, 60 have a reviewed test and 40 have passing evidence. The Nightly match rate counts tests: 8 of 10 match, so it is 80 percent.](diagrams/coverage-measures.en.svg)
+
 They use different denominators. Nightly counts test files. Requirement coverage counts registered requirements, conditions and observations with reviewed mappings or admissible pass evidence. One test may cover multiple requirements, and several tests may jointly cover one requirement. See the [summary](behavior-coverage-summary.en.md) and [measurement policy](../coverage/README.en.md#計測の意味).
 
 This also differs from counts of Chapter 19 covergroup tests. Those tests exercise the SV functional-coverage language feature; their bin hits do not become passed rows in this requirement ledger. Identify the metric and its population before interpreting a percentage.
@@ -166,6 +197,14 @@ This also differs from counts of Chapter 19 covergroup tests. Those tests exerci
 ### Q16. How do design and execution coverage differ?
 
 Design coverage counts requirements with reviewed mappings to test observations. Execution coverage counts requirements with valid pass evidence matching current inputs and runners. For example, if 60 of 100 requirements have test mappings and 40 have passing evidence, the two rates are 60% and 40%.
+
+| Measure | Counts | Numerator | Denominator | Where to read it |
+| --- | --- | --- | --- | --- |
+| Design coverage | Requirements | With a reviewed test mapping | All registered requirements | [Summary](behavior-coverage-summary.en.md) |
+| Execution coverage | Requirements | With valid passing evidence | All registered requirements | [Summary](behavior-coverage-summary.en.md) |
+| Nightly match rate | Tests | That match | With a result in that run | [Nightly report](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) |
+| Normative test match rate | Tests and two VPI probes | That match | Without contested tests and tool-specific cases that do not apply | [Progress chart](../README.md#test-progress) |
+| Citation depth | Tests per clause | – | Clauses in scope | [Depth report](coverage-depth.md) |
 
 The [summary](behavior-coverage-summary.en.md) reports execution coverage for Icarus Verilog, Verilator and SymbiYosys alongside coverage across all environments. The first figure excludes kirimasim, Lyra, Xezim and Ghost. Both rates use the same denominator and count each requirement at most once. SymbiYosys compares a reference model with an RTL model, so the summary distinguishes requirements confirmed only by formal checks from those confirmed by a simulator.
 
@@ -217,6 +256,13 @@ For illustration, a simulation trace where req never becomes one can satisfy `re
 
 BMC searches through a specified finite depth. PDR proves the modeled safety property without that finite-depth limit. These sequence PDR checks fix expressions, numeric parameters and input assumptions; they do not generalize to arbitrary expressions or integer parameters. Solver depth and semantic sample length are also distinct for models that tabulate finite inputs. See [proof scope](sva-reference-formal-verification.en.md).
 
+| Job | A PASS means | A FAIL means | It does not show |
+| --- | --- | --- | --- |
+| BMC (`_bmc`) | No counterexample up to the set depth | An input was found for which the two models differ | Anything beyond that depth |
+| PDR (`_prove`) | The two models agree for inputs of any length | A counterexample was found | Other expressions, parameters or input assumptions |
+| Cover (`_cover`) | The target can be reached; an example is given | No example was found | That every input is handled correctly |
+| Deliberate error (`_mutant_bmc`) | The check would miss this error | Expected: the check finds the error | That other errors are found |
+
 The actual `first_match_tie` case compares match counts when two sequences end on the same tick. `first_match_tie_bmc` PASS covers depth eight; `first_match_tie_prove` PASS establishes unbounded agreement for that fixed two-state model. `first_match_tie_cover` PASS establishes a reachable count of two. `first_match_tie_mutant_bmc` FAIL supplies a counterexample to intentionally collapsing two matches into one. See [the four real report rows and trace](sva-reference-formal-verification.en.md#read-the-results-of-the-correct-model-and-the-intentionally-wrong-model).
 
 General mode definitions are in the [SBY options reference](https://symbiyosys.readthedocs.io/en/latest/reference.html#options-section). A proof is relative to the modeled inputs, initialization and assumptions; these records do not prove arbitrary four-state SVA or the simulator as a whole.
@@ -245,6 +291,8 @@ Deliberately incorrect negative controls are expected to FAIL with counterexampl
 
 Changing stimuli, expectations, diagnostic conditions or related files changes input fingerprints. Recheck the standard, mappings and observation rationale, then save fixed-release reruns as new evidence. Do not rewrite old fingerprints to present earlier execution as current success. See [routine updates](../coverage/README.en.md#日常の更新) and [correction examples](nightly-suite-corrections-20261027.en.md).
 
+[Changing the suite](changing-the-suite.md) lists the updates and checks for each kind of change.
+
 <a id="q25-testsgenの期待値だけを直してもよいですか"></a>
 
 ### Q25. May I change only an expectation under `tests/gen/`?
@@ -266,6 +314,8 @@ Verdicts of the [sampled human review](review-sample.en.md), in which a person r
 <a id="q27-不一致を見つけたら何を確認しどこへ報告しますか"></a>
 
 ### Q27. What should I check and where should I report a mismatch?
+
+![Reproduce the failure first. A cause in the test or runner belongs in kirimasim-tests, a confirmed simulator defect in the repository of the simulator. If the cause is unclear, keep the results and continue.](diagrams/failure-triage.en.svg)
 
 Record the suite commit, simulator version, test and related inputs, arguments, actual output, diagnostics and exit code; reproduce identical conditions. Check expectations and source against the cited clauses, review diagnostic judgment and reduce the example. Tests whose expectation follows one of two readings of the standard are listed in [tests with contested readings](interpretation-splits.en.md); check there as well. Test defects belong in [suite issues](https://github.com/kurochan001/kirimasim-tests/issues), separately from simulator defects.
 
@@ -475,6 +525,8 @@ with legal scope, standard-derived expectations and validation planned before in
 ### Q49. How can I explain the expectation of one real short test?
 
 [test_declaration_initialization_is_not_driver.sv](../tests/ch10/test_declaration_initialization_is_not_driver.sv) is a 24-line test of declaration initialization: it captures a value once rather than continuously following later input changes.
+
+![The 24 lines of the test with five numbered points: purpose and clause, basis of the result, input and operation, observation, and expected output. The expected lines are entry=7 and after_source_change=7.](diagrams/test-anatomy.en.svg)
 
 1. **Purpose and rule.** Read `:description:` and the explanatory comment. `:lrm: 1800-2023 10.5` identifies declaration initialization; `:type: simulation` makes this an output-comparison test.
 2. **Input and operation.** `int source = 5;` supplies the input to `int captured = source + 2;`, which initializes once. The `initial` block later assigns `source = 40;`.
