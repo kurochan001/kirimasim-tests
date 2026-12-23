@@ -480,8 +480,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "b49127cc1c348cd53a8c137f1e6a7495aa597a54ea0f190ee20d34f4a9f42340",
-        "ja": "e5a5f93c87afa769bfa9f7aea32c71e3188b3b2dfdf8985bea65997bc01bd188"
+        "en": "b9c901d4451563f5283b944ba8541bd711032b29bbe290f75c342f2bb4472df1",
+        "ja": "6524d8db1c4dd566789e31fd86845138188106ef0e5682f210598b71ebd9d0e6"
       }
     },
     {
@@ -1489,6 +1489,17 @@
       "sha256": {
         "en": "ae9a23a7bebef723b05211d516aed6d39c65dc0705b05423a30aac9a2d837503",
         "ja": "d6891059f386b8407c8e3f91a3232c4f46ca5d5d63499e64ddb548a752b360d0"
+      }
+    },
+    {
+      "ja": "docs/virtual-interface-event-control-interpretation.md",
+      "en": "docs/virtual-interface-event-control-interpretation.en.md",
+      "source": "docs/virtual-interface-event-control-interpretation.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "36d77eca91d68abab368d73bd067ad7b21957fa3807345eb5a1f4c5d6fdc2388",
+        "ja": "909efdf703ad8fe71e793360ba357a59b89a29845f116f0cc917814757caf5b9"
       }
     },
     {

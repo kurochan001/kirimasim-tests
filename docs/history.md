@@ -1387,3 +1387,19 @@ The README describes only the current state, so the following text of README.md 
   additional matches and no lost passes between `e7a1e0c8e` and `c4081323f`.
   The [random comparison](composition.md#random-checkpoint) records
   112,080 seeds, 82,104 model cases and 58 Icarus rechecks.
+
+## 2026-12-23
+
+- All 22,902 tests ran on kirimasim `053feadaa250` (0.7.1): 21,511 match,
+  421 differ, 969 are unsupported and one is a known difference. That is 95
+  more matches than `c4081323f` on the same inputs, with no lost pass. Open
+  kirimasim issues, mostly for unimplemented features, cover 408 of the
+  differences. New defects were filed for value change callbacks on class
+  variables ([#346](https://github.com/kurochan001/kirimasim/issues/346)), `vpiArrayMember` of instance arrays
+  ([#347](https://github.com/kurochan001/kirimasim/issues/347)) and empty arguments of system tasks ([#348](https://github.com/kurochan001/kirimasim/issues/348)).
+- Two ch25 tests name a component of a virtual interface in the event control
+  at the head of an `always` or `always_ff` procedure. The "sensitivity lists"
+  of 25.9 can be read in two ways, so both tests are now in the
+  [ledger](interpretation-splits.en.md), which has 87 entries
+  ([the two readings](virtual-interface-event-control-interpretation.en.md)).
+  The tests and their expectations stay as they are.

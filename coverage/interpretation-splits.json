@@ -537,6 +537,67 @@
       "resolution": null
     },
     {
+      "test": "ch25/test_illegal_virtual_interface_component_in_always_event_control",
+      "kind": "contested",
+      "clauses": [
+        "25.9",
+        "9.4.2.1",
+        "9.4.2.2"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`always`の先頭にあるイベント制御はそのプロシージャの感度リストなので、仮想インタフェースの要素を書くと25.9に反します。",
+          "b": "25.9の感度リストは、`always_comb`や`@*`が推論するものを指します。明示的なイベント制御は手続き文なので、仮想インタフェースの要素を書けます。"
+        },
+        "en": {
+          "a": "The event control at the head of an `always` procedure is its sensitivity list, so naming a component of a virtual interface there violates 25.9.",
+          "b": "The sensitivity lists of 25.9 are those that `always_comb` and `@*` infer. An explicit event control is a procedural statement and may name a component of a virtual interface."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/virtual-interface-event-control-interpretation.md",
+        "anchor": "explicit-event-control"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch25/test_illegal_virtual_interface_component_in_always_ff",
+      "kind": "contested",
+      "clauses": [
+        "25.9",
+        "9.4.2.1",
+        "9.4.2.2",
+        "9.2.2.4"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`always_ff`の先頭にあるイベント制御はそのプロシージャの感度リストなので、仮想インタフェースの要素を書くと25.9に反します。",
+          "b": "25.9の感度リストは、`always_comb`や`@*`が推論するものを指します。明示的なイベント制御は手続き文なので、仮想インタフェースの要素を書けます。"
+        },
+        "en": {
+          "a": "The event control at the head of an `always_ff` procedure is its sensitivity list, so naming a component of a virtual interface there violates 25.9.",
+          "b": "The sensitivity lists of 25.9 are those that `always_comb` and `@*` infer. An explicit event control is a procedural statement and may name a component of a virtual interface."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/virtual-interface-event-control-interpretation.md",
+        "anchor": "explicit-event-control"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
       "test": "ch30/test_illegal_specify_edge_path_same_edge_and_condition",
       "kind": "contested",
       "clauses": [

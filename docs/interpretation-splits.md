@@ -8,9 +8,9 @@
 
 | 区分 | 未解決 | 解決済み | 本数 |
 | --- | ---: | ---: | ---: |
-| 読み方が割れる | 79 | 2 | 81 |
+| 読み方が割れる | 81 | 2 | 83 |
 | 規格の不備に依存 | 4 | 0 | 4 |
-| | 83 | 2 | 85 |
+| | 85 | 2 | 87 |
 
 ## 読み方が割れる：未解決
 
@@ -36,6 +36,8 @@
 | [`ch22/test_illegal_include_absolute_path_in_angle_brackets`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_illegal_include_absolute_path_in_angle_brackets.sv) | 22.4 | 絶対パスを書けるのは、二重引用符の形の`include`だけなので、山括弧では不正です。 | 該当する文は「can」と述べるだけで、エラーを定めていません。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | 必須のエラーとして数えません。 |
 | [`ch23/test_defparam_block_task_function_parameters`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch23/test_defparam_block_task_function_parameters.sv) | 6.20.1, 23.10 | パラメータポートリストを持つモジュールでも、ブロック、task、function内のparameterは`defparam`で再定義できます。 | それらのparameterがlocalparamになる、という読み方もあります。 | aに従う | [ghost-only-review-rest-20261113](ghost-only-review-rest-20261113.md#contested) |  |
 | [`ch23/test_port_collapse_uwire_external_delay`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch23/test_port_collapse_uwire_external_delay.sv) | 23.3.3.7, 28.16 | 二つのネットは一つにまとめられ、優先するネットの遅延を使います。 | まとめるかどうかは任意です。二つのネットを残すツールは、両方の遅延を適用します。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | 内側のネットの遅延をなくし、どちらの読み方でも同じ出力にします。 |
+| [`ch25/test_illegal_virtual_interface_component_in_always_event_control`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv) | 25.9, 9.4.2.1, 9.4.2.2 | `always`の先頭にあるイベント制御はそのプロシージャの感度リストなので、仮想インタフェースの要素を書くと25.9に反します。 | 25.9の感度リストは、`always_comb`や`@*`が推論するものを指します。明示的なイベント制御は手続き文なので、仮想インタフェースの要素を書けます。 | aに従う | [virtual-interface-event-control-interpretation](virtual-interface-event-control-interpretation.md#explicit-event-control) | テストと期待値は変えず、不一致だけでは不具合と判断しません。 |
+| [`ch25/test_illegal_virtual_interface_component_in_always_ff`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv) | 25.9, 9.4.2.1, 9.4.2.2, 9.2.2.4 | `always_ff`の先頭にあるイベント制御はそのプロシージャの感度リストなので、仮想インタフェースの要素を書くと25.9に反します。 | 25.9の感度リストは、`always_comb`や`@*`が推論するものを指します。明示的なイベント制御は手続き文なので、仮想インタフェースの要素を書けます。 | aに従う | [virtual-interface-event-control-interpretation](virtual-interface-event-control-interpretation.md#explicit-event-control) | テストと期待値は変えず、不一致だけでは不具合と判断しません。 |
 | [`ch30/test_illegal_specify_edge_path_same_edge_and_condition`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch30/test_illegal_specify_edge_path_same_edge_and_condition.sv) | 30.4.4.3 | 一つのエッジ依存パスに二つの遅延を与えるには、エッジか条件が違う必要があるので、両方が同じ宣言はエラーです。 | 該当する文は、その条件のもとで「can be assigned」と述べるだけで、エラーを定めていません。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | 必須のエラーとして数えません。同じ文に基づくテストがもう1本あります。 |
 | [`ch31/test_illegal_timing_condition_two_signals`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch31/test_illegal_timing_condition_two_signals.sv) | 31.7 | 条件の信号が二つ以上のときは、その論理をspecifyブロックの外でまとめる必要があり、`&&&`の後に二信号を書くとエラーです。 | 文法は`&&&`の後に任意の式を認め、エラーは定められていません。 | aに従う | [pass-nowhere-review-20261112](pass-nowhere-review-20261112.md#contested-tests) | どちらの結果も認めるか、テストをやめます。 |
 | [`ch31/test_recrem_negative_recovery_sum_at_one_precision_unit`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch31/test_recrem_negative_recovery_sum_at_one_precision_unit.sv) | 31.3.6, 31.9.1 | 31.3.6 の和の制限を静的な制約と読み、精度1単位以下の和を拒否する。 | 31.3.6 は拒否を明記していない。31.9.1 の短い窓の規則を考慮し、警告を許して実行開始を求める。 | bに従う | [portable-fixtures-20261216](portable-fixtures-20261216.md#recrem) | 受理の観測は記録に残し、負の制限の要件には精度2単位の対照を使う。 |

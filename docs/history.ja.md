@@ -1180,3 +1180,8 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - [型付き引数の試験](composition.ja.md#arguments)でキャスト適合性とキューのサンプリングへの対応を区別しました。拒否テスト 1 本を訂正し 7 本を追加しました。`efc4dcdb1` の 44 本は一致 39 本、キューの未対応 2 本、DPI マクロの字句の差 3 本です。
 - [DPI の出力方向](composition.ja.md#open-output)について C を実行する対照を設け、動的配列とキューの拒否を分けました。`112ca85b5` でアサーションのキュー 2 本は一致しました。DPI の不正な呼び出し 2 本の受理は kirimasim #342 に報告しました。
 - [22,902 本の比較](composition.ja.md#fixed-revisions)で `e7a1e0c8e` から `c4081323f` にかけて一致が 159 本増え、後退はありませんでした。[ランダム比較](composition.ja.md#random-checkpoint)には 112,080 シード、82,104 ケースのモデル比較と Icarus の再検証 58 本を記録しました。
+
+## 2026-12-23
+
+- kirimasim `053feadaa250`（0.7.1）で全 22,902 本を実行しました。一致 21,511 本、不一致 421 本、未対応 969 本、既知の差 1 本です。同じ入力の `c4081323f` より一致が 95 本増え、後退はありません。不一致のうち 408 本は、kirimasim の未解決の Issue にある未対応の機能などが原因です。新しい不具合は、クラス変数の値変化コールバック（[#346](https://github.com/kurochan001/kirimasim/issues/346)）、インスタンス配列の `vpiArrayMember`（[#347](https://github.com/kurochan001/kirimasim/issues/347)）、システムタスクの空の引数（[#348](https://github.com/kurochan001/kirimasim/issues/348)）として起票しました。
+- 仮想インタフェースの要素を `always` と `always_ff` の先頭のイベント制御に書く ch25 の 2 本は、25.9 の「感度リスト」の読み方が割れるため、[台帳](interpretation-splits.md)に加えました。台帳は 87 本になりました（[二つの読み方](virtual-interface-event-control-interpretation.md)）。テストと期待値は変えていません。
