@@ -61,6 +61,8 @@ The FAQ, glossary, Nightly guide, interaction-method guide, entry-point editing 
 
 All handwritten translations received an AI context review against their source prose. Generated reports also received focused reviews of numeric/literal associations, negation, scheduling, observation scope and technical terminology.
 
+The two largest generated sets still contain many uncorrected drafts. In random samples on 2026-12-24, 23 of 60 English sentences of `docs/behavior-coverage.en.md` and 34 of 100 Japanese sentences of `docs/behavior-coverage.md` and `docs/tests/*.ja.md` were wrong or unreadable. The original sentence is on the page in the other language.
+
 When the source is truncated, mark the gap explicitly rather than inventing a continuation. This does not repair or change the original requirement registry or test metadata.
 
 Translation coverage and structural checks do not establish error-free interpretation of every technical statement. Drafts require context review, especially negation, normative requirements, scheduling, proof scope and the distinction between planned and executed coverage. AI translation/review is not human approval. Correct both language pages when a translation defect is found, retaining the cited clauses and original execution evidence.

@@ -33,7 +33,7 @@ python3 tools/interaction_coverage.py --model membership_container \
 
 ## Totals for main and for Nightly
 
-On `main`, the [summary](../docs/behavior-coverage-summary.en.md#execution-confirmation-rate-by-simulator) lists the runs used from `coverage/results/`. Each result must match both the current runner and its test inputs. Earlier records remain available for comparison. A change to a runner can lower the reported execution coverage until the affected cases have been rerun. Formal checks use saved SymbiYosys results.
+On `main`, the [summary](../docs/behavior-coverage-summary.en.md#verified-execution-rate-by-simulator) lists the runs used from `coverage/results/`. Each result must match both the current runner and its test inputs. Earlier records remain available for comparison. A change to a runner can lower the reported execution coverage until the affected cases have been rerun. Formal checks use saved SymbiYosys results.
 
 The December 18 Verilator runner change invalidates earlier Verilator snapshots for this calculation, including cross coverage. The [new run](results/fixture-review-20261218-verilator.json) covers the queue, coverage and DPI cases. The [second seed](results/queue-20261218-verilator-seed73.json) repeats the three queue cases. The [kirimasim run](results/fixture-review-20261218-kirimasim-9559fb63.json) covers tests without C fixtures. It was repeated on December 19, after the kirimasim runner changed. See also the [Icarus run](results/fixture-review-20261218-icarus.json) and [SDF controls](../docs/sdf-annotation-grammar.en.md).
 

@@ -122,8 +122,11 @@ def macro_prose(text):
             prose=re.sub(r"<[^>]*>|\([^)]*\)|（[^）]*）|\"[^\"]*\"|'[^']*'",'',body)
             following=text[match.end():]
             embedded=re.match(r'[A-Za-z_\\`]',following)
+            # `define A、`undef B lists two directives; the first grave accent
+            # does not open a code span that ends at the second one.
+            listed=embedded and re.search(r'[、/]$',body)
             english=embedded and re.search(r'\b(?:the|and|after|before|on|its|which|where|must|shall|is)\b',prose,re.I)
-            if not JP.search(body) and not english:return match.group()
+            if not JP.search(body) and not english and not listed:return match.group()
             if not JP.search(prose) and not embedded:return match.group()
             directive=re.match(r'(?:timescale|define|undef|resetall|include|ifdef|ifndef|elsif|else|endif|default_nettype|unconnected_drive|nounconnected_drive|celldefine|endcelldefine|begin_keywords|end_keywords|line|SV_COV_\w*)\b',body)
             if directive or embedded or re.search(r'区別[:：]|として|誤実装',body):
@@ -147,7 +150,7 @@ def inline(text,language,source_path,target_path):
     if text in ('English','日本語'):
         return text
     if re.fullmatch(r'[a-z][a-z_0-9]*: [a-z_0-9, ./-]+[。.]?',text.strip()):
-        return text
+        return re.sub(r'。(?=\s*$)','.',text) if language=='en' else text
     raw_field=re.fullmatch(r'(環境|実行日時|ケース状態)[:：]\s*(.*)',text,re.S)
     if raw_field:
         labels={'環境':'Environment','実行日時':'Execution timestamp','ケース状態':'Case statuses'}
@@ -218,7 +221,7 @@ def inline(text,language,source_path,target_path):
         label=inline(label,language,source_path,target_path)
         return image+'['+label+']('+localized_url(url,destination,source_path,target_path)+')'
 
-    if not requires:
+    if not requires and not (language=='en' and JP_PUNCTUATION.search(masked)):
         # Keep original emphasis and spacing when the prose is already localized.
         return rewrite_links(text,language,source_path,target_path,
                              lambda label:inline(label,language,source_path,target_path))
@@ -242,7 +245,7 @@ def inline(text,language,source_path,target_path):
             if re.search(r'https?://|<\s*(?:script|iframe)\b',translated,re.I):
                 raise MissingTranslation('translation introduced unprotected links or active HTML')
         else:
-            translated=part
+            translated=ascii_punctuation(part) if language=='en' else part
         translated=re.sub(r'ZXQPH(\d+)QXZ',lambda m:ids[int(m.group(1))],translated)
         converted.append(translated)
     result=(' ' if language=='en' else '').join(converted)
@@ -254,6 +257,7 @@ def inline(text,language,source_path,target_path):
         for earlier in reversed(range(index)):
             value=value.replace(f'ZXQPH{earlier}QXZ',literals[earlier])
         if is_link:value=link(re.fullmatch(r'.*',value,re.S))
+        elif language=='en' and value[0]!='`' and not JP.search(value):value=re.sub(r'、\s*',', ',value)
         result=result.replace(f'ZXQPH{index}QXZ',value)
     if re.search(r'ZXQPH\d+QXZ',result):
         raise MissingTranslation('unresolved technical literal placeholder')
@@ -643,6 +647,17 @@ def needed(text,language):
     jp+=plain.count('・')  # Preserve the mixed-Japanese-label heuristic.
     if len(words)==1 and words[0] in {'rev','model','width','state','home','value','id','seed','bits','passing','storage','operator'}:return False
     return len(words)>=1 and jp<2*len(words)
+
+JP_PUNCTUATION=re.compile(r'[、。（）：；]')
+
+
+def ascii_punctuation(text):
+    """English lists of literals (`6.21、6.8。`) have no prose to translate."""
+    text=re.sub(r'\s*([、：；])\s*',lambda m:{'、':', ','：':': ','；':'; '}[m.group(1)],text)
+    text=re.sub(r'\s*（\s*',' (',text)
+    text=re.sub(r'\s*）',')',text)
+    return re.sub(r'\s*。\s*','. ',text).strip()
+
 
 def pieces(text):
     lines=text.splitlines();i=0

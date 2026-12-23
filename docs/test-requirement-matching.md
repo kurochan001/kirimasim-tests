@@ -35,7 +35,7 @@
 - `oracle_issue`: 240 件。
 - `partial_observation`: 2292 件。
 
-<a id="registration-status-by-chapter"></a>
+<a id="registered-mappings-by-chapter"></a>
 
 ## 章別の登録状況
 

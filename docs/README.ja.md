@@ -46,15 +46,15 @@
 | IEEE 1800-2023 要求抽出の解釈・再検討記録 | [日本語](requirement-extraction-notes.md) | [English](requirement-extraction-notes.en.md) |
 | IEEE 1800-2023 全要求の洗い出し結果 | [日本語](requirement-extraction.md) | [English](requirement-extraction.en.md) |
 | IEEE 1800-2023のPDFから要求を抽出し、テストで検証する手順 | [日本語](requirements-to-tests-method.md) | [English](requirements-to-tests-method.en.md) |
-| Icarus Verilog 13.0とVerilator 5.052が標準と異なる場合 | [日本語](simulator-differences.ja.md) | [English](simulator-differences.md) |
+| Icarus Verilog 13.0とVerilator 5.052が規格と異なる箇所 | [日本語](simulator-differences.ja.md) | [English](simulator-differences.md) |
 | ロジック設計の仕様書から検証項目とテストシナリオを作成する手順 | [日本語](spec-to-verification-method.md) | [English](spec-to-verification-method.en.md) |
 | SVA参照評価器とフォーマル検証 | [日本語](sva-reference-formal-verification.md) | [English](sva-reference-formal-verification.en.md) |
 | ドキュメントの翻訳データ | [日本語](../tools/doc_locales/README.ja.md) | [English](../tools/doc_locales/README.md) |
-| マッチングキット | [日本語](../tools/matching_kit/README.ja.md) | [English](../tools/matching_kit/README.md) |
+| 照合作業用のツール一式 | [日本語](../tools/matching_kit/README.ja.md) | [English](../tools/matching_kit/README.md) |
 | 記号的フォーマル検査（2026-10-26、2026-10-29に更新） | [日本語](../tools/sva_reference/FORMAL_REVIEW.ja.md) | [English](../tools/sva_reference/FORMAL_REVIEW.md) |
-| M3 2026-10-26 差異点検討 | [日本語](../tools/sva_reference/M3_REVIEW.ja.md) | [English](../tools/sva_reference/M3_REVIEW.md) |
-| M4：シングルクロックサンプル関数（2026-10-26） | [日本語](../tools/sva_reference/M4_REVIEW.ja.md) | [English](../tools/sva_reference/M4_REVIEW.md) |
-| SVA参照評価器とフォーマル検査 | [日本語](../tools/sva_reference/README.ja.md) | [English](../tools/sva_reference/README.md) |
+| M3の不一致のレビュー（2026-10-26） | [日本語](../tools/sva_reference/M3_REVIEW.ja.md) | [English](../tools/sva_reference/M3_REVIEW.md) |
+| M4：単一クロックのサンプル値関数（2026-10-26） | [日本語](../tools/sva_reference/M4_REVIEW.ja.md) | [English](../tools/sva_reference/M4_REVIEW.md) |
+| SVA参照評価器と形式検証 | [日本語](../tools/sva_reference/README.ja.md) | [English](../tools/sva_reference/README.md) |
 | 期待値のレビュー候補 | [日本語](review-candidates.md) | [English](review-candidates.en.md) |
 | slangによる参考判定 | [日本語](slang-reference.md) | [English](slang-reference.en.md) |
 | 日次・週次シミュレーション速度ベンチマーク | [日本語](daily-benchmark.ja.md) | [English](daily-benchmark.md) |
@@ -154,14 +154,14 @@
 | 未登録テストの照合：第1回（2026-10-25） | [日本語](existing-test-matching-unregistered-20261025.md) | [English](existing-test-matching-unregistered-20261025.en.md) |
 | 既存テストの要求照合：VPIと10%到達（2026-10-23） | [日本語](existing-test-matching-vpi-20261023.md) | [English](existing-test-matching-vpi-20261023.en.md) |
 | 式のレビューで不足していた観測へのテスト追加（2026-10-23） | [日本語](expression-gap-tests-20261023.md) | [English](expression-gap-tests-20261023.en.md) |
-| kirimasim波形バックエンド（2026-10-29）に対するFSTテスト | [日本語](fst-tests-20261029.ja.md) | [English](fst-tests-20261029.md) |
+| kirimasimの波形バックエンド用のFSTテスト（2026-10-29） | [日本語](fst-tests-20261029.ja.md) | [English](fst-tests-20261029.md) |
 | wellen で読み戻す波形のテスト（2026-12-01） | [日本語](wave-tests-20261201.ja.md) | [English](wave-tests-20261201.md) |
 | 未対応要求への新規テスト、2回目（2026-10-24） | [日本語](gap-tests-2-20261024.md) | [English](gap-tests-2-20261024.en.md) |
 | 未対応要求への新規テスト（50%到達、2026-10-24） | [日本語](gap-tests-20261024.md) | [English](gap-tests-20261024.en.md) |
 | 引き継ぎ 2026-10-28（2026-10-29更新） | [日本語](handover-20261028.md) | [English](handover-20261028.en.md) |
 | 附属書ヘッダ・VPIテストの追加と既存テストの照合（2026-10-23） | [日本語](header-vpi-tests-and-matching-20261023.md) | [English](header-vpi-tests-and-matching-20261023.en.md) |
 | 履歴 | [日本語](history.ja.md) | [English](history.md) |
-| スイートの棚卸し、2026-10-21 | [日本語](inventory-20261021.ja.md) | [English](inventory-20261021.md) |
+| スイートの棚卸し（2026-10-21） | [日本語](inventory-20261021.ja.md) | [English](inventory-20261021.md) |
 | Issue #40〜#44 の規格照合とテスト修正（2026-10-31） | [日本語](issues-40-44-review-20261031.md) | [English](issues-40-44-review-20261031.en.md) |
 | 予約語の規格違反テストの生成（2026-10-24） | [日本語](keyword-tests-20261024.md) | [English](keyword-tests-20261024.en.md) |
 | Lyra と一致しない「規格のみ」のテストの見直し（2026-10-25） | [日本語](lyra-disagreement-review-20261025.md) | [English](lyra-disagreement-review-20261025.en.md) |

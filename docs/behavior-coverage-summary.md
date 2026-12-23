@@ -48,7 +48,7 @@
 
 未対応は、既存テストが存在しないという判定ではありません。
 
-<a id="execution-confirmation-rate-by-simulator"></a>
+<a id="verified-execution-rate-by-simulator"></a>
 
 ## シミュレータ別の実行確認率
 

@@ -1460,3 +1460,26 @@ The README describes only the current state, so the following text of README.md 
 - In 11 Japanese pages, 104 lines, mostly table rows, were corrected where the
   change to two languages on 2026-11-01 had wrongly translated English terms,
   tool output or reasons. Terms and quoted output are as in the original text again.
+
+## 2026-12-24
+
+- Eight Japanese pages that had been translated from English by machine were
+  checked against the English source, and about 1,100 lines were corrected: the [list of simulator differences](simulator-differences.md),
+  the [inventory of 2026-10-21](inventory-20261021.md), the
+  [FST tests](fst-tests-20261029.md), the
+  [matching kit](../tools/matching_kit/README.md) and the four pages of the
+  [SVA reference evaluator](../tools/sva_reference/README.md).
+- The translations in the generated reports were revised in
+  `tools/doc_locales/`: 3,236 entries from Japanese to English and 10,993 from
+  English to Japanese. The English of `interaction-coverage`,
+  `p1-combination-regressions-20261030`, `chapter-cross-triage`,
+  `test-requirement-matching` and the coverage summary was rewritten where it
+  was wrong. In the two largest sets, the [requirement coverage](behavior-coverage.en.md)
+  and the [Japanese test catalog](tests/README.ja.md), only recurring sentences
+  and terms were corrected. In random samples taken afterwards, 23 of 60
+  English sentences of the requirement coverage and 34 of 100 Japanese
+  sentences of the two were still wrong or unreadable. Where a translation is
+  unclear, use the page in the other language.
+- The report generator now converts the Japanese punctuation in lists of
+  literals in English pages, and no longer takes two compiler directives in a Japanese list for one code
+  span. No test, expected result, count or saved run changed.

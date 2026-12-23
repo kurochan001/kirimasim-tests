@@ -1191,3 +1191,9 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - 翻訳した 44 ページの英語の見出し 259 か所と、自動生成の報告 6 種の見出しに使う辞書の訳 41 件を、機械翻訳の誤りや不自然な箇所について書き直しました。日本語ページのアンカーとリポジトリ内のリンクも新しい見出しに合わせました。
 - 翻訳した英語ページの本文を日本語の原文と照合し、50 ページの約 2,200 行について、機械翻訳の誤りや不自然な文を直しました。[仕様書から検証項目とテストシナリオを作る手順](spec-to-verification-method.md)、[要求の抽出とテストでの検証の手順](requirements-to-tests-method.md)、[要求抽出](requirement-extraction.md)と[その注意点](requirement-extraction-notes.md)、[SVA 参照評価器とフォーマル検証](sva-reference-formal-verification.md)、[機能間クロス検証](interaction-verification.md)などの手引きと、10 月と 11 月の日付付きの記録です。元の記録の数値と判定は変えていません。自動生成の報告（`behavior-coverage`、`interaction-coverage`、`p1-combination-regressions` など）の本文は機械翻訳のままで、見直していません。
 - 日本語ページ 11 本の 104 行（ほとんどは表の行）で、2026-11-01 の二言語化のときに誤って訳された英語の用語、ツールの出力、理由の説明を直しました。用語と出力の引用は元の表記に戻しています。
+
+## 2026-12-24
+
+- 英語から機械翻訳した日本語ページ 8 本を英語の原文と照合し、約 1,100 行を直しました。[シミュレータの差異一覧](simulator-differences.ja.md)、[2026-10-21 の棚卸し](inventory-20261021.ja.md)、[FST のテスト](fst-tests-20261029.ja.md)、[照合作業用のツール一式](../tools/matching_kit/README.ja.md)、[SVA 参照評価器](../tools/sva_reference/README.ja.md)の 4 ページです。
+- 自動生成の報告に使う `tools/doc_locales/` の訳を見直し、日本語から英語への 3,236 件と、英語から日本語への 10,993 件を直しました。`interaction-coverage`、`p1-combination-regressions-20261030`、`chapter-cross-triage`、`test-requirement-matching`、カバレッジの要約の英語は、誤っていた箇所を書き直しました。量の多い[要求カバレッジ](behavior-coverage.md)と[テストカタログの日本語版](tests/README.ja.md)では、繰り返し現れる文と用語だけを直しました。その後に無作為に選んで調べたところ、要求カバレッジの英語は 60 文のうち 23 文、両方の日本語は 100 文のうち 34 文が、まだ誤りか、読めない訳でした。訳文が分かりにくいときは、もう一方の言語のページを参照してください。
+- 報告の生成器を直し、英語ページでは、リテラルを並べた箇所の日本語の句読点を変換するように、また、日本語の文に並んだ二つのコンパイラ指示子を一つのコード表記と取り違えないようにしました。テスト、期待結果、件数、保存した実行記録は変えていません。

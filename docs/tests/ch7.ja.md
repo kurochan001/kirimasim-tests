@@ -11,27 +11,27 @@
 |テスト|確認する内容|条項|期待出力を記録したリリース|注記|
 | --- | --- | --- | --- | --- |
 | [`test_assign_struct`](../../tests/ch7/test_assign_struct.sv) |構造代入のテスト| 7.2 10.9.2 | Verilator 5.052 ||
-| [`test_assignment_forms`](../../tests/ch7/test_assignment_forms.sv) |任務形式はブロック，ノンブロック，フォース／リリース，連結，部分選択ターゲットである。| 7.2 7.3 7.4 9.2.2.4 10.4.2 10.6.2 11.4.12 11.5.1 | Icarus Verilog 13.0 ||
-| [`test_ct_struct_class_pairs`](../../tests/ch7/test_ct_struct_class_pairs.sv) |T1: ClassInstance メンバーのアクセスと修正| 7.2 7.3 8.4 | Verilator 5.052 ||
+| [`test_assignment_forms`](../../tests/ch7/test_assignment_forms.sv) |任務形式はブロック、ノンブロック、フォース／リリース、連結、部分選択ターゲットである。| 7.2 7.3 7.4 9.2.2.4 10.4.2 10.6.2 11.4.12 11.5.1 | Icarus Verilog 13.0 ||
+| [`test_ct_struct_class_pairs`](../../tests/ch7/test_ct_struct_class_pairs.sv) |T1: ClassInstance メンバのアクセスと修正| 7.2 7.3 8.4 | Verilator 5.052 ||
 | [`test_edge_struct_member_access`](../../tests/ch7/test_edge_struct_member_access.sv) |構造| 7.2 7.2.2 | Verilator 5.052 ||
-| [`test_expr_struct`](../../tests/ch7/test_expr_struct.sv) |構造表現テスト| 7.2 7.2.1 10.9.2 | Verilator 5.052 ||
+| [`test_expr_struct`](../../tests/ch7/test_expr_struct.sv) |構造式テスト| 7.2 7.2.1 10.9.2 | Verilator 5.052 ||
 | [`test_ieee1800_2023_struct_union_corner`](../../tests/ch7/test_ieee1800_2023_struct_union_corner.sv) |構造/ユニオンコーナーケース| 7.2 7.2.1 7.3 7.3.1 10.9.2 | Verilator 5.052 ||
-| [`test_illegal_rand_member_in_packed_struct`](../../tests/ch7/test_illegal_rand_member_in_packed_struct.sv) |packed構造のメンバーは rand 限定符を持つことができません。 unpacked構造のメンバだけが持つことができる限定符です。| 7.2 |規格のみ|規格違反の設計|
-| [`test_illegal_rand_member_in_union`](../../tests/ch7/test_illegal_rand_member_in_union.sv) |組合のメンバーは rand を持つことができません unpacked 構造のメンバーだけが持つことができる| 7.2 |規格のみ|規格違反の設計|
+| [`test_illegal_rand_member_in_packed_struct`](../../tests/ch7/test_illegal_rand_member_in_packed_struct.sv) |packed構造のメンバは rand 限定符を持つことができません。 unpacked構造のメンバだけが持つことができる限定符です。| 7.2 |規格のみ|規格違反の設計|
+| [`test_illegal_rand_member_in_union`](../../tests/ch7/test_illegal_rand_member_in_union.sv) |組合のメンバは rand を持つことができません unpacked 構造のメンバだけが持つことができる| 7.2 |規格のみ|規格違反の設計|
 | [`test_illegal_struct_c_style_tag`](../../tests/ch7/test_illegal_struct_c_style_tag.sv) |構造宣言は開括弧の前に C スタイルの構造タグを持たない| 7.2 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_union_packed_dimension_without_qualifier`](../../tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv) |次元が packed のユニオンは packed またはソフトを宣言しなければなりません| 7.2 6.8 |規格のみ|規格違反の設計|
+| [`test_illegal_union_packed_dimension_without_qualifier`](../../tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv) |次元が packed の共用体は packed またはソフトを宣言しなければなりません| 7.2 6.8 |規格のみ|規格違反の設計|
 | [`test_illegal_unpacked_struct_packed_dimension`](../../tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv) |次元が packed の構造は packed で宣言される必要があります| 7.2 6.8 |規格のみ|規格違反の設計|
-| [`test_illegal_void_member_in_struct`](../../tests/ch7/test_illegal_void_member_in_struct.sv) |構造メンバーは タイプボイドを持つことができない。 これは タグ付けされた組合のメンバーにのみ合法なのだ。| 7.2 |規格のみ|規格違反の設計|
-| [`test_illegal_void_member_in_untagged_union`](../../tests/ch7/test_illegal_void_member_in_untagged_union.sv) |タイプヴォイドの組合員は タグ付けされた組合のみで合法です| 7.2 |規格のみ|規格違反の設計|
-| [`test_member_access`](../../tests/ch7/test_member_access.sv) |メンバーアクセスのテスト| 7.2 7.4 | Icarus Verilog 13.0 ||
-| [`test_member_access_2`](../../tests/ch7/test_member_access_2.sv) |クラスと構造のメンバーアクセスパターン| 7.2 8.5 8.13 | Verilator 5.052 ||
-| [`test_member_access_3`](../../tests/ch7/test_member_access_3.sv) |テスト: 構造/クラスメンバーアクセス| 7.2 8.4 8.5 | Verilator 5.052 ||
-| [`test_member_access_advanced`](../../tests/ch7/test_member_access_advanced.sv) |先進的なメンバーアクセスパターンのテスト| 7.2 7.3 8.5 | Verilator 5.052 ||
+| [`test_illegal_void_member_in_struct`](../../tests/ch7/test_illegal_void_member_in_struct.sv) |構造メンバは タイプvoidを持つことができない。 これは タグ付けされた組合のメンバにのみ合法なのだ。| 7.2 |規格のみ|規格違反の設計|
+| [`test_illegal_void_member_in_untagged_union`](../../tests/ch7/test_illegal_void_member_in_untagged_union.sv) |タイプvoidの組合員は タグ付けされた組合のみで合法です| 7.2 |規格のみ|規格違反の設計|
+| [`test_member_access`](../../tests/ch7/test_member_access.sv) |メンバアクセスのテスト| 7.2 7.4 | Icarus Verilog 13.0 ||
+| [`test_member_access_2`](../../tests/ch7/test_member_access_2.sv) |クラスと構造のメンバアクセスパターン| 7.2 8.5 8.13 | Verilator 5.052 ||
+| [`test_member_access_3`](../../tests/ch7/test_member_access_3.sv) |テスト: 構造/クラスメンバアクセス| 7.2 8.4 8.5 | Verilator 5.052 ||
+| [`test_member_access_advanced`](../../tests/ch7/test_member_access_advanced.sv) |先進的なメンバアクセスパターンのテスト| 7.2 7.3 8.5 | Verilator 5.052 ||
 | [`test_member_access_patterns`](../../tests/ch7/test_member_access_patterns.sv) |メンバーアクセスパターンテスト| 7.2 7.4 7.10 6.16 | Icarus Verilog 13.0 ||
 | [`test_member_access_struct_array`](../../tests/ch7/test_member_access_struct_array.sv) |unpacked 構造と固定サイズ配列の要素のメンバーアクセス| 7.2 7.4 | Verilator 5.052 ||
 | [`test_member_ext`](../../tests/ch7/test_member_ext.sv) |テスト1：パック構造体への書き込み| 7.2 8.4 | Verilator 5.052 ||
-| [`test_member_struct`](../../tests/ch7/test_member_struct.sv) |構造部材アクセスコーナー事例の試験| 7.2 7.2.1 | Verilator 5.052 ||
-| [`test_operator_member`](../../tests/ch7/test_operator_member.sv) |メンバーアクセスオペレータテスト| 7.2 8.5 8.6 | Icarus Verilog 13.0 ||
+| [`test_member_struct`](../../tests/ch7/test_member_struct.sv) |構造メンバアクセスコーナー事例の試験| 7.2 7.2.1 | Verilator 5.052 ||
+| [`test_operator_member`](../../tests/ch7/test_operator_member.sv) |メンバーアクセス演算子テスト| 7.2 8.5 8.6 | Icarus Verilog 13.0 ||
 | [`test_struct_access`](../../tests/ch7/test_struct_access.sv) |構造| 7.2 7.2.1 10.9.2 | Verilator 5.052 ||
 | [`test_struct_and_class_members`](../../tests/ch7/test_struct_and_class_members.sv) |パック構造体のメンバ、およびクラスのプロパティとメソッド| 7.2 8.5 8.6 | Icarus Verilog 13.0 ||
 | [`test_struct_assign`](../../tests/ch7/test_struct_assign.sv) |テスト: 構造フィールド代入| 7.2 10.9.2 | Verilator 5.052 ||
@@ -40,67 +40,67 @@
 | [`test_struct_corner`](../../tests/ch7/test_struct_corner.sv) |テスト packed / unpacked 構造、ネストされた構造、構造演算| 7.2 7.2.1 7.2.2 10.9.2 | Verilator 5.052 ||
 | [`test_struct_edge`](../../tests/ch7/test_struct_edge.sv) |テスト：構造運用エッジ事例| 7.2 7.2.1 11.4.5 | Verilator 5.052 ||
 | [`test_struct_literal`](../../tests/ch7/test_struct_literal.sv) |構造文字テスト| 7.2 10.9.2 | Verilator 5.052 ||
-| [`test_struct_member`](../../tests/ch7/test_struct_member.sv) |テスト構造メンバーアクセス| 7.2 | Verilator 5.052 ||
+| [`test_struct_member`](../../tests/ch7/test_struct_member.sv) |テスト構造メンバアクセス| 7.2 | Verilator 5.052 ||
 | [`test_struct_member_access`](../../tests/ch7/test_struct_member_access.sv) |構造部品アクセスのテスト| 7.2 7.2.1 7.4 | Verilator 5.052 ||
 | [`test_struct_ops`](../../tests/ch7/test_struct_ops.sv) |アンパック構造部品代入、コピーと代入パターン| 7.2 10.9.2 | Verilator 5.052 ||
 | [`test_struct_ops_2`](../../tests/ch7/test_struct_ops_2.sv) |構造演算のテスト| 7.2 7.2.1 10.9.2 | Verilator 5.052 ||
 | [`test_struct_ops_edge_cases`](../../tests/ch7/test_struct_ops_edge_cases.sv) |テスト：構造操作エッジケース| 7.2 7.2.1 | Verilator 5.052 ||
 | [`test_struct_types_edge_cases`](../../tests/ch7/test_struct_types_edge_cases.sv) |構造型エッジケースのテスト| 7.2 7.2.1 10.9.2 | Verilator 5.052 ||
-| [`test_struct_union_edge_cases`](../../tests/ch7/test_struct_union_edge_cases.sv) |packedとunpacked構造，ユニオン，ネスティングの構造と結合エッジの場合について述べた。| 7.2 7.2.1 7.3 7.3.1 | Verilator 5.052 ||
+| [`test_struct_union_edge_cases`](../../tests/ch7/test_struct_union_edge_cases.sv) |packedとunpacked構造、共用体、ネスティングの構造と結合エッジの場合について述べた。| 7.2 7.2.1 7.3 7.3.1 | Verilator 5.052 ||
 | [`test_structs`](../../tests/ch7/test_structs.sv) |第7章 集計データ型| 7.2 7.2.1 | Verilator 5.052 ||
 | [`test_structs_edge_cases`](../../tests/ch7/test_structs_edge_cases.sv) |テスト: 構造エッジケース| 7.2 7.2.1 10.9.2 | Verilator 5.052 ||
 | [`test_unpacked_struct`](../../tests/ch7/test_unpacked_struct.sv) |アンパック構造テスト| 7.2 10.9.2 | Verilator 5.052 ||
-| [`test_unpacked_struct_defaults_and_net_initializer`](../../tests/ch7/test_unpacked_struct_defaults_and_net_initializer.sv) |unpacked 構造はメンバー初期化子を保持し、 明示的な初期化子はそれらを上書きし、 タイプのネットはそれらを無視します。| 7.2 7.2.2 |規格のみ| x/z |
+| [`test_unpacked_struct_defaults_and_net_initializer`](../../tests/ch7/test_unpacked_struct_defaults_and_net_initializer.sv) |unpacked 構造はメンバ初期化子を保持し、 明示的な初期化子はそれらを上書きし、 タイプのネットはそれらを無視します。| 7.2 7.2.2 |規格のみ| x/z |
 | [`test_cast_struct`](../../tests/ch7/test_cast_struct.sv) |構造キャストのテスト| 7.2.1 6.24.1 | Icarus Verilog 13.0 ||
-| [`test_illegal_packed_struct_real_member`](../../tests/ch7/test_illegal_packed_struct_real_member.sv) |packed構造体は、realメンバーを持てない| 7.2.1 6.12 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_packed_struct_unpacked_member`](../../tests/ch7/test_illegal_packed_struct_unpacked_member.sv) |構造 packed には unpacked 配列のメンバーは含まれません。| 7.2.1 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_packed_struct_real_member`](../../tests/ch7/test_illegal_packed_struct_real_member.sv) |packed構造体は、realメンバを持てない| 7.2.1 6.12 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_packed_struct_unpacked_member`](../../tests/ch7/test_illegal_packed_struct_unpacked_member.sv) |構造 packed には unpacked 配列のメンバは含まれません。| 7.2.1 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_unpacked_struct_signed`](../../tests/ch7/test_illegal_unpacked_struct_signed.sv) |unpacked構造体には符号修飾子を付けることはできない。| 7.2.1 7.2 | Verilator 5.052 |規格違反の設計|
 | [`test_packed_array_member_access`](../../tests/ch7/test_packed_array_member_access.sv) |unpacked 配列の packed 構造のメンバーアクセス| 7.2.1 7.4 | Verilator 5.052 ||
 | [`test_packed_struct`](../../tests/ch7/test_packed_struct.sv) |平面ベクトルに割り当てられた packed 構造| 7.2.1 | Icarus Verilog 13.0 ||
 | [`test_packed_struct_assign`](../../tests/ch7/test_packed_struct_assign.sv) |パック構造体| 7.2.1 10.9.2 | Icarus Verilog 13.0 ||
 | [`test_packed_struct_deep_select`](../../tests/ch7/test_packed_struct_deep_select.sv) |テスト: 4 -レベル深い packed 構造部品 + bit -範囲/bit -選択書き戻し| 7.2.1 11.5.1 | Icarus Verilog 13.0 ||
 | [`test_packed_struct_edge_cases`](../../tests/ch7/test_packed_struct_edge_cases.sv) |テスト：パック構造体の境界ケース| 7.2.1 10.9.2 | Icarus Verilog 13.0 ||
-| [`test_packed_struct_member_range_sign`](../../tests/ch7/test_packed_struct_member_range_sign.sv) |構造 packed のメンバーは、選択されたときに宣言された範囲と符号を保持します。| 7.2.1 6.9.1 6.24.1 | Icarus Verilog 13.0 ||
-| [`test_packed_struct_state_and_whole_operations`](../../tests/ch7/test_packed_struct_state_and_whole_operations.sv) |すべてのメンバーが 2 つの状態を持つときだけ packed 構造は 2 つの 状態を持つベクトルであり、 2 つの成分を読み書きに変換し、 符号なしで全体演算に参加します。| 7.2.1 |規格のみ| x/z |
+| [`test_packed_struct_member_range_sign`](../../tests/ch7/test_packed_struct_member_range_sign.sv) |構造 packed のメンバは、選択されたときに宣言された範囲と符号を保持します。| 7.2.1 6.9.1 6.24.1 | Icarus Verilog 13.0 ||
+| [`test_packed_struct_state_and_whole_operations`](../../tests/ch7/test_packed_struct_state_and_whole_operations.sv) |すべてのメンバが 2 つの状態を持つときだけ packed 構造は 2 つの 状態を持つベクトルであり、 2 つの成分を読み書きに変換し、 符号なしで全体演算に参加します。| 7.2.1 |規格のみ| x/z |
 | [`test_packed_structs`](../../tests/ch7/test_packed_structs.sv) |テスト packed 構造| 7.2.1 | Icarus Verilog 13.0 ||
 | [`test_struct_packed`](../../tests/ch7/test_struct_packed.sv) |テスト packed 構造| 7.2.1 10.9.2 | Icarus Verilog 13.0 ||
 | [`test_struct_packed_2`](../../tests/ch7/test_struct_packed_2.sv) |パッケージされた構造 bit 操作| 7.2.1 | Icarus Verilog 13.0 ||
 | [`test_struct_union`](../../tests/ch7/test_struct_union.sv) |パック構造体（§7.2）| 7.2.1 7.3.1 | Icarus Verilog 13.0 ||
-| [`test_illegal_packed_struct_member_default`](../../tests/ch7/test_illegal_packed_struct_member_default.sv) |構造 packed のメンバーには 個々のデフォルトメンバー値が ありませんが、構造 unpacked のメンバーは 個々のデフォールトメンバー値を持ちます。| 7.2.2 | Verilator 5.052 |規格違反の設計|
-| [`test_illegal_struct_member_default_not_constant`](../../tests/ch7/test_illegal_struct_member_default_not_constant.sv) |構造要素のデフォルト値は定数表現でなければなりません変数はエラーです| 7.2.2 |規格のみ|規格違反の設計|
-| [`test_illegal_union_holding_struct_member_default`](../../tests/ch7/test_illegal_union_holding_struct_member_default.sv) |ユニオンを含む unpacked 構造のメンバーには 個々のデフォルトメンバー値がありません| 7.2.2 |規格のみ|規格違反の設計|
+| [`test_illegal_packed_struct_member_default`](../../tests/ch7/test_illegal_packed_struct_member_default.sv) |構造 packed のメンバには 個々のデフォルトメンバ値が ありませんが、構造 unpacked のメンバは 個々のデフォールトメンバ値を持ちます。| 7.2.2 | Verilator 5.052 |規格違反の設計|
+| [`test_illegal_struct_member_default_not_constant`](../../tests/ch7/test_illegal_struct_member_default_not_constant.sv) |構造要素のデフォルト値は定数式でなければなりません変数はエラーです| 7.2.2 |規格のみ|規格違反の設計|
+| [`test_illegal_union_holding_struct_member_default`](../../tests/ch7/test_illegal_union_holding_struct_member_default.sv) |共用体を含む unpacked 構造のメンバには 個々のデフォルトメンバ値がありません| 7.2.2 |規格のみ|規格違反の設計|
 | [`test_structure_matrix_member_defaults`](../../tests/ch7/test_structure_matrix_member_defaults.sv) |構造体の多次元配列メンバーは変数に明示的な初期値がないときに宣言時の各行の値を取る| 7.2.2 10.9.1 |規格のみ||
 | [`test_illegal_randc_member_in_packed_union`](../../tests/ch7/test_illegal_randc_member_in_packed_union.sv) |乱数の修飾子を持てるのは unpacked 構造体のメンバーだけである;packed 共用体の randc メンバーは違反である| 7.3 |規格のみ|規格違反の設計|
-| [`test_illegal_string_in_untagged_union`](../../tests/ch7/test_illegal_string_in_untagged_union.sv) |動的なタイプはタグ付けされたユニオンのみに属するが タグ付けされていないユニオンには属しません| 7.3 |規格のみ|規格違反の設計|
+| [`test_illegal_string_in_untagged_union`](../../tests/ch7/test_illegal_string_in_untagged_union.sv) |動的なタイプはタグ付けされた共用体のみに属するが タグ付けされていない共用体には属しません| 7.3 |規格のみ|規格違反の設計|
 | [`test_illegal_struct_packed_dimension_needs_packed`](../../tests/ch7/test_illegal_struct_packed_dimension_needs_packed.sv) |構造体の宣言の後の packed 次元には packed キーワードが必要である;packed 次元を付けた unpacked 構造体は違反である| 7.3 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_union_packed_dimension_needs_soft_or_packed`](../../tests/ch7/test_illegal_union_packed_dimension_needs_soft_or_packed.sv) |共用体の宣言の後の packed 次元には soft か packed のキーワードが必要である;どちらも無い共用体に packed 次元を付けると違反である| 7.3 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_void_member_outside_tagged_union`](../../tests/ch7/test_illegal_void_member_outside_tagged_union.sv) |void のメンバーを持てるのはタグ付き共用体だけである;タグ付きでない共用体の void メンバーは違反である| 7.3 |規格のみ|規格違反の設計|
-| [`test_tagged_union_keywords_and_members`](../../tests/ch7/test_tagged_union_keywords_and_members.sv) |構造とユニオンのキーワードは，ボイドメンバとそのタグを通してのみ読み取れる値メンバを持つタグ付きユニオン，ソフトユニオン，構造内のpacked個の構造，属性を持つ構造メンバ，ランダム限定子，packed種類とunpacked種類の構造メンバである。| 7.3 7.3.2 7.2 A.2.2.1 |規格のみ||
-| [`test_union_grammar_forms`](../../tests/ch7/test_union_grammar_forms.sv) |ユニオンは構造/ユニオンメンバー文法を使い ソフト、タグ、packed、サイン、packed次元の形をとります| 7.3 |規格のみ||
-| [`test_unpacked_union_default_and_common_initial_sequence`](../../tests/ch7/test_unpacked_union_default_and_common_initial_sequence.sv) |ユニオン unpacked は最初のメンバーのデフォルトを取って 2 つのメンバー構造の共通の初期配列を検査します| 7.3 |規格のみ| x/z |
-| [`test_illegal_hard_packed_union_sizes`](../../tests/ch7/test_illegal_hard_packed_union_sizes.sv) |ソフトなもののない packed ユニオンのメンバーは同じサイズでなければなりません。| 7.3.1 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_packed_union_real_member`](../../tests/ch7/test_illegal_packed_union_real_member.sv) |packed ユニオンには real のような非整数型のメンバーは 存在しません| 7.3.1 6.11.1 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_tagged_union_keywords_and_members`](../../tests/ch7/test_tagged_union_keywords_and_members.sv) |構造と共用体のキーワードは、voidメンバとそのタグを通してのみ読み取れる値メンバを持つタグ付き共用体、ソフト共用体、構造内のpacked個の構造、属性を持つ構造メンバ、ランダム限定子、packed種類とunpacked種類の構造メンバである。| 7.3 7.3.2 7.2 A.2.2.1 |規格のみ||
+| [`test_union_grammar_forms`](../../tests/ch7/test_union_grammar_forms.sv) |共用体は構造/共用体メンバ文法を使い ソフト、タグ、packed、サイン、packed次元の形をとります| 7.3 |規格のみ||
+| [`test_unpacked_union_default_and_common_initial_sequence`](../../tests/ch7/test_unpacked_union_default_and_common_initial_sequence.sv) |共用体 unpacked は最初のメンバのデフォルトを取って 2 つのメンバ構造の共通の初期配列を検査します| 7.3 |規格のみ| x/z |
+| [`test_illegal_hard_packed_union_sizes`](../../tests/ch7/test_illegal_hard_packed_union_sizes.sv) |ソフトなもののない packed 共用体のメンバは同じサイズでなければなりません。| 7.3.1 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_packed_union_real_member`](../../tests/ch7/test_illegal_packed_union_real_member.sv) |packed 共用体には real のような非整数型のメンバは 存在しません| 7.3.1 6.11.1 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_packed_nested_member_write`](../../tests/ch7/test_packed_nested_member_write.sv) |7.3：パックされた入れ子のメンバへの書き込みテスト| 7.3.1 7.2.1 | Icarus Verilog 13.0 ||
-| [`test_packed_struct_union_dimensions_and_rand_member`](../../tests/ch7/test_packed_struct_union_dimensions_and_rand_member.sv) |packed次元の場合，構造キーワードはpacked次元のキーワードを必要とし，ユニオンキーワードはpacked次元のキーワーズを必要とする。packed構造のpacked配列と packedユニオンのpacked配列は それぞれ12ビットで タグユニオンにボイドメンバーが使われ unpacked構造のrandメンバーはランダム化されています| 7.3.1 7.3.2 A.10 |規格のみ||
-| [`test_packed_union`](../../tests/ch7/test_packed_union.sv) |テスト packed ユニオン| 7.3.1 | Icarus Verilog 13.0 ||
-| [`test_packed_union_mixed_two_four_state`](../../tests/ch7/test_packed_union_mixed_two_four_state.sv) |packed州連合 2州 4州加盟 4州全体2 0 の状態メンバーを読み込むと x と z は 既知のビットに変換されます| 7.3.1 6.11.2 6.8 |規格のみ| x/z |
-| [`test_packed_union_struct_member`](../../tests/ch7/test_packed_union_struct_member.sv) |構造部品とのパッケージ化ユニオン: 両方のビューを読み込み、書き込み| 7.3.1 | Icarus Verilog 13.0 ||
+| [`test_packed_struct_union_dimensions_and_rand_member`](../../tests/ch7/test_packed_struct_union_dimensions_and_rand_member.sv) |packed次元の場合、構造キーワードはpacked次元のキーワードを必要とし、共用体キーワードはpacked次元のキーワーズを必要とする。packed構造のpacked配列と packed共用体のpacked配列は それぞれ12ビットで タグ共用体にvoidメンバが使われ unpacked構造のrandメンバはランダム化されています| 7.3.1 7.3.2 A.10 |規格のみ||
+| [`test_packed_union`](../../tests/ch7/test_packed_union.sv) |テスト packed 共用体| 7.3.1 | Icarus Verilog 13.0 ||
+| [`test_packed_union_mixed_two_four_state`](../../tests/ch7/test_packed_union_mixed_two_four_state.sv) |packed州連合 2州 4州加盟 4州全体2 0 の状態メンバを読み込むと x と z は 既知のビットに変換されます| 7.3.1 6.11.2 6.8 |規格のみ| x/z |
+| [`test_packed_union_struct_member`](../../tests/ch7/test_packed_union_struct_member.sv) |構造部品とのパッケージ化共用体: 両方のビューを読み込み、書き込み| 7.3.1 | Icarus Verilog 13.0 ||
 | [`test_packed_union_whole_vector_sign_select`](../../tests/ch7/test_packed_union_whole_vector_sign_select.sv) |一次式として使うpacked共用体は、符号属性（既定はunsigned）に従って算術演算を行う単一ベクタです。そのビットは、\[ n-1 : 0 \]のベクタとして選択できます。| 7.3.1 | Icarus Verilog 13.0 ||
-| [`test_soft_packed_union`](../../tests/ch7/test_soft_packed_union.sv) |packed 軟合同のメンバは異なる大きさを持つことができる。組合は最大のものほど広く 各メンバーは低い位置にいる| 7.3.1 7.2.1 | Verilator 5.052 ||
-| [`test_soft_packed_union_nested_layout`](../../tests/ch7/test_soft_packed_union_nested_layout.sv) |ソフトpackedユニオンのサイズと右に正しいレイアウトは、直接的に、またはpacked構造を通して、その中にネストされたソフトpackedユニオンにも適用されます。| 7.3.1 7.2.1 | Verilator 5.052 ||
+| [`test_soft_packed_union`](../../tests/ch7/test_soft_packed_union.sv) |packed 軟合同のメンバは異なる大きさを持つことができる。組合は最大のものほど広く 各メンバは低い位置にいる| 7.3.1 7.2.1 | Verilator 5.052 ||
+| [`test_soft_packed_union_nested_layout`](../../tests/ch7/test_soft_packed_union_nested_layout.sv) |ソフトpacked共用体のサイズと右に正しいレイアウトは、直接的に、またはpacked構造を通して、その中にネストされたソフトpacked共用体にも適用されます。| 7.3.1 7.2.1 | Verilator 5.052 ||
 | [`test_union_basic_edge_cases`](../../tests/ch7/test_union_basic_edge_cases.sv) |ユニオン基本辺の場合| 7.3.1 | Icarus Verilog 13.0 ||
 | [`test_union_edge`](../../tests/ch7/test_union_edge.sv) |試験：ユニオン操作端の場合| 7.3.1 | Icarus Verilog 13.0 ||
 | [`test_union_ops`](../../tests/ch7/test_union_ops.sv) |単語と半分の構造のpacked 結合| 7.3.1 | Icarus Verilog 13.0 ||
-| [`test_union_types`](../../tests/ch7/test_union_types.sv) |テストユニオン| 7.3.1 | Icarus Verilog 13.0 ||
+| [`test_union_types`](../../tests/ch7/test_union_types.sv) |テスト共用体| 7.3.1 | Icarus Verilog 13.0 ||
 | [`test_union_types_edge_cases`](../../tests/ch7/test_union_types_edge_cases.sv) |試験：ユニオン型エッジケース| 7.3.1 | Icarus Verilog 13.0 ||
 | [`test_unpacked_union_c_member_order`](../../tests/ch7/test_unpacked_union_c_member_order.sv) |非パック共用体のメンバーはC互換の構造体の順序を保つ| 7.3.1 | Verilator 5.054 |複数のファイル|
-| [`test_illegal_packed_tagged_union_real_member`](../../tests/ch7/test_illegal_packed_tagged_union_real_member.sv) |packed packed タグ付けされたユニオンのメンバーは、大きさは異なるものの、必ずしも タイプが同じでなければなりません。実在のメンバーはエラーだ| 7.3.2 |規格のみ|規格違反の設計|
+| [`test_illegal_packed_tagged_union_real_member`](../../tests/ch7/test_illegal_packed_tagged_union_real_member.sv) |packed packed タグ付けされた共用体のメンバは、大きさは異なるものの、必ずしも タイプが同じでなければなりません。実在のメンバはエラーだ| 7.3.2 |規格のみ|規格違反の設計|
 | [`test_packed_tagged_union_read_rejects_previous_member_after_tag_change`](../../tests/ch7/test_packed_tagged_union_read_rejects_previous_member_after_tag_change.sv) |packed 共用体のタグ切替後に以前のメンバーを読むと実行時エラーになる| 7.3.2 11.9 |規格のみ||
 | [`test_packed_tagged_union_reads_only_defined_bits_of_small_or_void_member`](../../tests/ch7/test_packed_tagged_union_reads_only_defined_bits_of_small_or_void_member.sv) |packedタグ付き共用体のタグと選択した値だけを検査する| 7.3.2 |規格のみ| x/z |
-| [`test_tagged_union_dynamic_and_chandle_members`](../../tests/ch7/test_tagged_union_dynamic_and_chandle_members.sv) |unpacked タグ付けされたユニオンは、動的タイプのメンバー (文字列、キュー、動的および連想配列、クラスハンドル) と、チャンドルタイプのメンバーを持ち、それらの値を保持します。| 7.3.2 11.9 |規格のみ||
+| [`test_tagged_union_dynamic_and_chandle_members`](../../tests/ch7/test_tagged_union_dynamic_and_chandle_members.sv) |unpacked タグ付けされた共用体は、動的タイプのメンバ (文字列、キュー、動的および連想配列、クラスハンドル) と、chandleタイプのメンバを持ち、それらの値を保持します。| 7.3.2 11.9 |規格のみ||
 | [`test_tagged_union_initial_tag_and_unused_bits`](../../tests/ch7/test_tagged_union_initial_tag_and_unused_bits.sv) |未初期化のタグ付き共用体の照合と、代入後にタグが選択するデータを確認する| 7.3.2 11.9 |規格のみ| x/z |
-| [`test_tagged_union_packed`](../../tests/ch7/test_tagged_union_packed.sv) |packed タグ付けのユニオンは、最も有意な端に最小の数のタグビットを持ち、各メンバーは右に並べられています。タグ付けの ユニオン表現は、タグとメンバーを一緒にセットし、現在のタグのメンバーはドット記法で読み書きできます。| 7.3.2 11.9 20.6.2 |規格のみ||
-| [`test_tagged_union_packed_tag_width_layout`](../../tests/ch7/test_tagged_union_packed_tag_width_layout.sv) |packed タグ付けされたユニオンの幅は、そのメンバー名をコードする最小のタグビットと、最も幅の広いメンバーの幅と同じです。タグは上のビットにあり、各メンバーは下のビットにあります。そして、ネストされたタグ付けユニオンの内部のレイアウトは同じです。| 7.3.2 11.9 20.6.2 |規格のみ||
+| [`test_tagged_union_packed`](../../tests/ch7/test_tagged_union_packed.sv) |packed タグ付けの共用体は、最も有意な端に最小の数のタグビットを持ち、各メンバは右に並べられています。タグ付けの 共用体表現は、タグとメンバを一緒にセットし、現在のタグのメンバはドット記法で読み書きできます。| 7.3.2 11.9 20.6.2 |規格のみ||
+| [`test_tagged_union_packed_tag_width_layout`](../../tests/ch7/test_tagged_union_packed_tag_width_layout.sv) |packed タグ付けされた共用体の幅は、そのメンバ名をコードする最小のタグビットと、最も幅の広いメンバの幅と同じです。タグは上のビットにあり、各メンバは下のビットにあります。そして、ネストされたタグ付け共用体の内部のレイアウトは同じです。| 7.3.2 11.9 20.6.2 |規格のみ||
 | [`test_unpacked_tagged_union_read_checks_current_nested_tag`](../../tests/ch7/test_unpacked_tagged_union_read_checks_current_nested_tag.sv) |内側のunpackedタグ付き共用体は現在のタグで選んだメンバーだけを読み出す| 7.3.2 11.9 |規格のみ||
 | [`test_unpacked_tagged_union_write_rejects_nested_member_of_inactive_tag`](../../tests/ch7/test_unpacked_tagged_union_write_rejects_nested_member_of_inactive_tag.sv) |タグ付き共用体で非アクティブなメンバーに属するフィールドへの書き込みは実行時エラーになる| 7.3.2 11.9 |規格のみ||
 | [`test_array_access`](../../tests/ch7/test_array_access.sv) |変数のインデックスを always_comb に持つ unpacked 配列を読み込みます。| 7.4 9.2.2.2 | Icarus Verilog 13.0 ||
@@ -119,18 +119,18 @@
 | [`test_declaration_range_forms`](../../tests/ch7/test_declaration_range_forms.sv) |定数範囲によるパック次元、定数範囲および定数式による複数のunpacked次元、データ型およびアスタリスク添字による連想配列次元、上限の有無を含むキュー次元、動的配列のサイズ未指定次元、およびこれらから構成する変数次元。| 7.4 7.5 7.8 7.10 A.2.5 | Verilator 5.052 ||
 | [`test_mem`](../../tests/ch7/test_mem.sv) |様々な配列タイプ| 7.4 7.5 7.8 7.10 | Verilator 5.052 ||
 | [`test_memory_array_ops`](../../tests/ch7/test_memory_array_ops.sv) |様々なメモリと配列操作をテストします| 7.4 7.5 7.8 7.10 7.12 | Verilator 5.052 ||
-| [`test_memory_edge_cases`](../../tests/ch7/test_memory_edge_cases.sv) |メモリと配列のエッジケース：初期化，境界，動的配列，キュー，連想配列| 7.4 7.5 7.8 7.10 | Verilator 5.052 ||
+| [`test_memory_edge_cases`](../../tests/ch7/test_memory_edge_cases.sv) |メモリと配列のエッジケース：初期化、境界、動的配列、キュー、連想配列| 7.4 7.5 7.8 7.10 | Verilator 5.052 ||
 | [`test_unpacked_types_edge_cases`](../../tests/ch7/test_unpacked_types_edge_cases.sv) |テスト：アンパック型の境界ケース| 7.4 7.4.2 7.2 | Verilator 5.052 ||
 | [`test_value_unpacked`](../../tests/ch7/test_value_unpacked.sv) |unpacked 配列値操作のテスト| 7.4 7.6 11.2.2 | Verilator 5.052 ||
 | [`test_array_ranges_and_invalid_indices`](../../tests/ch7/test_array_ranges_and_invalid_indices.sv) |packed の範囲は降下、上昇、負のエンドポイントを受け入れます。unpacked のサイズは \[ 0:size-1 \] を意味します。無効なインデックスはテーブルの値を読み込み、何も書き込みません。| 7.4.1 7.4.2 7.4.5 |規格のみ| x/z |
-| [`test_bit_select`](../../tests/ch7/test_bit_select.sv) |ビット選択とパート選択| 7.4.1 11.5.1 | Icarus Verilog 13.0 ||
+| [`test_bit_select`](../../tests/ch7/test_bit_select.sv) |ビット選択と部分選択| 7.4.1 11.5.1 | Icarus Verilog 13.0 ||
 | [`test_illegal_int_packed_dimension`](../../tests/ch7/test_illegal_int_packed_dimension.sv) |integer 型の予定された幅 ここでは int は packed の配列次元で宣言できません| 7.4.1 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_packed_array_of_real`](../../tests/ch7/test_illegal_packed_array_of_real.sv) |packed 配列には実数要素は含まれません| 7.4.1 6.12 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_packed_array_range_inner_single_size`](../../tests/ch7/test_illegal_packed_array_range_inner_single_size.sv) |packed 配列のどの packed 次元も、境界を 2 つ持つ範囲を必要とする;第 2 の packed 次元に \[ 4 \] のような単一サイズを書くのは違反である| 7.4.1 | Verilator 5.054 |規格違反の設計|
-| [`test_illegal_packed_array_range_real_bound`](../../tests/ch7/test_illegal_packed_array_range_real_bound.sv) |packed 配列の packed 次元の境界は integer の値でなければならない;実際のパラメータは違法です| 7.4.1 |規格のみ|規格違反の設計|
-| [`test_illegal_packed_array_range_variable_bound`](../../tests/ch7/test_illegal_packed_array_range_variable_bound.sv) |packed 配列の packed 次元の境界は定数式でなければならない;変数は違法です| 7.4.1 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_packed_array_range_x_bound`](../../tests/ch7/test_illegal_packed_array_range_x_bound.sv) |packed 配列の packed 次元の境界は x の bit を含んではならない| 7.4.1 |規格のみ|違法なデザイン x/z|
-| [`test_illegal_packed_array_range_z_bound`](../../tests/ch7/test_illegal_packed_array_range_z_bound.sv) |packed 配列の packed 次元の境界は z の bit を含んではならない| 7.4.1 |規格のみ|違法なデザイン x/z|
+| [`test_illegal_packed_array_range_real_bound`](../../tests/ch7/test_illegal_packed_array_range_real_bound.sv) |packed 配列の packed 次元の境界は integer の値でなければならない;実際のパラメータは規格違反です| 7.4.1 |規格のみ|規格違反の設計|
+| [`test_illegal_packed_array_range_variable_bound`](../../tests/ch7/test_illegal_packed_array_range_variable_bound.sv) |packed 配列の packed 次元の境界は定数式でなければならない;変数は規格違反です| 7.4.1 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_packed_array_range_x_bound`](../../tests/ch7/test_illegal_packed_array_range_x_bound.sv) |packed 配列の packed 次元の境界は x の bit を含んではならない| 7.4.1 |規格のみ|規格違反のデザイン x/z|
+| [`test_illegal_packed_array_range_z_bound`](../../tests/ch7/test_illegal_packed_array_range_z_bound.sv) |packed 配列の packed 次元の境界は z の bit を含んではならない| 7.4.1 |規格のみ|規格違反のデザイン x/z|
 | [`test_illegal_packed_dimension_single_size`](../../tests/ch7/test_illegal_packed_dimension_single_size.sv) |次元 packed には 2つの境界を持つ範囲が必要です次元が unpacked の場合のみ \[ 8 \] のような単一のサイズが許可されます| 7.4.1 7.4.2 | Verilator 5.052 |規格違反の設計|
 | [`test_integer_atom_types_match_vector_types`](../../tests/ch7/test_integer_atom_types_match_vector_types.sv) |すべての integer 型は 予め定義された幅 n で packed 型と同じ状態、符号、単一次元 \[ n-1:0 \] を持ち、どちらかで異なるベクトル型はありません| 7.4.1 6.22.1 6.23 |規格のみ||
 | [`test_mixed_packed`](../../tests/ch7/test_mixed_packed.sv) |混合 packed / unpacked 配列| 7.4.1 7.4.2 7.4.5 | Icarus Verilog 13.0 ||
@@ -150,19 +150,19 @@
 | [`test_packed_arrays`](../../tests/ch7/test_packed_arrays.sv) |第7章 集計データ型| 7.4.1 7.4.2 | Icarus Verilog 13.0 ||
 | [`test_packed_assign`](../../tests/ch7/test_packed_assign.sv) |テスト: パッケージ配列/構造代入| 7.4.1 7.2.1 | Verilator 5.052 ||
 | [`test_packed_basic`](../../tests/ch7/test_packed_basic.sv) |パッケージ配列の基本的なテスト| 7.4.1 | Icarus Verilog 13.0 ||
-| [`test_packed_dimension_constant_ranges`](../../tests/ch7/test_packed_dimension_constant_ranges.sv) |次元packedは括弧付きの定数範囲であり、その境界はリテラル、ローカルパラメータ、定数表現、上昇または下降、負であることができる。各次元はそれぞれ独自のインデックス空間である。| 7.4.1 A.2.5 | Icarus Verilog 13.0 ||
+| [`test_packed_dimension_constant_ranges`](../../tests/ch7/test_packed_dimension_constant_ranges.sv) |次元packedは括弧付きの定数範囲であり、その境界はリテラル、ローカルパラメータ、定数式、上昇または下降、負であることができる。各次元はそれぞれ独自のインデックス空間である。| 7.4.1 A.2.5 | Icarus Verilog 13.0 ||
 | [`test_packed_vector_65536_bits`](../../tests/ch7/test_packed_vector_65536_bits.sv) |ツールが許容する最小最大サイズである 65536 ビットの packed 配列を宣言し、両端で選択し、その全幅で算術的に使用できます。| 7.4.1 | Icarus Verilog 13.0 ||
 | [`test_value_packed`](../../tests/ch7/test_value_packed.sv) |packed 値演算のテスト| 7.4.1 | Icarus Verilog 13.0 ||
 | [`test_widths_edge_cases`](../../tests/ch7/test_widths_edge_cases.sv) |テスト: ビット幅のエッジケース| 7.4.1 10.7 | Icarus Verilog 13.0 ||
-| [`test_illegal_unpacked_range_x_bound`](../../tests/ch7/test_illegal_unpacked_range_x_bound.sv) |固定サイズの次元 unpacked の境界は x bit を含めない| 7.4.2 | Verilator 5.052 |違法なデザイン x/z|
-| [`test_illegal_unpacked_range_z_bound`](../../tests/ch7/test_illegal_unpacked_range_z_bound.sv) |固定サイズの次元 unpacked の境界は z bit を含めない| 7.4.2 | Verilator 5.052 |違法なデザイン x/z|
+| [`test_illegal_unpacked_range_x_bound`](../../tests/ch7/test_illegal_unpacked_range_x_bound.sv) |固定サイズの次元 unpacked の境界は x bit を含めない| 7.4.2 | Verilator 5.052 |規格違反のデザイン x/z|
+| [`test_illegal_unpacked_range_z_bound`](../../tests/ch7/test_illegal_unpacked_range_z_bound.sv) |固定サイズの次元 unpacked の境界は z bit を含めない| 7.4.2 | Verilator 5.052 |規格違反のデザイン x/z|
 | [`test_illegal_unpacked_size_negative`](../../tests/ch7/test_illegal_unpacked_size_negative.sv) |固定長 unpacked 次元の単一の数によるサイズは正でなければならない;負のサイズは違反である| 7.4.2 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_unpacked_size_real`](../../tests/ch7/test_illegal_unpacked_size_real.sv) |固定長 unpacked 次元の単一の数によるサイズは integer でなければならない;実際のパラメータは違法です| 7.4.2 |規格のみ|規格違反の設計|
-| [`test_illegal_unpacked_size_variable`](../../tests/ch7/test_illegal_unpacked_size_variable.sv) |固定長 unpacked 次元の単一の数によるサイズは定数式でなければならない;変数は違法です| 7.4.2 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_unpacked_size_real`](../../tests/ch7/test_illegal_unpacked_size_real.sv) |固定長 unpacked 次元の単一の数によるサイズは integer でなければならない;実際のパラメータは規格違反です| 7.4.2 |規格のみ|規格違反の設計|
+| [`test_illegal_unpacked_size_variable`](../../tests/ch7/test_illegal_unpacked_size_variable.sv) |固定長 unpacked 次元の単一の数によるサイズは定数式でなければならない;変数は規格違反です| 7.4.2 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_unpacked_size_zero`](../../tests/ch7/test_illegal_unpacked_size_zero.sv) |固定長 unpacked 次元の単一の数によるサイズは正でなければならず、 \[ size \] は \[ 0 : size-1 \] を意味する;\[ 4 \] と \[ 1 \] の境界から 0 と計算したサイズは違反である| 7.4.2 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_memory_array_access`](../../tests/ch7/test_memory_array_access.sv) |メモリ (unpacked 配列) 要素へのアクセスとコピー| 7.4.2 7.4.4 | Icarus Verilog 13.0 ||
 | [`test_multidim_unpacked`](../../tests/ch7/test_multidim_unpacked.sv) |アンパック配列| 7.4.2 7.4.5 | Icarus Verilog 13.0 ||
-| [`test_net_array_elements_and_whole_array_assign`](../../tests/ch7/test_net_array_elements_and_whole_array_assign.sv) |ネット配列の要素をベクトルネットとして連続代入、表現、ポート接続に用い、可変配列から全ネット配列を左から右に要素ごとに代入、逆にする。| 7.4.2 7.6 | Verilator 5.052 ||
+| [`test_net_array_elements_and_whole_array_assign`](../../tests/ch7/test_net_array_elements_and_whole_array_assign.sv) |ネット配列の要素をベクトルネットとして継続代入、式、ポート接続に用い、可変配列から全ネット配列を左から右に要素ごとに代入、逆にする。| 7.4.2 7.6 | Verilator 5.052 ||
 | [`test_reg_memory`](../../tests/ch7/test_reg_memory.sv) |レギュラー配列メモリ操作| 7.4.2 | Icarus Verilog 13.0 ||
 | [`test_unpack_arr`](../../tests/ch7/test_unpack_arr.sv) |アンパック配列のテスト| 7.4.2 | Icarus Verilog 13.0 ||
 | [`test_unpacked_2d`](../../tests/ch7/test_unpacked_2d.sv) |2D unpacked 配列| 7.4.2 | Icarus Verilog 13.0 ||
@@ -171,31 +171,31 @@
 | [`test_memory_descending_word_indices`](../../tests/ch7/test_memory_descending_word_indices.sv) |packed ワードを独立に保持する負の降下指数を持つメモリ| 7.4.3 | Icarus Verilog 13.0 ||
 | [`test_memory_words`](../../tests/ch7/test_memory_words.sv) |logic , bitまたはregの要素からなる一次元配列はメモリであり、各要素はそのアドレスによって書き込まれ読み込まれる単語であり、アドレスの後に単語の一部が選択できる。| 7.4.3 7.4.1 7.4.6 | Icarus Verilog 13.0 | x/z |
 | [`test_copy_row_of_unpacked_struct_array`](../../tests/ch7/test_copy_row_of_unpacked_struct_array.sv) |二次元配列の unpacked 構造の行は、全体として読み書きできる配列である。| 7.4.4 7.6 | Verilator 5.052 ||
-| [`test_multidim_typedef_stages_and_shared_declaration`](../../tests/ch7/test_multidim_typedef_stages_and_shared_declaration.sv) |packed次元とunpacked次元はtypedef次元を段階的に構築すると，typedef次元の次元をより速く変化するものとして保持し，1つのコンマ分離宣言の配列はデータ型とpacked次元を共有するが，unpacked次元は異なる。| 7.4.4 20.7 | Verilator 5.052 ||
+| [`test_multidim_typedef_stages_and_shared_declaration`](../../tests/ch7/test_multidim_typedef_stages_and_shared_declaration.sv) |packed次元とunpacked次元はtypedef次元を段階的に構築すると、typedef次元の次元をより速く変化するものとして保持し、1つのコンマ分離宣言の配列はデータ型とpacked次元を共有するが、unpacked次元は異なる。| 7.4.4 20.7 | Verilator 5.052 ||
 | [`test_array_index_and_size_signatures`](../../tests/ch7/test_array_index_and_size_signatures.sv) |不正な配列添字の読取りは既定値を返し、書込みは行わない。警告は任意であり、動的配列のsizeは引数なしでintを返す| 7.4.5 7.5.2 | Icarus Verilog 13.0 ||
 | [`test_array_index_wider_than_64_bits`](../../tests/ch7/test_array_index_wider_than_64_bits.sv) |unpacked 64 ビットより広い配列のインデックスは、その整数値で選択されます。| 7.4.5 11.4.10 |規格のみ||
-| [`test_array_invalid_index_read_aggregates`](../../tests/ch7/test_array_invalid_index_read_aggregates.sv) |要素がキュー、動的または連想配列、固定サイズ配列、unpacked 構造、または無効なインデックスを持つ unpacked ユニオンの unpacked 配列を読むと、空の配列、デフォルト要素の配列、デフォールトメンバーの構造 (または初期代入)、最初のユニオンメンバーのデフォルトが返されます。| 7.4.5 |規格のみ| x/z |
-| [`test_array_invalid_index_read_chandle`](../../tests/ch7/test_array_invalid_index_read_chandle.sv) |チャンドルの unpacked 配列を読み込むと、 C コードが非ヌルポインタに設定した範囲外のインデックスまたは x の bit を含むインデックスは null になります。| 7.4.5 6.14 |規格のみ| DPI, x/z |
+| [`test_array_invalid_index_read_aggregates`](../../tests/ch7/test_array_invalid_index_read_aggregates.sv) |要素がキュー、動的または連想配列、固定サイズ配列、unpacked 構造、または無効なインデックスを持つ unpacked 共用体の unpacked 配列を読むと、空の配列、デフォルト要素の配列、デフォールトメンバの構造 (または初期代入)、最初の共用体メンバのデフォルトが返されます。| 7.4.5 |規格のみ| x/z |
+| [`test_array_invalid_index_read_chandle`](../../tests/ch7/test_array_invalid_index_read_chandle.sv) |chandleの unpacked 配列を読み込むと、 C コードが非ヌルポインタに設定した範囲外のインデックスまたは x の bit を含むインデックスは null になります。| 7.4.5 6.14 |規格のみ| DPI, x/z |
 | [`test_array_invalid_index_read_handles_real_string`](../../tests/ch7/test_array_invalid_index_read_handles_real_string.sv) |real、shortreal、string、class、interface class、event、仮想interfaceを要素とするunpacked配列を、範囲外またはxのbitを含む添字で読むと、0.0、空文字列、またはnullを返す| 7.4.5 |規格のみ| x/z |
-| [`test_contassign_packed_element_of_unpacked`](../../tests/ch7/test_contassign_packed_element_of_unpacked.sv) |unpacked 配列の要素のpacked 要素に連続的に代入る| 7.4.5 6.5 10.3.2 | Icarus Verilog 13.0 ||
+| [`test_contassign_packed_element_of_unpacked`](../../tests/ch7/test_contassign_packed_element_of_unpacked.sv) |unpacked 配列の要素のpacked 要素に連続的に代入する| 7.4.5 6.5 10.3.2 | Icarus Verilog 13.0 ||
 | [`test_illegal_part_select_variable_width`](../../tests/ch7/test_illegal_part_select_variable_width.sv) |選択した部分の幅は一定である必要があり 位置は可変です| 7.4.5 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_slice_of_two_dimensions`](../../tests/ch7/test_illegal_slice_of_two_dimensions.sv) |1つのスライスは配列の1次元にしか適用できません 他の次元は単一のインデックスを持つことができます| 7.4.5 |規格のみ|規格違反の設計|
 | [`test_illegal_slice_variable_width`](../../tests/ch7/test_illegal_slice_variable_width.sv) |unpacked 配列のスライスのサイズは一定でなければなりません| 7.4.5 | Verilator 5.052 |規格違反の設計|
 | [`test_multi_dim_assign`](../../tests/ch7/test_multi_dim_assign.sv) |テスト：多次元配列代入| 7.4.5 7.4.2 | Verilator 5.052 ||
 | [`test_mux8_edge_cases`](../../tests/ch7/test_mux8_edge_cases.sv) |8 - to-1 マルチプレクサエッジケース| 7.4.5 10.3.2 | Icarus Verilog 13.0 ||
-| [`test_packed_parameter_element_select`](../../tests/ch7/test_packed_parameter_element_select.sv) |localparam packed 次元のパラメータの要素は，それらの宣言した指数により，上昇または下降順に選択される。| 7.4.5 6.20.1 7.4.1 | Verilator 5.052 ||
-| [`test_array_nba_part_select_index`](../../tests/ch7/test_array_nba_part_select_index.sv) |非ブロック代入を持つメモリに書き込まれ、ポインタの部分選択によってインデックスされる FIFO| 7.4.6 10.4.2 11.5.1 | Icarus Verilog 13.0 ||
+| [`test_packed_parameter_element_select`](../../tests/ch7/test_packed_parameter_element_select.sv) |localparam packed 次元のパラメータの要素は、それらの宣言した指数により、上昇または下降順に選択される。| 7.4.5 6.20.1 7.4.1 | Verilator 5.052 ||
+| [`test_array_nba_part_select_index`](../../tests/ch7/test_array_nba_part_select_index.sv) |ノンブロッキング代入を持つメモリに書き込まれ、ポインタの部分選択によってインデックスされる FIFO| 7.4.6 10.4.2 11.5.1 | Icarus Verilog 13.0 ||
 | [`test_array_whole_slice_equality_operations`](../../tests/ch7/test_array_whole_slice_equality_operations.sv) |固定 unpacked , packed 、動的、キュー、連想配列は全体を読み書きし、 with == と!= を比較します。可変位置の定幅スライスはコピーされ、比較されます。 packed 配列のスライスは packed で、 unpacked 配列の スライスは unpacked です。| 7.4.6 7.4.5 | Verilator 5.052 ||
 | [`test_illegal_associative_array_slice`](../../tests/ch7/test_illegal_associative_array_slice.sv) |連想配列はスライスできませんが 読み書きでき 要素ごとに比較できます| 7.4.6 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_unpacked_array_assigned_integer`](../../tests/ch7/test_illegal_unpacked_array_assigned_integer.sv) |integer は packed に割り当てられますが unpacked には割り当てられません| 7.4.6 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_unpacked_array_in_integer_expression`](../../tests/ch7/test_illegal_unpacked_array_in_integer_expression.sv) |packedの配列は表現の中でintegerとして使えますが unpackedの配列は使えません| 7.4.6 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_unpacked_array_in_integer_expression`](../../tests/ch7/test_illegal_unpacked_array_in_integer_expression.sv) |packedの配列は式の中でintegerとして使えますが unpackedの配列は使えません| 7.4.6 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_dyn_array_edge`](../../tests/ch7/test_dyn_array_edge.sv) |テスト：動的配列エッジケース| 7.5 7.5.1 7.5.2 7.5.3 | Verilator 5.052 ||
 | [`test_dyn_array_edge_cases`](../../tests/ch7/test_dyn_array_edge_cases.sv) |テスト：動的配列エッジケース| 7.5 | Icarus Verilog 13.0 ||
 | [`test_dyn_resize`](../../tests/ch7/test_dyn_resize.sv) |動的配列サイズ変更テスト| 7.5 7.5.1 7.5.3 | Verilator 5.052 ||
 | [`test_dynamic_arr_edge_cases`](../../tests/ch7/test_dynamic_arr_edge_cases.sv) |動的配列エッジケース| 7.5 | Icarus Verilog 13.0 ||
 | [`test_dynamic_array`](../../tests/ch7/test_dynamic_array.sv) |動的配列（§7.5）| 7.5 | Icarus Verilog 13.0 ||
 | [`test_dynamic_array_2`](../../tests/ch7/test_dynamic_array_2.sv) |動的配列のnew \[ \]、コピーを伴うサイズ変更、size()、delete()| 7.5 | Icarus Verilog 13.0 ||
-| [`test_dynamic_array_corner`](../../tests/ch7/test_dynamic_array_corner.sv) |動的な配列操作、サイズ変更、メソッドをテスト| 7.5 7.12 7.5.1 | Verilator 5.052 ||
+| [`test_dynamic_array_corner`](../../tests/ch7/test_dynamic_array_corner.sv) |動的配列操作、サイズ変更、メソッドをテスト| 7.5 7.12 7.5.1 | Verilator 5.052 ||
 | [`test_dynamic_array_edge_cases`](../../tests/ch7/test_dynamic_array_edge_cases.sv) |テスト：動的配列エッジケース| 7.5 7.5.1 7.5.2 7.5.3 | Icarus Verilog 13.0 | x/z |
 | [`test_dynamic_array_methods`](../../tests/ch7/test_dynamic_array_methods.sv) |IEEE 1800-2023 §7.5-7.6のテスト：動的配列メソッド| 7.5 7.12 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
 | [`test_dynamic_array_ops`](../../tests/ch7/test_dynamic_array_ops.sv) |動的配列操作のテスト| 7.5 7.5.1 | Icarus Verilog 13.0 ||
@@ -207,7 +207,7 @@
 | [`test_dyn_array_ops`](../../tests/ch7/test_dyn_array_ops.sv) |動的配列操作テスト| 7.5.1 7.5.3 | Icarus Verilog 13.0 ||
 | [`test_dynamic_array_edge`](../../tests/ch7/test_dynamic_array_edge.sv) |動的配列エッジケース| 7.5.1 7.5.2 7.5.3 7.6 | Icarus Verilog 13.0 ||
 | [`test_dynamic_array_new_discards_data_and_references`](../../tests/ch7/test_dynamic_array_new_discards_data_and_references.sv) |動的配列をnew \[ \]でサイズ変更または再初期化すると、元の配列を初期化式に指定しない限り、データを破棄する。また、どの場合でも要素への参照は古い参照となる| 7.5.1 13.5.2 |規格のみ||
-| [`test_dynamic_array_new_forms_order_and_size`](../../tests/ch7/test_dynamic_array_new_forms_order_and_size.sv) |動的配列を拡大する new \[ \] は、宣言またはブロック代入の動的配列のサイズを変更し、初期化前にそのサイズを評価し、左端の unpacked 次元が動的な識別子のみを動的配列にする。 size() は $size (配列、1 ) に等しい int であり、 delete() は配列を空にします。| 7.5.1 7.5 7.5.2 7.5.3 20.7 | Verilator 5.052 ||
+| [`test_dynamic_array_new_forms_order_and_size`](../../tests/ch7/test_dynamic_array_new_forms_order_and_size.sv) |動的配列を拡大する new \[ \] は、宣言またはブロッキング代入の動的配列のサイズを変更し、初期化前にそのサイズを評価し、左端の unpacked 次元が動的な識別子のみを動的配列にする。 size() は $size (配列、1 ) に等しい int であり、 delete() は配列を空にします。| 7.5.1 7.5 7.5.2 7.5.3 20.7 | Verilator 5.052 ||
 | [`test_dynamic_array_new_negative_size_runtime_error`](../../tests/ch7/test_dynamic_array_new_negative_size_runtime_error.sv) |サイズのオペランドの値が実行時に負になる new \[ \] はエラーである| 7.5.1 |規格のみ||
 | [`test_dynamic_array_new_size_converts_xz_bits_to_zero`](../../tests/ch7/test_dynamic_array_new_size_converts_xz_bits_to_zero.sv) |動的配列の二値longintサイズは符号位置を含むXとZをゼロに変換する| 7.5.1 6.11.2 |規格のみ|出口コード x/z|
 | [`test_dynamic_array_new_size_discards_bit64`](../../tests/ch7/test_dynamic_array_new_size_discards_bit64.sv) |動的配列の確保時に符号付き65 bit幅のサイズをlongintに変換する| 7.5.1 6.11 6.11.2 | Icarus Verilog 13.0 ||
@@ -228,18 +228,18 @@
 | [`test_dyn_array_delete`](../../tests/ch7/test_dyn_array_delete.sv) |テスト動的配列削除| 7.5.3 | Icarus Verilog 13.0 ||
 | [`test_illegal_dynamic_array_delete_result_as_value`](../../tests/ch7/test_illegal_dynamic_array_delete_result_as_value.sv) |動的配列のメソッド delete() は void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.5.3 |規格のみ|規格違反の設計|
 | [`test_array_assign_2`](../../tests/ch7/test_array_assign_2.sv) |テスト配列代入| 7.6 7.5 10.9.1 | Verilator 5.052 ||
-| [`test_array_assign_resize_concat_source_slice_overlap`](../../tests/ch7/test_array_assign_resize_concat_source_slice_overlap.sv) |動的配列またはキューに代入ると、ソース要素の数に合わせてサイズを変更します。ソースはスライスとアイテムの unpacked 配列連結であり、スライスへの代入は1つの代入です。つまり、1つの配列内の重複コピーは古い値を移動します。| 7.6 10.10 |規格のみ||
+| [`test_array_assign_resize_concat_source_slice_overlap`](../../tests/ch7/test_array_assign_resize_concat_source_slice_overlap.sv) |動的配列またはキューに代入すると、ソース要素の数に合わせてサイズを変更します。ソースはスライスとアイテムの unpacked 配列連結であり、スライスへの代入は1つの代入です。つまり、1つの配列内の重複コピーは古い値を移動します。| 7.6 10.10 |規格のみ||
 | [`test_array_copy`](../../tests/ch7/test_array_copy.sv) |配列コピーテスト| 7.6 7.4 | Verilator 5.052 ||
 | [`test_assign_array`](../../tests/ch7/test_assign_array.sv) |配列代入| 7.6 10.4.1 | Verilator 5.052 ||
 | [`test_dynamic_to_fixed_array_size_mismatch_runtime_error`](../../tests/ch7/test_dynamic_to_fixed_array_size_mismatch_runtime_error.sv) |要素数の異なる固定長配列に動的配列を代入すると、実行時エラーになり、何の操作も行われない| 7.6 |規格のみ||
 | [`test_illegal_array_inner_dimension_size_mismatch`](../../tests/ch7/test_illegal_array_inner_dimension_size_mismatch.sv) |配列代入は 最も遅い次元の種類を変えることもできますが 速い次元は等価でなければなりません4 の要素は 3 の要素に移動できません| 7.6 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_array_unpacked_dimension_count_mismatch`](../../tests/ch7/test_illegal_array_unpacked_dimension_count_mismatch.sv) |unpacked 次元数が同じならば、配列は代入互換性があります。| 7.6 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_associative_array_from_dynamic_array`](../../tests/ch7/test_illegal_associative_array_from_dynamic_array.sv) |連想配列は 連想配列とのみ 代入が互換性がありますその対象へ動的配列を代入することはできない| 7.6 | Verilator 5.052 |規格違反の設計|
-| [`test_illegal_fixed_array_assignment_element_count`](../../tests/ch7/test_illegal_fixed_array_assignment_element_count.sv) |固定サイズの unpacked 配列に代入るには 同じ数の要素を持つソースが必要です| 7.6 | Verilator 5.052 |規格違反の設計|
-| [`test_illegal_fixed_array_element_type_not_equivalent`](../../tests/ch7/test_illegal_fixed_array_element_type_not_equivalent.sv) |これは、unpacked 配列が、それらの要素タイプが等価であればのみ代入互換性を持つことを意味します。byte 要素は int 配列に移動できません| 7.6 | Verilator 5.052 |規格違反の設計|
+| [`test_illegal_fixed_array_assignment_element_count`](../../tests/ch7/test_illegal_fixed_array_assignment_element_count.sv) |固定サイズの unpacked 配列に代入するには 同じ数の要素を持つソースが必要です| 7.6 | Verilator 5.052 |規格違反の設計|
+| [`test_illegal_fixed_array_element_type_not_equivalent`](../../tests/ch7/test_illegal_fixed_array_element_type_not_equivalent.sv) |unpacked 配列が、それらの要素タイプが等価であればのみ代入互換性を持つ。byte 要素は int 配列に移動できません| 7.6 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_fixed_array_from_associative_array`](../../tests/ch7/test_illegal_fixed_array_from_associative_array.sv) |連想配列は 連想配列とのみ 代入が互換性があります固定サイズの配列に割り当てられない| 7.6 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_queue_element_type_not_equivalent`](../../tests/ch7/test_illegal_queue_element_type_not_equivalent.sv) |要素のタイプが等価であれば、キューは他の配列との代入が互換性があります。shortint 要素は int キューに移動できません| 7.6 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_slice_assignment_element_count`](../../tests/ch7/test_illegal_slice_assignment_element_count.sv) |unpacked 配列のスライスに代入るには、スライスと同じ要素数のソースが必要です。| 7.6 7.4.5 | Verilator 5.052 |規格違反の設計|
+| [`test_illegal_slice_assignment_element_count`](../../tests/ch7/test_illegal_slice_assignment_element_count.sv) |unpacked 配列のスライスに代入するには、スライスと同じ要素数のソースが必要です。| 7.6 7.4.5 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_slice_element_type_not_equivalent`](../../tests/ch7/test_illegal_slice_element_type_not_equivalent.sv) |固定サイズの配列のスライスは 元素タイプが等しいときにのみ 他の配列と代入が互換性があります| 7.6 |規格のみ|規格違反の設計|
 | [`test_illegal_unpacked_array_from_packed_array`](../../tests/ch7/test_illegal_unpacked_array_from_packed_array.sv) |明示的なキャストなしに packed 配列を直接 unpacked 配列に割り当てることはできません| 7.6 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_multidimensional_net_slice_drives_only_selected_rows`](../../tests/ch7/test_multidimensional_net_slice_drives_only_selected_rows.sv) |多次元ネット配列は隣の行を駆動せず、範囲の異なる配列スライスから選んだ行をコピーする| 7.6 7.4.6 6.22.2 |規格のみ| x/z |
@@ -272,12 +272,12 @@
 | [`test_assoc_key`](../../tests/ch7/test_assoc_key.sv) |連想配列キーテスト| 7.8 | Verilator 5.052 ||
 | [`test_assoc_ops`](../../tests/ch7/test_assoc_ops.sv) |連想配列演算テスト| 7.8 7.9 | Verilator 5.052 ||
 | [`test_associative_array`](../../tests/ch7/test_associative_array.sv) |7.8 の関連付け行列| 7.8 7.9 | Verilator 5.052 ||
-| [`test_associative_array_copy_order_and_delete`](../../tests/ch7/test_associative_array_copy_order_and_delete.sv) |関連性配列は全体をコピーして比較し、 符号 int の順序でインデックスをエナミーし、 欠けているエントリに対して Table 7-1 値を返し、 1 つまたは全てのエントリを削除します。| 7.8 7.8.5 7.9.2 |規格のみ| x/z |
+| [`test_associative_array_copy_order_and_delete`](../../tests/ch7/test_associative_array_copy_order_and_delete.sv) |連想配列は全体をコピーして比較し、 符号 int の順序でインデックスをエナミーし、 欠けているエントリに対して Table 7-1 値を返し、 1 つまたは全てのエントリを削除します。| 7.8 7.8.5 7.9.2 |規格のみ| x/z |
 | [`test_associative_array_corner`](../../tests/ch7/test_associative_array_corner.sv) |種々のインデックスタイプでの連想配列演算をテスト| 7.8 7.9 7.8.1 7.8.3 | Verilator 5.052 ||
 | [`test_illegal_assoc_array_arithmetic_operand`](../../tests/ch7/test_illegal_assoc_array_arithmetic_operand.sv) |連想配列は、ほとんどの式で使う前に要素を選択しなければならない;連想配列全体を算術演算子 + のオペランドにすると違反である| 7.8 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_assoc_array_bitwise_operand`](../../tests/ch7/test_illegal_assoc_array_bitwise_operand.sv) |連想配列は、ほとんどの式で使う前に要素を選択しなければならない;連想配列全体をビット演算子 & のオペランドにすると違反である| 7.8 | Verilator 5.054 |規格違反の設計|
-| [`test_illegal_assoc_index_declares_enum`](../../tests/ch7/test_illegal_assoc_index_declares_enum.sv) |関連型配列のインデックスタイプは、自身で型を宣言できません。例えば、エナメル型は、| 7.8 |規格のみ|規格違反の設計|
-| [`test_illegal_assoc_index_declares_struct`](../../tests/ch7/test_illegal_assoc_index_declares_struct.sv) |関連型配列のインデックスタイプは、自分でタイプを宣言できません。例えば、packed構造タイプは、| 7.8 |規格のみ|規格違反の設計|
+| [`test_illegal_assoc_index_declares_enum`](../../tests/ch7/test_illegal_assoc_index_declares_enum.sv) |連想配列のインデックスタイプは、自身で型を宣言できません。例えば、エナメル型は、| 7.8 |規格のみ|規格違反の設計|
+| [`test_illegal_assoc_index_declares_struct`](../../tests/ch7/test_illegal_assoc_index_declares_struct.sv) |連想配列のインデックスタイプは、自分でタイプを宣言できません。例えば、packed構造タイプは、| 7.8 |規格のみ|規格違反の設計|
 | [`test_sv_assoc_array`](../../tests/ch7/test_sv_assoc_array.sv) |テスト: 連想配列: int map \[ string \], exists(), first(), next(), delete(), num()| 7.8 7.9 | Verilator 5.052 ||
 | [`test_value_assoc`](../../tests/ch7/test_value_assoc.sv) |連想配列値演算のテスト| 7.8 7.9 | Verilator 5.052 ||
 | [`test_assoc_wildcard_packed_key_order`](../../tests/ch7/test_assoc_wildcard_packed_key_order.sv) |bitストリームキャストでワイルドカード添字の符号なし数値順を確認する| 7.8.1 6.24.3 |規格のみ||
@@ -295,12 +295,12 @@
 | [`test_fork_updates_inherited_associative_array_with_class_key`](../../tests/ch7/test_fork_updates_inherited_associative_array_with_class_key.sv) |バックグラウンドで実行する分岐がクラスハンドルを添字にして継承した連想配列を更新する| 7.8.3 7.9 9.3.2 13.4.4 | Verilator 5.054 |出口コード|
 | [`test_illegal_class_index_with_other_class`](../../tests/ch7/test_illegal_class_index_with_other_class.sv) |クラスインデックスを持つ関連付け配列は、そのクラスまたは派生クラスのオブジェクトをインデックスとして取得します。関連のないクラスのオブジェクトが タイプチェックエラーです| 7.8.3 |規格のみ|規格違反の設計|
 | [`test_assoc_integral_index_cast_context`](../../tests/ch7/test_assoc_integral_index_cast_context.sv) |型付けされた索引は算術的な切り離しの前にキャスト幅と符号コンテキストを適用します| 7.8.4 |規格のみ|出口コード|
-| [`test_assoc_signed_and_unsigned_key_order`](../../tests/ch7/test_assoc_signed_and_unsigned_key_order.sv) |同じ高 bit キーパターンは異なる符号付きと無符号のトラヴァース順序を持つ| 7.8.4 |規格のみ|出口コード|
+| [`test_assoc_signed_and_unsigned_key_order`](../../tests/ch7/test_assoc_signed_and_unsigned_key_order.sv) |同じ高 bit キーパターンは異なる符号付きと符号なしのトラヴァース順序を持つ| 7.8.4 |規格のみ|出口コード|
 | [`test_assoc_signed_boundary_order`](../../tests/ch7/test_assoc_signed_boundary_order.sv) |符号付き整数連想鍵はゼロを通って符号付き数値順序で反復する| 7.8.4 |規格のみ||
 | [`test_assoc_signed_invalid_keys_return_user_default`](../../tests/ch7/test_assoc_signed_invalid_keys_return_user_default.sv) |不定ビットを含む符号付き整数キーでユーザー既定値を返し、有効な符号付きキーの要素を保持する。| 7.8.4 7.8.6 7.9.11 |規格のみ| x/z |
 | [`test_associative_array_edge_cases`](../../tests/ch7/test_associative_array_edge_cases.sv) |結合型配列エッジケース| 7.8.4 7.9 | Verilator 5.052 ||
-| [`test_illegal_integral_index_with_real`](../../tests/ch7/test_illegal_integral_index_with_real.sv) |整数インデックスを持つ連想配列のインデックス表現は index 型にキャストされますが real からの暗黙的なキャストは違法です| 7.8.4 |規格のみ|規格違反の設計|
-| [`test_illegal_integral_index_with_shortreal`](../../tests/ch7/test_illegal_integral_index_with_shortreal.sv) |整数インデックスを持つ連想配列のインデックス表現はインデックスタイプにキャストされますが、 shortreal からの暗黙的なキャストは違法です。| 7.8.4 |規格のみ|規格違反の設計|
+| [`test_illegal_integral_index_with_real`](../../tests/ch7/test_illegal_integral_index_with_real.sv) |整数インデックスを持つ連想配列のインデックス式は index 型にキャストされますが real からの暗黙的なキャストは規格違反です| 7.8.4 |規格のみ|規格違反の設計|
+| [`test_illegal_integral_index_with_shortreal`](../../tests/ch7/test_illegal_integral_index_with_shortreal.sv) |整数インデックスを持つ連想配列のインデックス式はインデックスタイプにキャストされますが、 shortreal からの暗黙的なキャストは規格違反です。| 7.8.4 |規格のみ|規格違反の設計|
 | [`test_assoc_composite_empty_null_key_order`](../../tests/ch7/test_assoc_composite_empty_null_key_order.sv) |空の文字列と複合キーのヌルハンドルは安定な順序で有効です| 7.8.5 | Verilator 5.052 |出口コード|
 | [`test_assoc_foreach_struct_key`](../../tests/ch7/test_assoc_foreach_struct_key.sv) |構造キーを用いた連想配列 foreach をテスト| 7.8.5 12.7.3 | Verilator 5.052 ||
 | [`test_assoc_invalid_keys_with_unknown_dynamic_array_elements`](../../tests/ch7/test_assoc_invalid_keys_with_unknown_dynamic_array_elements.sv) |連想キーに入れ子になった動的配列の要素に不定ビットがあるとき、既存要素を特定したり新しく要素を作ったりしないことを検査する。| 7.8.5 7.8.6 7.9.3 |規格のみ| x/z |
@@ -309,9 +309,9 @@
 | [`test_associative_event_key_identity`](../../tests/ch7/test_associative_event_key_identity.sv) |イベントの同一性を比較し、同じイベントハンドルを連想配列のインデックスに使う| 7.8.5 11.4.5 15.5.1 |規格のみ||
 | [`test_associative_key_uses_queue_and_string_values_structurally`](../../tests/ch7/test_associative_key_uses_queue_and_string_values_structurally.sv) |ユーザー定義の連想配列キーが可変長キューと文字列の内容を比較する| 7.8.5 7.10 11.4.5 |規格のみ||
 | [`test_associative_queue_keys_are_copied_and_compared_by_contents`](../../tests/ch7/test_associative_queue_keys_are_copied_and_compared_by_contents.sv) |挿入後に元のキューを変更しても連想配列に保存した添字は独立している| 7.8.5 |規格のみ||
-| [`test_illegal_assoc_real_member_key`](../../tests/ch7/test_illegal_assoc_real_member_key.sv) |連想配列の添字型は、realメンバーを含められない| 7.8.5 |規格のみ|規格違反の設計|
+| [`test_illegal_assoc_real_member_key`](../../tests/ch7/test_illegal_assoc_real_member_key.sv) |連想配列の添字型は、realメンバを含められない| 7.8.5 |規格のみ|規格違反の設計|
 | [`test_illegal_assoc_shortreal_index`](../../tests/ch7/test_illegal_assoc_shortreal_index.sv) |ashortreal は連想配列のインデックスタイプではありません| 7.8.5 |規格のみ|規格違反の設計|
-| [`test_illegal_assoc_union_real_key`](../../tests/ch7/test_illegal_assoc_union_real_key.sv) |連想配列の添字型を、realメンバーを含むunpacked共用体にはできない| 7.8.5 |規格のみ|規格違反の設計|
+| [`test_illegal_assoc_union_real_key`](../../tests/ch7/test_illegal_assoc_union_real_key.sv) |連想配列の添字型を、realメンバを含むunpacked共用体にはできない| 7.8.5 |規格のみ|規格違反の設計|
 | [`test_illegal_associative_index_contains_nested_real`](../../tests/ch7/test_illegal_associative_index_contains_nested_real.sv) |連想配列キーの入れ子の unpacked 構造体に real を含めることはできない| 7.8.5 |規格のみ|規格違反の設計|
 | [`test_illegal_associative_queue_key_of_shortreal`](../../tests/ch7/test_illegal_associative_queue_key_of_shortreal.sv) |要素が単精度実数のキューは連想配列の添字型に使えない| 7.8.5 |規格のみ|規格違反の設計|
 | [`test_assoc_array_unknown_index`](../../tests/ch7/test_assoc_array_unknown_index.sv) |x または z ビットのインデックスは連想配列に対して無効です。read は要素のデフォルトタイプを返し、write は何もしません。| 7.8.6 7.4.5 |規格のみ| x/z |
@@ -320,9 +320,9 @@
 | [`test_assoc_missing_read_reports_diagnostic`](../../tests/ch7/test_assoc_missing_read_reports_diagnostic.sv) |読み取りが欠けた場合、警告と割り当てなしで四つの状態のデフォルトを返します。| 7.8.6 7.4.5 7.9.11 |規格のみ|出口コード x/z|
 | [`test_assoc_missing_read_warning_and_index`](../../tests/ch7/test_assoc_missing_read_warning_and_index.sv) |欠けている連想読みと無効な x/z 指標が存在しない値を読み込み、エントリを追加せず、警告を出力します| 7.8.6 |規格のみ| x/z |
 | [`test_assoc_unknown_write_does_not_allocate`](../../tests/ch7/test_assoc_unknown_write_does_not_allocate.sv) |未知の連想鍵を通して書き込むと、要素を作成することも、既知のエントリを破壊することもありません。| 7.8.6 7.8.4 |規格のみ| x/z |
-| [`test_assoc_allocate_on_write`](../../tests/ch7/test_assoc_allocate_on_write.sv) |存在しない連想配列要素は、参照によって割り当てられたり渡されたときに割り当てられ、インクリメントまたはメンバー書き込みは、最初にデフォルトまたは初期値で割り当てられる。| 7.8.7 7.9.11 7.9.1 13.5.2 7.8 |規格のみ||
-| [`test_assoc_allocate_on_write_types`](../../tests/ch7/test_assoc_allocate_on_write_types.sv) |存在しない関連性配列要素に書き込むときは、 まず、要素タイプのデフォルトまたは初期値またはネストされた配列を、 増分、メンバー書き込み、文字列連結、ref 引数に割り当てます。| 7.8.7 7.9.1 13.5.2 | Verilator 5.052 ||
-| [`test_assoc_read_modify_defaults_without_ref`](../../tests/ch7/test_assoc_read_modify_defaults_without_ref.sv) |読み込み-修正-書き込みは ref サポートなしでユーザとタイプのデフォルトを使用します| 7.8.7 | Verilator 5.052 |出口コード|
+| [`test_assoc_allocate_on_write`](../../tests/ch7/test_assoc_allocate_on_write.sv) |存在しない連想配列要素は、参照によって割り当てられたり渡されたときに割り当てられ、インクリメントまたはメンバ書き込みは、最初にデフォルトまたは初期値で割り当てられる。| 7.8.7 7.9.11 7.9.1 13.5.2 7.8 |規格のみ||
+| [`test_assoc_allocate_on_write_types`](../../tests/ch7/test_assoc_allocate_on_write_types.sv) |存在しない連想配列要素に書き込むときは、 まず、要素タイプのデフォルトまたは初期値またはネストされた配列を、 増分、メンバ書き込み、文字列連結、ref 引数に割り当てます。| 7.8.7 7.9.1 13.5.2 | Verilator 5.052 ||
+| [`test_assoc_read_modify_defaults_without_ref`](../../tests/ch7/test_assoc_read_modify_defaults_without_ref.sv) |読み込み-修正-書き込みは ref サポートなしでユーザーとタイプのデフォルトを使用します| 7.8.7 | Verilator 5.052 |出口コード|
 | [`test_assoc_ref_allocates_before_callee_write`](../../tests/ch7/test_assoc_ref_allocates_before_callee_write.sv) |未知の ref actual は、書き込みをしない呼び出し先の前に割り当てられます。| 7.8.7 7.8 13.5.2 |規格のみ|出口コード|
 | [`test_associative_matrix_member_missing_update`](../../tests/ch7/test_associative_matrix_member_missing_update.sv) |連想配列の未登録キーで構造体の行列の1要素を増やすと既定値から更新される| 7.8.7 7.2.2 7.9.3 11.4.2 |規格のみ||
 | [`test_associative_matrix_row_ref_missing_key`](../../tests/ch7/test_associative_matrix_row_ref_missing_key.sv) |連想配列の未登録キーで行全体を参照渡しすると要素が作られ、別キーを変更しても参照が保たれる| 7.8.7 7.9.11 13.5.2 7.9.3 |規格のみ||
@@ -331,11 +331,11 @@
 | [`test_assoc_array_ops_2`](../../tests/ch7/test_assoc_array_ops_2.sv) |テスト: 連想配列が存在します。first, last, next, prev, delete 操作| 7.9 7.9.3 7.9.4 7.9.5 7.9.6 | Verilator 5.052 ||
 | [`test_assoc_method_edge_cases`](../../tests/ch7/test_assoc_method_edge_cases.sv) |連想配列法のエッジケース| 7.9 | Verilator 5.052 ||
 | [`test_assoc_count_expression_types`](../../tests/ch7/test_assoc_count_expression_types.sv) |計数法のタイプはトラヴァスル法のサポートに関係なくチェックされる| 7.9.1 20.6.1 20.6.2 | Verilator 5.052 |出口コード|
-| [`test_assoc_method_expression_types`](../../tests/ch7/test_assoc_method_expression_types.sv) |結合メソッド表現のタイプは int であり、状態は正確な整数である。| 7.9.1 7.9.3 7.9.4 7.9.5 7.9.6 7.9.7 20.6.1 20.6.2 |規格のみ|出口コード|
+| [`test_assoc_method_expression_types`](../../tests/ch7/test_assoc_method_expression_types.sv) |結合メソッド式のタイプは int であり、状態は正確な整数である。| 7.9.1 7.9.3 7.9.4 7.9.5 7.9.6 7.9.7 20.6.1 20.6.2 |規格のみ|出口コード|
 | [`test_assoc_num`](../../tests/ch7/test_assoc_num.sv) |テスト: 連想配列数法| 7.9.1 | Verilator 5.052 ||
 | [`test_assoc_delete`](../../tests/ch7/test_assoc_delete.sv) |テスト連想配列 delete| 7.9.2 | Verilator 5.052 ||
 | [`test_assoc_delete_2`](../../tests/ch7/test_assoc_delete_2.sv) |テスト: 連想配列削除法| 7.9.2 | Verilator 5.052 ||
-| [`test_assoc_delete_index_argument_forms`](../../tests/ch7/test_assoc_delete_index_argument_forms.sv) |関連性配列メソッド delete は、入力のオプション引数が配列のインデックスタイプを持つボイド関数です。 つまり、文字列、変換整数、クラスハンドルキーを取得し、引数がないとすべてのエントリを削除します。| 7.9.2 | Verilator 5.052 ||
+| [`test_assoc_delete_index_argument_forms`](../../tests/ch7/test_assoc_delete_index_argument_forms.sv) |連想配列メソッド delete は、入力のオプション引数が配列のインデックスタイプを持つvoid関数です。 つまり、文字列、変換整数、クラスハンドルキーを取得し、引数がないとすべてのエントリを削除します。| 7.9.2 | Verilator 5.052 ||
 | [`test_illegal_assoc_delete_all_result_as_value`](../../tests/ch7/test_illegal_assoc_delete_all_result_as_value.sv) |連想配列のメソッド delete() は添字なしで呼んでも void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.9.2 |規格のみ|規格違反の設計|
 | [`test_illegal_assoc_delete_index_result_as_value`](../../tests/ch7/test_illegal_assoc_delete_index_result_as_value.sv) |連想配列のメソッド delete() は添字を与えても void を返すので、その呼び出しを値として使えない;その結果を代入すると違反である| 7.9.2 |規格のみ|規格違反の設計|
 | [`test_assoc_exists`](../../tests/ch7/test_assoc_exists.sv) |テスト連想配列が存在します| 7.9.3 | Verilator 5.052 ||
@@ -345,23 +345,23 @@
 | [`test_assoc_first`](../../tests/ch7/test_assoc_first.sv) |連想配列を先にテスト| 7.9.4 | Verilator 5.052 ||
 | [`test_assoc_first_2`](../../tests/ch7/test_assoc_first_2.sv) |テスト: 連想配列第一法| 7.9.4 | Verilator 5.052 ||
 | [`test_assoc_next`](../../tests/ch7/test_assoc_next.sv) |次の連想配列をテスト| 7.9.4 7.9.6 | Verilator 5.052 ||
-| [`test_illegal_assoc_first_argument_type`](../../tests/ch7/test_illegal_assoc_first_argument_type.sv) |関連性配列トラヴァースメソッド first() の引数は配列のインデックスタイプと相容れなければなりません。文字列のインデックスの実変数はエラーです| 7.9.4 7.9.8 |規格のみ|規格違反の設計|
-| [`test_illegal_wildcard_array_first`](../../tests/ch7/test_illegal_wildcard_array_first.sv) |ワードカードインデックス型の連想配列に対しては first() のトラヴァースメソッドは許可されていません| 7.9.4 | Verilator 5.052 |規格違反の設計|
-| [`test_assoc_last`](../../tests/ch7/test_assoc_last.sv) |結合配列をテスト| 7.9.5 | Verilator 5.052 ||
+| [`test_illegal_assoc_first_argument_type`](../../tests/ch7/test_illegal_assoc_first_argument_type.sv) |連想配列トラヴァースメソッド first() の引数は配列のインデックスタイプと相容れなければなりません。文字列のインデックスの実変数はエラーです| 7.9.4 7.9.8 |規格のみ|規格違反の設計|
+| [`test_illegal_wildcard_array_first`](../../tests/ch7/test_illegal_wildcard_array_first.sv) |ワイルドカードインデックス型の連想配列に対しては first() のトラヴァースメソッドは許可されていません| 7.9.4 | Verilator 5.052 |規格違反の設計|
+| [`test_assoc_last`](../../tests/ch7/test_assoc_last.sv) |連想配列をテスト| 7.9.5 | Verilator 5.052 ||
 | [`test_assoc_last_2`](../../tests/ch7/test_assoc_last_2.sv) |テスト: 連想配列最後のメソッド| 7.9.5 | Verilator 5.052 ||
 | [`test_assoc_prev`](../../tests/ch7/test_assoc_prev.sv) |テスト連想配列 prev| 7.9.5 7.9.7 | Verilator 5.052 ||
-| [`test_illegal_assoc_last_argument_type`](../../tests/ch7/test_illegal_assoc_last_argument_type.sv) |関連性配列トラヴァースメソッド last() の引数は配列のインデックスタイプと相容れなければなりません。文字列のインデックスの実変数はエラーです| 7.9.5 7.9.8 |規格のみ|規格違反の設計|
+| [`test_illegal_assoc_last_argument_type`](../../tests/ch7/test_illegal_assoc_last_argument_type.sv) |連想配列トラヴァースメソッド last() の引数は配列のインデックスタイプと相容れなければなりません。文字列のインデックスの実変数はエラーです| 7.9.5 7.9.8 |規格のみ|規格違反の設計|
 | [`test_illegal_wildcard_array_last`](../../tests/ch7/test_illegal_wildcard_array_last.sv) |ワイルドカード添字型の連想配列では、走査メソッドlast()を使用できない| 7.9.5 | Verilator 5.052 |規格違反の設計|
 | [`test_assoc_array_iter_minimal`](../../tests/ch7/test_assoc_array_iter_minimal.sv) |連想配列 minimal: first/next/last/num/size| 7.9.6 7.9.4 7.9.5 | Verilator 5.052 ||
 | [`test_assoc_next_2`](../../tests/ch7/test_assoc_next_2.sv) |テスト: 連想配列次のメソッド| 7.9.6 7.9.4 | Verilator 5.052 ||
 | [`test_assoc_traversal_gaps_and_preserved_keys`](../../tests/ch7/test_assoc_traversal_gaps_and_preserved_keys.sv) |トラバーサルは欠けている入力キーを受け入れ、失敗時に引数を保持します。| 7.9.6 7.9.7 |規格のみ|出口コード|
-| [`test_illegal_assoc_next_argument_type`](../../tests/ch7/test_illegal_assoc_next_argument_type.sv) |次の関連性配列トラヴァースメソッドの引数は配列のインデックスタイプと相容れます。文字列のインデックスの実変数はエラーです| 7.9.6 7.9.8 |規格のみ|規格違反の設計|
-| [`test_illegal_wildcard_array_next`](../../tests/ch7/test_illegal_wildcard_array_next.sv) |ワードカードインデックス型の連想配列に対しては、次の()のトラヴァースメソッドは許可されていません。| 7.9.6 | Verilator 5.052 |規格違反の設計|
+| [`test_illegal_assoc_next_argument_type`](../../tests/ch7/test_illegal_assoc_next_argument_type.sv) |次の連想配列トラヴァースメソッドの引数は配列のインデックスタイプと相容れます。文字列のインデックスの実変数はエラーです| 7.9.6 7.9.8 |規格のみ|規格違反の設計|
+| [`test_illegal_wildcard_array_next`](../../tests/ch7/test_illegal_wildcard_array_next.sv) |ワイルドカードインデックス型の連想配列に対しては、次の()のトラヴァースメソッドは許可されていません。| 7.9.6 | Verilator 5.052 |規格違反の設計|
 | [`test_assoc_prev_2`](../../tests/ch7/test_assoc_prev_2.sv) |テスト: 連想配列 prev メソッド| 7.9.7 7.9.5 | Verilator 5.052 ||
-| [`test_illegal_assoc_prev_argument_type`](../../tests/ch7/test_illegal_assoc_prev_argument_type.sv) |関連性配列トラヴァースメソッド prev() の引数は配列のインデックスタイプと相容れなければなりません。文字列のインデックスの実変数はエラーです| 7.9.7 7.9.8 |規格のみ|規格違反の設計|
+| [`test_illegal_assoc_prev_argument_type`](../../tests/ch7/test_illegal_assoc_prev_argument_type.sv) |連想配列トラヴァースメソッド prev() の引数は配列のインデックスタイプと相容れなければなりません。文字列のインデックスの実変数はエラーです| 7.9.7 7.9.8 |規格のみ|規格違反の設計|
 | [`test_illegal_wildcard_array_prev`](../../tests/ch7/test_illegal_wildcard_array_prev.sv) |ワイルドカード添字型の連想配列では、走査メソッドprev()を使用できない| 7.9.7 | Verilator 5.052 |規格違反の設計|
 | [`test_assoc_narrow_prev_next_overflow`](../../tests/ch7/test_assoc_narrow_prev_next_overflow.sv) |発見されたキーが狭い出力インデックスに合わないときは次回と前回の報告を切り取りします| 7.9.8 7.9.6 7.9.7 |規格のみ||
-| [`test_assoc_traversal_narrow_index`](../../tests/ch7/test_assoc_traversal_narrow_index.sv) |-1 を返し，キーの低ビットを保持する。| 7.9.8 7.9.4 7.9.5 |規格のみ||
+| [`test_assoc_traversal_narrow_index`](../../tests/ch7/test_assoc_traversal_narrow_index.sv) |-1 を返し、キーの低ビットを保持する。| 7.9.8 7.9.4 7.9.5 |規格のみ||
 | [`test_assoc_assignment_clears_and_detaches`](../../tests/ch7/test_assoc_assignment_clears_and_detaches.sv) |連想配列への代入は格納先の古いキーを除去し、値渡しは独立したローカルコピーを生成する| 7.9.9 7.9.10 | Verilator 5.052 ||
 | [`test_assoc_assignment_copies_every_entry`](../../tests/ch7/test_assoc_assignment_copies_every_entry.sv) |全ての代入は古いエントリを削除し、すべてのスカラー値を独立にコピーします| 7.9.9 | Verilator 5.052 |出口コード|
 | [`test_illegal_assoc_assign_different_index_type`](../../tests/ch7/test_illegal_assoc_assign_different_index_type.sv) |関連付け配列は同じインデックスタイプの関連付け配置にのみ割り当てられます。int でインデックスされたターゲットに対する文字列でインデックスされたソースはエラーです| 7.9.9 |規格のみ|規格違反の設計|
@@ -370,13 +370,13 @@
 | [`test_illegal_assoc_argument_different_index_type`](../../tests/ch7/test_illegal_assoc_argument_different_index_type.sv) |連想配列を渡せるのは、添字型が同じ連想配列の仮引数だけである| 7.9.10 |規格のみ|規格違反の設計|
 | [`test_illegal_assoc_to_dynamic_array_argument`](../../tests/ch7/test_illegal_assoc_to_dynamic_array_argument.sv) |連想配列は、動的配列など他の種類の配列の仮引数には渡せない| 7.9.10 |規格のみ|規格違反の設計|
 | [`test_illegal_dynamic_array_to_assoc_argument`](../../tests/ch7/test_illegal_dynamic_array_to_assoc_argument.sv) |動的配列など別の種類の配列は、連想配列の仮引数には渡せない| 7.9.10 |規格のみ|規格違反の設計|
-| [`test_assoc_array_literal_default`](../../tests/ch7/test_assoc_array_literal_default.sv) |関連性配列リテラルのデフォルト値と全体の関連性配列の代入| 7.9.11 7.9.9 7.9.1 | Verilator 5.052 ||
+| [`test_assoc_array_literal_default`](../../tests/ch7/test_assoc_array_literal_default.sv) |連想配列リテラルのデフォルト値と全体の連想配列の代入| 7.9.11 7.9.9 7.9.1 | Verilator 5.052 ||
 | [`test_assign_queue`](../../tests/ch7/test_assign_queue.sv) |キュー代入のテスト| 7.10 7.10.2 | Icarus Verilog 13.0 ||
 | [`test_builtin_methods_mixed`](../../tests/ch7/test_builtin_methods_mixed.sv) |キュー、動的配列、連想配列、文字列の内蔵メソッド| 7.10 7.5 7.9 6.16 | Verilator 5.052 ||
 | [`test_comb_queue_ops`](../../tests/ch7/test_comb_queue_ops.sv) |キュー操作| 7.10 | Icarus Verilog 13.0 ||
 | [`test_container_assign_pattern`](../../tests/ch7/test_container_assign_pattern.sv) |コンテナ代入パターンと型変換| 7.10 7.10.4 10.9.1 7.5.1 | Icarus Verilog 13.0 ||
-| [`test_illegal_queue_bound_negative`](../../tests/ch7/test_illegal_queue_bound_negative.sv) |右端は正の数 integer でなければなりません。負の限界は違法です| 7.10 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_queue_bound_zero`](../../tests/ch7/test_illegal_queue_bound_zero.sv) |右端は正の数 integer でなければなりません。ゼロは違法だ| 7.10 |規格のみ|規格違反の設計|
+| [`test_illegal_queue_bound_negative`](../../tests/ch7/test_illegal_queue_bound_negative.sv) |右端は正の数 integer でなければなりません。負の限界は規格違反です| 7.10 | Icarus Verilog 13.0 |規格違反の設計|
+| [`test_illegal_queue_bound_zero`](../../tests/ch7/test_illegal_queue_bound_zero.sv) |右端は正の数 integer でなければなりません。ゼロは規格違反だ| 7.10 |規格のみ|規格違反の設計|
 | [`test_queue_assign`](../../tests/ch7/test_queue_assign.sv) |テスト: キュー要素代入| 7.10 7.10.2 | Verilator 5.052 ||
 | [`test_queue_basic`](../../tests/ch7/test_queue_basic.sv) |キューの基本的なテスト| 7.10 7.10.2 | Icarus Verilog 13.0 ||
 | [`test_queue_basic_edge_cases`](../../tests/ch7/test_queue_basic_edge_cases.sv) |キュー基本エッジケース| 7.10 7.10.2 | Icarus Verilog 13.0 ||
@@ -404,10 +404,10 @@
 | [`test_sv_queue`](../../tests/ch7/test_sv_queue.sv) |キュー: push, pop, insert, delete と $ のインデックス| 7.10 7.10.2 | Icarus Verilog 13.0 ||
 | [`test_value_queue_ops`](../../tests/ch7/test_value_queue_ops.sv) |キュー値操作のテスト| 7.10 7.10.2 | Verilator 5.052 ||
 | [`test_queue_all_methods`](../../tests/ch7/test_queue_all_methods.sv) |引数なしでインデックスに push_back, push_front, insert, pop_front, pop_back, delete をサポートします| 7.10.1 | Icarus Verilog 13.0 ||
-| [`test_queue_dollar_primary_in_selects`](../../tests/ch7/test_queue_dollar_primary_in_selects.sv) |読み書きのためのエレメントセレクト、$-1 のような表現、スライス、他のキューのインデックスにネストされた select の場合、キューの select の $ プライマリは、そのキューの最後のインデックスを表します。| 7.10.1 7.10 A.8.4 A.10 | Verilator 5.052 ||
+| [`test_queue_dollar_primary_in_selects`](../../tests/ch7/test_queue_dollar_primary_in_selects.sv) |読み書きのためのエレメントセレクト、$-1 のような式、スライス、他のキューのインデックスにネストされた select の場合、キューの select の $ プライマリは、そのキューの最後のインデックスを表します。| 7.10.1 7.10 A.8.4 A.10 | Verilator 5.052 ||
 | [`test_queue_invalid_index_read_defaults`](../../tests/ch7/test_queue_invalid_index_read_defaults.sv) |0未満、$より大きい、またはxかzのbitを含む添字でキューを読み取ると、要素型の存在しないエントリの値を返す。intでは0、logicではx、stringでは空文字列となる。| 7.10.1 7.4.5 | Icarus Verilog 13.0 | x/z |
 | [`test_queue_invalid_index_write_ignored_warning`](../../tests/ch7/test_queue_invalid_index_write_ignored_warning.sv) |0以下、+1以上、xまたはzがbitのキューへの書き込みは無視され、ランタイム警告が出ます。\[から+1 \]までのキューへの 書き込みはエレメントを追加します。| 7.10.1 | Icarus Verilog 13.0 |出口コード x/z|
-| [`test_queue_slice_bounds_clip_and_empty`](../../tests/ch7/test_queue_slice_bounds_clip_and_empty.sv) |クエーシングスライス Q \[ a:b \] は可変境界を持ち、a を 0 から 0 まで、b を $ から $ までクリップし、a \> b または a 境界が x または z bit を持つとき空であり、Q \[ n:n \] は Q \[ n \] だけを持ち、または n が範囲外のとき空です。| 7.10.1 |規格のみ| x/z |
+| [`test_queue_slice_bounds_clip_and_empty`](../../tests/ch7/test_queue_slice_bounds_clip_and_empty.sv) |キュースライス Q \[ a:b \] は可変境界を持ち、a を 0 から 0 まで、b を $ から $ までクリップし、a \> b または a 境界が x または z bit を持つとき空であり、Q \[ n:n \] は Q \[ n \] だけを持ち、または n が範囲外のとき空です。| 7.10.1 |規格のみ| x/z |
 | [`test_queue_write_at_size_appends`](../../tests/ch7/test_queue_write_at_size_appends.sv) |index size() でキュー要素を書き込むと、それを追加します。それ以上は何もしません。| 7.10.1 7.4.5 | Icarus Verilog 13.0 ||
 | [`test_edge_queue_assoc`](../../tests/ch7/test_edge_queue_assoc.sv) |文字列キーを使って push/pop と連想配列 first(), delete(), exists() をキューに追加します。| 7.10.2 7.9.4 7.9.2 7.9.3 7.8.2 | Verilator 5.052 ||
 | [`test_member_queue`](../../tests/ch7/test_member_queue.sv) |int 、 byte 、 文字列キューのキューメソッド| 7.10.2 | Icarus Verilog 13.0 ||
@@ -443,10 +443,10 @@
 | [`test_queue_whole_array_member_ref`](../../tests/ch7/test_queue_whole_array_member_ref.sv) |配列メンバー全体の参照はキュー内の位置が二度変わっても存続する要素を指す| 7.10.3 13.5.2 7.10.2.6 7.10.2.3 | Verilator 5.054 ||
 | [`test_queue_refs_outdated_by_bounded_push_and_assignment`](../../tests/ch7/test_queue_refs_outdated_by_bounded_push_and_assignment.sv) |と同じ値を与えるキュー代入は、 push_back は古い要素へのすべてのリファレンスを過去にするが、 push_back はそれらを保持し、 push_front はフルボウンデッドキューでは、最後に削除された要素へのリファレンスのみを過去にします。| 7.10.4 7.10.3 13.5.2 | Verilator 5.052 ||
 | [`test_bounded_queue_assign_discards_beyond_bound`](../../tests/ch7/test_bounded_queue_assign_discards_beyond_bound.sv) |制限されたキューにより長いキュー値を割り当てると、エレメントは制限値まで保持され、それを超えるエレメントは警告と共に削除されます。| 7.10.5 7.10 7.10.4 |規格のみ|出口コード|
-| [`test_bounded_queue_methods_discard_beyond_bound`](../../tests/ch7/test_bounded_queue_methods_discard_beyond_bound.sv) |push_back , push_front，\[，+1 \]の全ての有界キューに挿入と書き込みを行い，無限キューのように行い，警告を与えて，有界の上の要素をドラッグする。| 7.10.5 7.10 | Icarus Verilog 13.0 |出口コード|
-| [`test_array_and_class_method_call_forms`](../../tests/ch7/test_array_and_class_method_call_forms.sv) |一次式・this・superに対する、メソッド名の後に属性インスタンスを伴うメソッド呼出し、および識別子またはunique/and/or/xorで指定する配列操作メソッドの呼出しを確認します。括弧の有無、イテレータ引数、with句、呼出し後の選択も対象です。| 7.12 7.12.1 7.12.3 8.11 8.15 A.8.2 | Verilator 5.052 ||
+| [`test_bounded_queue_methods_discard_beyond_bound`](../../tests/ch7/test_bounded_queue_methods_discard_beyond_bound.sv) |push_back , push_front、\[、+1 \]の全ての有界キューに挿入と書き込みを行い、無限キューのように行い、警告を与えて、有界の上の要素をドラッグする。| 7.10.5 7.10 | Icarus Verilog 13.0 |出口コード|
+| [`test_array_and_class_method_call_forms`](../../tests/ch7/test_array_and_class_method_call_forms.sv) |一次式・this・superに対する、メソッド名の後に属性インスタンスを伴うメソッド呼出し、および識別子またはunique/and/or/xorで指定する配列操作メソッドの呼出しを確認します。括弧の有無、反復子引数、with句、呼出し後の選択も対象です。| 7.12 7.12.1 7.12.3 8.11 8.15 A.8.2 | Verilator 5.052 ||
 | [`test_array_method_corner`](../../tests/ch7/test_array_method_corner.sv) |検査検索、ソート、和、min、max、ユニークな方法| 7.12 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
-| [`test_array_method_index_argument`](../../tests/ch7/test_array_method_index_argument.sv) |次の例では，このメソッドを用いて，インデックスを指定した要素を指定する。| 7.12 7.12.4 7.12.1 |規格のみ||
+| [`test_array_method_index_argument`](../../tests/ch7/test_array_method_index_argument.sv) |次の例では、このメソッドを用いて、インデックスを指定した要素を指定する。| 7.12 7.12.4 7.12.1 |規格のみ||
 | [`test_array_method_index_argument_class_assoc_nested`](../../tests/ch7/test_array_method_index_argument_class_assoc_nested.sv) |添字の引数を使うと、`index`という名前のメソッドを持つクラスのハンドルのキューで、そのメソッドと位置の両方を使え、連想配列の名前を変えた添字のメソッドは符号付きのbyteのキーを返し、with式の中の入れ子の配列メソッドの呼出しは外側の反復子の名前を変えた添字を読む| 7.12 7.12.4 7.12.1 7.12.3 |規格のみ||
 | [`test_array_method_index_argument_without_iterator`](../../tests/ch7/test_array_method_index_argument_without_iterator.sv) |配列メソッドの呼出しは添字の引数だけを与えて反復子の名前を`item`のままにでき、名前を変えた添字のメソッドは位置指定・縮約・min・maxの呼出しで働き、添字のメソッドの次元の引数を取る| 7.12 7.12.4 7.12.1 7.12.3 |規格のみ||
 | [`test_array_method_iterator_index_names_and_selects`](../../tests/ch7/test_array_method_iterator_index_names_and_selects.sv) |index は index のメソッドの名前を変更します。 index() は int または 連想インデックスタイプを返します。 結果に対する select とメソッドは with 条項またはコールに従います。| 7.12 7.12.1 7.12.4 |規格のみ||
@@ -456,11 +456,11 @@
 | [`test_comb_queue_with_clause`](../../tests/ch7/test_comb_queue_with_clause.sv) |テスト: 'with' 条件を持つキューメソッド| 7.12 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
 | [`test_empty_unpacked_concatenation_constant_primary`](../../tests/ch7/test_empty_unpacked_concatenation_constant_primary.sv) |空の unpacked 連結を動的配列とキューの定数値として使用できる| 7.12 A.8.4 |規格のみ||
 | [`test_ieee1800_2023_array_method_corner`](../../tests/ch7/test_ieee1800_2023_array_method_corner.sv) |配列操作法| 7.12 7.12.1 7.12.2 7.12.3 7.10.2 7.9 | Verilator 5.052 ||
-| [`test_illegal_array_method_with_braces`](../../tests/ch7/test_illegal_array_method_with_braces.sv) |配列操作のwith条件は 表現を括弧に入れます括弧はrandomize() で使われますが| 7.12 | Verilator 5.052 |規格違反の設計|
+| [`test_illegal_array_method_with_braces`](../../tests/ch7/test_illegal_array_method_with_braces.sv) |配列操作のwith条件は 式を括弧に入れます括弧はrandomize() で使われますが| 7.12 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_iterator_argument_without_with`](../../tests/ch7/test_illegal_iterator_argument_without_with.sv) |配列メソッドは with 節なしでは反復子の名前を付けられません。| 7.12 7.12.3 |規格のみ|規格違反の設計|
 | [`test_illegal_sort_iterator_without_with`](../../tests/ch7/test_illegal_sort_iterator_without_with.sv) |配列メソッドの反復引数には with 節が必要です| 7.12 | Verilator 5.052 |規格違反の設計|
 | [`test_locator_with_side_effect_observation`](../../tests/ch7/test_locator_with_side_effect_observation.sv) |副作用のある with 式に対し、純粋な検索を対照にする| 7.12 | Verilator 5.054 ||
-| [`test_member_access_deep`](../../tests/ch7/test_member_access_deep.sv) |8.5 クラスメンバーアクセス| 7.12 8.5 | Verilator 5.052 ||
+| [`test_member_access_deep`](../../tests/ch7/test_member_access_deep.sv) |8.5 クラスメンバアクセス| 7.12 8.5 | Verilator 5.052 ||
 | [`test_array_find`](../../tests/ch7/test_array_find.sv) |7.12.1 の配列位置決めメソッド| 7.12.1 | Verilator 5.052 ||
 | [`test_array_find_2`](../../tests/ch7/test_array_find_2.sv) |テスト: 配列検索法| 7.12.1 | Verilator 5.052 ||
 | [`test_array_find_first`](../../tests/ch7/test_array_find_first.sv) |テスト: 配列 find_first 法| 7.12.1 | Verilator 5.052 ||
@@ -473,7 +473,7 @@
 | [`test_array_locator_methods_2`](../../tests/ch7/test_array_locator_methods_2.sv) |配列位置決め法のテスト| 7.12.1 | Verilator 5.052 ||
 | [`test_array_max`](../../tests/ch7/test_array_max.sv) |テスト配列マックスメソッド| 7.12.1 | Verilator 5.052 ||
 | [`test_array_method`](../../tests/ch7/test_array_method.sv) |固定サイズ int 配列の配列順序、位置指定子、ユニークメソッド| 7.12.1 7.12.2 | Verilator 5.052 ||
-| [`test_array_methods`](../../tests/ch7/test_array_methods.sv) |固定サイズ配列の配列順序化，位置決め，縮小法| 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
+| [`test_array_methods`](../../tests/ch7/test_array_methods.sv) |固定サイズ配列の配列順序化、位置決め、縮小法| 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
 | [`test_array_methods_edge_cases`](../../tests/ch7/test_array_methods_edge_cases.sv) |配列操作法のエッジケース| 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
 | [`test_array_min`](../../tests/ch7/test_array_min.sv) |配列の最小値をテスト| 7.12.1 | Verilator 5.052 ||
 | [`test_array_min_max`](../../tests/ch7/test_array_min_max.sv) |テスト配列 min/max 法| 7.12.1 | Verilator 5.052 ||
@@ -481,7 +481,7 @@
 | [`test_array_unique`](../../tests/ch7/test_array_unique.sv) |配列位置決めメソッド - unique()| 7.12.1 | Verilator 5.052 ||
 | [`test_array_unique_2`](../../tests/ch7/test_array_unique_2.sv) |配列ユニークメソッドのテスト| 7.12.1 | Verilator 5.052 ||
 | [`test_array_unique_methods`](../../tests/ch7/test_array_unique_methods.sv) |配列ユニークメソッド| 7.12.1 | Verilator 5.052 ||
-| [`test_comb_array_reduce_sort`](../../tests/ch7/test_comb_array_reduce_sort.sv) |テスト：配列縮小法（和／積／及び／または／xor），シャッフル，ソート，ユニーク| 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
+| [`test_comb_array_reduce_sort`](../../tests/ch7/test_comb_array_reduce_sort.sv) |テスト：配列縮小法（和／積／及び／または／xor）、シャッフル、ソート、ユニーク| 7.12.1 7.12.2 7.12.3 | Verilator 5.052 ||
 | [`test_comb_dynarray_find`](../../tests/ch7/test_comb_dynarray_find.sv) |テスト：動的配列のfind_first／find_lastと検索メソッド| 7.12.1 | Verilator 5.052 ||
 | [`test_comb_dynarray_locator`](../../tests/ch7/test_comb_dynarray_locator.sv) |テスト：動的配列の検索メソッド| 7.12.1 7.12.3 | Verilator 5.052 ||
 | [`test_illegal_find_first_index_without_with`](../../tests/ch7/test_illegal_find_first_index_without_with.sv) |配列位置決めメソッド find_first_index() の with 項は必須です| 7.12.1 | Verilator 5.052 |規格違反の設計|
@@ -491,18 +491,18 @@
 | [`test_illegal_find_last_without_with`](../../tests/ch7/test_illegal_find_last_without_with.sv) |配列位置決めメソッド find_last() の with 項は必須です| 7.12.1 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_find_without_with`](../../tests/ch7/test_illegal_find_without_with.sv) |配列位置決めメソッド find() の with 項は必須です| 7.12.1 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_max_without_with_struct_elements`](../../tests/ch7/test_illegal_max_without_with_struct_elements.sv) |関係演算子が要素型に定義されている場合にのみ max() の with 条項を省略できます。unpacked構造の配列はそれを必要とします| 7.12.1 |規格のみ|規格違反の設計|
-| [`test_illegal_min_with_struct_expression`](../../tests/ch7/test_illegal_min_with_struct_expression.sv) |関係演算子は、その表現のタイプに対して定義される必要があります。unpacked 構造表現はエラーです| 7.12.1 |規格のみ|規格違反の設計|
+| [`test_illegal_min_with_struct_expression`](../../tests/ch7/test_illegal_min_with_struct_expression.sv) |関係演算子は、その式のタイプに対して定義される必要があります。unpacked 構造式はエラーです| 7.12.1 |規格のみ|規格違反の設計|
 | [`test_illegal_min_without_with_struct_elements`](../../tests/ch7/test_illegal_min_without_with_struct_elements.sv) |関係演算子が要素型に定義されている場合にのみ min() の with 条項を省略できます。unpacked構造の配列はそれを必要とします| 7.12.1 |規格のみ|規格違反の設計|
 | [`test_illegal_unique_index_without_with_struct_elements`](../../tests/ch7/test_illegal_unique_index_without_with_struct_elements.sv) |unique_index() の with 条項は、関係演算子が要素タイプに定義されている場合のみ省略できます。unpacked構造の配列はそれを必要とします| 7.12.1 |規格のみ|規格違反の設計|
 | [`test_illegal_unique_without_with_struct_elements`](../../tests/ch7/test_illegal_unique_without_with_struct_elements.sv) |関係演算子が要素タイプに定義されている場合にのみ unique() の with 条項を省略できます。unpacked構造の配列はそれを必要とします| 7.12.1 |規格のみ|規格違反の設計|
 | [`test_illegal_wildcard_array_find_first_index`](../../tests/ch7/test_illegal_wildcard_array_find_first_index.sv) |ワイルドカード添字型の連想配列では、添字検索メソッドfind_first_index()を使用できない。| 7.12.1 7.8.1 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_wildcard_array_find_index`](../../tests/ch7/test_illegal_wildcard_array_find_index.sv) |ワイルドカード添字型の連想配列では、添字検索メソッドfind_index()を使用できない。| 7.12.1 7.8.1 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_wildcard_array_find_last_index`](../../tests/ch7/test_illegal_wildcard_array_find_last_index.sv) |ワイルドカード添字型の連想配列では、添字検索メソッドfind_last_index()を使用できない。| 7.12.1 7.8.1 | Verilator 5.052 |規格違反の設計|
-| [`test_member_array`](../../tests/ch7/test_member_array.sv) |テスト配列メソッドメンバーアクセス (.size,.findなど)| 7.12.1 7.12.3 7.5 7.10 | Verilator 5.052 ||
+| [`test_member_array`](../../tests/ch7/test_member_array.sv) |テスト配列メソッドメンバアクセス (.size,.findなど)| 7.12.1 7.12.3 7.5 7.10 | Verilator 5.052 ||
 | [`test_array_ordering`](../../tests/ch7/test_array_ordering.sv) |テスト配列順序付け法| 7.12.2 | Verilator 5.052 ||
 | [`test_array_ordering_methods`](../../tests/ch7/test_array_ordering_methods.sv) |配列操作法| 7.12.2 | Verilator 5.052 ||
 | [`test_array_ordering_methods_and_index_queries`](../../tests/ch7/test_array_ordering_methods_and_index_queries.sv) |unpacked 配列を宣言通りにソート、rsort、逆順に並べ替えます。反復インデックスは最も遅い次元を先に数えます。| 7.12.2 7.12.4 |規格のみ||
-| [`test_array_ordering_methods_with_and_iterator`](../../tests/ch7/test_array_ordering_methods_with_and_iterator.sv) |sort()・rsort()は、動的配列・固定配列・キューを、要素の値、またはitem・名前付きイテレータを使ったwith式で並べ替えます。reverse()は逆順にし、shuffle()は元の要素の置換になります。| 7.12.2 |規格のみ||
+| [`test_array_ordering_methods_with_and_iterator`](../../tests/ch7/test_array_ordering_methods_with_and_iterator.sv) |sort()・rsort()は、動的配列・固定配列・キューを、要素の値、またはitem・名前付き反復子を使ったwith式で並べ替えます。reverse()は逆順にし、shuffle()は元の要素の置換になります。| 7.12.2 |規格のみ||
 | [`test_array_reverse`](../../tests/ch7/test_array_reverse.sv) |配列の順序付けメソッド - reverse()| 7.12.2 | Verilator 5.052 ||
 | [`test_array_reverse_2`](../../tests/ch7/test_array_reverse_2.sv) |配列逆法のテスト| 7.12.2 | Verilator 5.052 ||
 | [`test_array_rsort`](../../tests/ch7/test_array_rsort.sv) |配列のソートメソッド - rsort()| 7.12.2 | Verilator 5.052 ||
@@ -516,13 +516,13 @@
 | [`test_illegal_reverse_result_as_value`](../../tests/ch7/test_illegal_reverse_result_as_value.sv) |配列の並べ替えメソッド reverse() は void を返すので、その呼び出しを値として使えない;その結果をキューに代入すると違反である| 7.12.2 |規格のみ|規格違反の設計|
 | [`test_illegal_reverse_with_clause`](../../tests/ch7/test_illegal_reverse_with_clause.sv) |配列の並べ替えメソッド reverse() に with 句を付けるとコンパイルエラーであり、同じ with 句を sort() に付けるのは合法である| 7.12.2 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_rsort_result_as_value`](../../tests/ch7/test_illegal_rsort_result_as_value.sv) |配列の並べ替えメソッド rsort() は void を返すので、その呼び出しを値として使えない;その結果をキューに代入すると違反である| 7.12.2 |規格のみ|規格違反の設計|
-| [`test_illegal_rsort_with_struct_expression`](../../tests/ch7/test_illegal_rsort_with_struct_expression.sv) |rsort() は with 条項がないときは要素のタイプに関係演算子を必要とし、あるときは with 表現のタイプに関係 演算子を必 要とします。構造型がunpackedの表現を持つ a はエラーである| 7.12.2 |規格のみ|規格違反の設計|
-| [`test_illegal_rsort_without_with`](../../tests/ch7/test_illegal_rsort_without_with.sv) |rsort() は with 条項がないときは要素のタイプに関係演算子を必要とし、あるときは with 表現のタイプに関係 演算子を必 要とします。構造要素のタイプが unpacked で with 条件がないと エラーになります| 7.12.2 |規格のみ|規格違反の設計|
+| [`test_illegal_rsort_with_struct_expression`](../../tests/ch7/test_illegal_rsort_with_struct_expression.sv) |rsort() は with 条項がないときは要素のタイプに関係演算子を必要とし、あるときは with 式のタイプに関係 演算子を必 要とします。構造型がunpackedの式を持つ a はエラーである| 7.12.2 |規格のみ|規格違反の設計|
+| [`test_illegal_rsort_without_with`](../../tests/ch7/test_illegal_rsort_without_with.sv) |rsort() は with 条項がないときは要素のタイプに関係演算子を必要とし、あるときは with 式のタイプに関係 演算子を必 要とします。構造要素のタイプが unpacked で with 条件がないと エラーになります| 7.12.2 |規格のみ|規格違反の設計|
 | [`test_illegal_shuffle_result_as_value`](../../tests/ch7/test_illegal_shuffle_result_as_value.sv) |配列の並べ替えメソッド shuffle() は void を返すので、その呼び出しを値として使えない;その結果をキューに代入すると違反である| 7.12.2 |規格のみ|規格違反の設計|
 | [`test_illegal_shuffle_with_clause`](../../tests/ch7/test_illegal_shuffle_with_clause.sv) |配列の並べ替えメソッド shuffle() に with 句を付けるとコンパイルエラーであり、同じ with 句を rsort() に付けるのは合法である| 7.12.2 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_sort_result_as_value`](../../tests/ch7/test_illegal_sort_result_as_value.sv) |配列の並べ替えメソッド sort() は void を返すので、その呼び出しを値として使えない;その結果をキューに代入すると違反である| 7.12.2 |規格のみ|規格違反の設計|
-| [`test_illegal_sort_with_struct_expression`](../../tests/ch7/test_illegal_sort_with_struct_expression.sv) |関係演算子は、with 条項がないときは要素のタイプ、あるときはその with 表現のタイプに関係する。構造型がunpackedの表現を持つ a はエラーである| 7.12.2 |規格のみ|規格違反の設計|
-| [`test_illegal_sort_without_with`](../../tests/ch7/test_illegal_sort_without_with.sv) |関係演算子は、with 条項がないときは要素のタイプ、あるときはその with 表現のタイプに関係する。構造要素のタイプが unpacked で with 条件がないと エラーになります| 7.12.2 |規格のみ|規格違反の設計|
+| [`test_illegal_sort_with_struct_expression`](../../tests/ch7/test_illegal_sort_with_struct_expression.sv) |関係演算子は、with 条項がないときは要素のタイプ、あるときはその with 式のタイプに関係する。構造型がunpackedの式を持つ a はエラーである| 7.12.2 |規格のみ|規格違反の設計|
+| [`test_illegal_sort_without_with`](../../tests/ch7/test_illegal_sort_without_with.sv) |関係演算子は、with 条項がないときは要素のタイプ、あるときはその with 式のタイプに関係する。構造要素のタイプが unpacked で with 条件がないと エラーになります| 7.12.2 |規格のみ|規格違反の設計|
 | [`test_real_queue_sort_min_max`](../../tests/ch7/test_real_queue_sort_min_max.sv) |realのキューに対するsort、rsort、min、maxは、要素の実数値を使って順序付ける| 7.12.2 7.12.1 | Verilator 5.052 ||
 | [`test_reverse_order`](../../tests/ch7/test_reverse_order.sv) |逆は固定配列とキューの要素順序を逆にします| 7.12.2 | Verilator 5.052 ||
 | [`test_sort_rsort_shuffle_reverse`](../../tests/ch7/test_sort_rsort_shuffle_reverse.sv) |7.10: 配列操作メソッド| 7.12.2 | Verilator 5.052 ||
@@ -536,7 +536,7 @@
 | [`test_array_reduction`](../../tests/ch7/test_array_reduction.sv) |配列縮小法（§7.12.3）| 7.12.3 | Verilator 5.052 ||
 | [`test_array_reduction_2`](../../tests/ch7/test_array_reduction_2.sv) |テスト配列縮小法| 7.12.3 20.7 | Verilator 5.052 ||
 | [`test_array_reduction_and`](../../tests/ch7/test_array_reduction_and.sv) |配列縮小法 -and()| 7.12.3 | Verilator 5.052 ||
-| [`test_array_reduction_and_or_xor_with`](../../tests/ch7/test_array_reduction_and_or_xor_with.sv) |また，and（），or（），xor（）の縮小法は，それぞれの要素に対して，縮小前にwith条件を適用する。| 7.12.3 | Verilator 5.052 ||
+| [`test_array_reduction_and_or_xor_with`](../../tests/ch7/test_array_reduction_and_or_xor_with.sv) |また、and（）、or（）、xor（）の縮小法は、それぞれの要素に対して、縮小前にwith条件を適用する。| 7.12.3 | Verilator 5.052 ||
 | [`test_array_reduction_methods`](../../tests/ch7/test_array_reduction_methods.sv) |7.12.3 配列縮小と位置決め法のテスト| 7.12.3 7.12.1 7.5.2 | Verilator 5.052 ||
 | [`test_array_reduction_or`](../../tests/ch7/test_array_reduction_or.sv) |配列縮小メソッド -or()| 7.12.3 | Verilator 5.052 ||
 | [`test_array_reduction_product`](../../tests/ch7/test_array_reduction_product.sv) |配列縮小法 - product()| 7.12.3 | Verilator 5.052 ||
@@ -545,15 +545,15 @@
 | [`test_array_reduction_xor`](../../tests/ch7/test_array_reduction_xor.sv) |配列縮小メソッド - xor()| 7.12.3 | Verilator 5.052 ||
 | [`test_array_sum`](../../tests/ch7/test_array_sum.sv) |配列和法のテスト| 7.12.3 | Verilator 5.052 ||
 | [`test_array_xor`](../../tests/ch7/test_array_xor.sv) |配列xor減少法のテスト| 7.12.3 | Verilator 5.052 ||
-| [`test_illegal_reduction_and_with_real_expression`](../../tests/ch7/test_illegal_reduction_and_with_real_expression.sv) |とは言え、with の場合は、 with 表現のタイプに対して、その操作を定義する必要があります。| 7.12.3 |規格のみ|規格違反の設計|
+| [`test_illegal_reduction_and_with_real_expression`](../../tests/ch7/test_illegal_reduction_and_with_real_expression.sv) |とは言え、with の場合は、 with 式のタイプに対して、その操作を定義する必要があります。| 7.12.3 |規格のみ|規格違反の設計|
 | [`test_illegal_wildcard_index_method`](../../tests/ch7/test_illegal_wildcard_index_method.sv) |反復インデックス法は ワイルドカードインデックス連想配列では使えません| 7.12.4 7.8.1 |規格のみ|規格違反の設計|
-| [`test_array_map_method`](../../tests/ch7/test_array_map_method.sv) |配列メソッドmap()は、元と同じ範囲またはキーを持つ配列を返します。各要素はitemまたは名前付きイテレータとその添字を使ったwith式の値であり、その式の自己決定型を使用します。| 7.12.5 7.12 |規格のみ||
+| [`test_array_map_method`](../../tests/ch7/test_array_map_method.sv) |配列メソッドmap()は、元と同じ範囲またはキーを持つ配列を返します。各要素はitemまたは名前付き反復子とその添字を使ったwith式の値であり、その式の自己決定型を使用します。| 7.12.5 7.12 |規格のみ||
 | [`test_illegal_map_assoc_result_to_other_index_type`](../../tests/ch7/test_illegal_map_assoc_result_to_other_index_type.sv) |連想配列の map() は同じインデックス型の連想配列を返すので、その結果を別のインデックス型の連想配列に代入できない| 7.12.5 7.9.9 |規格のみ|規格違反の設計|
 | [`test_illegal_map_int_elements_to_string_queue`](../../tests/ch7/test_illegal_map_int_elements_to_string_queue.sv) |map() の結果の要素は with 式の型を持つので、 int 要素の結果は文字列のキューに代入できない| 7.12.5 7.6 6.16 |規格のみ|規格違反の設計|
 | [`test_illegal_map_without_with`](../../tests/ch7/test_illegal_map_without_with.sv) |map() は結果の各要素の値を返す with 節を必要とします| 7.12.5 | Verilator 5.052 |規格違反の設計|
 | [`test_map_element_types_and_index_names`](../../tests/ch7/test_map_element_types_and_index_names.sv) |map() は with 式の型の要素（ここでは文字列、構造体要素のメンバ、クラスオブジェクトのプロパティ）を返し、with 式は index メソッド、名前を変えた index メソッド、型がそのインデックス型である連想配列のインデックスを通じて別の配列を使える| 7.12.5 7.12.4 7.12 7.6 7.9.9 7.8.2 7.9.4 7.9.6 |規格のみ||
 | [`test_map_result_to_same_array`](../../tests/ch7/test_map_result_to_same_array.sv) |map() の結果は呼び出された配列、動的配列、またはキューに割り当てられます。| 7.12.5 | Verilator 5.052 ||
-| [`test_map_result_type_range_and_keys`](../../tests/ch7/test_map_result_type_range_and_keys.sv) |map() の結果は with 表現の自己決定型の要素、ソース配列の範囲、関連配列の場合はそのインデックスのセットを含む。| 7.12.5 |規格のみ||
+| [`test_map_result_type_range_and_keys`](../../tests/ch7/test_map_result_type_range_and_keys.sv) |map() の結果は with 式の自己決定型の要素、ソース配列の範囲、連想配列の場合はそのインデックスのセットを含む。| 7.12.5 |規格のみ||
 | [`test_map_selects_order_and_empty`](../../tests/ch7/test_map_selects_order_and_empty.sv) |map() の with 句の後には選択やメソッド呼び出しを続けることができ、降順の範囲の map() は各要素に元のインデックスを与え、空の配列の map() は空であり、キューや負のキーを持つ連想配列の map() は順序とキーを保ち、元の配列は変わらない| 7.12.5 7.12 7.12.4 7.12.3 7.6 7.8.4 7.9.4 7.9.6 |規格のみ||
 
 <a id="generated-by-generatorsaggregate_array_comparepy"></a>
@@ -2053,42 +2053,42 @@
 
 |テスト|確認する内容|条項|期待出力を記録したリリース|注記|
 | --- | --- | --- | --- | --- |
-| [`test_gen_cross_struct_w129_f_su_l_z_w_n`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_su_l_z_w_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w129_f_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w129_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w129_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w129_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w129_l_us_b_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_l_us_b_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w1_f_us_l_z_m_n`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_us_l_z_m_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w1_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w1_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w1_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w1_l_su_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_l_su_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w1_l_uu_b_k_w_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_l_uu_b_k_w_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w32_f_ss_l_k_w_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_ss_l_k_w_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w32_f_uu_b_k_m_n`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_b_k_m_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w32_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w32_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w32_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w32_l_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_l_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w33_f_ss_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_ss_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w33_f_uu_b_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_b_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w33_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w33_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w33_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w33_l_uu_l_x_w_n`](../../tests/gen/ch7/test_gen_cross_struct_w33_l_uu_l_x_w_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w64_f_uu_b_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_b_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w64_f_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w64_f_uu_l_k_w_n`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_l_k_w_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w64_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w64_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w64_l_ss_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_l_ss_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w65_f_su_b_k_w_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_su_b_k_w_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w65_f_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w65_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w65_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
-| [`test_gen_cross_struct_w65_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
-| [`test_gen_cross_struct_w65_l_us_l_x_m_n`](../../tests/gen/ch7/test_gen_cross_struct_w65_l_us_l_x_m_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバー更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w129_f_su_l_z_w_n`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_su_l_z_w_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w129_f_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w129_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w129_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w129_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w129_l_us_b_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w129_l_us_b_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w1_f_us_l_z_m_n`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_us_l_z_m_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w1_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w1_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w1_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w1_l_su_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_l_su_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w1_l_uu_b_k_w_b`](../../tests/gen/ch7/test_gen_cross_struct_w1_l_uu_b_k_w_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w32_f_ss_l_k_w_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_ss_l_k_w_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w32_f_uu_b_k_m_n`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_b_k_m_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w32_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w32_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w32_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w32_l_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w32_l_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w33_f_ss_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_ss_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w33_f_uu_b_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_b_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w33_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w33_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w33_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w33_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w33_l_uu_l_x_w_n`](../../tests/gen/ch7/test_gen_cross_struct_w33_l_uu_l_x_w_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w64_f_uu_b_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_b_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w64_f_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w64_f_uu_l_k_w_n`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_l_k_w_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w64_f_uu_l_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_l_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w64_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w64_l_ss_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w64_l_ss_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w65_f_su_b_k_w_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_su_b_k_w_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w65_f_uu_b_x_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_b_x_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w65_f_uu_b_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_b_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w65_f_uu_l_k_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_l_k_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 ||
+| [`test_gen_cross_struct_w65_f_uu_l_z_m_b`](../../tests/gen/ch7/test_gen_cross_struct_w65_f_uu_l_z_m_b.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
+| [`test_gen_cross_struct_w65_l_us_l_x_m_n`](../../tests/gen/ch7/test_gen_cross_struct_w65_l_us_l_x_m_n.sv) |パッケージレイアウト、フィールド記号、整数/メンバ更新は値とタグを保持します| 7.2.1 10.4.1 10.4.2 11.8.1 11.8.2 6.11.2 | Icarus Verilog 13.0 | x/z |
 
 <a id="generated-by-generatorspacked_lanespy"></a>
 

@@ -40,6 +40,24 @@ class DocumentLocalization(unittest.TestCase):
                 with self.assertRaises(locale.MissingTranslation):
                     locale.inline(source,'en',self.source,self.target)
 
+    def test_directives_in_a_japanese_list_are_separate_literals(self):
+        repaired=locale.macro_prose('`define NAME、`undef NAMEを使う。')
+        self.assertEqual(repaired.count(r'\`'),2)
+        self.assertEqual(list(locale.CODE.finditer(repaired)),[])
+        self.assertEqual(locale.macro_prose('`a、b`を使う。'),'`a、b`を使う。')
+
+    def test_english_pages_do_not_keep_japanese_punctuation(self):
+        def convert(text,language):
+            return locale.inline(text,language,self.source,self.target)
+        self.assertEqual(convert('- width: 1, 32。'[2:],'en'),'width: 1, 32.')
+        self.assertEqual(convert('width: 1, 32。','ja'),'width: 1, 32。')
+        self.assertEqual(convert('6.21、6.8。','en'),'6.21, 6.8.')
+        self.assertEqual(convert('6.21、6.8。','ja'),'6.21、6.8。')
+        # One protected literal can hold the comma of a Japanese list.
+        self.assertEqual(convert("'1、8'。",'en'),"'1, 8'.")
+        self.assertEqual(convert("'1、8'。",'ja'),"'1、8'。")
+        self.assertEqual(locale.ascii_punctuation('A（B）：C；D。'),'A (B): C; D.')
+
     def test_escaped_directives_and_entities_remain_literal(self):
         source=r'The \`define directive compares a &lt; b and a \| b.'
         masked,literals=locale.protect(source)
