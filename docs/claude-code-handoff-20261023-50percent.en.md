@@ -1,6 +1,6 @@
 <a id="claude-codeへのハンドオフ50到達作業2026-10-23開始2026-10-24に50到達"></a>
 
-# Handoff to Claude Code: work toward 50% (started at 2026-10-23; reached 50% at 2026-10-24)
+# Handoff to Claude Code: work toward 50% (started 2026-10-23; reached 50% on 2026-10-24)
 
 [English](claude-code-handoff-20261023-50percent.en.md) / [日本語](claude-code-handoff-20261023-50percent.md)
 
@@ -51,7 +51,7 @@
 
 <a id="2026-10-24の再開後の状態"></a>
 
-## State after resuming 2026-10-24
+## State after resuming on 2026-10-24
 
 - Reached 50%: independent checks of 13 sections (p02, p03, p04, p06, p11, p16–p19 and p21–p24) completed, and 594 new tests and their mappings were integrated. 6,430 / 12,319 requirements (52.195795%), provisional execution verification coverage 30.310902% (3,734); main text alone (Chapters 1–40): 53.47% (5,072/9,486).
 - Record: [gap-tests-20261024.md](gap-tests-20261024.en.md) (totals, chapter breakdown, verification results, details of 30 defects, `input int` findings and remaining work).
@@ -94,7 +94,7 @@ The task "Proceed the provisional requirements coverage (test design) to 50%" wa
 
 <a id="中断時点の数値"></a>
 
-## Interrupted value
+## Figures at the interruption
 
 |Stage|Requirement count|Provisional requirements coverage (test design)|
 | --- | ---: | ---: |
@@ -147,7 +147,7 @@ From 2026-10-24 onward, use the `tools/matching_kit/` incorporated into the repo
 
 <a id="この作業で決めたこと判明したこと"></a>
 
-## What we have decided and discovered in this work.
+## What this work decided and found
 
 - `validate()` requires mapped tests to cite the requirement's clause in `:lrm:` (`tools/behavior_coverage.py:113`). The existing test which is not cited cannot be matched (the reference person has reported many cases where "the test can be matched by adding a citation", but the test input has changed and the evidence is old, so this time it is ignored).
 - Existing-test mapping has a low acceptance rate (153 requirements across 9 segments). The main reason is that there is no existing test with the necessary stimulus. Switched to creating new tests.
@@ -158,7 +158,7 @@ From 2026-10-24 onward, use the `tools/matching_kit/` incorporated into the repo
 
 <a id="再開手順"></a>
 
-## Resumption procedure
+## How to resume
 
 1. The `git log` checks whether the uploaded portion has been committed. Restore the `parked/` tests to `tests/` (`rsync -a <作業dir>/parked/tests/ tests/`). Also verify that the working directory still exists. The annexes (`proposals/annex`), mappings for wave1 / wave2, and new tests for p20 have been integrated, so do not repeat validation or integration (`merge.py` skips already integrated proposals).
 2. Proceed in order of increasing cost. Validate first. Validate pending proposals (3,967) and new tests using `verifyOnly` of `wf-gap.js`. `Workflow({scriptPath: "tools/matching_kit/workflows/gap.js", args: {repo, work: "<作業dir>", pdf, iverilogBin: "<作業dir>/iverilog13/bin", verifyOnly: true, parts: [...]}})` 。 For `parts`, choose roughly 8 sections per round 1 from the `pending_proposals > 0` range in `parts.json`. p20 is completed to verification and import, while p04 is created but not verified. At a requirement-level acceptance rate of at least 57%, validation alone exceeds 50%.

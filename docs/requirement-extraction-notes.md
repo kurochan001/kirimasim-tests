@@ -1,4 +1,4 @@
-<a id="ieee-1800-2023-interpretation-and-re-examination-of-requirement-extraction-record"></a>
+<a id="ieee-1800-2023-requirement-extraction-record-of-interpretations-and-re-examinations"></a>
 
 # IEEE 1800-2023 要求抽出の解釈・再検討記録
 
@@ -8,7 +8,7 @@
 
 要求の解釈には当初46論点、42節、49登録行の保留がありました。2026-10-24に27論点（22節）、 2026-10-28の[分母レビュー](denominator-review-20261028.md#1-解釈の解決21行19論点)で 残る19論点、20節、21登録行を解決し、現在の解釈保留は0件です。 以下は抽出時の状態と2026-10-24の再検討を残した履歴です。「保留継続」はその時点の判断で、 現在の状態ではありません。2026-10-28に採用した本文の解釈・方針選択は分母レビューと `coverage/behaviors.json`の各行の`source_note`を参照してください。 資料確認の100%を、解釈の確定や動作テストの100%と読み替えません。 ここに記すのは提供されたPDF内の照合結果であり、IEEE公式の訂正・解釈の確認済みという意味ではありません。
 
-<a id="static-block-lifetime--life-of-block-variable"></a>
+<a id="static-block-lifetime--lifetime-of-block-variables"></a>
 
 ## STATIC-BLOCK-LIFETIME — ブロック変数の寿命
 
@@ -19,7 +19,7 @@
 - 解決条件: 適用範囲を一次資料で説明できること。要求文・根拠・監査記録を修正してから、節を完了にします。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: 9.3.4 B004 の適用範囲を static 寿命の変数（6.21 の既定）に限る記述、または 9.3.4 と 6.21 の優先関係を示す記述、もしくは公式の正誤表。なお automatic/static なブロック変数の観測できる動作は 6.21・12.7.1 の行で規定済みなので、この保留はそれらのテストを妨げない。
 
-<a id="chandle-event-control--chandle-event-expression"></a>
+<a id="chandle-event-control--event-expressions-of-type-chandle"></a>
 
 ## CHANDLE-EVENT-CONTROL — chandleのイベント式
 
@@ -108,7 +108,7 @@
 - 解決条件: 小数桁数の正式な引数の範囲を一次資料で確認し、値5を範囲エラーとして誤ってテストしないこと。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: precision_number の意味（小数桁数か時間単位の指数か）と有効範囲を定める規範的な記述、または B006 の範囲を units_number だけに限る旨の正誤表。
 
-<a id="file-read-open-modes--readable-file-mode"></a>
+<a id="file-read-open-modes--file-modes-that-permit-reading"></a>
 
 ## FILE-READ-OPEN-MODES — 読み取り可能なファイルのモード
 
@@ -119,7 +119,7 @@
 - 解決条件: 読み取りタスクの適用範囲と更新モードの定義を一次資料で説明し、許可・禁止の期待を確定すること。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: w+/a+（とバイナリ版）で開いた fd を 21.3.4 の関数で読めるかを明示する記述（あるいは B004 の列挙が網羅的である旨の記述）、もしくは公式の正誤表。加えて、読み取りが許されない fd に読み取り関数を適用したときの規定された結果。
 
-<a id="virtual-interface-sensitivity--waiting-for-virtual-interface-event"></a>
+<a id="virtual-interface-sensitivity--waiting-for-events-of-a-virtual-interface"></a>
 
 ## VIRTUAL-INTERFACE-SENSITIVITY — virtual interfaceのイベント待ち
 
@@ -130,7 +130,7 @@
 - 解決条件: イベント制御・クロッキングの詳細な規則と照合し、禁止する構文と許可する構文の範囲を確定すること。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: 「sensitivity list」の範囲（always 手続き先頭のイベント制御や always_comb の暗黙リストに限るのか、手続き的なイベント制御やクロッキングイベントの待ちを含むのか）の定義、または virtual interface の構成要素をイベント制御で使えるかを明示する規則。
 
-<a id="virtual-clocking-modport-scope--clocking-block-and-modport"></a>
+<a id="virtual-clocking-modport-scope--clocking-blocks-and-modports"></a>
 
 ## VIRTUAL-CLOCKING-MODPORT-SCOPE — クロッキングブロックとmodport
 
@@ -141,7 +141,7 @@
 - 解決条件: 未選択のvirtual interfaceと選択したmodport経由の参照を分け、本文間の適用範囲を説明できること。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: modport を宣言したインターフェースについて、modport を選択していない virtual interface からクロッキングブロックを含む構成要素へのアクセスを定める明示的な規則（25.5 B025 相当の virtual interface 版）、または 25.9.2 B002 の「modports」が選択を指すことを示す記述。
 
-<a id="generate-region-container--syntax-location-for-the-generate-area"></a>
+<a id="generate-region-container--where-the-syntax-allows-a-generate-region"></a>
 
 ## GENERATE-REGION-CONTAINER — generate領域を置ける構文上の位置
 
@@ -196,7 +196,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: lib.map 内の config_declaration と空文 ';' が合法かどうかを決める記述がありません。例えば、lib.map に config を置く規範的な例、A.10 のような library_text への制限注記、本文と附属書 A 構文の優先関係を定めた規則などです。
 
-<a id="config-parameter-override-grammar--parameter-initialization-syntax-for-config"></a>
+<a id="config-parameter-override-grammar--parameter-initialization-syntax-in-a-config"></a>
 
 ## CONFIG-PARAMETER-OVERRIDE-GRAMMAR — configのパラメータ初期化構文
 
@@ -218,7 +218,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: 暗号化出力では、入力に data_keyname があれば、暗号化ツールは data_keyname と data_keyowner を組み合わせてデータ暗号鍵を決めます。本文で2回目に現れる data_keyname は data_keyowner と読みます。 根拠: 34.5.12.2 B003 は「この pragma 式（data_keyname）を data_keyname と組み合わせる」と書いており、文字どおりに読むと自分自身との組み合わせで、規則として中身がありません。同じ概念を定める記述はすべて、相手を data_keyowner としています。同じ節の B002 は、data_keyname は指定された data_keyowner の既知の鍵の一つでなければ誤りだとし、B005 は復号時に data_keyname と data_keyowner を組み合わせて鍵を1つ選ぶとしています。34.5.10.2 B002 は、data_keyowner が暗号化ツールで data_block の暗号鍵を選ぶのに使われると定めています。同じ型の文である 34.5.18.2 B003（digest_keyname を digest_keyowner と組み合わせる）と 34.5.25.2 B003（key_keyname を key_keyowner と組み合わせる）も同じ形です。誤っている被演算子は一意に data_keyowner と復元でき、文字どおりの読みと衝突する規範内容もありません。補正後の行は 34.5.10.2 B002 にすでにある義務を超えません。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="digest-key-block-name--where-to-store-the-digest-keys"></a>
+<a id="digest-key-block-name--where-the-digest-key-is-stored"></a>
 
 ## DIGEST-KEY-BLOCK-NAME — ダイジェスト鍵の格納先
 
@@ -273,7 +273,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: オブジェクトからコールバックへの関係を vpi_handle と vpi_iterate のどちらでたどるか（一対一か一対多か）を明示した記述がありません。詳細 2 と一致する二重矢印の図か、反復でのアクセスを明記した本文が必要です。
 
-<a id="active-time-format-name--relationship-name-to-time-format"></a>
+<a id="active-time-format-name--name-of-the-relation-to-the-time-format"></a>
 
 ## ACTIVE-TIME-FORMAT-NAME — 時刻表示形式への関係名
 
@@ -284,7 +284,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: $timeformat() がまだ呼ばれていなければ、vpi_handle(vpiActiveTimeFormat, NULL) は NULL を返します。詳細の vpiActiveFormat は vpiActiveTimeFormat と読みます。 根拠: PDF の物理ページ 1084 で確認すると、37.82 の図（B002）のタグは vpiActiveTimeFormat です。規範ヘッダ K.2 B043 も `#define vpiActiveTimeFormat 119` と定義しています。詳細 B003 の vpiActiveFormat は K、L、M のどのヘッダにも定義がなく、全文でもこの1か所にしかありません。図とヘッダの定義は一致しているので、綴りの誤りとして一意に補正できます。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="scalar-object-format-names--name-of-the-scalar-value-format"></a>
+<a id="scalar-object-format-names--names-of-the-scalar-value-formats"></a>
 
 ## SCALAR-OBJECT-FORMAT-NAMES — スカラー値形式の名前
 
@@ -295,7 +295,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: スカラーに vpiObjTypeVal を指定すると、format は vpiScalarVal か vpiStrengthVal のどちらかに置き換えられ、値が設定されます。本文の vpiScalar と vpiStrength は、この2つの値形式定数と読みます。 根拠: 38.15 B014 は、vpiObjTypeVal の場合に「format フィールドを変更する」とし、スカラーについては vpiScalar か vpiStrength を挙げています。format フィールドに入る値は、定義側で一貫して *Val の値形式定数です。図 38-7（38.15 B016）のコメント `vpi[...Scalar,...,Strength,...]Val`、表 38-3 B029 の vpiScalarVal と B035 の vpiStrengthVal、K.2 B105 と値形式一覧 B108 がそれに当たります。同じ箇条の他の項目も vpiIntVal、vpiRealVal、vpiTimeVal、vpiVectorVal で、すべて *Val です。vpiStrength はどのヘッダにも定義がなく、あるのは vpiStrength0/1 だけです。vpiScalar は K.2 B054 で net/port のプロパティ（値 17）として定義されており、値形式ではありません。17 は vpiRawTwoStateVal と同じ値です。したがって一意に vpiScalarVal と vpiStrengthVal と読めます。どちらを返すかは、本文どおり「どちらか」のままとします。なお 38.15 のもう一つの論点 UDP-SYMBOL-BYTE-ORDER も resolve としたため、この節は両方そろって閉じられます。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="udp-symbol-byte-order--udp-byte-layout-of-symbol"></a>
+<a id="udp-symbol-byte-order--byte-layout-of-udp-symbols"></a>
 
 ## UDP-SYMBOL-BYTE-ORDER — UDPシンボルのバイト配置
 
@@ -306,7 +306,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: UDP テーブルエントリの各 s_vpi_vecval 要素には、aval[31:16]、aval[15:0]、bval[31:16]、bval[15:0] の順に2バイトのシンボルが入ります。各ペアでは1文字目が上位バイトで、1文字のシンボルは下位側の2バイト目に ASCII \0 が入ります。本文の abit と bbit は aval と bval を指します。 根拠: 38.15 B041 の本文だけから配置を決められます。配列サイズの式 ((table_entry_size–1)/4 + 1) から、s_vpi_vecval 1要素に4シンボルが入ります。各シンボルは2バイトなので、1要素は8バイトです。図 38-8（B018）と K.2 B097/B098 によれば、s_vpi_vecval のフィールドは 32ビットの aval と bval の2つだけです。本文が挙げる4つの位置（abit の最上位、abit の最下位、bbit の最上位、bbit の最下位）を4シンボルに1対1で対応させ、各シンボルに2バイトを割り当てると、位置の単位は必然的に各フィールドの上位16ビットと下位16ビットになります。abit と bbit は、ありうるフィールドが aval と bval しかないので、それを指すと決まります。ペア内の順序については、本文が上位から先に並べているので、「ペアの2バイト目」（1文字シンボルで ASCII \0 が入る位置）は下位バイトと読めます。例示コードと出力例（B050、B054、B058）を検算に使うと、3例とも、第1シンボルが aval の上位16ビットに入り、先頭文字がペアの上位バイトに入る配置と一致します。例えば `0(01):?:-` では aval が 0x30003031 になります。ただし、補正の根拠として例示コードには頼っていません。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="array-shortreal-field--shortreal-fields-obtained"></a>
+<a id="array-shortreal-field--field-that-returns-shortreal-values"></a>
 
 ## ARRAY-SHORTREAL-FIELD — shortreal取得フィールド
 
@@ -317,7 +317,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: vpiShortRealVal では、num 個の float 値を s_vpi_arrayvalue の union メンバ shortreals を通じて取得します。本文の shortrealvals は shortreals と読みます。 根拠: 38.16 B018 の vpiShortRealVal の説明は、値を「union の *shortrealvals フィールド」に格納するとしています。しかし同じ節の宣言 B016 と、規範ヘッダ K.2 B106 の s_vpi_arrayvalue 定義では、union の float メンバは `float *shortreals` だけです。shortrealvals という名前は全文で 38.16 B018 と 38.35 B017 にしか現れません。宣言とヘッダは一致しており、本文が言う「union のフィールド」に当たる float メンバは一つしかないので、綴りの誤りとして一意に補正できます。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="put-array-shortreal-field---shortreal-configuration-fields"></a>
+<a id="put-array-shortreal-field--field-that-sets-shortreal-values"></a>
 
 ## PUT-ARRAY-SHORTREAL-FIELD — shortreal設定フィールド
 
@@ -363,7 +363,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: 40.3.2.1 の範囲指定の本文にある SV_MODULE_COV は、40.3.1 で定義された \`SV_COV_MODULE を指す。モジュール単位（子の階層を含まない）の範囲指定は \`SV_COV_MODULE で行い、SV_MODULE_COV という別の定義済みマクロは要求しない。 根拠: SV_MODULE_COV は規格全体で 40.3.2.1 B013・B014 の 2 か所にしか現れず、どこにも定義がない。モジュール単位の範囲を表す定義済みマクロは 40.3.1 B005 の \`SV_COV_MODULE（値 10）で、全文中 4 か所に現れる。40.3.2.1 自身の Table 40-2（B018）と Figure 40-1 の例（B032）も、この綴りを使う。対になる \`SV_COV_HIER は B013・B014 でも定義どおりの綴りで書かれ、定義済みの範囲マクロは SV_COV_ の接頭辞でそろっている。定義側（40.3.1・表・例）が一貫しているため、本文の綴りを \`SV_COV_MODULE と読む。別のマクロを定義済みとして追加することはしない。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="current-coverage-return-text--returns-the-current-value-and-maximum-value"></a>
+<a id="current-coverage-return-text--return-values-for-the-current-and-maximum-counts"></a>
 
 ## CURRENT-COVERAGE-RETURN-TEXT — 現在値と最大値の戻り値
 
@@ -385,7 +385,7 @@
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: FSM 状態の値は vpi_get_value(fsm_state_handle, value_p) で取得する。第 1 引数が FSM 状態のハンドル、第 2 引数は通常の p_vpi_value で、値は 38.15 の規則どおり s_vpi_value に格納される。 根拠: vpi_get_value の規範定義は、38.15 と正式ヘッダ K.2 B162 で一貫している。38.15 B004・B006・B008・B009 は、戻り値を void、第 1 引数を vpiHandle obj、第 2 引数を p_vpi_value value_p とし、値はアプリケーションが確保した s_vpi_value に入れる（B011）。K.2 B162 のプロトタイプも (vpiHandle expr, p_vpi_value value_p) である。C には多重定義がない。40.5.2 B002 も、vpi_get にプロパティを足すと述べるだけで、新しい呼び出し形は定めない。40.5.2 B044 の第 1 引数 fsm_state_handle が値を取り出す対象であり、B045 の「状態の値を返す」は、value_p を通して返すと読むほかない。第 2 引数の 'state-handle' はハンドル型としては成り立たないので、値構造体へのポインタの誤記と判断する。値の形式は 38.15（B013・B014）の format の規則に従い、新しい義務は加えない。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="vpicoverage-save-constant--coverage-save-constant-name"></a>
+<a id="vpi-coverage-save-constant--name-of-the-coverage-save-constant"></a>
 
 ## VPI-COVERAGE-SAVE-CONSTANT — カバレッジ保存定数名
 
@@ -411,7 +411,7 @@ A.1.4はbind_instantiationの後にセミコロンを追加しますが、A.4.1�
 
 - 2026-11-24の受入条件の訂正。モジュール本体では、bind の次のセミコロンは独立した空の項目として有効です。A.1.4 のモジュール項目からたどる A.1.11 の package_or_generate_item_declaration と 26.2 の Syntax 26-1 が、この項目を認めています。定数添字を持つ二つの bind を同じモジュールに置き、空項目を続けた側も指定のインスタンスに接続することを実行で検査します。
 
-<a id="sequence-copyout-direction--direction-of-the-sequence-copyout"></a>
+<a id="sequence-copyout-direction--direction-of-the-sequence-copy-out"></a>
 
 ## SEQUENCE-COPYOUT-DIRECTION — シーケンスのコピーアウト方向
 
@@ -433,7 +433,7 @@ F.5.3.3のnextimeという綴りと未束縛の添字iを、F.5.3.1のnexttime�
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: nexttime P の非空虚性は「|w|\>0、かつ w^{1..} 上で P が非空虚」とする。綴りの nextime は nexttime と読み、未束縛の i は、F.5.3.1 の nexttime と同じ接尾語の添字 1 とする。 根拠: PDF（物理 1251）の F.5.3.3 B002 の nexttime の行は、綴りが 'nextime' で、接尾語の添字 i に量化がなく、条件は |w|\>0 である。i を使う他の行は、どれも「ある i が存在して」などの形で i を束縛しているが、この行にはその束縛がない。nexttime の中立的充足は F.5.3.1 B013（PDF 1250）で「|w|=0、または w^{1..} が P を満たす」と定められ、nexttime は接尾語 1 だけを見る。F.5.3.3 の他の演算子（|-\>、until、always など）の非空虚性も、中立的充足と同じ接尾語の上で定義されている。nexttime の行の |w|\>0 は F.5.3.1 の |w|=0 の分岐を否定したものに当たり、残る分岐の接尾語は 1 に一意に決まる。綴りの 'nextime' は、F.3.2 B009 の nexttime 形式（予約語 nexttime）の誤植である。同じ概念の定義（F.5.3.1）から添字を一意に復元できる場合に当たる。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="local-accept-context--local-context-of-the-accept_on-formula"></a>
+<a id="local-accept-context--local-context-of-the-accept_on-expression"></a>
 
 ## LOCAL-ACCEPT-CONTEXT — accept_on式のローカル文脈
 
@@ -444,7 +444,7 @@ F.5.6.1のaccept_on第2分岐はローカル文脈L0を省略しています。�
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: accept_on (b) P の第 2 分岐は w^{0,i-1}T^ω, L0 ⊨ P と読み、第 1 分岐と同じ入力文脈 L0 で P を評価する。 根拠: F.5.6.1 B002 はローカル変数文脈 L0/L1 を導入し、B007 では非時計プロパティ P の充足がすべて「w, L0 ⊨ …」の形で文脈を受け渡す。accept_on の第 1 分岐も w, L0 ⊨ P だが、第 2 分岐は w^{0,i-1}T^ω ⊨ P で、文脈がない（PDF 1255 で確認）。文脈なしの関係が F.5.6.1 で定義されているのは、B007 第 1 項の時計付きプロパティ Q（空文脈 {} を使う）だけで、非時計の P については定義がない。F.5.3.1 の文脈なしの定義は、ローカル変数を含まないことを前提としている（F.5.3.1 B002）ため、ローカル変数を持つ P には使えない。同じ構造の打ち切り、つまりトップレベルの disable iff（B004・B005）は、拡張した接頭部 w^{0,i-1}⊥^ω にも同じ L0 を渡している。16.12.14 も、中止条件にローカル変数の参照を禁じるだけで、被演算子 P の文脈を変えるとは述べない。関係を定義済みにし、第 1 分岐や周囲の式と整合する補い方は L0 だけで、空文脈 {} などの他の補い方には根拠がない。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="local-property-disabled-marker--disabled-symbol-in-local-declaration"></a>
+<a id="local-property-disabled-marker--the-disabled-symbol-in-the-rule-for-local-declarations"></a>
 
 ## LOCAL-PROPERTY-DISABLED-MARKER — ローカル宣言式のdisabled記号
 
@@ -455,7 +455,7 @@ F.5.6.1の普通のプロパティPを扱う宣言式に、トップレベル用
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: w, L0 ⊨ (t v; P) は、w, L0\v ⊨ P（v を文脈から除いた通常の中立的充足）と同値とする。右辺の上付き d は誤記として扱い、トップレベル用の disabling 関係を適用しない。 根拠: F.5.6.1 B007 の (t v; P) の式は、PDF 1255 で右辺の充足記号に上付きの d が付いている。d 付きの関係（disabling）は、B005 でトップレベルの T/U についてだけ定義されており、その第 1 項は、T = P（disable iff を持たない通常のプロパティ）について w, L0 ⊭^d T、つまり常に成り立たないと定める。文字どおり読むと、ローカル変数宣言を持つプロパティは決して充足されないことになる。これは、宣言の式が v を文脈から除くだけで関係は変えないという周囲の型と食い違う。その型は、トップレベル版（B004 は両辺とも ⊨、B005 は両辺とも ⊨^d）と、ローカル変数版の非空虚性 F.5.6.3 B002（両辺とも non）に見られる。左辺の関係（⊨）と同じ関係を右辺にも使う読みだけが周囲の定義と整合し、一意に復元できる。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="brackets-for-gates-of-past-gated-grouping---past"></a>
+<a id="past-gated-grouping--parentheses-around-the-gate-of-past"></a>
 
 ## PAST-GATED-GROUPING — $past式のゲートの括弧
 
@@ -466,7 +466,7 @@ F.6.2の式は括弧が閉じておらず、反復をc&&e2全体ではなくe2�
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: n≥1 について、ある 0≤i\<j で w^{i,j} ⊨ ((c && e2) ##1 (c && e2)[=n-1] ##1 1) が成り立つとき、$past(e1,n,e2,c)[w^j] = e1[w^i] とする。つまり、ゲート付きクロック c && e2 が j より前で n 番目に成り立った文字の値をとる。そのような i がなければ、初期値で e1 を評価する。 根拠: PDF 1256 の F.6.2 B002 は w^{i,j},{},{} ⊨ ((c && e2) ##1 (c && e2[=n-1] ##1 1) と書き、閉じ括弧が 1 つ足りない。抽象文法では [=m] は Boolean b にだけ定義され（F.3.4.2.3 B002）、&& は列の演算子ではない（F.3.2 B004）。そのため 'c && e2[=n-1]' は、Boolean の c && e2 に [=n-1] を付けたものとしか読めない（A.2.10 の expression_or_dist [boolean_abbrev] でも、略記は式全体に付く）。欠けた括弧をどこに補っても、整形式になる読みはすべて (c && e2) ##1 (c && e2)[=n-1] ##1 1 と同じ意味になる（##1 の連接は結合的）。この列は「i で c && e2 が成り立ち、i+1..j-1 でちょうど n-1 回成り立ち、j は任意」を表し、i は j より前で n 番目にゲート付きクロックが立った文字になる。これは次の記述と一致する。16.9.3 B029（ev iff expression2 が起きた、k 番目の厳密に前の時間ステップ）、16.9.3 B041・B045（expression2 でゲートしたクロックでの標本化）、F.3.1 B004（τ(e iff b) = τ(e) && b）。反復が e2 だけに付くという読みは、文法上成り立たない。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="conditions-and-indexes-for-past-global-index---past_gclk"></a>
+<a id="past-global-index--condition-and-index-of-past_gclk"></a>
 
 ## PAST-GLOBAL-INDEX — $past_gclkの条件と添字
 
@@ -477,7 +477,7 @@ F.6.2は非負のjを定義した後にj\<0を条件とし、右辺では未束�
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: 0\<j\<|w| について $past_gclk(e)[w^j] = e[w^{j-1}]（直前のグローバルクロックのティックでの値）とする。j=0 では、変数の初期値で e を評価する。 根拠: F.6.2 B002 は、j を 0≤j\<|w| と定めた後で「j\<0 ならば $past_gclk(e)[w^j] = e[w^{i-1}]」と書く（PDF 1256 で確認）。この条件は決して成り立たず、右辺の i も束縛されていない。続く文が j=0 の場合を別に定めているので、第 1 の規則の対象は 0\<j\<|w| しかない。値は次の記述から決まる。16.9.4 B006 は $past_gclk(v) を $past(v,,,@$global_clock) と同値と定め、16.9.4 B002 は直前のグローバルクロックのティックの値とする。F.3.1 B004 によれば、すべてのクロックイベントはグローバルクロックのティックで起き、τ($global_clock)=1 なので、各文字が 1 ティックに当たる。F.6.2 の一般の $past 規則に n=1、e2=1、c=1 を入れると i=j-1 になり、右辺は e[w^{j-1}] と一意に復元できる。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="future-global-index---future_gclk-indexes"></a>
+<a id="future-global-index--index-of-future_gclk"></a>
 
 ## FUTURE-GLOBAL-INDEX — $future_gclkの添字
 
@@ -512,7 +512,7 @@ I.3のコメントは成功時0、H.9.3は取得した非NULLデータポイン�
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（解消）: svGetUserData は void* を返す。エラーのとき、および svPutUserData が呼ばれていないときは NULL を返す。成功時は、svPutUserData で保存した非 NULL のユーザーデータポインタを返す。I.3 の「成功時 0」は H.9.3 B017 に従って読む。 根拠: I.3 B047 のコメントは「エラー時は NULL、成功時は 0」と書くが、戻り値の型は void* で、0 と NULL は同じヌルポインタ値になる。文字どおりでは成功とエラーを区別できず、同じコメントの冒頭（svPutUserData で保存したユーザーデータポインタを取り出す）とも矛盾する。同じ I.3 の B046（svPutUserData のコメント）は、userData に 0（NULL）を使うと svGetUserData のエラーを見分けられなくなるので避けるよう勧めている。この注意は、成功時に保存した userData がそのまま返る場合にだけ意味を持つ。H.9.3 B017 は同じ宣言について、成功時に非 NULL のユーザーデータポインタを返すと明示している。H.9.3 B004 も、put/get を後で取り出すための仕組みとして説明している。B047 の「0 upon success」は、直前の svPutUserData の文言（B046：エラー時 -1、成功時 0）を写したものと読める。I.3 自身の B046 と B047 冒頭、および H.9.3 が一貫しており、文字どおりの読みは I.3 の内部でも成り立たないので解消する。ただし I.3 の節は DPI-SIGNED-BITS-MACRO を keep とするため、in_progress のまま。 要求文・出典メモ・節台帳を更新し、節を完了にしました。独立した検証用エージェントの反証を経た判断ですが、IEEEの公式な訂正・解釈ではありません。
 
-<a id="distribution-c-width--c-integer-width-of-random-algorithm"></a>
+<a id="distribution-c-width--c-integer-width-of-the-random-number-algorithm"></a>
 
 ## DISTRIBUTION-C-WIDTH — 乱数アルゴリズムのC整数幅
 
@@ -523,7 +523,7 @@ N.2はlongとLONG_MIN／LONG_MAX、符号付き乗算、unsignedとfloatの共�
 - 抽出時の状態: 該当節を`in_progress`、該当行のテスト対応承認を保留。関連する正式定義との適用関係を根拠付きで確定してから更新します。
 - 2026-10-24の再検討（保留継続）: 決め手として欠けているもの: N.2 の C コードをどの整数モデルで評価するかを定める規範の記述、または公式な解釈。たとえば long/unsigned を 32 ビットとすること、符号付き演算を 2^32 を法として折り返すこと、LONG_MIN/LONG_MAX を 32 ビットの限界とすること、などである。現状は、再現性と 32 ビットの結果という目的から推測できるだけである。
 
-<a id="limits-of-correction-and-recording-during-extraction"></a>
+<a id="corrections-during-extraction-and-limits-of-the-record"></a>
 
 <a id="assertion-callback-registration"></a>
 

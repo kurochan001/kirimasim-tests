@@ -49,7 +49,7 @@
 
 今回はシミュレータを再実行していません。入力未変更のため、保存済み全3,912本のIcarus 13.0／ Verilator 5.052の実行結果を現在の入力ハッシュと照合しました。 その後の追加・引用変更に対する部分実行結果も保持し、全3,923本の一括再実行とは扱っていません。 異なる実行回の部分成功を集合証拠へ合成していません。
 
-<a id="m36-oracle-fixing-unspecified-locator-result-order"></a>
+<a id="m36-an-oracle-that-fixes-the-unspecified-order-of-locator-results"></a>
 
 ## M36：未規定のlocator結果順を固定するoracle
 
@@ -57,7 +57,7 @@
 
 7.12.1ではlocatorの探索順は未規定です。逆順の結果でも適合するため、このwhole-file oracleを保留しました。 renameの刺激が有用でも、この結果からの対応は追加していません。 順序の正規化などによるoracle修正と、入力変更後の再実行が残件です。
 
-<a id="m37-content-and-position-cannot-be-verified-by-size-and-initial-value-alone"></a>
+<a id="m37-size-and-the-first-value-alone-do-not-verify-contents-or-positions"></a>
 
 ## M37：size・先頭値だけでは内容や位置を確認できない
 
@@ -67,7 +67,7 @@ unique／unique_indexのsizeだけを検査するテストが複数あります�
 
 MAXIMUMは別テストの重複最大値8に対するsize1とprojectionを集合にしました。 MINIMUMの同じtie条件は、今回確認した範囲では十分な観測がなく保留です。 同じ値20を返すfind_lastもfirstとの違いが出ず、異なる候補値を持つ別の観測を採用しました。
 
-<a id="m38-only-see-the-keys-that-correspond-to-the-two-ends-of-the-sort"></a>
+<a id="m38-observing-only-keys-correlated-with-the-two-ends-of-the-sort"></a>
 
 ## M38：ソートの両端と相関したkeyだけを見る
 
@@ -105,7 +105,7 @@ sum／product／and／or／xorの専用テストでは、空のarr4を宣言す�
 
 [test_array_and_or_xor.sv](../tests/ch7/test_array_and_or_xor.sv) は、logic型resultについて `if (result != expected)`だけで失敗を判定し、値は表示しません。 誤実装がXを返すと比較結果もXでifがtrueにならず、PASSへ到達できます。このfileは今回の対応へ採用していません。
 
-<a id="m42-differentiate-the-value-name-scope-dimension-and-return-type-of-the-iterator"></a>
+<a id="m42-distinguish-the-iterators-value-name-scope-dimension-and-return-type"></a>
 
 ## M42：iteratorの値・名前scope・次元・戻り値型を区別する
 

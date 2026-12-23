@@ -1,4 +1,4 @@
-<a id="handoff-to-claude-code-work-toward-50-started-at-2026-10-23-reached-50-at-2026-10-24"></a>
+<a id="handoff-to-claude-code-work-toward-50-started-2026-10-23-reached-50-on-2026-10-24"></a>
 
 # Claude Codeへのハンドオフ：50%到達作業（2026-10-23開始、2026-10-24に50%到達）
 
@@ -49,7 +49,7 @@
   - 足りなければ、検証済みの区間（p02〜p24）の残りの未対応要求で作成を続ける。
 - Workflowが止まった場合は、同じ`scriptPath`と引数で`resumeFromRunId`を付けて再開する。
 
-<a id="state-after-resuming-2026-10-24"></a>
+<a id="state-after-resuming-on-2026-10-24"></a>
 
 ## 2026-10-24の再開後の状態
 
@@ -92,7 +92,7 @@
 - 作業ディレクトリ（リポジトリ外、再開に必須）： リポジトリの隣の`kirimasim-tests-work/50percent-20261023/`
 - 前回の引き継ぎ（照合の判断基準など）は [claude-code-handoff-20261023.md](claude-code-handoff-20261023.md) を参照。基準はそのまま有効です。
 
-<a id="interrupted-value"></a>
+<a id="figures-at-the-interruption"></a>
 
 ## 中断時点の数値
 
@@ -145,7 +145,7 @@
 - `runsim.py`は`--iverilog-bin <作業dir>/iverilog13/bin`を指定する。
 - Workflowは`tools/matching_kit/workflows/gap.js`を使い、`args = {repo, work: "<作業dir>", pdf, iverilogBin, parts, verifyOnly?, resume?}`を渡す。
 
-<a id="what-we-have-decided-and-discovered-in-this-work"></a>
+<a id="what-this-work-decided-and-found"></a>
 
 ## この作業で決めたこと・判明したこと
 
@@ -156,7 +156,7 @@
 - Icarus 13.0のヘッダはK.2/M.2の855定数のうち218個だけを定義（値はすべて正しい）。両シミュレータとも`vpi_compatibility.h`を持たない。Verilator 5.052の`svdpi.h`は`SV_MASK`を`~(0xffffffffU << (N))`（unsigned）にしている。`notes/annex-simdiff.md`に`docs/simulator-differences.md`向けの下書きあり。
 - 規格ヘッダの所見（検証担当報告）：K.2/I.3の非Linux分岐は`<sys/types.h>`だけでmacOSでは`uint64_t`等が無い。L.2の`1800v2017`/`1800v2023`は`VPI_COMPATIBILITY_VERSION_1800v2012`を空で定義し、後の`#elif`がエラーになる。
 
-<a id="resumption-procedure"></a>
+<a id="how-to-resume"></a>
 
 ## 再開手順
 

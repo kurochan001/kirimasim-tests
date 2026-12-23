@@ -1,6 +1,6 @@
 <a id="機能間クロス検証の補助証跡"></a>
 
-# Auxiliary evidence for cross-functional verification
+# Auxiliary evidence for cross-feature verification
 
 [English](README.en.md) / [日本語](README.md)
 
@@ -55,7 +55,7 @@ Original failures and introduction-time uncommitted-build records below remain h
 
 <a id="固定リリースの確認元選別"></a>
 
-## Selecting verification sources from fixed releases
+## Choosing which fixed release confirms a result
 
 `20261029-query/` is a JSON with pre-confirm and re-execution in Icarus Verilog 13.0. The first run executed 132 cases for the additional 3 models; the following 5 runs executed 60 cases for the bit-vector-function model. The match counts for these 60 cases are 54, 52, 55, 56, 53, and 54, respectively; 51 cases matched in all 6 runs. Results varied for 9 concatenation/replication-expression cases wider than 64 whose argument width is not a multiple of 32.
 
@@ -67,7 +67,7 @@ JSON preserves the input hash before adding the oracle metadata and the differen
 
 <a id="複合シフト代入の確認"></a>
 
-## Verify the assignment of the compound shift
+## Checking compound shift assignments
 
 [ `20261030-compound-shift.json` ](20261030-compound-shift.json) stores the upstream commit of kirimasim checked at execution start, binary fingerprints before/after the build, independent expected-value checks, fault injection evaluating the left-hand-side index 2 times, and detailed output for both seeds of 2 Verilator part-select cases. The source of the fault injection is not adopted for the regression test, but for the detection confirmation. This file will not be added to your current pass score. Rerun the check if the input changes.
 
@@ -87,13 +87,13 @@ JSON preserves the input hash before adding the oracle metadata and the differen
 
 <a id="case-insideの確認"></a>
 
-## Check case inside
+## Checking case inside
 
 [ `20261030-case-inside.json` ](20261030-case-inside.json) is the verification record of `case_inside_selection@1`. Stores the build version/binary fingerprint of upstream main `f303beca` checked immediately before execution, independent expected-value checks, a 2/3-bit minimal example comparing a signed-array item with an equal-valued item and its kirimasim output, kirimasim output from the mismatching generated test, and the minimal example's build failure with Verilator 5.052. The number of cases where the observation changes is also recorded for the 7 type of fault injections which replaced the rules of the reference model one by one with errors. The fault injection is for the detection power verification, and it is not added to the normal suite or execution coverage. The current regression result is `interaction-results/cross29-*.json`.
 
 <a id="イベントorとiffの確認"></a>
 
-## Checking events OR and iff
+## Checking event OR and iff
 
 [ `20261031-event-iff.json` ](20261031-event-iff.json) is the verification record of `event_or_iff@1`. On kirimasim `17b7192b4f05`, whose version was checked against upstream main, all 4 selected lines agreed; all 7 error types were detected through output differences: confusing conditions, incorrectly conditioning both terms, omitting the right term, waking on a condition, rejecting a mix of known 1 and X, omitting repeated named-event triggers, and making NBA immediate. The original generator, the verification tool, the fingerprint of the SV and the expected values, each change and the judgement are saved. The fault injection is not added to the number of items and the execution coverage of the normal suite.
 
@@ -153,7 +153,7 @@ Please specify a new file as the output destination, which will not overwrite ex
 
 <a id="イベント変数の再結合と登録済み待機の保持"></a>
 
-## Re-association of event variables and retention of registered waits
+## Rebinding of event variables and retention of registered waits
 
 [ `20261101-event-rebind-build.json` ](20261101-event-rebind-build.json) records agreement between the upstream and built versions of kirimasim used to run [ `event_rebinding` ](../../docs/interaction-verification.en.md#イベント変数の再結合と登録済み待機の保持), binary immutability, successful syntax and semantic analysis for 27 cases, and preservation of the inputs and result categories of the existing 2,328 cases. [ `20261101-event-rebind-prior-digests.json` ](20261101-event-rebind-prior-digests.json) fingerprints the existing 6,786 generated files, plans for 54 models, 157 saved runs, and existing model aggregates.
 

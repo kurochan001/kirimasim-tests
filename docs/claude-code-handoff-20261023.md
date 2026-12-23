@@ -226,7 +226,7 @@ unit testは 74 件成功。メタデータのlintは 3,938 本、new problem 0 
 
 生成物に加え、README、最新結果資料、累積進捗、nightly-resultsのmain集計欄も更新対象です。 Nightlyの過去時点の記述を現在の値で書き換えないでください。 mainの保存済み結果と、resultsブランチへNightlyが出すその回の結果は別です。 このハンドオフではGitHubの最新実行状況を照会していません。
 
-<a id="about-temporary-files"></a>
+<a id="temporary-files"></a>
 
 ## 一時ファイルについて
 
@@ -239,7 +239,7 @@ unit testは 74 件成功。メタデータのlintは 3,938 本、new problem 0 
 
 これらはGit未管理で消える可能性があります。final-auditは20%目標や当時のファイル集合を仮定する セッション専用検査なので、将来の変更へそのまま適用しません。以後は新しい開始状態を記録してください。
 
-<a id="initialization-message-to-pass-to-claude-code"></a>
+<a id="opening-message-for-claude-code"></a>
 
 ## Claude Codeへ渡す開始メッセージ
 

@@ -6,7 +6,7 @@
 
 シミュレーション用ランナーでformalテストも実行してしまうIssue #13と、run_kirimasim.pyが未対応判定より先に期待出力なしを判定するIssue #14の修正記録です。対象はスイート `b83d0ffd` （ 7,740 本）です。
 
-<a id="1-change-content"></a>
+<a id="1-changes"></a>
 
 ## 1. 変更内容
 

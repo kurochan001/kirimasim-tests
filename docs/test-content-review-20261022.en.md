@@ -32,11 +32,11 @@ The primary sources are the designated IEEE Std 1800-2023 PDF (`IEEE_Std_1800-20
 
 <a id="指摘"></a>
 
-## Observations
+## Findings
 
 <a id="f01-procedural-assigndeassign-の左辺にpart-selectを使っている"></a>
 
-### F01 : using part-select on the left side of procedural assign/deassign
+### F01: uses a part-select on the left-hand side of procedural assign/deassign
 
 Scope: [test_sched_procedural_assign_part_select.sv 28 at that time](https://github.com/kurochan001/kirimasim-tests/blob/a77a826cd89ad478617ac82b18be9df7d99e3571/tests/ch4/test_sched_procedural_assign_part_select.sv#L28), line 36 in the same source. Because the code was removed by the fix, links point to the commit at the time of the finding.
 
@@ -48,7 +48,7 @@ Amendment: Make the partial selection a negative example to be rejected. To test
 
 <a id="f02-wildcard-importの候補を実際にimportされた名前として再exportしている"></a>
 
-### F02 : re-exporting wildcard import candidates as actual imported names
+### F02: re-exports wildcard import candidates as if they had been imported
 
 Scope:
 
@@ -63,7 +63,7 @@ Proposed fix: explicitly import required names in the exporting package, then te
 
 <a id="f03-outputで駆動される接続先変数に宣言時の手続き的初期化がある"></a>
 
-### F03: The destination variable driven by output has a declaration-time procedural initialization.
+### F03: a connected variable driven by an output also has a procedural initialization in its declaration
 
 Scope:
 
@@ -80,7 +80,7 @@ Proposed fix: remove destination initialization and provide required initial val
 
 <a id="f04-programの終了でモジュール側の観測より先にシミュレーションが終わる"></a>
 
-### F04 : program ends, simulation ends before module side observation
+### F04: the end of the program ends the simulation before the module's observation
 
 Scope:
 
@@ -129,7 +129,7 @@ Proposed correction: if 42 is intended to observe checker 2 failing, move the re
 
 <a id="f08-vpi_get_str-の共有一時バッファを複数の文字列として保持している"></a>
 
-### F08: The temporary buffer of `vpi_get_str()` is kept as multiple strings.
+### F08: keeps the shared temporary buffer of `vpi_get_str()` as if it were several strings
 
 Target C files (each affects the same-named SV test):
 
@@ -153,7 +153,7 @@ Proposed fix: copy each `vpi_get_str()` result into owned storage before the nex
 
 <a id="f09-再入するdpi-exported-taskの引数がstaticで共有される"></a>
 
-### F09 : Re-enter DPI exported task arguments are shared static
+### F09: the arguments of a re-entered DPI exported task are static and shared
 
 Scope: [test_dpi_import_task_reentrant_wait.sv:35](../tests/ch35/test_dpi_import_task_reentrant_wait.sv#L35)。
 

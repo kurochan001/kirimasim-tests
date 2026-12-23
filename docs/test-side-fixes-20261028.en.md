@@ -1,6 +1,6 @@
 <a id="テスト側の失敗と-issue-619-の修正2026-10-28"></a>
 
-# Test side failure and fix for Issue #6 - #19 (2026-10-28)
+# Test-side failures and fixes for Issues #6 to #19 (2026-10-28)
 
 [English](test-side-fixes-20261028.en.md) / [日本語](test-side-fixes-20261028.md)
 
@@ -43,7 +43,7 @@ Changed 46 test files in total (#11 changes C only). No tests were added or remo
 
 <a id="3-実行証跡とカバレッジ"></a>
 
-## 3. Execution evidence and coverage.
+## 3. Execution evidence and coverage
 
 Existing execution evidence becomes stale because the changed tests have new input hashes. Reran the 46 modified tests on Icarus 13.0 and Verilator 5.052, and added the following evidence.
 

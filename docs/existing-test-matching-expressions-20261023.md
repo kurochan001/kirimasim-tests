@@ -1,4 +1,4 @@
-<a id="the-test-is-based-on-the-existing-test-requirements-formula-width-signedness-arithmetic-2026-10-23"></a>
+<a id="existing-test-requirement-mapping-expressions-width-signedness-and-arithmetic-2026-10-23"></a>
 
 # 既存テストの要求照合：式・幅・符号・算術（2026-10-23）
 
@@ -29,7 +29,7 @@
 
 今回、テスト入力・期待値・引用・要求定義・ランナーは変更していません。 12,319行の要求定義、既存の対応根拠・集合証拠、分母の識別子を保っていることを確認しました。 前回までの未コミット変更も保持しています。
 
-<a id="the-observation-and-the-practical-evidence-used"></a>
+<a id="accepted-observations-and-execution-evidence"></a>
 
 ## 採用した観測と実行証跡
 
@@ -65,7 +65,7 @@
 
 carry_01/02/04/05/06はLHSが元のoperandより狭く、 最大幅で生じる最上位carryを右へ1bit移しても表示範囲外となります。 この観測だけを最大幅のcarryの保持／損失の証拠とせず、 LHSが広く、途中の幅の違いが出力へ現れるcarry_03/07/08を優先しました。 前者の各下位値を他の演算要求へ詳しく照合する作業は残件です。
 
-<a id="m20-difference-between-the-value-of-signed--unsigned-and-the-return-width-check"></a>
+<a id="m20-the-value-of-signedunsigned-versus-a-check-of-the-returned-width"></a>
 
 ## M20：$signed／$unsignedの値と、返却幅の検査の違い
 
@@ -73,7 +73,7 @@ carry_01/02/04/05/06はLHSが元のoperandより狭く、 最大幅で生じる�
 
 符号変換後の値や拡張の検査には役立ちますが、返却式自体の幅を$bitsや連結で区別していません。 同じ幅へ受ける$unsignedの例には、単なるidentityでも一致するものがあります。 また返却幅を誤って変えても、その後の符号拡張／切り詰めで同じ値になる場合があります。 入力と同じビット数のpacked値を返すという11.7の要求全体は保留しました。
 
-<a id="m21-size-cast-only-by-name-and-minimum-value-that-does-not-change-with-self-inversion"></a>
+<a id="m21-a-size-cast-in-name-only-and-a-minimum-value-that-negation-leaves-unchanged"></a>
 
 ## M21：名前だけのサイズcastと、自己反転しても変わらない最小値
 
@@ -81,7 +81,7 @@ carry_01/02/04/05/06はLHSが元のoperandより狭く、 最大幅で生じる�
 
 [test_signed_overflow.sv](../tests/ch11/test_signed_overflow.sv) の 8bit最小値-128のunary minusは、同じ幅で-128へ戻ります。 この入力だけならnegationを省略しても通ります。 加算overflowの観測は登録し、unary minusの要求には別テストの5からFBを得る観測を採用しました。
 
-<a id="m22-when-only-part-of-the-complex-demand-is-observed"></a>
+<a id="m22-observing-only-part-of-a-compound-requirement"></a>
 
 ## M22：複合要求の一部だけを観測する場合
 
@@ -89,7 +89,7 @@ carry_01/02/04/05/06はLHSが元のoperandより狭く、 最大幅で生じる�
 
 [test_short_circuit_side_effects.sv](../tests/ch11/test_short_circuit_side_effects.sv) は、 短絡で副作用が起きないことと、bitwise演算で必要な副作用が残ることを確認できます。 ただし評価すると実行時エラーになるoperandは刺激しないため、 エラー抑止も含む受入条件全体の証拠にはしていません。
 
-<a id="hold-decisions-and-checks"></a>
+<a id="deferral-decisions-and-checks"></a>
 
 ## 保留判断と検査
 

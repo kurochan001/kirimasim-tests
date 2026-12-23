@@ -14,7 +14,7 @@ The existing tests were repeatedly compared, and the provisional requirements co
 
 <a id="集計"></a>
 
-## Aggregation
+## Totals
 
 - Mapped requirements: initial 1,242 → 2,465 (1,223 added).
 - Added mapping evidence: 1,296 entries, 418 tests. The scope is only the checked observations in each file.

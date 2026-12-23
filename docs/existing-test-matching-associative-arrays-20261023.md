@@ -95,7 +95,7 @@ nextをlastの節、prevをnextの節、string indexをwildcardの節へ対応�
 
 first/lastにも同じ問題があり、keyが正しく更新されてもstatusをBooleanとしてしか見ないテストは保留しました。 通常の1とnarrow時の-1を観測する集合に分けています。 int変数へ代入するだけではmethod式自体の型・幅も測れないため、signatureの行は別途保留です。
 
-<a id="m46-differentiation-of-the-terminal-status-key-retention-and-nonexistent-input-of-the-scan"></a>
+<a id="m46-distinguish-the-final-status-of-a-traversal-key-retention-and-a-nonexistent-input-key"></a>
 
 ## M46：走査の終端status・key保持・未存在inputを区別する
 
@@ -121,7 +121,7 @@ invalid indexの書込みが無視されること、missing readが既定値を�
 
 delete(missing-key)を呼んでいても、size0やexists falseだけでは「warningを出さない」を確認できません。 warningを含む要求行は保留し、delete()による全削除などの独立した観測だけを採用しました。
 
-<a id="m49-the-conversion-normalization-and-sequence-cannot-be-verified-by-the-standard-correct-example-of-the-key"></a>
+<a id="m49-legal-keys-alone-do-not-verify-conversion-normalization-or-order"></a>
 
 ## M49：キーの規格上正しい例だけでは変換・正規化・順序は確認できない
 
@@ -131,7 +131,7 @@ wildcardにintとstring literalを入れてsize2とするだけでは、leading 
 
 struct keyのforeachでcountとsumだけを見るケースも、順序や同一実行中の安定性を確認しません。 empty/nullを含む複合keyの刺激も別途必要です。
 
-<a id="m50-differentiate-between-value-copy-and-full-entry-copy-recursive-deep-copy"></a>
+<a id="m50-distinguish-a-value-copy-a-copy-of-all-entries-and-a-recursive-deep-copy"></a>
 
 ## M50：値コピーと全entryコピー、再帰的なdeep copyを区別する
 

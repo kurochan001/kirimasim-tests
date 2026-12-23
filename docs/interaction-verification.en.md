@@ -754,7 +754,7 @@ Check checks generated results, selection plans, aggregates from saved execution
 
 <a id="issue-21の境界条件の回帰テスト"></a>
 
-### Regression test of boundary conditions for issue #21
+### Regression tests for the boundary conditions of Issue #21
 
 Issue #21 added 74 cases in total: 9 event cases, NBA16 cases, 18 composite-type cases, I/O13 cases, and 18 file-monitoring cases. Only 18 of these cases are selected cases in `heap_file_monitor_context@1`. The remaining 56 cases are regression tests for mechanism boundaries, not part of t-way achievement rates for cross models with defined factors and complete targets. Also reuse existing tests, managing each candidate's primary observations, controls, standard rationale, and input fingerprints in [Mapping registry](../coverage/combination-gaps.json).
 
@@ -1535,7 +1535,7 @@ Passed 512 tool regression tests and consistency checks of generated artifacts, 
 
 <a id="udpの配列接続と駆動強度の解決"></a>
 
-### Array connections and drive-strength resolution in UDP
+### Array connections and drive-strength resolution in UDPs
 
 `udp_array_strength` combines combinational UDP from Clause 29 with primitive-array connections and drive strengths from Clause 28. Existing [Strengths and arrays of UDP](../tests/ch29/test_udp_instance_strength_and_array_range.sv) is unchanged. Moved Chapter 28 × Chapter 29 from E existing verification to M finite model. All 25 cases are mapped to this chapter pair.
 
@@ -1577,7 +1577,7 @@ Passed 521 tool regression tests and consistency checks of generated artifacts, 
 
 <a id="generateで生成した逐次udpの状態と入力変換"></a>
 
-### State and input conversion of sequential UDP created by generate
+### State and input conversion of sequential UDPs created by generate
 
 `generated_udp_state` combines sequential UDP from Clause 29, generate from Clause 27, and storage to bit/logic from Clause 6. Existing [Per-instance state of sequential UDP](../tests/ch29/test_sequential_udp_state_per_instance.sv) and [Initial value of UDP](../tests/ch29/test_udp_initial_value_is_current_state.sv) are unchanged. Moved Chapter 27 × Chapter 29 and Chapter 6 × Chapter 29 from R requiring review to M finite models. Map all 36 cases to Chapter 27 × Chapter 29, and 24 cases storing X/Z to Chapter 6 × Chapter 29.
 
@@ -1696,7 +1696,7 @@ All 546 tool unit tests and 11 consistency checks succeeded. Metadata covers 10,
 
 <a id="イベント変数の再結合と登録済み待機の保持"></a>
 
-### Re-association of event variables and retention of registered waits
+### Rebinding of event variables and retention of registered waits
 
 `event_rebinding` combines the event type of chapter 6 and the named event wait of chapter 15. Moved the Chapter 6 × Chapter 15 cross-check, which had checked 1 existing examples with [Triage ledger](chapter-cross-triage.en.md), to a finite model. The original [test_event_rebinding_retains_old_wait](../tests/ch6/test_event_rebinding_retains_old_wait.sv) is retained.
 

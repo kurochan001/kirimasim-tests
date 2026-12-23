@@ -10,7 +10,7 @@ SVAは、SystemVerilogで「条件が成立したら次のクロックで応答�
 
 まず[実例1](#実例1実際のテストから出力を読み解く)で出力を手計算し、[実例2](#実例2同じ規則を決まった入力以外でも確かめる)でフォーマル検証とのつながりを見ます。件数や証明範囲、全件の再実行方法は、その後にまとめています。
 
-<a id="1-read-the-output-from-the-actual-test"></a>
+<a id="example-1-reading-the-output-of-an-actual-test"></a>
 
 ## 実例1：実際のテストから出力を読み解く
 
@@ -40,7 +40,7 @@ first_match(a ##[1:3] b)
 
 `a ##[1:3] b`は15・25・35nsの3回一致し、`first_match`を付けると15nsだけになります。「一致」は、開始からその時点までが式に合った、という意味です。
 
-<a id="what-changes-when-you-put-a-condition-behind-it"></a>
+<a id="what-changes-when-a-condition-follows"></a>
 
 ### 後ろに条件を付けると、何が変わるか
 
@@ -85,7 +85,7 @@ MATCH test_sequence_first_match: 15 ticks, 15 actions
 
 ここでの`MATCH`は、参照評価器が作った5行の出力と`.expected`が一致した、という意味です。15 actionsは、5行に並んだ時刻の個数の合計です。特定のシミュレータがこのSVAを正しく実行した、という判定ではありません。
 
-<a id="2-verify-the-same-rule-for-inputs-other-than-the-fixed-one"></a>
+<a id="example-2-checking-the-same-rule-for-inputs-other-than-the-fixed-ones"></a>
 
 ## 実例2：同じ規則を、決まった入力以外でも確かめる
 
@@ -109,7 +109,7 @@ first_match((a ##[1:2] b) or (a ##2 c))
 
 最初の一致が二つとも75nsに来ます。したがって`first_match`でも**一致数は2**であり、期待出力の`75 75`につながります。
 
-<a id="what-do-we-compare-in-formal-verification"></a>
+<a id="what-does-formal-verification-compare"></a>
 
 ### フォーマル検証では何を比較するか
 
@@ -153,7 +153,7 @@ BMC深度8は、この検証用モデルのステップ数の設定です。実�
 
 この検査で分かるのは、**選んだ式について二つの実装の計算が合うこと**です。シミュレータ全体や、あらゆるSVA式の正しさを証明したわけではありません。
 
-<a id="total-and-number-of-verification-attempts"></a>
+<a id="overview-of-the-work-and-the-number-of-checks"></a>
 
 ## 取り組み全体と検証件数
 
@@ -171,11 +171,11 @@ BMC深度8は、この検証用モデルのステップ数の設定です。実�
 
 読み取った値を「サンプル」と呼びます。「シーケンス」は`a ##[1:3] b`のような信号の変化の並び、「プロパティ」はその並びに対して守るべき規則です。例えば`a |=> b`は、aが成立したら次のtickでbの成立を求めるプロパティです。
 
-<a id="the-mechanism-is-shown-in-the-diagram"></a>
+<a id="the-mechanism-in-diagrams"></a>
 
 ## 仕組みを図で見る
 
-<a id="1-calculate-the-output-of-the-test-from-the-given-input"></a>
+<a id="1-compute-the-output-of-a-test-from-its-fixed-input"></a>
 
 ### 1. 決まった入力から、テストの出力を計算する
 
@@ -192,7 +192,7 @@ flowchart TD
 
 M2の10本、M3の28本、M4の7本が対象です。M3で見つかった期待出力・説明の誤り2件は、ユーザー承認後に修正しました。
 
-<a id="2-compare-the-evaluation-rules-of-the-evaluator-with-other-implementations"></a>
+<a id="2-compare-the-evaluators-rules-with-a-separate-implementation"></a>
 
 ### 2. 評価器の計算規則を、別の実装と照合する
 
@@ -214,7 +214,7 @@ RTLは、ここでは「計算の状態や手順を回路として書いたモ�
 
 従来の10本のformal-pilotは固定入力でのモデル検査でした。今回の拡張では、入力を自由変数にし、特定の刺激に限定する`assume`は置いていません。
 
-<a id="view-of-the-result"></a>
+<a id="how-to-read-the-results"></a>
 
 ## 結果の見方
 
@@ -233,7 +233,7 @@ RTLは、ここでは「計算の状態や手順を回路として書いたモ�
 
 ここでのFAILは、**わざと入れた誤りを検出できた**という予定どおりの結果です。現行の評価器で新たな誤りが見つかった、という意味ではありません。UNKNOWN・TIMEOUT・ERRORは成功に数えません。
 
-<a id="what-did-you-compare-with-the-40-model"></a>
+<a id="what-did-the-40-models-compare"></a>
 
 ## 40モデルで何を比べたか
 
@@ -250,7 +250,7 @@ RTLは、ここでは「計算の状態や手順を回路として書いたモ�
 
 内部では、シーケンス評価を有限状態機械に、有限入力のプロパティ・関数評価を全組合せの結果表に変換します。式・幅・遅延範囲などはモデルごとに固定しており、すべてのSVA式を証明したわけではありません。
 
-<a id="111-whats-new-in-the-case-extension"></a>
+<a id="what-did-the-extension-to-111-cases-add"></a>
 
 ## 111ケースへの拡張で何が増えたか
 
@@ -271,7 +271,7 @@ RTLは、ここでは「計算の状態や手順を回路として書いたモ�
 
 ここで確かめたのは、**入力条件を0／1に判定した後、シーケンスの一致を数える部分**です。アサーション全体の成否、判定式自体の型・4値演算・サンプリング、`disable iff`や表示の実行まで証明したわけではありません。[拡張の詳細](sva-formal-expansion-20261026.md)に演算別の件数、対応付けの例、証跡と残る課題をまとめています。
 
-<a id="specific-example-of-a-counterexample-forget-to-count-one-tick-at-the-end"></a>
+<a id="a-concrete-counterexample-the-last-tick-is-not-counted"></a>
 
 ## 反例の具体例：終わりのtickを一つ数え忘れる
 
@@ -313,7 +313,7 @@ RTLは、ここでは「計算の状態や手順を回路として書いたモ�
 
 ## 再実行
 
-<a id="prepare"></a>
+<a id="preparation"></a>
 
 ### 準備
 
@@ -351,7 +351,7 @@ python3 tools/sva_formal_sweep.py --sby "$SBY_BIN" \
 
 このコマンドは、111ケースずつのBMC・PDR、cover・誤り検出に加え、実テストとの対応付けも記録します。
 
-<a id="rerun-only-2"></a>
+<a id="rerun-only-example-2"></a>
 
 ### 実例2だけを再実行する
 
@@ -373,7 +373,7 @@ first_match_tie_mutant_bmc: FAIL (expected FAIL)
 
 末尾の集計は`{"ok": true, "counts": {"PASS": 3, "FAIL": 1}}`になります。別のケースも加える場合は、`--case gated_past`などを追加します。
 
-<a id="do-not-run-the-tool-only-view-the-current-catalog-generation-rtl"></a>
+<a id="view-only-the-generated-rtl-of-the-current-catalog-without-running-the-tools"></a>
 
 ### ツールを動かさず、現在のカタログの生成RTLだけを見る
 
@@ -383,7 +383,7 @@ first_match_tie_mutant_bmc: FAIL (expected FAIL)
 python3 tools/sva_reference/formal.py --emit-only --output-dir "$FORMAL_RTL_DIR"
 ```
 
-<a id="checks-the-correspondance-of-saved-results-with-the-current-source"></a>
+<a id="check-that-the-saved-results-match-the-current-sources"></a>
 
 ### 保存済み結果と現在のソースの対応を確かめる
 
@@ -407,7 +407,7 @@ python3 tools/sva_formal_sweep.py \
 
 基本セットは`tools/sva_reference/`のPythonソースの変更を検出します。追加セットでは、拡張用コードや対応付け対象のテスト、モデル・設定ハッシュも検査します。再実行した結果と差分を確認してから証跡を更新します。期待出力との不一致が出た場合は、モデル・入力・符号化・有限トレースの境界を調べ、条文で判断します。既存の期待出力や説明を修正する際は、承認と[台帳更新手順](../coverage/README.md)に従います。
 
-<a id="the-relationship-between-metadata-ci-and-coverage-rate-is-discussed"></a>
+<a id="relationship-to-metadata-ci-and-coverage"></a>
 
 ## メタデータ・CI・網羅率との関係
 

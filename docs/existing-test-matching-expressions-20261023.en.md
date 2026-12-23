@@ -1,6 +1,6 @@
 <a id="既存テストの要求照合式幅符号算術2026-10-23"></a>
 
-# The test is based on the existing test requirements: formula, width, signedness, arithmetic (2026-10-23).
+# Existing-test requirement mapping: expressions, width, signedness and arithmetic (2026-10-23)
 
 [English](existing-test-matching-expressions-20261023.en.md) / [日本語](existing-test-matching-expressions-20261023.md)
 
@@ -31,7 +31,7 @@ Test inputs, expected values, citations, requirement definitions, and runners ar
 
 <a id="採用した観測と実行証跡"></a>
 
-## The observation and the practical evidence used.
+## Accepted observations and execution evidence
 
 [test_propagated_operand_sign.sv](../tests/ch11/test_propagated_operand_sign.sv) assigns the sum of signed and unsigned 8bit operands to 16bit and checks 510. Compare the same operation using destinations with different signs to distinguish incorrectly deriving operation signedness from the destination. Also registered the result 4294967296 of receiving the sum of 32bit unsigned and int into 64bit, along with a signed-cast control case.
 
@@ -67,7 +67,7 @@ In carry_01 / 02/04/05/06, LHS is narrower than the original operand, so even sh
 
 <a id="m20signedunsignedの値と返却幅の検査の違い"></a>
 
-## M20: Difference between the value of $signed / $unsigned and the return width check
+## M20: the value of $signed/$unsigned versus a check of the returned width
 
 For example: [test_system_signed.sv](../tests/ch11/test_system_signed.sv), [test_cast_unsigned.sv](../tests/ch11/test_cast_unsigned.sv), [test_signed_unsign.sv](../tests/ch11/test_signed_unsign.sv).
 
@@ -75,7 +75,7 @@ These help check converted-sign values and extension but do not distinguish the 
 
 <a id="m21名前だけのサイズcastと自己反転しても変わらない最小値"></a>
 
-## M21: Size cast only by name and minimum value that does not change with self-inversion
+## M21: a size cast in name only, and a minimum value that negation leaves unchanged
 
 Despite its name/heading Size Casting, [test_size_cast.sv](../tests/ch11/test_size_cast.sv) does not use size-cast `N'(expr)`. Part-select and concatenation results alone do not verify a cast's intermediate size context.
 
@@ -83,7 +83,7 @@ Unary minus on the minimum 8bit value -128 in [test_signed_overflow.sv](../tests
 
 <a id="m22複合要求の一部だけを観測する場合"></a>
 
-## M22: When only part of the complex demand is observed.
+## M22: observing only part of a compound requirement
 
 [test_real_operand_result_types.sv](../tests/ch11/test_real_operand_result_types.sv) directly checks width 32 of shortreal + int, but has no example showing that shortreal, when used only as the condition, does not promote the type. The real-condition example uses real type. The complete shortreal row, including the condition-operand exception, remains pending.
 
@@ -91,7 +91,7 @@ Unary minus on the minimum 8bit value -128 in [test_signed_overflow.sv](../tests
 
 <a id="保留判断と検査"></a>
 
-## Hold decisions and checks
+## Deferral decisions and checks
 
 Added 35 entries across 32 files to [Review judgement table](../coverage/test-matching-reviews.json), bringing the totals to 167 entries across 156 files. This is a number of scope-limited decisions, not a number of completed reviews of the entire file, and is not added to the coverage.
 

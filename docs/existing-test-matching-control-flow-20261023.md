@@ -68,7 +68,7 @@ X/Zリテラルをintへ代入してからcase比較しており、controllerに
 
 [test_foreach_loop_2.sv](../tests/ch12/test_foreach_loop_2.sv) の最後のbreakも、判定がsum\>=6だけです。 breakを無視して全要素の和15まで処理しても通ります。
 
-<a id="m25-the-violation-report-cannot-be-verified-by-the-branch-result-of-uniquepriority-alone"></a>
+<a id="m25-the-branch-taken-by-uniquepriority-alone-does-not-verify-the-violation-report"></a>
 
 ## M25：unique/priorityの分岐結果だけでは違反報告を確認できない
 
@@ -94,7 +94,7 @@ repeat(count)やrepeat(count*2)の入力を本体中に変えず、count関数�
 
 [test_foreach_index_shadows_outer.sv](../tests/ch12/test_foreach_index_shadows_outer.sv) の外部変数不変はscopeの強い観測ですが、 同時activationでのautomatic storage分離や、labelでimplicit scopeを名付ける形式までは確認しません。 [test_array_loops_and_strings.sv](../tests/ch7/test_array_loops_and_strings.sv) も、名前にstringsがあっても foreachの対象は固定配列だけで、文字列の走査は行いません。
 
-<a id="m28-special-conditions-for-case-inside-and-pattern"></a>
+<a id="m28-special-conditions-of-case-inside-and-patterns"></a>
 
 ## M28：case insideとパターンの特殊条件
 
@@ -102,7 +102,7 @@ repeat(count)やrepeat(count*2)の入力を本体中に変えず、count関数�
 
 パターンのbindingやfilter成功／失敗には有効観測がありますが、X/Zを含む結果のknown性、 failed &&&節以降の短絡、false枝へのscope漏れ、曖昧なBoolean filterは未観測です。 case内binding/filterの観測を登録し、それらの別要求を埋めたことにはしていません。
 
-<a id="hold-decisions-and-checks"></a>
+<a id="deferral-decisions-and-checks"></a>
 
 ## 保留判断と検査
 

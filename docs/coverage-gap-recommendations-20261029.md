@@ -1,4 +1,4 @@
-<a id="coverage-gap-investigation-and-additional-test-candidate-2026-10-29"></a>
+<a id="coverage-gaps-and-candidates-for-additional-tests-2026-10-29"></a>
 
 # カバレッジギャップ調査と追加テスト候補（2026-10-29）
 
@@ -92,7 +92,7 @@
 |N 確率分布関数のアルゴリズム| 39 | 29 | 10 | 0 | 29 |
 | **合計** | **12,298** | **10,986** | **1,312** | **3,656** | **7,330** |
 
-<a id="3-section-has-been-handled-but-no-record-of-pass-result-top-25"></a>
+<a id="3-clauses-with-mapped-tests-but-no-recorded-pass-top-25"></a>
 
 ## 3. 対応済みだがパス結果の記録がない節（上位25）
 
@@ -124,7 +124,7 @@
 |37.28 パラメータ、specparam、defparam、パラメータ代入| 34 | 34 | 27 | 7 |
 |37.41 タスクと関数の宣言| 29 | 27 | 27 | 0 |
 
-<a id="4-many-unmatched-sections-top-25"></a>
+<a id="4-clauses-with-the-most-unmapped-requirements-top-25"></a>
 
 ## 4. 未対応の多い節（上位25）
 
@@ -169,7 +169,7 @@
 | `ch18/test_constraint_guards.sv` | 18.5.12 | guard の 0/1/E/R 論理 | 未対応行は0。既存テストが観測済みで、不足は実行証跡。**新規テスト不要** |
 | `ch19/test_coverage_option_levels.sv` | 19.7 / 19.7.1 | option / type_option の許可レベル | 未対応行の多くは「禁止レベル」で、正常系テストでは観測できない。台帳の kind も normal のため、illegal へ再分類するか解釈保留にするかの判断が必要。**保留** |
 
-<a id="51-link-to-existing-test"></a>
+<a id="51-links-to-existing-tests"></a>
 
 ### 5.1 既存テストへのリンク
 
@@ -215,7 +215,7 @@
 | 10.8 | 6 |代入に準じる文脈の伝播| Icarus / Verilator |
 | 8.29 | 5 |クラスオブジェクトのnew／delete、弱参照| Verilator |
 
-<a id="7-cluster-that-prioritizes-evidence-over-new-tests"></a>
+<a id="7-clusters-that-need-evidence-more-than-new-tests"></a>
 
 ## 7. 新規テストより証跡を優先するクラスタ
 

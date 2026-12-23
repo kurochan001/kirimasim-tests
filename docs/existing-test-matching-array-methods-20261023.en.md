@@ -51,7 +51,7 @@ Simulators were not rerun. Because the inputs are unchanged, checked the saved I
 
 <a id="m36未規定のlocator結果順を固定するoracle"></a>
 
-## M36: Oracle fixing unspecified locator result order
+## M36: an oracle that fixes the unspecified order of locator results
 
 [test_array_method_index_argument.sv](../tests/ch7/test_array_method_index_argument.sv) stimulates rename of iterator/index and avoidance of collision with index members of the structure. However, the find values 20/40, the find_index indices 2/4, and the record values 10/20 are displayed in order without sorting, and that order is fixed in the expected output.
 
@@ -59,7 +59,7 @@ Locator search order is unspecified in 7.12.1. Reversed results can also conform
 
 <a id="m37size先頭値だけでは内容や位置を確認できない"></a>
 
-## M37: Content and position cannot be verified by size and initial value alone.
+## M37: size and the first value alone do not verify contents or positions
 
 There are several tests that only check the size of unique/unique_index. Same-size results with duplicates, omissions, or incorrect representative indices can pass, so adopted another test checking all representative values. Checking only find's result count does not verify the complete returned matching multiset.
 
@@ -69,7 +69,7 @@ MAXIMUM uses set-level evidence combining size1 and projection for duplicate max
 
 <a id="m38ソートの両端と相関したkeyだけを見る"></a>
 
-## M38: Only see the keys that correspond to the two ends of the sort
+## M38: observing only keys correlated with the two ends of the sort
 
 Checking only endpoints after sort/rsort cannot detect incorrect middle ordering or lost elements. Tests check every position for ordinary scalars, but evidence checking every position with with-keys is insufficient.
 
@@ -107,7 +107,7 @@ For a result of type logic, [test_array_and_or_xor.sv](../tests/ch7/test_array_a
 
 <a id="m42iteratorの値名前scope次元戻り値型を区別する"></a>
 
-## M42: Differentiate the value, name, scope, dimension, and return type of the iterator.
+## M42: distinguish the iterator's value, name scope, dimension and return type
 
 `sum with (item.index)` has element values 1 .. Indices 0 .. rather than sum 15 of 5 Registered the observation returning sum 10 of 4 under INDEX-QUERY. Do not claim verification of dimension2 or higher, explicit dimension arguments, or associative index types. first/last on ordinary 0-based arrays are not equated with associative first()/last() or reversed-range boundaries.
 

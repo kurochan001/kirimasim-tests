@@ -14,7 +14,7 @@ The 2026-10-24 ledger review reworked reserved-word rows into requirements to de
 
 <a id="集計"></a>
 
-## Aggregation
+## Totals
 
 |Item|Before|After|
 | --- | ---: | ---: |
@@ -73,7 +73,7 @@ The list of reserved words is an addition to each version made from each table o
 
 <a id="確かめていない範囲"></a>
 
-## Unverified range
+## What was not verified
 
 - The test only checks that the word is reserved in the specified version.
 - I have not verified that "the specified version does not reserve any other words" or that `begin_keywords` works instead of the default set. These are separate requirements (exceptions of 22.14.4, lines of 22.14).

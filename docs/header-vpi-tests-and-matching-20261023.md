@@ -12,7 +12,7 @@
 
 20%超過の後、50%を目標に作業を続け、途中で区切りました。 この記録は、そのうち独立した検証を終えた部分だけを台帳へ取り込んだ結果です。 検証が済んでいない新規テストと照合案は取り込んでいません。
 
-<a id="aggregation"></a>
+<a id="totals"></a>
 
 ## 集計
 
@@ -35,7 +35,7 @@
 
 ## 内訳
 
-<a id="1-new-tests-for-annex-c-headers-24-tests-1081-requirements"></a>
+<a id="1-new-tests-for-the-c-headers-in-the-annexes-24-tests-1081-requirements"></a>
 
 ### 1. 附属書のCヘッダを検証する新規テスト（24本、1,081要求）
 
@@ -67,7 +67,7 @@
   - Icarus Verilog 13.0：ヘッダが一部の定数と宣言しか持たないため、どれも一致しません。
   - 互換テスト6本と`test_svdpi_h_sv_mask`は、どちらのシミュレータとも一致しないため`:oracle: spec`だけにしています。
 
-<a id="2--new-tests-of-the-vpi-object-model-in-the-37-chapter-24-tests-193-requirement"></a>
+<a id="2-new-tests-of-the-vpi-object-model-in-clause-37-24-tests-193-requirements"></a>
 
 ### 2. 37章のVPIオブジェクトモデルの新規テスト（24本、193要求）
 
@@ -75,7 +75,7 @@
 - 作成担当が26本を書き、別の検証担当が全テストと全照合案を確認しました。テスト24本が合格、照合案は195件が採用、36件が却下です。 欠陥ありとされた2本（`test_vpi_io_decl_relations_props`、`test_vpi_nettype_net_select_kind`）は、期待値の一部が規格から導けないため取り込んでいません。
 - 23本は`:oracle: spec`だけです。Icarus 13.0はヘッダに定数が足りずC helperをコンパイルできず、Verilator 5.052はVPIで登録したシステムタスクを呼べません。 C helperは、1800-2023版の標準ヘッダに対してCでは警告なし、C++では文字列リテラルの変換警告だけでコンパイルできることを確認しました。 `test_vpi_def_line_directive`はIcarus 13.0と一致します。
 
-<a id="3-compare-to-existing-test-150-requirement"></a>
+<a id="3-mapping-of-existing-tests-150-requirements"></a>
 
 ### 3. 既存テストの照合（150要求）
 
@@ -86,7 +86,7 @@
   - 型・符号・境界の片側しか観測していない。
   - 引用節が足りず、照合の対象外になる（引用を足せば対応できる例が多数あったが、テストの入力が変わり実行証跡が古くなるため、今回は見送った）。
 
-<a id="added-findings-and-holds-m98m129"></a>
+<a id="added-findings-and-deferrals-m98m129"></a>
 
 ## 追加した指摘と保留（M98–M129）
 

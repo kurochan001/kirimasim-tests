@@ -1,6 +1,6 @@
 <a id="ieee-1800-2023-要求カバレッジ集計"></a>
 
-# IEEE 1800-2023 requirement coverage aggregation
+# IEEE 1800-2023 requirement coverage summary
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
@@ -10,7 +10,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 <a id="全規格の要求台帳に対する暫定値"></a>
 
-## Provisional values for the full standard requirement registry
+## Provisional values for the ledger of the whole standard
 
 - Requirement coverage (test design): 99.96% ( 12327/12332 ).
 - Execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.01% (3577/12332). Each requirement counts once if any of these tools confirms it. Of these, 3284 rows are confirmed by a simulator and 293 rows by formal checks alone.
@@ -20,7 +20,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 <a id="既存テストの集計状況"></a>
 
-## Aggregation of existing tests
+## Status of the existing tests
 
 - 7487 of 23178 tests have a registered correspondence with the requirements. 15691 tests remain unregistered.
 - The above coverage rate is calculated only for the part which registered the response to the demand by confirming the stimulus and the expected result. Existing tests that are not registered are also useful for verification, but their contribution is not yet reflected in the proportion.
@@ -30,7 +30,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 <a id="確定値"></a>
 
-## Definite value
+## Confirmed values
 
 - Requirement coverage (test design): pending.
 - Execution coverage of standard requirements: pending.
@@ -39,7 +39,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 <a id="残件"></a>
 
-## Remains
+## Remaining work
 
 - There is a record of the path result corresponding to the current input: 11089 line.
 - No record of passed/passout results: 1238 line.
@@ -392,7 +392,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 
 <a id="章附属書別登録項目に対する割合"></a>
 
-## By chapter and appendix (percentage of registered items)
+## By chapter and annex (percentage of registered items)
 
 - 1 Overview: test mapping no registered items, execution confirmed no registered items, confirmed by Icarus Verilog, Verilator or SymbiYosys no registered items, interpretation pending 0 rows.
 - 2 Normative references: test mapping 2/2 ( 100.00% ), execution confirmed 0/2 ( 0.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 0/2 ( 0.00% ), interpretation pending 0 rows.

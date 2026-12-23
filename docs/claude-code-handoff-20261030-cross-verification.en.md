@@ -22,7 +22,7 @@ Read [Saved-run summary](interaction-verification.en.md#保存実行の概要), 
 
 <a id="2-ユーザーの方針と作業上の注意"></a>
 
-## 2. User's policy and precautions during operation
+## 2. The user's policy and working cautions
 
 - Report progress and results concisely in Japanese. The situation is shared even during long verification. English reports previously led to requests to restate them, so always report in Japanese.
 - The user repeatedly requested commits/pushes to main, so work has proceeded by applying changes after verification.
@@ -46,7 +46,7 @@ Read [Saved-run summary](interaction-verification.en.md#保存実行の概要), 
 
 <a id="2026-10-31issue-の対応このコミット"></a>
 
-### 2026-10-31: issue handling in this commit.
+### 2026-10-31: Issues handled in this commit
 
 - Compared against the standard the 432 cases in #22–#28, plus #36–#39, that a batch run on another simulator (Ghost) classified as “test-side issues.” Fixed approximately 90 tests; retained the remainder as standard-compliant tests that Ghost does not match.
 - #22: also excluded formal tests from `tools/run_ghost.py`. Saved Ghost results stopped counting after the runner fingerprint changed, reducing the verified-execution rate to 50.93%. Saving a new Ghost execution, such as `latest/ghost.json` from Nightly, in `coverage/results/` restores it.
@@ -130,7 +130,7 @@ In versions newer than `f303beca`, the entire cross is not executed. Handwritten
 
 <a id="不一致1件の再現箇所"></a>
 
-### Reproduction points for 1 disagreements
+### Where to reproduce the one disagreement
 
 [Fixed-array width, signedness, and RHS X cases](../tests/gen/ch11/test_gen_cross_inside_w33_w_us_l_fixed_n3_rhs_x.sv) 。 Comparing an unsigned 34-bit all-1 value against signed 33-bit elements gives 1 in array form and 0 when the same elements are listed individually. With 0 extension to the common unsigned type under 11.4.13, 11.4.6, and 11.8.2, the expected value is 0.
 
@@ -179,7 +179,7 @@ The success of Check, the number of matches in the test, the coverage of the cro
 
 <a id="kirimasim本体"></a>
 
-### kirimasim body
+### The kirimasim repository
 
 At verification time, `../kirimasim` was main ** `f303becad9cafcb96221bcfd4321a92341bab4ff` **, matching origin/main with no unpushed commits. Implementation work continues; the following 5 commits arrived after this document's first edition.
 
@@ -192,7 +192,7 @@ The body has an untraced `docs/CLAUDE_CODE_HANDOFF_2026-10-30.md`. Its opening b
 
 <a id="作業用ディレクトリ"></a>
 
-### Working directory
+### Working directories
 
 - Recent test-side worktrees: `../kirimasim-tests-work/issue21-20261030`, `cross26-20261030`, `cross27-20261030`, `docs-cross-20261030-af21`.
 - Isolated implementation build: `../kirimasim-tests-work/cross-20261030-latest`. HEAD is at `fc4cc356` in detached state; the built `kirimasim --version` also reports `fc4cc3569fd6`. Since it is older than the current upstream, it is necessary to confirm the consistency of the acquisition, reconfiguration, build, and version if it is to be reused.
@@ -254,7 +254,7 @@ Save to a new location within `coverage/interaction-results/`, with a name that 
 
 <a id="7-変更後の更新確認コマンド"></a>
 
-## 7. Update and confirm command after change
+## 7. Commands to update and check after a change
 
 ```sh
 python3 generators/generate.py
@@ -300,7 +300,7 @@ Do not relabel the unresolved real-member representation in `fread`, recursive V
 
 <a id="9-次の担当者への推奨順序"></a>
 
-## 9. Recommended order for the next person in charge
+## 9. Recommended order for the next person
 
 1. Recheck the current state of main, adjacent implementations, and CI. The scope of implementation is determined according to the following user instructions.
 2. Before fixing inside in the main implementation, run handwritten tests `test_inside_array_set_mixed_sign_width` and `test_gen_cross_inside_w33_w_us_l_fixed_n3_rhs_x` with the latest build to confirm reproduction. The correction concerns extension of signed elements in the array-set comparison path. Follow implementation conventions and keep this separate from ongoing implementation-side work.
@@ -334,7 +334,7 @@ Waiting for user decision:
 
 <a id="claude-codeへ渡す開始指示の例"></a>
 
-## Example of a start instruction to pass to Claude Code
+## Example opening instruction for Claude Code
 
 ```text
 Read docs/claude-code-handoff-20261030-cross-verification.md in this repository,

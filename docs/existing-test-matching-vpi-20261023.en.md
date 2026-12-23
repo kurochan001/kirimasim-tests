@@ -30,7 +30,7 @@ The scope is the checked observations in 57 tests with added mappings or recorde
 
 <a id="照合の反復と採用基準"></a>
 
-## Repetition of comparison and adoption criteria
+## Repeated matching and acceptance criteria
 
 First, we checked the variables, net, parameter, type name, and attribute, and proceeded to the 866 line. There are 942 lines for type information, unpacked / packed arrays, structures, and memory; 1,028 for ports, subroutines, clocking, and selects; 1,096 for generate, hierarchy, classes, and constraints; and 1,179 for properties/sequences, let, and statements. Finally checked dynamic prefix, frame, interface, VPI API, and IO declaration, and confirmed attainment at 1,242 rows after the final audit. Reviewed provisional registrations in the final audit; excluded 3 cases using incorrect sources, substituting API, or failing to identify the parent. Added final post-audit measurements to history and retained all history predating this work.
 
@@ -51,7 +51,7 @@ For example, verified the following actual retrieval results.
 
 <a id="追加したand集合証拠"></a>
 
-## Added AND collection evidence.
+## Added AND-set evidence
 
 - Indexed access to 37.11: requires single index and multi-index 2 tests.
 - The 37.19 constant select: constant/variable index and static/dynamic parent conditions are shared by the 2 tests.
@@ -75,25 +75,25 @@ Many child relations and do-while of control statements only check for the exist
 
 <a id="m61提供2023版と参照節番号が合わない"></a>
 
-## M61: The reference section number does not match the version of the 2023.
+## M61: the cited clause number does not match the supplied 2023 edition
 
 `test_vpi_delay_expressions` describes 37.75 as continuous assignment and 37.80 as primitives, but in the supplied PDF they are Do-while/foreach and Callback, respectively. The corresponding models are 37.47 and 37.35. The get_time citation in `test_vpi_time_queue` is also 38.11, and the supplied edition defines API as 38.13. In this case, we have not changed the citation to preserve the existing metadata and input hash, and we have reserved the correspondence to that section. If the reference number is corrected, it is also necessary to retrieve evidence for the input after the update.
 
 <a id="m62複合要求の一部を行全体へ広げない"></a>
 
-## M62: Do not extend part of the compound requirement to the entire row
+## M62: do not extend part of a compound requirement to the whole row
 
 Separately checked every scalar/vector kind; parent and leaf flags of packed arrays; element counts from bit width and range products; all typespec-unwind endpoints; range order including queues; struct and union member types; DPI import/export/pure/context; function size versus return-variable size; and class exclusions for static/automatic/event/built-in items. Partial observations are not assigned to the entire complex row. Restrict mappings to individual supported figure property/relation rows or AND sets. Even if the constraint is non-extern, the mere display of `!= vpiExternAcc` as 0 does not prove the actual value 0.
 
 <a id="m63object-idの64bit値を検査していない"></a>
 
-## M63: does not check Object ID's 64bit value
+## M63: does not check the 64-bit value of an object ID
 
 `test_vpi_class_obj_id.c` uses `vpi_get(vpiObjId, ...)` and `PLI_INT32`. Low-part comparison cannot verify the standard's 64bit property, so Object ID rows were not registered. The class-variable→typespec relation in which the same test retrieves named items was accepted as a separate observation.
 
 <a id="m64kindに合わないlhs問い合わせ"></a>
 
-## M64: a LHS query inappropriate for the object kind
+## M64: an LHS query inappropriate for the object kind
 
 `test_vpi_case_loop_force_stmts.c`'s describe_stmt performs a Lhs query to all statements before switching. It also queries case/foreach/do-while without LHS, so move the queries inside branches for the corresponding kinds. In this comparison, stimulus and helper were not changed, and the observation of non-NULL only of do-while was not accepted.
 

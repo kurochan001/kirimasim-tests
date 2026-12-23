@@ -8,7 +8,7 @@ Fix records for Issue #13, “Simulation runners run :type: formal tests,” and
 
 <a id="1-変更内容"></a>
 
-## 1. Change Content
+## 1. Changes
 
 - Excluded `:type: formal` from the default test selections in `run_kirimasim.py`, `run_icarus.py`, `run_verilator.py`, and `run_lyra.py`. Exclude even if you have explicitly specified a test. Formal tests have `:formal_case:` and are executed only by `tools/run_sby.py`. `:type: elaboration` continues to run in simulation as before.
 - `run_kirimasim.py` checks `error: unsupported:` before “no expected value.” When the expectation is specific to another simulator (for example, `:expected_stdout_verilator:` only), classify it as `known` (known difference), counting it as neither failure nor match.
@@ -28,7 +28,7 @@ The kirimasim run for 2026-10-28 had 462 failing tests. Of these, 286 tests are 
 
 <a id="3-実行証跡の扱い"></a>
 
-## 3. Handling of execution evidence.
+## 3. Handling of execution evidence
 
 Because `runner_digest()` in `tools/suite_results.py` includes `run_<simulator>.py` in the hash, changing runner files makes saved execution evidence stale. This round's Icarus / Verilator changes affect only test selection in `main()`; the `run()` evaluation logic (output comparison, classification of code that violates the standard, exit codes, and diagnostics) is unchanged.
 
@@ -40,7 +40,7 @@ Therefore, only `runner_sha256` was refreshed for the 37 snapshots of Icarus/Ver
 
 <a id="4-再現検証"></a>
 
-## 4. Reproduction and verification.
+## 4. Reproduction and verification
 
 ```sh
 python3 -m unittest discover -s tools -p 'test_*.py'

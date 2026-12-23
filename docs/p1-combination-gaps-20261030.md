@@ -117,7 +117,7 @@ endfunction
 
 <a id="e05非ブロッキングevent-trigger--event-control"></a>
 
-<a id="e05-non-blocking-event-trigger--event-control"></a>
+<a id="e05-nonblocking-event-trigger--event-control"></a>
 
 ### E05：ノンブロッキングイベントトリガ × イベント制御
 
@@ -137,7 +137,7 @@ endfunction
 
 ## 4. 予約する代入 × ref・選択対象
 
-<a id="n01-ref-static-argument--delay-nba"></a>
+<a id="n01-ref-static-argument--delayed-nba"></a>
 
 ### N01：`ref static`引数 × 遅延NBA
 
@@ -179,7 +179,7 @@ endmodule
 
 `probe: nba_string_char_delay`は `unsupported: delayed nonblocking assignment to a string character`。 予約中に文字列の値・長さ・添字が変わる場合の宛先と更新方法を、既存の文字列の意味に接続する 必要があります。根拠：[文字選択への書き込み](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_expr.cpp)。
 
-<a id="5-fixed-compound-type--automatic-argument-copyback"></a>
+<a id="5-fixed-size-aggregate-types--automatic-storage-arguments-and-copyback"></a>
 
 ## 5. 固定の複合型 × automatic・引数・copyback
 
@@ -199,7 +199,7 @@ staticな構造体配列の対応済み処理は動きます。 automatic task�
 
 `probe: struct_array_auto`は`automatic unpacked array in a structure or of structures`、 `struct_array_input`は`argument 'r' of an array of structures or a ref structure`。 leaf配列のautomaticな記憶域、引数のコピー、呼出しごとの独立性を接続する必要があります。 関数が構造体配列を返す形もソースに明示的な拒否がありますが、今回の実行確認には含めていません。 根拠：[構造体記憶域](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_struct.cpp)、[引数・戻り値](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_sub.cpp)。
 
-<a id="a03-fixed-array-member-of-the-structure--automatic-memory-area"></a>
+<a id="a03-fixed-array-member-of-a-structure--automatic-storage"></a>
 
 ### A03：構造体の固定配列メンバー × automatic記憶域
 
@@ -228,7 +228,7 @@ endmodule
 
 `probe: array_slice_copyback`は`unsupported: an output or inout array argument of this actual`。 今回の自作入力はoutputのみで、inoutは同じ制限として対応表・ソースに記載される範囲です。 実引数の評価時点と、戻るときの対象範囲・宣言方向・他要素の保持を接続する必要があります。 根拠：[配列実引数の変換](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_sub.cpp)、[SIR のコピーバック](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/docs/spec/SIR_SPEC.md)。
 
-<a id="6-combination-of-selection-and-streaming"></a>
+<a id="6-combinations-of-selection-and-streaming"></a>
 
 ## 6. 選択・streamingの組合せ
 
@@ -263,11 +263,11 @@ endmodule
 
 選択した要素数・順序、文字列長、入れ子のビット並べ替え、代入先ごとの切り詰めを 共通の変換・書き込みへ接続する必要があります。 根拠：[streamingの変換](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_expr.cpp)、[SIRのstreaming契約](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/docs/spec/SIR_SPEC.md)。
 
-<a id="7-file-waveform-and-monitoring-combined"></a>
+<a id="7-combinations-of-files-waveforms-and-monitoring"></a>
 
 ## 7. ファイル・波形・監視の組合せ
 
-<a id="f01-fread--dynamic-memorycomplex-structure-memory"></a>
+<a id="f01-fread--dynamic-memory--memory-of-complex-structures"></a>
 
 ### F01：`$fread` × 動的メモリ／複雑な構造体メモリ
 
@@ -280,7 +280,7 @@ endmodule
 
 4入力ともparse成功後に、`$fread into a memory of this kind`または `$fread into a structure with a member of type ...`で拒否されました。 今回の入力はファイルを開く処理へ到達していません。 要素の巡回順、start／count、部分入力、入力前の値の保持、書き戻し対象の捕捉を統合する必要があります。 根拠：[入力の対象・レイアウト](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_expr.cpp)、[システムタスク契約](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/docs/spec/SYSTEM_TASKS.md)。
 
-<a id="f02-variable-inside-programinterface--vcd-scope"></a>
+<a id="f02-variables-inside-a-programinterface--vcd-scope"></a>
 
 ### F02：program／interface内部の変数 × VCDスコープ
 
@@ -290,7 +290,7 @@ moduleのVCD出力は動きます。今回、top moduleの中にinterfaceとprog
 
 階層の巡回、スコープ種別、対応する信号の登録を波形経路へ接続する必要があります。 根拠：[dump階層の構築](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/src/front/lower_dump.cpp)、[波形仕様](https://github.com/kurochan001/kirimasim/blob/51cda3143aed9db377b4ea570f6b8ec0bf8bc513/docs/spec/WAVEFORM.md)。
 
-<a id="h01-value-of-dynamic-container--implicit-sensitivity"></a>
+<a id="h01-value-of-a-dynamic-container--implicit-sensitivity"></a>
 
 ### H01：動的コンテナの値 × 暗黙の感度
 
@@ -318,7 +318,7 @@ queue要素の変更をmonitorが追う基本形、file monitorの閉鎖・記�
 
 同様に、ガードへ直接`count++`を書く試行はSlangが拒否しました。 E04で確認したのは、関数の内部で変数を書き換える別の形です。
 
-<a id="9-the-scope-of-the-already-completed-and-how-to-use-this-record"></a>
+<a id="9-what-is-already-complete-and-how-to-use-this-record"></a>
 
 ## 9. 既に完了した範囲と、この記録の使い方
 
@@ -331,7 +331,7 @@ queue要素の変更をmonitorが追う基本形、file monitorの閉鎖・記�
 3. 単独の成功例と組合せの失敗例を残し、値・評価回数・時刻・領域・寿命を確認する。
 4. 対応後は、この日付付きの観測を保存したまま、新しい版の対応表と回帰を更新する。
 
-<a id="10-method-of-reproducing-the-saved-input"></a>
+<a id="10-how-to-reproduce-the-saved-inputs"></a>
 
 ## 10. 保存した入力の再現方法
 

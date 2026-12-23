@@ -17,7 +17,7 @@
 > この記録は判断の記録です。修正は `docs/test-side-fixes-20261028.md` にまとめ、
 > 規格の節を根拠にテストと期待値を直しました。
 
-<a id="1--counts-by-issue"></a>
+<a id="1-counts-by-issue"></a>
 
 ## 1. Issue 別の件数
 
@@ -34,7 +34,7 @@
 | #18 | 配列クエリへの real/shortreal/event（3 本） | 3 |
 | #19 | `1'b1[*]` を property に使用（1 本） | 1 |
 
-<a id="2--records-in-groups-of-1-tests"></a>
+<a id="2-record-of-each-test"></a>
 
 ## 2. 1 本ずつの記録
 

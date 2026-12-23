@@ -1,6 +1,6 @@
 <a id="機能間クロスの計画と実行確認"></a>
 
-# Plan and execution of cross‐functionality verification.
+# Cross-feature verification: plans and confirmed execution
 
 [English](interaction-coverage.en.md) / [日本語](interaction-coverage.md)
 
@@ -2371,7 +2371,7 @@ Constraints: The structure has a member a of nib_t , a structure n with int , ni
 
 <a id="入力指紋が一致した実行の確認"></a>
 
-## Verify that the input fingerprint matches the execution.
+## Runs whose input fingerprints match
 
 Each snapshot is evaluated independently. Do not synthesize partial successes of multiple versions and runs. The pass is the only proof of success, and known, unsupported, and stale are not included in the pass. This aggregation is the proportion of combinations that confirmed the agreement with the expected value. The raw reach rate from failed execution is not measured.
 

@@ -19,7 +19,7 @@ Scope: These are the 40 test-side cases among 176 failures from running 7,740 te
 
 <a id="1-issue-別の件数"></a>
 
-## 1 . Counts by issue
+## 1. Counts by issue
 
 | Issue |Content|Number of cases|
 |---:|---|---:|
@@ -36,7 +36,7 @@ Scope: These are the 40 test-side cases among 176 failures from running 7,740 te
 
 <a id="2-1-本ずつの記録"></a>
 
-## 2 . Records in groups of 1 tests
+## 2. Record of each test
 
 |Test| Issue |Confidence|Clause|Reason|
 |---|---:|---|---|---|

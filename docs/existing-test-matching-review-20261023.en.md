@@ -54,7 +54,7 @@ Although strong/weak/pull and similar strengths are specified, each net has one 
 
 <a id="m10テスト名表示と実際に検査する代入動作の違い"></a>
 
-## M10: Difference between test name and display and assignment action that is actually tested.
+## M10: the test name and display differ from the assignment behavior actually tested
 
 T18 in [test_ct_assignment_complex.sv](../tests/ch10/test_ct_assignment_complex.sv) displays `packed NBA`, but the actual statement is the blocking assignment `nba_packed = 16'hBEEF`. To verify NBA, use `<=` and separately observe values before and after updating. This comment is about T18 and does not deny other NBA scenarios in the same file.
 
@@ -64,7 +64,7 @@ Multiple NBA to nonoverlapping slices in [test_nba_part_select.sv](../tests/ch10
 
 <a id="m11明示deassign後の再接続はassignによる暗黙の置換を実行しない"></a>
 
-## M11: Reconnection after explicit deassign does not perform implicit substitution by assign
+## M11: reconnecting after an explicit deassign does not exercise implicit replacement by assign
 
 Scope: [test_assign_deassign_2.sv](../tests/ch10/test_assign_deassign_2.sv)、 [test_assign_proc.sv](../tests/ch10/test_assign_proc.sv)。
 
@@ -72,7 +72,7 @@ Both explicitly deassign before a new assign. To test 10.6.1's rule that assign 
 
 <a id="m12値や時刻を観測しないシナリオの扱い"></a>
 
-## M12: Handling of scenarios without values or time observations
+## M12: handling scenarios that observe neither values nor times
 
 Test7 and Test10 in [test_assign_edge_cases.sv](../tests/ch10/test_assign_edge_cases.sv) display fixed PASS after repeatedly changing the inputs or selector, without reading the output value. The same expected output can be produced without implementing propagation in this 2 scenario. Output after each change must be checked directly.
 

@@ -1,4 +1,4 @@
-<a id="plan-and-execution-of-crossfunctionality-verification"></a>
+<a id="cross-feature-verification-plans-and-confirmed-execution"></a>
 
 # 機能間クロスの計画と実行確認
 
@@ -2369,7 +2369,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 制約: 構造体は、nib_tのメンバーa、int・nib_t・byte・integerのメンバーを持つ構造体n、intの非パック配列qを持つ。値を位置・メンバー名・複製・default・型キーで与え、型キーはnib_t・int・byte・integerだけを使う。intとintegerは一致する型ではないので、intのキーはintegerに当たらない。defaultがあれば、型キーとdefaultは入れ子の構造体と配列へ降りて当てはまる。defaultがないときに降りるかは読み方が分かれるので、その形では型キーを入れ子のパターンに直接書く。メンバー名が型キーより、型キーがdefaultより優先し、同じ型キーは最後の値を使う。値は各メンバーへの代入として変換し、二値の型ではxをゼロにする。すべての組合せは合法で、宣言の初期値・手続きの代入・型付きのパターン式・localparamで同じ値を運ぶ。
 
-<a id="verify-that-the-input-fingerprint-matches-the-execution"></a>
+<a id="runs-whose-input-fingerprints-match"></a>
 
 ## 入力指紋が一致した実行の確認
 

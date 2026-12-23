@@ -1,6 +1,6 @@
 <a id="ieee-1800-2023-全要求の洗い出し結果"></a>
 
-# IEEE 1800-2023 Complete requirement-extraction results
+# IEEE 1800-2023: results of extracting every requirement
 
 [English](requirement-extraction.en.md) / [日本語](requirement-extraction.md)
 
@@ -22,7 +22,7 @@ Scope also includes parent headings' own introductory text, footnotes, grammar a
 
 <a id="2026-10-24の台帳見直し"></a>
 
-## Ledger review for 2026-10-24
+## Ledger review of 2026-10-24
 
 The line which was registered in the test as not observable was corrected to observable without changing the meaning. The requirement ID and the source block are unchanged, so the registration line (12,319) is unchanged. The denominator identifier (SHA-256) has been updated because the requirement statement and the class have changed. The reference values are rewritten with reasons.
 
@@ -53,7 +53,7 @@ When requirement extraction finished, before further existing-test comparisons, 
 
 <a id="保存先と更新"></a>
 
-## Save and Update
+## Where the results are kept, and how to update them
 
 - [Requirement ledger](../coverage/behaviors.json): stable ID, behavior, pass criteria, normative classification, sources, and test mappings.
 - [Source check](../coverage/requirement-audit.json): classification of all clauses/blocks, mappings to requirements, and figure/table review methods.

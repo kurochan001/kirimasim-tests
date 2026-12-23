@@ -170,7 +170,7 @@ See the [guide](sva-reference-formal-verification.en.md), [boundary sweep](sva-f
 | Generated test / generator | A test written under `tests/gen/` / Python deriving inputs and expectations from a standard-based reference. Update generated files through generators. |
 | Lint / unit tests / CI | Mechanical header/format checks / checks of individual tool functions / continuous execution of configured checks. Interpret success together with checked scope. |
 
-See [execution](../README.md#running-the-suite), [generated tests](../README.md#generated-tests), [random comparison and replay](random-cross-verification.en.md), [metamorphic checks](metamorphic.en.md) and [evidence rules](../coverage/README.en.md#the-logbook-and-the-evidence).
+See [execution](../README.md#running-the-suite), [generated tests](../README.md#generated-tests), [random comparison and replay](random-cross-verification.en.md), [metamorphic checks](metamorphic.en.md) and [evidence rules](../coverage/README.en.md#the-ledger-and-the-evidence).
 
 Terminology examples: [PALTEK on verification environments and stimulus](https://www.paltek.co.jp/techblog/techinfo/220125-01), [properties and vacuous success](https://www.paltek.co.jp/techblog/techinfo/210816-02), and [Synopsys on formal property verification](https://www.synopsys.com/ja-jp/verification/static-and-formal-verification/vc-formal.html).
 

@@ -228,7 +228,7 @@ Along with generated artifacts, update README, the latest-results material, cumu
 
 <a id="一時ファイルについて"></a>
 
-## About Temporary Files
+## Temporary files
 
 The following remain in the original environment but are not required for handoff. Authoritative material other than the standard text is all in the repository.
 
@@ -241,7 +241,7 @@ These are untracked by Git and may disappear. final-audit is session-specific an
 
 <a id="claude-codeへ渡す開始メッセージ"></a>
 
-## Initialization message to pass to Claude Code
+## Opening message for Claude Code
 
 ```text
 From the root of this repository, read

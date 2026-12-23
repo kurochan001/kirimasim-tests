@@ -28,7 +28,7 @@ Reviewed 22.2–22.14.9 in the provided IEEE 1800-2023, along with related 3.14.
 
 <a id="採用した観測"></a>
 
-## Observations used
+## Accepted observations
 
 [test_include_file_declarations.sv](../tests/ch22/test_include_file_declarations.sv) inserts typedef and a function from an include into the module, then observes the member's 3/10 and function result 13. [test_include_from_incdirs.sv](../tests/ch22/test_include_from_incdirs.sv) checks value 12 and strings from files resolved through search directories passed to the runner. Do not infer content substitution merely from names or include statements.
 

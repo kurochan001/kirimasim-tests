@@ -1,4 +1,4 @@
-<a id="the-0-cell-ordering-of-the-chapter-cross"></a>
+<a id="triage-of-the-0-cells-of-the-chapter-matrix"></a>
 
 # 章間クロスの0セルの仕分け
 
@@ -10,7 +10,7 @@
 - [全章対の作業一覧CSV](../coverage/chapter-cross-triage.csv)：各章対の根拠、優先度、因子候補、期待する観測、確認済みテストと探索候補。
 - [仕分け台帳](../coverage/chapter-cross-triage.json)：AIが刺激・観測と期待値を照合した記録、入力ハッシュ、追加設計の仮説。
 
-<a id="current-account"></a>
+<a id="current-breakdown"></a>
 
 ## 現在の内訳
 
@@ -25,7 +25,7 @@
 
 根拠のある対象外`N`と未精査の`R`を区別しています。 未確認のセルを対象外や低リスクとみなして隠さないためです。
 
-<a id="next-to-consider"></a>
+<a id="order-of-the-next-candidates"></a>
 
 ## 次に検討する順番
 
@@ -34,7 +34,7 @@ P1〜P3はこの検証計画内の優先度で、Issueの実装優先度とは�
 登録済みのP1候補はすべて有限モデルへ移しました。P2/P3候補と未精査のRは残っており、全章対の検証完了を意味しません。
 
 
-<a id="bases-and-limits-of-the-decision"></a>
+<a id="basis-and-limits-of-the-decisions"></a>
 
 ## 判定の根拠と限界
 

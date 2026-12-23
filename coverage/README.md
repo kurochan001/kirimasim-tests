@@ -1,4 +1,4 @@
-<a id="managing-the-coverage-of-the-standard-requirements"></a>
+<a id="managing-coverage-of-the-standards-requirements"></a>
 
 # 規格要求のカバレッジを管理する
 
@@ -29,7 +29,7 @@ python3 tools/interaction_coverage.py --model membership_container \
 
 `--check`は計画・生成物・集計の整合性を検査します。最後の`--require-pass`は指定した保存実行の 対象組合せと必須ケースの成功を判定します。この例の記録はランナーが変わる前のもので、全ケースが古い証跡（stale）になるため非ゼロを返します。 どちらもシミュレータを起動するコマンドではありません。 再実行は[導入・更新手順](../docs/interaction-verification-method.md)に従い、新しい証跡を保存してください。 保存時に最新コミットを確認した記録でも、その後の上流更新へ自動追従するわけではありません。
 
-<a id="aggregation-of-main-and-aggregation-of-nightly"></a>
+<a id="totals-for-main-and-for-nightly"></a>
 
 ## mainの集計とNightlyの集計
 
@@ -41,7 +41,7 @@ Nightlyは各シミュレータの開発版で実行し、`publish`が**その�
 
 Nightlyの開始予定は毎日04:23 JSTです。公開は全ジョブ終了後で、結果レポートの時刻はUTCです。 [日本時間への換算と更新状況の確認方法](../docs/nightly-results.md)を参照してください。
 
-<a id="meaning-of-measurement"></a>
+<a id="what-the-measures-mean"></a>
 
 ## 計測の意味
 
@@ -60,7 +60,7 @@ Nightlyの開始予定は毎日04:23 JSTです。公開は全ジョブ終了後�
 
 要求カバレッジ（テスト設計）の100%は、要求台帳の全項目にレビュー済みのテスト対応がある状態です。 実行確認率の100%には、さらに全項目について採用可能な合格証跡が必要です。 資料確認率の100%は出典の確認・分類が完了した状態で、テスト対応や実行成功を意味しません。 いずれも、無限の値・幅・プログラムの全組み合わせを試した証明ではありません。 正常系、境界、エラー、条件分岐、例外は区別して登録してください。
 
-<a id="the-logbook-and-the-evidence"></a>
+<a id="the-ledger-and-the-evidence"></a>
 
 ## 台帳と証跡
 
@@ -437,7 +437,7 @@ Nightlyの開始予定は毎日04:23 JSTです。公開は全ジョブ終了後�
 - `results/test-side-fixes-20261120b-ghost-strict.json`: 同じ日に直したテスト3本のGhostでの再実行で、3本ともpassです。
 - `slang/`: 固定版slangによる[参考判定](../docs/slang-reference.md)の日付付きの記録。`tools/run_slang.py`が書きます。 どの集計にも数えず、カバレッジのツールは読みません。[レビュー候補](../docs/review-candidates.md)は`tools/review_candidates.py`がNightlyの結果から作り、`results`ブランチに置きます。
 - `behavior-summary.json`: 現在の暫定値・確定値、章別の割合、分母SHA-256、 シミュレータごとの失敗・既知不一致・未対応・未実行・古い証跡などの内訳。 `--update`で概要Markdownとともに再生成し、`--check`で両方の整合性を検査します。
-- `behavior-history/`: 計測履歴。1日1ファイル（`YYYY-MM-DD.json`、計測したUTCの日付）に分け、分母と計測規則の版を添えて保存します。1つのファイルが大きくなりすぎないように、2026-11-21に1つの`behavior-history.json`から分けました。 分母が変わった前後の割合は、そのまま改善・悪化として比較しません。 各スナップショットの`executed`一覧は最初の出現時だけ保存し、重複は`same_as_sha256`参照にします。参照は前の日のファイルを指すこともあり、日付の順にすべてを読むと復元できます。復元方法は[方法書](../docs/requirements-to-tests-method.md#11-fixed-for-reproducibility)を参照してください。この変更を含むコミットで実行したNightlyはresults側の履歴にも同じ形式を使います。
+- `behavior-history/`: 計測履歴。1日1ファイル（`YYYY-MM-DD.json`、計測したUTCの日付）に分け、分母と計測規則の版を添えて保存します。1つのファイルが大きくなりすぎないように、2026-11-21に1つの`behavior-history.json`から分けました。 分母が変わった前後の割合は、そのまま改善・悪化として比較しません。 各スナップショットの`executed`一覧は最初の出現時だけ保存し、重複は`same_as_sha256`参照にします。参照は前の日のファイルを指すこともあり、日付の順にすべてを読むと復元できます。復元方法は[方法書](../docs/requirements-to-tests-method.md#11-what-is-fixed-for-reproducibility)を参照してください。この変更を含むコミットで実行したNightlyはresults側の履歴にも同じ形式を使います。
 
 入力ハッシュにはテスト本体、期待値、`:files:`、DPI/VPIのCソース、文字列で指定した includeとinclude検索ディレクトリ内のファイルを含めます。マクロで選ぶincludeや外部データは 必ず `:files:` に宣言してください。コンパイラのインストール全体やOSの再現性を証明する ハッシュではありません。include検索ディレクトリは保守的に全ファイルを対象にします。
 
@@ -445,7 +445,7 @@ Nightlyの開始予定は毎日04:23 JSTです。公開は全ジョブ終了後�
 
 対応付けと要求抽出はAIによるレビューです。独立した人の確認済みとは扱いません。 全資料の確認後、解釈保留を解決し、重複21行を統合して分母を承認しました。 登録単位は要求・条件・観測ケースです。全入力の組み合わせを網羅したという意味ではありません。 採用した解釈と、節単位の出典だけを持つ3行などの限界は [分母レビュー](../docs/denominator-review-20261028.md)と [解釈・再検討記録](../docs/requirement-extraction-notes.md)を参照してください。
 
-<a id="daily-updates"></a>
+<a id="routine-updates"></a>
 
 ## 日常の更新
 

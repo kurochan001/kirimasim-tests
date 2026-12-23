@@ -1,6 +1,6 @@
 <a id="nightlyのdifferから見つかったテスト側の問題の修正"></a>
 
-# Fixed test-side issues found in Nightly's Difference
+# Fixes for test-side problems found in the Nightly differences
 
 [English](nightly-suite-corrections-20261027.en.md) / [日本語](nightly-suite-corrections-20261027.md)
 
@@ -12,7 +12,7 @@ Differ is the number of failing tests. This includes output differences, compile
 
 <a id="設計自体を直した4本"></a>
 
-## 4 tests whose designs were corrected
+## Four tests whose designs were corrected
 
 |Test|Problems and corrections|Standard rationale|
 | --- | --- | --- |
@@ -25,7 +25,7 @@ The existing `ch7/test_illegal_hard_packed_union_sizes` continues to check rejec
 
 <a id="診断を検査する位置と内容"></a>
 
-## The location and content of the diagnostic examination.
+## Location and content of the checked diagnostics
 
 Diagnostics for standard-violating code may identify the declaration or expanded body, as well as the use site causing the violation. The following 24 tests are accepted with the associated location explicitly stated. The diagnostic contents showing the intentional violation are also checked, and success by syntax non-compliance or unrelated errors is prevented.
 
@@ -62,7 +62,7 @@ Recalculation retained the 12,319-requirement denominator and 10,209 design mapp
 
 <a id="mainへの統合後の集計"></a>
 
-## Aggregates after integration into main
+## Totals after integration into main
 
 Integration into main `6094cbaf` preserved 148 tests and requirement mappings added in parallel. No duplicate files with the test object. After integration: 7,292 tests in total, a denominator of 12,319 requirements, and 10,434 design mappings. The 5,727 item before the modification of main is executed, and the 5,722 item (46.448575%) after the modification.
 

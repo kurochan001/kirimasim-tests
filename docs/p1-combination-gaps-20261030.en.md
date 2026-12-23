@@ -119,7 +119,7 @@ endfunction
 
 <a id="e05ノンブロッキングイベントトリガ--イベント制御"></a>
 
-### E05: non-blocking event trigger × event control
+### E05: nonblocking event trigger × event control
 
 The normal `->`, `->>`, the supported triggers with delay and the event-NBA are triggered. Forms using `->> @(posedge clk) go;` are a separate unsupported path.
 
@@ -139,7 +139,7 @@ The normal `->`, `->>`, the supported triggers with delay and the event-NBA are 
 
 <a id="n01ref-static引数--遅延nba"></a>
 
-### N01: `ref static` argument × delay NBA
+### N01: `ref static` argument × delayed NBA
 
 `value <= #1 5;` to ordinary static variables works; the control example also confirmed `5`. The ID of this example is `nba_slot_delay_control`. Scheduling through a ref argument referencing the same static variable is missing.
 
@@ -181,11 +181,11 @@ Ordinary assignments to strings/characters work. `text[i] <= #1 8'h41;` is not s
 
 <a id="5-固定の複合型--automatic引数copyback"></a>
 
-## 5. Fixed compound type × automatic, argument, copyback
+## 5. Fixed-size aggregate types × automatic storage, arguments and copyback
 
 <a id="a01unpacked構造体--ref引数"></a>
 
-### A01: unpacked Structure × ref argument
+### A01: unpacked structure × ref argument
 
 The values of fixed structures, supported input/output/inout transfers, and scalar and fixed array references can be used. The form of passing `typedef struct { int n; } item_t;` to `task put(ref item_t r);` is not supported.
 
@@ -201,7 +201,7 @@ Supported operations on static structure arrays work. There are gaps in the auto
 
 <a id="a03構造体の固定配列メンバー--automatic記憶域"></a>
 
-### A03: fixed array member of the structure × automatic memory area.
+### A03: fixed-array member of a structure × automatic storage
 
 This concerns using the following types as local variables in an automatic task.
 
@@ -230,7 +230,7 @@ endmodule
 
 <a id="6-選択streamingの組合せ"></a>
 
-## 6. Combination of selection and streaming.
+## 6. Combinations of selection and streaming
 
 <a id="s01位置が動くpacked親--実行時の子選択"></a>
 
@@ -265,11 +265,11 @@ Selected element counts/order, string lengths, nested bit reordering and per-des
 
 <a id="7-ファイル波形監視の組合せ"></a>
 
-## 7. File, waveform, and monitoring combined.
+## 7. Combinations of files, waveforms and monitoring
 
 <a id="f01fread--動的メモリ複雑な構造体メモリ"></a>
 
-### F01: `$fread` × Dynamic memory/Complex structure memory
+### F01: `$fread` × dynamic memory / memory of complex structures
 
 Integer scalars, multidimensional fixed integer memories, and supported 1-dimensional structure memories with integer leaves work. The following 4 representative forms remain.
 
@@ -282,7 +282,7 @@ Both 4 inputs parsed successfully, then were rejected at `$fread into a memory o
 
 <a id="f02programinterface内部の変数--vcdスコープ"></a>
 
-### F02: Variable inside program/interface × VCD Scope
+### F02: variables inside a program/interface × VCD scope
 
 The module’s VCD output works. This time, we instantiated the interface and program in the top module, updated their internal variables, and executed `$dumpvars(0, top)`.
 
@@ -292,7 +292,7 @@ Connect hierarchy traversal, scope kinds, and registration of corresponding sign
 
 <a id="h01動的コンテナの値--暗黙の感度"></a>
 
-### H01: Value of dynamic container × implicit sensitivity
+### H01: value of a dynamic container × implicit sensitivity
 
 Explicit waits on dynamic arrays/queues and supported heap-dependency monitoring work. Inferred sensitivity forms such as `always_comb result = values.size();` have gaps.
 
@@ -320,7 +320,7 @@ Similarly, attempts to write `count++` directly to the guard were rejected by Sl
 
 <a id="9-既に完了した範囲とこの記録の使い方"></a>
 
-## 9. The scope of the already completed and how to use this record
+## 9. What is already complete, and how to use this record
 
 Already implemented areas that must be distinguished from these gaps include `foreach` with mixed fixed/dynamic dimensions, supported runtime dimension queries, automatic scalar/fixed-array events, basic event-NBA, delayed NBA for fixed aggregates, and basic heap-backed monitors. Recent strength-qualified force work covers only the kernel foundation; source integration belongs to the separate category “5. Remaining nets and switches.”
 
@@ -333,7 +333,7 @@ When using these records for future implementation, choose 1 target form and che
 
 <a id="10-保存した入力の再現方法"></a>
 
-## 10. Method of reproducing the saved input
+## 10. How to reproduce the saved inputs
 
 For example, the complete input of E01 is extracted from JSON. Run from the root directory of kirimasim-tests. The simulator used is kirimasim, built separately from this repository. Set `KIRIMASIM_BIN` to the executable path. Use the commits above for historical reproduction and the latest version checked immediately before execution for future implementation assessment; record `--version`.
 

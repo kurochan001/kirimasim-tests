@@ -21,7 +21,7 @@ IEEE 1800-2023 の要求台帳を「意味的に一意な分母」として承�
 - 節：1,740（規定の1,703、no_behavior 37）
 - 登録行: 12,319 → **12,298**
 
-<a id="1-interpretation-resolutions-21-rows-19-issues"></a>
+<a id="1-resolved-interpretations-21-rows-19-points"></a>
 
 ## 1. 解釈の解決（21行・19論点）
 
@@ -46,7 +46,7 @@ IEEE 1800-2023 の要求台帳を「意味的に一意な分母」として承�
 
 引用は抽出テキストへの部分一致で機械検証した。図（37.80 など）は PDF を 400dpi で描画して目視確認した。
 
-<a id="2-duplicate-integration-25-candidate"></a>
+<a id="2-merged-duplicates-25-candidates"></a>
 
 ## 2. 重複の統合（25候補）
 
@@ -61,7 +61,7 @@ IEEE 1800-2023 の要求台帳を「意味的に一意な分母」として承�
 - 保持した例: `7.8.6`（boundary と normal が異なる）、`19.7 CROSS-RETAIN` （normal と error の合成）、`34.5.12.2` / `34.5.25.2`（暗号化と復号で義務が異なる）。
 - `37.85` の完全一致2行は、`vpiRegArray` と `vpiMemory` の観測差を behavior に 明記する残課題付きで保持した。
 
-<a id="3-restore-source-92-line"></a>
+<a id="3-restored-sources-92-rows"></a>
 
 ## 3. 出典の復元（92行）
 

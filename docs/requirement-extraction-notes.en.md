@@ -1,6 +1,6 @@
 <a id="ieee-1800-2023-要求抽出の解釈再検討記録"></a>
 
-# IEEE 1800-2023 Interpretation and re-examination of requirement extraction record
+# IEEE 1800-2023 requirement extraction: record of interpretations and re-examinations
 
 [English](requirement-extraction-notes.en.md) / [日本語](requirement-extraction-notes.md)
 
@@ -10,7 +10,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="static-block-lifetime--ブロック変数の寿命"></a>
 
-## STATIC-BLOCK-LIFETIME — life of block variable
+## STATIC-BLOCK-LIFETIME — Lifetime of block variables
 
 - Source: 9.3.4, PDF physical page 230, B004. This text makes all block variables static, meaning that they do not change values when they are entered or exited.
 - Related: 6.21, PDF physical page 134. Explicitly specifies automatic variables within blocks, the automatic default, and overriding it with static.
@@ -21,7 +21,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="chandle-event-control--chandleのイベント式"></a>
 
-## CHANDLE-EVENT-CONTROL — chandle event expression
+## CHANDLE-EVENT-CONTROL — Event expressions of type chandle
 
 - Source: 6.14, PDF physical page 112, B006. It prohibits chandle in sensitivity lists and event expressions.
 - Related: 9.4.2, PDF physical page 234, B016. For simple object handles or chandle variables, explicitly specify events when writing changes the value.
@@ -110,7 +110,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="file-read-open-modes--読み取り可能なファイルのモード"></a>
 
-## FILE-READ-OPEN-MODES — Readable file mode
+## FILE-READ-OPEN-MODES — File modes that permit reading
 
 - Source: 21.3.4, PDF physical page 670, B004. Files opened for read are marked as r or r+ modes.
 - Related: Table 21-6 (physical page 667) is defined as read-write both w+ and a+ and binary versions.
@@ -121,7 +121,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="virtual-interface-sensitivity--virtual-interfaceのイベント待ち"></a>
 
-## VIRTUAL-INTERFACE-SENSITIVITY — Waiting for virtual interface event
+## VIRTUAL-INTERFACE-SENSITIVITY — Waiting for events of a virtual interface
 
 - Source: 25.9, PDF physical page 803, B015. This disables the use of virtual interface components in the sensitivity list.
 - Related: the example in B021 of the same clause uses `@(posedge bus.grant)`. The example of 25.9.2 also has a waiting for a clock event via the virtual interface.
@@ -132,7 +132,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="virtual-clocking-modport-scope--クロッキングブロックとmodport"></a>
 
-## VIRTUAL-CLOCKING-MODPORT-SCOPE — Clocking block and modport
+## VIRTUAL-CLOCKING-MODPORT-SCOPE — Clocking blocks and modports
 
 - Source: 25.9.2, PDF physical page 805, B002. This is a description of how to limit direct clock references to interfaces without modports.
 - Related: 25.10, physical page 807, B002 Differentiate between the presence of a modport and the restriction of access by choice. 25.9 also makes the selected modport part of the type.
@@ -143,7 +143,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="generate-region-container--generate領域を置ける構文上の位置"></a>
 
-## GENERATE-REGION-CONTAINER — syntax location for the generate area
+## GENERATE-REGION-CONTAINER — Where the syntax allows a generate region
 
 - Source: 27.3, PDF physical page 819, B005. This restricts the explicit generate area to just below the module.
 - Related: The formal syntax of 24.3 and 25.3 also includes the generate area in the program and interface items.
@@ -176,7 +176,7 @@ Initially, requirement interpretations had 46 pending issues covering 42 clauses
 
 <a id="notifier-argument-position--notifierの引数位置"></a>
 
-## NOTIFIER-ARGUMENT-POSITION — position of the notifier argument
+## NOTIFIER-ARGUMENT-POSITION — Position of the notifier argument
 
 Although 31.6 says “last argument,” the formal syntax of composite timing checks has arguments after notifier too. It is necessary to distinguish between the syntax of each API and the scope of the general description.
 
@@ -198,7 +198,7 @@ Although 31.6 says “last argument,” the formal syntax of composite timing ch
 
 <a id="config-parameter-override-grammar--configのパラメータ初期化構文"></a>
 
-## CONFIG-PARAMETER-OVERRIDE-GRAMMAR — Parameter initialization syntax for config
+## CONFIG-PARAMETER-OVERRIDE-GRAMMAR — Parameter initialization syntax in a config
 
 33.4.3 describes resets using #() and .W(), but their relationship to the official syntax in 33.4.1 / A.1.5 is unclear. You need to confirm the delimiter to accept and the blank specification.
 
@@ -220,7 +220,7 @@ Although 31.6 says “last argument,” the formal syntax of composite timing ch
 
 <a id="digest-key-block-name--ダイジェスト鍵の格納先"></a>
 
-## DIGEST-KEY-BLOCK-NAME — Where to store the digest keys
+## DIGEST-KEY-BLOCK-NAME — Where the digest key is stored
 
 34.5.16.2's digest_key_block is not in the official keyword set. You need to establish the relationship with the associated key_block.
 
@@ -275,7 +275,7 @@ You need to establish the relationship between the single arrow of 37.80 and the
 
 <a id="active-time-format-name--時刻表示形式への関係名"></a>
 
-## ACTIVE-TIME-FORMAT-NAME — Relationship name to time format
+## ACTIVE-TIME-FORMAT-NAME — Name of the relation to the time format
 
 The figure in 37.82 and K.2 B043 use vpiActiveTimeFormat, while the explanatory text uses vpiActiveFormat. The header is matched, but the source discrepancy is left.
 
@@ -286,7 +286,7 @@ The figure in 37.82 and K.2 B043 use vpiActiveTimeFormat, while the explanatory 
 
 <a id="scalar-object-format-names--スカラー値形式の名前"></a>
 
-## SCALAR-OBJECT-FORMAT-NAMES — Name of the scalar value format
+## SCALAR-OBJECT-FORMAT-NAMES — Names of the scalar value formats
 
 Distinguish vpiScalar/vpiStrength in the text of 38.15 from the value formats vpiScalarVal/vpiStrengthVal in Table 38-3 and K.2 B108.
 
@@ -297,7 +297,7 @@ Distinguish vpiScalar/vpiStrength in the text of 38.15 from the value formats vp
 
 <a id="udp-symbol-byte-order--udpシンボルのバイト配置"></a>
 
-## UDP-SYMBOL-BYTE-ORDER — UDP Byte layout of symbol
+## UDP-SYMBOL-BYTE-ORDER — Byte layout of UDP symbols
 
 38.15 says abit/bbit, but the structure has aval/bval. There is also ambiguity in the description of the position of 4 pieces and the symbol arrangement of 2 byte units within the 32 bit pair.
 
@@ -308,7 +308,7 @@ Distinguish vpiScalar/vpiStrength in the text of 38.15 from the value formats vp
 
 <a id="array-shortreal-field--shortreal取得フィールド"></a>
 
-## ARRAY-SHORTREAL-FIELD — shortreal Fields obtained
+## ARRAY-SHORTREAL-FIELD — Field that returns shortreal values
 
 The description of 38.16 is shortrealvals, the declaration of the same section and K.2 B106 are shortreals. The official header is verified.
 
@@ -319,7 +319,7 @@ The description of 38.16 is shortrealvals, the declaration of the same section a
 
 <a id="put-array-shortreal-field--shortreal設定フィールド"></a>
 
-## PUT-ARRAY-SHORTREAL-FIELD - shortreal Configuration Fields
+## PUT-ARRAY-SHORTREAL-FIELD — Field that sets shortreal values
 
 The description of 38.35 is shortrealvals, the declaration and K.2 B106 are shortreals. The official header is verified.
 
@@ -365,7 +365,7 @@ SV_MODULE_COV in 40.3.2.1 differs from SV_COV_MODULE in 40.3.1 / Table 40-2.
 
 <a id="current-coverage-return-text--現在値と最大値の戻り値"></a>
 
-## CURRENT-COVERAGE-RETURN-TEXT — Returns the current value and maximum value
+## CURRENT-COVERAGE-RETURN-TEXT — Return values for the current and maximum counts
 
 Although 40.3.2.3 defines the current covered-item count and ratio, the positive-return-value description repeats the maximum coverable-item count. This affects the expected value if only part of the coverage is used.
 
@@ -387,7 +387,7 @@ Although 40.3.2.3 defines the current covered-item count and ratio, the positive
 
 <a id="vpi-coverage-save-constant--カバレッジ保存定数名"></a>
 
-## VPI–COVERAGE-SAVE-CONSTANT — Coverage-save constant name
+## VPI-COVERAGE-SAVE-CONSTANT — Name of the coverage-save constant
 
 coverageSave in 40.5.3 differs from vpiCoverageSave in 40.5.1 and M.2 B068. The check with the official header is complete.
 
@@ -413,7 +413,7 @@ A.1.4 adds a semicolon after bind_instantiation, but every alternative in A.4.1 
 
 <a id="sequence-copyout-direction--シーケンスのコピーアウト方向"></a>
 
-## SEQUENCE-COPYOUT-DIRECTION — direction of the sequence copyout
+## SEQUENCE-COPYOUT-DIRECTION — Direction of the sequence copy-out
 
 F.4.1.1 describes the prohibition on duplicate actual arguments as inout/input, while 16.8.2 says inout/output. Do not add additional restrictions to input.
 
@@ -435,7 +435,7 @@ The spelling nextime and unbound index i in F.5.3.3 need to be compared against 
 
 <a id="local-accept-context--accept_on式のローカル文脈"></a>
 
-## LOCAL-ACCEPT-CONTEXT — local context of the accept_on formula
+## LOCAL-ACCEPT-CONTEXT — Local context of the accept_on expression
 
 In F.5.6.1, branch 2 of accept_on omits the local context L0. The relationship between the 1 branch and the definition of the neighborhood needs to be explained.
 
@@ -446,7 +446,7 @@ In F.5.6.1, branch 2 of accept_on omits the local context L0. The relationship b
 
 <a id="local-property-disabled-marker--ローカル宣言式のdisabled記号"></a>
 
-## LOCAL-PROPERTY-DISABLED-MARKER — Disabled symbol in local declaration
+## LOCAL-PROPERTY-DISABLED-MARKER — The disabled symbol in the rule for local declarations
 
 The declaration expression for ordinary property P in F.5.6.1 has the superscript d from the top-level disabled relation. The inconsistency with the surrounding ordinary satisfaction relation remains pending.
 
@@ -457,7 +457,7 @@ The declaration expression for ordinary property P in F.5.6.1 has the superscrip
 
 <a id="past-gated-grouping--past式のゲートの括弧"></a>
 
-## Brackets for gates of PAST-GATED-GROUPING - $past
+## PAST-GATED-GROUPING — Parentheses around the gate of $past
 
 The expression in F.6.2 is not closed by parentheses, and can be read as applying the iteration only to e2 and not to the whole of c && e2. You must refer to the definition of a gate clock of 16.9.3.
 
@@ -468,7 +468,7 @@ The expression in F.6.2 is not closed by parentheses, and can be read as applyin
 
 <a id="past-global-index--past_gclkの条件と添字"></a>
 
-## Conditions and indexes for PAST-GLOBAL-INDEX - $past_gclk
+## PAST-GLOBAL-INDEX — Condition and index of $past_gclk
 
 F.6.2 defines nonnegative j, then requires j \< 0 while using unbound i-1 on the right-hand side.
 
@@ -479,7 +479,7 @@ F.6.2 defines nonnegative j, then requires j \< 0 while using unbound i-1 on the
 
 <a id="future-global-index--future_gclkの添字"></a>
 
-## FUTURE-GLOBAL-INDEX - $future_gclk indexes
+## FUTURE-GLOBAL-INDEX — Index of $future_gclk
 
 F.6.3 defines j, but the right-hand side uses unbound i + 1. The rule that the final position of a finite word is undefined is kept separate.
 
@@ -514,7 +514,7 @@ The comment for I.3 specifies 0 on success; H.9.3 specifies the non-NULL data po
 
 <a id="distribution-c-width--乱数アルゴリズムのc整数幅"></a>
 
-## DISTRIBUTION-C-WIDTH — C integer width of random algorithm
+## DISTRIBUTION-C-WIDTH — C integer width of the random-number algorithm
 
 N.2 uses long, LONG_MIN / LONG_MAX, signed multiplication, and a union of unsigned and float. Do not treat values compiled unchanged on an arbitrary host C as correct without establishing a fixed-width interpretation consistent with 20.14.1's 32-bit and cross-implementation reproducibility requirements.
 
@@ -531,7 +531,7 @@ The registration routine in `SV2023-39.4.1-EXTRACT-SYSTEM-OFF-CALLBACK-TEXT` was
 
 <a id="抽出中の訂正と記録の限界"></a>
 
-## Limits of correction and recording during extraction
+## Corrections during extraction and limits of the record
 
 The upper limit of "operator is 3 characters long" which was invented from the outline of 5.5 is not adopted. The formal syntax includes 4-character `<<<=` and `>>>=`; the requirements are mapped to that syntax. In extracting Annex A, corrected the optional lifetime in wildcard-module declarations and the empty parameter list `#()`. The macro name and structure fields are compared with the appendix K/M, and the formula is compared with the PDF image.
 

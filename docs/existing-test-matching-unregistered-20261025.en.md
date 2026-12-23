@@ -125,7 +125,7 @@ Integrated 540 of these tests in a batch and prioritized requirements when mappi
 
 <a id="65-への見通し"></a>
 
-### The prospect of 65%
+### Outlook for 65%
 
 - Now 60.39%. 65% requires the remaining 568 line.
 - The upper limit of the candidates for inclusion is 65.13%, which is the maximum if all the remaining candidates are fully observed. The actual registration rate is about 24%, so the realistic reach point for this pool alone is around 62%.
@@ -170,7 +170,7 @@ The 1,061 deferred pairs are divided into the following 4 categories.
 
 <a id="残りと次の候補"></a>
 
-## The remaining and next candidates
+## Remaining work and next candidates
 
 - The total number of tests is 6,038 tests (including the new 29 tests). 2,498 tests remain unregistered. About 380 of them have no candidate requirement at all, requiring requirement-ledger splitting and observable definitions.
 - Of 4,952 unmapped requirement rows, approximately 1,970 have candidate unregistered tests. The remainder have no candidate tests and require new tests.
@@ -198,7 +198,7 @@ python3 -m unittest discover -s tools -p 'test_*.py'
 
 <a id="注意"></a>
 
-## Attention
+## Cautions
 
 - AI has done the comparison and verification, and is not an independent human review. This is also recorded in the ledger's `reviewer` field.
 - Test bodies, expected values, requirement definitions, and saved execution results are unchanged. The expected value is derived from the specification text and the output of the simulator is not written to the expected value.

@@ -732,7 +732,7 @@
 
 ### 2026-11-14（拒否される設計でしか示せなかった要求）
 
-- 所有者の承認を得て、2026-11-14の2回のテスト追加で種別が合わずに外した台帳の行を、[段階Cの規則](requirements-to-tests-method.md#51-transformation-to-observable-form)に従って観測できる形にしました。要求IDと出典の範囲は変えず、`kind`・`behavior`・`acceptance`を書き直し、`source_note`に日付と理由を書き足しました。基準値もその理由を付けて書き直しました。
+- 所有者の承認を得て、2026-11-14の2回のテスト追加で種別が合わずに外した台帳の行を、[段階Cの規則](requirements-to-tests-method.md#51-restating-requirements-in-an-observable-form)に従って観測できる形にしました。要求IDと出典の範囲は変えず、`kind`・`behavior`・`acceptance`を書き直し、`source_note`に日付と理由を書き足しました。基準値もその理由を付けて書き直しました。
 - 規格が違反としてしか示さない21行を、normalからerrorに変えました。9つのメソッド（realtoa、putc、キューのinsert・delete・push_front・push_back、動的配列と連想配列のdelete、並べ替えメソッド）の戻り値がvoidであること、7.3の脚注、宣言の初期化子や手続きのassignと連続代入の衝突、コンストラクタの中のタイミング制御、superやインタフェースクラスのハンドルを通したパラメータが定数でないこと、インタフェースのメソッドを実装するときのvirtual、インタフェースクラスの名前の衝突2件、6.20.5のspecparamの規則2件、連想配列全体を式に使うこと、enumの一方向の互換性です。同じ節の別の行がすでに扱う部分はその行に任せ、`source_note`にその行を書きました。
 - 受理される形と拒否される形が混ざった7行を、2行ずつに分けました。reverse()とshuffle()とそのwith句、constのクラスハンドルとそれが指すメンバー、オブジェクトハンドルを通した値パラメータとその定数としての使用、localとprotectedのメンバーと外からの参照、書込み可能な引数を持つ関数の呼び出し場所とconst refの例外です。分母は12,298から12,305になりました。
 - `SV2023-6.20.1-EXTRACT-NO-IMPLICIT-INSTANTIATION`はerrorからnormalに変えました。設計は合法で、規則は暗黙のトップレベルのインスタンスが無いことでしか示せないためです。`SV2023-6.19-EXTRACT-POST-CAST-ENCODING`は名前の値と次の増分に絞り、一意性の検査は`SV2023-6.19-EXTRACT-UNIQUE-ENCODINGS`に任せました。
@@ -782,7 +782,7 @@
 
 ### 2026-11-15（種別が合わずに外した要求）
 
-- 所有者の承認を得て、2026-11-14のテスト追加で、行の種別がその唯一の観測の方法と合わずに外した台帳の82行を、[段階Cの規則](requirements-to-tests-method.md#51-transformation-to-observable-form)に従って観測できる形にしました。要求IDと出典の範囲は変えず、`kind`・`behavior`・`acceptance`を書き直し、`source_note`に日付と理由を書き足しました。行ごとの判断はAIの担当が規格の本文から下書きし、Claude Opus 5.5（AI）が確かめました。人による独立したレビューではありません。基準値もその理由を付けて書き直しました。
+- 所有者の承認を得て、2026-11-14のテスト追加で、行の種別がその唯一の観測の方法と合わずに外した台帳の82行を、[段階Cの規則](requirements-to-tests-method.md#51-restating-requirements-in-an-observable-form)に従って観測できる形にしました。要求IDと出典の範囲は変えず、`kind`・`behavior`・`acceptance`を書き直し、`source_note`に日付と理由を書き足しました。行ごとの判断はAIの担当が規格の本文から下書きし、Claude Opus 5.5（AI）が確かめました。人による独立したレビューではありません。基準値もその理由を付けて書き直しました。
 - 27行の種別を変えました。24行は、規格が違反としてしか示さないので、normalからerrorにしました。そのうち17行は表19-2と表19-4で「No」の欄です。19.10のoptionの構造体にはその階層のメンバーが無いので、そこでの代入は誤りと読みました。3行はerrorからnormalにしました。乱数化した連想配列のサイズとキー、`repeat`のproductionの回数、書式指定のフィールド幅で、違反の側は実行時の値か、別の行がすでに扱っています。
 - 26行は、示せる部分に絞りました。もう一方の部分はすでにある行に任せ、`source_note`にその行を書きました。15行では任せた先が別の節の行で、2026-11-14の7.8と6.22.3と同じ扱いです。絞った行のうち3行はerrorからnormalに変わりました。
 - 受理される形と拒否される形が混ざった27行を、2行ずつに分けました。分母は12,305から12,332になりました。
@@ -1105,7 +1105,7 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - kirimasim `7881392117fa`がvirtual interfaceを実行できるようになったので、programとinterfaceの間の領域のクロスモデルにvirtual interfaceの経路を加えました（`program_interface_regions@2`、合法640行から40件）。[kirimasimの実装を待つ候補](cross-verification-followup.md#program-interface-virtual-route-20261202)の7件目でした。全4,519件の実行は4,019 pass・484 unsupported・16 failで、新しい8件のfailはvirtual interfaceを通してinterfaceのtaskやfunctionを呼ぶもので、[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)として報告しました。
 - 今日、監査対象のシミュレータかkirimasimが誤った境界を確かめる回帰テストを13本加えました。狭い関数引数の優先度（18.5.11）、スコープを与えたアサーションのpass actionとoff/onの制御（39.5.1）、virtual interfaceを通したinterfaceのサブルーチンの呼出し（25.9）、パッケージ・コンパイル単位・クラスのコンテナと構造体の初期化子（26.2、8.7、8.9）、automaticなサブルーチンのstaticなコンテナ（6.21）、interfaceの変数への組込みメソッド（25.7）、クラスのプロパティの文字列コンテナとキューの要素の型、配列の要素への文字列メソッドです。Verilator 5.054は10本、Icarus Verilog 13.0は1本を再現します。監査対象のシミュレータの不一致は非公開で報告し、virtual interfaceを通した呼出しは[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)として報告しました。
 - 既存テスト4本を修正しました。負のサイクル遅延の診断では、同じエラー行に違反理由とソース位置があることを確かめます。正常系の `$isunbounded` からリテラル引数を除きました。DPI の2本では、エクスポートした task をインポートした context task から呼び出し、C 側の task の戻り値を `int` にそろえました。
-- §10.3.4に合わせ、強度付き連続代入をベクタや `supply0`・`supply1` に使っていた34本の駆動方法を修正しました。生成器 `interaction_udp@2` は競合側を三状態バッファ配列で駆動します。選択25本を含む34本すべてが kirimasim `91df496c` と監査対象のシミュレータで一致しました。 [UDPモデルと検証結果](interaction-verification.md#array-connections-and-drive-strength-resolution-in-udp)
+- §10.3.4に合わせ、強度付き連続代入をベクタや `supply0`・`supply1` に使っていた34本の駆動方法を修正しました。生成器 `interaction_udp@2` は競合側を三状態バッファ配列で駆動します。選択25本を含む34本すべてが kirimasim `91df496c` と監査対象のシミュレータで一致しました。 [UDPモデルと検証結果](interaction-verification.md#array-connections-and-drive-strength-resolution-in-udps)
 
 ## 2026-12-03
 
@@ -1188,3 +1188,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - [`test_vpi_variable_driver_load_arrays`](../tests/ch37/test_vpi_variable_driver_load_arrays.sv) は、10.6.2 が禁じる変数のビット選択への `force` を使っていました。構造体のビット選択のドライバを継続代入に替え、メンバーを force する構造体をアンパックにしました。ビット選択の期待値の行は `svb[0]` になります。直したテスト 1 本だけの記録を取りました（`coverage/results/test-fix-20261223-*.json`）。Ghost は合格、Icarus Verilog 13.0 と Verilator 5.054 は既知の差のままで、kirimasim にはまだ `vpiDecompile` がありません（[#266](https://github.com/kurochan001/kirimasim/issues/266)）。このテストを根拠にする 37.21 の要求 4 件は見直し済みで、要求カバレッジは変わりません。
 - 引数を既定値の `$inferred_disable` や `$inferred_clock` に任せ（16.14.7、17.4）、`disable iff` とアサーションのクロック以外の場所で使うテストを 4 本追加しました。[property](../tests/ch16/test_inferred_disable_property_operand.sv) のオペランド、[checker のアサーション](../tests/ch17/test_checker_inferred_disable_operand.sv)のオペランド、checker の `always_ff` 手続きの[リセット](../tests/ch17/test_checker_inferred_disable_in_procedure.sv)と[クロック](../tests/ch17/test_checker_inferred_clock_in_procedure.sv)です。どのテストにも、引数を明示したインスタンスを対照として置きました。合格するシミュレータはまだありません（`coverage/results/inferred-formals-20261223-*.json`）。Icarus Verilog 13.0、Verilator 5.054、kirimasim 0.7.1 はこれらの構文に未対応で、Ghost は対照だけが正しい結果です。引数をすべて書き下した同じテストでは、Ghost で期待出力を確かめました。要求カバレッジは変わりません。
 - 資料を補いました。[スイートの変更手順](changing-the-suite.ja.md)は、変更の種類ごとに、更新するものと変更に気付く検査を示します。複製ごとに変更を一つだけ入れて試した結果に基づきます。図は日英 6 組で、[スイートの全体像](../README.ja.md#how-the-suite-fits-together)、[`:oracle:` の決め方](../README.ja.md#where-the-expected-outputs-come-from)、[要求カバレッジと一致率](faq.md#q15-is-the-nightly-match-rate-requirement-coverage)、[実際のテスト 1 本](faq.md#q49-read-a-real-test)、[ランダム比較](random-cross-verification.md#verification-process)、[変更の流れ](changing-the-suite.ja.md)を示します。[ランナー](../README.ja.md#running-the-suite)、Check と Nightly、結果の区分、カバレッジの指標、フォーマルのジョブを比べる表も加えました。6 組の図は[`draw_diagrams.py`](../tools/draw_diagrams.py)が一つの配置から日英を描きます。テスト・期待結果・保存した実行記録は変えていません。
+- 翻訳した 44 ページの英語の見出し 259 か所と、自動生成の報告 6 種の見出しに使う辞書の訳 41 件を、機械翻訳の誤りや不自然な箇所について書き直しました。日本語ページのアンカーとリポジトリ内のリンクも新しい見出しに合わせました。見出しの下の本文は見直していません。

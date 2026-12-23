@@ -1,4 +1,4 @@
-<a id="ieee-1800-2023-requested-coverage"></a>
+<a id="ieee-1800-2023-requirement-coverage"></a>
 
 # IEEE 1800-2023 要求カバレッジ
 
@@ -1807,7 +1807,7 @@
 - 採用しません: wide-values-20261119m-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wide-values-20261119m-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 
-<a id="status-of-research-by-chapter-and-appendix"></a>
+<a id="review-status-by-chapter-and-annex"></a>
 
 ## 章・附属書別の調査状態
 
@@ -1872,7 +1872,7 @@
 - P Glossary: 参考（規範要件の分母に含めない）、登録 0、テスト対応 0。
 - Q Bibliography: 参考（規範要件の分母に含めない）、登録 0、テスト対応 0。
 
-<a id="registered-movements-and-observation-points"></a>
+<a id="registered-behaviors-and-observation-points"></a>
 
 ## 登録済み動作と観測点
 

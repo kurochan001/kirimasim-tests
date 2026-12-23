@@ -58,7 +58,7 @@ This response is a verification of the part "which seeks the sequence agreement 
 
 <a id="検査経路自体の確認"></a>
 
-## The inspection path itself is confirmed.
+## Testing the check path itself
 
 Obtained reachability examples with 3 covers for empty repetitions, containment with coincident inner/outer endpoints, and two sequences ending together at the shortest delay.
 

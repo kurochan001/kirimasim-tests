@@ -18,7 +18,7 @@
 - **AIのレビューは人の承認ではない。** 台帳の`reviewer`欄と資料に、その旨を必ず書きます。
 - **数値を守るより正しい集計を優先する。** 誤りが分かった対応は取り下げ、基準値は理由を付けて書き直します。
 
-<a id="2-the-whole-flow"></a>
+<a id="2-overall-flow"></a>
 
 ## 2. 全体の流れ
 
@@ -31,7 +31,7 @@
 
 ## 3. 準備
 
-<a id="31-data"></a>
+<a id="31-source-material"></a>
 
 ### 3.1 資料
 
@@ -78,7 +78,7 @@ Icarus 13.0は、`v13_0`タグからビルドします。macOSでは、次の2�
 | `tools/metamorphic.py` | 意味を変えない変換の前後で、同じシミュレータの正規化した出力を比べる。期待出力は使わない（[メタモルフィック検査](metamorphic.md)） |
 | `generators/` | 表形式の要求を網羅する生成テスト |
 
-<a id="34-reference-kit-toolsmatching_kit"></a>
+<a id="34-matching-kit-toolsmatching_kit"></a>
 
 ### 3.4 照合キット（`tools/matching_kit/`）
 
@@ -94,7 +94,7 @@ Icarus 13.0は、`v13_0`タグからビルドします。macOSでは、次の2�
 
 `tools/test_matching_kit.py`が、検査の主な条件をCIで確かめます。
 
-<a id="4-stages-a-and-b-extraction-of-the-requirement-and-source-verification"></a>
+<a id="4-stages-a-and-b-requirement-extraction-and-source-audit"></a>
 
 ## 4. 段階A・B：要求の抽出と出典監査
 
@@ -117,11 +117,11 @@ Icarus 13.0は、`v13_0`タグからビルドします。macOSでは、次の2�
 - **使い方の規則（アプリケーション側の義務）や値の意味づけは、ヘッダの宣言を述べる行と分ける。** 例：「各値形式に対応するメンバー」「ユーザーは直接インクルードしないこと」。宣言は宣言の行に、使い方は使い方の行にします。
 - **既存の行と意味が重なる行を増やさない。** 分母が膨らみ、確定値の承認が難しくなります。
 
-<a id="5-stage-c-re-examination-of-the-register"></a>
+<a id="5-stage-c-ledger-review"></a>
 
 ## 5. 段階C：台帳の見直し
 
-<a id="51-transformation-to-observable-form"></a>
+<a id="51-restating-requirements-in-an-observable-form"></a>
 
 ### 5.1 観測可能な形への組み替え
 
@@ -157,7 +157,7 @@ python3 tools/behavior_coverage.py --write-baseline --update --require-source-re
 
 書き直した要求文が、正常系テストと規格違反テストの混在を新たに作っていないかも確認します（4章）。
 
-<a id="6-step-d-comparison-with-existing-tests"></a>
+<a id="6-stage-d-matching-with-existing-tests"></a>
 
 ## 6. 段階D：既存テストとの照合
 
@@ -201,7 +201,7 @@ python3 tools/behavior_coverage.py --write-baseline --update --require-source-re
 
 照合だけでは、区間あたり8〜35要求（未対応要求の約6〜15%）しか採用されませんでした。 主な理由は、要求の条件を刺激する既存テストがそもそも無いことです。まず既存テストとの対応を確認し、不足分は新規テストで埋めます。
 
-<a id="7-step-e-creating-a-new-test"></a>
+<a id="7-stage-e-creating-new-tests"></a>
 
 ## 7. 段階E：新規テストの作成
 
@@ -225,7 +225,7 @@ README の「テストフォーマット」「メタデータ」「テストの�
 - 規格が不正入力の結果を定めず、診断も任意としている場合は、対象の要求を明記した実行プロファイルで検証します。合法な対照の出力と不正入力を渡す直前まで到達したことを照合し、その後の診断や戻り値は観測として記録します。
 - コメント行を「Verilator」という語で始めないでください（BADVLTPRAGMAになる）。実行に数秒以上かかるテストや、巨大なメモリを使うテストは避けます。
 
-<a id="tests-of-72-vpi-dpi"></a>
+<a id="72-vpi-and-dpi-tests"></a>
 
 ### 7.2 VPI・DPIのテスト
 
@@ -234,7 +234,7 @@ README の「テストフォーマット」「メタデータ」「テストの�
 - 標準ヘッダだけをインクルードします（`vpi_user.h`、`sv_vpi_user.h`、`svdpi.h`、Cライブラリ）。
 - どちらのシミュレータでも動かない`:oracle: spec`のテストは、1800-2023版の標準ヘッダ（Verilator同梱の`vltstd`）に対して、CとC++の両方でコンパイルできることを確かめます。
 
-<a id="73-technique-for-verifying-the-specification-of-headers"></a>
+<a id="73-techniques-for-verifying-the-rules-for-headers"></a>
 
 ### 7.3 ヘッダの規定を検証する技法
 
@@ -247,7 +247,7 @@ README の「テストフォーマット」「メタデータ」「テストの�
 - **マクロの値**：`#if`は未定義の名前を0として扱うので、`defined()`も確かめるか、Cの定数式へ退避して比べます。式そのものが規定されている場合は、展開結果を文字列化して比較します。
 - **自己確認**：規格本文のソースから復元した参照ヘッダに対して、テストをネイティブでコンパイル・実行し、期待出力と一致することを確かめます。
 
-<a id="74-table-format-requirements-are-generated-by-the-generator"></a>
+<a id="74-requirements-in-tables-are-covered-with-a-generator"></a>
 
 ### 7.4 表形式の要求は生成器で作る
 
@@ -352,7 +352,7 @@ README の「テストフォーマット」「メタデータ」「テストの�
 
 8. push した後、最初のnightly（または手動実行）で、すべてのシミュレータのジョブ（Lyraは`lyra-build`、4つの`lyra-shards`、統合の`lyra`）が最後まで走ったことを確かめます。 新しいテストが、シミュレータを暴走させることがあるためです。2026-10-24には、規格違反を含むシーケンスの循環でVerilatorが再帰を止めず、ランナーのメモリを使い切ってジョブが止まりました。いまはVerilator、Lyraの各分割、Ghostのジョブで、プロセスごとのアドレス空間を6GBに制限しています。
 
-<a id="reading-measurements"></a>
+<a id="reading-the-measures"></a>
 
 ### 計測の読み方
 
@@ -377,7 +377,7 @@ README の「テストフォーマット」「メタデータ」「テストの�
 - **中断と再開**：照合案・判定・テストの一覧は、すべて追記型のファイルに残します。中断時は、未検証のテストをリポジトリ外へ退避します。再開時は、まず検証だけを行い、足りなければ作成を再開します。
 - **費用の目安**：附属書ヘッダの検証は3回で約130万トークン、解釈保留46件の見直しは約110万、予約語の生成テストの検証は約15万でした。 13区間の検証だけ（照合案2,215件、新規テスト624本、2026-10-24）は約560万トークンで、1区間あたり約43万でした。
 
-<a id="11-fixed-for-reproducibility"></a>
+<a id="11-what-is-fixed-for-reproducibility"></a>
 
 ## 11. 再現性のために固定するもの
 
@@ -396,7 +396,7 @@ README の「テストフォーマット」「メタデータ」「テストの�
 形式だけを変えるときは、圧縮・復元の往復で全内容の一致を確認し、件数・割合・分母を変えません。
 過去のgitコミットも書き換えません。
 
-<a id="12-known-limits-and-incompleteness"></a>
+<a id="12-known-limits-and-unfinished-work"></a>
 
 ## 12. 既知の限界と未完了
 

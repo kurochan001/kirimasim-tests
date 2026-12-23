@@ -35,7 +35,7 @@ The totals are 9,585 requirements (77.80664%) and 5,424 requirements with record
 
 <a id="2026-10-24の続行結果"></a>
 
-## Continued results for 2026-10-24
+## Continuation results of 2026-10-24
 In [Round 2 of new tests for unmapped requirements](gap-tests-2-20261024.en.md), resumed the suspended creation work for the 8 range and incorporated 933 independently verified new tests and proposed comparisons. The totals are 7,341 mapped requirements (59.590876%), with recorded pass results for 4,135 requirements (33.566036%). The main text alone (Chapters 1–40) gives 62.57%. Verification rejected 102 of 1,030 comparison proposals and identified 26 of 962 new tests as defective. New types of flaws included an example of a comment on the same line as `` `line `` overlapping violations of 22.12 and an example of a virtual interface being an input port without a type.
 
 The result of the previous 2026-10-24. In [New tests for unmapped requirements](gap-tests-20261024.en.md), incorporated 594 new tests and proposed comparisons for the independently verified 13 range. The totals are 6,430 requirements (52.195795%) and 3,734 requirements with recorded pass results (30.310902%), exceeding the 50% target. The main text alone (Chapters 1–40) gives 53.47%. Verification rejected 166 of 2,215 comparison proposals and identified 30 of 624 new tests as defective. The form declaring a 2-state input port without a kind (`input int`, which becomes a net under 23.2.2.3 and 6.7.1 and violates the standard) appeared in 1 integrated tests (fixed) and 7 existing tests (not yet fixed).
@@ -44,7 +44,7 @@ The result of the previous 2026-10-24. Reworked reserved-word rows into standard
 
 <a id="2026-10-23の続行結果"></a>
 
-## Continued results for 2026-10-23
+## Continuation results of 2026-10-23
 Integrated the independently validated portion in [Adding and mapping annex-header / VPI tests](header-vpi-tests-and-matching-20261023.en.md). The totals are 3,889 mapped requirements (31.569121%), with recorded pass results for 2,396 requirements (19.449631%). Added 24 new tests for the C headers in Annexes I/K/L/M (1,081 requirements), 24 new VPI tests for Clause 37 (193 requirements), mappings for 150 requirements from existing tests, and 32 deferral decisions for M98–M129. Most of the increase comes from constant rows in the annexes; for the main text alone (Chapters 1–40), coverage is 29.30% (2,779/9,486). The target of 50% has not been met, and the pre-verification portion has not been included.
 
 The following records the earlier 20% milestone. [Mapping results exceeding 20%](existing-test-matching-20percent-20261023.en.md) achieved this goal. The totals are 2,465 mapped requirements (20.009741%), with recorded pass results for 1,292 requirements (10.487864%). The mapping based on the verification content of all tests is still incomplete. Added 1,296 pieces of evidence from 418 tests, preserving requirement definitions, denominator, and existing inputs. Added M65–M97 and 42 hold decisions. The final audit excluded 20 provisional mappings that conflicted with existing deferrals and replaced them with 20 mappings using different fixtures.
@@ -137,7 +137,7 @@ Use `< 0` for the internal check, and make successful output observe only the si
 
 <a id="m06-規格違反テストの行番号一致だけでは意図した違反の検出を確認できない"></a>
 
-## M06 : Only line number matching in the non-conformity test cannot confirm the detection of the intended non-conformity
+## M06: a matching line number alone does not confirm that a standard-violation test detected the intended violation
 
 For example, [test_illegal_interconnect_data_type.sv](../tests/ch6/test_illegal_interconnect_data_type.sv) and [test_illegal_ref_in_static_function.sv](../tests/ch13/test_illegal_ref_in_static_function.sv).
 
@@ -147,7 +147,7 @@ These are not errors in the tests’ violation stimuli. The problem is that the 
 
 <a id="m07-判定対象を観測せずにpassを表示するシナリオ"></a>
 
-## M07 : Scenario to display PASS without observing the judged object
+## M07: scenarios that print PASS without observing what they judge
 
 Test5–7 in [test_edge_detection.sv](../tests/ch9/test_edge_detection.sv) displays fixed PASS after applying rising and falling edges to sig and a change to rst_n. Only clk is monitored; there is no event detector or detected-event count for sig/rst_n. The expected output of this 3 scenario matches without processing the target edge altogether. Provide monitors per target signal and check detection counts and nondetections for each stimulus.
 

@@ -1,6 +1,6 @@
 <a id="既存テストと規格要求の照合"></a>
 
-# Comparison of existing tests with the standard requirements
+# Mapping of the existing tests to the standard's requirements
 
 [English](test-requirement-matching.en.md) / [日本語](test-requirement-matching.md)
 
@@ -12,7 +12,7 @@ The mapping based on the verification content of all tests is not complete. The 
 
 <a id="台帳の読み方"></a>
 
-## Reading the daisho
+## Reading the ledger
 
 - `registered_requirement_ids`: requirement registered by verifying stimulus and expected result. The evidence and reviewer and date are in `checks` of `behaviors.json`.
 - `collective_requirement_ids`: Participation in a request that is shared by multiple tests. The test alone does not verify the entire requirement, but requires all successes of the specified group.
@@ -26,7 +26,7 @@ Do not treat a requirement without a candidate or an unregistered test as eviden
 
 <a id="対応を保留した理由"></a>
 
-## Reasons for retention of response
+## Reasons for deferred mappings
 
 1493 The range and judgment of the present paper were recorded in [Review judgement table](../coverage/test-matching-reviews.json). This is a record of the scope-limited judgments, not the number of completed reviews of the whole test. This information is not used as information for the corresponding registration or to increase the operation coverage rate. Checks the input hash, the string base, and the request ID, preventing the reuse of the decision after the change.
 

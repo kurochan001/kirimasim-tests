@@ -1,4 +1,4 @@
-<a id="ieee-1800-2023-requirement-coverage-aggregation"></a>
+<a id="ieee-1800-2023-requirement-coverage-summary"></a>
 
 # IEEE 1800-2023 要求カバレッジ集計
 
@@ -8,7 +8,7 @@
 
 割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
 
-<a id="provisional-values-for-the-full-standard-requirement-registry"></a>
+<a id="provisional-values-for-the-ledger-of-the-whole-standard"></a>
 
 ## 全規格の要求台帳に対する暫定値
 
@@ -18,7 +18,7 @@
 - 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。
 - 登録単位は要求の出現箇所・条件・初期の観測ケースであり、意味の重複整理前の暫定値です。 全プログラム・全入力の組み合わせを試した割合や、単一シミュレータの規格適合率ではありません。
 
-<a id="aggregation-of-existing-tests"></a>
+<a id="status-of-the-existing-tests"></a>
 
 ## 既存テストの集計状況
 
@@ -28,7 +28,7 @@
 
 - 複数テストで分担する要求は 882 行。各グループの全テストが同じ実行回で成功した場合だけ、要求全体の実行成功に数えます。
 
-<a id="definite-value"></a>
+<a id="confirmed-values"></a>
 
 ## 確定値
 
@@ -37,7 +37,7 @@
 - 分母の承認: 承認済み。計測状態: `provisional`。
 - 資料確認、保留解釈の解決、要求単位の重複整理、分母のレビューを経て確定します。
 
-<a id="remains"></a>
+<a id="remaining-work"></a>
 
 ## 残件
 
@@ -390,7 +390,7 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:15:07.588812+00:00` / `wide-values-20261119m-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - 不採用の結果ファイル: 1440 件。
 
-<a id="by-chapter-and-appendix-percentage-of-registered-items"></a>
+<a id="by-chapter-and-annex-percentage-of-registered-items"></a>
 
 ## 章・附属書別（登録項目に対する割合）
 

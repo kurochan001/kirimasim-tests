@@ -1,6 +1,6 @@
 <a id="issue-21組合せ境界の回帰取り込み"></a>
 
-# Issue # 21: Regression in the combination boundary
+# Issue #21: Regression tests for combination boundaries
 
 [English](p1-combination-regressions-20261030.en.md) / [日本語](p1-combination-regressions-20261030.md)
 
@@ -19,7 +19,7 @@ The 20 candidate of Issue # 21 is matched to the regression test of the existing
 
 <a id="e01automaticなstructのeventメンバと寿命"></a>
 
-## E01: Event member and life of automatic struct.
+## E01: event member of an automatic struct and its lifetime
 
 Following 6.8, 6.21, and 15.5 you will see different events for each call and the lifetime of the autovariable that will be extended by the fork.
 
@@ -30,7 +30,7 @@ Following 6.8, 6.21, and 15.5 you will see different events for each call and th
 
 <a id="e02eventを返す関数と条件付き初期化"></a>
 
-## E02: event return function and conditional initialization
+## E02: function returning an event, and conditional initialization
 
 Checks the return value of event and the handle selection by known conditional expressions. The null value is also observed.
 
@@ -41,7 +41,7 @@ Checks the return value of event and the handle selection by known conditional e
 
 <a id="e03always_ffと計算したエッジ式"></a>
 
-## E03: Edge formula calculated with always_ff
+## E03: always_ff and a computed edge expression
 
 Put always_ff 1 event controls in the field, and use the equation as a calculation. The edge judgements of 9.2.2.4 and 9.4.2 are obtained from the stimulus column.
 
@@ -51,7 +51,7 @@ Put always_ff 1 event controls in the field, and use the equation as a calculati
 
 <a id="e04iffガードと副作用を持つ関数"></a>
 
-## E04: Function with iff guard and side effect.
+## E04: iff guard and a function with side effects
 
 The guard function is evaluated separately from the body execution when the guard is passed.
 
@@ -62,7 +62,7 @@ The guard function is evaluated separately from the body execution when the guar
 
 <a id="e05イベント制御付きノンブロッキングトリガ"></a>
 
-## E05: Non-blocking trigger with event control
+## E05: nonblocking trigger with an event control
 
 The event-controlled trigger of 15.5.1 is observed even after the issuer has been terminated. The basic asynchronous trigger reuses existing tests.
 
@@ -86,7 +86,7 @@ The disable of a named block terminates a waiting child process and a delayed ch
 
 <a id="n01ref-staticと遅延-nba"></a>
 
-## N01: ref static and delay NBA
+## N01: ref static and a delayed NBA
 
 The static arguments are passed to ref static. Follow 10.4.2, 9.4.5, and 13.5.2 to ensure that the value and write destination are retained when the reservation is made.
 
@@ -98,7 +98,7 @@ The static arguments are passed to ref static. Follow 10.4.2, 9.4.5, and 13.5.2 
 
 <a id="n02ref経由の固定配列要素とイベント待ちnba"></a>
 
-## N02: Fixed array elements and event waiting via reference NBA
+## N02: fixed-array element through a ref, and an event-controlled NBA
 
 8/65 bits, ascending/ descending order of array indexes, change the selectable variable and input value after reservation.
 
@@ -111,7 +111,7 @@ The static arguments are passed to ref static. Follow 10.4.2, 9.4.5, and 13.5.2 
 
 <a id="n03ref経由の多段packed選択とイベント待ちnba"></a>
 
-## N03: multiple steps via reference packed Select and wait for event NBA
+## N03: multilevel packed selection through a ref, and an event-controlled NBA
 
 Only write to the parent selection range of the child selection, applying the 11.5.1 out-of-range rule.
 
@@ -124,7 +124,7 @@ Only write to the parent selection range of the child selection, applying the 11
 
 <a id="n04stringの文字選択と遅延nba"></a>
 
-## N04: character selection and delay of string NBA
+## N04: character selection in a string and a delayed NBA
 
 Evaluate the letter attachment and right margin at the time of reservation, and change the letter attachment, right margin, and adjacent characters until updated.
 
@@ -135,7 +135,7 @@ Evaluate the letter attachment and right margin at the time of reservation, and 
 
 <a id="a01unpacked-structと書込み可能なref"></a>
 
-## A01: unpacked struct and writable ref
+## A01: unpacked struct and a writable ref
 
 We refer an equivalent struct that follows 13.5.2 to the autotask and observe the instantaneous reflection, which is different from the copy-back.
 
@@ -145,7 +145,7 @@ We refer an equivalent struct that follows 13.5.2 to the autotask and observe th
 
 <a id="a02struct配列とautomaticinputコピー"></a>
 
-## A02: Structure array and automatic input copy
+## A02: array of structs, automatic storage and input copies
 
 Checks the pass of the struct array in the autotask and the pass of the array input separately.
 
@@ -157,7 +157,7 @@ Checks the pass of the struct array in the autotask and the pass of the array in
 
 <a id="a03structの固定配列メンバとautomatic"></a>
 
-## A03: Fixed array member and automatic of struct
+## A03: fixed-array member of a struct and automatic storage
 
 The struct as an automatic variable has a fixed array member, and the value and time are observed by multiple calls.
 
@@ -167,7 +167,7 @@ The struct as an automatic variable has a fixed array member, and the value and 
 
 <a id="a04固定配列スライスとoutputinoutコピー戻し"></a>
 
-## A04: Fixed array slice and output/inout copy back
+## A04: fixed-array slice and output/inout copyback
 
 Apply output/inout pass-through of 13.5.1 and copy-back on return to a fixed array slice in ascending/descending order.
 
@@ -180,7 +180,7 @@ Apply output/inout pass-through of 13.5.1 and copy-back on return to a fixed arr
 
 <a id="s01実行時packed親選択と子選択"></a>
 
-## S01: Parent and child selections on runtime packed
+## S01: runtime selection of a packed parent and of its child
 
 Uses an array of packed elements of 33 bits x 2 to intersect parent/child direction, 2/4 state, and blocking/ NBA.
 
@@ -198,7 +198,7 @@ Uses an array of packed elements of 33 bits x 2 to intersect parent/child direct
 
 <a id="s02streamingのwithstring左辺入れ子左辺"></a>
 
-## S02: with, string left, insert left of streaming
+## S02: streaming with a with clause, a string target and a nested target
 
 The with range reuses an existing 2 item. Adds string left-edge length determination and insert streaming left-edge alignment.
 
@@ -214,7 +214,7 @@ The with range reuses an existing 2 item. Adds string left-edge length determina
 
 <a id="f01freadと動的配列structメンバ多次元メモリ"></a>
 
-## F01: Fread and dynamic array, struct members, multidimensional memory.
+## F01: fread into dynamic arrays, struct members and multidimensional memories
 
 Checks the read byte unit and member order of 21.3.4.4, including the remaining bytes of the file and the values outside the update object.
 
@@ -228,7 +228,7 @@ Checks the read byte unit and member order of 21.3.4.4, including the remaining 
 
 <a id="f02vcdのprograminterface階層と変数"></a>
 
-## F02: program/interface hierarchy and variables of VCD
+## F02: program/interface hierarchy and variables in a VCD
 
 Use dumpvars without arguments and explicit variable specifications for 21.7.1.2. Reference program variables from inside the program, obeying 24.3's prohibition on external references.
 
@@ -240,7 +240,7 @@ Use dumpvars without arguments and explicit variable specifications for 21.7.1.2
 
 <a id="h01動的コンテナと暗黙の感度"></a>
 
-## H01: Dynamic containers and implicit sensitivity
+## H01: dynamic containers and implicit sensitivity
 
 Queue/dynamic array crosses always_comb, always @*, continuous assignment, always_latch. Continuous assignment refers only to $size of 20.7.
 
@@ -258,7 +258,7 @@ Queue/dynamic array crosses always_comb, always @*, continuous assignment, alway
 
 <a id="u01heap値のfile-monitorと登録元の記述位置"></a>
 
-## U01: file monitor and registry source description location of heap value
+## U01: file monitor of heap values and the place of its registration
 
 Monitor registration of a queue/dynamic array of static lifetime from a 9 type description location to MCD / FD. Choose 18 from 36 and include 40 pairs and 3 required.
 
@@ -291,7 +291,7 @@ Monitor registration of a queue/dynamic array of static lifetime from a 9 type d
 
 <a id="分離した解釈api範囲"></a>
 
-## Separate interpretation, API range
+## Separated interpretations and API scope
 
 - automatic_nba_illegal_control: Reuse of incorrect description in existing test. 10.4.2 and 13.3.2 make NBA to automatic variables impossible. Not to be confused with the valid ref static of N01.
 - strobe_auto: Interpretation reservation. You need to check individually whether the autovariable 13.3.2's tracing prohibition includes strobe. The original front-end rejection alone does not determine the illegality.
@@ -304,7 +304,7 @@ Monitor registration of a queue/dynamic array of static lifetime from a 9 type d
 
 <a id="現在の入力に対応する実行証跡"></a>
 
-## Execution trace corresponding to current input
+## Execution evidence for the current inputs
 
 ### coverage/combination-results/issue21-20261112-icarus13.json
 
@@ -603,7 +603,7 @@ Monitor registration of a queue/dynamic array of static lifetime from a 9 type d
 
 <a id="再実行と更新"></a>
 
-## Rerun and refresh
+## Rerun and update
 
 The fingerprints of the log are not updated automatically. Change the stimulus after reconfirming stimulus, observation, and standard basis. `--check` is a consistency check of the log and report, and does not require all cases of the implementation to pass.
 

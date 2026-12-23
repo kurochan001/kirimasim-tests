@@ -757,7 +757,7 @@ python3 tools/interaction_coverage.py --model nba_capture \
 
 Checkは生成結果、選択計画、保存済み実行証跡からの集計、単体テストを検査します。 固定リリースのIcarus Verilog 13.0、またはVerilator 5.052の両seedで期待値と一致したケースにoracleを登録しています。 2026-11-14から固定版を移すまでに追加したケースは、Verilator 5.052の代わりに5.054で確かめます（[暫定の固定版](simulator-differences.ja.md#verilator-5054-interim)）。 規格ベースの期待値と異なるケースは`spec`のまま保持し、実行確認済みとは数えません。 固定リリースによる確認と、開発版の最新コミットによるNightly測定を区別します。 Nightlyはその回のシミュレータ別JSONから`results`ブランチの `interaction-coverage.md`（英語版は`interaction-coverage.en.md`）と`interaction-coverage.json`を生成します。
 
-<a id="regression-test-of-boundary-conditions-for-issue-21"></a>
+<a id="regression-tests-for-the-boundary-conditions-of-issue-21"></a>
 
 ### Issue #21の境界条件の回帰テスト
 
@@ -1538,7 +1538,7 @@ python3 tools/qualify_config.py --kirimasim BIN --commit VERIFIED_COMMIT \
 
 ツール回帰512件、生成物・保存実行・章対CSV・仕分け台帳・件数・カタログ・要求照合・ 要求カバレッジの整合性検査は成功しました。メタデータは9,945件で新規問題0件（既知395件）です。 これらはローカル検査の結果で、GitHub CheckやNightlyの全件実行とは分けて扱います。
 
-<a id="array-connections-and-drive-strength-resolution-in-udp"></a>
+<a id="array-connections-and-drive-strength-resolution-in-udps"></a>
 
 ### UDPの配列接続と駆動強度の解決
 
@@ -1580,7 +1580,7 @@ python3 tools/qualify_udp.py --kirimasim BIN --commit VERIFIED_COMMIT \
 
 ツール回帰521件、生成物・保存実行・章対CSV・仕分け台帳・件数・カタログ・要求照合・ 要求カバレッジの整合性検査は成功しました。メタデータは9,970件で新規問題0件（既知395件）です。 これらはローカル検査の結果で、GitHub CheckやNightlyの全件実行とは分けて扱います。
 
-<a id="state-and-input-conversion-of-sequential-udp-created-by-generate"></a>
+<a id="state-and-input-conversion-of-sequential-udps-created-by-generate"></a>
 
 ### generateで生成した逐次UDPの状態と入力変換
 
@@ -1699,7 +1699,7 @@ python3 tools/qualify_mailbox.py --verilator verilator --seed 1 \
 
 ツール単体546件と整合性検査11項目は成功しました。メタデータは10,078件で新規問題0件（既知395件）です。 従来53モデル・153保存実行の計画と集計値、従来6,714生成ファイルをそのまま保持しました。 これらはローカル検査の結果で、GitHub CheckやNightlyの全件実行とは区別します。
 
-<a id="re-association-of-event-variables-and-retention-of-registered-waits"></a>
+<a id="rebinding-of-event-variables-and-retention-of-registered-waits"></a>
 
 ### イベント変数の再結合と登録済み待機の保持
 

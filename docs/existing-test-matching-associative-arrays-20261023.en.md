@@ -97,7 +97,7 @@ first/last has the same issue; left tests checking status only as Boolean pendin
 
 <a id="m46走査の終端statuskey保持未存在inputを区別する"></a>
 
-## M46: Differentiation of the terminal status, key retention, and non‐existent input of the scan.
+## M46: distinguish the final status of a traversal, key retention and a nonexistent input key
 
 [test_assoc_next_2.sv](../tests/ch7/test_assoc_next_2.sv) checks result == 0 at the end but does not inspect the key after failure. The implementation of breaking the key on failure also works, so we adopted iter_minimal, which checks key c at the same time. Some dedicated prev tests inspect only terminal status without checking the key.
 
@@ -115,7 +115,7 @@ For read/modify/write defaults, combined results from user default10 to 15 and r
 
 <a id="m48値とwarningの有無は別の観測"></a>
 
-## M48: value and warning are separate observations.
+## M48: value and warning are separate observations
 
 Valid stdout observations verify ignored invalid-index writes and default values on missing reads. Required warnings and absence of warnings with user defaults are not checked. The same stdout can be created for an implementation that sends an extra warning to stderr or does not send the required warning.
 
@@ -123,7 +123,7 @@ Calling delete(missing-key) with only size0 or exists false does not verify the 
 
 <a id="m49キーの規格上正しい例だけでは変換正規化順序は確認できない"></a>
 
-## M49: The conversion, normalization, and sequence cannot be verified by the standard correct example of the key.
+## M49: legal keys alone do not verify conversion, normalization or order
 
 Merely placing int and a string literal in a wildcard and obtaining size2 does not check normalization that removes leading zeros, aliasing with an equal-width bit vector, or unsigned treatment of signed values. Some files cite 7.8.1 without using wildcard itself.
 
@@ -133,7 +133,7 @@ Checking only count/sum in foreach over struct keys does not verify order or sta
 
 <a id="m50値コピーと全entryコピー再帰的なdeep-copyを区別する"></a>
 
-## M50: Differentiate between value copy and full entry copy, recursive deep copy
+## M50: distinguish a value copy, a copy of all entries and a recursive deep copy
 
 “Deep copy” in [test_assoc_array_edge_cases_3.sv](../tests/ch7/test_assoc_array_edge_cases_3.sv) observes independence of int elements. This does not mean duplicating objects referenced by class-handle elements.
 

@@ -50,7 +50,7 @@
 
 主な weak は I.3 の `const svOpenArrayHandle`（61リンクに波及）と、附属書Aの 文法代替を1つしか使っていないテストです。ABIの型・引数順は強く観測できて いるため、リンク自体は維持し、限界をここに記録します。
 
-<a id="vpi--dpi-headers-all-items-in-22-test-and-1132-link"></a>
+<a id="vpidpi-headers-all-1132-links-of-22-tests"></a>
 
 ### VPI/DPIヘッダ（22テスト・1,132リンクの全件）
 
@@ -75,7 +75,7 @@ partial は `36.7 INCLUDE-HEADERS` の2テストと、`36.12.2.1 BOUND-RETARGET`
 
 weak 12件は「要求の一部の条件だけを刺激している」型です。例: deferred assertion のmature後flush、future sampled value、`and`/`intersect`の左結合連鎖、ranged sequenceの空・非空両分岐など。
 
-<a id="formal-259-all-cases"></a>
+<a id="formal-all-259-cases"></a>
 
 ### formal（259ケース全件）
 
@@ -105,7 +105,7 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
    - 未実行リンク先のVerilator再実行を保存した。
    - 実行確認は 5,994 → **6,002 / 12,319（48.72%）**（当時）。
 
-<a id="remaining-weakness-not-corrected"></a>
+<a id="remaining-weaknesses-left-as-they-are"></a>
 
 ## 残る弱点（修正しないもの）
 
@@ -119,7 +119,7 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
 | ch16の部分刺激 | 12/50リンク | 追加の対照ケースが必要 |
 |スペックのみのオラクルのテスト| 1,372テスト / 4,559要求 | シミュレータ出力を未記録。一括blessはしない |
 
-<a id="structure-of-execution-confirmation-rate"></a>
+<a id="structure-of-the-execution-confirmation-rate"></a>
 
 ## 実行確認率の構造
 
@@ -152,7 +152,7 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
 
 確定値を出すための残作業は、20節の監査完了、6つの方針決定、92行の出典復元、 25件の重複統合である。
 
-<a id="addendum-69-remaining-items-in-ch16"></a>
+<a id="addendum-the-remaining-69-items-of-ch16"></a>
 
 ## 追補: ch16の残り69件
 
@@ -162,7 +162,7 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
 - 再利用は、要求の条件を実際に覆う27件だけを統合した。名称が近いだけの4件 （implicit strength、holds、implicationのclock集合、parens/notのclock集合）は除外した。
 - シミュレーション15件とテスト不能13件は、刺激・期待値・理由を監査ノートに記録し、 今回はリンクしていない。
 
-<a id="revision-expected-values-by-simulator"></a>
+<a id="addendum-expected-values-per-simulator"></a>
 
 ## 追補: シミュレータ別期待値
 
@@ -195,7 +195,7 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
 
 最終値は **設計10,809 / 12,319（87.74%）**、**実行6,127 / 12,319（49.74%）**。
 
-<a id="supplement-chapters-6-9-and-21-2026-10-28"></a>
+<a id="addendum-chapters-6-9-and-21-2026-10-28"></a>
 
 ## 追補: 6章・9章・21章（2026-10-28）
 
@@ -209,7 +209,7 @@ normal要求を規格違反テストで観測する案は、品質ガードが�
 
 並行してGhostシミュレータの証跡が追加された。公式値はGhostを含む **実行7,214 / 12,319（58.56%）**、Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,154 / 12,319（49.96%）**である。本監査の対象は後者である。
 
-<a id="supplement-chapters-37-and-38-vpi-2026-10-28"></a>
+<a id="addendum-chapters-37-and-38-vpi-2026-10-28"></a>
 
 ## 追補: 37章・38章 VPI（2026-10-28）
 
@@ -223,7 +223,7 @@ normal要求を規格違反テストで観測する案は、品質ガードが�
 
 この結果は、VPIの未対応を隠して数字を上げるより、ツールの実装境界を明示する 方が正確だと判断した帰結である。
 
-<a id="supplement-chapters-22-23-and-31-2026-10-28"></a>
+<a id="addendum-chapters-22-23-and-31-2026-10-28"></a>
 
 ## 追補: 22章・23章・31章（2026-10-28）
 
@@ -235,7 +235,7 @@ normal要求を規格違反テストで観測する案は、品質ガードが�
 
 公式値は **設計10,904 / 12,319（88.51%）**、実行 **7,254（58.88%、Ghost含む）**、 Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,192（50.26%）**。
 
-<a id="supplement-chapter-19-chapter-40-coverage-2026-10-28"></a>
+<a id="addendum-chapters-19-and-40-coverage-2026-10-28"></a>
 
 ## 追補: 19章・40章カバレッジ（2026-10-28）
 
@@ -249,7 +249,7 @@ covergroupとcoverage APIを最小例でプローブした。
 
 公式値は **設計10,913 / 12,319（88.59%）**、実行 **7,262（58.95%、Ghost含む）**、 Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,200（50.33%）**。
 
-<a id="supplement-annexes-a-and-h-clauses-35-and-36-2026-10-28"></a>
+<a id="addendum-annexes-a-and-h-chapters-35-and-36-2026-10-28"></a>
 
 ## 追補: 附属書A・H、35章・36章（2026-10-28）
 
@@ -275,7 +275,7 @@ covergroupとcoverage APIを最小例でプローブした。
 
 公式値は **設計11,000 / 12,319（89.29%）**、実行 **7,329（59.49%、Ghost含む）**、 Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6270（50.87%）**。
 
-<a id="2026-10-28-denominator-review-completed"></a>
+<a id="denominator-review-completed-2026-10-28"></a>
 
 ## 分母レビュー完了（2026-10-28）
 

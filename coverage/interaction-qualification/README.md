@@ -1,4 +1,4 @@
-<a id="auxiliary-evidence-for-cross-functional-verification"></a>
+<a id="auxiliary-evidence-for-cross-feature-verification"></a>
 
 # 機能間クロス検証の補助証跡
 
@@ -53,7 +53,7 @@ kirimasim `9113955914d8`の有限クロス全2,922件はcross79と入力ハッ�
 設計・対照・固定版の既知差・制限は[モデル別ガイド](../../docs/interaction-verification.md)を参照してください。
 以下の元の失敗や導入時の未コミットビルドの記録は、当時の証跡として保持します。
 
-<a id="selecting-verification-sources-from-fixed-releases"></a>
+<a id="choosing-which-fixed-release-confirms-a-result"></a>
 
 ## 固定リリースの確認元選別
 
@@ -65,7 +65,7 @@ kirimasim `9113955914d8`の有限クロス全2,922件はcross79と入力ハッ�
 
 JSONはoracleメタデータと差異コメントを追記する前の入力ハッシュをそのまま保存しています。 現行の実行カバレッジには使いません。現行ソースに対応する結果は [`interaction-results/`](../interaction-results/)へ別途、再実行して保存します。 当時のJSONのハッシュを現行値へ書き換えてはいけません。
 
-<a id="verify-the-assignment-of-the-compound-shift"></a>
+<a id="checking-compound-shift-assignments"></a>
 
 ## 複合シフト代入の確認
 
@@ -85,13 +85,13 @@ JSONはoracleメタデータと差異コメントを追記する前の入力ハ�
 
 [`20261030-range.json`](20261030-range.json)は`membership_range@1`の確認記録です。 実行直前に確認した上流main `f303beca`のビルド版・バイナリ指紋、独立した期待値の照合方法、 `$`を端点にした範囲の小さな例と、そのkirimasimとVerilator 5.052のseed 1・73での出力を保存しています。 kirimasimは期待値どおりで、Verilatorは両seedで同じ結果が期待値と異なります。 参照モデルの規則を一つずつ誤りに置き換えた7種類の故障注入について、出力が変わるケース数も記録しています。 故障注入は検出力の確認用で、通常のスイートや実行カバレッジへ加算しません。 現行の回帰結果は`interaction-results/cross28-*.json`です。
 
-<a id="check-case-inside"></a>
+<a id="checking-case-inside"></a>
 
 ## case insideの確認
 
 [`20261030-case-inside.json`](20261030-case-inside.json)は`case_inside_selection@1`の確認記録です。 実行直前に確認した上流main `f303beca`のビルド版・バイナリ指紋、独立した期待値の照合方法、 符号付き配列の項目と同じ値の項目を比べる2/3ビットの最小例と、そのkirimasimの出力、 不一致になった生成テストのkirimasimの出力、Verilator 5.052で最小例がビルドできなかったことを保存しています。 参照モデルの規則を一つずつ誤りに置き換えた7種類の故障注入について、観測が変わるケース数も記録しています。 故障注入は検出力の確認用で、通常のスイートや実行カバレッジへ加算しません。 現行の回帰結果は`interaction-results/cross29-*.json`です。
 
-<a id="checking-events-or-and-iff"></a>
+<a id="checking-event-or-and-iff"></a>
 
 ## イベントORとiffの確認
 
@@ -151,7 +151,7 @@ python3 tools/qualify_mailbox.py --verilator verilator --seed 1 \
 
 出力先は既存の証跡を上書きしない新規ファイルを指定してください。
 
-<a id="re-association-of-event-variables-and-retention-of-registered-waits"></a>
+<a id="rebinding-of-event-variables-and-retention-of-registered-waits"></a>
 
 ## イベント変数の再結合と登録済み待機の保持
 

@@ -1,4 +1,4 @@
-<a id="test-side-failure-and-fix-for-issue-6---19-2026-10-28"></a>
+<a id="test-side-failures-and-fixes-for-issues-6-to-19-2026-10-28"></a>
 
 # テスト側の失敗と Issue #6–#19 の修正（2026-10-28）
 

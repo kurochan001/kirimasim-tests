@@ -19,7 +19,7 @@ The primary data is PDF of the specified IEEE Std 1800-2023 and the extracted te
 
 <a id="残る指摘"></a>
 
-## The remaining points
+## Remaining findings
 
 <a id="r01-clocking出力の駆動前観測を削除したためoutput-skewを検証できなくなった"></a>
 

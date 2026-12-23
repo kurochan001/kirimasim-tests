@@ -1,4 +1,4 @@
-<a id="the-procedure-for-creating-verification-items-and-test-scenarios-from-the-logic-design-specifications"></a>
+<a id="creating-verification-items-and-test-scenarios-from-logic-design-specifications"></a>
 
 # ロジック設計の仕様書から検証項目とテストシナリオを作成する手順
 
@@ -23,7 +23,7 @@
 - **仕様の本文を複製しない。** 台帳やテストには要求を自分の言葉で書き、仕様の版と段落を引用します。仕様が機密の場合、AIを使える環境と範囲を最初に決めます。
 - **数値を守るより正しい集計を優先する。** 誤りが分かった対応は取り下げ、理由を残します。
 
-<a id="2-correspondance-with-the-original-procedure"></a>
+<a id="2-correspondence-with-the-original-procedure"></a>
 
 ## 2. 元の手順との対応
 
@@ -41,7 +41,7 @@
 | 入力ハッシュとランナーのハッシュ | テストの入力、RTLのコミット、ツールの版、seed |
 | 暫定の要求カバレッジ（テスト設計）・実行確認率 | 要求カバレッジ（対応率・合格率）。重要度で重みを付ける |
 
-<a id="3-the-whole-flow"></a>
+<a id="3-overall-flow"></a>
 
 ## 3. 全体の流れ
 
@@ -59,7 +59,7 @@
 
 ## 4. 準備
 
-<a id="41-input"></a>
+<a id="41-inputs"></a>
 
 ### 4.1 入力物
 
@@ -72,7 +72,7 @@
 | エラッタ・設計判断の記録 | 仕様と同じく出典として扱う |
 | RTL、テストベンチ、既存のテスト・アサーション・カバレッジ | 照合の対象。コミットを固定する |
 
-<a id="42-tool"></a>
+<a id="42-tools"></a>
 
 ### 4.2 ツール
 
@@ -117,13 +117,13 @@
 
 ## 6. 段階B：要求の抽出
 
-<a id="61-unit"></a>
+<a id="61-unit-of-a-requirement"></a>
 
 ### 6.1 単位
 
 1行は「1つの条件または1つの観測」です。複数の条件を述べる文は分けます。
 
-<a id="62-rules-of-writing"></a>
+<a id="62-writing-rules"></a>
 
 ### 6.2 書き方の規則
 
@@ -137,7 +137,7 @@
 - **既存の要求と意味が重なる行を増やさない。** 同じ要求が複数の節に現れる場合は、1行にまとめて出典を複数持たせます。
 - **リセット直後と初期化の要求を忘れない。** リセット値、リセット中の出力、リセット解除後の最初の動作です。
 
-<a id="7-stage-c-management-of-ambiguity"></a>
+<a id="7-stage-c-managing-ambiguity"></a>
 
 ## 7. 段階C：曖昧さの管理
 
@@ -150,11 +150,11 @@
 - 解消したら、要求文を採用した解釈で書き直し、根拠を記録します。仕様の改訂やエラッタに反映されたかも追います。
 - 社内仕様では作成者に確認できるので、元の手順（公式な正誤表がない規格）より早く、確実に解消できます。課題票を、仕様の品質の指標としても使えます。
 
-<a id="8-step-d-comparison-with-existing-verification-assets"></a>
+<a id="8-stage-d-matching-with-existing-verification-assets"></a>
 
 ## 8. 段階D：既存の検証資産との照合
 
-<a id="81-the-object-of-the-comparison"></a>
+<a id="81-what-to-match"></a>
 
 ### 8.1 照合の対象
 
@@ -181,17 +181,17 @@
 
 機能カバレッジのヒットは、その条件を観測した記録です。要求の合格には、対応するチェッカーが有効で、応答の照合やアサーションの評価が完了していることも必要です。この区別は[アクセラ UVM 1.2 ユーザーガイドの 4.8 節・ 4.11 節](https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf)も参照してください。
 
-<a id="83-the-criteria-based-on-the-actual-results"></a>
+<a id="83-what-to-expect-from-past-results"></a>
 
 ### 8.3 実績からの目安
 
 元の手順では、既存テストの照合で採用されたのは、未対応の要求の約6〜15%でした。主な理由は、要求の条件を刺激する既存テストがそもそも無いことです。 まず既存テストとの対応を確認し、不足分は新しいテストシナリオで埋める計画にします。
 
-<a id="9-step-e-creation-of-test-scenario"></a>
+<a id="9-stage-e-creating-test-scenarios"></a>
 
 ## 9. 段階E：テストシナリオの作成
 
-<a id="91--how-to-choose-a-system"></a>
+<a id="91-how-to-choose-a-method"></a>
 
 ### 9.1 方式の選び方
 
@@ -213,7 +213,7 @@
 - サイクル精度が要らない要求は、トランザクションレベルで抽象化します。
 - 複数の参照実装やシミュレータの一致を裏付けとして数えるときは、構成要素（フロントエンド、ライブラリ、生成元のモデル）を共有していないかを確かめます。共有していれば、その部分についての一致は独立した裏付けになりません。元の手順では、比較に加えた2つのシミュレータが同じフロントエンドを使っており、演算子の優先順位などで同じ誤りをしていました。
 
-<a id="93-checker-and-expectation"></a>
+<a id="93-checkers-and-expected-values"></a>
 
 ### 9.3 チェッカーと期待値
 
@@ -221,7 +221,7 @@
 - X（未知値）、リセット中、構成による違いの扱いを明示します。
 - 期待値を先に書き、シミュレーションで確かめます。食い違いは、まず仕様と期待値を確かめ直し、それでもRTL側の誤りならバグとして記録します。期待値をRTLの出力に合わせて直すことはしません。
 
-<a id="94-table-format-specification-is-generated-by-generator"></a>
+<a id="94-specifications-in-tables-are-covered-with-a-generator"></a>
 
 ### 9.4 表形式の仕様は生成器で作る
 
@@ -237,7 +237,7 @@
 - 異常系のケースも生成します（書き込み禁止のフィールドへの書き込み、範囲外のアドレス）。期待する応答（エラー応答、無視、割り込み）は仕様から決めます。
 - 生成物の判定基準（期待値、エラー応答の位置）は、生成器が自動で決めます。手で直さないでください。
 
-<a id="95-configuration-and-variants"></a>
+<a id="95-configurations-and-variants"></a>
 
 ### 9.5 構成とバリアント
 
@@ -280,7 +280,7 @@ RTL・テストベンチ・参照モデルの版、構成・パラメータ、�
 | 未定義動作・処理系依存に頼る検査 | 対応付けを見送る |
 | 構造（共用体、ガード、レジスタの重なり）を見ていない | 構造そのものを観測する検査を足す |
 
-<a id="11-stage-g-integration-regression-measurement"></a>
+<a id="11-stage-g-integration-regression-and-measurement"></a>
 
 ## 11. 段階G：統合・回帰・計測
 
@@ -313,7 +313,7 @@ RTL・テストベンチ・参照モデルの版、構成・パラメータ、�
 - 消費の目安（元の手順の実績）：作成担当とレビュー担当の1組で約50万〜65万トークン、レビュー担当1体で約15万〜40万トークンでした。検証だけを13区間で行った回は約560万トークン（1区間あたり約43万）でした。並列にすると短時間で消費するので、区間数を絞って始めます。
 - 機密の仕様書を扱う場合は、AIを使える環境（社内、データの保存・学習の扱い）を事前に確認します。
 
-<a id="13-how-to-proceed-with-the-introduction"></a>
+<a id="13-how-to-introduce-the-method"></a>
 
 ## 13. 導入の進め方
 
@@ -366,7 +366,7 @@ checks: []
               {"file": "tb/env/reg_scoreboard.sv", "contains": "REG_RESET_MISMATCH"}]}
 ```
 
-<a id="appendix-b-compatibility-with-the-tools-used-in-the-original-procedure"></a>
+<a id="appendix-b-correspondence-with-the-tools-used-in-the-original-procedure"></a>
 
 ## 付録B：元の手順で使ったツールとの対応
 

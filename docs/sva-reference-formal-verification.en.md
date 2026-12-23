@@ -1,6 +1,6 @@
 <a id="sva参照評価器とフォーマル検証"></a>
 
-# SVA Reference evaluator and formal verification
+# SVA reference evaluator and formal verification
 
 [English](sva-reference-formal-verification.en.md) / [日本語](sva-reference-formal-verification.md)
 
@@ -12,7 +12,7 @@ First, we calculate the output by hand in [The case study 1](#実例1実際の�
 
 <a id="実例1実際のテストから出力を読み解く"></a>
 
-## 1: Read the output from the actual test.
+## Example 1: Reading the output of an actual test
 
 The object is [test_sequence_first_match.sv](../tests/ch16/test_sequence_first_match.sv) in the repository. First, compare the following two equations.
 
@@ -42,7 +42,7 @@ The first 4tick of this test is the following input. First, we will focus on the
 
 <a id="後ろに条件を付けると何が変わるか"></a>
 
-### What changes when you put a condition behind it?
+### What changes when a condition follows?
 
 There is also a formula for the same test with `##1 c` at the end. This is an additional condition, "after a matching 1tick, c is 1".
 
@@ -87,7 +87,7 @@ Here, `MATCH` means `.expected` matched the 5 output lines produced by the refer
 
 <a id="実例2同じ規則を決まった入力以外でも確かめる"></a>
 
-## 2: Verify the same rule for inputs other than the fixed one.
+## Example 2: Checking the same rule for inputs other than the fixed ones
 
 In the case of 1, we have verified the input of 15tick, which is the test's default. Next, leave inputs unconstrained and check for disagreements in the same calculation rules.
 
@@ -111,7 +111,7 @@ Both first matches come to 75ns. Therefore, even `first_match` has a match numbe
 
 <a id="フォーマル検証では何を比較するか"></a>
 
-### What do we compare in formal verification?
+### What does formal verification compare?
 
 ```mermaid
 flowchart TD
@@ -155,7 +155,7 @@ This check shows that the calculations of the two implementations match for the 
 
 <a id="取り組み全体と検証件数"></a>
 
-## Total and number of verification attempts
+## Overview of the work and the number of checks
 
 The example 1 is the "verification of test output" of the table below, and the example 2 is the "formal verification of evaluator: basic set". The results of the verification at the time of 2026-10-26 are summarized as follows.
 
@@ -173,11 +173,11 @@ The values read are called "sample". The sequence is the sequence of changes in 
 
 <a id="仕組みを図で見る"></a>
 
-## The mechanism is shown in the diagram.
+## The mechanism in diagrams
 
 <a id="1-決まった入力からテストの出力を計算する"></a>
 
-### 1. Calculate the output of the test from the given input.
+### 1. Compute the output of a test from its fixed input
 
 ```mermaid
 flowchart TD
@@ -194,7 +194,7 @@ The M2 tests 10, the M3 tests 28, and the M4 tests 7 are affected. Errors in exp
 
 <a id="2-評価器の計算規則を別の実装と照合する"></a>
 
-### 2. Compare the evaluation rules of the evaluator with other implementations.
+### 2. Compare the evaluator's rules with a separate implementation
 
 ```mermaid
 flowchart TD
@@ -216,7 +216,7 @@ The formal pilot of the conventional 10 is a model checking with fixed input. Th
 
 <a id="結果の見方"></a>
 
-## View of the result
+## How to read the results
 
 The basic set in the table below is the 40 model of 2026-10-26. The results of 2026-10-29 in the current catalog are the 267 case and 583 job above. The number of boundary value expansions remains unchanged even after repeated execution.
 
@@ -235,7 +235,7 @@ The FAIL here is the expected result of detecting a deliberate error. This does 
 
 <a id="40モデルで何を比べたか"></a>
 
-## What did you compare with the 40 model?
+## What did the 40 models compare?
 
 |Target|Model number|Input Range|Results to be compared|
 | --- | ---: | --- | --- |
@@ -252,7 +252,7 @@ Internally, the sequence evaluation is converted to a finite state machine, and 
 
 <a id="111ケースへの拡張で何が増えたか"></a>
 
-## 111 What's new in the case extension?
+## What did the extension to 111 cases add?
 
 The method is expanded to include the verification of the combination of delays and repetitions. For example, `a ##[low:high] b` checks all 10 combinations satisfying 0 ≤ low ≤ high ≤ 3. If the delay is 0, then the edge values are also taken into account, such as repetitions with empty matches, if the lower and upper limits are equal.
 
@@ -273,7 +273,7 @@ The result of the analysis is that the sequence matches are counted after the in
 
 <a id="反例の具体例終わりのtickを一つ数え忘れる"></a>
 
-## Specific example of a counterexample: forget to count one tick at the end
+## A concrete counterexample: the last tick is not counted
 
 `within` denotes that the inner sequence matches within the range of the outer sequence. For example, the following example ends with tick 3 both inside and outside.
 
@@ -315,7 +315,7 @@ Finite-input property/function models are checked by expanding the entire sample
 
 <a id="準備"></a>
 
-### Prepare.
+### Preparation
 
 Run commands from the repository root. Python code uses only the standard library. Running formal checks requires the OSS CAD Suite, including SBY, Yosys, Yices, and ABC.
 
@@ -353,7 +353,7 @@ This command records BMC and PDR for 111 cases each, cover and error detection, 
 
 <a id="実例2だけを再実行する"></a>
 
-### Rerun only 2
+### Rerun only example 2
 
 Specify a new or empty output directory for `FORMAL_EXAMPLE_DIR`. Run the BMC, PDR, cover, intentionally wrong 4 jobs registered in this case.
 
@@ -375,7 +375,7 @@ The end sum is `{"ok": true, "counts": {"PASS": 3, "FAIL": 1}}`. If you want to 
 
 <a id="ツールを動かさず現在のカタログの生成rtlだけを見る"></a>
 
-### Do not run the tool, only view the current catalog generation RTL
+### View only the generated RTL of the current catalog, without running the tools
 
 `FORMAL_RTL_DIR` also specifies a new or empty directory.
 
@@ -385,7 +385,7 @@ python3 tools/sva_reference/formal.py --emit-only --output-dir "$FORMAL_RTL_DIR"
 
 <a id="保存済み結果と現在のソースの対応を確かめる"></a>
 
-### Checks the correspondance of saved results with the current source
+### Check that the saved results match the current sources
 
 Check the resulting `results.json`. The new result will be successful if it corresponds to the current source and contains all the required jobs.
 
@@ -409,7 +409,7 @@ The basic set detects changes in the Python source of `tools/sva_reference/`. In
 
 <a id="メタデータci網羅率との関係"></a>
 
-## The relationship between metadata, CI, and coverage rate is discussed.
+## Relationship to metadata, CI and coverage
 
 The basic set and boundary value extension of 2026-10-26 above do not change the value of `:oracle:`. Do not automatically count matches with reference evaluators to the simulator's success.
 

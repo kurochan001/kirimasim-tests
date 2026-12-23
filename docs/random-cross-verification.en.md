@@ -539,7 +539,7 @@ python3 -m unittest discover -s tools -p 'test_random_cross*.py'
 
 <a id="exploration-admission"></a>
 
-## Additional exploration admission
+## Admission of additional exploration
 
 The policy is to repeat fixed regressions and formal Nightly, and prevent only
 identical completed **additional exploration jobs** from being submitted again.

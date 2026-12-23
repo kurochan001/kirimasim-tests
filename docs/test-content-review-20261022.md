@@ -30,11 +30,11 @@
 
 一次資料は指定された IEEE Std 1800-2023のPDF（`IEEE_Std_1800-2023_SystemVerilog.pdf`）と同PDFの抽出テキスト（`out/lrm_pdftotext_layout.txt`）（どちらもリポジトリの外の資料ディレクトリ）。 以下の節番号はこの版に対応する。ページ番号を併記した箇所は冊子上の番号。
 
-<a id="observations"></a>
+<a id="findings"></a>
 
 ## 指摘
 
-<a id="f01--using-part-select-on-the-left-side-of-procedural-assigndeassign"></a>
+<a id="f01-uses-a-part-select-on-the-left-hand-side-of-procedural-assigndeassign"></a>
 
 ### F01: procedural assign/deassign の左辺にpart-selectを使っている
 
@@ -46,7 +46,7 @@
 
 **修正案:** 部分選択を拒否すべき負例にする。正常系として上書き抑制を調べるなら、 独立した変数全体へのassign/deassignに置き換え、説明と期待値も更新する。
 
-<a id="f02--re-exporting-wildcard-import-candidates-as-actual-imported-names"></a>
+<a id="f02-re-exports-wildcard-import-candidates-as-if-they-had-been-imported"></a>
 
 ### F02: wildcard importの候補を、実際にimportされた名前として再exportしている
 
@@ -61,7 +61,7 @@
 
 **修正案:** export元パッケージで必要な名前を明示的にimportしたうえで、 wildcard exportを試す。未参照候補が再exportされない負例も分けて用意する。 説明中の「26.5がexportの規定」という記述も26.6に直す。
 
-<a id="f03-the-destination-variable-driven-by-output-has-a-declaration-time-procedural-initialization"></a>
+<a id="f03-a-connected-variable-driven-by-an-output-also-has-a-procedural-initialization-in-its-declaration"></a>
 
 ### F03: outputで駆動される接続先変数に、宣言時の手続き的初期化がある
 
@@ -78,7 +78,7 @@
 
 **修正案:** 接続先の初期化を除き、必要な初期値は駆動元で与える。 checkerのケースは内部`delay`がすでに0で初期化されているため、 観測対象の`qv[1]`について受け側の初期化は不要。
 
-<a id="f04--program-ends-simulation-ends-before-module-side-observation"></a>
+<a id="f04-the-end-of-the-program-ends-the-simulation-before-the-modules-observation"></a>
 
 ### F04: programの終了で、モジュール側の観測より先にシミュレーションが終わる
 
@@ -127,7 +127,7 @@
 
 **修正案:** 42でchecker 2の失敗を確認する意図なら、`fast_ok`を1に戻す時刻を 42より後へ移す。現状の刺激を維持するなら期待出力のchecker 2の行を削除する。
 
-<a id="f08-the-temporary-buffer-of-vpi_get_str-is-kept-as-multiple-strings"></a>
+<a id="f08-keeps-the-shared-temporary-buffer-of-vpi_get_str-as-if-it-were-several-strings"></a>
 
 ### F08: `vpi_get_str()` の共有一時バッファを複数の文字列として保持している
 
@@ -151,7 +151,7 @@
 
 **修正案:** 各`vpi_get_str()`の結果を次の呼出しより先に所有する領域へコピーし、 コピー済み文字列だけで比較・整形する。1回の整形呼出し内に複数の借用結果を渡さない。
 
-<a id="f09--re-enter-dpi-exported-task-arguments-are-shared-static"></a>
+<a id="f09-the-arguments-of-a-re-entered-dpi-exported-task-are-static-and-shared"></a>
 
 ### F09: 再入するDPI exported taskの引数がstaticで共有される
 

@@ -28,7 +28,7 @@
 
 対応追加または保留を記録した57本の、確認した観測の範囲を対象としています。 55本の全機能を精査済みという意味ではありません。担当はCodex（AI）で、独立した人による確認済みではありません。
 
-<a id="repetition-of-comparison-and-adoption-criteria"></a>
+<a id="repeated-matching-and-acceptance-criteria"></a>
 
 ## 照合の反復と採用基準
 
@@ -49,7 +49,7 @@
 - frameからのautomatic variableと宣言の違い、allocation schemeの全3値、HasActualの条件別値。
 - VPI registration情報の実routine pointer・NULL・user data、scaled time、負数/降順のmulti-index経由書込みとSV側読出し。
 
-<a id="added-and-collection-evidence"></a>
+<a id="added-and-set-evidence"></a>
 
 ## 追加したAND集合証拠
 
@@ -73,25 +73,25 @@
 
 control statementの多くのchild relationとdo-whileは、handleの存在しか検査しません。 instance-arrayの全element、Use集合、waiting-process集合なども個数または型別個数だけの検査があります。 親frameの非active・同じthreadという条件も、正しいactivating frameの識別としては不十分です。 また、module hierarchyの `vpiModule` 取得を、netから `vpiInstance` への別relationの証拠にはできません。 実値・名前・型・同一性で識別できる個別の関係へ限定し、これらの広い主張を保留しました。
 
-<a id="m61-the-reference-section-number-does-not-match-the-version-of-the-2023"></a>
+<a id="m61-the-cited-clause-number-does-not-match-the-supplied-2023-edition"></a>
 
 ## M61：提供2023版と参照節番号が合わない
 
 `test_vpi_delay_expressions`は37.75をcontinuous assignment、37.80をprimitiveとして説明していますが、 提供PDFではそれぞれDo-while/foreachとCallbackです。対応するモデルは37.47と37.35です。 `test_vpi_time_queue`のget_time引用も38.11で、提供版のAPI定義は38.13です。 今回は既存メタデータ・入力ハッシュを保つため引用を変更せず、その節への対応を保留しています。 参照番号を直す場合は、更新後の入力に対する証跡の再取得も必要です。
 
-<a id="m62-do-not-extend-part-of-the-compound-requirement-to-the-entire-row"></a>
+<a id="m62-do-not-extend-part-of-a-compound-requirement-to-the-whole-row"></a>
 
 ## M62：複合要求の一部を行全体へ広げない
 
 scalar/vectorの全種別、 packed -arrayの親と全leafのflag、 bit 幅とrange積による要素数、 typespecの全unwind終端、queueを含む全range順、struct/union双方のmember型、 DPI import/export/pure/context、関数自身のsizeとreturn-variableのsize、 classのstatic/automatic/event/built-in除外などを分けて確認しました。部分的な観測は、そのまま複合行全体に対応付けていません。成立する図中property/relationの個別行か、 AND 集合へ限定しています。constraintの非externも、 `!= vpiExternAcc` を 0 表示するだけでは実取得値 0 の証明になりません。
 
-<a id="m63-does-not-check-object-ids-64bit-value"></a>
+<a id="m63-does-not-check-the-64-bit-value-of-an-object-id"></a>
 
 ## M63：Object IDの64bit値を検査していない
 
 `test_vpi_class_obj_id.c`は `vpi_get(vpiObjId, ...)` と `PLI_INT32` を使います。 規格の64bit propertyを低位だけの比較で検証した扱いにはできないため、Object IDの行は登録していません。 同じテストが実名itemを取得するclass-variable→typespec relationは、別の観測として採用しました。
 
-<a id="m64-a-lhs-query-inappropriate-for-the-object-kind"></a>
+<a id="m64-an-lhs-query-inappropriate-for-the-object-kind"></a>
 
 ## M64：kindに合わないLHS問い合わせ
 

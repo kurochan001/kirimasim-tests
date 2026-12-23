@@ -1,4 +1,4 @@
-<a id="issue--21-regression-in-the-combination-boundary"></a>
+<a id="issue-21-regression-tests-for-combination-boundaries"></a>
 
 # Issue #21：組合せ境界の回帰取り込み
 
@@ -17,7 +17,7 @@ Issue #21の20候補を、既存の主観測・対照と、新しい境界条件
 - 最新版確認時のコミットとビルド前後のバイナリ指紋は[ビルド証跡](../coverage/combination-qualification/issue21-build.json)に保存しています。これは実行開始時に確認した上流版であり、その後の更新への追従を自動保証しません。
 - VCD検査器は、正常・program欠落・moduleのみ・scope終端の過剰という[故障注入4条件](../coverage/combination-qualification/issue21-vcd-checker.json)でも判定を確認しています。
 
-<a id="e01-event-member-and-life-of-automatic-struct"></a>
+<a id="e01-event-member-of-an-automatic-struct-and-its-lifetime"></a>
 
 ## E01：automaticなstructのeventメンバと寿命
 
@@ -28,7 +28,7 @@ Issue #21の20候補を、既存の主観測・対照と、新しい境界条件
 
 - 範囲・制限: SV出力で観測できるのは識別と参照の寿命です。GCが回収した実メモリ量は確認しません。
 
-<a id="e02-event-return-function-and-conditional-initialization"></a>
+<a id="e02-function-returning-an-event-and-conditional-initialization"></a>
 
 ## E02：eventを返す関数と条件付き初期化
 
@@ -39,7 +39,7 @@ eventの戻り値と既知の条件式によるハンドル選択を確認しま
 
 - 範囲・制限: 不明値を条件としたマージ規則は本項目の対象外です。
 
-<a id="e03-edge-formula-calculated-with-always_ff"></a>
+<a id="e03-always_ff-and-a-computed-edge-expression"></a>
 
 ## E03：always_ffと計算したエッジ式
 
@@ -49,7 +49,7 @@ always_ffに1個のイベント制御を置き、その式を計算式としま�
 
 - 範囲・制限: 複数プロセスからの同一変数書込みは行いません。
 
-<a id="e04-function-with-iff-guard-and-side-effect"></a>
+<a id="e04-iff-guard-and-a-function-with-side-effects"></a>
 
 ## E04：iffガードと副作用を持つ関数
 
@@ -60,7 +60,7 @@ always_ffに1個のイベント制御を置き、その式を計算式としま�
 
 - 範囲・制限: 同時刻に競合する別プロセスからガード用変数へ書き込みません。
 
-<a id="e05-non-blocking-trigger-with-event-control"></a>
+<a id="e05-nonblocking-trigger-with-an-event-control"></a>
 
 ## E05：イベント制御付きノンブロッキングトリガ
 
@@ -84,7 +84,7 @@ always_ffに1個のイベント制御を置き、その式を計算式としま�
 
 <a id="n01ref-staticと遅延nba"></a>
 
-<a id="n01-ref-static-and-delay-nba"></a>
+<a id="n01-ref-static-and-a-delayed-nba"></a>
 
 ## N01：ref staticと遅延 NBA
 
@@ -96,7 +96,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 自動変数をref static実引数に使いません。自動変数への遅延NBAは既存の不正記述テストで区別します。
 
-<a id="n02-fixed-array-elements-and-event-waiting-via-reference-nba"></a>
+<a id="n02-fixed-array-element-through-a-ref-and-an-event-controlled-nba"></a>
 
 ## N02：ref経由の固定配列要素とイベント待ちNBA
 
@@ -109,7 +109,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 同一要素への順序未定の競合書込みを作りません。
 
-<a id="n03-multiple-steps-via-reference-packed-select-and-wait-for-event-nba"></a>
+<a id="n03-multilevel-packed-selection-through-a-ref-and-an-event-controlled-nba"></a>
 
 ## N03：ref経由の多段packed選択とイベント待ちNBA
 
@@ -122,7 +122,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 静的な範囲外選択には診断が許されます。正しい範囲外処理を単純なコンパイル拒否テストへ置換しません。
 
-<a id="n04-character-selection-and-delay-of-string-nba"></a>
+<a id="n04-character-selection-in-a-string-and-a-delayed-nba"></a>
 
 ## N04：stringの文字選択と遅延NBA
 
@@ -133,7 +133,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 予約中に文字列全体を短縮・置換する場合の意味は本項目から分離します。文字列長は固定です。
 
-<a id="a01-unpacked-struct-and-writable-ref"></a>
+<a id="a01-unpacked-struct-and-a-writable-ref"></a>
 
 ## A01：unpacked structと書込み可能なref
 
@@ -143,7 +143,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 実引数は静的寿命です。const refへの書込みは行いません。
 
-<a id="a02-structure-array-and-automatic-input-copy"></a>
+<a id="a02-array-of-structs-automatic-storage-and-input-copies"></a>
 
 ## A02：struct配列とautomatic・inputコピー
 
@@ -155,7 +155,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: inputコピーとrefの別名参照を混同しません。
 
-<a id="a03-fixed-array-member-and-automatic-of-struct"></a>
+<a id="a03-fixed-array-member-of-a-struct-and-automatic-storage"></a>
 
 ## A03：structの固定配列メンバとautomatic
 
@@ -165,7 +165,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 構造体メンバの実メモリ配置やGC回収量は観測しません。
 
-<a id="a04-fixed-array-slice-and-outputinout-copy-back"></a>
+<a id="a04-fixed-array-slice-and-outputinout-copyback"></a>
 
 ## A04：固定配列スライスとoutput/inoutコピー戻し
 
@@ -178,7 +178,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: スライスの境界は定数です。task実行中に実引数を別プロセスで変更しません。
 
-<a id="s01-parent-and-child-selections-on-runtime-packed"></a>
+<a id="s01-runtime-selection-of-a-packed-parent-and-of-its-child"></a>
 
 ## S01：実行時packed親選択と子選択
 
@@ -196,7 +196,7 @@ ref staticには静的な実引数を渡します。10.4.2、9.4.5、13.5.2に�
 
 - 範囲・制限: 8件は親方向×子方向×状態の全組合せと代入方式との全ペアを含みます。全4因子組合せや登録済みt-wayモデルの網羅率は主張しません。
 
-<a id="s02-with-string-left-insert-left-of-streaming"></a>
+<a id="s02-streaming-with-a-with-clause-a-string-target-and-a-nested-target"></a>
 
 ## S02：streamingのwith・string左辺・入れ子左辺
 
@@ -212,7 +212,7 @@ with範囲指定は既存2件を再利用します。string左辺の長さ決定
 
 - 範囲・制限: 期待値はバイトの置換を独立計算し、処理系の出力から転記しません。
 
-<a id="f01-fread-and-dynamic-array-struct-members-multidimensional-memory"></a>
+<a id="f01-fread-into-dynamic-arrays-struct-members-and-multidimensional-memories"></a>
 
 ## F01：freadと動的配列・structメンバ・多次元メモリ
 
@@ -226,7 +226,7 @@ with範囲指定は既存2件を再利用します。string左辺の長さ決定
 
 - 範囲・制限: realメンバの外部バイト表現は規格から確定できず保留です。多次元間の走査順は同一の2バイト組を反復して期待値から切り離します。
 
-<a id="f02-programinterface-hierarchy-and-variables-of-vcd"></a>
+<a id="f02-programinterface-hierarchy-and-variables-in-a-vcd"></a>
 
 ## F02：VCDのprogram/interface階層と変数
 
@@ -256,7 +256,7 @@ queue/動的配列とalways_comb、always @*、連続代入、always_latchを交
 
 - 範囲・制限: 6.21により手続き外の動的要素参照を避けます。連続代入では要素値への感度を主張しません。@*開始時の無条件実行にも依存しません。
 
-<a id="u01-file-monitor-and-registry-source-description-location-of-heap-value"></a>
+<a id="u01-file-monitor-of-heap-values-and-the-place-of-its-registration"></a>
 
 ## U01：heap値のfile monitorと登録元の記述位置
 
@@ -289,7 +289,7 @@ queue/動的配列とalways_comb、always @*、連続代入、always_latchを交
 - 範囲・制限: closeの結果は出力不在で観測します。内部GCルートの除去や実メモリの解放は確認しません。
 - 範囲・制限: ネイティブcallback実行中の登録・再確保は別のAPI試験範囲で未確認です。副作用付きSV関数を無条件に同等とみなしません。
 
-<a id="separate-interpretation-api-range"></a>
+<a id="separated-interpretations-and-api-scope"></a>
 
 ## 分離した解釈・API範囲
 
@@ -302,7 +302,7 @@ queue/動的配列とalways_comb、always @*、連続代入、always_latchを交
 - continuous_dynamic_element：6.21による手続き外参照の禁止を回避。手続き外で動的要素を選択せず$sizeを用います。手続き内の感度テストでは要素とサイズを観測します。
 - native_callback_reentry：別API範囲・未確認。4.4.2.9のPostponed制約と監視引数の評価を考慮すると、任意のネイティブcallback内の登録再入とSVの副作用関数は同等とはいえません。dispatch中の登録解除・再確保・GCルート保持をネイティブAPIで検証する課題として残します。
 
-<a id="execution-trace-corresponding-to-current-input"></a>
+<a id="execution-evidence-for-the-current-inputs"></a>
 
 ## 現在の入力に対応する実行証跡
 
@@ -601,7 +601,7 @@ queue/動的配列とalways_comb、always @*、連続代入、always_latchを交
 - H01: 主観測に未達あり。stale=8。
 - U01: 主観測に未達あり。stale=18。
 
-<a id="rerun-and-refresh"></a>
+<a id="rerun-and-update"></a>
 
 ## 再実行と更新
 

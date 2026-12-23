@@ -41,7 +41,7 @@ Added set-level evidence for 4 requirements covering ANSI/body-form task declara
 
 <a id="引用を具体化した4本と再実行"></a>
 
-## 4 tests with more specific citations and reruns
+## Four tests with more specific citations, and their reruns
 
 The stimulus, expectation, and demand definitions remain unchanged, and only the following `:lrm:` quotation is added.
 
@@ -92,7 +92,7 @@ The final 2 tests verify a local static override and were registered under 6.21.
 
 <a id="m17未呼び出しの戻り値型と元変数を持たない値渡しの確認"></a>
 
-## M17: Verification of return type without call and pass without parent variable
+## M17: return types of functions that are never called, and pass by value without a source variable
 
 [test_func_return_2.sv](../tests/ch13/test_func_return_2.sv) declares functions returning shortint / byte / enum, but neither calls them nor checks their values. Observe 5 types: int, 16bit unsigned, real, 32bit logic, and string. Not all declared categories are operationally verified.
 

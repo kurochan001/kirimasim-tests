@@ -52,7 +52,7 @@ net遅延の要求は、継続代入driverとmodule出力driverの2本を集合�
 
 それぞれstrong／weak／pullなどを指定しますが、各netは単独ドライバで、観測も論理0/1だけです。 例えばweakをstrongとして扱う誤実装でも、現在の出力は同じになります。 強度の異なるドライバを同じnetで競合させるか、強度そのものを観測する必要があります。 strength_opsのhighz0/strong1も1の入力しか観測せず、0を与えたときzになることは確認しません。 これらを強度の意味を検証する要求全体へは対応付けていません。
 
-<a id="m10-difference-between-test-name-and-display-and-assignment-action-that-is-actually-tested"></a>
+<a id="m10-the-test-name-and-display-differ-from-the-assignment-behavior-actually-tested"></a>
 
 ## M10：テスト名・表示と、実際に検査する代入動作の違い
 
@@ -62,7 +62,7 @@ net遅延の要求は、継続代入driverとmodule出力driverの2本を集合�
 
 また、[test_nba_part_select.sv](../tests/ch10/test_nba_part_select.sv) と [test_nba_complex_lhs.sv](../tests/ch10/test_nba_complex_lhs.sv) の非重複スライスへの複数NBAは、 更新順を逆転しても同じ最終値になります。同じ宛先への順序保存は、重複する更新を持つ別テストで対応付けました。
 
-<a id="m11-reconnection-after-explicit-deassign-does-not-perform-implicit-substitution-by-assign"></a>
+<a id="m11-reconnecting-after-an-explicit-deassign-does-not-exercise-implicit-replacement-by-assign"></a>
 
 ## M11：明示deassign後の再接続は、assignによる暗黙の置換を実行しない
 
@@ -70,7 +70,7 @@ net遅延の要求は、継続代入driverとmodule出力driverの2本を集合�
 
 どちらも新しいassignの前に明示的にdeassignします。 規格10.6.1の「assignが既存のassignを解除して置き換える」動作を検査するには、 古いassignが有効なまま新しいassignを行い、両方の右辺を変えて旧接続が切れたことを確認する必要があります。 明示deassign後の保持・通常代入の再開という有効な観測とは区別しています。
 
-<a id="m12-handling-of-scenarios-without-values-or-time-observations"></a>
+<a id="m12-handling-scenarios-that-observe-neither-values-nor-times"></a>
 
 ## M12：値や時刻を観測しないシナリオの扱い
 

@@ -1,6 +1,6 @@
 <a id="規格要求のカバレッジを管理する"></a>
 
-# Managing the coverage of the standard requirements.
+# Managing coverage of the standard's requirements
 
 [English](README.en.md) / [日本語](README.md)
 
@@ -31,7 +31,7 @@ python3 tools/interaction_coverage.py --model membership_container \
 
 <a id="mainの集計とnightlyの集計"></a>
 
-## Aggregation of main and aggregation of Nightly
+## Totals for main and for Nightly
 
 On `main`, the [summary](../docs/behavior-coverage-summary.en.md#execution-confirmation-rate-by-simulator) lists the runs used from `coverage/results/`. Each result must match both the current runner and its test inputs. Earlier records remain available for comparison. A change to a runner can lower the reported execution coverage until the affected cases have been rerun. Formal checks use saved SymbiYosys results.
 
@@ -43,7 +43,7 @@ Nightly is scheduled to start daily at 04:23 JST. Results are published after al
 
 <a id="計測の意味"></a>
 
-## Meaning of measurement
+## What the measures mean
 
 ![An example. Requirement coverage counts requirements: of 100 registered, 60 have a reviewed test and 40 have passing evidence. The Nightly match rate counts tests: 8 of 10 match, so it is 80 percent.](../docs/diagrams/coverage-measures.en.svg)
 
@@ -62,7 +62,7 @@ Requirement coverage (test design) of 100% means that every item in the requirem
 
 <a id="台帳と証跡"></a>
 
-## The logbook and the evidence
+## The ledger and the evidence
 
 The Ghost retest of the 200 boundary cases at suite commit `2d29259f` used identical test inputs, runner and profile. The earlier build matched 186 cases. The fixed build matched all 200, including the eight signed associative-key cases and six real-to-integral argument cases that previously differed. [Before the fixes](results/ghost-boundary-retest-20261128-before.json) · [After the fixes](results/ghost-boundary-retest-20261128-after.json)
 
@@ -437,7 +437,7 @@ The Ghost retest of the 200 boundary cases at suite commit `2d29259f` used ident
 - `results/test-side-fixes-20261120b-ghost-strict.json`: the rerun on Ghost of three tests corrected on the same day; all three pass.
 - `slang/`: dated records of the [slang reference](../docs/slang-reference.en.md), run with the pinned slang. `tools/run_slang.py` writes them. They are not counted anywhere, and no coverage tool reads them. `tools/review_candidates.py` makes the [review candidates](../docs/review-candidates.en.md) from the Nightly results and puts them on the `results` branch.
 - `behavior-summary.json`: current provisional/finalized values, per-chapter ratios, denominator SHA-256, and per-simulator breakdowns of failures, known mismatches, unsupported/unexecuted cases, stale evidence, and related statuses. Regenerate it with the summary Markdown using `--update`, and check consistency between the two with `--check`.
-- `behavior-history/`: measurement history, one file a day (`YYYY-MM-DD.json`, the UTC date of the measurement), saved with the denominator and measurement-rule version. It was split from the single `behavior-history.json` on 2026-11-21 so that no file grows too large. Do not interpret a change in ratios across a denominator change directly as an improvement or regression. Each snapshot's `executed` list is stored once and later duplicates use a `same_as_sha256` reference. See the [method](../docs/requirements-to-tests-method.en.md#11-fixed-for-reproducibility) for restoration. Nightly uses the same format for the results history when run on a commit containing this change.
+- `behavior-history/`: measurement history, one file a day (`YYYY-MM-DD.json`, the UTC date of the measurement), saved with the denominator and measurement-rule version. It was split from the single `behavior-history.json` on 2026-11-21 so that no file grows too large. Do not interpret a change in ratios across a denominator change directly as an improvement or regression. Each snapshot's `executed` list is stored once and later duplicates use a `same_as_sha256` reference. See the [method](../docs/requirements-to-tests-method.en.md#11-what-is-fixed-for-reproducibility) for restoration. Nightly uses the same format for the results history when run on a commit containing this change.
 
 Input hashes include the test itself, expected values, `:files:`, DPI / VPI C sources, includes specified as string literals, and files in include search directories. Always declare macro-selected includes and external data in `:files:`. These hashes do not establish reproducibility of the entire compiler installation or operating system. Include search directories are handled conservatively by hashing every file.
 
@@ -447,7 +447,7 @@ Requirement mappings and extraction were reviewed by AI; they have not received 
 
 <a id="日常の更新"></a>
 
-## Daily updates
+## Routine updates
 
 First read the target clause's text and related figures, tables, syntax, and references, then decompose the requirements in your own words. Do not reproduce the standard text or sample code verbatim. Use the following command to inspect the source clause's own text. By default, the tool uses the supplied materials in a sibling directory.
 
@@ -802,7 +802,7 @@ The undated references select IEEE 754-2019 and IEEE 1003.1-2024 at the recorded
 
 Rerun with the inventoried PDF, Poppler's `pdftotext`, a C compiler, OpenSSL, Icarus, and the `uuencode` and `uudecode` utilities. Use `python3 tools/run_normative_reference_editions.py --pdf /path/to/IEEE-1800-2023.pdf --ghost /path/to/ghost --include /path/to/ghost/include --profile /path/to/profile.json --json /tmp/normative-reference-editions.json`.
 
-## CI and nightly
+## CI and Nightly
 
 Check verifies consistency among the ledger, baselines, hashes, observation points, and reports, and runs the aggregator's regression tests. Nightly recomputes metrics from all runner JSON files for that run and saves the following to the `results` branch:
 

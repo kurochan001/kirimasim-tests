@@ -1,6 +1,6 @@
 <a id="カバレッジギャップ調査と追加テスト候補2026-10-29"></a>
 
-# Coverage gap investigation and additional test candidate (2026-10-29)
+# Coverage gaps and candidates for additional tests (2026-10-29)
 
 [English](coverage-gap-recommendations-20261029.en.md) / [日本語](coverage-gap-recommendations-20261029.md)
 
@@ -94,7 +94,7 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 <a id="3-対応済みだがパス結果の記録がない節上位25"></a>
 
-## 3. Section has been handled but no record of pass result (top 25)
+## 3. Clauses with mapped tests but no recorded pass (top 25)
 
 |Clause|Total|Mapping|No evidence|Execution|
 |---|---:|---:|---:|---:|
@@ -126,7 +126,7 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 <a id="4-未対応の多い節上位25"></a>
 
-## 4. Many unmatched sections (top 25).
+## 4. Clauses with the most unmapped requirements (top 25)
 
 |Clause|Total|Mapping|Unsupported|Execution|
 |---|---:|---:|---:|---:|
@@ -171,7 +171,7 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 <a id="51-既存テストへのリンク"></a>
 
-### 5.1 Link to existing test
+### 5.1 Links to existing tests
 
 - `test_port_collapse_internal_tri0_tri1.sv` → `COLLAPSE-4-4`（tri0/tri0）、`COLLAPSE-5-5`（tri1/tri1）
 - `test_port_collapse_internal_supply.sv` → `COLLAPSE-7-7`（supply0/supply0）、`COLLAPSE-8-8`（supply1/supply1）
@@ -179,7 +179,7 @@ See [Introduction Guide](interaction-verification.en.md) and [Saved-run summary]
 
 <a id="52-新規に追加したテスト"></a>
 
-### 5.2 newly added tests
+### 5.2 Newly added tests
 
 |Test|Clause|Content|Verification|
 |---|---:|---|---|
@@ -217,7 +217,7 @@ These clauses have remaining unsupported rows and appear observable in positive 
 
 <a id="7-新規テストより証跡を優先するクラスタ"></a>
 
-## 7. Cluster that prioritizes evidence over new tests
+## 7. Clusters that need evidence more than new tests
 
 |Chapter|Mapped, no evidence|Mapping policy|
 |---|---:|---|

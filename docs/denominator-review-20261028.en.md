@@ -23,7 +23,7 @@ Record of approving the IEEE 1800-2023 requirement ledger as a semantically uniq
 
 <a id="1-解釈の解決21行19論点"></a>
 
-## 1. Interpretation resolutions (21 rows, 19 issues)
+## 1. Resolved interpretations (21 rows, 19 points)
 
 |Classification|Number of rows|Content|
 |---|---:|---|
@@ -48,7 +48,7 @@ Citations were mechanically validated as substrings of extracted text. Rendered 
 
 <a id="2-重複の統合25候補"></a>
 
-## 2. Duplicate integration (25 candidate)
+## 2. Merged duplicates (25 candidates)
 
 |Decision|Candidate|Number of rows|
 |---|---:|---:|
@@ -63,7 +63,7 @@ Citations were mechanically validated as substrings of extracted text. Rendered 
 
 <a id="3-出典の復元92行"></a>
 
-## 3. Restore source (92 line)
+## 3. Restored sources (92 rows)
 
 |Decision|Number of rows|
 |---|---:|

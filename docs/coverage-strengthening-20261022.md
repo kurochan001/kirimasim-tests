@@ -4,7 +4,7 @@
 
 [English](coverage-strengthening-20261022.en.md) / [日本語](coverage-strengthening-20261022.md)
 
-<a id="range-and-reach"></a>
+<a id="scope-and-results"></a>
 
 ## 範囲と到達点
 
@@ -21,7 +21,7 @@
 
 これは**節単位の直接引用とテスト数の指標**である。規格中のすべての要求、 例外、境界、実行順序、機能の組合せを列挙した動作網羅率は未計測。 既存の対象外227節、34章のprotected envelopes、附属書全体についての 動作網羅を、この100%に含めてはいない。分母や除外規則は変更していない。
 
-<a id="added-verification"></a>
+<a id="added-checks"></a>
 
 ## 追加した検証
 

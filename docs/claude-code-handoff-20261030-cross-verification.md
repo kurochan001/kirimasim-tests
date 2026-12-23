@@ -20,7 +20,7 @@
 
 まず[保存実行の概要](interaction-verification.md#保存実行の概要)、 [設計思想・追加手順](interaction-verification-method.md)、本書を読んでください。
 
-<a id="2-users-policy-and-precautions-during-operation"></a>
+<a id="2-the-users-policy-and-working-cautions"></a>
 
 ## 2. ユーザーの方針と作業上の注意
 
@@ -44,7 +44,7 @@
 
 ## 3. 直近に完了した変更
 
-<a id="2026-10-31-issue-handling-in-this-commit"></a>
+<a id="2026-10-31-issues-handled-in-this-commit"></a>
 
 ### 2026-10-31：Issue の対応（このコミット）
 
@@ -128,7 +128,7 @@
 
 `f303beca`より新しい版では、クロス全体を実行していません。手書きテスト`test_inside_array_set_mixed_sign_width`はクロスの対象外で、最後に実行したのは`fc4cc356`です。 次の実行では新しい結果名を使い、古いJSONを上書きしないでください。
 
-<a id="reproduction-points-for-1-disagreements"></a>
+<a id="where-to-reproduce-the-one-disagreement"></a>
 
 ### 不一致1件の再現箇所
 
@@ -177,7 +177,7 @@ Checkの成功、テストの一致数、クロスの対象網羅、要求カバ
 
 ## 5. 隣接リポジトリとローカル作業場所
 
-<a id="kirimasim-body"></a>
+<a id="the-kirimasim-repository"></a>
 
 ### kirimasim本体
 
@@ -190,7 +190,7 @@ Checkの成功、テストの一致数、クロスの対象網羅、要求カバ
 
 本体には未追跡の`docs/CLAUDE_CODE_HANDOFF_2026-10-30.md`が残っています。 その冒頭の基準は`74fb2340`だったため、実際のGit状態と内容を照合してください。 隣接リポジトリや既存worktreeの作業を、このテストリポジトリの変更と混ぜないでください。
 
-<a id="working-directory"></a>
+<a id="working-directories"></a>
 
 ### 作業用ディレクトリ
 
@@ -252,7 +252,7 @@ print("runner exit:", run.returncode)
 
 保存先は`coverage/interaction-results/`内で、版や再確認回を識別できる新しい名前にします。 不一致や未対応が残ればランナーは非ゼロになり得ます。結果の区分とJSONを確認してください。 Icarusは`--iverilog-bin`、Verilatorは`--verilator --all --seed`で実行します。 Verilatorへ渡すパスは、ヘッダの`fourstate`が`no`のものだけに絞ってください。 Lyraは最新のmainを取得してビルドし、`run_lyra.py --commit`に実際のコミットを渡します。
 
-<a id="7-update-and-confirm-command-after-change"></a>
+<a id="7-commands-to-update-and-check-after-a-change"></a>
 
 ## 7. 変更後の更新・確認コマンド
 
@@ -298,7 +298,7 @@ git diff --check
 
 Issue #21で分離した`fread`のrealメンバー表現、再帰VCDのprogram/interface範囲、 automatic strobeの解釈、ネイティブcallback再入・実GC回収量の未確認範囲は、 [照合台帳](../coverage/combination-gaps.json)の根拠を読まずに合格・違法へ読み替えないでください。
 
-<a id="9-recommended-order-for-the-next-person-in-charge"></a>
+<a id="9-recommended-order-for-the-next-person"></a>
 
 ## 9. 次の担当者への推奨順序
 
@@ -332,7 +332,7 @@ Issue #21で分離した`fread`のrealメンバー表現、再帰VCDのprogram/i
 - [要求カバレッジ集計](behavior-coverage-summary.md)：12,298要求、設計対応10,986（89.33%）、実行確認7,330（59.60%、複数環境の和集合）。テスト追加とこの割合の増加は別。
 - [過去の引き継ぎ](handover-20261028.md)：2026-10-29時点の要求台帳・残件。古いテスト本数を現在値にしない。
 
-<a id="example-of-a-start-instruction-to-pass-to-claude-code"></a>
+<a id="example-opening-instruction-for-claude-code"></a>
 
 ## Claude Codeへ渡す開始指示の例
 

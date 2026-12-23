@@ -1,4 +1,4 @@
-<a id="ieee-1800-2023-chapter-34-protection-envelope-215-requirement-boundary-audit"></a>
+<a id="boundary-audit-of-the-215-requirements-of-ieee-1800-2023-clause-34-protected-envelopes"></a>
 
 # IEEE 1800-2023 第34章（保護エンベロープ）215 要求の境界監査
 
@@ -32,7 +32,7 @@
 
 **この章の結論**: 両ツールとも IEEE 34 の「復号」を行わない。Icarus は `` `pragma protect `` をすべて無視し、Verilator は `data_block`/`key_block` の base64 本体だけを読み捨てる。したがって 215 要求の大部分は、規格が定める観測 （平文への置換、鍵選択、digest 照合、ライセンス判定、エラー）を原理的に生じさせ られない。テスト化した 5 要求も「構文が受理される」「領域が解析対象から外れる」 という範囲に限り、**保護が機能したとは主張しない**。
 
-<a id="2-methods"></a>
+<a id="2-method"></a>
 
 ## 2. 方法
 
@@ -42,7 +42,7 @@
 4. 「観測できた」の基準は、**その規則に固有の出力または診断が出たこと**とした。 単にコンパイルが通るだけ、あるいは「無視された結果として通る」だけでは テスト化していない。
 5. 215 件すべてを、テスト化した 5 件か not_testable 210 件のどちらかに割り当てた （JSON の `not_testable` に 210 件分の理由がある）。
 
-<a id="3-measurements-what-the-2-tools-do"></a>
+<a id="3-measurements-what-the-two-tools-do"></a>
 
 ## 3. 実測: 2 つのツールは何をするか
 
@@ -76,7 +76,7 @@ Icarus にとって `` `pragma `` は「知らない pragma 行」であり、34
 
 Verilator の「skip」は復号ではなく**削除**である。`data_block` の中身は ソース解析に渡らないが、平文にも戻らない。したがって 34.2 の 「cleartext への変換」も 34.3 の「復号」も観測できない。
 
-<a id="33-table-34-1-keyword-recognition-p19"></a>
+<a id="33-recognition-of-the-keywords-of-table-34-1-p19"></a>
 
 ### 3.3 表 34-1 のキーワード認識（P19）
 
@@ -99,7 +99,7 @@ key_public_key  decrypt_license  runtime_license  comment  reset  viewport
 
 Icarus は 32 語すべてを「知らない pragma」として無視する（受理とも拒否とも 言えない）。この非対称が、34 章のテストを書けるかどうかの最大の分岐になる。
 
-<a id="34-what-we-could-observe-and-what-we-couldnt"></a>
+<a id="34-what-could-and-could-not-be-observed"></a>
 
 ### 3.4 観測できた事実と、できなかったこと
 
@@ -127,7 +127,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 | 実装定義 | 7 | 0 | 規格が実装に委ねている |
 | 合計 | 215 | 5 ||
 
-<a id="41-directive-syntax-43-item-tested-2"></a>
+<a id="41-directive-syntax-43-items-2-tested"></a>
 
 ### 4.1 directive構文（43 件、テスト化 2）
 
@@ -138,7 +138,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - 規格: 34.4「protect pragma指令のスコープは完全に字句上のものである…」「保護エンベロープ内で特定のpragmaキーワードがない場合、SystemVerilogツールは既定値を使用しなければならない。」
 - テスト化した 2 件: 34.5.3.1 / 34.5.4.1（裸の delimiter）。 代表的な not_testable: `SV2023-34.4-EXTRACT-KEYWORD-AUTHOR`、 `SV2023-34.4-EXTRACT-PROTECT-DEFAULTS`、 `SV2023-34.5.31.2-EXTRACT-RESET-PROTECT`。
 
-<a id="42-envelope-structure-24-item-tested-2"></a>
+<a id="42-envelope-structure-24-items-2-tested"></a>
 
 ### 4.2 envelope構造（24 件、テスト化 2）
 
@@ -150,7 +150,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - テスト化した 2 件: 34.2（入れ子の下限 8）と 34.4（lexical scope）。 34.2 のテストは**空の対**しか使えない。規格が問題にするのは 「encrypted data が内側に別の envelope を含む」場合であり、それは復号できて 初めて作れる。テストの `limitation` に明記した。
 - 34.3.1 の「Source text that is not contained in an encryption envelope shall not be modified」は、両ツールが外側をそのままコンパイルするので 一見観測できる。しかしそれは「内側もそのまま」だからでもあり、保護の無い ツールでも同じ結果になる。規則の実装を示さないのでテスト化しなかった （理由は JSON の `SV2023-34.3.1-EXTRACT-OUTSIDE-ENCRYPTION-PRESERVED`）。
 
-<a id="43-key-block-26-item-tested-0"></a>
+<a id="43-key-block-26-items-0-tested"></a>
 
 ### 4.3 key block（26 件、テスト化 0）
 
@@ -162,7 +162,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - 代表: `SV2023-34.5.27.2-EXTRACT-KEY-BLOCK-DECRYPT`、 `SV2023-34.5.25.2-EXTRACT-KEY-NAME-DECRYPT-TEXT`。
 - Verilator が `key_block` と `data_block` を同時に扱えないことは、規格違反の 観測ではあるが、規格が「エラーにせよ」と言っているわけではないので should_fail テストにはしていない（P6 の記録に留める）。
 
-<a id="44-digest-38-item-tested-0"></a>
+<a id="44-digest-38-items-0-tested"></a>
 
 ### 4.4 digest（38 件、テスト化 0）
 
@@ -173,7 +173,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - 規格: 34.5.22.2「データとダイジェストをデコード／復号し、復号したデータからダイジェストを生成して比較する。不一致は修正を意味する...」
 - 代表: `SV2023-34.5.22.2-EXTRACT-DIGEST-AUTHENTICATE`、 `SV2023-34.5.16.2-EXTRACT-DIGEST-OWNER`。
 
-<a id="45-encryptionencoding-51-item-1-test"></a>
+<a id="45-encryption-and-encoding-51-items-1-tested"></a>
 
 ### 4.5 暗号化/encoding（51 件、テスト化 1）
 
@@ -185,7 +185,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - テスト化した 1 件: 34.5.15.2 の output 側（次の行から始まり、宣言バイト数だけ 解析から外れる）。暗号化そのものは観測していない。
 - 代表: `SV2023-34.5.11.2-EXTRACT-ALGORITHM-AES256-CBC`、 `SV2023-34.5.9.2-EXTRACT-UUENCODE-REQUIRED`。
 
-<a id="46-visibility-17-items-tested-0"></a>
+<a id="46-visibility-17-items-0-tested"></a>
 
 ### 4.6 可視性（17 件、テスト化 0）
 
@@ -196,7 +196,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - 規格: 34.5.30.2「先頭のpragmaを含むコメント全体を、data_blockの直前に平文で出力する…」。34.5.32.2「指定したオブジェクト名は、現在のエンベロープ内に含まれなければならない。」
 - 代表: `SV2023-34.5.5.2-EXTRACT-AUTHOR-CLEARTEXT-OUTPUT`、 `SV2023-34.5.30.2-EXTRACT-COMMENT-OUTPUT`。
 
-<a id="47-error-9-instance-tested-0"></a>
+<a id="47-errors-9-items-0-tested"></a>
 
 ### 4.7 エラー（9 件、テスト化 0）
 
@@ -218,7 +218,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 - 規格: 34.5.32.2「アクセス値は実装特有の保護緩和」，34.5.9.2「追加識別子値とそれに対応する符号化アルゴリズムは実装で定義される」。
 - 代表: `SV2023-34.5.32.2-EXTRACT-VIEWPORT-ACCESS`、 `SV2023-34.5.11.2-EXTRACT-ALGORITHM-EXTENSIONS`。
 
-<a id="5-5-requirements-implemented-as-tests-4-files"></a>
+<a id="5-the-five-requirements-turned-into-tests-4-files"></a>
 
 ## 5. テスト化した 5 要求（4 ファイル）
 
@@ -247,7 +247,7 @@ Icarus は 32 語すべてを「知らない pragma」として無視する（�
 
 `ch34_include/lexical_env.svh` が `begin_protected`・`encoding`・24 バイトの `data_block` を書き、`end_protected` は include する側のファイルに置く。 Verilator は base64 残バイト数とエンベロープ状態をファイル境界の向こうへ 持ち越し、24 バイトを消費してから include 側の `end_protected` で閉じる。 状態がファイル境界で切れていれば payload 行がソースとして読まれて構文エラーに なるので、これは 34.4 の字句スコープの観測になる。復号はしていない。
 
-<a id="6--not_testable-types-of-reasons-for-the-210-cases"></a>
+<a id="6-types-of-reasons-for-the-210-not_testable-requirements"></a>
 
 ## 6. not_testable 210 件の理由の型
 
@@ -285,7 +285,7 @@ JSON の `not_testable` は 1 件ずつ `reason`・`evidence`・`citation` を�
 - 可視性：34.5.32.2へのアクセスは実装依存。
 - **ライセンス**: 34.5.28.2/29.2 の entry/exit は外部ライブラリの呼び出しで、 その ABI は規格の外。
 
-<a id="8-why-didnt-you-link-the-215-case"></a>
+<a id="8-why-the-215-requirements-were-not-linked"></a>
 
 ## 8. なぜ 215 件をリンクしなかったか
 
@@ -324,7 +324,7 @@ Verilator: 4/4 tests match
 lint:      4 tests checked: 0 new problems, 0 known, 0 gone
 ```
 
-<a id="10-remaining-risks-and-precautions"></a>
+<a id="10-remaining-risks-and-cautions"></a>
 
 ## 10. 残るリスクと注意
 

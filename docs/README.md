@@ -30,8 +30,8 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | OpenCode handoff | [English](../HANDOFF.md) | [日本語](../HANDOFF.ja.md) |
 | Claude Code handoff | [English](../CLAUDE-HANDOFF.md) | [日本語](../CLAUDE-HANDOFF.ja.md) |
 | Codex handoff | [English](../CODEX-HANDOFF.md) | [日本語](../CODEX-HANDOFF.ja.md) |
-| Managing the coverage of the standard requirements. | [English](../coverage/README.en.md) | [日本語](../coverage/README.md) |
-| Auxiliary evidence for cross-functional verification | [English](../coverage/interaction-qualification/README.en.md) | [日本語](../coverage/interaction-qualification/README.md) |
+| Managing coverage of the standard's requirements | [English](../coverage/README.en.md) | [日本語](../coverage/README.md) |
+| Auxiliary evidence for cross-feature verification | [English](../coverage/interaction-qualification/README.en.md) | [日本語](../coverage/interaction-qualification/README.md) |
 | Chapter interaction matrix | [English](chapter-cross-matrix.en.md) | [日本語](chapter-cross-matrix.md) |
 | Cross-verification failures and follow-up priorities | [English](cross-verification-followup.en.md) | [日本語](cross-verification-followup.md) |
 | kirimasim-tests FAQ | [English](faq.en.md) | [日本語](faq.md) |
@@ -41,14 +41,14 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Feature interaction verification: rationale and practice | [English](interaction-verification-method.en.md) | [日本語](interaction-verification-method.md) |
 | Introducing cross-feature verification | [English](interaction-verification.en.md) | [日本語](interaction-verification.md) |
 | Nightly results: update times and interpretation | [English](nightly-results.en.md) | [日本語](nightly-results.md) |
-| IEEE 1800-2023 Chapter 34 (Protection Envelope) 215 Requirement Boundary Audit | [English](protected-envelope-boundary.en.md) | [日本語](protected-envelope-boundary.md) |
+| Boundary audit of the 215 requirements of IEEE 1800-2023 Clause 34 (protected envelopes) | [English](protected-envelope-boundary.en.md) | [日本語](protected-envelope-boundary.md) |
 | Model-based random cross comparisons | [English](random-cross-verification.en.md) | [日本語](random-cross-verification.md) |
-| IEEE 1800-2023 Interpretation and re-examination of requirement extraction record | [English](requirement-extraction-notes.en.md) | [日本語](requirement-extraction-notes.md) |
-| IEEE 1800-2023 Complete requirement-extraction results | [English](requirement-extraction.en.md) | [日本語](requirement-extraction.md) |
+| IEEE 1800-2023 requirement extraction: record of interpretations and re-examinations | [English](requirement-extraction-notes.en.md) | [日本語](requirement-extraction-notes.md) |
+| IEEE 1800-2023: results of extracting every requirement | [English](requirement-extraction.en.md) | [日本語](requirement-extraction.md) |
 | Extracting requirements from the PDF of IEEE 1800-2023 and verifying them with tests | [English](requirements-to-tests-method.en.md) | [日本語](requirements-to-tests-method.md) |
 | Where Icarus Verilog 13.0 and Verilator 5.052 differ from the standard | [English](simulator-differences.md) | [日本語](simulator-differences.ja.md) |
-| The procedure for creating verification items and test scenarios from the logic design specifications. | [English](spec-to-verification-method.en.md) | [日本語](spec-to-verification-method.md) |
-| SVA Reference evaluator and formal verification | [English](sva-reference-formal-verification.en.md) | [日本語](sva-reference-formal-verification.md) |
+| Creating verification items and test scenarios from logic design specifications | [English](spec-to-verification-method.en.md) | [日本語](spec-to-verification-method.md) |
+| SVA reference evaluator and formal verification | [English](sva-reference-formal-verification.en.md) | [日本語](sva-reference-formal-verification.md) |
 | Documentation translation data | [English](../tools/doc_locales/README.md) | [日本語](../tools/doc_locales/README.ja.md) |
 | Matching kit | [English](../tools/matching_kit/README.md) | [日本語](../tools/matching_kit/README.ja.md) |
 | Symbolic formal checks (2026-10-26; refreshed 2026-10-29) | [English](../tools/sva_reference/FORMAL_REVIEW.md) | [日本語](../tools/sva_reference/FORMAL_REVIEW.ja.md) |
@@ -75,14 +75,14 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 
 | Document | English | 日本語 |
 | --- | --- | --- |
-| IEEE 1800-2023 requirement coverage aggregation | [English](behavior-coverage-summary.en.md) | [日本語](behavior-coverage-summary.md) |
-| IEEE 1800-2023 Requested coverage | [English](behavior-coverage.en.md) | [日本語](behavior-coverage.md) |
-| The 0 cell ordering of the chapter cross. | [English](chapter-cross-triage.en.md) | [日本語](chapter-cross-triage.md) |
+| IEEE 1800-2023 requirement coverage summary | [English](behavior-coverage-summary.en.md) | [日本語](behavior-coverage-summary.md) |
+| IEEE 1800-2023 requirement coverage | [English](behavior-coverage.en.md) | [日本語](behavior-coverage.md) |
+| Triage of the 0 cells of the chapter matrix | [English](chapter-cross-triage.en.md) | [日本語](chapter-cross-triage.md) |
 | Coverage depth | [English](coverage-depth.md) | [日本語](coverage-depth.ja.md) |
 | Generator catalog | [English](generators.md) | [日本語](generators.ja.md) |
-| Plan and execution of cross‐functionality verification. | [English](interaction-coverage.en.md) | [日本語](interaction-coverage.md) |
-| Issue # 21: Regression in the combination boundary | [English](p1-combination-regressions-20261030.en.md) | [日本語](p1-combination-regressions-20261030.md) |
-| Comparison of existing tests with the standard requirements | [English](test-requirement-matching.en.md) | [日本語](test-requirement-matching.md) |
+| Cross-feature verification: plans and confirmed execution | [English](interaction-coverage.en.md) | [日本語](interaction-coverage.md) |
+| Issue #21: Regression tests for combination boundaries | [English](p1-combination-regressions-20261030.en.md) | [日本語](p1-combination-regressions-20261030.md) |
+| Mapping of the existing tests to the standard's requirements | [English](test-requirement-matching.en.md) | [日本語](test-requirement-matching.md) |
 | Catalog of the tests | [English](tests/README.md) | [日本語](tests/README.ja.md) |
 | Clause 10: Assignment statements | [English](tests/ch10.md) | [日本語](tests/ch10.ja.md) |
 | Clause 11: Operators and expressions | [English](tests/ch11.md) | [日本語](tests/ch11.ja.md) |
@@ -133,12 +133,12 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Document | English | 日本語 |
 | --- | --- | --- |
 | Added tests for observations missing from the associative-array review (2026-10-23) | [English](associative-gap-tests-20261023.en.md) | [日本語](associative-gap-tests-20261023.md) |
-| Handoff to Claude Code: work toward 50% (started at 2026-10-23; reached 50% at 2026-10-24) | [English](claude-code-handoff-20261023-50percent.en.md) | [日本語](claude-code-handoff-20261023-50percent.md) |
+| Handoff to Claude Code: work toward 50% (started 2026-10-23; reached 50% on 2026-10-24) | [English](claude-code-handoff-20261023-50percent.en.md) | [日本語](claude-code-handoff-20261023-50percent.md) |
 | Handoff to Claude Code (2026-10-23) | [English](claude-code-handoff-20261023.en.md) | [日本語](claude-code-handoff-20261023.md) |
 | Handoff to Claude Code: cross-feature verification (2026-10-30) | [English](claude-code-handoff-20261030-cross-verification.en.md) | [日本語](claude-code-handoff-20261030-cross-verification.md) |
 | Codex handoff: test corrections and interaction verification (2026-10-31) | [English](codex-handoff-20261031.en.md) | [日本語](codex-handoff-20261031.md) |
 | Handoff: interaction verification and model-based random comparisons (2026-11-02) | [English](codex-handoff-20261102.en.md) | [日本語](codex-handoff-20261102.md) |
-| Coverage gap investigation and additional test candidate (2026-10-29) | [English](coverage-gap-recommendations-20261029.en.md) | [日本語](coverage-gap-recommendations-20261029.md) |
+| Coverage gaps and candidates for additional tests (2026-10-29) | [English](coverage-gap-recommendations-20261029.en.md) | [日本語](coverage-gap-recommendations-20261029.md) |
 | Strengthening standard tests (2026-10-22) | [English](coverage-strengthening-20261022.en.md) | [日本語](coverage-strengthening-20261022.md) |
 | Denominator review 2026-10-28 | [English](denominator-review-20261028.en.md) | [日本語](denominator-review-20261028.md) |
 | Existing-test requirement mapping: results exceeding 20% (2026-10-23) | [English](existing-test-matching-20percent-20261023.en.md) | [日本語](existing-test-matching-20percent-20261023.md) |
@@ -146,7 +146,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Requirement matching for existing tests: associative arrays (2026-10-23) | [English](existing-test-matching-associative-arrays-20261023.en.md) | [日本語](existing-test-matching-associative-arrays-20261023.md) |
 | Existing-test requirement mapping: classes, construction, and methods (2026-10-23) | [English](existing-test-matching-classes-20261023.en.md) | [日本語](existing-test-matching-classes-20261023.md) |
 | Existing-test requirement mapping: control statements and loops (2026-10-23) | [English](existing-test-matching-control-flow-20261023.en.md) | [日本語](existing-test-matching-control-flow-20261023.md) |
-| The test is based on the existing test requirements: formula, width, signedness, arithmetic (2026-10-23). | [English](existing-test-matching-expressions-20261023.en.md) | [日本語](existing-test-matching-expressions-20261023.md) |
+| Existing-test requirement mapping: expressions, width, signedness and arithmetic (2026-10-23) | [English](existing-test-matching-expressions-20261023.en.md) | [日本語](existing-test-matching-expressions-20261023.md) |
 | Requirement matching for existing tests: compiler directives (2026-10-23) | [English](existing-test-matching-preprocessor-20261023.en.md) | [日本語](existing-test-matching-preprocessor-20261023.md) |
 | Issues found during existing-test requirement mapping (started 2026-10-22, updated 2026-10-23) | [English](existing-test-matching-review-20261022.en.md) | [日本語](existing-test-matching-review-20261022.md) |
 | Existing-test requirement mapping: assignment continuation results (2026-10-23) | [English](existing-test-matching-review-20261023.en.md) | [日本語](existing-test-matching-review-20261023.md) |
@@ -157,15 +157,15 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | FST tests for the kirimasim waveform backend (2026-10-29) | [English](fst-tests-20261029.md) | [日本語](fst-tests-20261029.ja.md) |
 | Waveform tests read with wellen (2026-12-01) | [English](wave-tests-20261201.md) | [日本語](wave-tests-20261201.ja.md) |
 | New tests for unmapped requirements, round 2 (2026-10-24) | [English](gap-tests-2-20261024.en.md) | [日本語](gap-tests-2-20261024.md) |
-| New test for unresolved requirement (50% arrived, 2026-10-24) | [English](gap-tests-20261024.en.md) | [日本語](gap-tests-20261024.md) |
+| New tests for unmapped requirements (50% reached, 2026-10-24) | [English](gap-tests-20261024.en.md) | [日本語](gap-tests-20261024.md) |
 | Handoff 2026-10-28 (updated 2026-10-29) | [English](handover-20261028.en.md) | [日本語](handover-20261028.md) |
 | Adding annex-header / VPI tests and mapping existing tests (2026-10-23) | [English](header-vpi-tests-and-matching-20261023.en.md) | [日本語](header-vpi-tests-and-matching-20261023.md) |
 | History | [English](history.md) | [日本語](history.ja.md) |
 | Inventory of the suite, 2026-10-21 | [English](inventory-20261021.md) | [日本語](inventory-20261021.ja.md) |
-| Issue # 40 to # 44 standard matching and test fix (2026-10-31) | [English](issues-40-44-review-20261031.en.md) | [日本語](issues-40-44-review-20261031.md) |
+| Issues #40 to #44: standard matching and test fixes (2026-10-31) | [English](issues-40-44-review-20261031.en.md) | [日本語](issues-40-44-review-20261031.md) |
 | Generating standard-violation tests for reserved words (2026-10-24) | [English](keyword-tests-20261024.en.md) | [日本語](keyword-tests-20261024.md) |
 | Review of standard-only tests disagreeing with Lyra (2026-10-25) | [English](lyra-disagreement-review-20261025.en.md) | [日本語](lyra-disagreement-review-20261025.md) |
-| Fixed test-side issues found in Nightly's Difference | [English](nightly-suite-corrections-20261027.en.md) | [日本語](nightly-suite-corrections-20261027.md) |
+| Fixes for test-side problems found in the Nightly differences | [English](nightly-suite-corrections-20261027.en.md) | [日本語](nightly-suite-corrections-20261027.md) |
 | P1: concrete examples of missing combinations (2026-10-30) | [English](p1-combination-gaps-20261030.en.md) | [日本語](p1-combination-gaps-20261030.md) |
 | Quality audit 2026-10-27 | [English](quality-audit-20261027.en.md) | [日本語](quality-audit-20261027.md) |
 | Archived README records: 2026-10-25 to 2026-11-01 | [English](readme-records-20261101.md) | [日本語](readme-records-20261101.ja.md) |
@@ -174,9 +174,9 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Review of all test contents (2026-10-22) | [English](test-content-review-20261022.en.md) | [日本語](test-content-review-20261022.md) |
 | Follow-up review after fixes (2026-10-22) | [English](test-content-review-followup-20261022.en.md) | [日本語](test-content-review-followup-20261022.md) |
 | Triage of 40 test-side failures (2026-10-28) | [English](test-failure-triage-20261028.en.md) | [日本語](test-failure-triage-20261028.md) |
-| Test side failure and fix for Issue #6 - #19 (2026-10-28) | [English](test-side-fixes-20261028.en.md) | [日本語](test-side-fixes-20261028.md) |
+| Test-side failures and fixes for Issues #6 to #19 (2026-10-28) | [English](test-side-fixes-20261028.en.md) | [日本語](test-side-fixes-20261028.md) |
 | Handoff to Claude Code (2026-11-06) | [English](codex-handoff-20261106.en.md) | [日本語](codex-handoff-20261106.md) |
-| Issues #45 and #47: standard matching and test fix (2026-11-07) | [English](issues-45-47-review-20261107.en.md) | [日本語](issues-45-47-review-20261107.md) |
+| Issues #45 and #47: standard matching and test fixes (2026-11-07) | [English](issues-45-47-review-20261107.en.md) | [日本語](issues-45-47-review-20261107.md) |
 | Issues #24, #27 and #28: decisions and test fixes (2026-11-07) | [English](issues-24-27-28-review-20261107.en.md) | [日本語](issues-24-27-28-review-20261107.md) |
 | Issues #48 to #57: decisions and test fixes (2026-11-07) | [English](issues-48-57-review-20261107.en.md) | [日本語](issues-48-57-review-20261107.md) |
 | Review of spec-only tests (2026-11-09) | [English](spec-only-review-20261109.en.md) | [日本語](spec-only-review-20261109.md) |

@@ -14,7 +14,7 @@ After exceeding 20%, work continued toward 50% and was stopped partway through. 
 
 <a id="集計"></a>
 
-## Aggregation
+## Totals
 
 |Item|Before|After|
 | --- | ---: | ---: |
@@ -37,7 +37,7 @@ After exceeding 20%, work continued toward 50% and was stopped partway through. 
 
 <a id="1-附属書のcヘッダを検証する新規テスト24本1081要求"></a>
 
-### 1. New tests for annex C headers (24 tests, 1,081 requirements)
+### 1. New tests for the C headers in the annexes (24 tests, 1,081 requirements)
 
 |Test|Content|Requirements|
 | --- | --- | ---: |
@@ -69,7 +69,7 @@ Verification method:
 
 <a id="2-37章のvpiオブジェクトモデルの新規テスト24本193要求"></a>
 
-### 2 . New tests of the VPI object model in the 37 chapter (24 tests, 193 requirement)
+### 2. New tests of the VPI object model in Clause 37 (24 tests, 193 requirements)
 
 - These tests actually traverse instance/scope/block/net/port/ref-object relations and detailed rules with C helpers, comparing retrieved values.
 - Authors wrote 26 tests; separate validators checked every test and proposed mapping. 24 tests passed; 195 proposed mappings were accepted and 36 rejected. 2 `test_vpi_io_decl_relations_props` and `test_vpi_nettype_net_select_kind` are not included because some of the expected values cannot be derived from the standard.
@@ -77,7 +77,7 @@ Verification method:
 
 <a id="3-既存テストの照合150要求"></a>
 
-### 3. Compare to existing test (150 requirement)
+### 3. Mapping of existing tests (150 requirements)
 
 - Unmapped requirements in 9 ranges (3.12.1–6.3.1, 6.16.1–15.5.4, 20.4.2–21.3.1, 24.3–28.5, 37.10–37.16) were matched against existing tests citing them.
 - Worked in pairs of 1 mapping agents and 1 validation agents; 166 proposed mappings were accepted and 91 rejected. The requirements that were met by the existing tests alone were 150.
@@ -88,7 +88,7 @@ Verification method:
 
 <a id="追加した指摘と保留m98m129"></a>
 
-## Added findings and holds (M98–M129)
+## Added findings and deferrals (M98–M129)
 
 |Number|Test|Distinction|Key points|
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 <a id="ieee-1800-2023-要求カバレッジ"></a>
 
-# IEEE 1800-2023 Requested coverage
+# IEEE 1800-2023 requirement coverage
 
 [English](behavior-coverage.en.md) / [日本語](behavior-coverage.md)
 
@@ -1809,7 +1809,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 <a id="章附属書別の調査状態"></a>
 
-## Status of research by chapter and appendix
+## Review status by chapter and annex
 
 The number of items is the investigation status of the article by heading. This is different from the number of operations.
 
@@ -1874,7 +1874,7 @@ The number of items is the investigation status of the article by heading. This 
 
 <a id="登録済み動作と観測点"></a>
 
-## Registered movements and observation points
+## Registered behaviors and observation points
 
 `coverage/behaviors.json` also records the condition, the pass criteria, the basis, and the input hash. The following responses are only those that have been verified. Tests with only quotes are treated as candidates.
 

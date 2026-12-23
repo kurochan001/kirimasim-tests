@@ -39,7 +39,7 @@
 
 今回、ANSI／body形式のtask宣言、automaticのlocal／formal初期化、staticのlocal／formal保持、 名前付き引数の並べ替え／default省略の4要求を新たに集合証拠としました。 集合証拠を持つ要求は累計17行です。各グループは同じ実行回ですべて成功する必要があります。
 
-<a id="4-tests-with-more-specific-citations-and-reruns"></a>
+<a id="four-tests-with-more-specific-citations-and-their-reruns"></a>
 
 ## 引用を具体化した4本と再実行
 
@@ -90,7 +90,7 @@
 
 最後の2本はlocalのstatic overrideを確認できるので6.21へ登録しました。 無指定サブルーチンがstaticとなる既定規則や、staticサブルーチン内のautomatic localという逆方向の証拠とは区別しています。
 
-<a id="m17-verification-of-return-type-without-call-and-pass-without-parent-variable"></a>
+<a id="m17-return-types-of-functions-that-are-never-called-and-pass-by-value-without-a-source-variable"></a>
 
 ## M17：未呼び出しの戻り値型と、元変数を持たない値渡しの確認
 

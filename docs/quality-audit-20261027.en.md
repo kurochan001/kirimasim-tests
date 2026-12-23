@@ -52,7 +52,7 @@ The main weak cases are `const svOpenArrayHandle` in I.3 (affecting 61 links) an
 
 <a id="vpidpiヘッダ22テスト1132リンクの全件"></a>
 
-### VPI / DPI headers (all items in 22 test and 1,132 link)
+### VPI/DPI headers (all 1,132 links of 22 tests)
 
 |Decision|Number of cases|
 |---|---:|
@@ -77,7 +77,7 @@ The 12 weak mappings exercise only some of a requirement’s conditions. Example
 
 <a id="formal259ケース全件"></a>
 
-### formal (259 all cases)
+### Formal (all 259 cases)
 
 |Decision|Number of cases|
 |---|---:|
@@ -107,7 +107,7 @@ The weak cases include 9 unsatisfiable covers, 14 constant references, and 1 exp
 
 <a id="残る弱点修正しないもの"></a>
 
-## Remaining weakness (not corrected)
+## Remaining weaknesses (left as they are)
 
 |Weakness|Scale|Reason|
 |---|---:|---|
@@ -121,7 +121,7 @@ The weak cases include 9 unsatisfiable covers, 14 constant references, and 1 exp
 
 <a id="実行確認率の構造"></a>
 
-## Structure of execution confirmation rate
+## Structure of the execution confirmation rate
 
 Most of the unexecuted mapped requirements 4,559 are linked to spec-only tests, where the expected output is derived from the specification. To increase the execution confirmation rate, it is necessary to record the expected values for each simulator after reviewing that the output of each test conforms to the specification. A batch rerun like this does not increase it.
 
@@ -154,7 +154,7 @@ The work remaining before publishing final values is to complete the audit of 20
 
 <a id="追補-ch16の残り69件"></a>
 
-## Addendum: 69 remaining items in ch16
+## Addendum: the remaining 69 items of ch16
 
 Classified 69 items into 31 reusing existing formal cases, 10 new formal items (8 cases), 15 requiring simulation, and 13 untestable items.
 
@@ -164,7 +164,7 @@ Classified 69 items into 31 reusing existing formal cases, 10 new formal items (
 
 <a id="追補-シミュレータ別期待値"></a>
 
-## Revision: Expected values by simulator
+## Addendum: expected values per simulator
 
 The `:expected_stdout_<simulator>:` is added to make the expected output for each simulator. Simulator-specific keys take precedence when used with common keys. The input fingerprint includes every referenced expected-output file. Existing tests containing only `:expected_stdout:` continue to work as before.
 
@@ -197,7 +197,7 @@ Final values: design 10,809 / 12,319 (87.74%), execution 6,127 / 12,319 (49.74%)
 
 <a id="追補-6章9章21章2026-10-28"></a>
 
-## Supplement: Chapters 6, 9, and 21 (2026-10-28)
+## Addendum: Chapters 6, 9 and 21 (2026-10-28)
 
 Audited 133 unmapped items in Chapter 3 in parallel, and organized new 26 tests and candidates for reusing existing tests. Only 35 cases were integrated by the quality guard of the comparison kit (not adding a non-conformity test to the normal requirement, re-evaluating the scope of the existing mapped).
 
@@ -211,7 +211,7 @@ In parallel, evidence of the Ghost simulator was added. The official execution f
 
 <a id="追補-37章38章-vpi2026-10-28"></a>
 
-## Supplement: Chapters 37 and 38, VPI (2026-10-28)
+## Addendum: Chapters 37 and 38, VPI (2026-10-28)
 
 Verified 196 VPI requirements by auditing reuse of 330 existing VPI tests and adding new VPI tests. The VPI object model exposed by Icarus 13.0 is limited, so 165 cases were marked not_testable for the following reasons.
 
@@ -225,7 +225,7 @@ This follows the judgment that exposing tool implementation boundaries is more a
 
 <a id="追補-22章23章31章2026-10-28"></a>
 
-## Supplement: Chapters 22, 23, and 31 (2026-10-28)
+## Addendum: Chapters 22, 23 and 31 (2026-10-28)
 
 The 106 items of the compiler instructions, module rules, and timing checks are audited by 3 splitting. Organized 35 new tests and 26 reuse candidates, and integrated the 51 cases that passed the quality guards.
 
@@ -237,7 +237,7 @@ The official figures are design 10,904/12,319 (88.51%) and execution 7,254 (58.8
 
 <a id="追補-19章40章カバレッジ2026-10-28"></a>
 
-## Supplement: Chapter 19, Chapter 40 Coverage (2026-10-28)
+## Addendum: Chapters 19 and 40, coverage (2026-10-28)
 
 covergroup and API coverage are probed in the smallest sample.
 
@@ -251,7 +251,7 @@ The official figures are design 10,913/12,319 (88.59%) and execution 7,262 (58.9
 
 <a id="追補-附属書ah35章36章2026-10-28"></a>
 
-## Supplement: Annexes A and H, Clauses 35 and 36 (2026-10-28)
+## Addendum: Annexes A and H, Chapters 35 and 36 (2026-10-28)
 
 Audited grammar (A 48), DPI (H 48 and Chapter 35 43), and system tasks/VPI (Chapter 36 26).
 
@@ -277,7 +277,7 @@ The official figures are design 11,000/12,319 (89.29%) and execution 7,329 (59.4
 
 <a id="分母レビュー完了2026-10-28"></a>
 
-## 2026-10-28 Denominator review completed.
+## Denominator review completed (2026-10-28)
 
 Audited 21 interpretation rows, 25 potential duplicates and 92 unsourced rows, then approved the denominator. For more details, see `docs/denominator-review-20261028.md`.
 

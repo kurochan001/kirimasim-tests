@@ -70,7 +70,7 @@ The final break in [test_foreach_loop_2.sv](../tests/ch12/test_foreach_loop_2.sv
 
 <a id="m25uniquepriorityの分岐結果だけでは違反報告を確認できない"></a>
 
-## M25: The violation report cannot be verified by the branch result of unique/priority alone.
+## M25: the branch taken by unique/priority alone does not verify the violation report
 
 For example, [test_unique_case_edge_cases.sv](../tests/ch12/test_unique_case_edge_cases.sv), [test_unique_priority_unique0_basic.sv](../tests/ch12/test_unique_priority_unique0_basic.sv).
 
@@ -96,7 +96,7 @@ Multiple init of [test_for_loop_adv_edge_cases.sv](../tests/ch12/test_for_loop_a
 
 <a id="m28case-insideとパターンの特殊条件"></a>
 
-## M28: Special conditions for case inside and pattern.
+## M28: special conditions of case inside and patterns
 
 The known constant set in [test_case_inside.sv](../tests/ch12/test_case_inside.sv) gives the same result under ordinary case. This does not verify asymmetric wildcards, inside nonmatches returning X, or controller/item evaluation counts and ordering.
 
@@ -104,7 +104,7 @@ There are valid observations for pattern binding and filter success/failure, but
 
 <a id="保留判断と検査"></a>
 
-## Hold decisions and checks
+## Deferral decisions and checks
 
 Added 38 tests and 47 mappings to [Review judgement table](../coverage/test-matching-reviews.json), bringing the totals to 194 tests and 214 mappings. This is a number of scope-limited decisions, not a number of completed reviews of the entire file, and is not added to the coverage.
 

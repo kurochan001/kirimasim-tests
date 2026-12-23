@@ -1,6 +1,6 @@
 <a id="ieee-1800-2023-第34章保護エンベロープ215-要求の境界監査"></a>
 
-# IEEE 1800-2023 Chapter 34 (Protection Envelope) 215 Requirement Boundary Audit
+# Boundary audit of the 215 requirements of IEEE 1800-2023 Clause 34 (protected envelopes)
 
 [English](protected-envelope-boundary.en.md) / [日本語](protected-envelope-boundary.md)
 
@@ -34,7 +34,7 @@ Conclusion of this chapter: Neither tool does "decrypt" IEEE 34. Icarus ignores 
 
 <a id="2-方法"></a>
 
-## 2. Methods
+## 2. Method
 
 1. Extracted 215 entries for clause 34 with empty checks/check_groups from `coverage/behaviors.json` (confirmed the counts match with `python3 -c`).
 2. Read Chapter 34's standard text (34.1–34.5.32), classifying whether each behavior concerns input syntax, encrypted output, decryption input, or errors.
@@ -44,7 +44,7 @@ Conclusion of this chapter: Neither tool does "decrypt" IEEE 34. Icarus ignores 
 
 <a id="3-実測-2-つのツールは何をするか"></a>
 
-## 3. Measurements: what the 2 tools do
+## 3. Measurements: what the two tools do
 
 ### 3.1 Icarus Verilog 13.0
 
@@ -78,7 +78,7 @@ The "skip" of Verilator is a deletion rather than a decoding. The contents of `d
 
 <a id="33-表-34-1-のキーワード認識p19"></a>
 
-### 3.3 Table 34-1 Keyword Recognition (P19)
+### 3.3 Recognition of the keywords of Table 34-1 (P19)
 
 Verilator 5.052 accepts (13):
 
@@ -101,7 +101,7 @@ Icarus ignores all 32 words as "unknown pragma" (neither accepts nor rejects). T
 
 <a id="34-観測できた事実とできなかったこと"></a>
 
-### 3.4 What we could observe and what we couldn't
+### 3.4 What could and could not be observed
 
 1. The bare spellings `begin_protected` / `end_protected` are accepted, but Verilator rejects them when arguments are supplied (P2, P19).
 2. Both tools accept 8 levels of delimiter nesting (P11).
@@ -129,7 +129,7 @@ The counts form mutually exclusive categories of the 215 requirements. `kind` is
 
 <a id="41-directive構文43-件テスト化-2"></a>
 
-### 4.1 directive syntax (43 item, tested 2)
+### 4.1 Directive syntax (43 items, 2 tested)
 
 Scope: 32 keyword-definition and 1 default-value items in 34.4, 4 bare-spelling items in 34.5.1.1–4.1, 4 grammar items in 34.5.28.1/29.1/31.1/32.1, and 2 reset items in 34.5.31.2 (among 34.4, lexical region/scope/self-containment belong to the envelope side).
 
@@ -140,7 +140,7 @@ Scope: 32 keyword-definition and 1 default-value items in 34.4, 4 bare-spelling 
 
 <a id="42-envelope構造24-件テスト化-2"></a>
 
-### 4.2 envelope structure (24 item, tested 2)
+### 4.2 Envelope structure (24 items, 2 tested)
 
 Scope: 5 cases in 34.2, 2 in 34.3, 2 in 34.3.1, 1 in 34.3.2, 3 lexical region/scope/self-containment cases in 34.4, and 11 in 34.5.1.2/2.2/3.2/4.2.
 
@@ -152,7 +152,7 @@ Scope: 5 cases in 34.2, 2 in 34.3, 2 in 34.3.1, 1 in 34.3.2, 3 lexical region/sc
 
 <a id="43-key-block26-件テスト化-0"></a>
 
-### 4.3 key block (26 item, tested 0)
+### 4.3 Key block (26 items, 0 tested)
 
 Scope: 6 cases for 34.5.14, 19 for 34.5.23–27, and 1 session keys for 34.3.1.
 
@@ -164,7 +164,7 @@ Scope: 6 cases for 34.5.14, 19 for 34.5.23–27, and 1 session keys for 34.3.1.
 
 <a id="44-digest38-件テスト化-0"></a>
 
-### 4.4 digest (38 item, tested 0)
+### 4.4 Digest (38 items, 0 tested)
 
 Scope: The 34.5.16 to 22 38 items are shown.
 
@@ -175,7 +175,7 @@ Scope: The 34.5.16 to 22 38 items are shown.
 
 <a id="45-暗号化encoding51-件テスト化-1"></a>
 
-### 4.5 Encryption/encoding (51 item, 1 test)
+### 4.5 Encryption and encoding (51 items, 1 tested)
 
 Scope: 12 cases for 34.5.9, 5 for 34.5.10, 21 for 34.5.11, 4 for 34.5.12, 4 for 34.5.13, 4 for 34.5.15, and 1 exchange keys for 34.3.1.
 
@@ -187,7 +187,7 @@ Scope: 12 cases for 34.5.9, 5 for 34.5.10, 21 for 34.5.11, 4 for 34.5.12, 4 for 
 
 <a id="46-可視性17-件テスト化-0"></a>
 
-### 4.6 Visibility (17 items, tested 0)
+### 4.6 Visibility (17 items, 0 tested)
 
 Scope: 10 author/author_info/encrypt_agent/encrypt_agent_info cases, 4 comment cases, 2 licence-output cases, and 1 viewport-object cases.
 
@@ -198,7 +198,7 @@ Scope: 10 author/author_info/encrypt_agent/encrypt_agent_info cases, 4 comment c
 
 <a id="47-エラー9-件テスト化-0"></a>
 
-### 4.7 error (9 instance, tested 0)
+### 4.7 Errors (9 items, 0 tested)
 
 Targets (all `kind: error`): nested encryption in 34.5.1.2, unknown data_keyname in 34.5.12.2, invalid data_block in 34.5.15.2, unknown digest_keyname in 34.5.18.2, unknown key_keyname in 34.5.25.2, invalid key_block and conflicting multiple key_block in 34.5.27.2, and license denial in 34.5.28.2/29.2.
 
@@ -220,7 +220,7 @@ Scope: Encryption-identifier extension in 34.5.11.2, digest-identifier extension
 
 <a id="5-テスト化した-5-要求4-ファイル"></a>
 
-## 5. 5 requirements implemented as tests (4 files)
+## 5. The five requirements turned into tests (4 files)
 
 |Test|Requirements| `:lrm:` | `:oracle:` | Icarus | Verilator |
 |---|---|---|---|---:|---:|
@@ -249,7 +249,7 @@ Put base64 of 32 characters (= 24 bytes) below `encoding=(enctype="base64", line
 
 <a id="6-not_testable-210-件の理由の型"></a>
 
-## 6 . not_testable Types of reasons for the 210 cases
+## 6. Types of reasons for the 210 not_testable requirements
 
 `not_testable` in JSON has 1 cases each of `reason`, `evidence`, and `citation`. These can be grouped into the following 7 types (with overlap).
 
@@ -287,7 +287,7 @@ Representative examples (all with a reason in JSON):
 
 <a id="8-なぜ-215-件をリンクしなかったか"></a>
 
-## 8. Why didn't you link the 215 case?
+## 8. Why the 215 requirements were not linked
 
 - Most Chapter 34 requirements compare against encrypted output or decrypted cleartext; neither tool provides either. If you forcefully link, you will pass the ignored result as "compilation passed" and make a false claim that the protection functioned.
 - Therefore, limited new to 4 files and 5 requirements. Of these, 2 files run on only one tool (`known`); the remaining 2 files also provide only syntax-level observations of empty envelopes / arbitrary byte sequences. Wrote “decryption is not observed” in each test's `:description:` and comments.
@@ -326,7 +326,7 @@ lint:      4 tests checked: 0 new problems, 0 known, 0 gone
 
 <a id="10-残るリスクと注意"></a>
 
-## 10. Remaining risks and precautions.
+## 10. Remaining risks and cautions
 
 - The pass of Icarus is weak. Icarus does not parse any Clause 34 syntax, so passing Clause 34 tests under Icarus is not evidence that protection is correct. This was noted in the commentary of the test.
 - The data_block test of Verilator depends on the implementation of 5.052. Consuming exactly `bytes` and requiring a 1 envelope with 1 base64 block(s) (P6) are implementation choices rather than standard requirements. The expected output is recorded in 5.052, and may change in future versions.

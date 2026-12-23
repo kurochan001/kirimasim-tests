@@ -6,7 +6,7 @@
 
 <a id="範囲と到達点"></a>
 
-## Range and reach
+## Scope and results
 
 The start time is `51173db` and the total number of tests is 3,801. All 932 leaf clauses in main-text Chapters 3–40 of IEEE 1800-2023 already had directly citing tests in the existing count, but 187 clauses had only 1 test each.
 
@@ -23,7 +23,7 @@ This is an index of the direct citation of the verse unit and the number of test
 
 <a id="追加した検証"></a>
 
-## Added verification
+## Added checks
 
 Did not increase counts merely by changing existing names/input values; each test comment states the standard clause and observed behavior. For example, added the following.
 
@@ -61,7 +61,7 @@ This run targets added cases; it does not rerun simulations for all existing tes
 
 <a id="再発を防ぐチェック"></a>
 
-## Checks to prevent recurrence.
+## Checks to prevent recurrence
 
 `tools/coverage_depth.py --check --minimum-tests 2` is added to CI. Citing a parent instead of the child clause does not pass; uncited clauses remain in the denominator too. If fewer tests leave a target clause with only 1 tests, regenerating documentation alone cannot pass CI. This enforces a minimum count; test-content validity still requires review.
 

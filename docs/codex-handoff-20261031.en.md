@@ -29,7 +29,7 @@ The previous maintainer's documents are also retained. Their scopes overlap, so 
 
 <a id="2-ユーザーの方針と作業上の注意"></a>
 
-## 2. User's policy and precautions during operation
+## 2. The user's policy and working cautions
 
 - Report progress and results concisely in Japanese. The situation is shared even during long verification.
 - Commit and push to main only when requested. The established workflow validates changes before integrating them.
@@ -48,7 +48,7 @@ The previous maintainer's documents are also retained. Their scopes overlap, so 
 
 <a id="3-2026-10-31に完了した作業f0908394"></a>
 
-## 3 . Work completed on 2026-10-31 (`f0908394`)
+## 3. Work completed on 2026-10-31 (`f0908394`)
 
 Reexamined the 432 cases classified as “test-side issues” by the full Ghost run (an audit in another repository), plus individual reports #36–#39, against IEEE 1800-2023. Corrected approximately 90 tests while retaining tests that already follow the standard.
 

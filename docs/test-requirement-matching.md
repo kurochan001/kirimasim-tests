@@ -1,4 +1,4 @@
-<a id="comparison-of-existing-tests-with-the-standard-requirements"></a>
+<a id="mapping-of-the-existing-tests-to-the-standards-requirements"></a>
 
 # 既存テストと規格要求の照合
 
@@ -10,7 +10,7 @@
 
 **全テストの検証内容に基づく対応付けは未完了です。** 候補列挙は自動処理で、対応の承認ではありません。 登録済み本数も、少なくとも一つの要求との対応がある本数で、各テスト全体の確認完了数ではありません。 一つのテストの複数観測や、同じ要求を検証する別テストの対応も順次記録します。
 
-<a id="reading-the-daisho"></a>
+<a id="reading-the-ledger"></a>
 
 ## 台帳の読み方
 
@@ -24,7 +24,7 @@
 
 候補のない要求や未登録のテストを、テストが存在しない証拠として扱わないでください。 複合要求の一部しか観測しないテスト、必須の境界条件を欠くテスト、期待値に誤りがあるテスト、規格に違反する刺激を与えるテストは、そのまま要求全体に対応付けません。
 
-<a id="reasons-for-retention-of-response"></a>
+<a id="reasons-for-deferred-mappings"></a>
 
 ## 対応を保留した理由
 

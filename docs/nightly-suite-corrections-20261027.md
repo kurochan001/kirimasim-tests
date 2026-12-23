@@ -1,4 +1,4 @@
-<a id="fixed-test-side-issues-found-in-nightlys-difference"></a>
+<a id="fixes-for-test-side-problems-found-in-the-nightly-differences"></a>
 
 # NightlyのDifferから見つかったテスト側の問題の修正
 
@@ -10,7 +10,7 @@
 
 Differは失敗したテストの本数です。出力差分、コンパイル失敗、規格違反のコードの受理、診断・終了コードの不一致を含み、独立したバグの数ではありません。今回の調査は174本すべての正誤を確定するものではありません。
 
-<a id="4-tests-whose-designs-were-corrected"></a>
+<a id="four-tests-whose-designs-were-corrected"></a>
 
 ## 設計自体を直した4本
 
@@ -23,7 +23,7 @@ Differは失敗したテストの本数です。出力差分、コンパイル�
 
 packed unionのメンバー幅が異なる場合の拒否は、既存の`ch7/test_illegal_hard_packed_union_sizes`で引き続き検査します。これを再実行の対照にも含めました。
 
-<a id="the-location-and-content-of-the-diagnostic-examination"></a>
+<a id="location-and-content-of-the-checked-diagnostics"></a>
 
 ## 診断を検査する位置と内容
 
@@ -60,7 +60,7 @@ packed unionのメンバー幅が異なる場合の拒否は、既存の`ch7/tes
 
 再集計では分母12,319件、設計対応10,209件は変わらず、実行確認は5,639件から**5,634件（45.734232%）**になりました。取り消した認定や古い入力での成功を、現行テストの実行証拠に使わない結果です。
 
-<a id="aggregates-after-integration-into-main"></a>
+<a id="totals-after-integration-into-main"></a>
 
 ## mainへの統合後の集計
 

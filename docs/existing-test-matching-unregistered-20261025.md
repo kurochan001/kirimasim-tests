@@ -123,7 +123,7 @@
 - `test_always_star` は `always @*` 本体の自己読みで規格上も非収束になるため却下しました。
 - `test_instance_arrays` と `test_net_port_merge_kinds` は `:oracle:` が実際のシミュレータ結果と一致しません。期待値は規格どおりなのでリンクは成立しますが、`:oracle:` の修正候補です。
 
-<a id="the-prospect-of-65"></a>
+<a id="outlook-for-65"></a>
 
 ### 65% への見通し
 
@@ -168,7 +168,7 @@
 
 保留は`propose.py`が自動で除外するため、同じテスト・要求の組を再提案するときは、 先に保留理由を解消する必要があります。
 
-<a id="the-remaining-and-next-candidates"></a>
+<a id="remaining-work-and-next-candidates"></a>
 
 ## 残りと次の候補
 
@@ -196,7 +196,7 @@ python3 tools/requirement_matching.py --check
 python3 -m unittest discover -s tools -p 'test_*.py'
 ```
 
-<a id="attention"></a>
+<a id="cautions"></a>
 
 ## 注意
 
