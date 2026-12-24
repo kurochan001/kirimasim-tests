@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-682-gf838e6bb",
- "time": "2026-12-23T03:29:45Z",
- "suite_commit": "bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51202196112",
+ "version": "Verilator 5.055 devel rev v5.054-690-g1465346c",
+ "time": "2026-12-24T04:16:01Z",
+ "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51466474227",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -1780,6 +1780,7 @@
   "ch16/test_implicit_always_attempts": "known",
   "ch16/test_inferred_clock_disable": "known",
   "ch16/test_inferred_disable_default_and_none": "known",
+  "ch16/test_inferred_disable_property_operand": "known",
   "ch16/test_local_variable_init_two_leading_clocks": "known",
   "ch16/test_matched_local_threads": "known",
   "ch16/test_multiclock_clock_flow_operands": "known",
@@ -1961,6 +1962,9 @@
   "ch17/test_checker_generate_instance": "pass",
   "ch17/test_checker_generate_state": "pass",
   "ch17/test_checker_in_package": "known",
+  "ch17/test_checker_inferred_clock_in_procedure": "known",
+  "ch17/test_checker_inferred_disable_in_procedure": "known",
+  "ch17/test_checker_inferred_disable_operand": "known",
   "ch17/test_checker_input_expressions": "pass",
   "ch17/test_checker_instantiation_connection_forms": "known",
   "ch17/test_checker_output_actual": "pass",
@@ -22912,12 +22916,12 @@
   "counts": {
    "pass": 11875,
    "fail": 29,
-   "known": 10997,
+   "known": 11001,
    "unsupported": 0,
    "not_run": 0
   },
   "numerator": 11875,
-  "denominator": 22901,
+  "denominator": 22905,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22949,7 +22953,7 @@
    "ch5/test_tool_system_function_raw_simulation_time"
   ],
   "raw_not_applicable_present": 1,
-  "recorded_core": 22902,
-  "expected_core": 22902
+  "recorded_core": 22906,
+  "expected_core": 22906
  }
 }

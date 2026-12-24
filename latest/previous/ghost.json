@@ -1,9 +1,9 @@
 {
  "name": "Ghost",
- "version": "private build c46dd9d55ed2",
- "time": "2026-12-22T05:13:00Z",
- "suite_commit": "299a23484ff38e824114ddc8169848fdd3af4910",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/50946256561",
+ "version": "private build dca5c0d955d0",
+ "time": "2026-12-23T03:29:45Z",
+ "suite_commit": "bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51202196112",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -1679,6 +1679,8 @@
   "ch16/test_illegal_property_formal_class_handle": "pass",
   "ch16/test_illegal_property_instance_disable_iff_as_operand": "pass",
   "ch16/test_illegal_property_instance_flattened_not_legal": "pass",
+  "ch16/test_illegal_property_int_formal_array_actual": "pass",
+  "ch16/test_illegal_property_int_formal_event_actual": "pass",
   "ch16/test_illegal_property_local_inout_formal": "pass",
   "ch16/test_illegal_property_local_output_formal": "pass",
   "ch16/test_illegal_property_positional_comma_event_without_parentheses": "pass",
@@ -1721,6 +1723,8 @@
   "ch16/test_illegal_sequence_formal_goto_operand": "pass",
   "ch16/test_illegal_sequence_inout_formal_without_local": "pass",
   "ch16/test_illegal_sequence_input_formal_without_local": "pass",
+  "ch16/test_illegal_sequence_int_formal_array_actual": "pass",
+  "ch16/test_illegal_sequence_int_formal_event_actual": "pass",
   "ch16/test_illegal_sequence_local_formal_event_type": "pass",
   "ch16/test_illegal_sequence_local_formal_without_type": "pass",
   "ch16/test_illegal_sequence_local_formals_share_actual": "pass",
@@ -1817,6 +1821,7 @@
   "ch16/test_property_if_else_case": "pass",
   "ch16/test_property_implication_operator_forms": "pass",
   "ch16/test_property_implies_iff_followed_by": "pass",
+  "ch16/test_property_int_formal_one_element_queue": "fail",
   "ch16/test_property_keeps_realtime_samples_in_one_assertion_context": "pass",
   "ch16/test_property_leading_clock_sets_operators": "pass",
   "ch16/test_property_mutual_recursion": "pass",
@@ -1862,6 +1867,7 @@
   "ch16/test_sequence_formal_reference_forms_and_types": "pass",
   "ch16/test_sequence_goto_nonconsecutive": "pass",
   "ch16/test_sequence_instance_vs_triggered": "pass",
+  "ch16/test_sequence_int_formal_one_element_queue": "fail",
   "ch16/test_sequence_intersect_within_precedence": "pass",
   "ch16/test_sequence_linear_and_ranges": "pass",
   "ch16/test_sequence_local_formal_arguments": "pass",
@@ -6084,6 +6090,7 @@
   "ch6/test_integer_atom_defaults_and_widths": "pass",
   "ch6/test_integer_edge_cases": "pass",
   "ch6/test_integer_ops": "pass",
+  "ch6/test_integer_queue_single_element_bitstream": "pass",
   "ch6/test_integer_type": "pass",
   "ch6/test_integer_types": "pass",
   "ch6/test_integer_types_state_and_signing": "pass",
@@ -6586,6 +6593,7 @@
   "ch7/test_ct_struct_class_pairs": "pass",
   "ch7/test_declaration_range_forms": "pass",
   "ch7/test_dpi_open_and_unsized_packed": "pass",
+  "ch7/test_dpi_open_output_fixed_controls": "pass",
   "ch7/test_dyn_array_basic": "pass",
   "ch7/test_dyn_array_delete": "pass",
   "ch7/test_dyn_array_edge": "pass",
@@ -6703,6 +6711,7 @@
   "ch7/test_illegal_queue_insert_result_as_value": "pass",
   "ch7/test_illegal_queue_push_back_result_as_value": "pass",
   "ch7/test_illegal_queue_push_front_result_as_value": "pass",
+  "ch7/test_illegal_queue_to_dpi_open_output": "pass",
   "ch7/test_illegal_rand_member_in_packed_struct": "pass",
   "ch7/test_illegal_rand_member_in_union": "pass",
   "ch7/test_illegal_randc_member_in_packed_union": "pass",
@@ -22901,14 +22910,14 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 22870,
-   "fail": 22,
+   "pass": 22877,
+   "fail": 24,
    "known": 0,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 22870,
-  "denominator": 22892,
+  "numerator": 22877,
+  "denominator": 22901,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22939,8 +22948,8 @@
    "ch5/test_tool_system_function_raw_simulation_time"
   ],
   "raw_not_applicable_present": 1,
-  "recorded_core": 22893,
-  "expected_core": 22893
+  "recorded_core": 22902,
+  "expected_core": 22902
  },
  "special_results": {
   "ch37/test_vpi_program_array_interface_port_relation": "contested",
