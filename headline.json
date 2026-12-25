@@ -5058,6 +5058,50 @@
         "kirimasim_options": "default four-state; interpreter; no waveform/assertion request"
       },
       "actions_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51472264890/attempts/1"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "actions-51692380983-1",
+      "series": "1cba4fbe20755fadad6c24e4c2c21429aefe15cacbf4e9acd78bdd6f274923c0",
+      "ratio": null,
+      "status": "infrastructure_failed",
+      "reason": "fixed comparison set incomplete or campaign invalid",
+      "available_count": 0,
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith",
+        "fourstate_mix",
+        "fifo_stream",
+        "uart_loopback",
+        "bus_fabric",
+        "hierarchy_fanout",
+        "event_fanout",
+        "word_boundary",
+        "wide_divide",
+        "packed_slice",
+        "memory_scatter",
+        "clock_domains",
+        "fourstate_arith",
+        "resolved_bus"
+      ],
+      "started_at": "2026-12-25T00:25:31Z",
+      "completed_at": null,
+      "commits": {},
+      "environment": {
+        "runs": 5,
+        "environment": "github-hosted-ubuntu-24.04"
+      },
+      "actions_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51692380983/attempts/1"
     }
   ]
 }

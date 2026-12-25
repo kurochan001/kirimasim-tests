@@ -1,0 +1,818 @@
+{
+  "schema": 1,
+  "id": "actions-51692380983-1",
+  "mode": "formal",
+  "started_at": "2026-12-25T00:25:31Z",
+  "completed_at": null,
+  "actions": {
+    "url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51692380983/attempts/1",
+    "run_id": "51692380983",
+    "attempt": "1"
+  },
+  "environment": {
+    "runs": 5,
+    "environment": "github-hosted-ubuntu-24.04"
+  },
+  "series": "1cba4fbe20755fadad6c24e4c2c21429aefe15cacbf4e9acd78bdd6f274923c0",
+  "definition_config": {
+    "schema": 1,
+    "definition": "daily-v4-icarus14",
+    "benchmark_source": {
+      "repository": "https://github.com/kurochan001/kirimasim.git",
+      "commit": "cfa2ccd75989c1ebb9ed63303271183377364cf0",
+      "adapter_sha256": "4811f9d50d4a09d8794710296d644350468c49a9579a794f27af42ac9fb6b5bc"
+    },
+    "latest_repository": "https://github.com/kurochan001/kirimasim.git",
+    "latest_ref": "refs/heads/main",
+    "tools": {
+      "latest": {
+        "kind": "kirimasim"
+      },
+      "baseline": {
+        "kind": "kirimasim",
+        "repository": "https://github.com/kurochan001/kirimasim.git",
+        "tag": "v0.1.0",
+        "commit": "cfa2ccd75989c1ebb9ed63303271183377364cf0",
+        "version_pattern": "kirimasim 0\\.1\\.0"
+      },
+      "icarus": {
+        "kind": "icarus",
+        "repository": "https://github.com/steveicarus/iverilog.git",
+        "tag": "v13_0",
+        "commit": "dfeee909ed9f20b4870dd93423156c0170c0e1ff",
+        "version_pattern": "version 13\\.0",
+        "tag_object": "30a7d1a11b7586aa0fc868e509f04f514effc0ad"
+      },
+      "verilator": {
+        "kind": "verilator",
+        "repository": "https://github.com/verilator/verilator.git",
+        "tag": "v5.054",
+        "commit": "bbb60a403932a9f695cb6ff001ceb73de6ad9234",
+        "version_pattern": "Verilator 5\\.054"
+      },
+      "icarus_devel": {
+        "kind": "icarus",
+        "repository": "https://github.com/steveicarus/iverilog.git",
+        "ref": "refs/heads/master",
+        "version_pattern": "version 14\\.0.*devel"
+      }
+    },
+    "measurement": {
+      "runs": 5,
+      "warmups": 1,
+      "timeout_seconds": 600,
+      "short_seconds": 0.05,
+      "regression_warning_ratio": 1.15,
+      "simulation_threads": 1,
+      "waveforms": false,
+      "assertions": false,
+      "verilator_build_jobs": 1
+    },
+    "cases": [
+      {
+        "name": "casez_struct",
+        "source": "kirimasim",
+        "path": "bench/casez_struct.sv",
+        "sha256": "2ebc587a689537d4f25bfe1790197388b41c721595e1e115791efb3abd804d29",
+        "count": 5000000,
+        "expected": "casez_struct n=5000000 r0=001937a3 r7=ba163ebf r15=04cd903d",
+        "expected_small": "casez_struct n=1 r0=00000000 r7=00000077 r15=000000ff",
+        "class": "common"
+      },
+      {
+        "name": "comb_chain",
+        "source": "kirimasim",
+        "path": "bench/comb_chain.sv",
+        "sha256": "2d652bdbef9f3871a706bfb105fcfa55643dcfb95772bb8783299bf75d194a1d",
+        "count": 3000000,
+        "expected": "comb_chain n=3000000 sum=d3369c10",
+        "expected_small": "comb_chain n=1 sum=0b114273",
+        "class": "common"
+      },
+      {
+        "name": "dyn_queue",
+        "source": "kirimasim",
+        "path": "bench/dyn_queue.sv",
+        "sha256": "14d0a0999fed5a890e5f090568f2cdebbc818d1819e05b20376dbf7a53fc67b3",
+        "count": 4000000,
+        "expected": "dyn_queue n=4000000 sum=3888724928",
+        "expected_small": "dyn_queue n=1 sum=1",
+        "class": "common"
+      },
+      {
+        "name": "fork_join",
+        "source": "kirimasim",
+        "path": "bench/fork_join.sv",
+        "sha256": "de86490b32e3a10d2a1d4f1f9e9ac906f8adf2d57e8a708fd74f09fe3fd3c20e",
+        "count": 4000000,
+        "expected": "fork_join n=4000000 a=4000000 b=8000002000000 c=84764928 d=13057792",
+        "expected_small": "fork_join n=1 a=1 b=1 c=1 d=0",
+        "class": "common"
+      },
+      {
+        "name": "func_call",
+        "source": "kirimasim",
+        "path": "bench/func_call.sv",
+        "sha256": "f7031f608bdb6bab89c04bd2cd30ffa139d8fc5a2a044db14e681e2582aecb0a",
+        "count": 1500000,
+        "expected": "func_call n=1500000 s=46234688 sum=-983312896",
+        "expected_small": "func_call n=1 s=2 sum=1683697",
+        "class": "common"
+      },
+      {
+        "name": "gate_udp",
+        "source": "kirimasim",
+        "path": "bench/gate_udp.sv",
+        "sha256": "6cda61e63bfa60e158b4f833ee450dc4004e93b3330cad5d8873ff858de1d4db",
+        "count": 400000,
+        "expected": "gate_udp n=400000 acc=8bcfd518",
+        "expected_small": "gate_udp n=1 acc=610673f5",
+        "class": "common"
+      },
+      {
+        "name": "mem_rw",
+        "source": "kirimasim",
+        "path": "bench/mem_rw.sv",
+        "sha256": "586c4474d7872540e33c82984c9c33580a3dfa9a957a588ae4a1aa36601cf21e",
+        "count": 4000000,
+        "expected": "mem_rw n=4000000 acc=b55c516d wdata=4df93a12",
+        "expected_small": "mem_rw n=1 acc=00000005 wdata=2468acf1",
+        "class": "common"
+      },
+      {
+        "name": "nba_burst",
+        "source": "kirimasim",
+        "path": "bench/nba_burst.sv",
+        "sha256": "f11b74c35b41e2dd108e286b09538260fb6a457420766d383a3ac7d42b451918",
+        "count": 500000,
+        "expected": "nba_burst n=500000 last=499999",
+        "expected_small": "nba_burst n=1 last=0",
+        "class": "common"
+      },
+      {
+        "name": "nba_shift",
+        "source": "kirimasim",
+        "path": "bench/nba_shift.sv",
+        "sha256": "5fbf012900e62be74a8382a43103bd8283c652f55a5e640769affae623a4b3c4",
+        "count": 1000000,
+        "expected": "nba_shift n=1000000 sum=1b0c71c3",
+        "expected_small": "nba_shift n=1 sum=00000000",
+        "class": "common"
+      },
+      {
+        "name": "proc_wait",
+        "source": "kirimasim",
+        "path": "bench/proc_wait.sv",
+        "sha256": "88be699fa02c0485fdb9bd15120b21f2af2c6192816252aea19667144ad9dfed",
+        "count": 1000000,
+        "expected": "proc_wait n=1000000 sum=35376317874",
+        "expected_small": "proc_wait n=1 sum=15255",
+        "class": "common"
+      },
+      {
+        "name": "string_fmt",
+        "source": "kirimasim",
+        "path": "bench/string_fmt.sv",
+        "sha256": "cf79f868a04bbdbfa10414859e7b5fc10dd79613c8e85b852310efeab623596d",
+        "count": 500000,
+        "expected": "string_fmt n=500000 h=127126b0",
+        "expected_small": "string_fmt n=1 h=dcc025c8",
+        "class": "common"
+      },
+      {
+        "name": "wide_arith",
+        "source": "kirimasim",
+        "path": "bench/wide_arith.sv",
+        "sha256": "6b3ec7499d88412fd57d45cffd78f199ada3f360f8930ef59332e25ae5432c21",
+        "count": 1500000,
+        "expected": "wide_arith n=1500000 c=3c456e9041369e70dd23de7f53da97b515a152693c1092d571a77a8f656bab94",
+        "expected_small": "wide_arith n=1 c=6f79ffb97771774ef1c3681d4a7f2c201eb5a3b34d7d2b7f707734177073706e",
+        "class": "common"
+      },
+      {
+        "name": "fourstate_mix",
+        "source": "suite",
+        "path": "bench/fourstate_mix.sv",
+        "sha256": "5bc715de2dd270531b8883bfd7e46ac3edac047b368fb8c76d33c84691208234",
+        "count": 1000000,
+        "expected": "fourstate_mix n=1000000 checksum=a0ea5e58 unknowns=250000 x_hits=250000 z_hits=500000",
+        "expected_small": "fourstate_mix n=1 checksum=00008abc unknowns=0 x_hits=0 z_hits=0",
+        "class": "fourstate",
+        "unsupported": {
+          "verilator": "X/Z observations require four-state semantics; excluded before execution"
+        }
+      },
+      {
+        "name": "fifo_stream",
+        "source": "suite",
+        "path": "bench/fifo_stream.sv",
+        "sha256": "bba15f9677dbf028533187d1c52f6beec40dffb8da4a71fccfc0002e6ffede40",
+        "count": 200000,
+        "expected": "fifo_stream n=200000 checksum=6b5d551f reads=133333 pending=62",
+        "expected_small": "fifo_stream n=1 checksum=00000000 reads=0 pending=1",
+        "class": "common"
+      },
+      {
+        "name": "uart_loopback",
+        "source": "suite",
+        "path": "bench/uart_loopback.sv",
+        "sha256": "894280323e5f3a024858185cd8048069748c21d22e85922420c658dc9cc44bf0",
+        "count": 20000,
+        "expected": "uart_loopback n=20000 checksum=75f45cf0 frames=20000 errors=0",
+        "expected_small": "uart_loopback n=1 checksum=0000005c frames=1 errors=0",
+        "class": "common"
+      },
+      {
+        "name": "bus_fabric",
+        "source": "suite",
+        "path": "bench/bus_fabric.sv",
+        "sha256": "c98f5ddcd943c1a192ba26edf1985edd2e1c91e962da631811a1bbe3ab36a34c",
+        "count": 150000,
+        "expected": "bus_fabric n=150000 checksum=46f7a29b",
+        "expected_small": "bus_fabric n=1 checksum=00000001",
+        "class": "common"
+      },
+      {
+        "name": "hierarchy_fanout",
+        "source": "suite",
+        "path": "bench/hierarchy_fanout.sv",
+        "sha256": "beca9bd4124a6ac75f73fe283fafb92f5b349c2d473886e74a2b7d2f9cbcef14",
+        "count": 100000,
+        "expected": "hierarchy_fanout n=100000 checksum=5e63f760",
+        "expected_small": "hierarchy_fanout n=1 checksum=dfea0208",
+        "class": "common"
+      },
+      {
+        "name": "event_fanout",
+        "source": "suite",
+        "path": "bench/event_fanout.sv",
+        "sha256": "6cd53d026f5333b4dc40631a66fcc5ac94baef73ca959d27d99d5073c881af8e",
+        "count": 50000,
+        "expected": "event_fanout n=50000 checksum=05c4563b",
+        "expected_small": "event_fanout n=1 checksum=000007f8",
+        "class": "common"
+      },
+      {
+        "name": "word_boundary",
+        "source": "suite",
+        "path": "bench/word_boundary.sv",
+        "sha256": "69515a65e773e1b076f9ddcd223a0095578427e9dee580e585ef1922c0d5b82d",
+        "count": 4000000,
+        "expected": "word_boundary n=4000000 checksum=0f74bad8",
+        "expected_small": "word_boundary n=1 checksum=9abcdef0",
+        "class": "common"
+      },
+      {
+        "name": "wide_divide",
+        "source": "suite",
+        "path": "bench/wide_divide.sv",
+        "sha256": "0ebcabd5e6ff6a4dc38fe2fb1bc0ebf5f1120f1e0b560def6e84c6c690b2d68a",
+        "count": 80000,
+        "expected": "wide_divide n=80000 checksum=06154fbc",
+        "expected_small": "wide_divide n=1 checksum=2e9c71e6",
+        "class": "common"
+      },
+      {
+        "name": "packed_slice",
+        "source": "suite",
+        "path": "bench/packed_slice.sv",
+        "sha256": "4b68d62a366b33d6fcab6c7c99d145b872c4ebffad1164fe6c86aef2ccf9e95f",
+        "count": 1500000,
+        "expected": "packed_slice n=1500000 checksum=88ffc174",
+        "expected_small": "packed_slice n=1 checksum=3456789a",
+        "class": "common"
+      },
+      {
+        "name": "memory_scatter",
+        "source": "suite",
+        "path": "bench/memory_scatter.sv",
+        "sha256": "a2ac869b2803a5691b0d80995faf828939d3a7eb0856ea0ba412bd6a5ee6e3e5",
+        "count": 5000000,
+        "expected": "memory_scatter n=5000000 checksum=55ef0184",
+        "expected_small": "memory_scatter n=1 checksum=c4b9aa95",
+        "class": "common"
+      },
+      {
+        "name": "clock_domains",
+        "source": "suite",
+        "path": "bench/clock_domains.sv",
+        "sha256": "5221487ef67645b333020a3e1a6b1ecf8d75554cb39a10a51bf4f11d6529aded",
+        "count": 20000,
+        "expected": "clock_domains n=20000 checksum=00071450",
+        "expected_small": "clock_domains n=1 checksum=00000014",
+        "class": "common"
+      },
+      {
+        "name": "fourstate_arith",
+        "source": "suite",
+        "path": "bench/fourstate_arith.sv",
+        "sha256": "660c1547fb6bde1577f8e01c845310f291124b4b70590b4a770ea9ffc218682c",
+        "count": 100000,
+        "expected": "fourstate_arith n=100000 checksum=0185a828 unknowns=50000",
+        "expected_small": "fourstate_arith n=1 checksum=00000000 unknowns=1",
+        "class": "fourstate",
+        "unsupported": {
+          "verilator": "X/Z observations require four-state semantics; excluded before execution"
+        }
+      },
+      {
+        "name": "resolved_bus",
+        "source": "suite",
+        "path": "bench/resolved_bus.sv",
+        "sha256": "38bdcc87874d0a449605d4f86666daaa23a085b9a75dfea9a7cf3e57fb948c8c",
+        "count": 50000,
+        "expected": "resolved_bus n=50000 checksum=28292930 x_bits=90000 z_bits=80000",
+        "expected_small": "resolved_bus n=1 checksum=00000025 x_bits=0 z_bits=0",
+        "class": "fourstate",
+        "unsupported": {
+          "verilator": "X/Z observations require four-state semantics; excluded before execution"
+        }
+      }
+    ],
+    "groups": [
+      {
+        "name": "regression-common",
+        "peer": "baseline",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith"
+        ]
+      },
+      {
+        "name": "regression-fourstate",
+        "peer": "baseline",
+        "cases": [
+          "fourstate_mix"
+        ]
+      },
+      {
+        "name": "icarus-common",
+        "peer": "icarus",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith"
+        ]
+      },
+      {
+        "name": "icarus-fourstate",
+        "peer": "icarus",
+        "cases": [
+          "fourstate_mix"
+        ]
+      },
+      {
+        "name": "verilator-common",
+        "peer": "verilator",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith"
+        ]
+      },
+      {
+        "name": "expanded-regression-common",
+        "peer": "baseline",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith",
+          "fifo_stream",
+          "uart_loopback",
+          "bus_fabric",
+          "hierarchy_fanout",
+          "event_fanout",
+          "word_boundary",
+          "wide_divide",
+          "packed_slice",
+          "memory_scatter",
+          "clock_domains"
+        ]
+      },
+      {
+        "name": "expanded-regression-fourstate",
+        "peer": "baseline",
+        "cases": [
+          "fourstate_mix",
+          "fourstate_arith",
+          "resolved_bus"
+        ]
+      },
+      {
+        "name": "expanded-icarus-common",
+        "peer": "icarus",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith",
+          "fifo_stream",
+          "uart_loopback",
+          "bus_fabric",
+          "hierarchy_fanout",
+          "event_fanout",
+          "word_boundary",
+          "wide_divide",
+          "packed_slice",
+          "memory_scatter",
+          "clock_domains"
+        ]
+      },
+      {
+        "name": "expanded-icarus-fourstate",
+        "peer": "icarus",
+        "cases": [
+          "fourstate_mix",
+          "fourstate_arith",
+          "resolved_bus"
+        ]
+      },
+      {
+        "name": "expanded-verilator-common",
+        "peer": "verilator",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith",
+          "fifo_stream",
+          "uart_loopback",
+          "bus_fabric",
+          "hierarchy_fanout",
+          "event_fanout",
+          "word_boundary",
+          "wide_divide",
+          "packed_slice",
+          "memory_scatter",
+          "clock_domains"
+        ]
+      },
+      {
+        "name": "daily-overall-icarus14",
+        "peer": "icarus_devel",
+        "cases": [
+          "casez_struct",
+          "comb_chain",
+          "dyn_queue",
+          "fork_join",
+          "func_call",
+          "gate_udp",
+          "mem_rw",
+          "nba_burst",
+          "nba_shift",
+          "proc_wait",
+          "string_fmt",
+          "wide_arith",
+          "fourstate_mix",
+          "fifo_stream",
+          "uart_loopback",
+          "bus_fabric",
+          "hierarchy_fanout",
+          "event_fanout",
+          "word_boundary",
+          "wide_divide",
+          "packed_slice",
+          "memory_scatter",
+          "clock_domains",
+          "fourstate_arith",
+          "resolved_bus"
+        ]
+      }
+    ],
+    "reference_sources": {
+      "bench/reference_expanded.py": "a1196d79efb88425f61cc69ba1d9ec99542f7f5dc41fac2a07ade82090b00f4a",
+      "bench/reference_fourstate_mix.py": "586fb643e9ef9df9e304df83e04e711aa1b875e6cb4393e6e3c98cd1707b70e1"
+    },
+    "profile": "daily"
+  },
+  "definition": {
+    "config_sha256": "2f571b4f96a8d5da7a836a09b932a45984d73acd64b4b205de6b2b03aee2aa4e"
+  },
+  "resolved_plan": {
+    "schema": 1,
+    "resolved_at": "2026-12-25T00:25:31.595553+00:00",
+    "latest_commit": "98338a64a3edaad3926a43c55766490096c40026",
+    "resolved_tools": {
+      "icarus_devel": "eb2f75a2a2dc3ef110a323b0e32b08f162b05eae"
+    },
+    "config_sha256": "4006a76543b7c88eed78ba128e7459c54ac2ee82a78efdd401ac2d85643bef9b",
+    "cache_revision": "8220185431facd937080e891879ff3e83ed54b2108054da2f07813cc5802c62a"
+  },
+  "tools": {},
+  "cases": [],
+  "inputs_unchanged": false,
+  "infrastructure_error": "Preparation or measurement did not finish; inspect Actions artifacts",
+  "groups": [
+    {
+      "name": "regression-common",
+      "peer": "baseline",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith"
+      ],
+      "expected_count": 12,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "regression-fourstate",
+      "peer": "baseline",
+      "cases": [
+        "fourstate_mix"
+      ],
+      "expected_count": 1,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "icarus-common",
+      "peer": "icarus",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith"
+      ],
+      "expected_count": 12,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "icarus-fourstate",
+      "peer": "icarus",
+      "cases": [
+        "fourstate_mix"
+      ],
+      "expected_count": 1,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "verilator-common",
+      "peer": "verilator",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith"
+      ],
+      "expected_count": 12,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "expanded-regression-common",
+      "peer": "baseline",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith",
+        "fifo_stream",
+        "uart_loopback",
+        "bus_fabric",
+        "hierarchy_fanout",
+        "event_fanout",
+        "word_boundary",
+        "wide_divide",
+        "packed_slice",
+        "memory_scatter",
+        "clock_domains"
+      ],
+      "expected_count": 22,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "expanded-regression-fourstate",
+      "peer": "baseline",
+      "cases": [
+        "fourstate_mix",
+        "fourstate_arith",
+        "resolved_bus"
+      ],
+      "expected_count": 3,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "expanded-icarus-common",
+      "peer": "icarus",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith",
+        "fifo_stream",
+        "uart_loopback",
+        "bus_fabric",
+        "hierarchy_fanout",
+        "event_fanout",
+        "word_boundary",
+        "wide_divide",
+        "packed_slice",
+        "memory_scatter",
+        "clock_domains"
+      ],
+      "expected_count": 22,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "expanded-icarus-fourstate",
+      "peer": "icarus",
+      "cases": [
+        "fourstate_mix",
+        "fourstate_arith",
+        "resolved_bus"
+      ],
+      "expected_count": 3,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "expanded-verilator-common",
+      "peer": "verilator",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith",
+        "fifo_stream",
+        "uart_loopback",
+        "bus_fabric",
+        "hierarchy_fanout",
+        "event_fanout",
+        "word_boundary",
+        "wide_divide",
+        "packed_slice",
+        "memory_scatter",
+        "clock_domains"
+      ],
+      "expected_count": 22,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    },
+    {
+      "name": "daily-overall-icarus14",
+      "peer": "icarus_devel",
+      "cases": [
+        "casez_struct",
+        "comb_chain",
+        "dyn_queue",
+        "fork_join",
+        "func_call",
+        "gate_udp",
+        "mem_rw",
+        "nba_burst",
+        "nba_shift",
+        "proc_wait",
+        "string_fmt",
+        "wide_arith",
+        "fourstate_mix",
+        "fifo_stream",
+        "uart_loopback",
+        "bus_fabric",
+        "hierarchy_fanout",
+        "event_fanout",
+        "word_boundary",
+        "wide_divide",
+        "packed_slice",
+        "memory_scatter",
+        "clock_domains",
+        "fourstate_arith",
+        "resolved_bus"
+      ],
+      "expected_count": 25,
+      "available_count": 0,
+      "ratio": null,
+      "warning": false,
+      "reason": "fixed comparison set incomplete or campaign invalid"
+    }
+  ],
+  "status": "infrastructure_failed",
+  "ratio_definition": "latest kirimasim incremental elapsed / peer incremental elapsed; below 1 favors latest"
+}
