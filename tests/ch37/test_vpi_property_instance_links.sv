@@ -30,7 +30,7 @@ module test_vpi_property_instance_links;
   clocking cb @(posedge clk1);
   endclocking
 
-  a2: assert property (disable iff (rst) a |-> b);
+  a2: assert property (@(posedge clk1) disable iff (rst) a |-> b);
   a3: assert property (p_multi);
   a4: assert property (@(cb) a);
 

@@ -1204,3 +1204,11 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - 43 本のうち、Icarus Verilog 13.0 は 4 本、Verilator 5.054 はシード 1 と 73 の両方で同じ 24 本が一致しました。18 本は、出力全体が一致する固定版がないため、根拠は規格だけです。この 18 本では、問題の構文を避けた等価な設計を書けるものについて、それを実行して期待値を確かめました。一致しなかった点は[シミュレータの差異一覧](simulator-differences.ja.md#external-regressions-20261225)にあります。
 - kirimasim 0.7.3 `87178d30c5f9` は、43 本のうち 18 本が一致、15 本が不一致、10 本が未対応でした（[記録](../coverage/results/external-regressions-20261225-kirimasim-87178d30.json)）。GCC 13.3 の `-O1` でローカルにビルドし、`z3-solver` パッケージの Z3 5.3.3 のライブラリをリンクした実行ファイルです。
 - 43 本のうち 42 本を要求に対応付けました。対応付けた要求にはどれもすでにテストがあったので、設計カバレッジは変わりません。Icarus Verilog、Verilator、SymbiYosys のどれかで確認できた要求は、12,332 件中 3,577 件から 3,595 件に増えました。`disable` のテストは、該当する要求が決まったテストの組で判定されるため、対応付けていません。
+
+## 2026-12-26
+
+- 規格より厳しかったテストと、規格に反していたテストを、合わせて 5 本直しました。
+  - [`test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`](../tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv) は、パック要素の開放配列に、空のポインタと大きさ 0 を求めていました。H.12.3 は、このような配列にもポインタでのアクセスを認めています。そこで、各要素の番地が配列全体の番地と大きさに合う場合は、ポインタを返す実装も受け入れます。
+  - [`test_vpi_property_instance_links`](../tests/ch37/test_vpi_property_instance_links.sv) には、クロックのない並行アサーションがありました。16.16 f) に反するため、クロックを明記しました。
+  - [`test_vpi_bulk_array_rejects_delay_and_unknown_flags`](../tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.sv)、[`test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats`](../tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv)、[`test_vpi_refuses_force_release_disable_callbacks_on_variable_bits`](../tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv) は、`vpi_printf` の行を標準エラーにも求めていました。38.30 では、この行はツールの出力に書かれます。同じ行は、標準出力の期待値で確かめています。最後のテストでは、C コードがエラーの報告を確かめていることが分かるように、出力の行を `vpi-error=1` と書く形にしました。
+- 直した 5 本だけの記録を取りました（`coverage/results/test-fixes-20261226-*.json`）。Ghost は 5 本とも合格です。kirimasim 0.7.3 `3776daf69ea6` は 3 本が合格し、残る 2 本はヘッダに `vpiProperty`（[#267](https://github.com/kurochan001/kirimasim/issues/267)）と `cbRelease`（[#266](https://github.com/kurochan001/kirimasim/issues/266)）がありません。Icarus Verilog 13.0 と Verilator 5.054 では、既知の差のままです。これらのテストを根拠にする要求 9 件は見直し済みで、要求カバレッジは変わりません。

@@ -10,7 +10,6 @@
 :nondeterministic: no
 :vpi_c: @vpi_bulk_array_invalid_options.c
 :expected_stdout: @test_vpi_bulk_array_rejects_delay_and_unknown_flags.expected
-:expected_stderr_regex: (?m)^inertial vpi-error=1$\ntransport vpi-error=1$\npure transport vpi-error=1$\nunknown flag vpi-error=1$
 */
 `timescale 1ns/1ns
 module test_vpi_bulk_array_rejects_delay_and_unknown_flags;

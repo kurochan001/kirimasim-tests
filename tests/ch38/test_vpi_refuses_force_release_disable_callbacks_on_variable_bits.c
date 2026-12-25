@@ -68,7 +68,7 @@ static PLI_INT32 setup(PLI_BYTE8 *unused)
 static PLI_INT32 report(PLI_BYTE8 *unused)
 {
     (void)unused;
-    vpi_printf("refused force=%d release=%d disable=%d\n",
+    vpi_printf("refused: force vpi-error=%d release vpi-error=%d disable vpi-error=%d\n",
                observed.force_refused, observed.release_refused, observed.disable_refused);
     vpi_printf("controls net-force=%d net-release=%d variable-force=%d variable-release=%d block-disable=%d\n",
                observed.net_force, observed.net_release, observed.var_force, observed.var_release,

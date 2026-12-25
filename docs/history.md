@@ -1511,3 +1511,26 @@ The README describes only the current state, so the following text of README.md 
   Verilator or SymbiYosys confirms grew from 3,577 to 3,595 of 12,332. The test
   of `disable` is not mapped, because its requirement counts a fixed group of
   tests.
+
+## 2026-12-26
+
+- Five tests that were stricter than the standard, or illegal, were corrected.
+  - [`test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`](../tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv) required a null
+    pointer and size 0 for an open array of packed elements. H.12.3 lets a
+    simulator give pointer access to such an array, so the test now also accepts a
+    pointer when the addresses of the elements agree with the address and the
+    size of the whole array.
+  - [`test_vpi_property_instance_links`](../tests/ch37/test_vpi_property_instance_links.sv) had a concurrent
+    assertion without a clock, which 16.16 f) forbids. The assertion now names its clock.
+  - [`test_vpi_bulk_array_rejects_delay_and_unknown_flags`](../tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.sv),
+    [`test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats`](../tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv) and
+    [`test_vpi_refuses_force_release_disable_callbacks_on_variable_bits`](../tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv)
+    required the lines of `vpi_printf` on the standard error too. 38.30 sends them to
+    the output of the tool, and the expected standard output already checks them.
+    The line of the last test now says `vpi-error=1`, as the C code checks that error.
+- The five tests were recorded alone (`coverage/results/test-fixes-20261226-*.json`).
+  Ghost passes all five. kirimasim 0.7.3 `3776daf69ea6` passes three; for the
+  other two its headers lack `vpiProperty` ([#267](https://github.com/kurochan001/kirimasim/issues/267)) and
+  `cbRelease` ([#266](https://github.com/kurochan001/kirimasim/issues/266)). They stay known differences on Icarus Verilog 13.0
+  and Verilator 5.054. The nine requirements that rest on these tests were
+  reviewed again, and requirement coverage is unchanged.

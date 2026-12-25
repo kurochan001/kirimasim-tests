@@ -13,13 +13,26 @@ void inspect_layout(const svOpenArrayHandle native, const svOpenArrayHandle pack
     printf("native pointer=%d bytes=%d extremes=%d\n", pointer != NULL,
            size_matches, extremes_match);
 
-    const void *canonical_pointer = svGetArrayPtr(packed);
-    int canonical_size = svSizeOfArray(packed);
+    /* H.12.3 permits pointer access to packed elements per array. H.12.4
+       specifies NULL and zero without C layout. Otherwise compare the
+       three addresses with the reported byte count in either index order.
+       The implementation need not use the canonical copy representation. */
+    const unsigned char *base = (const unsigned char *)svGetArrayPtr(packed);
+    int bytes = svSizeOfArray(packed);
+    int layout_ok = base == NULL && bytes == 0;
+    if (base != NULL && bytes > 0 && bytes % 3 == 0) {
+        int stride = bytes / 3;
+        const void *lo = svGetArrElemPtr1(packed, 2);
+        const void *mid = svGetArrElemPtr1(packed, 3);
+        const void *hi = svGetArrElemPtr1(packed, 4);
+        layout_ok = mid == base + stride
+            && ((lo == base && hi == base + 2 * stride)
+                || (hi == base && lo == base + 2 * stride));
+    }
     svLogicVecVal element = {0};
     svGetLogicArrElemVecVal(&element, packed, 2);
     int bits_match = (element.aval & 0x3fu) == 0x19u && (element.bval & 0x3fu) == 0x0au;
-    printf("packed pointer null=%d bytes zero=%d four-state value=%d\n",
-           canonical_pointer == NULL, canonical_size == 0, bits_match);
+    printf("packed layout consistent=%d four-state value=%d\n", layout_ok, bits_match);
     fflush(stdout);
 }
 

@@ -462645,9 +462645,9 @@
         {
           "test": "tests/ch37/test_vpi_property_instance_links.sv",
           "observation": "The assertion a4, clocked by @(cb), gives the clocking block cb with vpiClockingBlock, compared by vpi_compare_objects. 区別: Returning NULL or another block changes 'a4: clocking block cb 1' to 0.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "74de19787e4249e469778dab774d508b3750ec53b0dcfaf043296408d0c1c9f1",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "286551f61bbb2c2eae6a8663b64ebccd4d5f2315690a5d1833a5072659810b7a",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_property_instance_links.sv",
@@ -463944,13 +463944,13 @@
         {
           "test": "tests/ch37/test_vpi_property_instance_links.sv",
           "observation": "The property of assertion a2 gives the expression rst of its disable iff condition, compared by vpi_compare_objects to the rst variable. 区別: Returning NULL or another expression changes 'disable condition rst, is the rst variable 1'.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "74de19787e4249e469778dab774d508b3750ec53b0dcfaf043296408d0c1c9f1",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "286551f61bbb2c2eae6a8663b64ebccd4d5f2315690a5d1833a5072659810b7a",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_property_instance_links.sv",
-              "contains": "  a2: assert property (disable iff (rst) a |-> b);"
+              "contains": "  a2: assert property (@(posedge clk1) disable iff (rst) a |-> b);"
             },
             {
               "file": "tests/ch37/test_vpi_property_instance_links.expected",
@@ -464732,9 +464732,9 @@
         {
           "test": "tests/ch37/test_vpi_property_instance_links.sv",
           "observation": "The property spec of p_multi gives a vpiMulticlockSequenceExpr as its property expression. 区別: Returning another expression kind changes 'p_multi: property expr multiclock 1' to 0.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "74de19787e4249e469778dab774d508b3750ec53b0dcfaf043296408d0c1c9f1",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "286551f61bbb2c2eae6a8663b64ebccd4d5f2315690a5d1833a5072659810b7a",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_property_instance_links.sv",
@@ -491678,17 +491678,17 @@
         {
           "test": "tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv",
           "observation": "整数配列に対する文字列形式と短実数形式の二つの読み出しエラーに続いて、整数形式の読み出しが成功することを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "8508422329d96999b368087df0930b7c1ed00b550dd907125569c3a6c2c171e9",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "38560fc4dd8c409d6735cd113d9956811f5c44e38563bfe93968847958d61a55",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv",
               "contains": "#1 $vt_bad_bulk_formats;"
             },
             {
-              "file": "tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv",
-              "contains": ":expected_stderr_regex: (?m)^string get vpi-error=1$\\nshortreal get vpi-error=1$\\nstring put vpi-error=1$"
+              "file": "tests/ch38/vpi_bulk_array_invalid_options.c",
+              "contains": "int error_reported = vpi_chk_error(NULL) >= vpiError;"
             },
             {
               "file": "tests/ch38/vpi_bulk_array_invalid_options.c",
@@ -497693,21 +497693,25 @@
         {
           "test": "tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.sv",
           "observation": "一値指定で同じ値を二要素に書き込み、三種類の遅延指定と未知フラグでエラーになり、直後と後続時刻の値が変わらないことを確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "106000bc90b5082bdbc1f9b39ffd1dde051ae3c70c4212b21f681fd202c67b98",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "f1017063c5692881b9642d1052a9da3322c3d08774bde92cabe35b184a54c9d5",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.sv",
               "contains": "#1 $vt_bad_bulk_flags;"
             },
             {
-              "file": "tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.sv",
-              "contains": ":expected_stderr_regex: (?m)^inertial vpi-error=1$\\ntransport vpi-error=1$\\npure transport vpi-error=1$\\nunknown flag vpi-error=1$"
+              "file": "tests/ch38/vpi_bulk_array_invalid_options.c",
+              "contains": "int error_reported = vpi_chk_error(NULL) >= vpiError;"
             },
             {
               "file": "tests/ch38/vpi_bulk_array_invalid_options.c",
               "contains": "vpiInertialDelay, vpiTransportDelay, vpiPureTransportDelay, 0x10000"
+            },
+            {
+              "file": "tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.expected",
+              "contains": "inertial vpi-error=1\ntransport vpi-error=1\npure transport vpi-error=1\nunknown flag vpi-error=1"
             },
             {
               "file": "tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.expected",
@@ -497948,17 +497952,17 @@
         {
           "test": "tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv",
           "observation": "文字列形式の一括書き込みがエラーとなり、指定した範囲とその外の配列値がすべて保持されることを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "8508422329d96999b368087df0930b7c1ed00b550dd907125569c3a6c2c171e9",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "38560fc4dd8c409d6735cd113d9956811f5c44e38563bfe93968847958d61a55",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv",
               "contains": "#1 $vt_bad_bulk_formats;"
             },
             {
-              "file": "tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv",
-              "contains": ":expected_stderr_regex: (?m)^string get vpi-error=1$\\nshortreal get vpi-error=1$\\nstring put vpi-error=1$"
+              "file": "tests/ch38/vpi_bulk_array_invalid_options.c",
+              "contains": "int error_reported = vpi_chk_error(NULL) >= vpiError;"
             },
             {
               "file": "tests/ch38/vpi_bulk_array_invalid_options.c",
@@ -498804,9 +498808,9 @@
         {
           "test": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv",
           "observation": "変数ビットの三種類の登録がエラーとなり、ネットビット、変数全体、名前付きブロックへの登録は通知を受けることを検査する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "5b042ed55b819e4afbd587037831c58dce956b58b3005a64a78354bce523bd55",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "1375d82647dc145b23e274cca12230aded9d6d0bd6a4480a6e67fc173ef402dd",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv",
@@ -498817,12 +498821,12 @@
               "contains": "#4 disable watched_begin;"
             },
             {
-              "file": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv",
-              "contains": ":expected_stderr_regex: (?m)^refused force=1 release=1 disable=1$"
+              "file": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.c",
+              "contains": "return !registered && vpi_chk_error(NULL) >= vpiError;"
             },
             {
               "file": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.expected",
-              "contains": "refused force=1 release=1 disable=1"
+              "contains": "refused: force vpi-error=1 release vpi-error=1 disable vpi-error=1"
             },
             {
               "file": "tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.expected",
@@ -591949,10 +591953,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv",
-          "observation": "整数の開放配列ではポインター経由で両端の値を読めること、正規化形式の配列ではポインターが空でも個別要素を読めることを照合する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "cfd320910da0b81d7e905aeda75193cfcbf2393002308a81f2a1871277c37a70",
+          "observation": "整数の開放配列ではポインター経由で両端の値を読めることを確かめる。パック要素の配列では、ポインターが空なら大きさも0であること、空でなければ三要素の番地が配列全体の番地と大きさに合うことを求め、どちらの場合も個別要素の4値を読めることを照合する。",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "70742fd6603f1f8087ccc8171c03720a17f8d5ff95c967fd5df75c05ad982c76",
           "evidence": [
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv",
@@ -591960,7 +591964,11 @@
             },
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.c",
-              "contains": "const void *canonical_pointer = svGetArrayPtr(packed);"
+              "contains": "int layout_ok = base == NULL && bytes == 0;"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.c",
+              "contains": "layout_ok = mid == base + stride"
             },
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.expected",
@@ -591968,7 +591976,7 @@
             },
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.expected",
-              "contains": "packed pointer null=1 bytes zero=1 four-state value=1"
+              "contains": "packed layout consistent=1 four-state value=1"
             }
           ]
         }
@@ -592033,10 +592041,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv",
-          "observation": "整数配列のサイズは実際の要素数と要素の大きさから求め、正規化形式のパック要素配列ではゼロを要求する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "cfd320910da0b81d7e905aeda75193cfcbf2393002308a81f2a1871277c37a70",
+          "observation": "整数配列のサイズは実際の要素数と要素の大きさから求める。パック要素の配列では、ポインターが空なら0を、空でなければ要素の間隔の3倍に当たる全体のバイト数を要求する。",
+          "reviewed_on": "2026-12-26",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "70742fd6603f1f8087ccc8171c03720a17f8d5ff95c967fd5df75c05ad982c76",
           "evidence": [
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv",
@@ -592044,7 +592052,11 @@
             },
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.c",
-              "contains": "int canonical_size = svSizeOfArray(packed);"
+              "contains": "int bytes = svSizeOfArray(packed);"
+            },
+            {
+              "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.c",
+              "contains": "if (base != NULL && bytes > 0 && bytes % 3 == 0) {"
             },
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.expected",
@@ -592052,7 +592064,7 @@
             },
             {
               "file": "tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.expected",
-              "contains": "packed pointer null=1 bytes zero=1 four-state value=1"
+              "contains": "packed layout consistent=1 four-state value=1"
             }
           ]
         }

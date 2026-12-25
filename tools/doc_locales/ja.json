@@ -26403,7 +26403,7 @@
     "ZXQPH0QXZ ZXQPH1QXZ does not accept named primitive input or output pins as endpoints": "ZXQPH0QXZのZXQPH1QXZはプリミティブの入力端子や出力端子を指定できない",
     "Current ZXQPH0QXZ uses canonical vectors while the legacy declaration transfers opaque ZXQPH1QXZ objects": "現行ZXQPH1QXZは正規化されたベクターで、旧版は不透明なZXQPH0QXZオブジェクトでデータを転送する",
     "The legacy ZXQPH0QXZ size queries supply enough vendor storage for each ZXQPH1QXZ representation": "旧版ZXQPH1QXZのサイズで二状態と四状態のZXQPH0QXZ領域を確保して読書きする",
-    "The ZXQPH0QXZ reports ZXQPH1QXZ size and pointer access only for an array in C layout": "ZXQPH1QXZはCレイアウトの配列だけにポインターとZXQPH0QXZ数を返す",
+    "ZXQPH0QXZ whole-array addresses and ZXQPH1QXZ counts agree with the element addresses when pointer access is available, and ZXQPH2QXZ elements retain four-state values": "ZXQPH0QXZ で得る配列全体の番地と ZXQPH1QXZ 数は、ポインターでアクセスできる場合に各要素の番地と合い、ZXQPH2QXZ 要素は 4 値を保つ",
     "An interface formal rejects both delay routines while a module path exposes its delay": "インターフェース仮ポートでは両方の遅延操作を拒否し、モジュールパスでは遅延を取得できる",
     "ZXQPH0QXZ flush makes a partial line visible in the output channel and active log before shutdown": "シミュレーション終了前にZXQPH0QXZのフラッシュで出力と現在のログの両方を読み取れる",
     "ZXQPH0QXZ printf writes to both channels and returns ZXQPH1QXZ when the C encoding fails": "ZXQPH0QXZの書式付き出力は両方の出力先に現れ、符号化に失敗するとZXQPH1QXZを返す",

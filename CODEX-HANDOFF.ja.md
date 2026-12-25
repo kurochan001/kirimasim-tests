@@ -34,9 +34,9 @@ Claude Code が `b199412ec` の後から main の `dd3aacc44` まで作業しま
    - `ch6/test_nettype_unpacked_union_struct_array_data`: 共用体の配列の解決結果が、期待の 0.75・4.00 ではなく 0.25・1.00 になる。
    - `ch6/test_user_nettype_resolution_forms`: shortreal の配列の行が `0.75 3.00` ではなく 0 の配列で表示される。
    - `ch9/test_process_control_wait_disable_parentage`: 最後の `20 p2 child done` が出ない。
-3. **Ghost の記録を次に取り直すとき、テスト 1 本を直す（承認済み）。** 単独では編集しないでください。編集すると、Ghost の合格を根拠にした要求の証拠が古くなります。
-   - `ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`: NULL と大きさ 0 のほかに、矛盾のないポインタと全体の大きさも受け入れます（H.12.3）。
-   - もう 1 本の `ch37/test_vpi_variable_driver_load_arrays` は、所有者の依頼で 12 月 23 日に直しました。[このテスト 1 本だけの記録](coverage/results/test-fix-20261223-ghost.json)も同時に取ったので、失われた証拠はありません。`../kirimasim-tests-work/` にある以前のパッチは、もう当てないでください。
+3. **完了：Ghost の記録の取り直しを待っていたテストの修正。** 編集すると、Ghost の合格を根拠にした要求の証拠が古くなります。そのため、直したテストだけの記録を同時に取り、失われた証拠はありません。
+   - `ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed`、`ch37/test_vpi_property_instance_links` と ch38 の 3 本は、12 月 26 日に直しました（[履歴](docs/history.ja.md)、[記録](coverage/results/test-fixes-20261226-ghost.json)）。
+   - `ch37/test_vpi_variable_driver_load_arrays` は、12 月 23 日に直しました（[記録](coverage/results/test-fix-20261223-ghost.json)）。`../kirimasim-tests-work/` にある以前のパッチは、もう当てないでください。
    - 同じ機会を待っているほかの項目（条文の引用の追加など）は、[履歴](docs/history.ja.md)と過去の引き継ぎで確かめます。
 4. **kirimasim の修正を追う。** #283、#288 と #265〜#274 が直ったら、`main` をビルドして C コードのテストを流し直します。保存済みの記録を取り直す時期は、所有者に確認します。
 5. **12 月 23 日に追加したテスト 4 本は、非公開の Issue #4513 が直るまで Ghost で落ちます。** `ch16/test_inferred_disable_property_operand` と `ch17/test_checker_inferred_{clock_in_procedure,disable_in_procedure,disable_operand}` です。Nightly には Ghost の不一致として出ます。直ったら流し直し、記録を新しいファイルに保存します。

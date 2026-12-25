@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "94f194b8e7b1bc74afc15b0bff70844d8e6c7470ae7d82662b761d5b14bc3d6b",
+  "registry_sha256": "863fd0b35b03df2fd67560f927b98f304d4cbb6b6d8310bf7c36fa0470e91283",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -890,14 +890,14 @@
         "executed": [
           "SV2023-20.14.2-EXTRACT-POSITIVE-PARAMETERS"
         ],
-        "stale_links": 5,
+        "stale_links": 7,
         "status_counts": {
           "pass": 1,
           "fail": 0,
-          "known": 12,
+          "known": 10,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 4,
+          "stale": 6,
           "not_run": 12310,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -6295,14 +6295,14 @@
           "SV2023-N.2-EXTRACT-UNIFORM-STORAGE",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 469,
+        "stale_links": 472,
         "status_counts": {
           "pass": 3079,
           "fail": 0,
-          "known": 7278,
+          "known": 7275,
           "unsupported": 0,
           "unreviewed_oracle": 182,
-          "stale": 333,
+          "stale": 336,
           "not_run": 1455,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -11664,7 +11664,6 @@
           "SV2023-37.49-EXTRACT-DIAGRAM-009",
           "SV2023-37.49-EXTRACT-DIAGRAM-010",
           "SV2023-37.49-EXTRACT-DIAGRAM-011",
-          "SV2023-37.49-EXTRACT-DIAGRAM-012",
           "SV2023-37.49-EXTRACT-DIAGRAM-013",
           "SV2023-37.49-EXTRACT-DIAGRAM-014",
           "SV2023-37.49-EXTRACT-DIAGRAM-015",
@@ -11735,7 +11734,6 @@
           "SV2023-37.51-EXTRACT-DIAGRAM-002",
           "SV2023-37.51-EXTRACT-DIAGRAM-003",
           "SV2023-37.51-EXTRACT-DIAGRAM-004",
-          "SV2023-37.51-EXTRACT-DIAGRAM-005",
           "SV2023-37.51-EXTRACT-DIAGRAM-006",
           "SV2023-37.51-EXTRACT-DIAGRAM-007",
           "SV2023-37.51-EXTRACT-DIAGRAM-008",
@@ -11752,7 +11750,6 @@
           "SV2023-37.52-EXTRACT-DIAGRAM-003",
           "SV2023-37.52-EXTRACT-DIAGRAM-004",
           "SV2023-37.52-EXTRACT-DIAGRAM-005",
-          "SV2023-37.52-EXTRACT-DIAGRAM-006",
           "SV2023-37.52-EXTRACT-DIAGRAM-007",
           "SV2023-37.52-EXTRACT-DIAGRAM-008",
           "SV2023-37.52-EXTRACT-DIAGRAM-009",
@@ -12282,7 +12279,6 @@
           "SV2023-38.15-EXTRACT-VECTOR-STRUCTURE",
           "SV2023-38.15-EXTRACT-VECTOR-WORD-ORDER",
           "SV2023-38.16-EXTRACT-ARRAY-ERROR-POINTER",
-          "SV2023-38.16-EXTRACT-ARRAY-FORMAT-ERROR",
           "SV2023-38.16-EXTRACT-ARRAY-GET-ELIGIBILITY",
           "SV2023-38.16-EXTRACT-ARRAY-GET-SIGNATURE",
           "SV2023-38.16-EXTRACT-ARRAY-RAW-BUFFER-SIZE",
@@ -12396,12 +12392,10 @@
           "SV2023-38.35-EXTRACT-PUT-ARRAY-FORMAT",
           "SV2023-38.35-EXTRACT-PUT-ARRAY-INDEX-LENGTH",
           "SV2023-38.35-EXTRACT-PUT-ARRAY-MEMORY",
-          "SV2023-38.35-EXTRACT-PUT-ARRAY-NO-DELAY",
           "SV2023-38.35-EXTRACT-PUT-ARRAY-ORDER",
           "SV2023-38.35-EXTRACT-PUT-ARRAY-SIGNATURE",
           "SV2023-38.35-EXTRACT-PUT-ARRAY-STRUCTURE",
           "SV2023-38.35-EXTRACT-PUT-ARRAY-TARGET",
-          "SV2023-38.35-EXTRACT-PUT-ARRAY-UNSUPPORTED-FORMAT",
           "SV2023-38.35-EXTRACT-PUT-COMMON-ARRAY-FORMAT",
           "SV2023-38.35-EXTRACT-PUT-LONGINT-FORMAT",
           "SV2023-38.35-EXTRACT-PUT-NET-ARRAY-DEPOSIT",
@@ -12418,7 +12412,6 @@
           "SV2023-38.36-EXTRACT-REGISTER-CB-SIGNATURE",
           "SV2023-38.36-EXTRACT-REGISTER-CB-STRUCTURE",
           "SV2023-38.36.1-EXTRACT-ARRAY-MEMBER-CALLBACK",
-          "SV2023-38.36.1-EXTRACT-BITSELECT-CALLBACK-ERROR",
           "SV2023-38.36.1-EXTRACT-CALLBACK-FORMAT-VPIBINSTRVAL",
           "SV2023-38.36.1-EXTRACT-CALLBACK-FORMAT-VPIDECSTRVAL",
           "SV2023-38.36.1-EXTRACT-CALLBACK-FORMAT-VPIHEXSTRVAL",
@@ -15281,9 +15274,7 @@
           "SV2023-I.3-EXTRACT-API-SVSETSCOPE",
           "SV2023-I.3-EXTRACT-API-SVSIZE",
           "SV2023-I.3-EXTRACT-API-SVSIZEOFARRAY",
-          "SV2023-I.3-EXTRACT-ARRAY-POINTER",
           "SV2023-I.3-EXTRACT-ARRAY-QUERIES",
-          "SV2023-I.3-EXTRACT-ARRAY-SIZE",
           "SV2023-I.3-EXTRACT-BIT-TYPE",
           "SV2023-I.3-EXTRACT-C-LINKAGE",
           "SV2023-I.3-EXTRACT-CALLER-INFO",
@@ -16435,14 +16426,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 99,
+        "stale_links": 108,
         "status_counts": {
-          "pass": 9926,
+          "pass": 9917,
           "fail": 1,
           "known": 0,
           "unsupported": 1,
           "unreviewed_oracle": 1550,
-          "stale": 75,
+          "stale": 84,
           "not_run": 774,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -22256,14 +22247,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 6,
+        "stale_links": 15,
         "status_counts": {
           "pass": 5129,
-          "fail": 3525,
+          "fail": 3516,
           "known": 1,
           "unsupported": 1371,
           "unreviewed_oracle": 1530,
-          "stale": 6,
+          "stale": 15,
           "not_run": 765,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -23893,14 +23884,14 @@
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-24T08:38:56.260298+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 3,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 3,
+          "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 3,
           "not_run": 12324,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -23912,14 +23903,14 @@
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-11-24T08:38:56.624244+00:00",
         "executed": [],
-        "stale_links": 2,
+        "stale_links": 3,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 1,
+          "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 1,
+          "stale": 2,
           "not_run": 12325,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -26109,6 +26100,117 @@
           "unreviewed_oracle": 0,
           "stale": 7,
           "not_run": 12274,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fixes-20261226-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 4a50bec71229",
+        "generated_at": "2026-12-25T17:15:04.988287+00:00",
+        "executed": [
+          "SV2023-37.49-EXTRACT-DIAGRAM-012",
+          "SV2023-37.51-EXTRACT-DIAGRAM-005",
+          "SV2023-37.52-EXTRACT-DIAGRAM-006",
+          "SV2023-38.16-EXTRACT-ARRAY-FORMAT-ERROR",
+          "SV2023-38.35-EXTRACT-PUT-ARRAY-NO-DELAY",
+          "SV2023-38.35-EXTRACT-PUT-ARRAY-UNSUPPORTED-FORMAT",
+          "SV2023-38.36.1-EXTRACT-BITSELECT-CALLBACK-ERROR",
+          "SV2023-I.3-EXTRACT-ARRAY-POINTER",
+          "SV2023-I.3-EXTRACT-ARRAY-SIZE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 9,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12318,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fixes-20261226-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-25T17:15:04.414859+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 9,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12318,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fixes-20261226-kirimasim-3776daf6.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.3 (commit 3776daf69ea6), built with AppleClang 21.0.0.21000101",
+        "generated_at": "2026-12-25T17:15:04.621973+00:00",
+        "executed": [
+          "SV2023-38.16-EXTRACT-ARRAY-FORMAT-ERROR",
+          "SV2023-38.35-EXTRACT-PUT-ARRAY-NO-DELAY",
+          "SV2023-38.35-EXTRACT-PUT-ARRAY-UNSUPPORTED-FORMAT",
+          "SV2023-I.3-EXTRACT-ARRAY-POINTER",
+          "SV2023-I.3-EXTRACT-ARRAY-SIZE"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 5,
+          "fail": 4,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12318,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fixes-20261226-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-25T17:15:05.462018+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 9,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12318,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "test-fixes-20261226-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-25T17:15:05.461977+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 9,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12318,
           "unmapped": 0,
           "interpretation_pending": 5
         }

@@ -1,9 +1,9 @@
 /*
 :name: test_dpi_open_array_pointer_and_size_distinguish_native_and_packed
-:description: The DPI reports byte size and pointer access only for an array in C layout
+:description: DPI whole-array addresses and byte counts agree with the element addresses when pointer access is available, and packed elements retain four-state values
 :tags: ch35
 :type: simulation
-:lrm: 1800-2023 35.3.2 I.3 H.7.3
+:lrm: 1800-2023 35.3.2 I.3 H.7.3 H.12.3 H.12.4
 :oracle: spec
 :spec_check: ai
 :fourstate: yes

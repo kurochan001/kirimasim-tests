@@ -9,7 +9,6 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.expected
-:expected_stderr_regex: (?m)^refused force=1 release=1 disable=1$
 :vpi_c: @test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.c
 */
 `timescale 1ns/1ns

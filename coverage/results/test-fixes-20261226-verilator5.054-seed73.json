@@ -1,0 +1,38 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed.sv:23:17: Unsupported LHS tristate construct: ARRAYSEL",
+   "inputs_sha256": "70742fd6603f1f8087ccc8171c03720a17f8d5ff95c967fd5df75c05ad982c76"
+  },
+  "ch37/test_vpi_property_instance_links": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_property_instance_links.sv:27:27: syntax error, unexpected '@', expecting IDENTIFIER-for-type",
+   "inputs_sha256": "286551f61bbb2c2eae6a8663b64ebccd4d5f2315690a5d1833a5072659810b7a"
+  },
+  "ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags.sv:19:8: Unsupported or unknown PLI call: '$vt_bad_bulk_flags'",
+   "inputs_sha256": "f1017063c5692881b9642d1052a9da3322c3d08774bde92cabe35b184a54c9d5"
+  },
+  "ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.sv:19:8: Unsupported or unknown PLI call: '$vt_bad_bulk_formats'",
+   "inputs_sha256": "38560fc4dd8c409d6735cd113d9956811f5c44e38563bfe93968847958d61a55"
+  },
+  "ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits.sv:25:8: Unsupported or unknown PLI call: '$vt_select_callback_setup'",
+   "inputs_sha256": "1375d82647dc145b23e274cca12230aded9d6d0bd6a4480a6e67fc173ef402dd"
+  }
+ },
+ "generated_at": "2026-12-25T17:15:05.461977+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

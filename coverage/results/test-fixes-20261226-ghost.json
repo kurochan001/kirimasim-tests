@@ -1,0 +1,35 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 4a50bec71229",
+ "tests": {
+  "ch35/test_dpi_open_array_pointer_and_size_distinguish_native_and_packed": {
+   "status": "pass",
+   "inputs_sha256": "70742fd6603f1f8087ccc8171c03720a17f8d5ff95c967fd5df75c05ad982c76"
+  },
+  "ch37/test_vpi_property_instance_links": {
+   "status": "pass",
+   "inputs_sha256": "286551f61bbb2c2eae6a8663b64ebccd4d5f2315690a5d1833a5072659810b7a"
+  },
+  "ch38/test_vpi_bulk_array_rejects_delay_and_unknown_flags": {
+   "status": "pass",
+   "inputs_sha256": "f1017063c5692881b9642d1052a9da3322c3d08774bde92cabe35b184a54c9d5"
+  },
+  "ch38/test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats": {
+   "status": "pass",
+   "inputs_sha256": "38560fc4dd8c409d6735cd113d9956811f5c44e38563bfe93968847958d61a55"
+  },
+  "ch38/test_vpi_refuses_force_release_disable_callbacks_on_variable_bits": {
+   "status": "pass",
+   "inputs_sha256": "1375d82647dc145b23e274cca12230aded9d6d0bd6a4480a6e67fc173ef402dd"
+  }
+ },
+ "generated_at": "2026-12-25T17:15:04.988287+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "binary_sha256": "4a50bec712291ab8dbb4a87222a6d0bee740b7cdd9c71680074bc34749b30cf3",
+  "profile_sha256": "3ce397ed5acdbcd40125e3062a8dae5f4fd66facbda704a4697bfa48c1d67a7f",
+  "negative_timing_qualified": false
+ }
+}

@@ -10,7 +10,6 @@
 :nondeterministic: no
 :vpi_c: @vpi_bulk_array_invalid_options.c
 :expected_stdout: @test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats.expected
-:expected_stderr_regex: (?m)^string get vpi-error=1$\nshortreal get vpi-error=1$\nstring put vpi-error=1$
 */
 `timescale 1ns/1ns
 module test_vpi_bulk_array_rejects_unsupported_and_inconsistent_formats;
