@@ -4,7 +4,7 @@
 
 [English](ch9.md) / [日本語](ch9.ja.md)
 
-[All chapters](README.md). 775 tests, 513 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 777 tests, 513 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -152,6 +152,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_illegal_statement_label_before_join_none`](../../tests/ch9/test_illegal_statement_label_before_join_none.sv) | a statement label cannot be placed before join_none, which is not a statement | 9.3.5 | Verilator 5.052 | illegal design |
 | [`test_statement_labels_name_blocks`](../../tests/ch9/test_statement_labels_name_blocks.sv) | a label before begin or fork names the block like a block name after the keyword, a label on a for loop with a declared variable or on a foreach loop names the loop's implicit block, and a label on another statement wraps it in a named block; each can be referenced and disabled by that name | 9.3.5 9.3.4 9.6.2 | standard only ||
 | [`test_a6_5_event_trigger_forms`](../../tests/ch9/test_a6_5_event_trigger_forms.sv) | A blocking event trigger fires the event now and a nonblocking one with a delay fires it that many time units later, so the process waiting for the event records the time 1, 5 and 11 | 9.4 15.5.2 15.5.3 A.6.5 | standard only ||
+| [`test_delay_control_followed_by_delay_control`](../../tests/ch9/test_delay_control_followed_by_delay_control.sv) | A delay control with a parameter, a variable or a parenthesized expression can be followed by another timing control in the same statement | 9.4 9.4.1 | Icarus Verilog 13.0 ||
 | [`test_illegal_comma_event_expression_positional_actual`](../../tests/ch9/test_illegal_comma_event_expression_positional_actual.sv) | an event expression with comma-separated parts passed as a positional actual argument needs parentheses around it | 9.4 16.8.2 | standard only | illegal design |
 | [`test_syntax_star_event_controls`](../../tests/ch9/test_syntax_star_event_controls.sv) | "@*" and "@(*)" wait for every signal their statement reads and run the statement when one of them changes, with the value it reads | 9.4 9.4.2 A.6.5 | Icarus Verilog 13.0 ||
 | [`test_syntax_timing_control_and_event_expressions`](../../tests/ch9/test_syntax_timing_control_and_event_expressions.sv) | Delay, event and repeated event controls of A.6.5 precede a statement, and the event expression forms with edges, iff, or, comma, parentheses and a package or hierarchical identifier each wake at their own event | 9.4 9.4.1 9.4.2 9.4.3 A.6.5 A.6.4 | Verilator 5.052 ||
@@ -237,6 +238,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_disable_stmt_edge_cases`](../../tests/ch9/test_disable_stmt_edge_cases.sv) | Test: Disable statement edge cases | 9.6.2 | Icarus Verilog 13.0 ||
 | [`test_disable_task_from_another_process`](../../tests/ch9/test_disable_task_from_another_process.sv) | disable with a task's name ends every running activation of the task, and each caller resumes after its call | 9.6.2 | Icarus Verilog 13.0 ||
 | [`test_disable_task_unspecified_effects`](../../tests/ch9/test_disable_task_unspecified_effects.sv) | Observe output arguments and pending assignments when a task is disabled | 9.6.2 | Icarus Verilog 13.0 ||
+| [`test_disable_task_waiting_for_mailbox_semaphore_process`](../../tests/ch9/test_disable_task_waiting_for_mailbox_semaphore_process.sv) | disable ends a task that is blocked in mailbox get, semaphore get or process await, its caller goes on, and a later message or key is not taken by the ended task | 9.6.2 15.3.3 15.4.5 9.7 | Verilator 5.054 ||
 | [`test_disable_wait`](../../tests/ch9/test_disable_wait.sv) | Process Control | 9.6.2 9.4.3 | Icarus Verilog 13.0 ||
 | [`test_function_disable_caller_observation`](../../tests/ch9/test_function_disable_caller_observation.sv) | A function can disable its own block and observe a caller disable in separate builds | 9.6.2 | Icarus Verilog 13.0 ||
 | [`test_illegal_disable_function`](../../tests/ch9/test_illegal_disable_function.sv) | a function cannot be disabled, while a named block inside a function and a task disabling itself can | 9.6.2 | Icarus Verilog 13.0 | illegal design |

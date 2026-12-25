@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[All chapters](README.md). 1881 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 1883 tests, 1213 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -84,6 +84,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_net_wor`](../../tests/ch6/test_net_wor.sv) | Wor net type (wired-OR) | 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_udn_resolution`](../../tests/ch6/test_udn_resolution.sv) | Test: UDN (User-Defined Net) Resolution Functions | 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_wand_edge_cases`](../../tests/ch6/test_wand_edge_cases.sv) | wand nets resolving two drivers | 6.6.3 | Icarus Verilog 13.0 | x/z |
+| [`test_wired_net_arrays_through_inout_ports`](../../tests/ch6/test_wired_net_arrays_through_inout_ports.sv) | Each element of a wand or wor array is resolved with the drivers on both sides of an inout array port, and both sides read the same value | 6.6.3 7.4.2 23.3.3.7 | standard only ||
 | [`test_wired_net_resolution_tables`](../../tests/ch6/test_wired_net_resolution_tables.sv) | Two equal-strength drivers on wand, triand, wor and trior nets resolve by the wired-AND and wired-OR tables for all 16 pairs of 0, 1, x and z | 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_wor_edge_cases`](../../tests/ch6/test_wor_edge_cases.sv) | wor nets resolving two drivers | 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_trireg_driven_capacitive_states_and_decay`](../../tests/ch6/test_trireg_driven_capacitive_states_and_decay.sv) | A trireg takes the value and drive strength of its drivers while one drives 0, 1 or x, keeps that value at its charge strength when all turn off, loses a stored value to x after the charge decay time of its third delay, restarts that time when driven again, and keeps it without a decay time | 6.6.4 6.6.4.2 6.3.2.1 6.6 6.7 28.15.2 28.16.2 28.16.2.1 21.2.1.4 | standard only | x/z |
@@ -378,6 +379,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_typedef_types_edge_cases`](../../tests/ch6/test_typedef_types_edge_cases.sv) | typedef of vectors, packed arrays and int unsigned, with casts | 6.18 | Icarus Verilog 13.0 ||
 | [`test_cast_enum`](../../tests/ch6/test_cast_enum.sv) | Test: Enum type casting | 6.19 6.19.5 6.24.1 | Icarus Verilog 13.0 ||
 | [`test_enum_base_type_forms_and_int_default`](../../tests/ch6/test_enum_base_type_forms_and_int_default.sv) | an enum without a base type is an int enum, and the base type can be an integer atom type with signing, an integer vector type with signing and a packed dimension, or a type name of either | 6.19 6.11 | Icarus Verilog 13.0 | x/z |
+| [`test_enum_base_type_range_selects`](../../tests/ch6/test_enum_base_type_range_selects.sv) | Selects of an enumeration variable use the range that its base type declares, for a range that does not end at 0 and for an ascending range | 6.19 11.5.1 20.7 | Icarus Verilog 13.0 ||
 | [`test_enum_base_type_typedef_names`](../../tests/ch6/test_enum_base_type_typedef_names.sv) | The base type of an enumeration can be a type name that denotes an integer atom type, without a packed dimension, or an integer vector type, with one; the enumeration then has the width and signedness of that type | 6.19 A.2.2.1 A.10 | Icarus Verilog 13.0 ||
 | [`test_enum_basic`](../../tests/ch6/test_enum_basic.sv) | Enum Basic Tests | 6.19 | Icarus Verilog 13.0 ||
 | [`test_enum_basic_edge_cases`](../../tests/ch6/test_enum_basic_edge_cases.sv) | Enum basic edge cases | 6.19 | Icarus Verilog 13.0 ||

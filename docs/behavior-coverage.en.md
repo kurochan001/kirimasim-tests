@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.01%, and execution coverage across all environments is 89.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.15%, and execution coverage across all environments is 89.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -93,6 +93,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `external-regressions-20261225-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T13:32:20.425047+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
+- `external-regressions-20261225-kirimasim-87178d30.json`: `kirimasim 0.7.3 (commit 87178d30c5f9), built with GNU 13.3.0` / `2026-12-25T13:34:21.347673+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
+- `external-regressions-20261225-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:27.497488+00:00` / 22/12332 execution checked; 0 entries refer to older inputs.
+- `external-regressions-20261225-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:33.493502+00:00` / 22/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-kirimasim-9559fb63.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
@@ -7997,6 +8001,7 @@ Acceptance criterion: wand/triand provide wired-AND resolution with a driving 0 
 Normative role: `definition`.
 
 - [test_wired_net_resolution_tables.sv](../tests/ch6/test_wired_net_resolution_tables.sv): Put a driver of the same strength as 2 in wand/triand, and make sure that the other becomes wand = 0 triand = 0 in all 7 groups of 0 (00,01,0x , 0z , 10 , x0 , z0) and not 0 in groups that do not contain 0 (e.g. '11 wand=1' , '1x wand=x' , 'zz wand=z'). Distinguishing observation: wired- AND is replaced by the normal wire solution, which is x in '01' / '10', x in '0x' / 'x0', and not wand = 0. If the implementation returns 0 for groups other than 0, the rows '11' / 'zz' will change.
+- [test_wired_net_arrays_through_inout_ports.sv](../tests/ch6/test_wired_net_arrays_through_inout_ports.sv): Elements of a wand array and of a wor array have one driver on each side of an inout array port, and both sides read the wired result.
 
 ### SV2023-6.6.3-EXTRACT-WIRED-OR
 
@@ -15237,6 +15242,7 @@ Acceptance criterion: A signed/unsigned cast behaves as assignment to one packed
 Normative role: `mandatory`.
 
 - The result equivalence rule of [test_signed_system_cast_shape_and_value.sv](../tests/ch11/test_signed_system_cast_shape_and_value.sv): NOTE is used with $signed / $unsigned and signing cast. The results are compared with the width maintenance of the $bits = 8/65, one packed dimension/\[ 7:0 \] bounds, and marker concat values of the same, and are not hidden by destination assignment.
+- [test_constraint_signed_cast_of_mixed_sum.sv](../tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv): All solutions of a constraint on the signed cast of a mixed sum have the top bit of the self-determined unsigned sum set.
 
 ### SV2023-6.24.1-EXTRACT-SIZE-CAST-POSITIVE
 
@@ -18786,6 +18792,7 @@ A missing associative entry returns its explicitly specified default.
 Acceptance criterion: Reading absent returns -7 rather than an implicit integer default.
 
 - [test_assoc_string_empty_and_reverse_order.sv](../tests/ch7/test_assoc_string_empty_and_reverse_order.sv): Reading absent returns -7 rather than an implicit integer default.
+- [test_associative_array_default_aggregate_pattern.sv](../tests/ch7/test_associative_array_default_aggregate_pattern.sv): Reads of missing keys return a default written as an assignment pattern for a structure and for a fixed-size array, and create no entry.
 
 ### SV2023-7.10-EXTRACT-POSITIVE-QUEUE-BOUND
 
@@ -19935,6 +19942,7 @@ Acceptance criterion: sort() reorders elements in ascending order of the with ex
 Normative role: `mandatory`.
 
 - [test_array_ordering_methods_with_and_iterator.sv](../tests/ch7/test_array_ordering_methods_with_and_iterator.sv): Dynamic array a ={ 25,13,7,4 } in a.sort (x) with (x % 10 ) in ascending order of 1 digits 13 4 25 7; queue b ={ 3 , -1,2 } in b.sort () in ascending value order -1 2 3; fixed array f \[ 1:4 \] in f \[ 1 \] = 1 … f \[ 4 \] = 8; string queue s in order of value apple fig pear and s.sort (w) with (w.len ()) in length order fig pear apple, and after shuffle in sh.sort () in 1.. Shows the return to 8. Distinguishing observation: In the incorrect implementation that ignores the with expression and aligns by element values, a is 4 7 13 25, and the row in length order is in value order. An incorrect implementation that compares int as unsigned (Verilator 5.052) makes 'b.sort(): -1 2 3' become 2 3 -1; an implementation with incorrect fixed-array range order changes the f \[ 1 \] = 1 line.
+- [test_ordering_methods_on_one_row.sv](../tests/ch7/test_ordering_methods_on_one_row.sv): Sorting one row of a two-dimensional array and one queue of an array of queues changes the order in that row only.
 
 ### SV2023-7.12.2-EXTRACT-SORT-RELATIONAL
 
@@ -24471,6 +24479,7 @@ Normative role: `mandatory`.
 
 - [test_assign_delay_edge_cases.sv](../tests/ch9/test_assign_delay_edge_cases.sv): The first checked #3 statement advances time by3; the subsequent #1/#2/#3 sequence checks total elapsed6 and final data3. Repeated delays also check5 and8 elapsed units, proving delays relative to preceding execution rather than absolute times. The #0 subcase is not used to claim inactive-queue ordering.
 - [test_integral_delays_preserve_single_ticks_beyond_double_integer_precision.sv](../tests/ch9/test_integral_delays_preserve_single_ticks_beyond_double_integer_precision.sv): Compare times reached by consecutive unit delays with two direct delays from the start near the same representational boundary.
+- [test_delay_control_followed_by_delay_control.sv](../tests/ch9/test_delay_control_followed_by_delay_control.sv): A delay control whose value is a number, a parameter, a variable or a parenthesized expression is followed by another delay or event control, and the waits add up.
 
 ### SV2023-9.4.1-EXTRACT-SPECPARAM-DELAY-SDF
 
@@ -26008,6 +26017,8 @@ Normative role: `mandatory`.
 - [test_contassign_system_function_operand.sv](../tests/ch10/test_contassign_system_function_operand.sv): Changes p from unknown through10,01,11 and compares signed/unsigned extension, countones and isunknown outputs, demonstrating automatic whole-RHS reevaluation through system functions.
 - [test_continuous_assign.sv](../tests/ch10/test_continuous_assign.sv): Observed arithmetic updates under changed a/b and a separately changed mux selector require whole-expression reevaluation.
 - [test_assign_statements.sv](../tests/ch10/test_assign_statements.sv): The complete expected stdout observes add results30,70 and four loop-dependent results00/18/30/48. Fixed PASS labels alone are not credited.
+- [test_continuous_assignment_to_package_variables.sv](../tests/ch10/test_continuous_assignment_to_package_variables.sv): Continuous assignments to a whole package variable and to its elements, bits and members follow a change of the operand.
+- [test_continuous_assignment_of_class_handle.sv](../tests/ch10/test_continuous_assignment_of_class_handle.sv): A continuous assignment of a class handle and a pair of ports of the class type take the new handle each time the source variable changes.
 
 ### SV2023-10.3.2-EXTRACT-VARIABLE-DECLARED-FIRST
 
@@ -26446,6 +26457,7 @@ Normative role: `definition`.
 - [test_nba_interface_array_element.sv](../tests/ch10/test_nba_interface_array_element.sv): Checks NBA assignment syntax to constant/variable indexed interface arrays in two instances and from an enclosing module, with explicit independent expected values.
 - [test_nba_part_select.sv](../tests/ch10/test_nba_part_select.sv): Checks disjoint packed-part NBA destinations, including selects inside unpacked elements; unaffected bits and merged44332211 are observed.
 - [test_assignment_forms.sv](../tests/ch7/test_assignment_forms.sv): Checks simple, static array, packed member and computed-index NBA forms; actual post-update values are compared, without claiming unobserved selector reevaluation timing.
+- [test_nonblocking_assignment_to_assignment_pattern.sv](../tests/ch10/test_nonblocking_assignment_to_assignment_pattern.sv): The target of nonblocking assignments is an assignment pattern of two variables, with and without a type, and the assignments use the old values.
 
 ### SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE
 
@@ -26578,6 +26590,7 @@ Normative role: `mandatory`.
 - [test_sched_nonblocking_overrides_later_blocking.sv](../tests/ch4/test_sched_nonblocking_overrides_later_blocking.sv): The later blocking write2 is visible immediately, then the previously scheduled NBA1 overwrites it after the active work.
 - [test_intra_assignment_delay_nba_concatenation.sv](../tests/ch10/test_intra_assignment_delay_nba_concatenation.sv): Delayed scalar and concatenated targets retain their old values in Active and after #0 at the update time2, then contain the expected split values at3.
 - [test_nba_intra_assignment_event_control.sv](../tests/ch10/test_nba_intra_assignment_event_control.sv): The scheduling process continues at0, before the posedge10; RHS changes3-to4 immediately afterward, but the deferred update stores3 after the event.
+- [test_nonblocking_assignment_copies_class_handle.sv](../tests/ch10/test_nonblocking_assignment_copies_class_handle.sv): Handles assigned with nonblocking assignments to a variable, a property and an array element are still null in the same step and later refer to the assigned object.
 
 ### SV2023-10.5-EXTRACT-INITIALIZATION-NOT-DRIVER
 
@@ -26746,6 +26759,7 @@ Acceptance criterion: A variable force overrides procedural, continuous and proc
 Normative role: `mandatory`.
 
 - [test_procedural_continuous_assign.sv](../tests/imported/ch10/test_procedural_continuous_assign.sv): a procedure-only variable v, a sequence-driven variable cv, and a variable in the procedure assign forced to av, ignoring the procedure writing to v and the changes in src, so that ed→a9/aa is preserved, and cv returns to sequence-driven 57 after release. Distinguishing observation: In an implementation that does not force overwrite of a continuous assignments, `initial driven var forced` remains as 13 or `initial driven var settled` does not return to 57, in an implementation that does Not overwrite the procedure assign, `initial assign forced aa` and `follows` do not become aa, and in an implementation that doesn't stop the procedure assignment, `initial var written` becomes 78.
+- [test_force_package_variable_and_rooted_names.sv](../tests/ch10/test_force_package_variable_and_rooted_names.sv): A forced package variable and a variable forced through a name from the root ignore procedural writes until the release, and a later write is seen by a waiting process.
 
 ### SV2023-10.6.2-EXTRACT-NO-FORCE-MIXED-DRIVEN-VARIABLE
 
@@ -26807,6 +26821,7 @@ Acceptance criterion: After release, a variable without an active continuous/pro
 Normative role: `mandatory`.
 
 - [test_force_edge_cases.sv](../tests/ch10/test_force_edge_cases.sv): sig has no active continuous/procedural-assign driver. A conflicting write0 while forced is ignored; release must retain1. bus similarly retains55, and later ordinary writes restore sig1/busff. Unguarded labels alone are not the evidence; their printed values are checked by the external oracle.
+- [test_force_release_through_virtual_interface.sv](../tests/ch10/test_force_release_through_virtual_interface.sv): A variable of an interface instance is forced and released through a virtual interface, keeps the forced value after the release and takes the next write.
 
 ### SV2023-10.7-EXTRACT-DETERMINE-SIZES
 
@@ -27721,6 +27736,7 @@ Acceptance criterion: An alias declares multiple names for the same physical net
 Normative role: `definition`.
 
 - [test_alias_bidirectional_shared_drivers.sv](../tests/ch10/test_alias_bidirectional_shared_drivers.sv): for whole-net aliases (a=b, c=d, e=f, g=h), display that drivers on both names resolve as 1 net and both names show the same value and strength (St0 / St0, We1 / We1, HiZ/HiZ); for partial-bit alias w \[ 5:2 \] = n, driving w \[ 7:4 \] appears at n \[ 3:2 \], driving n \[ 1:0 \] appears at w \[ 3:2 \], and unconnected w \[ 1:0 \] becomes z (w = 101011zz n = 1011). Distinguishing observation: In the implementation that copies a different name as a different net, the drive of one side does not appear on the other side, and one of a/b or c/d becomes a weak value or z. Incorrect bit mapping for a part-select alias, such as binding to w \[ 3:0 \] or reversing bit order, changes the values to w = 1010xx 11 or n = 0111, changing line 5. \[ 1:0 \] is not z if it is linked to the unlinked bit.
+- [test_net_alias_of_array_element.sv](../tests/ch10/test_net_alias_of_array_element.sv): A net aliased to one element of a net array has the value of that element whichever of the two names is driven.
 
 ### SV2023-10.11-EXTRACT-ALIAS-PLACEMENT
 
@@ -32053,6 +32069,7 @@ Acceptance criterion: An unpacked array set member is recursively traversed down
 Normative role: `mandatory`.
 
 - [test_inside_nested_unpacked_arrays.sv](../tests/ch11/test_inside_nested_unpacked_arrays.sv): Place a dynamic array a, a 2-dimensional fixed array grid, and a queue of arrays q in the set inside, and compare the 2th element of each inner array, 13 , 9 , 11, with 1, and the nowhere element, 5, with 0, for {a, q, grid}. Distinguishing observation: If the incorrect implementation is to compare the inner array as a single value without expanding the array of the set to the 1 segments (or to look only at the topmost element), 13, 9, 11 are not found, '13 inside {a}: 1' is 0 etc. If we treat '5 inside {a, q, grid}: 0' as 1 without expanding it, it will always match.
+- [test_inside_associative_array_values.sv](../tests/ch11/test_inside_associative_array_values.sv): An associative array in the set of inside contributes its element values, not its keys, also after an entry is deleted and another one is added.
 
 ### SV2023-11.4.14-EXTRACT-DYNAMIC-STREAM-RESIZE
 
@@ -32674,6 +32691,7 @@ Acceptance criterion: A selected numeric index identifies the bit according to t
 Normative role: `mandatory`.
 
 - [test_vector_select_declared_bounds_direction_and_invalid.sv](../tests/ch11/test_vector_select_declared_bounds_direction_and_invalid.sv): Indicates that up \[ 2 \] (left end) and up \[ 9 \] (right end) of logic \[ 2:9 \] up = 8'b1000_0001 are 1 1, dn \[ 8 \] (right end) is 1 and dn \[ 15 \] (left end) is 0 of logic \[ 15:8 \] dn = 8'b0000_0001. Distinguishing observation: In the incorrect implementation that treats the index as the position at the beginning of 0 (the right end of 0) rather than the declaration range, up \[ 2 \] is 0 of bit2, up \[ 9 \] is out of range x, dn \[ 8 \] /dn \[ 15 \] is out of range, and the implementation that ignores the direction of the declaration replaces up \[ 2 \] /up \[ 9 \] with the left and right (the same value 1 so distinguished by the dn line).
+- [test_enum_base_type_range_selects.sv](../tests/ch6/test_enum_base_type_range_selects.sv): Bits and parts of enumeration variables with a descending base range above zero and an ascending base range are read by their declared indices.
 
 ### SV2023-11.5.1-EXTRACT-INDEXED-DIRECTION
 
@@ -33140,6 +33158,7 @@ Normative role: `mandatory`.
 - [test_gen_width_carry_03.sv](../tests/gen/ch11/test_gen_width_carry_03.sv): The addition inside (a+b)\>\>1 must use the wider destination context before shifting; expected output distinguishes lost carry or premature signed-width truncation. Full four-case stimulus/output reviewed, not just generated labels.
 - [test_gen_width_carry_07.sv](../tests/gen/ch11/test_gen_width_carry_07.sv): The addition inside (a+b)\>\>1 must use the wider destination context before shifting; expected output distinguishes lost carry or premature signed-width truncation. Full four-case stimulus/output reviewed, not just generated labels.
 - [test_gen_width_carry_08.sv](../tests/gen/ch11/test_gen_width_carry_08.sv): The addition inside (a+b)\>\>1 must use the wider destination context before shifting; expected output distinguishes lost carry or premature signed-width truncation. Full four-case stimulus/output reviewed, not just generated labels.
+- [test_constraint_sum_wraps_at_expression_width.sv](../tests/ch18/test_constraint_sum_wraps_at_expression_width.sv): The same sum has a solution only through a lost carry when it is compared with a narrow constant and none when it is compared with a wide one.
 
 ### SV2023-11.7-EXTRACT-SIGNED-SYSTEM-CAST
 
@@ -35059,6 +35078,7 @@ Acceptance criterion: Foreach maps dimension numbers by 20.7 and nests lower-num
 Normative role: `mandatory`.
 
 - [test_comb_foreach_3d_break.sv](../tests/ch12/test_comb_foreach_3d_break.sv): Early termination exposes which index changes fastest: the first matching value is at \[1\]\[2\], while reversing the dimension nesting would find \[2\]\[1\]. Other 2D/3D break counts reinforce the required order.
+- [test_foreach_two_dimensions_with_delay.sv](../tests/ch12/test_foreach_two_dimensions_with_delay.sv): A foreach loop whose body contains a delay visits all elements of a dynamic array with rows of different sizes and of an array with a packed dimension, in order.
 
 ### SV2023-12.7.3-EXTRACT-FOREACH-INDEX-COUNT
 
@@ -36762,6 +36782,7 @@ Normative role: `mandatory`.
 
 - [test_default_argument_declaring_scope.sv](../tests/ch13/test_default_argument_declaring_scope.sv): A caller variable a100 shadows the owner identifier. Class/modeled-module defaults read their owner7/8, explicit2 bypasses the default, and a later owner change9 is reevaluated on the next call.
 - [test_time_literal_default_and_actual_use_their_own_scope_units.sv](../tests/ch5/test_time_literal_default_and_actual_use_their_own_scope_units.sv): Omit the argument in two callers with different units. Compare the declaration-scope value against explicit actuals written at both call sites.
+- [test_sample_default_argument_calls_function.sv](../tests/ch19/test_sample_default_argument_calls_function.sv): The default of a sample argument calls a function of the module at each call that omits the argument and not at the call that gives it.
 
 ### SV2023-13.5.3-EXTRACT-OMITTED-DEFAULT-INSERTED
 
@@ -37690,6 +37711,7 @@ Acceptance criterion: A synchronous drive uses clockvar-with-select \<= optional
 Normative role: `definition`.
 
 - [test_syntax_clocking_drive_forms.sv](../tests/ch14/test_syntax_clocking_drive_forms.sv): for output d of default clocking cb, execute cb.d \<= ##1 2, cb.d \<= ##(2) 3, cb.d \<= ##N 4, cb.d \<= ##(N + 1) 5, and finally cb.d \<= 1'b1 as procedural statements, covering no cycle delay and integer, identifier, and parenthesized-expression ## forms. d remains 0 at 21, 2/3/4/5 at 61/101/141/181, and 1 at 421, and each drive is observed to mature at the clocking event after the specified cycle. Distinguishing observation: In implementations that do not treat the identifier of ## or the parentheses as constants, the values of 141 and 181 are offset. In the implementation that treats the drive as an instantaneous input, the delay drive of 21 is not d = 0, and the delay drive of421 is also seen instantaneously. d is declared in logic \[ 2:0 \], and each drive value from 0 to 5 is distinguished without loss by the cutoff of 10.7.
+- [test_synchronous_drive_cycle_delay_to_select.sv](../tests/ch14/test_synchronous_drive_cycle_delay_to_select.sv): Synchronous drives with a cycle delay to one bit and to a part of a clockvar mature in the requested cycles and change only the selected bits.
 
 ### SV2023-14.16-EXTRACT-CURRENT-RE-NBA
 
@@ -39698,6 +39720,7 @@ Acceptance criterion: Other expression sampled values are computed recursively f
 Normative role: `mandatory`.
 
 - [test_sampled_value_time_zero_defaults.sv](../tests/ch16/test_sampled_value_time_zero_defaults.sv): scaled(v) returns v* 10 + k, where k is read from within the function rather than from an argument. In the tick with clk raised from a = 13 , k = 3 at 10, the calculation of the sample value is compared to the sample value of a at 9 at the time of evaluation, and the function is called at k = 3 to scaled(a)=93, a+d is 9 + 2 = 11 ( t = 10 fail: … a+ d = 11 scaled(a) = 93 ), and at 20 it is 13 * 10 + 3 = 133. At 0 the default value is a = 5 and at k = 2 the current value is 52. Distinguishing observation: In the incorrect implementation where the function is called with the current value of the arguments instead of the sample value, t = 10 is scaled(a)=133, and in the incorrect implementations where the whole function call is evaluated with Preponed, k in the function is also old, and t = 10 is 92 and t = 0 is 51. In the incorrect implementation of the complex equation with the present value, a+ d = 15.
+- [test_pure_dpi_function_in_assertion_expression.sv](../tests/ch16/test_pure_dpi_function_in_assertion_expression.sv): A pure imported function in cover and assert properties is called with sampled argument values and agrees with an equal function of the module.
 
 ### SV2023-16.5.1-EXTRACT-CONST-CURRENT
 
@@ -40040,6 +40063,7 @@ Acceptance criterion: Boolean expressions in sequences/properties use sampled va
 Normative role: `mandatory`.
 
 - [test_assertion_observed_region_values.sv](../tests/ch16/test_assertion_observed_region_values.sv): x is 10 at NBA at 1 at 20 at NBA at 0 and tick 10/20/30/40 is the sample value at 0,1,0,0 and the current value at the time of Observed is 1,0,0,0. The property expression a_smp ( x == 0 ) is passes 10 30 40, failures 20, and the sequence expression c_seq ( x == 0 ## 1 x == 1 ) is matches 20. The clocking event posedge clk iff g uses the current value g to ticks 30. Distinguishing observation: In the incorrect implementation of using the current value in the Boolean expression of a sequence/property, a_smp fails at 10, 20 succeeds, and c_seq does not match. In the incorrect implementation, which applies the sample value to the expression of the clocking event, the tick of a_clk is 40 instead of 30.
+- [test_sampled_operands_of_inside_equivalence_and_queries.sv](../tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv): Assertions that read changing variables through a set membership, a logical equivalence, a replication and an array query function see only sampled values.
 
 ### SV2023-16.6-EXTRACT-SIDE-EFFECTS
 
@@ -42225,6 +42249,8 @@ Acceptance criterion: A task, task method, void function, void-function method o
 Normative role: `permission`.
 
 - [test_sequence_attached_call_kinds_order_region.sv](../tests/ch16/test_sequence_attached_call_kinds_order_region.sv): a ## \[ 1:2 \] b, followed by a comma separator in parentheses, with the void function f_void, task t_task, void function method h.fm, task method h.tm, system task $display, and compare the output of all 5 types of lines (function 1 / task, nba = 3 / function method 2 / task method 3 / system task) at endpoints 25 and 35 respectively. Distinguishing observation: Incorrect implementation that does not accept any type of subroutine call as a reference item will result in compilation failure, and incorrect implementation that doesn't execute the call will result in the line of that type missing.
+- [test_sequence_match_item_queue_method.sv](../tests/ch16/test_sequence_match_item_queue_method.sv): The void method that appends to a queue is attached to two sequences and stores the sampled value of its argument at each match.
+- [test_sequence_match_item_sampled_arguments.sv](../tests/ch16/test_sequence_match_item_sampled_arguments.sv): A task, a void function and a system task attached to sequences receive the values that their arguments had before the clock edge that changes them.
 
 ### SV2023-16.11-EXTRACT-AUTOMATIC-ARGUMENT
 
@@ -46958,6 +46984,8 @@ Acceptance criterion: Except specified exceptions, a constraint solver shall fin
 Normative role: `mandatory`.
 
 - [test_rand_enum_solver_finds_solution.sv](../tests/ch18/test_rand_enum_solver_finds_solution.sv): obtain the unique factorization solution 23 * 29 with width explicitly set to 16bit, succeeding 100 times.
+- [test_constraint_inside_mixed_signedness.sv](../tests/ch18/test_constraint_inside_mixed_signedness.sv): The only solution of a membership constraint between a signed member and an unsigned constant is negative, and the solver finds it.
+- [test_constraint_inside_state_variables.sv](../tests/ch18/test_constraint_inside_state_variables.sv): Membership sets that name a state variable, an expression of it and a queue offer their current values, so the single remaining solution is found, and the call fails when none remains.
 
 ### SV2023-18.3-EXTRACT-SOLVER-CAPABILITY
 
@@ -47704,6 +47732,7 @@ Acceptance criterion: Values omitted from a distribution, or with total accumula
 Normative role: `mandatory`.
 
 - The [test_dist_zero_weight.sv](../tests/ch18/test_dist_zero_weight.sv):4 bit v is randomized 300 times with v dist { 0 := 0 , \[ 1:3 \] := 2 , \[ 8:9 \] :/ 3 , 15 :/ 0 }. The values not in the distribution (4.. 7 , 10 .. The number of times that 14) and the number of times that the values of total weight 0 (0 and 15) are given are counted, and 'values outside the list: 0, values of weight zero: 0' is expected. Distinguishing observation: In an incorrect implementation that does not impose dist as a set constraint, but only as a weighting specification, 4.. 7 , 10 .. 14 can be chosen, and the probability that 300 will not come out 1 times is negligibly small, so outside is positive. In the incorrect implementation that does not exclude weight 0 (which is treated as inside), 0 and 15 are every time with a probability of about 2/7, and zero_weight is positive.
+- [test_dist_on_associative_array_element.sv](../tests/ch18/test_dist_on_associative_array_element.sv): A distribution on one element of an associative array gives this element only listed values of positive weight, and other elements all values.
 
 ### SV2023-18.5.3-EXTRACT-INSIDE-DIST
 
@@ -47812,6 +47841,7 @@ Acceptance criterion: Distribution weights are integral expressions interpreted 
 Normative role: `definition`.
 
 - [test_dist_weight_ratios.sv](../tests/ch18/test_dist_weight_ratios.sv): v dist { 0 := w, 1 := 1 } with int w = -2 as weight { 1 is not found 1 times in 600 } and v dist { 4 , 5 := 1 } with no weight { 4 and 5 are found 240 }.. The result is 360. Distinguishing observation: In an implementation that interprets -2 as a smaller weight with a weight notation, 1 appears, and in an implementation that leaves the weightless items except for := 1, the number of 4 and 5 is diverged.
+- [test_dist_negative_weight_is_unsigned.sv](../tests/ch18/test_dist_negative_weight_is_unsigned.sv): Items whose weight is a negative literal, a negative weight of a range or a negative variable dominate items of small positive weight.
 
 ### SV2023-18.5.3-EXTRACT-WHOLE-RANGE-WEIGHT
 
@@ -47946,6 +47976,7 @@ Acceptance criterion: The condition-selected constraint set must hold; sets may 
 Normative role: `definition`.
 
 - [test_constraint_if_else_equivalence.sv](../tests/ch18/test_constraint_if_else_equivalence.sv): mode selects len \< 2 with other == 1 and !mode selects len \> 4 with other == 0, so the seven legal combinations make mode 1 in two of seven of 1400 calls (340 to 460); len == 1 forces mode 1 and len == 8 forces mode 0 Distinguishing observation: a tool that chose the branch with equal probability would make mode 1 about 700 times; a tool that did not let len constrain mode would fail the calls with len == 1 or 8; a tool that did not group the set would not force other
+- [test_inline_constraint_if_on_caller_variables.sv](../tests/ch18/test_inline_constraint_if_on_caller_variables.sv): With a condition on an argument of the calling task, the first constraint set holds in one call and the constraint set of else in the other.
 
 ### SV2023-18.5.6-EXTRACT-NEAREST-ELSE
 
@@ -47970,6 +48001,7 @@ Acceptance criterion: Foreach loop variables map to array dimensions according t
 Normative role: `mandatory`.
 
 - [test_foreach_dynamic_multidim_constraint.sv](../tests/ch18/test_foreach_dynamic_multidim_constraint.sv): A constraint using the index of declaration m \[ 3:1 \] \[ 2 \] compares the real values of all 6 elements with the corresponding indexes. The mapping of each dimension is distinguished by descending/ascending order.
+- [test_rand_two_dimensional_array_of_structures.sv](../tests/ch18/test_rand_two_dimensional_array_of_structures.sv): The random members of structures in a two-dimensional array are solved under a foreach constraint, and the other members keep their values.
 
 ### SV2023-18.5.7.1-EXTRACT-FOREACH-ARRAY
 
@@ -48212,6 +48244,7 @@ Acceptance criterion: Explicit solve-before ordering changes probabilities but n
 Normative role: `mandatory`.
 
 - [test_solve_before_probability.sv](../tests/ch18/test_solve_before_probability.sv): without solve, each of the 5 legal combinations satisfying s-\> d == 0 (100 .. 220, solve s before d, even if there is a failure 0, illegal 0, as it is s == 1, 340.. The value of the index is changed to 460. Distinguishing observation: In implementations where solve before changes the solution space or causes failures, illegal or failures are not 0. In the implementation without changing the probability, the ordered s == 1 is 340.. I can't enter 460.
+- [test_solve_before_between_elements_of_one_array.sv](../tests/ch18/test_solve_before_between_elements_of_one_array.sv): Two ordering constraints between elements of one array leave every legal pair of values reachable and never make the call fail.
 
 ### SV2023-18.5.9-EXTRACT-ORDER-VARIABLE-TYPES
 
@@ -49927,6 +49960,7 @@ Normative role: `definition`.
 
 - [test_std_randomize_task_locals.sv](../tests/ch18/test_std_randomize_task_locals.sv): Enumerates the local and module variables of the automatic task and generates the unpacked array, and maintains the non-enumerated state.
 - [test_scope_randomize_identifier_then_array_write.sv](../tests/ch18/test_scope_randomize_identifier_then_array_write.sv): The scope call solves the single constrained index and the following assignment changes only the middle element.
+- [test_scope_randomize_array_variables.sv](../tests/ch18/test_scope_randomize_array_variables.sv): Arrays of three kinds are arguments of the scope function, their elements follow foreach constraints, and their sizes follow size constraints.
 
 ### SV2023-18.12-EXTRACT-SCOPE-RESULT
 
@@ -50363,6 +50397,7 @@ Acceptance criterion: Each randcase weight has self-determined precision; unsign
 Normative role: `mandatory`.
 
 - Since the sum of a+b of a = 200 and b = 56 of [test_randcase_weight_precision.sv](../tests/ch18/test_randcase_weight_precision.sv):8bit is weighted at randcase, and 256 is wrapped at 0 at 8bit, the branch is chosen 0 times out of 100, and the branch with weight 1 is chosen 100 times. The weights are evaluated by the width of each equation. Distinguishing observation: In the incorrect implementation of calculating weights with int width, a+ b = 256 becomes non-zero, so wrapped is no longer 0 and '8-bit weight a + b: taken 0 times' changes. The weights without signs are added to the maximum width and compared by that width.
+- [test_randcase_weights_wider_than_64_bits.sv](../tests/ch18/test_randcase_weights_wider_than_64_bits.sv): Weights of more bits than a machine word select their item each time when all other weights are zero.
 
 ### SV2023-18.16-EXTRACT-ZERO-WEIGHT
 
@@ -50942,6 +50977,7 @@ Acceptance criterion: An embedded covergroup declares an anonymous type and an i
 Normative role: `definition`.
 
 - [test_cg_embedded_in_class.sv](../tests/ch19/test_cg_embedded_in_class.sv): From the covergroup declaration in the class, generate an implicit instance with cg =new without any additional variable declaration, and expect the coverage of each 50/25 instance in cg.sample of different owner objects.
+- [test_coverpoint_expression_with_this.sv](../tests/ch19/test_coverpoint_expression_with_this.sv): Coverpoints of an embedded covergroup that name a property with and without this collect the same values of their own object.
 
 ### SV2023-19.4-EXTRACT-ENCAPSULATED-PROPERTIES
 
@@ -52402,6 +52438,7 @@ Acceptance criterion: CrossValType is a struct with a member of each correspondi
 Normative role: `definition`.
 
 - [test_cg_cross_auto_types_scope_and_fields.sv](../tests/ch19/test_cg_cross_auto_types_scope_and_fields.sv) : Because a cross function cannot have side effects, the function builds cross bin value tuples from the values it observes, and they are read by whether the samples cover them. X1 is the cross of coverpoint xy on the 12 -bit concatenation {x, y} (no type declared) and the 3 -bit ca. x1_ones adds the named assignment pattern ' {xy: '1 , ca: '1 } with push_back ( \< 4095 , 7 \> if the member names are the coverpoint names xy and ca and the widths are 12 and 3 ), x1_bounds gives \< 11 , 0 \> (range \[ 11:0 \] ) with the positional ' { $left ( v.xy ), $right ( v.xy )}, and x1_width gives \< 15 , 0 \> with ' { $bits (CrossValType), 0 }. For X2 (ca and the 2 -bit cb), x2_ones gives \< 7 , 3 \> with ' {ca: '1 , cb: '1 }, and x2_width gives \< 5 , 0 \> . With cross_retain_auto_bins = 0 each cross has only its own bins, and the samples \< 4095,7 , b = 3 \> , \< 11,0 \> , \< 15,0 \> and \< a = 5 , b = 0 \> take X1 through 1/3 → 2/3 → 3/3 → 3/3 and X2 through 1/2 → 1/2 → 1/2 → 2/2 . CrossQueueType is used as a queue (the return value to which tuples are added with push_back ). Distinguishing observation: Any of these errors changes the tuple values the function builds, so either the sample no longer covers the corresponding cross bin (if a tuple does not fall in a coverpoint bin, the bin is empty) or compilation fails, and the X1 or X2 line changes. An implementation whose member names are not the coverpoint names (variable names such as a) fails to compile at the named patterns of x1_ones and x2_ones . An implementation that gives the concatenation the range \[ 0:11 \] makes the x1_bounds tuple \< 0 , 3 \> ( 11 is 3 in the 3 -bit ca), so the sample \< 11 , 0 \> does not cover bin ends and X1 on line 2 does not reach 2/3 . An implementation that gives the members widths other than 12 and 3 does not make the '1 tuple \< 4095 , 7 \> , and $bits (CrossValType) is no longer 15 , so X1 does not increase on lines 1 and 3 . An implementation with the members in reverse order changes the x1_bounds tuple, and line 2 changes. An implementation that does not make CrossQueueType a queue fails to compile at push_back .
+- [test_cross_value_type_width.sv](../tests/ch19/test_cross_value_type_width.sv): The size of the automatic value type of a cross is the sum of the widths of its coverpoints and selects the tuple of a bin.
 
 ### SV2023-19.6.1.3-EXTRACT-IMPLICIT-TYPEDEFS
 
@@ -55139,6 +55176,7 @@ Acceptance criterion: $dimensions returns all packed/unpacked static/dynamic arr
 Normative role: `definition`.
 
 - [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): Check that $dimensions returns 4 for n (packed 2 + unpacked 2), 2 for pv with only packed, 2 for unpacked array ua (including packed int dimensions), 2 for dynamic array dyn, 1 for 8-bit v, 1 for string s, 1 for int iv, and 0 for real r. Distinguishing observation: In an implementation that does not count the sum of packed and unpacked, n is 2, ua is 1, and dyn is 1. In implementations that do not have strings or simple bit vectors 1 and non-array types such as real 0, the values of s/v/r change. The 8 values represent the different categories of packed / unpacked /dynamic/string/simple bit vector/other.
+- [test_dimensions_of_types_without_dimensions.sv](../tests/ch20/test_dimensions_of_types_without_dimensions.sv): The dimension count is zero for real variables and for an unpacked structure and one for a string, a packed structure and an integer atom.
 
 ### SV2023-20.7-EXTRACT-DYNAMIC-CURRENT
 
@@ -58873,6 +58911,7 @@ Acceptance criterion: %m consumes no argument and prints the invoking design ele
 Normative role: `mandatory`.
 
 - Calling [test_format_hierarchical_name_scopes.sv](../tests/ch21/test_format_hierarchical_name_scopes.sv):%m from the top module, the initial of instance u1, the task show_task and function show_func of instance u1, the named block of instance named_blk, the labelled statement of lab: begin, the top generation block gen_blk, comparing each hierarchy name, passing "%m %0d" only 1 arguments to 5, and %m not taking arguments, and % 0d displaying 5. Distinguishing observation: In an implementation where %m returns only modules and not the scope of the call, the row of tasks, functions, and blocks (e.g. "test_format_hierarchical_name_scopes.u1.show_task") changes, while in an implementation where %n consumes arguments, the row of "test_format_hierarchical_name_scopes.u1.named_blk 5" changes.
+- [test_deferred_and_concurrent_assertion_label_scope.sv](../tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv): The hierarchical name printed in the action of a labeled deferred or concurrent assertion ends with the label, and that of an unlabeled one with the enclosing block.
 
 ### SV2023-21.2.1.6-EXTRACT-COMPACT-PATTERN
 
@@ -59130,6 +59169,7 @@ Acceptance criterion: Only one monitor display list is active at a time; a new m
 Normative role: `mandatory`.
 
 - [test_monitor_new_call_replaces_list.sv](../tests/ch21/test_monitor_new_call_replaces_list.sv): $monitor (a) → $monitorb (b) → $monitoro (b, a) → $monitorh (b) and 4 times the list is switched, and the changes in a = 3 (time 3) after the 2 call and a = 5 (time 8) and a = 6 (time 15) after the 4 call do not show anything, and only the changes in the arguments of the most recent list are displayed at that point ("B b=00000110" "O b=011 a=4" "H b=ff" etc.). Distinguishing observation: In the implementation that leaves the old list and enables multiple monitors simultaneously, the "A\ta=3" line at time 3 and the "O ..." line at time 8 and 15 are added, while in the implementation that ignores the new call, the "B ..." line, "O ..." line and "H ..." line are removed.
+- [test_monitor_list_is_shared_by_all_instances.sv](../tests/ch21/test_monitor_list_is_shared_by_all_instances.sv): A monitor started in a second instance ends the one of the first instance, and a third module switches the active list off and on.
 
 ### SV2023-21.3.1-EXTRACT-BINARY-MODE
 
@@ -68307,6 +68347,7 @@ Acceptance criterion: Non-ANSI port references may use simple/escaped identifier
 Normative role: `permission`.
 
 - [test_nonansi_port_references_and_implicit_unsigned.sv](../tests/ch23/test_nonansi_port_references_and_implicit_unsigned.sv): nr_refs port lists use bit-select v \[ 3 \], part-select v \[ 7:4 \], concatenation {p, q}, explicit name.n(x), simple identifier a, and escaped identifier \esc to display the values carried by each port. Distinguishing observation: Implementations that cannot resolve either bit/part-selection, concatenation, or escaped identifiers as port references change the corresponding values in the refs line or reject the design.
+- [test_port_expression_with_two_selects.sv](../tests/ch23/test_port_expression_with_two_selects.sv): Explicit ports refer to a bit and to a part of an element of a packed array and to a concatenation of such bits.
 
 ### SV2023-23.2.2.1-EXTRACT-NONANSI-SIGNED
 
@@ -70711,6 +70752,7 @@ Acceptance criterion: Direct identifiers use the nearest declaration in containi
 Normative role: `mandatory`.
 
 - [test_upward_name_resolution_order.sv](../tests/ch23/test_upward_name_resolution_order.sv): declares x = 5 to a module of leaf, x = 6 to the initial named block outer, refers directly to x from the inner block 'leaf: x=6' (nearest declaration), the function parent_f() is searched to the parent module 33, and the undeclared assign to y does not reach the parent bot variable y(9) and becomes the leaf's implicit net 'top: bot.y=9 leaf.y=1'. Distinguishing observation: In the incorrect implementation using the x of the module rather than the nearest declaration, 'leaf: x=6' is 5, and in the incorrect implementations that do not stop the variable search at the module boundary, y is linked to the variable of the bot, so bot.y becomes 1 or leaf.y does not exist, and the expected line 'top: bot.y=9 leaf.y=1' changes. If the function is not searched upwards, the incorrect implementation will return an error parent_f().
+- [test_same_class_name_in_generate_blocks.sv](../tests/ch27/test_same_class_name_in_generate_blocks.sv): The same class name finds the class of the enclosing generate block or loop iteration, and outside them that of the module, and each class has its own static variable.
 
 ### SV2023-23.9-EXTRACT-HIERARCHICAL-SEARCH-PRECEDENCE
 
@@ -71444,6 +71486,7 @@ Acceptance criterion: If any program has an initial procedure, simulation implic
 Normative role: `mandatory`.
 
 - Initial end of [test_program_end_kills_descendants.sv](../tests/ch24/test_program_end_kills_descendants.sv):p_short suppresses the shared99 update/output of fork #15 left at 10, and p_long continues to 20 and reads shared1. Implicit finish at all program end 20, expecting no output from module 30 and final time 20.
+- [test_program_with_concurrent_assertion_ends.sv](../tests/ch24/test_program_with_concurrent_assertion_ends.sv): The run ends in the time step in which the only initial procedure of the program ends, although the program has two cover statements and a clock is free running.
 
 ### SV2023-24.3-EXTRACT-PROGRAM-TIMEUNITS-FOOTNOTE
 
@@ -77827,6 +77870,7 @@ Acceptance criterion: Supply0 and supply1 model ground/power and use supply driv
 Normative role: `mandatory`.
 
 - [test_pull_supply_net_strength.sv](../tests/ch28/test_pull_supply_net_strength.sv): supply1 beats strong0 and the competition of Su1 and supply0 with explicit supply1 is SuX, and the supply strength of both net types is compared.
+- [test_supply_net_arrays_resolve_each_element.sv](../tests/ch28/test_supply_net_arrays_resolve_each_element.sv): Elements of arrays of supply nets keep their value against a strong driver and become unknown against an opposite driver of supply strength.
 
 ### SV2023-28.16-EXTRACT-DELAY-0-1-2
 
@@ -109244,6 +109288,7 @@ Acceptance criterion: constant exposes vpiConstType as integer, representing con
 Normative role: `definition`.
 
 - [test_vpi_cast_pattern_constants.sv](../tests/ch37/test_vpi_cast_pattern_constants.sv): output vpi_get(vpiConstType) for constants 8'd5, 8'b1010_0101, 8'o17, 8'hA5, 2.5, "hi", and null using symbolic names; compare against expected output vpiDecConst, vpiBinaryConst, vpiOctConst, vpiHexConst, vpiRealConst, vpiStringConst, and vpiNullConst (Annex K / M values). Distinguishing observation: If the base is not distinguished, the incorrect implementation (all vpiDecConst etc.) changes the row in k_bin / k_oct / k_hex, and if the string or null is an integer constant, the incorrect implements change the row in k_str / k_null.
+- [test_vpi_literal_argument_constant_types.sv](../tests/ch37/test_vpi_literal_argument_constant_types.sv): The constant kind property of the literal arguments of a call tells decimal, binary, hexadecimal, octal, string and real literals apart.
 
 ### SV2023-37.59-EXTRACT-DIAGRAM-023
 
@@ -115640,6 +115685,7 @@ Acceptance criterion: For a changed array member, callback value is that member 
 Normative role: `mandatory`.
 
 - [test_vpi_value_change_array_member_index.sv](../tests/ch38/test_vpi_value_change_array_member_index.sv) : cbValueChange with vpiIntVal is placed on the elements m \[ 1 \] \[ 6 \] and m \[ 2 \] \[ 4 \] of the 2 -dimensional array m \[ 0:2 \] \[ 4:7 \] and on the element w \[ 2 \] of the descending 1 -dimensional array w \[ 3:1 \] ; it is compared that the writes at times 10 , 12 and 13 give callbacks with value 66 , 23 and 9 , index 6 , 4 and 2 (the index of the rightmost range), vpiArrayMember 1 , and indices { 1,6 }, { 2,4 } and { 2 } from vpi_iterate ( vpiIndex ), and that a change of m \[ 0 \] \[ 5 \] (time 11 ), which has no callback, gives nothing. Distinguishing observation: An implementation that puts a 0 -based flattened number in index (m \[ 1 \] \[ 6 \] is 6 , m \[ 2 \] \[ 4 \] is 8 , w \[ 2 \] is 1 ) changes the index on the m \[ 2 \] \[ 4 \] and w \[ 2 \] lines, and one that puts the leftmost index changes the index on the m \[ 1 \] \[ 6 \] and m \[ 2 \] \[ 4 \] lines to 1 and 2 . Putting the whole array or another element in value changes 66/23 , and if the vpiIndex iteration returns only part of the indices, the indices are no longer ' 1 6 ' and ' 2 4 '. 37.17 does not fix the order for array elements, so the indices are sorted ascending before the comparison.
+- [test_vpi_array_callback_index_after_nonblocking_write.sv](../tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.sv): Callbacks on arrays with a descending, an ascending and a partly negative range report the declared index and the new value of the written element.
 
 ### SV2023-38.36.1-EXTRACT-BITSELECT-CALLBACK-ERROR
 

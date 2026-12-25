@@ -1483,3 +1483,31 @@ The README describes only the current state, so the following text of README.md 
 - The report generator now converts the Japanese punctuation in lists of
   literals in English pages, and no longer takes two compiler directives in a Japanese list for one code
   span. No test, expected result, count or saved run changed.
+
+## 2026-12-25
+
+- 43 handwritten tests were added for rules that the suite checked only in
+  another combination of features, or only with an illegal design. The ideas
+  come from a review of regression cases that are kept outside this repository.
+  Each test was written anew from the cited clauses. A case was left out when an
+  existing test already checks it, when the standard can be read in two ways, or
+  when it depends on a feature of one tool. Examples of what is new are
+  [an associative array in the set of `inside`](../tests/ch11/test_inside_associative_array_values.sv),
+  [continuous assignments to package variables](../tests/ch10/test_continuous_assignment_to_package_variables.sv),
+  [`disable` of a task that waits for a mailbox, a semaphore or a process](../tests/ch9/test_disable_task_waiting_for_mailbox_semaphore_process.sv),
+  [sampled operands of `inside`, `<->` and `$size`](../tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv),
+  [a sum that wraps around in a constraint](../tests/ch18/test_constraint_sum_wraps_at_expression_width.sv) and
+  [arrays of `supply0` and `supply1` nets](../tests/ch28/test_supply_net_arrays_resolve_each_element.sv).
+- Icarus Verilog 13.0 matches 4 of the 43 tests and Verilator 5.054, with the
+  seeds 1 and 73, the same 24. For 18 tests no fixed release gives the whole
+  output, so the oracle is the standard alone. For these, equivalent designs
+  that avoid the construct were run where one could be written. The disagreements
+  are in the [list of simulator differences](simulator-differences.md#external-regressions-20261225).
+- kirimasim 0.7.3 `87178d30c5f9` matches 18 of the 43, differs in 15 and does not
+  support 10 ([record](../coverage/results/external-regressions-20261225-kirimasim-87178d30.json)). It was a local build with
+  GCC 13.3 at `-O1` that linked the Z3 5.3.3 library of the `z3-solver` package.
+- 42 of the tests are mapped to a requirement. All of these requirements had a
+  test before, so the design coverage does not change. The requirements that Icarus Verilog,
+  Verilator or SymbiYosys confirms grew from 3,577 to 3,595 of 12,332. The test
+  of `disable` is not mapped, because its requirement counts a fixed group of
+  tests.

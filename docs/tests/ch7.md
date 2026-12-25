@@ -4,7 +4,7 @@
 
 [English](ch7.md) / [日本語](ch7.ja.md)
 
-[All chapters](README.md). 2573 tests, 2028 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
+[All chapters](README.md). 2575 tests, 2028 of them generated. This page is written by `tools/suite_catalog.py` from the metadata of the tests; edit the tests, not this page.
 
 First reading: [follow a real test from input to expectation](../faq.en.md#q49-read-a-real-test). The oracle column records fixed-release confirmation; see [what this does not certify](../faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
@@ -371,6 +371,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_illegal_assoc_to_dynamic_array_argument`](../../tests/ch7/test_illegal_assoc_to_dynamic_array_argument.sv) | an associative array cannot be passed to a formal argument that is an array of another kind, such as a dynamic array | 7.9.10 | standard only | illegal design |
 | [`test_illegal_dynamic_array_to_assoc_argument`](../../tests/ch7/test_illegal_dynamic_array_to_assoc_argument.sv) | an array of another kind, such as a dynamic array, cannot be passed to a formal argument that is an associative array | 7.9.10 | standard only | illegal design |
 | [`test_assoc_array_literal_default`](../../tests/ch7/test_assoc_array_literal_default.sv) | Associative array literals with a default value, and assignment of a whole associative array | 7.9.11 7.9.9 7.9.1 | Verilator 5.052 ||
+| [`test_associative_array_default_aggregate_pattern`](../../tests/ch7/test_associative_array_default_aggregate_pattern.sv) | The default of an associative array literal can be an assignment pattern for a structure or for an unpacked array, and a missing key reads it member by member | 7.9.11 10.9.1 10.9.2 | Verilator 5.054 ||
 | [`test_assign_queue`](../../tests/ch7/test_assign_queue.sv) | Test for queue assignment | 7.10 7.10.2 | Icarus Verilog 13.0 ||
 | [`test_builtin_methods_mixed`](../../tests/ch7/test_builtin_methods_mixed.sv) | Built-in methods of queues, dynamic arrays, associative arrays and strings | 7.10 7.5 7.9 6.16 | Verilator 5.052 ||
 | [`test_comb_queue_ops`](../../tests/ch7/test_comb_queue_ops.sv) | Queue operations | 7.10 | Icarus Verilog 13.0 ||
@@ -523,6 +524,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_illegal_sort_result_as_value`](../../tests/ch7/test_illegal_sort_result_as_value.sv) | the array ordering method sort() returns void, so a call of it cannot be used as a value; assigning its result to a queue is an error | 7.12.2 | standard only | illegal design |
 | [`test_illegal_sort_with_struct_expression`](../../tests/ch7/test_illegal_sort_with_struct_expression.sv) | sort() needs the relational operators on the element type when it has no with clause, and on the type of its with expression when it has one; a with expression of unpacked structure type is an error | 7.12.2 | standard only | illegal design |
 | [`test_illegal_sort_without_with`](../../tests/ch7/test_illegal_sort_without_with.sv) | sort() needs the relational operators on the element type when it has no with clause, and on the type of its with expression when it has one; an unpacked structure element type without a with clause is an error | 7.12.2 | standard only | illegal design |
+| [`test_ordering_methods_on_one_row`](../../tests/ch7/test_ordering_methods_on_one_row.sv) | The ordering methods work on one row of an array of arrays, a fixed-size row or a queue, and leave the other rows alone | 7.12.2 7.4.5 | Verilator 5.054 ||
 | [`test_real_queue_sort_min_max`](../../tests/ch7/test_real_queue_sort_min_max.sv) | sort, rsort, min and max on a queue of reals order the elements by their real values | 7.12.2 7.12.1 | Verilator 5.052 ||
 | [`test_reverse_order`](../../tests/ch7/test_reverse_order.sv) | reverse reverses the element order of a fixed array and of a queue in place | 7.12.2 | Verilator 5.052 ||
 | [`test_sort_rsort_shuffle_reverse`](../../tests/ch7/test_sort_rsort_shuffle_reverse.sv) | , §7.10: Array manipulation methods | 7.12.2 | Verilator 5.052 ||

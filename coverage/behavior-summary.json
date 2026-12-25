@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "f871c7106bb1429179bce23d347be0ea69eefc520ab6d9848d4cc19e65f82f33",
+  "registry_sha256": "94f194b8e7b1bc74afc15b0bff70844d8e6c7470ae7d82662b761d5b14bc3d6b",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -29,9 +29,9 @@
   "extraction_progress_percent": 99.88256018790369,
   "unmapped": 5,
   "executed": 11089,
-  "executed_reproducible": 3577,
+  "executed_reproducible": 3595,
   "executed_simulated": 10796,
-  "executed_reproducible_simulated": 3284,
+  "executed_reproducible_simulated": 3302,
   "whole_standard_percent": null,
   "whole_standard_executed_percent": null,
   "registered_percent": 99.95945507622446,
@@ -44,7 +44,7 @@
     "verilator",
     "sby"
   ],
-  "provisional_execution_reproducible_percent": 29.00583846902368,
+  "provisional_execution_reproducible_percent": 29.151800194615635,
   "denominator": {
     "count": 12332,
     "unit": "registered_requirement_condition_or_observation",
@@ -54,9 +54,9 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23178,
-    "linked_test_files": 7487,
-    "unlinked_test_files": 15691
+    "suite_test_files": 23221,
+    "linked_test_files": 7529,
+    "unlinked_test_files": 15692
   },
   "collective_requirement_count": 882,
   "requirement_status_counts": {
@@ -132,10 +132,10 @@
       "registered": 720,
       "mapped": 720,
       "executed": 645,
-      "executed_reproducible": 329,
+      "executed_reproducible": 330,
       "design_percent": 100.0,
       "execution_percent": 89.58333333333333,
-      "execution_reproducible_percent": 45.69444444444444,
+      "execution_reproducible_percent": 45.833333333333336,
       "interpretation_pending": 0
     },
     {
@@ -144,10 +144,10 @@
       "registered": 347,
       "mapped": 347,
       "executed": 285,
-      "executed_reproducible": 74,
+      "executed_reproducible": 76,
       "design_percent": 100.0,
       "execution_percent": 82.13256484149856,
-      "execution_reproducible_percent": 21.32564841498559,
+      "execution_reproducible_percent": 21.902017291066283,
       "interpretation_pending": 0
     },
     {
@@ -180,10 +180,10 @@
       "registered": 156,
       "mapped": 156,
       "executed": 123,
-      "executed_reproducible": 52,
+      "executed_reproducible": 53,
       "design_percent": 100.0,
       "execution_percent": 78.84615384615384,
-      "execution_reproducible_percent": 33.333333333333336,
+      "execution_reproducible_percent": 33.97435897435897,
       "interpretation_pending": 0
     },
     {
@@ -192,10 +192,10 @@
       "registered": 459,
       "mapped": 459,
       "executed": 428,
-      "executed_reproducible": 297,
+      "executed_reproducible": 298,
       "design_percent": 100.0,
       "execution_percent": 93.24618736383442,
-      "execution_reproducible_percent": 64.70588235294117,
+      "execution_reproducible_percent": 64.92374727668846,
       "interpretation_pending": 0
     },
     {
@@ -204,10 +204,10 @@
       "registered": 115,
       "mapped": 115,
       "executed": 104,
-      "executed_reproducible": 40,
+      "executed_reproducible": 41,
       "design_percent": 100.0,
       "execution_percent": 90.43478260869566,
-      "execution_reproducible_percent": 34.78260869565217,
+      "execution_reproducible_percent": 35.65217391304348,
       "interpretation_pending": 0
     },
     {
@@ -228,10 +228,10 @@
       "registered": 87,
       "mapped": 87,
       "executed": 67,
-      "executed_reproducible": 0,
+      "executed_reproducible": 1,
       "design_percent": 100.0,
       "execution_percent": 77.01149425287356,
-      "execution_reproducible_percent": 0.0,
+      "execution_reproducible_percent": 1.1494252873563218,
       "interpretation_pending": 0
     },
     {
@@ -252,10 +252,10 @@
       "registered": 557,
       "mapped": 557,
       "executed": 448,
-      "executed_reproducible": 50,
+      "executed_reproducible": 52,
       "design_percent": 100.0,
       "execution_percent": 80.43087971274686,
-      "execution_reproducible_percent": 8.976660682226212,
+      "execution_reproducible_percent": 9.335727109515261,
       "interpretation_pending": 0
     },
     {
@@ -276,10 +276,10 @@
       "registered": 323,
       "mapped": 323,
       "executed": 259,
-      "executed_reproducible": 5,
+      "executed_reproducible": 11,
       "design_percent": 100.0,
       "execution_percent": 80.18575851393189,
-      "execution_reproducible_percent": 1.5479876160990713,
+      "execution_reproducible_percent": 3.4055727554179565,
       "interpretation_pending": 0
     },
     {
@@ -288,10 +288,10 @@
       "registered": 276,
       "mapped": 276,
       "executed": 213,
-      "executed_reproducible": 0,
+      "executed_reproducible": 1,
       "design_percent": 100.0,
       "execution_percent": 77.17391304347827,
-      "execution_reproducible_percent": 0.0,
+      "execution_reproducible_percent": 0.36231884057971014,
       "interpretation_pending": 0
     },
     {
@@ -312,10 +312,10 @@
       "registered": 383,
       "mapped": 383,
       "executed": 366,
-      "executed_reproducible": 202,
+      "executed_reproducible": 203,
       "design_percent": 100.0,
       "execution_percent": 95.56135770234987,
-      "execution_reproducible_percent": 52.74151436031332,
+      "execution_reproducible_percent": 53.00261096605744,
       "interpretation_pending": 0
     },
     {
@@ -516,10 +516,10 @@
       "registered": 348,
       "mapped": 348,
       "executed": 330,
-      "executed_reproducible": 120,
+      "executed_reproducible": 121,
       "design_percent": 100.0,
       "execution_percent": 94.82758620689656,
-      "execution_reproducible_percent": 34.48275862068966,
+      "execution_reproducible_percent": 34.770114942528735,
       "interpretation_pending": 0
     },
     {
@@ -2248,6 +2248,151 @@
           "unreviewed_oracle": 0,
           "stale": 1,
           "not_run": 12313,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "external-regressions-20261225-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-25T13:32:20.425047+00:00",
+        "executed": [
+          "SV2023-11.5.1-EXTRACT-DECLARED-INDEX-LABELS",
+          "SV2023-21.2.3-EXTRACT-ONE-MONITOR",
+          "SV2023-38.36.1-EXTRACT-ARRAY-MEMBER-CALLBACK",
+          "SV2023-9.4.1-EXTRACT-PROCEDURAL-DELAY"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 35,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12288,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "external-regressions-20261225-kirimasim-87178d30.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.3 (commit 87178d30c5f9), built with GNU 13.3.0",
+        "generated_at": "2026-12-25T13:34:21.347673+00:00",
+        "executed": [
+          "SV2023-10.11-EXTRACT-ALIAS-PHYSICAL-NET",
+          "SV2023-10.3.2-EXTRACT-REEVALUATE-OPERAND-CHANGE",
+          "SV2023-10.4.2-EXTRACT-NBA-GRAMMAR",
+          "SV2023-10.6.2-EXTRACT-FORCE-VARIABLE-OVERRIDE",
+          "SV2023-11.6.2-EXTRACT-INTERMEDIATE-CONTEXT-WIDTH",
+          "SV2023-12.7.3-EXTRACT-FOREACH-DIMENSION-ORDER",
+          "SV2023-14.16-EXTRACT-CLOCKING-DRIVE-GRAMMAR",
+          "SV2023-16.11-EXTRACT-ATTACHED-CALL",
+          "SV2023-18.5.3-EXTRACT-WEIGHT-TYPE-DEFAULT",
+          "SV2023-18.5.6-EXTRACT-IF-SEMANTICS",
+          "SV2023-19.4-EXTRACT-EMBEDDED-ANONYMOUS",
+          "SV2023-21.2.3-EXTRACT-ONE-MONITOR",
+          "SV2023-23.9-EXTRACT-DIRECT-SCOPE-SEARCH",
+          "SV2023-28.15.3-EXTRACT-SUPPLY-NET-STRENGTH",
+          "SV2023-38.36.1-EXTRACT-ARRAY-MEMBER-CALLBACK",
+          "SV2023-6.6.3-EXTRACT-WIRED-AND",
+          "SV2023-7.12.2-EXTRACT-SORT"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 17,
+          "fail": 14,
+          "known": 0,
+          "unsupported": 8,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12288,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "external-regressions-20261225-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev v5.054",
+        "generated_at": "2026-12-25T13:34:27.497488+00:00",
+        "executed": [
+          "SV2023-10.3.2-EXTRACT-REEVALUATE-OPERAND-CHANGE",
+          "SV2023-10.6.2-EXTRACT-FORCE-VARIABLE-OVERRIDE",
+          "SV2023-11.5.1-EXTRACT-DECLARED-INDEX-LABELS",
+          "SV2023-11.6.2-EXTRACT-INTERMEDIATE-CONTEXT-WIDTH",
+          "SV2023-12.7.3-EXTRACT-FOREACH-DIMENSION-ORDER",
+          "SV2023-14.16-EXTRACT-CLOCKING-DRIVE-GRAMMAR",
+          "SV2023-16.5.1-EXTRACT-COMPOSE-AND-CALL",
+          "SV2023-16.6-EXTRACT-SAMPLED-BOOLEAN",
+          "SV2023-18.3-EXTRACT-SOLVE-EXISTENCE",
+          "SV2023-18.5.3-EXTRACT-EXCLUDED-VALUES",
+          "SV2023-18.5.3-EXTRACT-WEIGHT-TYPE-DEFAULT",
+          "SV2023-18.5.6-EXTRACT-IF-SEMANTICS",
+          "SV2023-18.5.7.1-EXTRACT-DIMENSION-MAPPING",
+          "SV2023-18.5.9-EXTRACT-ORDER-NO-SPACE-CHANGE",
+          "SV2023-19.4-EXTRACT-EMBEDDED-ANONYMOUS",
+          "SV2023-21.2.1.5-EXTRACT-HIERARCHY-NO-ARG",
+          "SV2023-21.2.3-EXTRACT-ONE-MONITOR",
+          "SV2023-23.9-EXTRACT-DIRECT-SCOPE-SEARCH",
+          "SV2023-6.24.1-EXTRACT-SIGN-CAST-WIDTH",
+          "SV2023-7.12.2-EXTRACT-SORT",
+          "SV2023-7.9.11-USER-DEFAULT",
+          "SV2023-9.4.1-EXTRACT-PROCEDURAL-DELAY"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 22,
+          "fail": 0,
+          "known": 17,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12288,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "external-regressions-20261225-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev v5.054",
+        "generated_at": "2026-12-25T13:34:33.493502+00:00",
+        "executed": [
+          "SV2023-10.3.2-EXTRACT-REEVALUATE-OPERAND-CHANGE",
+          "SV2023-10.6.2-EXTRACT-FORCE-VARIABLE-OVERRIDE",
+          "SV2023-11.5.1-EXTRACT-DECLARED-INDEX-LABELS",
+          "SV2023-11.6.2-EXTRACT-INTERMEDIATE-CONTEXT-WIDTH",
+          "SV2023-12.7.3-EXTRACT-FOREACH-DIMENSION-ORDER",
+          "SV2023-14.16-EXTRACT-CLOCKING-DRIVE-GRAMMAR",
+          "SV2023-16.5.1-EXTRACT-COMPOSE-AND-CALL",
+          "SV2023-16.6-EXTRACT-SAMPLED-BOOLEAN",
+          "SV2023-18.3-EXTRACT-SOLVE-EXISTENCE",
+          "SV2023-18.5.3-EXTRACT-EXCLUDED-VALUES",
+          "SV2023-18.5.3-EXTRACT-WEIGHT-TYPE-DEFAULT",
+          "SV2023-18.5.6-EXTRACT-IF-SEMANTICS",
+          "SV2023-18.5.7.1-EXTRACT-DIMENSION-MAPPING",
+          "SV2023-18.5.9-EXTRACT-ORDER-NO-SPACE-CHANGE",
+          "SV2023-19.4-EXTRACT-EMBEDDED-ANONYMOUS",
+          "SV2023-21.2.1.5-EXTRACT-HIERARCHY-NO-ARG",
+          "SV2023-21.2.3-EXTRACT-ONE-MONITOR",
+          "SV2023-23.9-EXTRACT-DIRECT-SCOPE-SEARCH",
+          "SV2023-6.24.1-EXTRACT-SIGN-CAST-WIDTH",
+          "SV2023-7.12.2-EXTRACT-SORT",
+          "SV2023-7.9.11-USER-DEFAULT",
+          "SV2023-9.4.1-EXTRACT-PROCEDURAL-DELAY"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 22,
+          "fail": 0,
+          "known": 17,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12288,
           "unmapped": 0,
           "interpretation_pending": 5
         }

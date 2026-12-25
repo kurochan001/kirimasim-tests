@@ -2012,3 +2012,21 @@ procedurally preserved the dividends `157f5d4825faa4570` and
 `2424e17f6e425fcbee`. The 64-bit control, division by three and both
 remainders matched. The complete output matched with kirimasim 0.7.1,
 Verilator 5.054 (seeds 1 and 73), Ghost and Xezim 0.11.8.
+
+<a id="external-regressions-20261225"></a>
+
+## Tests added on 2026-12-25
+
+The 43 tests added on 2026-12-25 (saved runs of [Icarus Verilog 13.0](../coverage/results/external-regressions-20261225-icarus13.json) and of Verilator 5.054 at [seed 1](../coverage/results/external-regressions-20261225-verilator5.054-seed1.json) and [seed 73](../coverage/results/external-regressions-20261225-verilator5.054-seed73.json)) show these differences (constructs that a release does not support are left out):
+
+- Icarus Verilog 13.0 lets a continuous assignment win over the supply value of an element of a `supply0` array (28.15.3). `ch28/test_supply_net_arrays_resolve_each_element`
+- Icarus Verilog 13.0 returns `vpiBinaryConst` as the `vpiConstType` of the sized decimal and hexadecimal literals in a system task call (37.59). `ch37/test_vpi_literal_argument_constant_types`
+- Icarus Verilog 13.0 ends with a failed internal check on a class declared in a generate block (27.3). `ch27/test_same_class_name_in_generate_blocks`
+- Verilator 5.054 gives 0 for a signed value `inside` a set with an unsigned value of more bits, although `==` of the two is 1 (11.4.13, 11.8.1). `ch18/test_constraint_inside_mixed_signedness`
+- Verilator 5.054 rejects an associative array in the set of `inside`. 11.4.13 lets an unpacked array stand for its elements and names no exception. `ch11/test_inside_associative_array_values`
+- Verilator 5.054 rejects a nonblocking assignment to a class property in a task of the class as one to an automatic variable (6.21, 10.4.2). `ch10/test_nonblocking_assignment_copies_class_handle`
+- Verilator 5.054 runs a `$display` attached to a sequence at a tick where the condition of the sequence is false (16.11). `ch16/test_sequence_match_item_sampled_arguments`
+- Verilator 5.054 never takes a `randcase` item whose weight has only bit 79 set (18.16). `ch18/test_randcase_weights_wider_than_64_bits`
+- Verilator 5.054 returns 0 from `std::randomize` for a dynamic array and a queue with constraints on their sizes, and does not resize them (18.12, 18.4). `ch18/test_scope_randomize_array_variables`
+- Verilator 5.054 returns 1 as `$dimensions` of an unpacked structure (20.7). `ch20/test_dimensions_of_types_without_dimensions`
+- Verilator 5.054 stops with an internal error when the default value of a `sample` argument calls a function of the module (19.8.1, 13.5.3). `ch19/test_sample_default_argument_calls_function`

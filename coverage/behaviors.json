@@ -24975,6 +24975,27 @@
               "contains": "11 wand=1 triand=1 wor=1 trior=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_wired_net_arrays_through_inout_ports.sv",
+          "observation": "Elements of a wand array and of a wor array have one driver on each side of an inout array port, and both sides read the wired result.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "17252125b4153b418d90a875321a86ae37ca4d1b7a5f9af66cc5c620fee7e04f",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_wired_net_arrays_through_inout_ports.sv",
+              "contains": "module wired_array_peer (inout wand low[1:0], inout wor high[1:0]);"
+            },
+            {
+              "file": "tests/ch6/test_wired_net_arrays_through_inout_ports.sv",
+              "contains": "wired_array_peer peer (low, high);"
+            },
+            {
+              "file": "tests/ch6/test_wired_net_arrays_through_inout_ports.expected",
+              "contains": "wand 01, peer 01"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -53330,6 +53351,27 @@
               "contains": "bounds=7:0 7:0"
             }
           ]
+        },
+        {
+          "test": "tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv",
+          "observation": "All solutions of a constraint on the signed cast of a mixed sum have the top bit of the self-determined unsigned sum set.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "f9452bad7015230ec189b75dc939c6f6edc0a7b0274dbf8fd1b78190b5f43058",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv",
+              "contains": "constraint c_negative { signed'(s + u) < 0; }"
+            },
+            {
+              "file": "tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv",
+              "contains": "right += int'(sum[4]);"
+            },
+            {
+              "file": "tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv",
+              "contains": "solved 200, right 200, negative s seen 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -69959,6 +70001,27 @@
               "contains": "last=1,b missing=-7"
             }
           ]
+        },
+        {
+          "test": "tests/ch7/test_associative_array_default_aggregate_pattern.sv",
+          "observation": "Reads of missing keys return a default written as an assignment pattern for a structure and for a fixed-size array, and create no entry.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "a29c73f89f992eab8f057dd5738700a22461c7a3c8cbc36a12a44deac1ef44cc",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_associative_array_default_aggregate_pattern.sv",
+              "contains": "default: '{7, 8}};"
+            },
+            {
+              "file": "tests/ch7/test_associative_array_default_aggregate_pattern.sv",
+              "contains": "'{default: '{11, 12, 13}};"
+            },
+            {
+              "file": "tests/ch7/test_associative_array_default_aggregate_pattern.expected",
+              "contains": "pairs[5] 1 2, pairs[6] 7 8"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -75221,6 +75284,27 @@
             {
               "file": "tests/ch7/test_array_ordering_methods_with_and_iterator.expected",
               "contains": "s.sort(w) with (w.len()): fig pear apple"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch7/test_ordering_methods_on_one_row.sv",
+          "observation": "Sorting one row of a two-dimensional array and one queue of an array of queues changes the order in that row only.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "d6fb6f6e7bd05754fd44b232cbca236fdd125f1680d8ddb940cf777b04e86101",
+          "evidence": [
+            {
+              "file": "tests/ch7/test_ordering_methods_on_one_row.sv",
+              "contains": "grid[row].sort();"
+            },
+            {
+              "file": "tests/ch7/test_ordering_methods_on_one_row.sv",
+              "contains": "lists[row].sort() with (-item);"
+            },
+            {
+              "file": "tests/ch7/test_ordering_methods_on_one_row.expected",
+              "contains": "sort:    1 3 2 4 5 6 | 9 7 8 3 1 2"
             }
           ]
         }
@@ -95663,6 +95747,31 @@
               "contains": "absolute=9007199254740993 9007199254740994 gaps=1 1"
             }
           ]
+        },
+        {
+          "test": "tests/ch9/test_delay_control_followed_by_delay_control.sv",
+          "observation": "A delay control whose value is a number, a parameter, a variable or a parenthesized expression is followed by another delay or event control, and the waits add up.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "67f5f38c93b2883751c6e4fe1a60c61d4b9476b6e878ad49ee58de5cb9739e77",
+          "evidence": [
+            {
+              "file": "tests/ch9/test_delay_control_followed_by_delay_control.sv",
+              "contains": "#D #3 $display"
+            },
+            {
+              "file": "tests/ch9/test_delay_control_followed_by_delay_control.sv",
+              "contains": "#v #D $display"
+            },
+            {
+              "file": "tests/ch9/test_delay_control_followed_by_delay_control.sv",
+              "contains": "#(D + 1) #v $display"
+            },
+            {
+              "file": "tests/ch9/test_delay_control_followed_by_delay_control.expected",
+              "contains": "10: parameter, number"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -102159,6 +102268,52 @@
               "contains": "  wire_result=70"
             }
           ]
+        },
+        {
+          "test": "tests/ch10/test_continuous_assignment_to_package_variables.sv",
+          "observation": "Continuous assignments to a whole package variable and to its elements, bits and members follow a change of the operand.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "a93020fe0d89ac2f801dc103729a5b242d844834cbb9e424ff4f6159758b2502",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_continuous_assignment_to_package_variables.sv",
+              "contains": "assign test_continuous_assignment_to_package_variables_pkg::whole = n;"
+            },
+            {
+              "file": "tests/ch10/test_continuous_assignment_to_package_variables.sv",
+              "contains": "assign word[7:4] = 4'(n + 3);"
+            },
+            {
+              "file": "tests/ch10/test_continuous_assignment_to_package_variables.sv",
+              "contains": "assign halves.lo = 4'(n + 7);"
+            },
+            {
+              "file": "tests/ch10/test_continuous_assignment_to_package_variables.expected",
+              "contains": "5, 6 7, 85, 9 10, bc"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch10/test_continuous_assignment_of_class_handle.sv",
+          "observation": "A continuous assignment of a class handle and a pair of ports of the class type take the new handle each time the source variable changes.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bea06e8121fba5290eda2fa4a952364df91f82d6e4510180e3c97afb43353d11",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_continuous_assignment_of_class_handle.sv",
+              "contains": "assign assigned = current;"
+            },
+            {
+              "file": "tests/ch10/test_continuous_assignment_of_class_handle.sv",
+              "contains": "module class_handle_reader (input var item in, output item out);"
+            },
+            {
+              "file": "tests/ch10/test_continuous_assignment_of_class_handle.expected",
+              "contains": "b 1 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -104127,6 +104282,27 @@
               "contains": "PASS: Test 3 - NBA struct member"
             }
           ]
+        },
+        {
+          "test": "tests/ch10/test_nonblocking_assignment_to_assignment_pattern.sv",
+          "observation": "The target of nonblocking assignments is an assignment pattern of two variables, with and without a type, and the assignments use the old values.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "2bd2b52ac09bd7e89591e65e983a360bbde02a36cfe87597152e216b5da9bcbe",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_to_assignment_pattern.sv",
+              "contains": "'{p, q} <= source;"
+            },
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_to_assignment_pattern.sv",
+              "contains": "pair_t'{p, q} <= pair_t'{q, p};"
+            },
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_to_assignment_pattern.expected",
+              "contains": "swapped 6 5"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -105417,6 +105593,31 @@
               "contains": "t=0 the assignment returned\nt=9 a=0\nt=11 a=3"
             }
           ]
+        },
+        {
+          "test": "tests/ch10/test_nonblocking_assignment_copies_class_handle.sv",
+          "observation": "Handles assigned with nonblocking assignments to a variable, a property and an array element are still null in the same step and later refer to the assigned object.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "31a84148a4d9fe37bdefa6dcc4b93674109beb754cf82caddc2393822e183510",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_copies_class_handle.sv",
+              "contains": "shared <= b;"
+            },
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_copies_class_handle.sv",
+              "contains": "list[1] <= b;"
+            },
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_copies_class_handle.sv",
+              "contains": "next <= other;"
+            },
+            {
+              "file": "tests/ch10/test_nonblocking_assignment_copies_class_handle.expected",
+              "contains": "same object 1 1 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -106067,6 +106268,31 @@
               "contains": "initial assign forced follows aa"
             }
           ]
+        },
+        {
+          "test": "tests/ch10/test_force_package_variable_and_rooted_names.sv",
+          "observation": "A forced package variable and a variable forced through a name from the root ignore procedural writes until the release, and a later write is seen by a waiting process.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "30639030519c3087c347a18d3c7df40515e33be5300da290ebe6350e8da4109a",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_force_package_variable_and_rooted_names.sv",
+              "contains": "force test_force_package_variable_and_rooted_names_pkg::count = 5;"
+            },
+            {
+              "file": "tests/ch10/test_force_package_variable_and_rooted_names.sv",
+              "contains": "force $root.test_force_package_variable_and_rooted_names.b.v = 1;"
+            },
+            {
+              "file": "tests/ch10/test_force_package_variable_and_rooted_names.sv",
+              "contains": "wait (count == 9);"
+            },
+            {
+              "file": "tests/ch10/test_force_package_variable_and_rooted_names.expected",
+              "contains": "forced: 5, a 0 0, b 1 1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -106311,6 +106537,31 @@
             {
               "file": "tests/ch10/test_force_edge_cases.expected",
               "contains": "Test 3 PASS: Released sig = 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch10/test_force_release_through_virtual_interface.sv",
+          "observation": "A variable of an interface instance is forced and released through a virtual interface, keeps the forced value after the release and takes the next write.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "caefd10c7b8f97b88bf35dc0db9e5ac5a37c3844b1d516d4f2765276086f983f",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_force_release_through_virtual_interface.sv",
+              "contains": "force v.data = 8'hbe;"
+            },
+            {
+              "file": "tests/ch10/test_force_release_through_virtual_interface.sv",
+              "contains": "release v.data;"
+            },
+            {
+              "file": "tests/ch10/test_force_release_through_virtual_interface.sv",
+              "contains": "v.data = 8'h44;"
+            },
+            {
+              "file": "tests/ch10/test_force_release_through_virtual_interface.expected",
+              "contains": "released: be 33"
             }
           ]
         }
@@ -110567,6 +110818,27 @@
             {
               "file": "tests/ch10/test_alias_bidirectional_shared_drivers.expected",
               "contains": "g=HiZ h=HiZ"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch10/test_net_alias_of_array_element.sv",
+          "observation": "A net aliased to one element of a net array has the value of that element whichever of the two names is driven.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7133164aeadbe2aa925667286a38f3a2ac243edf4f84670ef395ab8169c36f67",
+          "evidence": [
+            {
+              "file": "tests/ch10/test_net_alias_of_array_element.sv",
+              "contains": "alias plain = words[1];"
+            },
+            {
+              "file": "tests/ch10/test_net_alias_of_array_element.sv",
+              "contains": "alias wide[7:4] = words[2];"
+            },
+            {
+              "file": "tests/ch10/test_net_alias_of_array_element.expected",
+              "contains": "1 6 a, 6 a3"
             }
           ]
         }
@@ -133614,6 +133886,27 @@
               "contains": "13 inside {a}: 1\n9 inside {grid}: 1\n11 inside {q}: 1\n5 inside {a, q, grid}: 0"
             }
           ]
+        },
+        {
+          "test": "tests/ch11/test_inside_associative_array_values.sv",
+          "observation": "An associative array in the set of inside contributes its element values, not its keys, also after an entry is deleted and another one is added.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "505866d7fdc13cad16f04f9679a42f2efe134d76cfd0997a3ac0df6784348f38",
+          "evidence": [
+            {
+              "file": "tests/ch11/test_inside_associative_array_values.sv",
+              "contains": "2 inside {by_name}, 10 inside {by_name},"
+            },
+            {
+              "file": "tests/ch11/test_inside_associative_array_values.sv",
+              "contains": "200 inside {by_number}"
+            },
+            {
+              "file": "tests/ch11/test_inside_associative_array_values.expected",
+              "contains": "by number: 1 0"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -136050,6 +136343,31 @@
               "contains": "declared bounds: 1 1 1 0"
             }
           ]
+        },
+        {
+          "test": "tests/ch6/test_enum_base_type_range_selects.sv",
+          "observation": "Bits and parts of enumeration variables with a descending base range above zero and an ascending base range are read by their declared indices.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "72433011bf96472b310ebe5c2a3426b83f86ce8d490e905a017b98100d03384e",
+          "evidence": [
+            {
+              "file": "tests/ch6/test_enum_base_type_range_selects.sv",
+              "contains": "typedef enum logic [7:4]"
+            },
+            {
+              "file": "tests/ch6/test_enum_base_type_range_selects.sv",
+              "contains": "level[7], level[6], level[5],"
+            },
+            {
+              "file": "tests/ch6/test_enum_base_type_range_selects.sv",
+              "contains": "order[0:1], order[2:3]"
+            },
+            {
+              "file": "tests/ch6/test_enum_base_type_range_selects.expected",
+              "contains": "level 1100, parts 11 00"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -138133,6 +138451,27 @@
             {
               "file": "tests/gen/ch11/test_gen_width_carry_08.expected",
               "contains": "629a7477304c27d8"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_constraint_sum_wraps_at_expression_width.sv",
+          "observation": "The same sum has a solution only through a lost carry when it is compared with a narrow constant and none when it is compared with a wide one.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "d0258ac537fcaaf9b7e0af65d63a0542733145e311c61894e5acae36bb001fd4",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_constraint_sum_wraps_at_expression_width.sv",
+              "contains": "with { a + b == 4'd2; };"
+            },
+            {
+              "file": "tests/ch18/test_constraint_sum_wraps_at_expression_width.sv",
+              "contains": "with { a + b == 2; };"
+            },
+            {
+              "file": "tests/ch18/test_constraint_sum_wraps_at_expression_width.expected",
+              "contains": "sum, 4 bits: 1, 9 9"
             }
           ]
         }
@@ -147178,6 +147517,27 @@
               "contains": "T5: PASS - foreach break at value 3: [1][2]"
             }
           ]
+        },
+        {
+          "test": "tests/ch12/test_foreach_two_dimensions_with_delay.sv",
+          "observation": "A foreach loop whose body contains a delay visits all elements of a dynamic array with rows of different sizes and of an array with a packed dimension, in order.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "1b33670ec04dece34954f0a30d0158c8d4cc41d4ea8c2a24492bae9f27703352",
+          "evidence": [
+            {
+              "file": "tests/ch12/test_foreach_two_dimensions_with_delay.sv",
+              "contains": "foreach (rows[i, j]) begin"
+            },
+            {
+              "file": "tests/ch12/test_foreach_two_dimensions_with_delay.sv",
+              "contains": "foreach (words[i, j])"
+            },
+            {
+              "file": "tests/ch12/test_foreach_two_dimensions_with_delay.expected",
+              "contains": "5: [0][0]=1 [0][1]=2 [2][0]=3 [2][1]=4 [2][2]=5"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -155315,6 +155675,27 @@
               "contains": "explicit top=555.0000 child=0.5550"
             }
           ]
+        },
+        {
+          "test": "tests/ch19/test_sample_default_argument_calls_function.sv",
+          "observation": "The default of a sample argument calls a function of the module at each call that omits the argument and not at the call that gives it.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "d4d563479bff24e88a154f7c31c552840308f9fdb20f9a4c4be14b771c07c52f",
+          "evidence": [
+            {
+              "file": "tests/ch19/test_sample_default_argument_calls_function.sv",
+              "contains": "int level = next_level());"
+            },
+            {
+              "file": "tests/ch19/test_sample_default_argument_calls_function.sv",
+              "contains": "g.sample(2, 4);"
+            },
+            {
+              "file": "tests/ch19/test_sample_default_argument_calls_function.expected",
+              "contains": "2 calls, level 3 of 4"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -159017,6 +159398,27 @@
             {
               "file": "tests/ch14/test_syntax_clocking_drive_forms.sv",
               "contains": "  logic [2:0] d = 3'b000;"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch14/test_synchronous_drive_cycle_delay_to_select.sv",
+          "observation": "Synchronous drives with a cycle delay to one bit and to a part of a clockvar mature in the requested cycles and change only the selected bits.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7073a654e9f5619b5e3e55dfb2155e4ef503b8bd795f777bd94c8444a6089e61",
+          "evidence": [
+            {
+              "file": "tests/ch14/test_synchronous_drive_cycle_delay_to_select.sv",
+              "contains": "cb.r[1] <= ##2 1'b1;"
+            },
+            {
+              "file": "tests/ch14/test_synchronous_drive_cycle_delay_to_select.sv",
+              "contains": "cb.r[4:3] <= ##1 2'b10;"
+            },
+            {
+              "file": "tests/ch14/test_synchronous_drive_cycle_delay_to_select.expected",
+              "contains": "26: 10011 00010"
             }
           ]
         }
@@ -166629,6 +167031,27 @@
               "contains": "t=10 fail: a=9 b=7 a+d=11 scaled(a)=93 past a=5 b=0; now a=13 b=9\nt=20 fail: a=13 b=9 a+d=15 scaled(a)=133 past a=9 b=7; now a=13 b=9"
             }
           ]
+        },
+        {
+          "test": "tests/ch16/test_pure_dpi_function_in_assertion_expression.sv",
+          "observation": "A pure imported function in cover and assert properties is called with sampled argument values and agrees with an equal function of the module.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "89519eb0903d8fd3846c490d9dd825e2e278f856f5abc4f867eba1f7eec4068b",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_pure_dpi_function_in_assertion_expression.sv",
+              "contains": "import \"DPI-C\" pure function int vt_pure_assertion_next(input int value);"
+            },
+            {
+              "file": "tests/ch16/test_pure_dpi_function_in_assertion_expression.sv",
+              "contains": "vt_pure_assertion_next(v) == next(v)"
+            },
+            {
+              "file": "tests/ch16/test_pure_dpi_function_in_assertion_expression.sv",
+              "contains": "import 1, function 1, failures 0"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -168000,6 +168423,31 @@
             {
               "file": "tests/ch16/test_assertion_observed_region_values.expected",
               "contains": "a_clk posedge clk iff g: ticks 30"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv",
+          "observation": "Assertions that read changing variables through a set membership, a logical equivalence, a replication and an array query function see only sampled values.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "145f1f371c66440d811a273390176d4b81bd25f521e62fed69996c48e8eb61b3",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv",
+              "contains": "n inside {[0:3]}"
+            },
+            {
+              "file": "tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv",
+              "contains": "(n < 4) <-> 1'b1"
+            },
+            {
+              "file": "tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv",
+              "contains": "$size(list) == n"
+            },
+            {
+              "file": "tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.expected",
+              "contains": "4 ticks, failures 0 0 0 0"
             }
           ]
         }
@@ -177105,6 +177553,52 @@
             {
               "file": "tests/ch16/test_sequence_attached_call_kinds_order_region.expected",
               "contains": "25: function 1\n25: task, nba = 3\n25: function method 2\n25: task method 3\n25: system task"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_sequence_match_item_queue_method.sv",
+          "observation": "The void method that appends to a queue is attached to two sequences and stores the sampled value of its argument at each match.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "90e51617b282df9de8d7468a453e26359b841d24da38ded2955495749cb14ba9",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_sequence_match_item_queue_method.sv",
+              "contains": "(valid[0], taken.push_back(v))"
+            },
+            {
+              "file": "tests/ch16/test_sequence_match_item_queue_method.sv",
+              "contains": "valid[0] ##1 (valid[0], ends.push_back(v))"
+            },
+            {
+              "file": "tests/ch16/test_sequence_match_item_queue_method.expected",
+              "contains": "taken 4"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch16/test_sequence_match_item_sampled_arguments.sv",
+          "observation": "A task, a void function and a system task attached to sequences receive the values that their arguments had before the clock edge that changes them.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "b26c10f97f9483753a12f2e4e945f91092397921103e9fdfd154c55a550dc58f",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_sequence_match_item_sampled_arguments.sv",
+              "contains": "(v < 20, store(v))"
+            },
+            {
+              "file": "tests/ch16/test_sequence_match_item_sampled_arguments.sv",
+              "contains": "(v < 20, note(v, v * 2))"
+            },
+            {
+              "file": "tests/ch16/test_sequence_match_item_sampled_arguments.sv",
+              "contains": "(v < 20, $display(\"v %0d\", v))"
+            },
+            {
+              "file": "tests/ch16/test_sequence_match_item_sampled_arguments.expected",
+              "contains": "10: task 1, function 1 2, now 11"
             }
           ]
         }
@@ -195422,6 +195916,44 @@
               "contains": "p * q == 667: p=23 q=29"
             }
           ]
+        },
+        {
+          "test": "tests/ch18/test_constraint_inside_mixed_signedness.sv",
+          "observation": "The only solution of a membership constraint between a signed member and an unsigned constant is negative, and the solver finds it.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "cded76265baeaf08168c6ed27092c5ddec38929a2cbb364ab33be9ae3ca08d4c",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_constraint_inside_mixed_signedness.sv",
+              "contains": "constraint c_unsigned { s inside {6'd6}; }"
+            },
+            {
+              "file": "tests/ch18/test_constraint_inside_mixed_signedness.expected",
+              "contains": "randomize 1, s -2, t -4"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_constraint_inside_state_variables.sv",
+          "observation": "Membership sets that name a state variable, an expression of it and a queue offer their current values, so the single remaining solution is found, and the call fails when none remains.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "c8c241b3905bee641842a7c238e30c0a05e0a7d2ae5d35c6e83307608abfb44f",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_constraint_inside_state_variables.sv",
+              "contains": "constraint c_single { single inside {w, 3}; single != 3; }"
+            },
+            {
+              "file": "tests/ch18/test_constraint_inside_state_variables.sv",
+              "contains": "constraint c_element { element inside {3, q}; element > 50; }"
+            },
+            {
+              "file": "tests/ch18/test_constraint_inside_state_variables.expected",
+              "contains": "1: 20 21 90"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -198215,6 +198747,23 @@
               "contains": "values outside the list: 0, values of weight zero: 0"
             }
           ]
+        },
+        {
+          "test": "tests/ch18/test_dist_on_associative_array_element.sv",
+          "observation": "A distribution on one element of an associative array gives this element only listed values of positive weight, and other elements all values.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "ea1910957cfca98683f901360fccf321e9c29433a1ecbfd975c5ee948b1e6011",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_dist_on_associative_array_element.sv",
+              "contains": "constraint c_low { a[\"low\"] dist {1 := 1, [2:3] :/ 2, 9 := 0}; }"
+            },
+            {
+              "file": "tests/ch18/test_dist_on_associative_array_element.expected",
+              "contains": "low 1110, any above 3: 1, entries 2"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -198590,6 +199139,27 @@
             {
               "file": "tests/ch18/test_dist_weight_ratios.expected",
               "contains": "i: 4 and 5 each in 240..360 1, other values 0"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_dist_negative_weight_is_unsigned.sv",
+          "observation": "Items whose weight is a negative literal, a negative weight of a range or a negative variable dominate items of small positive weight.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "616676d7b69dca37fe5c1b9e12c84adb6809d6610992e89cecde57be73b7205c",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_dist_negative_weight_is_unsigned.sv",
+              "contains": "{ a dist {1 := -1, 2 := 3, 3 := 3}; }"
+            },
+            {
+              "file": "tests/ch18/test_dist_negative_weight_is_unsigned.sv",
+              "contains": "{ c dist {7 := w, 8 := 3}; }"
+            },
+            {
+              "file": "tests/ch18/test_dist_negative_weight_is_unsigned.sv",
+              "contains": "solved 100: 100 100 100"
             }
           ]
         }
@@ -199080,6 +199650,31 @@
               "contains": "mode 1 in 340..460 1, failures 0, illegal 0"
             }
           ]
+        },
+        {
+          "test": "tests/ch18/test_inline_constraint_if_on_caller_variables.sv",
+          "observation": "With a condition on an argument of the calling task, the first constraint set holds in one call and the constraint set of else in the other.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "137149232b5c477f78731f53d6bc56441352c17269573d8b42cb783054612008",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_inline_constraint_if_on_caller_variables.sv",
+              "contains": "if (mode == 1) w == 4; else w == base;"
+            },
+            {
+              "file": "tests/ch18/test_inline_constraint_if_on_caller_variables.sv",
+              "contains": "foreach (list[i]) list[i] == base + i;"
+            },
+            {
+              "file": "tests/ch18/test_inline_constraint_if_on_caller_variables.sv",
+              "contains": "w dist {base := 1, base + 1 := 0};"
+            },
+            {
+              "file": "tests/ch18/test_inline_constraint_if_on_caller_variables.expected",
+              "contains": "foreach 1: 1 10 11 12"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -199155,6 +199750,27 @@
             {
               "file": "tests/ch18/test_foreach_dynamic_multidim_constraint.expected",
               "contains": "m: m[3][0]=30 m[3][1]=31 m[2][0]=20 m[2][1]=21 m[1][0]=10 m[1][1]=11"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_rand_two_dimensional_array_of_structures.sv",
+          "observation": "The random members of structures in a two-dimensional array are solved under a foreach constraint, and the other members keep their values.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7d71676022effe08eb3a969273806fab93b4e16aa2584b2906827435df12cda2",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_rand_two_dimensional_array_of_structures.sv",
+              "contains": "rand part_t a[2][3];"
+            },
+            {
+              "file": "tests/ch18/test_rand_two_dimensional_array_of_structures.sv",
+              "contains": "foreach (a[i, j]) a[i][j].v == 10 * i + j + 1;"
+            },
+            {
+              "file": "tests/ch18/test_rand_two_dimensional_array_of_structures.sv",
+              "contains": "1: v 1 2 3 11 12 13, fixed 0 1 2 1 2 3"
             }
           ]
         }
@@ -200034,6 +200650,23 @@
             {
               "file": "tests/ch18/test_solve_before_probability.expected",
               "contains": "unordered: failures 0, illegal 0, s==1 in 100..220 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_solve_before_between_elements_of_one_array.sv",
+          "observation": "Two ordering constraints between elements of one array leave every legal pair of values reachable and never make the call fail.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "ee1b1d60d8b442fd0f59d7bd865deaa0efe64af74d3a9426b0abb2c072d88ad6",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_solve_before_between_elements_of_one_array.sv",
+              "contains": "constraint c_order { solve a[0] before a[1]; solve a[1] before a[2]; }"
+            },
+            {
+              "file": "tests/ch18/test_solve_before_between_elements_of_one_array.sv",
+              "contains": "solved 400, broken 0, pairs 011101110"
             }
           ]
         }
@@ -206499,6 +207132,27 @@
               "contains": "ok 1 index 1 cells 0 9 0"
             }
           ]
+        },
+        {
+          "test": "tests/ch18/test_scope_randomize_array_variables.sv",
+          "observation": "Arrays of three kinds are arguments of the scope function, their elements follow foreach constraints, and their sizes follow size constraints.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "f3adadf9f80749d6d433f8e47d2c57463ea926c2a22fd84ac8152dbe9360c405",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_scope_randomize_array_variables.sv",
+              "contains": "std::randomize(row) with"
+            },
+            {
+              "file": "tests/ch18/test_scope_randomize_array_variables.sv",
+              "contains": "std::randomize(list, items) with {"
+            },
+            {
+              "file": "tests/ch18/test_scope_randomize_array_variables.expected",
+              "contains": "1: sizes 3 2, -1 0 1, 7 8"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -208173,6 +208827,27 @@
             {
               "file": "tests/ch18/test_randcase_weight_precision.expected",
               "contains": "8-bit weight a + b: taken 0 times, weight 1 taken 100 times"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch18/test_randcase_weights_wider_than_64_bits.sv",
+          "observation": "Weights of more bits than a machine word select their item each time when all other weights are zero.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "cbe5f8e1b19ae8ce5208a130bb623685e97561c67b6f746ca521e5cbd433dc45",
+          "evidence": [
+            {
+              "file": "tests/ch18/test_randcase_weights_wider_than_64_bits.sv",
+              "contains": "bit [79:0] top_bit = 80'd1 << 79;"
+            },
+            {
+              "file": "tests/ch18/test_randcase_weights_wider_than_64_bits.sv",
+              "contains": "one: taken++;"
+            },
+            {
+              "file": "tests/ch18/test_randcase_weights_wider_than_64_bits.sv",
+              "contains": "20 20 20 0"
             }
           ]
         }
@@ -210364,6 +211039,27 @@
             {
               "file": "tests/ch19/test_cg_embedded_in_class.expected",
               "contains": "o1: 50.00 o2: 25.00"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch19/test_coverpoint_expression_with_this.sv",
+          "observation": "Coverpoints of an embedded covergroup that name a property with and without this collect the same values of their own object.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "74390c71c7e23f8ac432d1ea05178504edec0396a1aaf528d51dcaaecb05c671",
+          "evidence": [
+            {
+              "file": "tests/ch19/test_coverpoint_expression_with_this.sv",
+              "contains": "c_this: coverpoint this.v;"
+            },
+            {
+              "file": "tests/ch19/test_coverpoint_expression_with_this.sv",
+              "contains": "c_expression: coverpoint this.v + 2'd1"
+            },
+            {
+              "file": "tests/ch19/test_coverpoint_expression_with_this.expected",
+              "contains": "a 25 25 100"
             }
           ]
         }
@@ -216129,6 +216825,23 @@
             {
               "file": "tests/ch19/test_cg_cross_auto_types_scope_and_fields.expected",
               "contains": "xy=0 a=5 b=0 w=0 u=0: X1 3/3, X2 2/2, cw 1/1, cq 1/1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch19/test_cross_value_type_width.sv",
+          "observation": "The size of the automatic value type of a cross is the sum of the widths of its coverpoints and selects the tuple of a bin.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "043ba98a17ded2a9d839ba45b8f3ab92f30112036eacde8f531efb0b9a630221",
+          "evidence": [
+            {
+              "file": "tests/ch19/test_cross_value_type_width.sv",
+              "contains": "by_width.push_back('{$bits(CrossValType), 1});"
+            },
+            {
+              "file": "tests/ch19/test_cross_value_type_width.expected",
+              "contains": "<5,1>: 1 of 1"
             }
           ]
         }
@@ -226122,6 +226835,27 @@
             {
               "file": "tests/ch20/test_array_query_functions.expected",
               "contains": "ok   dimensions(dyn) = 2"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
+          "observation": "The dimension count is zero for real variables and for an unpacked structure and one for a string, a packed structure and an integer atom.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "d62dfe1f7ec06772b90c58e6b60e6e0d3deebb2049b3a9edb96441804af23f11",
+          "evidence": [
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
+              "contains": "$dimensions(r), $unpacked_dimensions(r)"
+            },
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
+              "contains": "$dimensions(u),"
+            },
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.expected",
+              "contains": "unpacked structure 0 0"
             }
           ]
         }
@@ -240431,6 +241165,31 @@
               "contains": "test_format_hierarchical_name_scopes.gen_blk"
             }
           ]
+        },
+        {
+          "test": "tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv",
+          "observation": "The hierarchical name printed in the action of a labeled deferred or concurrent assertion ends with the label, and that of an unlabeled one with the enclosing block.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "edddb1852e669856218c6889866fd2d84a35d92bc8f4ffabf2afbf73af3360da",
+          "evidence": [
+            {
+              "file": "tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv",
+              "contains": "p_check: assert property (@(posedge clk) 0) else $display(\"%0d: %m\", $time);"
+            },
+            {
+              "file": "tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv",
+              "contains": "#1 d_zero: assert #0 (!a)"
+            },
+            {
+              "file": "tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv",
+              "contains": "#1 d_final: assert final (!a)"
+            },
+            {
+              "file": "tests/ch16/test_deferred_and_concurrent_assertion_label_scope.expected",
+              "contains": "4: test_deferred_and_concurrent_assertion_label_scope.body.d_zero"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -241564,6 +242323,27 @@
             {
               "file": "tests/ch21/test_monitor_new_call_replaces_list.expected",
               "contains": "H b=ff"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_monitor_list_is_shared_by_all_instances.sv",
+          "observation": "A monitor started in a second instance ends the one of the first instance, and a third module switches the active list off and on.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "26436c86abad60d7ebd059f620fb45650b54086a3a11f48b122a8ad2feadfd39",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_monitor_list_is_shared_by_all_instances.sv",
+              "contains": "initial #START $monitor(\"%0d: instance %0d, n %0d\", $time, ID, n);"
+            },
+            {
+              "file": "tests/ch21/test_monitor_list_is_shared_by_all_instances.sv",
+              "contains": "#1 $monitoroff;"
+            },
+            {
+              "file": "tests/ch21/test_monitor_list_is_shared_by_all_instances.expected",
+              "contains": "26: instance 2, n 3"
             }
           ]
         }
@@ -292024,6 +292804,31 @@
               "contains": "refs v3=0 v74=a pq=1001 n=5a a=c esc=9"
             }
           ]
+        },
+        {
+          "test": "tests/ch23/test_port_expression_with_two_selects.sv",
+          "observation": "Explicit ports refer to a bit and to a part of an element of a packed array and to a concatenation of such bits.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "20f3e548f4396e81687748da94bc79152170ae90f8e5aa61d66b788a5c6571a4",
+          "evidence": [
+            {
+              "file": "tests/ch23/test_port_expression_with_two_selects.sv",
+              "contains": ".one(m[1][3])"
+            },
+            {
+              "file": "tests/ch23/test_port_expression_with_two_selects.sv",
+              "contains": ".mixed({m[1][0], m[0][3]})"
+            },
+            {
+              "file": "tests/ch23/test_port_expression_with_two_selects.sv",
+              "contains": ".out(r[1][2:0])"
+            },
+            {
+              "file": "tests/ch23/test_port_expression_with_two_selects.expected",
+              "contains": "m 1zz0_110z"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -301271,6 +302076,27 @@
               "contains": "top: bot.y=9 leaf.y=1"
             }
           ]
+        },
+        {
+          "test": "tests/ch27/test_same_class_name_in_generate_blocks.sv",
+          "observation": "The same class name finds the class of the enclosing generate block or loop iteration, and outside them that of the module, and each class has its own static variable.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "cdb7c01deb2592be637c9992ec1745886e0ae4c11af0eafaad761858cbb45a0b",
+          "evidence": [
+            {
+              "file": "tests/ch27/test_same_class_name_in_generate_blocks.sv",
+              "contains": "if (1) begin : second"
+            },
+            {
+              "file": "tests/ch27/test_same_class_name_in_generate_blocks.sv",
+              "contains": "static int n = i;"
+            },
+            {
+              "file": "tests/ch27/test_same_class_name_in_generate_blocks.expected",
+              "contains": "loop 100 401 302"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -304331,6 +305157,27 @@
             {
               "file": "tests/ch24/test_program_end_kills_descendants.expected",
               "contains": "10: p_short ends\n20: p_long sees shared = 1\n20: final, shared = 1"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch24/test_program_with_concurrent_assertion_ends.sv",
+          "observation": "The run ends in the time step in which the only initial procedure of the program ends, although the program has two cover statements and a clock is free running.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "93604ebef457b8c78fc4f56090b8c1051d2840be5525b408d4f76b8416714677",
+          "evidence": [
+            {
+              "file": "tests/ch24/test_program_with_concurrent_assertion_ends.sv",
+              "contains": "c_property: cover property (@(posedge clk) a) hits++;"
+            },
+            {
+              "file": "tests/ch24/test_program_with_concurrent_assertion_ends.sv",
+              "contains": "final $display(\"ended at %0d after %0d edges\", $time, ticks);"
+            },
+            {
+              "file": "tests/ch24/test_program_with_concurrent_assertion_ends.expected",
+              "contains": "ended at 32 after 3 edges"
             }
           ]
         }
@@ -333714,6 +334561,27 @@
             {
               "file": "tests/ch28/test_pull_supply_net_strength.expected",
               "contains": "vdd=Su1 gnd=SuX"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch28/test_supply_net_arrays_resolve_each_element.sv",
+          "observation": "Elements of arrays of supply nets keep their value against a strong driver and become unknown against an opposite driver of supply strength.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "a0aeb6cea0b420b7fc4c2521f9a76cc592ce84aa4e291e7dd588fa527b2221a9",
+          "evidence": [
+            {
+              "file": "tests/ch28/test_supply_net_arrays_resolve_each_element.sv",
+              "contains": "supply0 low[0:2];"
+            },
+            {
+              "file": "tests/ch28/test_supply_net_arrays_resolve_each_element.sv",
+              "contains": "assign (supply0, supply1) high[1][2] = 1'b0;"
+            },
+            {
+              "file": "tests/ch28/test_supply_net_arrays_resolve_each_element.expected",
+              "contains": "high 1x11 1111"
             }
           ]
         }
@@ -469965,6 +470833,23 @@
               "contains": "k_bin = constant vpiBinaryConst, size 8\nk_dec = constant vpiDecConst, size 8\nk_hex = constant vpiHexConst, size 8\nk_null = constant vpiNullConst\nk_oct = constant vpiOctConst, size 8\nk_real = constant vpiRealConst\nk_str = constant vpiStringConst, size 16"
             }
           ]
+        },
+        {
+          "test": "tests/ch37/test_vpi_literal_argument_constant_types.sv",
+          "observation": "The constant kind property of the literal arguments of a call tells decimal, binary, hexadecimal, octal, string and real literals apart.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "583f2c93c026175330eaecc549b6f53f912662defef9269bcded795d4f3c2745",
+          "evidence": [
+            {
+              "file": "tests/ch37/test_vpi_literal_argument_constant_types.sv",
+              "contains": "$vt_literals(8'd7, 4'b10x1, 12'hA5, 6'o17, \"abc\", 2.5);"
+            },
+            {
+              "file": "tests/ch37/test_vpi_literal_argument_constant_types.expected",
+              "contains": "vpiConstant, decimal, size 8, 00000111"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -497873,6 +498758,27 @@
             {
               "file": "tests/ch38/test_vpi_value_change_array_member_index.expected",
               "contains": "13: w[2] value 9, index 2, vpiArrayMember 1, indices 2"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.sv",
+          "observation": "Callbacks on arrays with a descending, an ascending and a partly negative range report the declared index and the new value of the written element.",
+          "reviewed_on": "2026-12-25",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "4e9657e0713851ef9d2ca72ade5f63a4e63debbbab1f8d06ca02c85c713d7f78",
+          "evidence": [
+            {
+              "file": "tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.sv",
+              "contains": "#1 low[-1] = 8'h30;"
+            },
+            {
+              "file": "tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.sv",
+              "contains": "#1 down[5] <= 8'h15;"
+            },
+            {
+              "file": "tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.expected",
+              "contains": "4: down index 5, 15"
             }
           ]
         }

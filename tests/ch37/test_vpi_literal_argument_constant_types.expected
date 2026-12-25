@@ -1,0 +1,6 @@
+vpiConstant, decimal, size 8, 00000111
+vpiConstant, binary, size 4, 10x1
+vpiConstant, hexadecimal, size 12, 000010100101
+vpiConstant, octal, size 6, 001111
+vpiConstant, string, size 24, abc
+vpiConstant, real, 2.5

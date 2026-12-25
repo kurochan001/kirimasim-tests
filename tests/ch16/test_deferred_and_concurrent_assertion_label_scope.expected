@@ -1,0 +1,6 @@
+1: test_deferred_and_concurrent_assertion_label_scope.bus.p_bus
+2: test_deferred_and_concurrent_assertion_label_scope.check.p_check
+3: test_deferred_and_concurrent_assertion_label_scope.p_module
+4: test_deferred_and_concurrent_assertion_label_scope.body.d_zero
+5: test_deferred_and_concurrent_assertion_label_scope.body.d_final
+6: test_deferred_and_concurrent_assertion_label_scope.body

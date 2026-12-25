@@ -1,0 +1,4 @@
+5: after wait_message
+6: after wait_key
+7: after wait_process
+9: 1 message, key 1

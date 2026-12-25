@@ -4,7 +4,7 @@
 
 [English](ch6.md) / [日本語](ch6.ja.md)
 
-[すべての章](README.ja.md) .テストは1881本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは1883本で、そのうち1213本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -84,6 +84,7 @@
 | [`test_net_wor`](../../tests/ch6/test_net_wor.sv) |ワーネットタイプ (有線- OR)| 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_udn_resolution`](../../tests/ch6/test_udn_resolution.sv) |テスト: UDN (ユーザ定義ネット) 解像度関数| 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_wand_edge_cases`](../../tests/ch6/test_wand_edge_cases.sv) |2つのドライバを解決する| 6.6.3 | Icarus Verilog 13.0 | x/z |
+| [`test_wired_net_arrays_through_inout_ports`](../../tests/ch6/test_wired_net_arrays_through_inout_ports.sv) |wand と wor の配列の各要素は、inout の配列ポートの両側のドライバから値が決まり、両側で同じ値が読める| 6.6.3 7.4.2 23.3.3.7 |規格のみ||
 | [`test_wired_net_resolution_tables`](../../tests/ch6/test_wired_net_resolution_tables.sv) |ワンド、トリアンド、ワー、トリオネット上の同じ強度のドライバは、0 , 1、x、zのすべての16対に対して、ANDとORのテーブルで解決される。| 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_wor_edge_cases`](../../tests/ch6/test_wor_edge_cases.sv) |2つのドライバを解決するネットを| 6.6.3 | Icarus Verilog 13.0 | x/z |
 | [`test_trireg_driven_capacitive_states_and_decay`](../../tests/ch6/test_trireg_driven_capacitive_states_and_decay.sv) |0 , 1 または x を駆動するときのドライバの値と駆動の強度を取得し、全てのオフ時にその値をその電荷強度に保持し、第3の遅延の電荷減衰時間の後にx に保存された値を失い、再び駆動したときにその時間を再起動し、減衰時間なしに保持する。| 6.6.4 6.6.4.2 6.3.2.1 6.6 6.7 28.15.2 28.16.2 28.16.2.1 21.2.1.4 |規格のみ| x/z |
@@ -378,6 +379,7 @@
 | [`test_typedef_types_edge_cases`](../../tests/ch6/test_typedef_types_edge_cases.sv) |ベクトルの typedef、配列の packed、符号なし int の組み合わせ| 6.18 | Icarus Verilog 13.0 ||
 | [`test_cast_enum`](../../tests/ch6/test_cast_enum.sv) |テスト：列挙型へのキャスト| 6.19 6.19.5 6.24.1 | Icarus Verilog 13.0 ||
 | [`test_enum_base_type_forms_and_int_default`](../../tests/ch6/test_enum_base_type_forms_and_int_default.sv) |基底型がない enum は int enum であり、基底型は integer 符号付き原子型、 integer 符号付きベクトル型、 packed 次元、または どちらかのタイプ名である。| 6.19 6.11 | Icarus Verilog 13.0 | x/z |
+| [`test_enum_base_type_range_selects`](../../tests/ch6/test_enum_base_type_range_selects.sv) |列挙型の変数のビット選択と部分選択は、右端が 0 でない範囲でも昇順の範囲でも、基底型で宣言した範囲を使う| 6.19 11.5.1 20.7 | Icarus Verilog 13.0 ||
 | [`test_enum_base_type_typedef_names`](../../tests/ch6/test_enum_base_type_typedef_names.sv) |数列のベース型は、packed次元を持たないinteger原子型を表す型名または、1つの次元を持つintegerベクトル型を表す型である。数え上げはそのタイプの幅と符号を持ち| 6.19 A.2.2.1 A.10 | Icarus Verilog 13.0 ||
 | [`test_enum_basic`](../../tests/ch6/test_enum_basic.sv) |基本テスト| 6.19 | Icarus Verilog 13.0 ||
 | [`test_enum_basic_edge_cases`](../../tests/ch6/test_enum_basic_edge_cases.sv) |エンナム基本エッジケース| 6.19 | Icarus Verilog 13.0 ||

@@ -14,7 +14,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Measure | Value |
 | --- | ---: |
-| Tests | 23178 |
+| Tests | 23221 |
 | Clauses in scope | 1095 |
 | Clauses out of scope | 64 |
 | Clauses with a direct test | 1095/1095 |
@@ -26,10 +26,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Oracle | Tests |
 | --- | ---: |
-| both releases | 1836 |
-| Icarus Verilog 13.0 only | 8735 |
-| Verilator 5.052 or 5.054 only | 3657 |
-| standard only | 8950 |
+| both releases | 1839 |
+| Icarus Verilog 13.0 only | 8736 |
+| Verilator 5.052 or 5.054 only | 3678 |
+| standard only | 8968 |
 
 <a id="章別"></a>
 
@@ -40,29 +40,29 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
 | 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
-| 6 | Data types | 1881 | 76 | 24.8 | 0 | 829 |
-| 7 | Aggregate data types | 2573 | 49 | 52.5 | 0 | 1460 |
+| 6 | Data types | 1883 | 76 | 24.8 | 0 | 830 |
+| 7 | Aggregate data types | 2575 | 49 | 52.6 | 0 | 1460 |
 | 8 | Classes | 648 | 43 | 15.1 | 0 | 277 |
-| 9 | Processes | 775 | 25 | 31.0 | 0 | 83 |
-| 10 | Assignment statements | 1353 | 18 | 75.2 | 0 | 586 |
-| 11 | Operators and expressions | 3773 | 42 | 89.8 | 0 | 1173 |
-| 12 | Procedural programming statements | 440 | 20 | 22.0 | 0 | 142 |
+| 9 | Processes | 777 | 25 | 31.1 | 0 | 83 |
+| 10 | Assignment statements | 1360 | 18 | 75.6 | 0 | 590 |
+| 11 | Operators and expressions | 3774 | 42 | 89.9 | 0 | 1174 |
+| 12 | Procedural programming statements | 441 | 20 | 22.1 | 0 | 142 |
 | 13 | Tasks and functions (subroutines) | 813 | 15 | 54.2 | 0 | 178 |
-| 14 | Clocking blocks | 205 | 15 | 13.7 | 0 | 71 |
+| 14 | Clocking blocks | 206 | 15 | 13.7 | 0 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 21 | 10.4 | 0 | 146 |
-| 16 | Assertions | 897 | 69 | 13.0 | 0 | 732 |
+| 16 | Assertions | 902 | 69 | 13.1 | 0 | 734 |
 | 17 | Checkers | 145 | 11 | 13.2 | 0 | 96 |
-| 18 | Constrained random value generation | 307 | 44 | 7.0 | 0 | 162 |
-| 19 | Functional coverage | 260 | 24 | 10.8 | 0 | 188 |
-| 20 | Utility system tasks and system functions | 1091 | 32 | 34.1 | 0 | 375 |
-| 21 | Input/output system tasks and system functions | 1296 | 48 | 27.0 | 0 | 344 |
+| 18 | Constrained random value generation | 318 | 44 | 7.2 | 0 | 165 |
+| 19 | Functional coverage | 263 | 24 | 11.0 | 0 | 190 |
+| 20 | Utility system tasks and system functions | 1092 | 32 | 34.1 | 0 | 376 |
+| 21 | Input/output system tasks and system functions | 1297 | 48 | 27.0 | 0 | 344 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
-| 23 | Modules and hierarchy | 624 | 34 | 18.4 | 0 | 195 |
-| 24 | Programs | 235 | 7 | 33.6 | 0 | 153 |
+| 23 | Modules and hierarchy | 625 | 34 | 18.4 | 0 | 196 |
+| 24 | Programs | 236 | 7 | 33.7 | 0 | 154 |
 | 25 | Interfaces | 289 | 12 | 24.1 | 0 | 68 |
 | 26 | Packages | 273 | 6 | 45.5 | 0 | 103 |
-| 27 | Generate constructs | 295 | 5 | 59.0 | 0 | 36 |
-| 28 | Gate-level and switch-level modeling | 423 | 26 | 16.3 | 0 | 91 |
+| 27 | Generate constructs | 296 | 5 | 59.2 | 0 | 36 |
+| 28 | Gate-level and switch-level modeling | 424 | 26 | 16.3 | 0 | 92 |
 | 29 | User-defined primitives | 148 | 14 | 10.6 | 0 | 37 |
 | 30 | Specify blocks | 74 | 23 | 3.2 | 0 | 35 |
 | 31 | Timing checks | 94 | 21 | 4.5 | 0 | 75 |
@@ -71,8 +71,8 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 34 | Protected envelopes | 59 | 68 | 0.9 | 0 | 26 |
 | 35 | Direct programming interface | 492 | 21 | 23.4 | 0 | 347 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 21 | 5.0 | 0 | 47 |
-| 37 | VPI object model diagrams | 304 | 96 | 3.2 | 0 | 283 |
-| 38 | VPI routine definitions | 278 | 47 | 5.9 | 0 | 199 |
+| 37 | VPI object model diagrams | 305 | 96 | 3.2 | 0 | 284 |
+| 38 | VPI routine definitions | 279 | 47 | 5.9 | 0 | 199 |
 | 39 | Assertion API | 51 | 7 | 7.3 | 0 | 50 |
 | 40 | Code coverage control and API | 46 | 18 | 2.6 | 0 | 42 |
 

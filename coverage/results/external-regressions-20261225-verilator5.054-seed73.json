@@ -1,0 +1,204 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev v5.054",
+ "tests": {
+  "ch10/test_continuous_assignment_of_class_handle": {
+   "status": "pass",
+   "inputs_sha256": "bea06e8121fba5290eda2fa4a952364df91f82d6e4510180e3c97afb43353d11"
+  },
+  "ch10/test_continuous_assignment_to_package_variables": {
+   "status": "pass",
+   "inputs_sha256": "a93020fe0d89ac2f801dc103729a5b242d844834cbb9e424ff4f6159758b2502"
+  },
+  "ch10/test_force_package_variable_and_rooted_names": {
+   "status": "pass",
+   "inputs_sha256": "30639030519c3087c347a18d3c7df40515e33be5300da290ebe6350e8da4109a"
+  },
+  "ch10/test_force_release_through_virtual_interface": {
+   "status": "known",
+   "reason": "build failed: %Error: Internal Error: tests/ch10/test_force_release_through_virtual_interface.sv:37:13: ../V3Force.cpp:103: Unsupported: opaque force path selector MEMBERSEL 'data'",
+   "inputs_sha256": "caefd10c7b8f97b88bf35dc0db9e5ac5a37c3844b1d516d4f2765276086f983f"
+  },
+  "ch10/test_net_alias_of_array_element": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch10/test_net_alias_of_array_element.sv:30:22: Unsupported: Operand of alias statement is not a variable reference",
+   "inputs_sha256": "7133164aeadbe2aa925667286a38f3a2ac243edf4f84670ef395ab8169c36f67"
+  },
+  "ch10/test_nonblocking_assignment_copies_class_handle": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch10/test_nonblocking_assignment_copies_class_handle.sv:32:7: Automatic lifetime variable not allowed in nonblocking assignment (IEEE 1800-2023 6.21): 'next'",
+   "inputs_sha256": "31a84148a4d9fe37bdefa6dcc4b93674109beb754cf82caddc2393822e183510"
+  },
+  "ch10/test_nonblocking_assignment_to_assignment_pattern": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch10/test_nonblocking_assignment_to_assignment_pattern.sv:31:5: Unsupported/Illegal: Assignment pattern member not underneath a supported construct: ASSIGNDLY",
+   "inputs_sha256": "2bd2b52ac09bd7e89591e65e983a360bbde02a36cfe87597152e216b5da9bcbe"
+  },
+  "ch11/test_inside_associative_array_values": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch11/test_inside_associative_array_values.sv:30:37: Inside operator not specified on associative arrays (IEEE 1800-2023 11.4.13)",
+   "inputs_sha256": "505866d7fdc13cad16f04f9679a42f2efe134d76cfd0997a3ac0df6784348f38"
+  },
+  "ch12/test_foreach_two_dimensions_with_delay": {
+   "status": "pass",
+   "inputs_sha256": "1b33670ec04dece34954f0a30d0158c8d4cc41d4ea8c2a24492bae9f27703352"
+  },
+  "ch14/test_synchronous_drive_cycle_delay_to_select": {
+   "status": "pass",
+   "inputs_sha256": "7073a654e9f5619b5e3e55dfb2155e4ef503b8bd795f777bd94c8444a6089e61"
+  },
+  "ch16/test_deferred_and_concurrent_assertion_label_scope": {
+   "status": "pass",
+   "inputs_sha256": "edddb1852e669856218c6889866fd2d84a35d92bc8f4ffabf2afbf73af3360da"
+  },
+  "ch16/test_pure_dpi_function_in_assertion_expression": {
+   "status": "pass",
+   "inputs_sha256": "89519eb0903d8fd3846c490d9dd825e2e278f856f5abc4f867eba1f7eec4068b"
+  },
+  "ch16/test_sampled_operands_of_inside_equivalence_and_queries": {
+   "status": "pass",
+   "inputs_sha256": "145f1f371c66440d811a273390176d4b81bd25f521e62fed69996c48e8eb61b3"
+  },
+  "ch16/test_sequence_match_item_queue_method": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch16/test_sequence_match_item_queue_method.sv:39:52: Unsupported: Write to variable in sampled expression",
+   "inputs_sha256": "90e51617b282df9de8d7468a453e26359b841d24da38ded2955495749cb14ba9"
+  },
+  "ch16/test_sequence_match_item_sampled_arguments": {
+   "status": "known",
+   "reason": "output differs: line 5 is 'v 21', expected '30: task 11, function 11 22, now 31'",
+   "inputs_sha256": "b26c10f97f9483753a12f2e4e945f91092397921103e9fdfd154c55a550dc58f"
+  },
+  "ch18/test_constraint_inside_mixed_signedness": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'outside: 0', expected 'outside: 1'",
+   "inputs_sha256": "cded76265baeaf08168c6ed27092c5ddec38929a2cbb364ab33be9ae3ca08d4c"
+  },
+  "ch18/test_constraint_inside_state_variables": {
+   "status": "pass",
+   "inputs_sha256": "c8c241b3905bee641842a7c238e30c0a05e0a7d2ae5d35c6e83307608abfb44f"
+  },
+  "ch18/test_constraint_signed_cast_of_mixed_sum": {
+   "status": "pass",
+   "inputs_sha256": "f9452bad7015230ec189b75dc939c6f6edc0a7b0274dbf8fd1b78190b5f43058"
+  },
+  "ch18/test_constraint_sum_wraps_at_expression_width": {
+   "status": "pass",
+   "inputs_sha256": "d0258ac537fcaaf9b7e0af65d63a0542733145e311c61894e5acae36bb001fd4"
+  },
+  "ch18/test_dist_negative_weight_is_unsigned": {
+   "status": "pass",
+   "inputs_sha256": "616676d7b69dca37fe5c1b9e12c84adb6809d6610992e89cecde57be73b7205c"
+  },
+  "ch18/test_dist_on_associative_array_element": {
+   "status": "pass",
+   "inputs_sha256": "ea1910957cfca98683f901360fccf321e9c29433a1ecbfd975c5ee948b1e6011"
+  },
+  "ch18/test_inline_constraint_if_on_caller_variables": {
+   "status": "pass",
+   "inputs_sha256": "137149232b5c477f78731f53d6bc56441352c17269573d8b42cb783054612008"
+  },
+  "ch18/test_rand_two_dimensional_array_of_structures": {
+   "status": "pass",
+   "inputs_sha256": "7d71676022effe08eb3a969273806fab93b4e16aa2584b2906827435df12cda2"
+  },
+  "ch18/test_randcase_weights_wider_than_64_bits": {
+   "status": "known",
+   "reason": "output differs: line 1 is '20 20 0 0', expected '20 20 20 0'",
+   "inputs_sha256": "cbe5f8e1b19ae8ce5208a130bb623685e97561c67b6f746ca521e5cbd433dc45"
+  },
+  "ch18/test_scope_randomize_array_variables": {
+   "status": "known",
+   "reason": "output differs: line 3 is '0: sizes 2 0, -52 -77 0, 0 0', expected '1: sizes 3 2, -1 0 1, 7 8'",
+   "inputs_sha256": "f3adadf9f80749d6d433f8e47d2c57463ea926c2a22fd84ac8152dbe9360c405"
+  },
+  "ch18/test_solve_before_between_elements_of_one_array": {
+   "status": "pass",
+   "inputs_sha256": "ee1b1d60d8b442fd0f59d7bd865deaa0efe64af74d3a9426b0abb2c072d88ad6"
+  },
+  "ch19/test_coverpoint_expression_with_this": {
+   "status": "pass",
+   "inputs_sha256": "74390c71c7e23f8ac432d1ea05178504edec0396a1aaf528d51dcaaecb05c671"
+  },
+  "ch19/test_cross_value_type_width": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch19/test_cross_value_type_width.sv:47:35: Unsupported: arguments of 'get_inst_coverage' of coverpoint or cross 'axb'",
+   "inputs_sha256": "043ba98a17ded2a9d839ba45b8f3ab92f30112036eacde8f531efb0b9a630221"
+  },
+  "ch19/test_sample_default_argument_calls_function": {
+   "status": "known",
+   "reason": "build failed: %Error: Internal Error: tests/ch19/test_sample_default_argument_calls_function.sv:33:3: ../V3Task.cpp:2497: FuncRef without fvar",
+   "inputs_sha256": "d4d563479bff24e88a154f7c31c552840308f9fdb20f9a4c4be14b771c07c52f"
+  },
+  "ch20/test_dimensions_of_types_without_dimensions": {
+   "status": "known",
+   "reason": "output differs: line 3 is 'unpacked structure 1 0', expected 'unpacked structure 0 0'",
+   "inputs_sha256": "d62dfe1f7ec06772b90c58e6b60e6e0d3deebb2049b3a9edb96441804af23f11"
+  },
+  "ch21/test_monitor_list_is_shared_by_all_instances": {
+   "status": "pass",
+   "inputs_sha256": "26436c86abad60d7ebd059f620fb45650b54086a3a11f48b122a8ad2feadfd39"
+  },
+  "ch23/test_port_expression_with_two_selects": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch23/test_port_expression_with_two_selects.sv:25:26: Unsupported: complex ports (IEEE 1800-2023 23.2.2.1/2)",
+   "inputs_sha256": "20f3e548f4396e81687748da94bc79152170ae90f8e5aa61d66b788a5c6571a4"
+  },
+  "ch24/test_program_with_concurrent_assertion_ends": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch24/test_program_with_concurrent_assertion_ends.sv:43:3: Unsupported: program decls within module decls",
+   "inputs_sha256": "93604ebef457b8c78fc4f56090b8c1051d2840be5525b408d4f76b8416714677"
+  },
+  "ch27/test_same_class_name_in_generate_blocks": {
+   "status": "pass",
+   "inputs_sha256": "cdb7c01deb2592be637c9992ec1745886e0ae4c11af0eafaad761858cbb45a0b"
+  },
+  "ch28/test_supply_net_arrays_resolve_each_element": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch28/test_supply_net_arrays_resolve_each_element.sv:33:36: Unsupported: Assignments with signal strength with LHS of type: ARRAYSEL",
+   "inputs_sha256": "a0aeb6cea0b420b7fc4c2521f9a76cc592ce84aa4e291e7dd588fa527b2221a9"
+  },
+  "ch37/test_vpi_literal_argument_constant_types": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_literal_argument_constant_types.sv:27:11: Unsupported or unknown PLI call: '$vt_literals'",
+   "inputs_sha256": "583f2c93c026175330eaecc549b6f53f912662defef9269bcded795d4f3c2745"
+  },
+  "ch38/test_vpi_array_callback_index_after_nonblocking_write": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.sv:32:5: Unsupported or unknown PLI call: '$vt_watch_arrays'",
+   "inputs_sha256": "4e9657e0713851ef9d2ca72ade5f63a4e63debbbab1f8d06ca02c85c713d7f78"
+  },
+  "ch6/test_enum_base_type_range_selects": {
+   "status": "pass",
+   "inputs_sha256": "72433011bf96472b310ebe5c2a3426b83f86ce8d490e905a017b98100d03384e"
+  },
+  "ch6/test_wired_net_arrays_through_inout_ports": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch6/test_wired_net_arrays_through_inout_ports.sv:42:26: VARREF 'test_wired_net_arrays_through_inout_ports.__pinNumber1__en0' is not an unpacked array, but is in an unpacked array context",
+   "inputs_sha256": "17252125b4153b418d90a875321a86ae37ca4d1b7a5f9af66cc5c620fee7e04f"
+  },
+  "ch7/test_associative_array_default_aggregate_pattern": {
+   "status": "pass",
+   "inputs_sha256": "a29c73f89f992eab8f057dd5738700a22461c7a3c8cbc36a12a44deac1ef44cc"
+  },
+  "ch7/test_ordering_methods_on_one_row": {
+   "status": "pass",
+   "inputs_sha256": "d6fb6f6e7bd05754fd44b232cbca236fdd125f1680d8ddb940cf777b04e86101"
+  },
+  "ch9/test_delay_control_followed_by_delay_control": {
+   "status": "pass",
+   "inputs_sha256": "67f5f38c93b2883751c6e4fe1a60c61d4b9476b6e878ad49ee58de5cb9739e77"
+  },
+  "ch9/test_disable_task_waiting_for_mailbox_semaphore_process": {
+   "status": "pass",
+   "inputs_sha256": "24d8ec51ecca5d88ce0199cf4cfecb44f289048aa931c49311fa631de87fb57d"
+  }
+ },
+ "generated_at": "2026-12-25T13:34:33.493502+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

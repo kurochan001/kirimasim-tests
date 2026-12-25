@@ -309,7 +309,7 @@ tests/ch5/test_identifier_categories_in_declarations.sv",Keep the plan and the e
 5,Lexical conventions,36,Programming language interface (PLI/VPI) overview,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,3,"tests/ch36/test_36_extra_builtin_systf_names.sv
 tests/ch36/test_vpi_systf_names.sv
 tests/ch5/test_builtin_methods_unaffected_by_pli_systf.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-5,Lexical conventions,37,VPI object model diagrams,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,7,"tests/ch37/test_vpi_attribute_parents.sv
+5,Lexical conventions,37,VPI object model diagrams,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,8,"tests/ch37/test_vpi_attribute_parents.sv
 tests/ch37/test_vpi_attribute_ports_params.sv
 tests/ch37/test_vpi_attribute_value_types.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 5,Lexical conventions,38,VPI routine definitions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,4,"tests/ch36/test_vpi_systf_names.sv
@@ -318,7 +318,7 @@ tests/ch38/test_vpi_unresolved_task_callback_supplies_called_name.sv","Check the
 5,Lexical conventions,39,Assertion API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 5,Lexical conventions,40,Code coverage control and API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch40/test_coverage_fsm_pragmas.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 5,Lexical conventions,41,Data read API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-6,Data types,7,Aggregate data types,M,Model registered,登録済み,8,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,2499,"tests/ch11/test_memory_invalid_address_2state.sv
+6,Data types,7,Aggregate data types,M,Model registered,登録済み,8,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,2501,"tests/ch11/test_memory_invalid_address_2state.sv
 tests/ch23/test_wire_array_ports_preserve_positions_with_different_bounds.sv
 tests/ch25/test_interface_variable_array_and_string_methods.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,8,Classes,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,235,"tests/ch13/test_evaluation_context_extended.sv
@@ -327,10 +327,10 @@ tests/ch20/test_typename_alias_of_specialized_class.sv",Keep the plan and the ev
 6,Data types,9,Processes,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,665,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",Keep the plan and the evidence of runs of the existing model,,
-6,Data types,10,Assignment statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1771,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,Data types,10,Assignment statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1772,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",Keep the plan and the evidence of runs of the existing model,,
-6,Data types,11,Operators and expressions,M,Model registered,登録済み,14,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,4211,"tests/ch11/test_A_extra_specparam_range.sv
+6,Data types,11,Operators and expressions,M,Model registered,登録済み,14,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,4213,"tests/ch11/test_A_extra_specparam_range.sv
 tests/ch11/test_a8_3_a8_4_constant_primaries.sv
 tests/ch11/test_concatenation_pattern_string_operand_and_replication_once.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,12,Procedural programming statements,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,309,"tests/ch11/test_propagated_operand_sign.sv
@@ -349,11 +349,11 @@ tests/ch15/test_mailbox_typeless_try_type_check.sv",Keep the plan and the eviden
 tests/ch16/test_property_int_formal_one_element_queue.sv
 tests/ch16/test_sequence_formal_cast_sum_width.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,17,Checkers,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-6,Data types,18,Constrained random value generation,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,15,"tests/ch18/test_rand_real_kinds_and_arrays.sv
-tests/ch37/test_vpi_variable_class_member_props.sv
-tests/gen/ch18/test_gen_cross_randreduce_33_signed_dynamic_sum_wide_2_sat_fail_sat.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+6,Data types,18,Constrained random value generation,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,16,"tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv
+tests/ch18/test_rand_real_kinds_and_arrays.sv
+tests/ch37/test_vpi_variable_class_member_props.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 6,Data types,19,Functional coverage,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch6/test_dollar_cross_bin_matches_all_tuples.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-6,Data types,20,Utility system tasks and system functions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1925,"tests/ch11/test_const_expr.sv
+6,Data types,20,Utility system tasks and system functions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1926,"tests/ch11/test_const_expr.sv
 tests/ch11/test_real_operand_result_types.sv
 tests/ch11/test_shortreal_result_and_condition_types.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,21,Input/output system tasks and system functions,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1678,"tests/ch10/test_continuous_strength_on_individual_net_bits.sv
@@ -362,7 +362,7 @@ tests/ch21/test_comb_systask_string_format.sv",Keep the plan and the evidence of
 6,Data types,22,Compiler directives,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,151,"tests/ch22/test_define_value_in_parameters.sv
 tests/ch22/test_resetall_default_nettype.sv
 tests/ch5/test_literals_macros_specify.sv",Keep the plan and the evidence of runs of the existing model,,
-6,Data types,23,Modules and hierarchy,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,466,"tests/ch10/test_interconnect_array_declaration_delay_and_two_declarators.sv
+6,Data types,23,Modules and hierarchy,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,467,"tests/ch10/test_interconnect_array_declaration_delay_and_two_declarators.sv
 tests/ch10/test_net_delay_port_driver_and_undriven.sv
 tests/ch23/test_23_extra_param_expressions.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,24,Programs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,77,"tests/ch24/test_program_automatic_lifetime.sv
@@ -371,13 +371,13 @@ tests/ch24/test_program_declaration_all_header_elements.sv",Keep the plan and th
 6,Data types,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,292,"tests/ch14/test_clocking_output_uses_shadowing_task_local_handle.sv
 tests/ch25/test_interface_declaration_all_header_elements.sv
 tests/ch25/test_interface_port_and_modport_names.sv",Keep the plan and the evidence of runs of the existing model,,
-6,Data types,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,317,"tests/ch23/test_module_declaration_all_header_elements.sv
-tests/ch24/test_program_declaration_all_header_elements.sv
-tests/ch25/test_interface_declaration_all_header_elements.sv",Keep the plan and the evidence of runs of the existing model,,
+6,Data types,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,318,"tests/ch10/test_continuous_assignment_to_package_variables.sv
+tests/ch23/test_module_declaration_all_header_elements.sv
+tests/ch24/test_program_declaration_all_header_elements.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,256,"tests/ch11/test_constant_primary_type_cast_pattern_and_generated_index.sv
 tests/ch22/test_define_value_in_parameters.sv
 tests/ch23/test_hierarchical_identifier_forms_through_instances.sv",Keep the plan and the evidence of runs of the existing model,,
-6,Data types,28,Gate-level and switch-level modeling,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,173,"tests/ch10/test_net_decl_assign_resolution.sv
+6,Data types,28,Gate-level and switch-level modeling,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,174,"tests/ch10/test_net_decl_assign_resolution.sv
 tests/ch23/test_23_extra_uwire_dominates.sv
 tests/ch23/test_23_extra_uwire_warn.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,29,User-defined primitives,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,38,"tests/ch23/test_interconnect_terminal_wire_resolution.sv
@@ -410,10 +410,10 @@ tests/ch37/test_vpi_variable_kinds_flags_sizes.sv",Keep the plan and the evidenc
 7,Aggregate data types,9,Processes,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,642,"tests/ch12/test_foreach_block_scope.sv
 tests/ch7/test_array_access.sv
 tests/ch7/test_assignment_forms.sv",Keep the plan and the evidence of runs of the existing model,,
-7,Aggregate data types,10,Assignment statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1297,"tests/ch10/test_assign_lhs_forms.sv
+7,Aggregate data types,10,Assignment statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1299,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_assignment_deep.sv
 tests/ch10/test_contassign_pattern_to_net_array.sv",Keep the plan and the evidence of runs of the existing model,,
-7,Aggregate data types,11,Operators and expressions,M,Model registered,登録済み,10,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,2280,"tests/ch10/test_assign_lhs_forms.sv
+7,Aggregate data types,11,Operators and expressions,M,Model registered,登録済み,10,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,2281,"tests/ch10/test_assign_lhs_forms.sv
 tests/ch10/test_contassign_select_of_struct_member.sv
 tests/ch10/test_lvalue_scopes_selects_and_concatenation_forms.sv",Keep the plan and the evidence of runs of the existing model,,
 7,Aggregate data types,12,Procedural programming statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,249,"tests/ch11/test_tagged_union_expression_and_matches_precedence.sv
@@ -426,7 +426,8 @@ tests/ch37/test_vpi_tf_call_kinds_relations.sv",Keep the plan and the evidence o
 7,Aggregate data types,15,Interprocess synchronization and communication,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,46,"tests/ch37/test_vpi_select_objects_event_arrays.sv
 tests/ch37/test_vpi_tf_call_kinds_relations.sv
 tests/ch7/test_associative_event_key_identity.sv",Keep the plan and the evidence of runs of the existing model,,
-7,Aggregate data types,16,Assertions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch37/test_vpi_typespec_kinds_more.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+7,Aggregate data types,16,Assertions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,2,"tests/ch16/test_sequence_match_item_queue_method.sv
+tests/ch37/test_vpi_typespec_kinds_more.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 7,Aggregate data types,17,Checkers,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 7,Aggregate data types,18,Constrained random value generation,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,21,"tests/ch18/test_array_reduction_element_type.sv
 tests/ch18/test_foreach_oob_constraints_need_guards.sv
@@ -443,7 +444,7 @@ tests/ch21/test_readmem_multidim_packed.sv",Keep the plan and the evidence of ru
 7,Aggregate data types,22,Compiler directives,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,9,"tests/gen/ch22/test_gen_cross_macro_actual_wrap_brace_member_unit.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_simple_member_same.sv
 tests/gen/ch22/test_gen_cross_macro_function_bare_cond_member_elsif.sv",Keep the plan and the evidence of runs of the existing model,,
-7,Aggregate data types,23,Modules and hierarchy,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,65,"tests/ch23/test_inout_net_array_ports_resolve_drivers_by_element_position.sv
+7,Aggregate data types,23,Modules and hierarchy,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,66,"tests/ch23/test_inout_net_array_ports_resolve_drivers_by_element_position.sv
 tests/ch23/test_root_and_array_scope_hierarchical_names.sv
 tests/ch23/test_variable_array_output_ports_preserve_order_after_element_nbas.sv",Keep the plan and the evidence of runs of the existing model,,
 7,Aggregate data types,24,Programs,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,36,"tests/gen/ch24/test_gen_cross_progframe_129_bit_known_u_output_scalar_before_end_ab.sv
@@ -458,9 +459,9 @@ tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv",K
 7,Aggregate data types,27,Generate constructs,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,74,"tests/ch10/test_force_deep_generate_scope.sv
 tests/ch7/test_multidim_packed_vector.sv
 tests/gen/ch27/test_gen_cross_genloop_129_bit_known_while_break_tail_if_up_3.sv",Keep the plan and the evidence of runs of the existing model,,
-7,Aggregate data types,28,Gate-level and switch-level modeling,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,114,"tests/gen/ch10/test_gen_cross_delay_129_bit_known_one_long_direct.sv
-tests/gen/ch10/test_gen_cross_delay_129_bit_known_three_short_direct.sv
-tests/gen/ch10/test_gen_cross_delay_129_bit_x_three_short_direct.sv",Keep the plan and the evidence of runs of the existing model,,
+7,Aggregate data types,28,Gate-level and switch-level modeling,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,115,"tests/ch28/test_supply_net_arrays_resolve_each_element.sv
+tests/gen/ch10/test_gen_cross_delay_129_bit_known_one_long_direct.sv
+tests/gen/ch10/test_gen_cross_delay_129_bit_known_three_short_direct.sv",Keep the plan and the evidence of runs of the existing model,,
 7,Aggregate data types,29,User-defined primitives,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 7,Aggregate data types,30,Specify blocks,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 7,Aggregate data types,31,Timing checks,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
@@ -483,9 +484,9 @@ tests/ch37/test_vpi_variable_parent_prefixes.sv","Check the candidates and sourc
 8,Classes,9,Processes,E2,Verified by existing tests; chapter pair not registered,P2,0,The stimulus and the observations of one test confirm both the clearing of a weak reference and the wakeup of a wait. The levels for a factor model are not defined.,Clearing of a weak reference and wakeup of a wait,Way of clearing / with or without an alias / order of starting the wait and clearing,Checks the wakeup time after an explicit clear of the weak reference. It does not depend on when GC runs.,1,tests/ch8/test_weak_reference_wait_cleared.sv,8,"tests/ch13/test_scopes_task_function_class.sv
 tests/ch20/test_stacktrace_function_call_contexts.sv
 tests/ch3/test_module_contains_classes_subroutines_processes.sv","Reuse the existing test, and check whether a factor model is needed and which conditions are missing",2026-11-05,"Codex (GPT-6), AI review"
-8,Classes,10,Assignment statements,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,41,"tests/ch10/test_assignment_deep.sv
-tests/ch10/test_nba_instance_part_rebind.sv
-tests/ch11/test_constant_primary_null_empty_arrays_and_operator_attributes.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+8,Classes,10,Assignment statements,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,43,"tests/ch10/test_assignment_deep.sv
+tests/ch10/test_continuous_assignment_of_class_handle.sv
+tests/ch10/test_nba_instance_part_rebind.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,11,Operators and expressions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,106,"tests/ch10/test_nba_instance_part_rebind.sv
 tests/ch11/test_class_handle_equality_base_on_left.sv
 tests/ch11/test_class_handle_equality_derived_on_left.sv",Keep the plan and the evidence of runs of the existing model,,
@@ -504,7 +505,8 @@ tests/gen/ch15/test_gen_cross_mailbox_129_bit_x_typeless_peek_after_bounded_obje
 8,Classes,18,Constrained random value generation,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,28,"tests/ch18/test_constraint_inherit_add_and_pure_chain.sv
 tests/ch18/test_constraint_override_specifiers_prototypes_pure_param.sv
 tests/ch18/test_inherited_randomize_hooks_call_defining_super_once.sv",Keep the plan and the evidence of runs of the existing model,,
-8,Classes,19,Functional coverage,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch8/test_class_shallow_copy_covergroup_handles.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+8,Classes,19,Functional coverage,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,2,"tests/ch19/test_coverpoint_expression_with_this.sv
+tests/ch8/test_class_shallow_copy_covergroup_handles.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,20,Utility system tasks and system functions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,19,"tests/ch13/test_parameterized_subroutines.sv
 tests/ch20/test_bits_member_through_null_handle.sv
 tests/ch20/test_stacktrace_function_call_contexts.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
@@ -514,9 +516,9 @@ tests/gen/ch13/test_gen_wide_constant_call_class_w255_unsigned.sv","Compare the 
 8,Classes,22,Compiler directives,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,9,"tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_cls_unit.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_simple_cls_elsif.sv
 tests/gen/ch22/test_gen_cross_macro_function_bare_simple_cls_other.sv",Keep the plan and the evidence of runs of the existing model,,
-8,Classes,23,Modules and hierarchy,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,54,"tests/ch23/test_scope_resolution_edge_cases_2.sv
-tests/ch37/test_vpi_scope_lifetimes.sv
-tests/ch6/test_param_without_default_not_implicit_top.sv",Keep the plan and the evidence of runs of the existing model,,
+8,Classes,23,Modules and hierarchy,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,56,"tests/ch10/test_continuous_assignment_of_class_handle.sv
+tests/ch23/test_scope_resolution_edge_cases_2.sv
+tests/ch27/test_same_class_name_in_generate_blocks.sv",Keep the plan and the evidence of runs of the existing model,,
 8,Classes,24,Programs,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,21,"tests/ch25/test_virtual_interface.sv
 tests/ch37/test_vpi_class_object_members.sv
@@ -524,9 +526,9 @@ tests/ch37/test_vpi_class_specialization_members.sv",Keep the plan and the evide
 8,Classes,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,45,"tests/ch23/test_scope_resolution_edge_cases_2.sv
 tests/ch26/test_package_import_in_method_body_and_enclosing_scope.sv
 tests/ch26/test_package_item_declaration_kinds.sv",Keep the plan and the evidence of runs of the existing model,,
-8,Classes,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,38,"tests/ch27/test_class_in_generate_block.sv
-tests/ch3/test_module_contains_classes_subroutines_processes.sv
-tests/gen/ch8/test_gen_cross_scopeclass_gen_case_function_local_derived_outer.sv",Keep the plan and the evidence of runs of the existing model,,
+8,Classes,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,39,"tests/ch27/test_class_in_generate_block.sv
+tests/ch27/test_same_class_name_in_generate_blocks.sv
+tests/ch3/test_module_contains_classes_subroutines_processes.sv",Keep the plan and the evidence of runs of the existing model,,
 8,Classes,28,Gate-level and switch-level modeling,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,29,User-defined primitives,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,30,Specify blocks,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
@@ -545,13 +547,13 @@ tests/ch38/test_vpi_class_reference_callbacks_report_identity_changes.sv","Check
 8,Classes,39,Assertion API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,40,Code coverage control and API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 8,Classes,41,Data read API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-9,Processes,10,Assignment statements,M,Model registered,登録済み,4,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,953,"tests/ch10/test_assignment_delays_with_time_units.sv
+9,Processes,10,Assignment statements,M,Model registered,登録済み,4,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,954,"tests/ch10/test_assignment_delays_with_time_units.sv
 tests/ch10/test_blocking_assignment_sequential_not_parallel.sv
-tests/ch10/test_intra_assignment_delay_keeps_large_ticks_and_target_evaluation_times.sv",Keep the plan and the evidence of runs of the existing model,,
+tests/ch10/test_force_package_variable_and_rooted_names.sv",Keep the plan and the evidence of runs of the existing model,,
 9,Processes,11,Operators and expressions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,461,"tests/ch11/test_divider_edge_cases.sv
 tests/ch11/test_fork_equality_assignment_to_automatic_vector_bit.sv
 tests/ch11/test_mintypmax_expressions.sv",Keep the plan and the evidence of runs of the existing model,,
-9,Processes,12,Procedural programming statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,242,"tests/ch12/test_for_declared_variables_local_automatic.sv
+9,Processes,12,Procedural programming statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,243,"tests/ch12/test_for_declared_variables_local_automatic.sv
 tests/ch12/test_for_loop_bitsel_accumulate.sv
 tests/ch12/test_foreach_block_scope.sv",Keep the plan and the evidence of runs of the existing model,,
 9,Processes,13,Tasks and functions (subroutines),M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,530,"tests/ch13/test_function_background_work_from_initial_and_descendant_threads.sv
@@ -560,7 +562,7 @@ tests/ch13/test_function_in_always_comb.sv",Keep the plan and the evidence of ru
 9,Processes,14,Clocking blocks,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,29,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/ch14/test_clocking_event_iff.sv
 tests/ch16/test_procedural_assertion_clock_inference.sv",Keep the plan and the evidence of runs of the existing model,,
-9,Processes,15,Interprocess synchronization and communication,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,138,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
+9,Processes,15,Interprocess synchronization and communication,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,139,"tests/ch13/test_function_nonblocking_statements_no_delay.sv
 tests/ch15/test_bounded_mailboxes_complete_two_serial_round_trips.sv
 tests/ch15/test_class_event_assignment_binds_new_waiter_to_source.sv",Keep the plan and the evidence of runs of the existing model,,
 9,Processes,16,Assertions,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,81,"tests/ch16/test_assertion_gated_clock_current_value.sv
@@ -579,18 +581,18 @@ tests/ch4/test_sched_comb_follows_nba_in_same_step.sv",Keep the plan and the evi
 9,Processes,22,Compiler directives,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,57,"tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_fork_unit.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_simple_fork_unit.sv
 tests/gen/ch22/test_gen_cross_macro_function_bare_simple_fork_other.sv",Keep the plan and the evidence of runs of the existing model,,
-9,Processes,23,Modules and hierarchy,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,135,"tests/ch23/test_module_common_item_kinds.sv
-tests/ch24/test_program_final_after_initial_ends.sv
-tests/ch26/test_scope_resolution.sv",Keep the plan and the evidence of runs of the existing model,,
+9,Processes,23,Modules and hierarchy,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,136,"tests/ch10/test_force_package_variable_and_rooted_names.sv
+tests/ch23/test_module_common_item_kinds.sv
+tests/ch24/test_program_final_after_initial_ends.sv",Keep the plan and the evidence of runs of the existing model,,
 9,Processes,24,Programs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,111,"tests/ch16/test_sequence_triggered.sv
 tests/ch24/test_program_attributed_and_generate_items.sv
 tests/ch24/test_program_end_kills_descendants.sv",Keep the plan and the evidence of runs of the existing model,,
 9,Processes,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,122,"tests/ch10/test_nba_then_event_control_same_step.sv
 tests/ch23/test_module_common_item_kinds.sv
 tests/ch25/test_modport_edge_cases_2.sv",Keep the plan and the evidence of runs of the existing model,,
-9,Processes,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,65,"tests/ch26/test_package_variable_wakes_processes.sv
-tests/ch26/test_scope_resolution.sv
-tests/ch26/test_std_package_access.sv",Keep the plan and the evidence of runs of the existing model,,
+9,Processes,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,66,"tests/ch10/test_force_package_variable_and_rooted_names.sv
+tests/ch26/test_package_variable_wakes_processes.sv
+tests/ch26/test_scope_resolution.sv",Keep the plan and the evidence of runs of the existing model,,
 9,Processes,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,98,"tests/ch23/test_module_common_item_kinds.sv
 tests/ch24/test_program_attributed_and_generate_items.sv
 tests/ch3/test_module_contains_classes_subroutines_processes.sv",Keep the plan and the evidence of runs of the existing model,,
@@ -648,18 +650,18 @@ tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",Keep the plan and 
 10,Assignment statements,22,Compiler directives,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,89,"tests/ch37/test_vpi_module_relations.sv
 tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_assign_same.sv
 tests/gen/ch22/test_gen_cross_macro_empty_bare_brace_assign_unit.sv",Keep the plan and the evidence of runs of the existing model,,
-10,Assignment statements,23,Modules and hierarchy,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,98,"tests/ch10/test_clear_module_string_between_two_class_task_calls.sv
-tests/ch10/test_interconnect_array_declaration_delay_and_two_declarators.sv
-tests/ch10/test_nba_interface_array_element.sv",Keep the plan and the evidence of runs of the existing model,,
+10,Assignment statements,23,Modules and hierarchy,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,100,"tests/ch10/test_clear_module_string_between_two_class_task_calls.sv
+tests/ch10/test_continuous_assignment_of_class_handle.sv
+tests/ch10/test_force_package_variable_and_rooted_names.sv",Keep the plan and the evidence of runs of the existing model,,
 10,Assignment statements,24,Programs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,63,"tests/gen/ch24/test_gen_cross_progassert_1_next_after_blocking_negedge_named_5.sv
 tests/gen/ch24/test_gen_cross_progassert_1_next_before_blocking_posedge_named_3.sv
 tests/gen/ch24/test_gen_cross_progassert_1_next_edge_nba_posedge_wildcard_3.sv",Keep the plan and the evidence of runs of the existing model,,
-10,Assignment statements,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,140,"tests/ch10/test_nba_interface_array_element.sv
-tests/ch10/test_nba_then_event_control_same_step.sv
-tests/ch10/test_nba_verification.sv",Keep the plan and the evidence of runs of the existing model,,
-10,Assignment statements,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,129,"tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv
-tests/ch26/test_package_variable_initializers_of_containers_and_structures.sv
-tests/ch26/test_package_variable_nba.sv",Keep the plan and the evidence of runs of the existing model,,
+10,Assignment statements,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,141,"tests/ch10/test_force_release_through_virtual_interface.sv
+tests/ch10/test_nba_interface_array_element.sv
+tests/ch10/test_nba_then_event_control_same_step.sv",Keep the plan and the evidence of runs of the existing model,,
+10,Assignment statements,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,131,"tests/ch10/test_continuous_assignment_to_package_variables.sv
+tests/ch10/test_force_package_variable_and_rooted_names.sv
+tests/ch26/test_package_structures_with_dynamic_members_take_their_initializers.sv",Keep the plan and the evidence of runs of the existing model,,
 10,Assignment statements,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,103,"tests/ch10/test_force_deep_generate_scope.sv
 tests/ch23/test_module_common_item_kinds.sv
 tests/ch27/test_gen_assign_complex.sv",Keep the plan and the evidence of runs of the existing model,,
@@ -679,7 +681,7 @@ tests/ch35/test_dpi_output_value_change_events.sv",Keep the plan and the evidenc
 10,Assignment statements,37,VPI object model diagrams,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,14,"tests/ch37/test_vpi_case_loop_force_stmts.sv
 tests/ch37/test_vpi_cast_pattern_constants.sv
 tests/ch37/test_vpi_cont_assign_bits_delays.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-10,Assignment statements,38,VPI routine definitions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,14,"tests/ch36/test_vpi_systf_function_in_continuous_assign.sv
+10,Assignment statements,38,VPI routine definitions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,15,"tests/ch36/test_vpi_systf_function_in_continuous_assign.sv
 tests/ch37/test_vpi_cont_assign_bits_delays.sv
 tests/ch37/test_vpi_cont_assign_drivers.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 10,Assignment statements,39,Assertion API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
@@ -691,19 +693,19 @@ tests/ch11/test_mux_edge_cases.sv",Keep the plan and the evidence of runs of the
 11,Operators and expressions,13,Tasks and functions (subroutines),M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,547,"tests/ch11/test_bit_reverse.sv
 tests/ch11/test_constant_function_scalar_one_bit_update.sv
 tests/ch11/test_constant_function_selected_one_bit_update.sv",Keep the plan and the evidence of runs of the existing model,,
-11,Operators and expressions,14,Clocking blocks,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+11,Operators and expressions,14,Clocking blocks,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch14/test_synchronous_drive_cycle_delay_to_select.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 11,Operators and expressions,15,Interprocess synchronization and communication,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,26,"tests/ch7/test_associative_event_key_identity.sv
 tests/gen/ch15/test_gen_combo_event_conditional_initializer.sv
 tests/gen/ch7/test_gen_event_key_update_alias_add.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-11,Operators and expressions,16,Assertions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,75,"tests/ch11/test_let_declared_in_clocking_block.sv
+11,Operators and expressions,16,Assertions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,76,"tests/ch11/test_let_declared_in_clocking_block.sv
 tests/ch11/test_let_sampled_value_clock_from_instance_context.sv
 tests/ch16/test_assertion_dist_as_inside.sv",Keep the plan and the evidence of runs of the existing model,,
 11,Operators and expressions,17,Checkers,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch17/test_checker_declaration_body_forms.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-11,Operators and expressions,18,Constrained random value generation,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,38,"tests/ch11/test_assignment_operator_row_takes_whole_right_operand.sv
+11,Operators and expressions,18,Constrained random value generation,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,42,"tests/ch11/test_assignment_operator_row_takes_whole_right_operand.sv
 tests/ch11/test_dist_integral_operand_kinds.sv
 tests/ch11/test_dist_weight_operands_include_arithmetic_and_conditionals.sv",Keep the plan and the evidence of runs of the existing model,,
 11,Operators and expressions,19,Functional coverage,E2,Verified by existing tests; chapter pair not registered,P2,0,The stimulus and the observations of one test confirm both the tolerance formula of real bins and the merging of bins. The levels for a factor model are not defined.,Tolerance formula of real bins and merging of bins,Absolute or relative tolerance / endpoint or outside / array of bins or single bin / order of overlapping ranges,Compares the number of hits and the total number of bins directly for a deterministic input sequence.,1,tests/ch19/test_cg_real_bins_tolerance_and_merge.sv,2,tests/ch19/test_cg_tolerance_bin_arrays_transitions.sv,"Reuse the existing test, and check whether a factor model is needed and which conditions are missing",2026-11-05,"Codex (GPT-6), AI review"
-11,Operators and expressions,20,Utility system tasks and system functions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1946,"tests/ch10/test_contassign_system_function_operand.sv
+11,Operators and expressions,20,Utility system tasks and system functions,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1948,"tests/ch10/test_contassign_system_function_operand.sv
 tests/ch11/test_arithmetic_wider_than_64_bits.sv
 tests/ch11/test_bit_manip.sv",Keep the plan and the evidence of runs of the existing model,,
 11,Operators and expressions,21,Input/output system tasks and system functions,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1636,"tests/ch11/test_bit_slicing.sv
@@ -819,7 +821,7 @@ tests/gen/ch13/test_gen_cross_deferarg_129_signed_constref_same_task_final_nba.s
 13,Tasks and functions (subroutines),17,Checkers,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 13,Tasks and functions (subroutines),18,Constrained random value generation,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,2,"tests/ch13/test_subroutine_call_forms_arguments_scopes_and_selects.sv
 tests/ch37/test_vpi_tf_call_kinds_relations.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-13,Tasks and functions (subroutines),19,Functional coverage,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+13,Tasks and functions (subroutines),19,Functional coverage,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch19/test_sample_default_argument_calls_function.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 13,Tasks and functions (subroutines),20,Utility system tasks and system functions,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,307,"tests/ch13/test_parameterized_subroutines.sv
 tests/ch13/test_system_tf_call_forms_without_assertions.sv
 tests/ch20/test_fatal_from_function.sv",Keep the plan and the evidence of runs of the existing model,,
@@ -952,17 +954,17 @@ tests/ch16/test_default_clocking_assertion_clocks.sv",Keep the plan and the evid
 16,Assertions,18,Constrained random value generation,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,2,"tests/ch16/test_assertion_dist_as_inside.sv
 tests/ch16/test_ch16_sim_bias_no_relaxation.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,19,Functional coverage,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch19/test_cg_sample_from_contexts.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-16,Assertions,20,Utility system tasks and system functions,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,128,"tests/ch16/test_assume_property_actions.sv
+16,Assertions,20,Utility system tasks and system functions,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,129,"tests/ch16/test_assume_property_actions.sv
 tests/ch16/test_concurrent_assert_actions.sv
 tests/ch16/test_concurrent_assertion_names_and_control.sv",Keep the plan and the evidence of runs of the existing model,,
-16,Assertions,21,Input/output system tasks and system functions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,14,"tests/ch16/test_immediate_assertion_label_scope.sv
-tests/ch21/test_strobe_sampled_value_current_step.sv
-tests/ch5/test_system_call_argument_forms.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+16,Assertions,21,Input/output system tasks and system functions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,15,"tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv
+tests/ch16/test_immediate_assertion_label_scope.sv
+tests/ch21/test_strobe_sampled_value_current_step.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,22,Compiler directives,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch37/test_vpi_module_relations.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,23,Modules and hierarchy,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,6,"tests/ch16/test_default_disable_iff_nested_module.sv
 tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv
 tests/ch23/test_bind_assertion_basic.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-16,Assertions,24,Programs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,42,"tests/ch16/test_assertions_in_interface_and_program.sv
+16,Assertions,24,Programs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,43,"tests/ch16/test_assertions_in_interface_and_program.sv
 tests/ch16/test_concurrent_assertion_places_and_kinds.sv
 tests/ch16/test_default_clocking_assertion_clocks.sv",Keep the plan and the evidence of runs of the existing model,,
 16,Assertions,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,20,"tests/ch16/test_assertions_in_interface_and_program.sv
@@ -979,7 +981,8 @@ tests/ch23/test_module_items_nonport_kinds.sv",Keep the plan and the evidence of
 16,Assertions,32,Backannotation using the standard delay format,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,33,Configuring the contents of a design,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,34,Protected envelopes,N,Out of scope,対象外,0,Chapter 34: protected envelopes are outside the behavioral verification of this suite. Check again when the policy changes.,Outside the behavioral crosses of this plan,,Not applicable,0,,0,,Check the policy again when the scope changes,2026-11-05,"Codex (GPT-6), AI review"
-16,Assertions,35,Direct programming interface,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch26/test_package_dpi_and_assertion_items.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+16,Assertions,35,Direct programming interface,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,2,"tests/ch16/test_pure_dpi_function_in_assertion_expression.sv
+tests/ch26/test_package_dpi_and_assertion_items.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,36,Programming language interface (PLI/VPI) overview,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 16,Assertions,37,VPI object model diagrams,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,21,"tests/ch37/test_vpi_assertion_objects.sv
 tests/ch37/test_vpi_clocked_sequence_body.sv
@@ -1052,7 +1055,8 @@ tests/ch37/test_vpi_class_specialization_members.sv","Check the candidates and s
 18,Constrained random value generation,39,Assertion API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 18,Constrained random value generation,40,Code coverage control and API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 18,Constrained random value generation,41,Data read API,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
-19,Functional coverage,20,Utility system tasks and system functions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,1,tests/ch19/test_option_struct_member_types.sv,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
+19,Functional coverage,20,Utility system tasks and system functions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,2,"tests/ch19/test_cross_value_type_width.sv
+tests/ch19/test_option_struct_member_types.sv","Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 19,Functional coverage,21,Input/output system tasks and system functions,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 19,Functional coverage,22,Compiler directives,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
 19,Functional coverage,23,Modules and hierarchy,R,"Deferred, needs analysis",未評価,0,The chapter pair alone does not identify a verification goal. The analysis of the individual interactions is deferred.,Not analyzed,,Not analyzed,0,,0,,"Check the candidates and sources of the citation search and consider a classification as E, C or N",,
@@ -1201,10 +1205,10 @@ tests/ch23/test_module_nested_declaration_kinds.sv",Keep the plan and the eviden
 23,Modules and hierarchy,25,Interfaces,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,53,"tests/ch10/test_nba_interface_array_element.sv
 tests/ch23/test_defparam_targets_module_interface_program.sv
 tests/ch23/test_module_common_item_kinds.sv",Keep the plan and the evidence of runs of the existing model,,
-23,Modules and hierarchy,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,108,"tests/ch23/test_bind_instance_can_be_followed_by_an_empty_module_item.sv
-tests/ch23/test_module_declaration_all_header_elements.sv
-tests/ch23/test_scope_resolution_edge_cases_2.sv",Keep the plan and the evidence of runs of the existing model,,
-23,Modules and hierarchy,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,181,"tests/ch23/test_defparam_before_generate.sv
+23,Modules and hierarchy,26,Packages,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,109,"tests/ch10/test_force_package_variable_and_rooted_names.sv
+tests/ch23/test_bind_instance_can_be_followed_by_an_empty_module_item.sv
+tests/ch23/test_module_declaration_all_header_elements.sv",Keep the plan and the evidence of runs of the existing model,,
+23,Modules and hierarchy,27,Generate constructs,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,182,"tests/ch23/test_defparam_before_generate.sv
 tests/ch23/test_elaboration_edge_cases.sv
 tests/ch23/test_generate_block_select_expr.sv",Keep the plan and the evidence of runs of the existing model,,
 23,Modules and hierarchy,28,Gate-level and switch-level modeling,M,Model registered,登録済み,1,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,71,"tests/ch23/test_23_extra_uwire_dominates.sv

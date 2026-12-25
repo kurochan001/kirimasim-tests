@@ -4,7 +4,7 @@
 
 [English](ch9.md) / [日本語](ch9.ja.md)
 
-[すべての章](README.ja.md) .テストは775本で、そのうち513本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは777本で、そのうち513本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -152,6 +152,7 @@
 | [`test_illegal_statement_label_before_join_none`](../../tests/ch9/test_illegal_statement_label_before_join_none.sv) |join_none の前に文のラベルを置くことはできません。| 9.3.5 | Verilator 5.052 |規格違反の設計|
 | [`test_statement_labels_name_blocks`](../../tests/ch9/test_statement_labels_name_blocks.sv) |ブロックの名前は、キーワードの後のブロック名と同じように、beginまたはforkの前のラベルで指定されます。 forループのラベルは、宣言された変数を持つループの名前を指定します。 foreachループのラベル は、ループの暗黙のブロックの名前を指 定します。それぞれの名前で参照され 機能を停止できます| 9.3.5 9.3.4 9.6.2 |規格のみ||
 | [`test_a6_5_event_trigger_forms`](../../tests/ch9/test_a6_5_event_trigger_forms.sv) |ブロッキングイベントトリガは即座にイベントを発生させ、遅延付きのノンブロッキングイベントトリガは、指定した時間単位数だけ後に発生させます。そのため、イベントを待つプロセスは、時刻1、5、11を記録します。| 9.4 15.5.2 15.5.3 A.6.5 |規格のみ||
+| [`test_delay_control_followed_by_delay_control`](../../tests/ch9/test_delay_control_followed_by_delay_control.sv) |パラメータ、変数、括弧で囲んだ式を使う遅延制御の後に、同じ文の中で別のタイミング制御を続けられる| 9.4 9.4.1 | Icarus Verilog 13.0 ||
 | [`test_illegal_comma_event_expression_positional_actual`](../../tests/ch9/test_illegal_comma_event_expression_positional_actual.sv) |コンマで区切られた部分を持つイベント式は 位置関数として渡されるため 括弧が必要です| 9.4 16.8.2 |規格のみ|規格違反の設計|
 | [`test_syntax_star_event_controls`](../../tests/ch9/test_syntax_star_event_controls.sv) |"@*"と"@(*)"はそれぞれのシグナルを待ち、そのシグナルが変化したときにそのシグナルを実行します。| 9.4 9.4.2 A.6.5 | Icarus Verilog 13.0 ||
 | [`test_syntax_timing_control_and_event_expressions`](../../tests/ch9/test_syntax_timing_control_and_event_expressions.sv) |遅延、イベント、繰り返しイベント制御は A.6.5 の前に置かれ、イベント式はエッジ、iff、or、コンマ、括弧、パッケージまたは階層識別子を持つ形式でそれぞれのイベントで起動される。| 9.4 9.4.1 9.4.2 9.4.3 A.6.5 A.6.4 | Verilator 5.052 ||
@@ -237,6 +238,7 @@
 | [`test_disable_stmt_edge_cases`](../../tests/ch9/test_disable_stmt_edge_cases.sv) |テスト: 文の端の大文字を無効にする| 9.6.2 | Icarus Verilog 13.0 ||
 | [`test_disable_task_from_another_process`](../../tests/ch9/test_disable_task_from_another_process.sv) |タスクの名前で disable を実行すると、タスクの実行中の活性化はすべて終了し、各コールはその呼び出し後に再開されます。| 9.6.2 | Icarus Verilog 13.0 ||
 | [`test_disable_task_unspecified_effects`](../../tests/ch9/test_disable_task_unspecified_effects.sv) |タスクを停止した際の出力引数と保留中の代入効果を観測する| 9.6.2 | Icarus Verilog 13.0 ||
+| [`test_disable_task_waiting_for_mailbox_semaphore_process`](../../tests/ch9/test_disable_task_waiting_for_mailbox_semaphore_process.sv) |mailbox の get、semaphore の get、process の await で止まっているタスクも disable で終わり、呼び出し側は先に進み、後から来たメッセージやキーを終わったタスクが取ることはない| 9.6.2 15.3.3 15.4.5 9.7 | Verilator 5.054 ||
 | [`test_disable_wait`](../../tests/ch9/test_disable_wait.sv) |プロセス制御| 9.6.2 9.4.3 | Icarus Verilog 13.0 ||
 | [`test_function_disable_caller_observation`](../../tests/ch9/test_function_disable_caller_observation.sv) |関数が自身のブロックを停止し、別ビルドで呼び出し元を停止する場合を観測する| 9.6.2 | Icarus Verilog 13.0 ||
 | [`test_illegal_disable_function`](../../tests/ch9/test_illegal_disable_function.sv) |関数は無効化できませんが 関数内の名前付きブロックや タスク自体が無効化されます| 9.6.2 | Icarus Verilog 13.0 |規格違反の設計|

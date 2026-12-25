@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 29.01%、全環境での実行確認 89.92%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 29.15%、全環境での実行確認 89.92%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -93,6 +93,10 @@
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
+- `external-regressions-20261225-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T13:32:20.425047+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `external-regressions-20261225-kirimasim-87178d30.json`: `kirimasim 0.7.3 (commit 87178d30c5f9), built with GNU 13.3.0` / `2026-12-25T13:34:21.347673+00:00` / 17/12332 動作確認、古い入力との対応 0 件。
+- `external-regressions-20261225-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:27.497488+00:00` / 22/12332 動作確認、古い入力との対応 0 件。
+- `external-regressions-20261225-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:33.493502+00:00` / 22/12332 動作確認、古い入力との対応 0 件。
 - `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `fixture-review-20261218-kirimasim-9559fb63.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 16/12332 動作確認、古い入力との対応 0 件。
 - `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 動作確認、古い入力との対応 0 件。
@@ -7997,6 +8001,7 @@ worとtriorは構文/関数の別名ですワンドとトリアンドは構文/�
 規定の性質: `definition`。
 
 - [test_wired_net_resolution_tables.sv](../tests/ch6/test_wired_net_resolution_tables.sv): wand/triand に2本の同じ強さのドライバを置き、一方が 0 の全7組 (00,01,0x,0z,10,x0,z0) で wand=0 triand=0 になり、0 を含まない組では 0 にならない (例 '11 wand=1', '1x wand=x', 'zz wand=z') ことを確認する。 区別: wired-AND を通常の wire 解決で代用すると '01'/'10' で x、'0x'/'x0' で x になり、wand=0 にならない。0 以外の組でも 0 を返す実装なら '11'/'zz' の行が変わる。
+- [test_wired_net_arrays_through_inout_ports.sv](../tests/ch6/test_wired_net_arrays_through_inout_ports.sv): wand の配列と wor の配列の要素が inout の配列ポートの両側に一つずつドライバを持ち、どちらの側でも結線論理の結果が読める。
 
 ### SV2023-6.6.3-EXTRACT-WIRED-OR
 
@@ -15237,6 +15242,7 @@ packed \[ n-1：0 \]bit幅のベクトルへの代入として、符号付き／
 規定の性質: `mandatory`。
 
 - [test_signed_system_cast_shape_and_value.sv](../tests/ch11/test_signed_system_cast_shape_and_value.sv): NOTEの$signed/$unsignedとsigning castの結果同値規則を用いる。結果自身の$bits=8/65、one packed dimension/\[7:0\] bounds、marker concat値で幅維持を比較しdestination代入で隠さない。
+- [test_constraint_signed_cast_of_mixed_sum.sv](../tests/ch18/test_constraint_signed_cast_of_mixed_sum.sv): 符号付きと符号なしの和を signed にキャストする制約のすべての解で、自己決定の符号なしの和の最上位 bit が立っている。
 
 ### SV2023-6.24.1-EXTRACT-SIZE-CAST-POSITIVE
 
@@ -18786,6 +18792,7 @@ prev() は、与えられたインデックスの下にある最大の鍵を検�
 合格基準: 読み取りが欠けているときは、暗黙的なintegerデフォルトではなく-7を返します。
 
 - [test_assoc_string_empty_and_reverse_order.sv](../tests/ch7/test_assoc_string_empty_and_reverse_order.sv): Reading absent は暗黙的な integer のデフォルトではなく -7 を返します。
+- [test_associative_array_default_aggregate_pattern.sv](../tests/ch7/test_associative_array_default_aggregate_pattern.sv): 存在しないキーを読むと、構造体と固定長配列の代入パターンで書いた既定値が返り、エントリは作られない。
 
 ### SV2023-7.10-EXTRACT-POSITIVE-QUEUE-BOUND
 
@@ -19935,6 +19942,7 @@ sort() は with 式の順序に従って要素をリソースします。 with �
 規定の性質: `mandatory`。
 
 - [test_array_ordering_methods_with_and_iterator.sv](../tests/ch7/test_array_ordering_methods_with_and_iterator.sv): 動的配列 a={25,13,7,4} を a.sort(x) with (x % 10) で下1桁の昇順 13 4 25 7 に、queue b={3,-1,2} を b.sort() で値の昇順 -1 2 3 に、固定配列 f \[1:4\] を f\[1\]=1 … f\[4\]=8 に、文字列queue s を値順 apple fig pear と s.sort(w) with (w.len()) で長さ順 fig pear apple に並べ、shuffle後の sh.sort() で 1..8 に戻ることを表示する。 区別: with式を無視して要素値で並べる誤実装では a が 4 7 13 25、長さ順の行が値順になる。int を符号なしとして比較する誤実装(Verilator 5.052)では 'b.sort(): -1 2 3' が 2 3 -1 になり、固定配列の範囲順を誤る実装は f\[1\]=1 の行が変わる。
+- [test_ordering_methods_on_one_row.sv](../tests/ch7/test_ordering_methods_on_one_row.sv): 二次元配列の一つの行と、キューの配列の一つのキューを並べ替えると、その行の順序だけが変わる。
 
 ### SV2023-7.12.2-EXTRACT-SORT-RELATIONAL
 
@@ -24471,6 +24479,7 @@ integerは時間変化幅の2補数符号なしである。
 
 - [test_assign_delay_edge_cases.sv](../tests/ch9/test_assign_delay_edge_cases.sv) の場合、最初にチェックされた # 3 文が by3 を前進させる。次の #1 /#2 /#3 の順序で 総計 elapsed6 と最終 data3 をチェックしますcheck5 and8 の繰り返し遅延も単位を経過し、絶対時間ではなく前の実行に対する遅延を証明した。非アクティブキューの順序付けを主張するには # 0 のサブケースは使われません。
 - [test_integral_delays_preserve_single_ticks_beyond_double_integer_precision.sv](../tests/ch9/test_integral_delays_preserve_single_ticks_beyond_double_integer_precision.sv): 同じ境界付近で一ティックずつ続けて遅延する処理と、開始時から直接遅延する処理の時刻を比較する。
+- [test_delay_control_followed_by_delay_control.sv](../tests/ch9/test_delay_control_followed_by_delay_control.sv): 値が数値、パラメータ、変数、括弧で囲んだ式のどれであっても、遅延制御の後に別の遅延制御やイベント制御を続けられ、待ち時間は合計になる。
 
 ### SV2023-9.4.1-EXTRACT-SPECPARAM-DELAY-SDF
 
@@ -26008,6 +26017,8 @@ RHSは演算子が変化すると再評価し、評価結果が異なると新�
 - [test_contassign_system_function_operand.sv](../tests/ch10/test_contassign_system_function_operand.sv)：未知through10 , 01,11からpを変更し、符号付／符号なし付拡張、カウント、未知出力を比較し、システム関数を通して自動整数RHS再評価を実証した。
 - [test_continuous_assign.sv](../tests/ch10/test_continuous_assign.sv)：a／bの変更と分離したmuxセレクタの下で観測された算術的更新は、全体式の再評価を必要とする。
 - [test_assign_statements.sv](../tests/ch10/test_assign_statements.sv): 完了した期待された標準出力は results30 , 70 と 4 つのループ依存 results00 / 18/30/48 を加算する。固定したPASSラベルのみはクレジットされない。
+- [test_continuous_assignment_to_package_variables.sv](../tests/ch10/test_continuous_assignment_to_package_variables.sv): パッケージの変数の全体と、その要素、ビット、メンバーへの継続代入が、オペランドの変化に追従する。
+- [test_continuous_assignment_of_class_handle.sv](../tests/ch10/test_continuous_assignment_of_class_handle.sv): クラスのハンドルの継続代入と、そのクラス型の入出力ポートは、元の変数が変わるたびに新しいハンドルになる。
 
 ### SV2023-10.3.2-EXTRACT-VARIABLE-DECLARED-FIRST
 
@@ -26446,6 +26457,7 @@ variable_lvalue\<=オプション遅延またはイベント制御式を使用�
 - [test_nba_interface_array_element.sv](../tests/ch10/test_nba_interface_array_element.sv)：NBAの代入構文を2つのインスタンスと封入モジュールから定数／変数インデックスインタフェース配列にチェックし、明示的な独立した期待値を与える。
 - [test_nba_part_select.sv](../tests/ch10/test_nba_part_select.sv)：unpacked要素内の選択を含む不連結packed部NBA目的地をチェックする。影響を受けないビットとmerged44332211が観測されます。
 - [test_assignment_forms.sv](../tests/ch7/test_assignment_forms.sv)：単純、静的配列、packed項、計算インデックスNBA形式をチェックする。実際の更新後の値を比較し、観測されなかった選択子再評価タイミングを主張しない。
+- [test_nonblocking_assignment_to_assignment_pattern.sv](../tests/ch10/test_nonblocking_assignment_to_assignment_pattern.sv): ノンブロッキング代入の左辺が、型の付いたものと付かないものの両方で二つの変数の代入パターンになっていて、代入には古い値が使われる。
 
 ### SV2023-10.4.2-EXTRACT-NBA-LOCATION-CAPTURE
 
@@ -26578,6 +26590,7 @@ NBA更新は追加ブロッキング作業を引き起こし、これは反復�
 - [test_sched_nonblocking_overrides_later_blocking.sv](../tests/ch4/test_sched_nonblocking_overrides_later_blocking.sv)：後者のブロックwrite2は直ちに見えるが、活動作業後に先にスケジュールしたNBA1がそれを上書きする。
 - [test_intra_assignment_delay_nba_concatenation.sv](../tests/ch10/test_intra_assignment_delay_nba_concatenation.sv)：遅延付きのスカラー代入先と連結代入先は、更新time2のActive領域および#0後でも旧値を維持し、その後、期待する分割値at3を保持する。
 - [test_nba_intra_assignment_event_control.sv](../tests/ch10/test_nba_intra_assignment_event_control.sv)：at0 posedge10 の前にスケジューリングプロセスが続く。RHS changes3-to4日に直ちに更新されるが、延期更新は事件後stores3日に行われた。
+- [test_nonblocking_assignment_copies_class_handle.sv](../tests/ch10/test_nonblocking_assignment_copies_class_handle.sv): ノンブロッキング代入で変数、プロパティ、配列の要素に入れたハンドルは、同じ時点ではまだ null で、後で代入元のオブジェクトを指す。
 
 ### SV2023-10.5-EXTRACT-INITIALIZATION-NOT-DRIVER
 
@@ -26746,6 +26759,7 @@ bit／部分選択を許容するベクトルネットとこれらの連鎖を�
 規定の性質: `mandatory`。
 
 - [test_procedural_continuous_assign.sv](../tests/imported/ch10/test_procedural_continuous_assign.sv): 手続き代入だけの変数 v、連続代入で駆動される変数 cv、procedural assign 中の変数 av へ force し、v への手続き書込みと src の変化が無視されて ed→a9/aa が保たれ、release 後に cv が連続代入の 57 へ戻る表示を比べる。 区別: 連続代入をforceが上書きしない実装では `initial driven var forced` が13のままか `initial driven var settled` が57へ戻らず、procedural assignを上書きしない実装では `initial assign forced aa` と `follows` がaaにならず、手続き代入を止めない実装では `initial var written` が78になる。
+- [test_force_package_variable_and_rooted_names.sv](../tests/ch10/test_force_package_variable_and_rooted_names.sv): force したパッケージの変数と、ルートからの名前で force した変数は、release まで手続き代入の影響を受けず、その後の代入は待っているプロセスに見える。
 
 ### SV2023-10.6.2-EXTRACT-NO-FORCE-MIXED-DRIVEN-VARIABLE
 
@@ -26807,6 +26821,7 @@ release後、有効な連続代入または手続き的assignのドライバを�
 規定の性質: `mandatory`。
 
 - [test_force_edge_cases.sv](../tests/ch10/test_force_edge_cases.sv): sig にはアクティブな連続/手続き的割り当てドライバがありません。強制される間に衝突する write0 は無視されます。解放するには retain1 を必要とします。バスは同様に retains55 を、後に普通の書き込みは sig1 /busff を復元します。警備されていないラベルだけでは証拠ではない印刷された値は 外部のオラクルにチェックされます
+- [test_force_release_through_virtual_interface.sv](../tests/ch10/test_force_release_through_virtual_interface.sv): インタフェースのインスタンスの変数を仮想インタフェース経由で force、release すると、release の後も force した値を保ち、次の代入で変わる。
 
 ### SV2023-10.7-EXTRACT-DETERMINE-SIZES
 
@@ -27721,6 +27736,7 @@ unpacked連結は、その項目が自己決定型を必要とするため、他
 規定の性質: `definition`。
 
 - [test_alias_bidirectional_shared_drivers.sv](../tests/ch10/test_alias_bidirectional_shared_drivers.sv): ネット全体同士（a=b, c=d, e=f, g=h）の別名で、両方の名前のドライバが1本のネットとして解決され両名が同じ値と強度（St0/St0、We1/We1、HiZ/HiZ）を示し、ネットの一部ビットの別名alias w\[5:2\] = nで、w\[7:4\]側の駆動がn\[3:2\]に、n\[1:0\]側の駆動がw\[3:2\]に現れ、どちらにも結ばれないw\[1:0\]はzになる（w=101011zz n=1011）ことを表示する。 区別: 別名を別ネットとしてコピーする実装では片側の駆動がもう一方に現れず、a/bやc/dの片方が弱い値やzになる。部分選択の別名でビット対応を誤る（例えばw\[3:0\]に結ぶ、ビット順を反転する）とw=1010xx11等やn=0111等に変わり5行目が変わる。結ばれていないビットまで結ぶとw\[1:0\]がzでなくなる。
+- [test_net_alias_of_array_element.sv](../tests/ch10/test_net_alias_of_array_element.sv): ネット配列の一つの要素と alias で結んだネットは、どちらの名前で駆動しても、その要素と同じ値になる。
 
 ### SV2023-10.11-EXTRACT-ALIAS-PLACEMENT
 
@@ -32053,6 +32069,7 @@ unpacked配列集合メンバを特異要素まで再帰的にトラヴァース
 規定の性質: `mandatory`。
 
 - [test_inside_nested_unpacked_arrays.sv](../tests/ch11/test_inside_nested_unpacked_arrays.sv): 要素が固定長配列である動的配列 a、2次元固定配列 grid、配列のキュー q を inside の集合に置き、各内側配列の2番目の要素 13, 9, 11 がそれぞれ1、どこにもない 5 が {a, q, grid} に対して0となることを比較する。 区別: 集合の配列を1段しか展開せず内側配列を単一値として比較する誤実装（あるいは最上位の要素だけを見る誤実装）なら、13・9・11 が見つからず '13 inside {a}: 1' などが0になる。展開せずに常に一致扱いすれば '5 inside {a, q, grid}: 0' が1になる。
+- [test_inside_associative_array_values.sv](../tests/ch11/test_inside_associative_array_values.sv): inside の集合に書いた連想配列は、エントリを削除したり追加したりした後も、キーではなく要素の値を集合に加える。
 
 ### SV2023-11.4.14-EXTRACT-DYNAMIC-STREAM-RESIZE
 
@@ -32674,6 +32691,7 @@ bit はオブジェクトが宣言した境界に従って、暗黙的な常に�
 規定の性質: `mandatory`。
 
 - [test_vector_select_declared_bounds_direction_and_invalid.sv](../tests/ch11/test_vector_select_declared_bounds_direction_and_invalid.sv): logic \[2:9\] up = 8'b1000_0001 の up\[2\]（左端）と up\[9\]（右端）が 1 1、logic \[15:8\] dn = 8'b0000_0001 の dn\[8\]（右端）が1、dn\[15\]（左端）が0であることを表示する。 区別: 添字を宣言範囲でなく0始まりの位置（右端を0）として扱う誤実装は up\[2\] が bit2 の0、up\[9\] が範囲外 x、dn\[8\]/dn\[15\] が範囲外 x となり、宣言の向きを無視する実装は up\[2\]/up\[9\] の左右が入れ替わる（同じ値1なので dn の行で区別）。
+- [test_enum_base_type_range_selects.sv](../tests/ch6/test_enum_base_type_range_selects.sv): 基底型の範囲が降順で右端が零でない列挙型の変数と、昇順の列挙型の変数について、宣言した添字でビットと部分を読む。
 
 ### SV2023-11.5.1-EXTRACT-INDEXED-DIRECTION
 
@@ -33140,6 +33158,7 @@ bit長さは周囲の式幅に依存せず、自己決定式はそれ自身か�
 - [test_gen_width_carry_03.sv](../tests/gen/ch11/test_gen_width_carry_03.sv)：(a+b)\>\>1内の加算は、シフト前に、より広い代入先の文脈を使用しなければならない。期待出力は、失われたキャリーまたは早期の符号幅切断を区別します。ラベルを生成するだけでなく、4つのケースの刺激／出力をレビューした。
 - [test_gen_width_carry_07.sv](../tests/gen/ch11/test_gen_width_carry_07.sv)：(a+b)\>\>1内の加算は、シフト前に、より広い代入先の文脈を使用しなければならない。期待出力は、失われたキャリーまたは早期の符号幅切断を区別します。ラベルを生成するだけでなく、4つのケースの刺激／出力をレビューした。
 - [test_gen_width_carry_08.sv](../tests/gen/ch11/test_gen_width_carry_08.sv)：(a+b)\>\>1内の加算は、シフト前に、より広い代入先の文脈を使用しなければならない。期待出力は、失われたキャリーまたは早期の符号幅切断を区別します。ラベルを生成するだけでなく、4つのケースの刺激／出力をレビューした。
+- [test_constraint_sum_wraps_at_expression_width.sv](../tests/ch18/test_constraint_sum_wraps_at_expression_width.sv): 同じ和でも、狭い定数と比べると桁上がりを失って初めて解が得られ、広い定数と比べると解がない。
 
 ### SV2023-11.7-EXTRACT-SIGNED-SYSTEM-CAST
 
@@ -35059,6 +35078,7 @@ foreach は、文ラベルで名前付けられた暗黙の自動ローカルル
 規定の性質: `mandatory`。
 
 - [test_comb_foreach_3d_break.sv](../tests/ch12/test_comb_foreach_3d_break.sv): 早期終了によって、どの添字が最も速く変化するかを明らかにする。最初の一致値は\[ 1 \] \[ 2 \]にあるが、次元のネストを逆転させると\[ 2 \] \[ 1 \]が見つかる。2D / 3D の他のブレークカウントは必要な順序を強化する。
+- [test_foreach_two_dimensions_with_delay.sv](../tests/ch12/test_foreach_two_dimensions_with_delay.sv): 本体に遅延のある foreach ループが、行ごとに大きさの違う動的配列と、packed の次元を持つ配列のすべての要素を順に回る。
 
 ### SV2023-12.7.3-EXTRACT-FOREACH-INDEX-COUNT
 
@@ -36762,6 +36782,7 @@ ANSI 宣言において、サブルーチン特異引数は任意のデフォル
 
 - [test_default_argument_declaring_scope.sv](../tests/ch13/test_default_argument_declaring_scope.sv): a100 の呼び出し変数はオーナー識別子をシャドウします。クラス/モデル化モジュールのデフォルトは、そのowner7 / 8 , explicit2を読み、デフォルトをバイパスし、後の所有者change9は次のコールで再評価される。
 - [test_time_literal_default_and_actual_use_their_own_scope_units.sv](../tests/ch5/test_time_literal_default_and_actual_use_their_own_scope_units.sv): 省略した引数を異なる時間単位の二つのモジュールから呼び、既定式が宣言側の単位を使うことを明示実引数と比較する。
+- [test_sample_default_argument_calls_function.sv](../tests/ch19/test_sample_default_argument_calls_function.sv): sample の引数の既定値は、引数を省いた呼び出しごとにモジュールの関数を呼び、引数を渡した呼び出しでは呼ばない。
 
 ### SV2023-13.5.3-EXTRACT-OMITTED-DEFAULT-INSERTED
 
@@ -37690,6 +37711,7 @@ $global_clockはその参照点での有効なグローバルクロックイベ�
 規定の性質: `definition`。
 
 - [test_syntax_clocking_drive_forms.sv](../tests/ch14/test_syntax_clocking_drive_forms.sv): default clocking cb の output d に対し、cb.d \<= ##1 2、cb.d \<= ##(2) 3、cb.d \<= ##N 4、cb.d \<= ##(N + 1) 5、最後に cb.d \<= 1'b1 と、サイクル遅延なしと ## の整数・識別子・括弧式の各形を手続き文として実行する。d は 21 で 0 のまま、61/101/141/181 に 2/3/4/5、421 に 1 となり、各駆動が指定サイクル後の clocking イベントで成熟することを観測する。 区別: ## の識別子や括弧式を定数として扱わない実装では 141 や 181 の値がずれる。駆動を即時代入として扱う実装では 21 で d=0 にならず、421 の遅延駆動も即時に見える。 d は logic \[2:0\] で宣言し、0〜5の各駆動値を10.7の切り詰めで失わず区別する。
+- [test_synchronous_drive_cycle_delay_to_select.sv](../tests/ch14/test_synchronous_drive_cycle_delay_to_select.sv): clockvar の一つの bit と一部へのサイクル遅延付きの同期ドライブが、指定したサイクルで有効になり、選んだビットだけを変える。
 
 ### SV2023-14.16-EXTRACT-CURRENT-RE-NBA
 
@@ -39698,6 +39720,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 規定の性質: `mandatory`。
 
 - [test_sampled_value_time_zero_defaults.sv](../tests/ch16/test_sampled_value_time_zero_defaults.sv): scaled(v) は v*10 + k を返し、k は引数でなく関数内で読む。時刻10に a=13, k=3 にしてから clk を上げた tick で、標本値の計算は a の標本値 9 に対して評価時点の k=3 で関数を呼び scaled(a)=93、a+d は 9+2=11 となり(t=10 fail: … a+d=11 scaled(a)=93)、時刻20では 13*10+3=133 となることを比較する。時刻0でも既定値 a=5 と現在の k=2 で 52 になる。 区別: 引数の標本値でなく現在値で関数を呼ぶ誤実装では t=10 が scaled(a)=133 に、関数呼び出し全体を Preponed で評価した値とする誤実装では関数内の k も古い値になって t=10 が 92、t=0 が 51 に変わる。複合式を現在値で計算する誤実装では a+d=15 に変わる。
+- [test_pure_dpi_function_in_assertion_expression.sv](../tests/ch16/test_pure_dpi_function_in_assertion_expression.sv): cover property と assert property の中の pure なインポート関数が、引数のサンプル値で呼ばれ、モジュールの同じ関数と結果が一致する。
 
 ### SV2023-16.5.1-EXTRACT-CONST-CURRENT
 
@@ -40040,6 +40063,7 @@ $global_clock参照はグローバルクロック宣言のclocking_eventを表�
 規定の性質: `mandatory`。
 
 - [test_assertion_observed_region_values.sv](../tests/ch16/test_assertion_observed_region_values.sv): x は 10 に NBA で 1、20 に NBA で 0 となり、tick 10/20/30/40 のサンプル値は 0,1,0,0、Observed 時点の現在値は 1,0,0,0。プロパティ式 a_smp (x == 0) は passes 10 30 40, failures 20、シーケンス式 c_seq (x == 0 ##1 x == 1) は matches 20 となる。clocking event の posedge clk iff g は現在値 g を使い ticks 30 となる。 区別: シーケンス/プロパティの Boolean 式に現在値を使う誤実装では a_smp が 10 で失敗し 20 で成功、c_seq は一致なしになる。clocking event の式にもサンプル値を適用する誤実装では a_clk の tick が 30 ではなく 40 になる。
+- [test_sampled_operands_of_inside_equivalence_and_queries.sv](../tests/ch16/test_sampled_operands_of_inside_equivalence_and_queries.sv): 集合の所属、論理等価、複製、配列問い合わせ関数を通して、変化する変数を読むアサーションが、サンプル値だけを使う。
 
 ### SV2023-16.6-EXTRACT-SIDE-EFFECTS
 
@@ -42225,6 +42249,8 @@ triggered の適用に否定やほかの式の演算子を適用すると、イ�
 規定の性質: `permission`。
 
 - [test_sequence_attached_call_kinds_order_region.sv](../tests/ch16/test_sequence_attached_call_kinds_order_region.sv): a ##\[1:2\] b の後の括弧内のカンマ区切りの並びに、void 関数 f_void、タスク t_task、void 関数メソッド h.fm、タスクメソッド h.tm、システムタスク $display を付け、終点 25 と 35 のそれぞれで5種類すべての出力行(function 1 / task, nba = 3 / function method 2 / task method 3 / system task)が出ることを比較する。 区別: いずれかの種類のサブルーチン呼び出しを照合項目として受け付けない誤実装ではコンパイルが失敗し、呼び出しを実行しない誤実装ではその種類の行が欠ける。
+- [test_sequence_match_item_queue_method.sv](../tests/ch16/test_sequence_match_item_queue_method.sv): キューに追加する void メソッドを二つのシーケンスに付けると、一致するたびに引数のサンプル値が格納される。
+- [test_sequence_match_item_sampled_arguments.sv](../tests/ch16/test_sequence_match_item_sampled_arguments.sv): シーケンスに付けたタスク、void 関数、システムタスクは、クロックエッジで変わる前の値を引数として受け取る。
 
 ### SV2023-16.11-EXTRACT-AUTOMATIC-ARGUMENT
 
@@ -46958,6 +46984,8 @@ randomize() は、 すべての有効な制約を満たすアクティブなラ�
 規定の性質: `mandatory`。
 
 - [test_rand_enum_solver_finds_solution.sv](../tests/ch18/test_rand_enum_solver_finds_solution.sv): 幅を16bitに明示した因数分解の唯一解23*29を取得し100回成功。
+- [test_constraint_inside_mixed_signedness.sv](../tests/ch18/test_constraint_inside_mixed_signedness.sv): 符号付きのメンバーと符号なしの定数の所属を調べる制約には負の解が一つだけあり、ソルバがそれを見つける。
+- [test_constraint_inside_state_variables.sv](../tests/ch18/test_constraint_inside_state_variables.sv): 状態変数、その式、キューを含む集合は、現在の値を選択肢にする。残った一つの解が見つかり、解がなくなると呼び出しは失敗する。
 
 ### SV2023-18.3-EXTRACT-SOLVER-CAPABILITY
 
@@ -47704,6 +47732,7 @@ dist はコンマで区切られた値/範囲とオプションの重みを使�
 規定の性質: `mandatory`。
 
 - [test_dist_zero_weight.sv](../tests/ch18/test_dist_zero_weight.sv): 4ビットの v に v dist { 0 := 0, \[1:3\] := 2, \[8:9\] :/ 3, 15 :/ 0 } を課し300回乱数化する。分布に無い値（4..7, 10..14）が出た回数と、合計重み0の値（0 と 15）が出た回数をそれぞれ数え、'values outside the list: 0, values of weight zero: 0' を期待する。 区別: dist を重みの指定だけと扱い集合の制約として課さない誤実装では、4..7, 10..14 も選ばれうり、300回で1回も出ない確率は無視できるほど小さいので outside が正になる。重み0を除外しない（inside と同じに扱う）誤実装では 0 と 15 が毎回 2/7 程度の確率で出て zero_weight が正になる。
+- [test_dist_on_associative_array_element.sv](../tests/ch18/test_dist_on_associative_array_element.sv): 連想配列の一つの要素に付けた分布により、その要素は重みが正の列挙値だけになり、ほかの要素はすべての値を取る。
 
 ### SV2023-18.5.3-EXTRACT-INSIDE-DIST
 
@@ -47812,6 +47841,7 @@ randc 変数に対しては適用されません。
 規定の性質: `definition`。
 
 - [test_dist_weight_ratios.sv](../tests/ch18/test_dist_weight_ratios.sv): int w = -2 を重みに使う v dist {0 := w, 1 := 1} で 1 が 600 回中 1 度も出ず、重みなしの v dist {4, 5 := 1} で 4 と 5 が各 240..360 になる。 区別: 重みを符号付きとして -2 を小さい重みと解釈する実装では 1 が現れ、重みなしの項目を := 1 以外にする実装では 4 と 5 の回数が偏る。
+- [test_dist_negative_weight_is_unsigned.sv](../tests/ch18/test_dist_negative_weight_is_unsigned.sv): 重みが負のリテラル、範囲に付けた負の重み、負の変数である項目が、小さい正の重みの項目に対して支配的になる。
 
 ### SV2023-18.5.3-EXTRACT-WHOLE-RANGE-WEIGHT
 
@@ -47946,6 +47976,7 @@ if制約は、整数型／実数の条件とconstraint_setを持ち、else const
 規定の性質: `definition`。
 
 - [test_constraint_if_else_equivalence.sv](../tests/ch18/test_constraint_if_else_equivalence.sv): modeは、other == 1の下でlen \< 2を選び、!modeは、other == 0の下でlen \> 4を選びます。したがって、合法な7通りの組み合わせにより、1400回の呼び出しの2/7（340～460回）でmodeは1になります。len == 1力モード1とlen == 8力モード0の区別：同じ確率で枝を選んだ工具はモード1を約700回作る。len constrainモードを許可しないツールは len == 1 または 8 のコールに失敗します。集合をグループ化しないツールは 他のものを強制しません
+- [test_inline_constraint_if_on_caller_variables.sv](../tests/ch18/test_inline_constraint_if_on_caller_variables.sv): 呼び出し側のタスクの引数を条件にすると、一方の呼び出しでは最初の制約の集合が、もう一方では else の制約の集合が成り立つ。
 
 ### SV2023-18.5.6-EXTRACT-NEAREST-ELSE
 
@@ -47970,6 +48001,7 @@ if制約は、整数型／実数の条件とconstraint_setを持ち、else const
 規定の性質: `mandatory`。
 
 - [test_foreach_dynamic_multidim_constraint.sv](../tests/ch18/test_foreach_dynamic_multidim_constraint.sv): 宣言m\[3:1\]\[2\]のindexを用いたconstraintで6要素全ての実値と対応indexを照合。各dimensionの降順/昇順のmappingを区別する。
+- [test_rand_two_dimensional_array_of_structures.sv](../tests/ch18/test_rand_two_dimensional_array_of_structures.sv): 二次元配列の中の構造体のランダムなメンバーが foreach 制約のもとで解かれ、ほかのメンバーは値を保つ。
 
 ### SV2023-18.5.7.1-EXTRACT-FOREACH-ARRAY
 
@@ -48212,6 +48244,7 @@ rand オブジェクトメンバ変数と制約条件は、 含まれるオブ�
 規定の性質: `mandatory`。
 
 - [test_solve_before_probability.sv](../tests/ch18/test_solve_before_probability.sv): s -\> d == 0 の 5 合法組合せが solve なしでは各 100..220、solve s before d ありでも失敗 0・違法 0 のまま s==1 が 340..460 に変わる。 区別: solve before が解空間を変える、または失敗を起こす実装では illegal か failures が 0 でなくなる。確率を変えない実装では ordered の s==1 が 340..460 に入らない。
+- [test_solve_before_between_elements_of_one_array.sv](../tests/ch18/test_solve_before_between_elements_of_one_array.sv): 一つの配列の要素の間に付けた二つの順序の制約は、正しい値の組をすべて選べるままにし、呼び出しを失敗させない。
 
 ### SV2023-18.5.9-EXTRACT-ORDER-VARIABLE-TYPES
 
@@ -49927,6 +49960,7 @@ randomize(null) は一時的にオブジェクトのすべてのプロパティ�
 
 - [test_std_randomize_task_locals.sv](../tests/ch18/test_std_randomize_task_locals.sv): automatic taskの局所・module変数・unpacked配列を列挙して実生成し、非列挙stateを保持。
 - [test_scope_randomize_identifier_then_array_write.sv](../tests/ch18/test_scope_randomize_identifier_then_array_write.sv) でスコープ乱数化が制約された添字を求め、次の代入で中央の要素だけを変更する。
+- [test_scope_randomize_array_variables.sv](../tests/ch18/test_scope_randomize_array_variables.sv): 三種類の配列をスコープの関数の引数にすると、要素は foreach 制約に、大きさは size の制約に従う。
 
 ### SV2023-18.12-EXTRACT-SCOPE-RESULT
 
@@ -50363,6 +50397,7 @@ randcase重みはそれぞれ自己決定精度を持つ。最大重み幅を使
 規定の性質: `mandatory`。
 
 - [test_randcase_weight_precision.sv](../tests/ch18/test_randcase_weight_precision.sv): 8bit の a=200 と b=56 の和 a+b を randcase の重みにし、8bit で 256 が 0 に wrap するためその枝は 100 回中 0 回、重み 1 の枝が 100 回選ばれる。重みはそれぞれの式の幅で評価される。 区別: 重みを int 幅で計算する誤実装では a+b=256 が非零となって wrapped が 0 でなくなり、'8-bit weight a + b: taken 0 times' が変わる。符号なしの重みを最大幅で加算し、その幅で比較することを示す。
+- [test_randcase_weights_wider_than_64_bits.sv](../tests/ch18/test_randcase_weights_wider_than_64_bits.sv): 計算機の語より広い重みでも、ほかの重みがすべて零なら、その項目が毎回選ばれる。
 
 ### SV2023-18.16-EXTRACT-ZERO-WEIGHT
 
@@ -50942,6 +50977,7 @@ covergroupはcovergroup識別子で名付けられた匿名型と暗黙のイン
 規定の性質: `definition`。
 
 - [test_cg_embedded_in_class.sv](../tests/ch19/test_cg_embedded_in_class.sv): class内covergroup宣言から、別途変数宣言無しにcg=newでimplicit instanceを生成し、異なるowner objectsのcg.sampleで各50/25のinstance coverageを期待する。
+- [test_coverpoint_expression_with_this.sv](../tests/ch19/test_coverpoint_expression_with_this.sv): 埋め込みの covergroup で、this を付けて指したプロパティと付けずに指したプロパティの coverpoint が、自分のオブジェクトの同じ値を集める。
 
 ### SV2023-19.4-EXTRACT-ENCAPSULATED-PROPERTIES
 
@@ -52402,6 +52438,7 @@ CrossValType が各対応する coverpoint 名/タイプのメンバを持つ構
 規定の性質: `definition`。
 
 - [test_cg_cross_auto_types_scope_and_fields.sv](../tests/ch19/test_cg_cross_auto_types_scope_and_fields.sv): cross の関数は副作用を持てないので、関数が観測した値で cross bin の値の組を作り、標本で覆われるかで読む。X1 は 12 ビットの連結 {x, y} の coverpoint xy（型の宣言なし）と 3 ビットの ca の cross。x1_ones は名前付きの代入パターン '{xy: '1, ca: '1} を push_back し（メンバー名が coverpoint 名 xy・ca で、幅が 12・3 なら \<4095, 7\>）、x1_bounds は順序どおりの '{$left(v.xy), $right(v.xy)} で \<11, 0\>（範囲 \[11:0\]）、x1_width は '{$bits(CrossValType), 0} で \<15, 0\>。X2（ca と 2 ビットの cb）の x2_ones は '{ca: '1, cb: '1} で \<7, 3\>、x2_width は \<5, 0\>。cross_retain_auto_bins = 0 で各 cross は自分の bin だけを持ち、\<4095,7,b=3\>、\<11,0\>、\<15,0\>、\<a=5,b=0\> の標本で X1 が 1/3→2/3→3/3→3/3、X2 が 1/2→1/2→1/2→2/2 になる。CrossQueueType はキュー（push_back で組を加える戻り値）として使う。 区別: どの誤りでも関数の作る組の値が変わるので、その標本が対応する cross bin を覆わなくなるか（組が coverpoint の bin に入らなければ bin は空になる）、翻訳に失敗し、X1 か X2 の行が変わる。メンバー名が coverpoint 名でない実装（変数名 a など）は x1_ones・x2_ones の名前付きパターンで翻訳に失敗する。連結の範囲を \[0:11\] とする実装は x1_bounds の組が \<0, 3\>（11 は 3 ビットの ca で 3）になり、標本 \<11, 0\> が bin ends を覆わず 2 行目の X1 が 2/3 にならない。メンバーの幅を 12・3 以外にする実装は '1 の組が \<4095, 7\> にならず、$bits(CrossValType) も 15 でなくなるので、1 行目と 3 行目の X1 が増えない。メンバーの順序が逆の実装は x1_bounds の組が変わり 2 行目が変わる。CrossQueueType をキューとしない実装は push_back で翻訳に失敗する。
+- [test_cross_value_type_width.sv](../tests/ch19/test_cross_value_type_width.sv): クロスの自動的な値の型の大きさは coverpoint の幅の合計で、それがビンの組を決める。
 
 ### SV2023-19.6.1.3-EXTRACT-IMPLICIT-TYPEDEFS
 
@@ -55139,6 +55176,7 @@ $dimensionsは静的／動的配列の全packed / unpacked次元を返し、文�
 規定の性質: `definition`。
 
 - [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): $dimensions が、n（packed 2 + unpacked 2）で4、packed のみの pv で2、unpacked 配列 ua（int の packed 次元を含む）で2、動的配列 dyn で2、8ビットの v で1、string の s で1、int の iv で1、real の r で0 になることを確認する。 区別: packed と unpacked の合計を数えない実装では n が2、ua が1、dyn が1 になる。string や simple bit vector を1、real などの非配列型を0 としない実装では s/v/r の値が変わる。8つの値が、packed/unpacked/動的/string/simple bit vector/その他の各分類を分けて示す。
+- [test_dimensions_of_types_without_dimensions.sv](../tests/ch20/test_dimensions_of_types_without_dimensions.sv): 次元の数は、実数の変数と unpacked 構造体では零、文字列、packed 構造体、integer atom では一になる。
 
 ### SV2023-20.7-EXTRACT-DYNAMIC-CURRENT
 
@@ -58873,6 +58911,7 @@ logic に対しては、0／1強度が一致する場合は記憶法を用い、
 規定の性質: `mandatory`。
 
 - [test_format_hierarchical_name_scopes.sv](../tests/ch21/test_format_hierarchical_name_scopes.sv): %m をトップモジュール、インスタンス u1 の initial、u1 のタスク show_task と関数 show_func、begin : named_blk の名前付きブロック、lab: begin のラベル付き文、トップの生成ブロック gen_blk から呼び、それぞれの階層名を比較し、"%m %0d" に引数 5 を1つだけ渡して %m が引数を取らず %0d が 5 を表示することも比較している。 区別: %m が呼び出し元のスコープではなくモジュールだけを出す実装ではタスク・関数・ブロックの行（"test_format_hierarchical_name_scopes.u1.show_task" など）が、%m が引数を消費する実装では "test_format_hierarchical_name_scopes.u1.named_blk 5" の行が変わる。
+- [test_deferred_and_concurrent_assertion_label_scope.sv](../tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv): ラベル付きの遅延アサーションとコンカレントアサーションのアクションが表示する階層名はラベルで終わり、ラベルのないものは囲んでいるブロックの名前で終わる。
 
 ### SV2023-21.2.1.6-EXTRACT-COMPACT-PATTERN
 
@@ -59130,6 +59169,7 @@ $monitor /b/o/h はディスプレイスタイルの引数/エスケープ/フ�
 規定の性質: `mandatory`。
 
 - [test_monitor_new_call_replaces_list.sv](../tests/ch21/test_monitor_new_call_replaces_list.sv): $monitor(a) → $monitorb(b) → $monitoro(b, a) → $monitorh(b) と4回リストを差し替え、2回目の呼び出し後の a=3（時刻3）と4回目の後の a=5（時刻8）・a=6（時刻15）の変化では何も出ず、その時点で最新のリストの引数の変化だけが表示される（"B b=00000110" "O b=011 a=4" "H b=ff" など）ことを比較している。 区別: 古いリストを残して複数のモニタを同時に有効にする実装では時刻3の "A\ta=3" や時刻8・15の "O ..." 行が追加され、新しい呼び出しを無視する実装では "B ..."・"O ..."・"H ..." の行が出なくなる。
+- [test_monitor_list_is_shared_by_all_instances.sv](../tests/ch21/test_monitor_list_is_shared_by_all_instances.sv): 二つ目のインスタンスで始めたモニタが一つ目のインスタンスのモニタを終わらせ、三つ目のモジュールが有効なリストを切ったり入れたりする。
 
 ### SV2023-21.3.1-EXTRACT-BINARY-MODE
 
@@ -68307,6 +68347,7 @@ begin_keywords がなければ、実装依存のデフォルトキーワード�
 規定の性質: `permission`。
 
 - [test_nonansi_port_references_and_implicit_unsigned.sv](../tests/ch23/test_nonansi_port_references_and_implicit_unsigned.sv): nr_refs のポートリストはビット選択 v\[3\]、部分選択 v\[7:4\]、連結 {p, q}、明示名 .n(x)、単純識別子 a、escaped 識別子 \esc を使い、各ポートが運んだ値を表示する。 区別: ビット/部分選択・連結・escaped 識別子のいずれかをポート参照として解決できない実装は、refs 行の対応する値を変えるか設計を拒否する。
+- [test_port_expression_with_two_selects.sv](../tests/ch23/test_port_expression_with_two_selects.sv): 明示的なポートが、packed 配列の要素の bit、要素の一部、そのようなビットの連結を指す。
 
 ### SV2023-23.2.2.1-EXTRACT-NONANSI-SIGNED
 
@@ -70711,6 +70752,7 @@ scope_name.item_name の場合は、現在のデザイン要素を通して、�
 規定の性質: `mandatory`。
 
 - [test_upward_name_resolution_order.sv](../tests/ch23/test_upward_name_resolution_order.sv): leaf のモジュールに x=5、initial の名前付きブロック outer に x=6 を宣言し、内側のブロック inner から x を直接参照して 'leaf: x=6'（最も近い宣言）、関数 parent_f() は親モジュールまで探されて 33、未宣言の y への assign は親 bot の変数 y（9）に届かず leaf の暗黙ネットになって 'top: bot.y=9 leaf.y=1' になることを比較している。 区別: 最も近い宣言でなくモジュールの x を使う誤実装では 'leaf: x=6' が 5 に、変数の探索をモジュール境界で止めない誤実装では y が bot の変数に結び付いて bot.y が 1 になるか leaf.y が存在せず、期待行 'top: bot.y=9 leaf.y=1' が変わる。関数の探索を上位へ続けない誤実装では parent_f() がエラーになる。
+- [test_same_class_name_in_generate_blocks.sv](../tests/ch27/test_same_class_name_in_generate_blocks.sv): 同じクラス名が、generate ブロックやループの各回の中ではそのブロックのクラスを、外ではモジュールのクラスを指し、クラスごとに別の静的変数を持つ。
 
 ### SV2023-23.9-EXTRACT-HIERARCHICAL-SEARCH-PRECEDENCE
 
@@ -71444,6 +71486,7 @@ ANSIヘッダパッケージのインポートにはパラメータポートリ�
 規定の性質: `mandatory`。
 
 - [test_program_end_kills_descendants.sv](../tests/ch24/test_program_end_kills_descendants.sv): p_shortのinitial終了10で残るfork子#15のshared99更新/出力を抑制し、p_longが20まで継続してshared1を読む。全program終了20でimplicit finishし、moduleの30出力が無いこととfinal時刻20を期待する。
+- [test_program_with_concurrent_assertion_ends.sv](../tests/ch24/test_program_with_concurrent_assertion_ends.sv): program に cover 文が二つあり、クロックが動き続けていても、program の唯一の initial 手続きが終わった時点で実行が終わる。
 
 ### SV2023-24.3-EXTRACT-PROGRAM-TIMEUNITS-FOOTNOTE
 
@@ -77827,6 +77870,7 @@ Supply0とsupply1は地上電力をモデル化し、電力供給駆動力を用
 規定の性質: `mandatory`。
 
 - [test_pull_supply_net_strength.sv](../tests/ch28/test_pull_supply_net_strength.sv): supply1はstrong0に勝ってSu1、supply0と明示supply1の競合はSuXとなり、両net typeのsupply strengthを比較する。
+- [test_supply_net_arrays_resolve_each_element.sv](../tests/ch28/test_supply_net_arrays_resolve_each_element.sv): supply ネットの配列の要素は、strong のドライバに対して値を保ち、逆の値の supply 強度のドライバに対しては不定になる。
 
 ### SV2023-28.16-EXTRACT-DELAY-0-1-2
 
@@ -109244,6 +109288,7 @@ constantは、vpiConstTypeをintegerとして持つ(定数の種類)。37.3.1 �
 規定の性質: `definition`。
 
 - [test_vpi_cast_pattern_constants.sv](../tests/ch37/test_vpi_cast_pattern_constants.sv): 8'd5、8'b1010_0101、8'o17、8'hA5、2.5、"hi"、null の各定数の vpi_get(vpiConstType) を記号名で出し、vpiDecConst、vpiBinaryConst、vpiOctConst、vpiHexConst、vpiRealConst、vpiStringConst、vpiNullConst（Annex K/M の値）であることを期待出力と照合する。 区別: 基数を区別しない誤実装（全て vpiDecConst 等）なら k_bin/k_oct/k_hex の行が変わり、文字列や null を整数定数とする誤実装なら k_str / k_null の行が変わる。
+- [test_vpi_literal_argument_constant_types.sv](../tests/ch37/test_vpi_literal_argument_constant_types.sv): 呼び出しのリテラルの引数について、定数の種類のプロパティが十進、二進、十六進、八進、文字列、実数のリテラルを区別する。
 
 ### SV2023-37.59-EXTRACT-DIAGRAM-023
 
@@ -115640,6 +115685,7 @@ s_cb_dataは理由を含み、cb_rtnはPLI_INT32を返し、t_cb_dataは引数�
 規定の性質: `mandatory`。
 
 - [test_vpi_value_change_array_member_index.sv](../tests/ch38/test_vpi_value_change_array_member_index.sv): 2 次元配列 m \[0:2\]\[4:7\] の要素 m\[1\]\[6\]・m\[2\]\[4\] と 1 次元降順配列 w \[3:1\] の要素 w\[2\] に vpiIntVal の cbValueChange を置き、時刻 10・12・13 の書き込みで callback の value が 66・23・9、index が最も右の範囲の添字 6・4・2、vpiArrayMember が 1、vpi_iterate(vpiIndex) の添字が {1,6}・{2,4}・{2} になること、callback の無い m\[0\]\[5\] の変化（時刻 11）では何も来ないことを比べる。 区別: index に 0 始まりの平坦化した番号を入れる実装（m\[1\]\[6\] が 6、m\[2\]\[4\] が 8、w\[2\] が 1）では m\[2\]\[4\] と w\[2\] の行の index が変わり、最も左の添字を入れる実装では m\[1\]\[6\] と m\[2\]\[4\] の行の index が 1 と 2 に変わる。value に配列全体や別要素の値を入れれば 66/23 が変わり、vpiIndex の iteration が添字の一部しか返さなければ indices が『1 6』『2 4』でなくなる。順序は 37.17 が配列要素の場合を定めないので昇順に並べて比べる。
+- [test_vpi_array_callback_index_after_nonblocking_write.sv](../tests/ch38/test_vpi_array_callback_index_after_nonblocking_write.sv): 降順、昇順、負の添字を含む範囲を持つ配列のコールバックが、書かれた要素の宣言どおりの添字と新しい値を返す。
 
 ### SV2023-38.36.1-EXTRACT-BITSELECT-CALLBACK-ERROR
 

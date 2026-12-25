@@ -109,44 +109,44 @@ To change a test or a document, follow [changing the suite](docs/changing-the-su
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23178 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23221 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10571 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3657 |
-| The standard only, with no fixed-release simulator oracle recorded | 8950 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10575 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3678 |
+| The standard only, with no fixed-release simulator oracle recorded | 8968 |
 
-6169 tests depend on x or z values (`:fourstate: yes`). 1313 tests include C code. 500 use DPI (`:dpi_c:`) and 818 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6173 tests depend on x or z values (`:fourstate: yes`). 1316 tests include C code. 501 use DPI (`:dpi_c:`) and 820 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 3 | Design and verification building blocks | 166 | 123 | 15 | 28 |
 | 4 | Scheduling semantics | 487 | 446 | 8 | 33 |
 | 5 | Lexical conventions | 533 | 447 | 31 | 55 |
-| 6 | Data types | 1881 | 748 | 304 | 829 |
-| 7 | Aggregate data types | 2573 | 419 | 694 | 1460 |
+| 6 | Data types | 1883 | 749 | 304 | 830 |
+| 7 | Aggregate data types | 2575 | 419 | 696 | 1460 |
 | 8 | Classes | 648 | 78 | 293 | 277 |
-| 9 | Processes | 775 | 634 | 58 | 83 |
-| 10 | Assignment statements | 1353 | 647 | 120 | 586 |
-| 11 | Operators and expressions | 3773 | 2340 | 260 | 1173 |
-| 12 | Procedural programming statements | 440 | 216 | 82 | 142 |
+| 9 | Processes | 777 | 635 | 59 | 83 |
+| 10 | Assignment statements | 1360 | 647 | 123 | 590 |
+| 11 | Operators and expressions | 3774 | 2340 | 260 | 1174 |
+| 12 | Procedural programming statements | 441 | 216 | 83 | 142 |
 | 13 | Tasks and functions (subroutines) | 813 | 335 | 300 | 178 |
-| 14 | Clocking blocks | 205 |  | 134 | 71 |
+| 14 | Clocking blocks | 206 |  | 135 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 3 | 69 | 146 |
-| 16 | Assertions | 897 | 32 | 133 | 732 |
+| 16 | Assertions | 902 | 32 | 136 | 734 |
 | 17 | Checkers | 145 |  | 49 | 96 |
-| 18 | Constrained random value generation | 307 | 4 | 141 | 162 |
-| 19 | Functional coverage | 260 |  | 72 | 188 |
-| 20 | Utility system tasks and system functions | 1091 | 553 | 163 | 375 |
-| 21 | Input/output system tasks and system functions | 1296 | 801 | 151 | 344 |
+| 18 | Constrained random value generation | 318 | 4 | 149 | 165 |
+| 19 | Functional coverage | 263 |  | 73 | 190 |
+| 20 | Utility system tasks and system functions | 1092 | 553 | 163 | 376 |
+| 21 | Input/output system tasks and system functions | 1297 | 802 | 151 | 344 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
-| 23 | Modules and hierarchy | 624 | 370 | 59 | 195 |
-| 24 | Programs | 235 | 38 | 44 | 153 |
+| 23 | Modules and hierarchy | 625 | 370 | 59 | 196 |
+| 24 | Programs | 236 | 38 | 44 | 154 |
 | 25 | Interfaces | 289 | 91 | 130 | 68 |
 | 26 | Packages | 273 | 98 | 72 | 103 |
-| 27 | Generate constructs | 295 | 238 | 21 | 36 |
-| 28 | Gate-level and switch-level modeling | 423 | 329 | 3 | 91 |
+| 27 | Generate constructs | 296 | 238 | 22 | 36 |
+| 28 | Gate-level and switch-level modeling | 424 | 329 | 3 | 92 |
 | 29 | User-defined primitives | 148 | 97 | 14 | 37 |
 | 30 | Specify blocks | 74 | 38 | 1 | 35 |
 | 31 | Timing checks | 94 | 18 | 1 | 75 |
@@ -155,8 +155,8 @@ The suite has **23178 tests** in 38 chapters. 15289 of them are generated. The [
 | 34 | Protected envelopes | 59 | 31 | 2 | 26 |
 | 35 | Direct programming interface | 492 |  | 145 | 347 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 36 | 22 | 47 |
-| 37 | VPI object model diagrams | 304 | 20 | 1 | 283 |
-| 38 | VPI routine definitions | 278 | 69 | 10 | 199 |
+| 37 | VPI object model diagrams | 305 | 20 | 1 | 284 |
+| 38 | VPI routine definitions | 279 | 70 | 10 | 199 |
 | 39 | Assertion API | 51 |  | 1 | 50 |
 | 40 | Code coverage control and API | 46 | 1 | 3 | 42 |
 <!-- suite-stats:end -->

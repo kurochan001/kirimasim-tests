@@ -1919,3 +1919,21 @@ Verilator 5.054 は初期化シード 1 と 73 で次の結果になりました
 ## 2026-12-22 — 連続代入での 1 による除算
 
 [test_continuous_division_by_selected_one](../tests/ch11/test_continuous_division_by_selected_one.sv) で、Icarus 13.0 と 14.0 devel `eb2f75a2` は連続代入で求めた 65 ビットと 70 ビットの商を 0 としました。手続き内で同じ式を評価すると、どちらの版でも被除数 `157f5d4825faa4570` と `2424e17f6e425fcbee` がそのまま得られました。64 ビットの対照例、3 で割った商、両方の剰余は一致しました。kirimasim 0.7.1、Verilator 5.054（シード 1 と 73）、Ghost、Xezim 0.11.8 は全出力が一致しました。
+
+<a id="external-regressions-20261225"></a>
+
+## 2026-12-25 に追加したテスト
+
+2026-12-25 に追加した 43 本（[Icarus Verilog 13.0](../coverage/results/external-regressions-20261225-icarus13.json) の記録と、Verilator 5.054 の[シード 1](../coverage/results/external-regressions-20261225-verilator5.054-seed1.json)・[シード 73](../coverage/results/external-regressions-20261225-verilator5.054-seed73.json) の記録）で、次の差が見つかりました。固定版が対応していない構文は省いています。
+
+- Icarus Verilog 13.0 では、`supply0` の配列の要素に対する継続代入が supply の値に勝ちます（28.15.3）。`ch28/test_supply_net_arrays_resolve_each_element`
+- Icarus Verilog 13.0 は、システムタスクの呼び出しに書いた幅付きの十進と十六進のリテラルの `vpiConstType` として `vpiBinaryConst` を返します（37.59）。`ch37/test_vpi_literal_argument_constant_types`
+- Icarus Verilog 13.0 は、generate ブロックで宣言したクラスを処理すると、内部の検査に失敗して終わります（27.3）。`ch27/test_same_class_name_in_generate_blocks`
+- Verilator 5.054 は、符号付きの値がそれより幅の広い符号なしの値の集合に入るかを `inside` で調べると 0 を返します。同じ 2 つの値の `==` は 1 です（11.4.13、11.8.1）。`ch18/test_constraint_inside_mixed_signedness`
+- Verilator 5.054 は、`inside` の集合に書いた連想配列を受け付けません。11.4.13 はアンパック配列をその要素の集まりとして扱い、例外を挙げていません。`ch11/test_inside_associative_array_values`
+- Verilator 5.054 は、クラスのタスクの中でのプロパティへのノンブロッキング代入を、自動変数への代入とみなして拒否します（6.21、10.4.2）。`ch10/test_nonblocking_assignment_copies_class_handle`
+- Verilator 5.054 は、シーケンスの条件が偽のクロックでも、シーケンスに付けた `$display` を実行します（16.11）。`ch16/test_sequence_match_item_sampled_arguments`
+- Verilator 5.054 は、重みのビット 79 だけが 1 の `randcase` の項目を選びません（18.16）。`ch18/test_randcase_weights_wider_than_64_bits`
+- Verilator 5.054 では、大きさに制約を付けた動的配列とキューの `std::randomize` が 0 を返し、大きさも変わりません（18.12、18.4）。`ch18/test_scope_randomize_array_variables`
+- Verilator 5.054 は、アンパック構造体の `$dimensions` として 1 を返します（20.7）。`ch20/test_dimensions_of_types_without_dimensions`
+- Verilator 5.054 は、`sample` の引数の既定値でモジュールの関数を呼ぶと、内部エラーで止まります（19.8.1、13.5.3）。`ch19/test_sample_default_argument_calls_function`

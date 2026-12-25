@@ -4,7 +4,7 @@
 
 [English](ch7.md) / [日本語](ch7.ja.md)
 
-[すべての章](README.ja.md) .テストは2573本で、そのうち2028本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
+[すべての章](README.ja.md) .テストは2575本で、そのうち2028本が生成されたものです。このページは、テストのメタデータから`tools/suite_catalog.py`が書きます。このページではなく、テストを編集してください。
 
 初めて読む場合は、[実在テストを入力から期待値まで読み解く](../faq.md#q49-read-a-real-test)を参照してください。oracle欄は固定版による確認の記録です。[現在のビルドの合格を保証しない理由](../faq.md#q4-are-expected-outputs-copied-from-a-simulator)を確認してください。
 
@@ -371,6 +371,7 @@
 | [`test_illegal_assoc_to_dynamic_array_argument`](../../tests/ch7/test_illegal_assoc_to_dynamic_array_argument.sv) |連想配列は、動的配列など他の種類の配列の仮引数には渡せない| 7.9.10 |規格のみ|規格違反の設計|
 | [`test_illegal_dynamic_array_to_assoc_argument`](../../tests/ch7/test_illegal_dynamic_array_to_assoc_argument.sv) |動的配列など別の種類の配列は、連想配列の仮引数には渡せない| 7.9.10 |規格のみ|規格違反の設計|
 | [`test_assoc_array_literal_default`](../../tests/ch7/test_assoc_array_literal_default.sv) |連想配列リテラルのデフォルト値と全体の連想配列の代入| 7.9.11 7.9.9 7.9.1 | Verilator 5.052 ||
+| [`test_associative_array_default_aggregate_pattern`](../../tests/ch7/test_associative_array_default_aggregate_pattern.sv) |連想配列リテラルの既定値には構造体や unpacked 配列の代入パターンを書け、存在しないキーを読むとメンバーごとにその値が得られる| 7.9.11 10.9.1 10.9.2 | Verilator 5.054 ||
 | [`test_assign_queue`](../../tests/ch7/test_assign_queue.sv) |キュー代入のテスト| 7.10 7.10.2 | Icarus Verilog 13.0 ||
 | [`test_builtin_methods_mixed`](../../tests/ch7/test_builtin_methods_mixed.sv) |キュー、動的配列、連想配列、文字列の内蔵メソッド| 7.10 7.5 7.9 6.16 | Verilator 5.052 ||
 | [`test_comb_queue_ops`](../../tests/ch7/test_comb_queue_ops.sv) |キュー操作| 7.10 | Icarus Verilog 13.0 ||
@@ -523,6 +524,7 @@
 | [`test_illegal_sort_result_as_value`](../../tests/ch7/test_illegal_sort_result_as_value.sv) |配列の並べ替えメソッド sort() は void を返すので、その呼び出しを値として使えない;その結果をキューに代入すると違反である| 7.12.2 |規格のみ|規格違反の設計|
 | [`test_illegal_sort_with_struct_expression`](../../tests/ch7/test_illegal_sort_with_struct_expression.sv) |関係演算子は、with 条項がないときは要素のタイプ、あるときはその with 式のタイプに関係する。構造型がunpackedの式を持つ a はエラーである| 7.12.2 |規格のみ|規格違反の設計|
 | [`test_illegal_sort_without_with`](../../tests/ch7/test_illegal_sort_without_with.sv) |関係演算子は、with 条項がないときは要素のタイプ、あるときはその with 式のタイプに関係する。構造要素のタイプが unpacked で with 条件がないと エラーになります| 7.12.2 |規格のみ|規格違反の設計|
+| [`test_ordering_methods_on_one_row`](../../tests/ch7/test_ordering_methods_on_one_row.sv) |並べ替えのメソッドは、配列の配列の 1 行（固定長の行またはキュー）だけに働き、ほかの行を変えない| 7.12.2 7.4.5 | Verilator 5.054 ||
 | [`test_real_queue_sort_min_max`](../../tests/ch7/test_real_queue_sort_min_max.sv) |realのキューに対するsort、rsort、min、maxは、要素の実数値を使って順序付ける| 7.12.2 7.12.1 | Verilator 5.052 ||
 | [`test_reverse_order`](../../tests/ch7/test_reverse_order.sv) |逆は固定配列とキューの要素順序を逆にします| 7.12.2 | Verilator 5.052 ||
 | [`test_sort_rsort_shuffle_reverse`](../../tests/ch7/test_sort_rsort_shuffle_reverse.sv) |7.10: 配列操作メソッド| 7.12.2 | Verilator 5.052 ||
