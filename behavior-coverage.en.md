@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/requirement-extraction.en.md) / [Procedures](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/coverage/README.en.md) / [Number of citations per paragraph](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.32%, and execution coverage across all environments is 81.12%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.32%, and execution coverage across all environments is 81.11%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 10004/12332 ( 81.12% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 10002/12332 ( 81.11% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -32,12 +32,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `ghost.json`: `private build 3ff08067e271` / `2026-12-24T01:04:39.299834+00:00` / 10002/12332 execution checked; 0 entries refer to older inputs.
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` / `2026-12-24T01:20:10.602310+00:00` / 2787/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim.json`: `kirimasim 0.7.2 (commit ed5e3c2f12b2), built with GNU 13.3.0` / `2026-12-24T02:00:04.068351+00:00` / 6006/12332 execution checked; 0 entries refer to older inputs.
-- `lyra.json`: `Lyra (commit b88a068f1f53)` / `2026-12-24T04:02:43.468030+00:00` / 4497/12332 execution checked; 0 entries refer to older inputs.
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-690-g1465346c` / `2026-12-24T01:31:42.885675+00:00` / 3928/12332 execution checked; 0 entries refer to older inputs.
-- `xezim.json`: `xezim version 0.11.8 (commit b83c3c1903d7)` / `2026-12-24T01:59:42.076793+00:00` / 4663/12332 execution checked; 0 entries refer to older inputs.
+- `ghost.json`: `private build 46e5df0d8dd0` / `2026-12-25T00:07:27.649814+00:00` / 9999/12332 execution checked; 0 entries refer to older inputs.
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` / `2026-12-24T23:48:02.924542+00:00` / 2787/12332 execution checked; 0 entries refer to older inputs.
+- `lyra.json`: `Lyra (commit 96aa6f7a33b4)` / `2026-12-25T01:28:04.727129+00:00` / 4497/12332 execution checked; 0 entries refer to older inputs.
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-695-gbc9a2666` / `2026-12-25T02:46:00.311873+00:00` / 3928/12332 execution checked; 0 entries refer to older inputs.
+- `xezim.json`: `xezim version 0.11.8 (commit 98180a790c99)` / `2026-12-25T00:02:11.015343+00:00` / 4724/12332 execution checked; 0 entries refer to older inputs.
 
 <a id="章附属書別の調査状態"></a>
 
@@ -45241,7 +45240,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.4-EXTRACT-ELEMENT-MODE-PRESERVATION
 
-`18.4` / `normal` / Execution confirmed
+`18.4` / `normal` / Test mapped; execution unconfirmed
 
 Resizing a dynamic array/queue by randomize() or new preserves retained elements rand_mode and sets new elements active.
 
@@ -45376,7 +45375,7 @@ Normative role: `permission`.
 
 ### SV2023-18.4-EXTRACT-RESIZE-PRESERVATION
 
-`18.4` / `normal` / Execution confirmed
+`18.4` / `normal` / Test mapped; execution unconfirmed
 
 A randomized dynamic array resizes with original-array initialization; a queue grows/shrinks at its back and newly inserted elements have type defaults.
 

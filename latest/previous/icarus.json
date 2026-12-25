@@ -1,9 +1,9 @@
 {
  "name": "Icarus Verilog",
  "version": "Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)",
- "time": "2026-12-23T03:29:45Z",
- "suite_commit": "bf2a0a8b29bc5716eb5cb1daa8665bf04ccf9d94",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51202196112",
+ "time": "2026-12-24T04:16:01Z",
+ "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/51466474227",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "known",
   "ch10/test_adder_edge_cases": "pass",
@@ -1780,6 +1780,7 @@
   "ch16/test_implicit_always_attempts": "known",
   "ch16/test_inferred_clock_disable": "known",
   "ch16/test_inferred_disable_default_and_none": "known",
+  "ch16/test_inferred_disable_property_operand": "known",
   "ch16/test_local_variable_init_two_leading_clocks": "known",
   "ch16/test_matched_local_threads": "known",
   "ch16/test_multiclock_clock_flow_operands": "known",
@@ -1961,6 +1962,9 @@
   "ch17/test_checker_generate_instance": "known",
   "ch17/test_checker_generate_state": "known",
   "ch17/test_checker_in_package": "known",
+  "ch17/test_checker_inferred_clock_in_procedure": "known",
+  "ch17/test_checker_inferred_disable_in_procedure": "known",
+  "ch17/test_checker_inferred_disable_operand": "known",
   "ch17/test_checker_input_expressions": "known",
   "ch17/test_checker_instantiation_connection_forms": "known",
   "ch17/test_checker_output_actual": "known",
@@ -22912,12 +22916,12 @@
   "counts": {
    "pass": 12834,
    "fail": 22,
-   "known": 10045,
+   "known": 10049,
    "unsupported": 1,
    "not_run": 0
   },
   "numerator": 12834,
-  "denominator": 22902,
+  "denominator": 22906,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22947,7 +22951,7 @@
   },
   "not_applicable": [],
   "raw_not_applicable_present": 0,
-  "recorded_core": 22902,
-  "expected_core": 22902
+  "recorded_core": 22906,
+  "expected_core": 22906
  }
 }

@@ -2,12 +2,12 @@
  "inputs": {
   "icarus": {
    "version": "Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)",
-   "time": "2026-12-24T04:16:01Z",
+   "time": "2026-12-25T02:46:41Z",
    "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-690-g1465346c",
-   "time": "2026-12-24T04:16:01Z",
+   "version": "Verilator 5.055 devel rev v5.054-695-gbc9a2666",
+   "time": "2026-12-25T02:46:41Z",
    "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
   },
   "kirimasim": {
@@ -16,18 +16,18 @@
    "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
   },
   "lyra": {
-   "version": "Lyra (commit b88a068f1f53)",
-   "time": "2026-12-24T04:16:01Z",
+   "version": "Lyra (commit 96aa6f7a33b4)",
+   "time": "2026-12-25T02:46:41Z",
    "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
   },
   "ghost": {
-   "version": "private build 3ff08067e271",
-   "time": "2026-12-24T04:16:01Z",
+   "version": "private build 46e5df0d8dd0",
+   "time": "2026-12-25T02:46:41Z",
    "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
   },
   "xezim": {
-   "version": "xezim version 0.11.8 (commit b83c3c1903d7)",
-   "time": "2026-12-24T04:16:01Z",
+   "version": "xezim version 0.11.8 (commit 98180a790c99)",
+   "time": "2026-12-25T02:46:41Z",
    "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
   }
  },
@@ -35,6 +35,7 @@
   "spec_fail_all": [],
   "kirimasim_only": [],
   "spec_no_pass": [
+   "ch18/test_random_array_resize_modes",
    "ch37/test_vpi_program_array_interface_port_relation",
    "ch37/test_vpi_program_scalar_interface_port_relation"
   ],

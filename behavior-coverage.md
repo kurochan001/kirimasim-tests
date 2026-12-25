@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/requirement-extraction.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/coverage/README.md) / [節の引用数](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 44.32%、全環境での実行確認 81.12%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 44.32%、全環境での実行確認 81.11%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 10004/12332 (81.12%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 10002/12332 (81.11%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -32,12 +32,11 @@
 
 複数テストで一つの要求を分担する `check_groups` は、同じ実行環境・実行回で グループ内の全テストが成功した場合に限り成功とします。未指定の対応は独立した代替証拠です。
 
-- `ghost.json`: `private build 3ff08067e271` / `2026-12-24T01:04:39.299834+00:00` / 10002/12332 動作確認、古い入力との対応 0 件。
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` / `2026-12-24T01:20:10.602310+00:00` / 2787/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim.json`: `kirimasim 0.7.2 (commit ed5e3c2f12b2), built with GNU 13.3.0` / `2026-12-24T02:00:04.068351+00:00` / 6006/12332 動作確認、古い入力との対応 0 件。
-- `lyra.json`: `Lyra (commit b88a068f1f53)` / `2026-12-24T04:02:43.468030+00:00` / 4497/12332 動作確認、古い入力との対応 0 件。
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-690-g1465346c` / `2026-12-24T01:31:42.885675+00:00` / 3928/12332 動作確認、古い入力との対応 0 件。
-- `xezim.json`: `xezim version 0.11.8 (commit b83c3c1903d7)` / `2026-12-24T01:59:42.076793+00:00` / 4663/12332 動作確認、古い入力との対応 0 件。
+- `ghost.json`: `private build 46e5df0d8dd0` / `2026-12-25T00:07:27.649814+00:00` / 9999/12332 動作確認、古い入力との対応 0 件。
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` / `2026-12-24T23:48:02.924542+00:00` / 2787/12332 動作確認、古い入力との対応 0 件。
+- `lyra.json`: `Lyra (commit 96aa6f7a33b4)` / `2026-12-25T01:28:04.727129+00:00` / 4497/12332 動作確認、古い入力との対応 0 件。
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-695-gbc9a2666` / `2026-12-25T02:46:00.311873+00:00` / 3928/12332 動作確認、古い入力との対応 0 件。
+- `xezim.json`: `xezim version 0.11.8 (commit 98180a790c99)` / `2026-12-25T00:02:11.015343+00:00` / 4724/12332 動作確認、古い入力との対応 0 件。
 
 <a id="review-status-by-chapter-and-annex"></a>
 
@@ -45241,7 +45240,7 @@ randomize() は、 すべての有効な制約を満たすアクティブなラ�
 
 ### SV2023-18.4-EXTRACT-ELEMENT-MODE-PRESERVATION
 
-`18.4` / `normal` / 実行確認あり
+`18.4` / `normal` / テスト対応あり・実行未確認
 
 randomize() または new による動的配列/キューのリサイズは保持された要素 rand_mode を保持し、新しい要素をアクティブにします。
 
@@ -45376,7 +45375,7 @@ randc の発生は1つの宣言で許容される。
 
 ### SV2023-18.4-EXTRACT-RESIZE-PRESERVATION
 
-`18.4` / `normal` / 実行確認あり
+`18.4` / `normal` / テスト対応あり・実行未確認
 
 ランダム化した動的配列は、元の配列で初期化しながらサイズを変更する。次のような特徴を持っています。
 

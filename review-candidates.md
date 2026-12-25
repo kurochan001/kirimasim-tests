@@ -8,12 +8,12 @@ Tests and clauses whose expected results rest least on anything but the reading 
 
 | Simulator | Version | Time | Suite commit |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` | 2026-12-24T04:16:01Z | `92f5cbe6` |
-| Verilator | `Verilator 5.055 devel rev v5.054-690-g1465346c` | 2026-12-24T04:16:01Z | `92f5cbe6` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2)` | 2026-12-25T02:46:41Z | `92f5cbe6` |
+| Verilator | `Verilator 5.055 devel rev v5.054-695-gbc9a2666` | 2026-12-25T02:46:41Z | `92f5cbe6` |
 | kirimasim | `kirimasim 0.7.2 (commit ed5e3c2f12b2), built with GNU 13.3.0` | 2026-12-24T04:16:01Z | `92f5cbe6` |
-| Lyra | `Lyra (commit b88a068f1f53)` | 2026-12-24T04:16:01Z | `92f5cbe6` |
-| Ghost | `private build 3ff08067e271` | 2026-12-24T04:16:01Z | `92f5cbe6` |
-| Xezim | `xezim version 0.11.8 (commit b83c3c1903d7)` | 2026-12-24T04:16:01Z | `92f5cbe6` |
+| Lyra | `Lyra (commit 96aa6f7a33b4)` | 2026-12-25T02:46:41Z | `92f5cbe6` |
+| Ghost | `private build 46e5df0d8dd0` | 2026-12-25T02:46:41Z | `92f5cbe6` |
+| Xezim | `xezim version 0.11.8 (commit 98180a790c99)` | 2026-12-25T02:46:41Z | `92f5cbe6` |
 
 ## Counts
 
@@ -21,7 +21,7 @@ Tests and clauses whose expected results rest least on anything but the reading 
 | --- | ---: |
 | Spec only, failing on Ghost, kirimasim and Lyra | 0 |
 | Spec only, passing on kirimasim alone | 0 |
-| Other spec-only tests passing nowhere | 2 |
+| Other spec-only tests passing nowhere | 3 |
 | Release oracle, failing on both Ghost and Lyra | 0 |
 | Clauses whose citing tests are all spec only | 254 |
 | Tests with contested readings | 87 |
@@ -40,6 +40,7 @@ None.
 
 | Test | Results |
 | --- | --- |
+| [`ch18/test_random_array_resize_modes`](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/tests/ch18/test_random_array_resize_modes.sv) | `Ik Vk Ku Lf Gf Xf` |
 | [`ch37/test_vpi_program_array_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/tests/ch37/test_vpi_program_array_interface_port_relation.sv) | `Ik Vk Kf Lu Gk Xf` |
 | [`ch37/test_vpi_program_scalar_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/tests/ch37/test_vpi_program_scalar_interface_port_relation.sv) | `Ik Vk Kf Lu Gk Xf` |
 

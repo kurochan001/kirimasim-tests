@@ -6,27 +6,27 @@
 <text x="20.0" y="48.0" class="muted" text-anchor="start">各シミュレータの最新記録（日付・スイートのコミットは列ごとに異なる場合があります）</text>
 <text x="530.0" y="70.0" text-anchor="middle" font-weight="600">Icarus Verilog</text>
 <text x="530.0" y="86.0" class="muted" text-anchor="middle">14.0 devel eb2f75a</text>
-<text x="530.0" y="102.0" class="muted" text-anchor="middle">2026-12-24 04:16 UTC</text>
+<text x="530.0" y="102.0" class="muted" text-anchor="middle">2026-12-25 02:46 UTC</text>
 <text x="530.0" y="118.0" class="muted" text-anchor="middle">スイート 92f5cbe / nightly</text>
 <text x="730.0" y="70.0" text-anchor="middle" font-weight="600">Verilator</text>
-<text x="730.0" y="86.0" class="muted" text-anchor="middle">5.055 devel 1465346</text>
-<text x="730.0" y="102.0" class="muted" text-anchor="middle">2026-12-24 04:16 UTC</text>
+<text x="730.0" y="86.0" class="muted" text-anchor="middle">5.055 devel bc9a266</text>
+<text x="730.0" y="102.0" class="muted" text-anchor="middle">2026-12-25 02:46 UTC</text>
 <text x="730.0" y="118.0" class="muted" text-anchor="middle">スイート 92f5cbe / nightly</text>
 <text x="930.0" y="70.0" text-anchor="middle" font-weight="600">kirimasim</text>
 <text x="930.0" y="86.0" class="muted" text-anchor="middle">ed5e3c2f1</text>
 <text x="930.0" y="102.0" class="muted" text-anchor="middle">2026-12-24 04:16 UTC</text>
 <text x="930.0" y="118.0" class="muted" text-anchor="middle">スイート 92f5cbe / nightly</text>
 <text x="1130.0" y="70.0" text-anchor="middle" font-weight="600">Lyra</text>
-<text x="1130.0" y="86.0" class="muted" text-anchor="middle">b88a068f1</text>
-<text x="1130.0" y="102.0" class="muted" text-anchor="middle">2026-12-24 04:16 UTC</text>
+<text x="1130.0" y="86.0" class="muted" text-anchor="middle">96aa6f7a3</text>
+<text x="1130.0" y="102.0" class="muted" text-anchor="middle">2026-12-25 02:46 UTC</text>
 <text x="1130.0" y="118.0" class="muted" text-anchor="middle">スイート 92f5cbe / nightly</text>
 <text x="1330.0" y="70.0" text-anchor="middle" font-weight="600">Ghost</text>
-<text x="1330.0" y="86.0" class="muted" text-anchor="middle">private build 3ff08067e271</text>
-<text x="1330.0" y="102.0" class="muted" text-anchor="middle">2026-12-24 04:16 UTC</text>
+<text x="1330.0" y="86.0" class="muted" text-anchor="middle">private build 46e5df0d8dd0</text>
+<text x="1330.0" y="102.0" class="muted" text-anchor="middle">2026-12-25 02:46 UTC</text>
 <text x="1330.0" y="118.0" class="muted" text-anchor="middle">スイート 92f5cbe / nightly</text>
 <text x="1530.0" y="70.0" text-anchor="middle" font-weight="600">Xezim</text>
-<text x="1530.0" y="86.0" class="muted" text-anchor="middle">b83c3c190</text>
-<text x="1530.0" y="102.0" class="muted" text-anchor="middle">2026-12-24 04:16 UTC</text>
+<text x="1530.0" y="86.0" class="muted" text-anchor="middle">98180a790</text>
+<text x="1530.0" y="102.0" class="muted" text-anchor="middle">2026-12-25 02:46 UTC</text>
 <text x="1530.0" y="118.0" class="muted" text-anchor="middle">スイート 92f5cbe / nightly</text>
 <text x="20.0" y="149.0" text-anchor="start">3  設計と検証の構成要素</text>
 <rect x="432" y="136" width="196" height="18" rx="3" style="fill:hsl(94,70%,45%);fill-opacity:0.35"/>
@@ -39,8 +39,8 @@
 <text x="1130.0" y="149.0" text-anchor="middle">133/166  80%</text>
 <rect x="1232" y="136" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="149.0" text-anchor="middle">166/166  100%</text>
-<rect x="1432" y="136" width="196" height="18" rx="3" style="fill:hsl(79,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="149.0" text-anchor="middle">109/166  66%</text>
+<rect x="1432" y="136" width="196" height="18" rx="3" style="fill:hsl(78,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="149.0" text-anchor="middle">108/166  65%</text>
 <text x="20.0" y="171.0" text-anchor="start">4  スケジューリングの意味論</text>
 <rect x="432" y="158" width="196" height="18" rx="3" style="fill:hsl(111,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="171.0" text-anchor="middle">450/487  92%</text>
@@ -53,7 +53,7 @@
 <rect x="1232" y="158" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="171.0" text-anchor="middle">487/487  100%</text>
 <rect x="1432" y="158" width="196" height="18" rx="3" style="fill:hsl(114,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="171.0" text-anchor="middle">463/487  95%</text>
+<text x="1530.0" y="171.0" text-anchor="middle">462/487  95%</text>
 <text x="20.0" y="193.0" text-anchor="start">5  字句規則</text>
 <rect x="432" y="180" width="196" height="18" rx="3" style="fill:hsl(102,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="193.0" text-anchor="middle">454/533  85%</text>
@@ -79,7 +79,7 @@
 <rect x="1232" y="202" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="215.0" text-anchor="middle">1881/1881  100%</text>
 <rect x="1432" y="202" width="196" height="18" rx="3" style="fill:hsl(96,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="215.0" text-anchor="middle">1507/1881  80%</text>
+<text x="1530.0" y="215.0" text-anchor="middle">1506/1881  80%</text>
 <text x="20.0" y="237.0" text-anchor="start">7  集合データ型</text>
 <rect x="432" y="224" width="196" height="18" rx="3" style="fill:hsl(40,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="237.0" text-anchor="middle">866/2573  34%</text>
@@ -102,8 +102,8 @@
 <text x="930.0" y="259.0" text-anchor="middle">616/648  95%</text>
 <rect x="1032" y="246" width="196" height="18" rx="3" style="fill:hsl(117,70%,45%);fill-opacity:0.35"/>
 <text x="1130.0" y="259.0" text-anchor="middle">630/648  97%</text>
-<rect x="1232" y="246" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
-<text x="1330.0" y="259.0" text-anchor="middle">648/648  100%</text>
+<rect x="1232" y="246" width="196" height="18" rx="3" style="fill:hsl(117,70%,45%);fill-opacity:0.35"/>
+<text x="1330.0" y="259.0" text-anchor="middle">630/648  97%</text>
 <rect x="1432" y="246" width="196" height="18" rx="3" style="fill:hsl(68,70%,45%);fill-opacity:0.35"/>
 <text x="1530.0" y="259.0" text-anchor="middle">365/648  56%</text>
 <text x="20.0" y="281.0" text-anchor="start">9  プロセス</text>
@@ -118,7 +118,7 @@
 <rect x="1232" y="268" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="281.0" text-anchor="middle">775/775  100%</text>
 <rect x="1432" y="268" width="196" height="18" rx="3" style="fill:hsl(108,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="281.0" text-anchor="middle">698/775  90%</text>
+<text x="1530.0" y="281.0" text-anchor="middle">699/775  90%</text>
 <text x="20.0" y="303.0" text-anchor="start">10  代入文</text>
 <rect x="432" y="290" width="196" height="18" rx="3" style="fill:hsl(62,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="303.0" text-anchor="middle">694/1353  51%</text>
@@ -144,7 +144,7 @@
 <rect x="1232" y="312" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="325.0" text-anchor="middle">3773/3773  100%</text>
 <rect x="1432" y="312" width="196" height="18" rx="3" style="fill:hsl(110,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="325.0" text-anchor="middle">3452/3773  91%</text>
+<text x="1530.0" y="325.0" text-anchor="middle">3454/3773  92%</text>
 <text x="20.0" y="347.0" text-anchor="start">12  手続き型プログラミング文</text>
 <rect x="432" y="334" width="196" height="18" rx="3" style="fill:hsl(64,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="347.0" text-anchor="middle">233/440  53%</text>
@@ -156,8 +156,8 @@
 <text x="1130.0" y="347.0" text-anchor="middle">429/440  98%</text>
 <rect x="1232" y="334" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="347.0" text-anchor="middle">440/440  100%</text>
-<rect x="1432" y="334" width="196" height="18" rx="3" style="fill:hsl(81,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="347.0" text-anchor="middle">296/440  67%</text>
+<rect x="1432" y="334" width="196" height="18" rx="3" style="fill:hsl(102,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="347.0" text-anchor="middle">373/440  85%</text>
 <text x="20.0" y="369.0" text-anchor="start">13  タスクと関数（サブルーチン）</text>
 <rect x="432" y="356" width="196" height="18" rx="3" style="fill:hsl(72,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="369.0" text-anchor="middle">485/813  60%</text>
@@ -168,7 +168,7 @@
 <rect x="1032" y="356" width="196" height="18" rx="3" style="fill:hsl(119,70%,45%);fill-opacity:0.35"/>
 <text x="1130.0" y="369.0" text-anchor="middle">805/813  99%</text>
 <rect x="1232" y="356" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
-<text x="1330.0" y="369.0" text-anchor="middle">813/813  100%</text>
+<text x="1330.0" y="369.0" text-anchor="middle">812/813  100%</text>
 <rect x="1432" y="356" width="196" height="18" rx="3" style="fill:hsl(95,70%,45%);fill-opacity:0.35"/>
 <text x="1530.0" y="369.0" text-anchor="middle">644/813  79%</text>
 <text x="20.0" y="391.0" text-anchor="start">14  クロッキングブロック</text>
@@ -209,7 +209,7 @@
 <rect x="1232" y="422" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="435.0" text-anchor="middle">625/625  100%</text>
 <rect x="1432" y="422" width="196" height="18" rx="3" style="fill:hsl(48,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="435.0" text-anchor="middle">248/625  40%</text>
+<text x="1530.0" y="435.0" text-anchor="middle">249/625  40%</text>
 <text x="20.0" y="457.0" text-anchor="start">17  チェッカー</text>
 <rect x="432" y="444" width="196" height="18" rx="3" style="fill:hsl(1,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="457.0" text-anchor="middle">1/145  1%</text>
@@ -219,10 +219,10 @@
 <text x="930.0" y="457.0" text-anchor="middle">54/145  37%</text>
 <rect x="1032" y="444" width="196" height="18" rx="3" style="fill:hsl(42,70%,45%);fill-opacity:0.35"/>
 <text x="1130.0" y="457.0" text-anchor="middle">51/145  35%</text>
-<rect x="1232" y="444" width="196" height="18" rx="3" style="fill:hsl(119,70%,45%);fill-opacity:0.35"/>
-<text x="1330.0" y="457.0" text-anchor="middle">144/145  99%</text>
-<rect x="1432" y="444" width="196" height="18" rx="3" style="fill:hsl(61,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="457.0" text-anchor="middle">74/145  51%</text>
+<rect x="1232" y="444" width="196" height="18" rx="3" style="fill:hsl(118,70%,45%);fill-opacity:0.35"/>
+<text x="1330.0" y="457.0" text-anchor="middle">142/145  98%</text>
+<rect x="1432" y="444" width="196" height="18" rx="3" style="fill:hsl(58,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="457.0" text-anchor="middle">70/145  48%</text>
 <text x="20.0" y="479.0" text-anchor="start">18  制約付き乱数値の生成</text>
 <rect x="432" y="466" width="196" height="18" rx="3" style="fill:hsl(27,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="479.0" text-anchor="middle">69/307  22%</text>
@@ -233,7 +233,7 @@
 <rect x="1032" y="466" width="196" height="18" rx="3" style="fill:hsl(102,70%,45%);fill-opacity:0.35"/>
 <text x="1130.0" y="479.0" text-anchor="middle">261/307  85%</text>
 <rect x="1232" y="466" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
-<text x="1330.0" y="479.0" text-anchor="middle">307/307  100%</text>
+<text x="1330.0" y="479.0" text-anchor="middle">306/307  100%</text>
 <rect x="1432" y="466" width="196" height="18" rx="3" style="fill:hsl(68,70%,45%);fill-opacity:0.35"/>
 <text x="1530.0" y="479.0" text-anchor="middle">175/307  57%</text>
 <text x="20.0" y="501.0" text-anchor="start">19  機能カバレッジ</text>
@@ -261,7 +261,7 @@
 <rect x="1232" y="510" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="523.0" text-anchor="middle">1091/1091  100%</text>
 <rect x="1432" y="510" width="196" height="18" rx="3" style="fill:hsl(108,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="523.0" text-anchor="middle">978/1091  90%</text>
+<text x="1530.0" y="523.0" text-anchor="middle">982/1091  90%</text>
 <text x="20.0" y="545.0" text-anchor="start">21  入出力用システムタスク・関数</text>
 <rect x="432" y="532" width="196" height="18" rx="3" style="fill:hsl(79,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="545.0" text-anchor="middle">848/1296  65%</text>
@@ -299,8 +299,8 @@
 <text x="1130.0" y="589.0" text-anchor="middle">567/624  91%</text>
 <rect x="1232" y="576" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="589.0" text-anchor="middle">624/624  100%</text>
-<rect x="1432" y="576" width="196" height="18" rx="3" style="fill:hsl(70,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="589.0" text-anchor="middle">366/624  59%</text>
+<rect x="1432" y="576" width="196" height="18" rx="3" style="fill:hsl(71,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="589.0" text-anchor="middle">371/624  59%</text>
 <text x="20.0" y="611.0" text-anchor="start">24  プログラム</text>
 <rect x="432" y="598" width="196" height="18" rx="3" style="fill:hsl(24,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="611.0" text-anchor="middle">47/235  20%</text>
@@ -312,8 +312,8 @@
 <text x="1130.0" y="611.0" text-anchor="middle">226/235  96%</text>
 <rect x="1232" y="598" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="611.0" text-anchor="middle">235/235  100%</text>
-<rect x="1432" y="598" width="196" height="18" rx="3" style="fill:hsl(44,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="611.0" text-anchor="middle">86/235  37%</text>
+<rect x="1432" y="598" width="196" height="18" rx="3" style="fill:hsl(43,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="611.0" text-anchor="middle">85/235  36%</text>
 <text x="20.0" y="633.0" text-anchor="start">25  インターフェース</text>
 <rect x="432" y="620" width="196" height="18" rx="3" style="fill:hsl(60,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="633.0" text-anchor="middle">144/289  50%</text>
@@ -325,8 +325,8 @@
 <text x="1130.0" y="633.0" text-anchor="middle">270/289  93%</text>
 <rect x="1232" y="620" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="633.0" text-anchor="middle">289/289  100%</text>
-<rect x="1432" y="620" width="196" height="18" rx="3" style="fill:hsl(86,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="633.0" text-anchor="middle">208/289  72%</text>
+<rect x="1432" y="620" width="196" height="18" rx="3" style="fill:hsl(87,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="633.0" text-anchor="middle">209/289  72%</text>
 <text x="20.0" y="655.0" text-anchor="start">26  パッケージ</text>
 <rect x="432" y="642" width="196" height="18" rx="3" style="fill:hsl(46,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="655.0" text-anchor="middle">104/273  38%</text>
@@ -351,8 +351,8 @@
 <text x="1130.0" y="677.0" text-anchor="middle">290/295  98%</text>
 <rect x="1232" y="664" width="196" height="18" rx="3" style="fill:hsl(120,70%,45%);fill-opacity:0.35"/>
 <text x="1330.0" y="677.0" text-anchor="middle">295/295  100%</text>
-<rect x="1432" y="664" width="196" height="18" rx="3" style="fill:hsl(108,70%,45%);fill-opacity:0.35"/>
-<text x="1530.0" y="677.0" text-anchor="middle">266/295  90%</text>
+<rect x="1432" y="664" width="196" height="18" rx="3" style="fill:hsl(109,70%,45%);fill-opacity:0.35"/>
+<text x="1530.0" y="677.0" text-anchor="middle">268/295  91%</text>
 <text x="20.0" y="699.0" text-anchor="start">28  ゲートレベル・スイッチレベルのモデリング</text>
 <rect x="432" y="686" width="196" height="18" rx="3" style="fill:hsl(96,70%,45%);fill-opacity:0.35"/>
 <text x="530.0" y="699.0" text-anchor="middle">339/423  80%</text>
