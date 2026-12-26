@@ -6,9 +6,9 @@
 
 This report covers only the registered finite models. It does not give requirement coverage or coverage of the combinations of the whole language. Coverage by the plan is kept apart from passes confirmed by results. No existing test was removed. A reduction in selected case count is not a measured reduction in runtime.
 
-See the [introduction guide](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/interaction-verification.en.md) for the generators, how to use them and the limits of this method.
+See the [introduction guide](https://github.com/kurochan001/kirimasim-tests/blob/31fe0bc3b18c41d0e19584e9c422883a2a113008/docs/interaction-verification.en.md) for the generators, how to use them and the limits of this method.
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/92f5cbe67d182beb2082ef6a731f13f583663f43/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/31fe0bc3b18c41d0e19584e9c422883a2a113008/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/31fe0bc3b18c41d0e19584e9c422883a2a113008/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/ghost.json
 
-- Environment: private build 46e5df0d8dd0.
-- Execution timestamp: 2026-12-25T00:07:27.649814+00:00.
+- Environment: private build ef5233598b58.
+- Execution timestamp: 2026-12-26T00:24:17.912843+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1708-geb2f75a2).
-- Execution timestamp: 2026-12-24T23:48:02.924542+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1713-g4bf876f2).
+- Execution timestamp: 2026-12-25T23:50:48.243884+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -3515,16 +3515,16 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 0/7.
   - Case statuses: pass=0, fail=0, known=48, unsupported=0, stale=0, not_run=0.
 
-### results/lyra.json
+### results/kirimasim.json
 
-- Environment: Lyra (commit 96aa6f7a33b4).
-- Execution timestamp: 2026-12-25T01:28:04.727129+00:00.
+- Environment: kirimasim 0.7.3 (commit da17b64574ef), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-26T00:26:35.659450+00:00.
 
 - scheduling_visibility:
-  - 2-factor combinations confirmed by a pass: 111/126.
-  - 3-factor combinations confirmed by a pass: 36/51.
+  - 2-factor combinations confirmed by a pass: 126/126.
+  - 3-factor combinations confirmed by a pass: 51/51.
   - Individual mandatory cases: none.
-  - Case statuses: pass=229, fail=0, known=0, unsupported=96, stale=0, not_run=0.
+  - Case statuses: pass=325, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - nba_capture:
   - 2-factor combinations confirmed by a pass: 162/162.
   - 3-factor combinations confirmed by a pass: 44/44.
@@ -3591,10 +3591,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/4.
   - Case statuses: pass=60, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - streaming_permutation:
-  - 2-factor combinations confirmed by a pass: 178/182.
-  - 3-factor combinations confirmed by a pass: 62/68.
-  - Mandatory cases: 2/4.
-  - Case statuses: pass=34, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 182/182.
+  - 3-factor combinations confirmed by a pass: 68/68.
+  - Mandatory cases: 4/4.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - comparison_context:
   - 2-factor combinations confirmed by a pass: 302/302.
   - 3-factor combinations confirmed by a pass: 174/174.
@@ -3656,29 +3656,29 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/4.
   - Case statuses: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - heap_file_monitor_context:
-  - 2-factor combinations confirmed by a pass: 0/40.
-  - Mandatory cases: 0/3.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=18, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 40/40.
+  - Mandatory cases: 3/3.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - compound_shift_target:
   - 2-factor combinations confirmed by a pass: 308/308.
   - 3-factor combinations confirmed by a pass: 90/90.
   - Mandatory cases: 4/4.
   - Case statuses: pass=40, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - membership_container:
-  - 2-factor combinations confirmed by a pass: 302/305.
-  - 3-factor combinations confirmed by a pass: 164/174.
-  - Mandatory cases: 4/5.
-  - Case statuses: pass=44, fail=2, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 305/305.
+  - 3-factor combinations confirmed by a pass: 174/174.
+  - Mandatory cases: 5/5.
+  - Case statuses: pass=46, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - membership_range:
-  - 2-factor combinations confirmed by a pass: 301/303.
-  - 3-factor combinations confirmed by a pass: 175/178.
+  - 2-factor combinations confirmed by a pass: 303/303.
+  - 3-factor combinations confirmed by a pass: 178/178.
   - Mandatory cases: 6/6.
-  - Case statuses: pass=45, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=46, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - case_inside_selection:
-  - 2-factor combinations confirmed by a pass: 314/315.
-  - 3-factor combinations confirmed by a pass: 149/154.
-  - Mandatory cases: 6/7.
-  - Case statuses: pass=33, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 315/315.
+  - 3-factor combinations confirmed by a pass: 154/154.
+  - Mandatory cases: 7/7.
+  - Case statuses: pass=34, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - clocking_input_sampling:
   - 2-factor combinations confirmed by a pass: 165/165.
   - 3-factor combinations confirmed by a pass: 72/72.
@@ -3765,20 +3765,20 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 6/6.
   - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - configuration_generated_shape:
-  - 2-factor combinations confirmed by a pass: 77/213.
-  - 3-factor combinations confirmed by a pass: 23/80.
-  - Mandatory cases: 0/6.
-  - Case statuses: pass=11, fail=30, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 213/213.
+  - 3-factor combinations confirmed by a pass: 80/80.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=41, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - udp_array_strength:
-  - 2-factor combinations confirmed by a pass: 0/182.
-  - 3-factor combinations confirmed by a pass: 0/80.
-  - Mandatory cases: 0/6.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=25, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 182/182.
+  - 3-factor combinations confirmed by a pass: 80/80.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=25, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - generated_udp_state:
-  - 2-factor combinations confirmed by a pass: 0/165.
-  - 3-factor combinations confirmed by a pass: 0/68.
-  - Mandatory cases: 0/6.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=36, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 165/165.
+  - 3-factor combinations confirmed by a pass: 68/68.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - interface_header_import:
   - 2-factor combinations confirmed by a pass: 183/183.
   - 3-factor combinations confirmed by a pass: 78/78.
@@ -3820,10 +3820,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/4.
   - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - resolved_strength_format:
-  - 2-factor combinations confirmed by a pass: 0/87.
-  - 3-factor combinations confirmed by a pass: 0/78.
-  - Mandatory cases: 0/4.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=31, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 87/87.
+  - 3-factor combinations confirmed by a pass: 78/78.
+  - Mandatory cases: 4/4.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - class_array_shallow_copy:
   - 2-factor combinations confirmed by a pass: 108/108.
   - 3-factor combinations confirmed by a pass: 60/60.
@@ -3835,10 +3835,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/4.
   - Case statuses: pass=30, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - clocking_assertion_sampling:
-  - 2-factor combinations confirmed by a pass: 73/109.
-  - 3-factor combinations confirmed by a pass: 19/50.
-  - Mandatory cases: 1/4.
-  - Case statuses: pass=6, fail=12, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 109/109.
+  - 3-factor combinations confirmed by a pass: 50/50.
+  - Mandatory cases: 4/4.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - constraint_inheritance:
   - 2-factor combinations confirmed by a pass: 70/70.
   - 3-factor combinations confirmed by a pass: 40/40.
@@ -3855,20 +3855,20 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 6/6.
   - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - sv_dpi_array_queries:
-  - 2-factor combinations confirmed by a pass: 176/176.
-  - 3-factor combinations confirmed by a pass: 63/63.
-  - Mandatory cases: 7/7.
-  - Case statuses: pass=16, fail=0, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 146/176.
+  - 3-factor combinations confirmed by a pass: 37/63.
+  - Mandatory cases: 4/7.
+  - Case statuses: pass=10, fail=0, known=0, unsupported=6, stale=0, not_run=0.
 - sdf_conditional_paths:
-  - 2-factor combinations confirmed by a pass: 0/109.
-  - 3-factor combinations confirmed by a pass: 0/46.
-  - Mandatory cases: 0/7.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=18, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 109/109.
+  - 3-factor combinations confirmed by a pass: 46/46.
+  - Mandatory cases: 7/7.
+  - Case statuses: pass=18, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - checker_assertion_sampling:
-  - 2-factor combinations confirmed by a pass: 0/174.
-  - 3-factor combinations confirmed by a pass: 0/63.
-  - Mandatory cases: 0/6.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=27, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 174/174.
+  - 3-factor combinations confirmed by a pass: 63/63.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_assertion_attempts:
   - 2-factor combinations confirmed by a pass: 138/138.
   - 3-factor combinations confirmed by a pass: 75/75.
@@ -3970,24 +3970,24 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 6/6.
   - Case statuses: pass=48, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - literal_context_extension:
-  - 2-factor combinations confirmed by a pass: 299/303.
-  - 3-factor combinations confirmed by a pass: 145/148.
-  - Mandatory cases: 7/8.
-  - Case statuses: pass=65, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 303/303.
+  - 3-factor combinations confirmed by a pass: 148/148.
+  - Mandatory cases: 8/8.
+  - Case statuses: pass=66, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - gate_array_connection:
-  - 2-factor combinations confirmed by a pass: 254/278.
-  - 3-factor combinations confirmed by a pass: 106/135.
-  - Mandatory cases: 5/6.
-  - Case statuses: pass=39, fail=0, known=0, unsupported=12, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 278/278.
+  - 3-factor combinations confirmed by a pass: 135/135.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - macro_expansion_context:
   - 2-factor combinations confirmed by a pass: 463/463.
   - Mandatory cases: 9/9.
   - Case statuses: pass=114, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - force_release_visibility:
-  - 2-factor combinations confirmed by a pass: 202/228.
-  - 3-factor combinations confirmed by a pass: 64/72.
-  - Mandatory cases: 6/8.
-  - Case statuses: pass=64, fail=0, known=0, unsupported=8, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 228/228.
+  - 3-factor combinations confirmed by a pass: 72/72.
+  - Mandatory cases: 8/8.
+  - Case statuses: pass=72, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - implicit_sensitivity_update:
   - 2-factor combinations confirmed by a pass: 177/177.
   - Mandatory cases: 25/25.
@@ -3997,18 +3997,18 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 7/7.
   - Case statuses: pass=49, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - loop_control_scheduling:
-  - 2-factor combinations confirmed by a pass: 70/82.
-  - 3-factor combinations confirmed by a pass: 50/55.
-  - Mandatory cases: 4/6.
-  - Case statuses: pass=50, fail=0, known=0, unsupported=5, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 82/82.
+  - 3-factor combinations confirmed by a pass: 55/55.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=55, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - literal_format_display:
-  - 2-factor combinations confirmed by a pass: 299/301.
+  - 2-factor combinations confirmed by a pass: 301/301.
   - Mandatory cases: 9/9.
-  - Case statuses: pass=90, fail=1, known=0, unsupported=0, stale=0, not_run=0.
+  - Case statuses: pass=91, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - parameter_override_type:
-  - 2-factor combinations confirmed by a pass: 110/120.
-  - Mandatory cases: 6/8.
-  - Case statuses: pass=40, fail=4, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 120/120.
+  - Mandatory cases: 8/8.
+  - Case statuses: pass=44, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - assertion_vector_query:
   - 2-factor combinations confirmed by a pass: 152/152.
   - 3-factor combinations confirmed by a pass: 17/17.
@@ -4020,10 +4020,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 8/8.
   - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - cycle_delay_drive:
-  - 2-factor combinations confirmed by a pass: 96/99.
-  - 3-factor combinations confirmed by a pass: 62/70.
-  - Mandatory cases: 5/6.
-  - Case statuses: pass=28, fail=3, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 99/99.
+  - 3-factor combinations confirmed by a pass: 70/70.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - literal_argument_conversion:
   - 2-factor combinations confirmed by a pass: 169/169.
   - Mandatory cases: 8/8.
@@ -4066,10 +4066,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 7/7.
   - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_hierarchy_instances:
-  - 2-factor combinations confirmed by a pass: 82/90.
-  - 3-factor combinations confirmed by a pass: 43/52.
-  - Mandatory cases: 5/6.
-  - Case statuses: pass=20, fail=4, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 90/90.
+  - 3-factor combinations confirmed by a pass: 52/52.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=24, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_interface_regions:
   - 2-factor combinations confirmed by a pass: 146/146.
   - 3-factor combinations confirmed by a pass: 92/92.
@@ -4087,8 +4087,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-695-gbc9a2666.
-- Execution timestamp: 2026-12-25T02:46:00.311873+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-701-gfd909f1f.
+- Execution timestamp: 2026-12-26T00:34:20.600197+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/xezim.json
 
-- Environment: xezim version 0.11.8 (commit 98180a790c99).
-- Execution timestamp: 2026-12-25T00:02:11.015343+00:00.
+- Environment: xezim version 0.11.8 (commit 56caba9b083e).
+- Execution timestamp: 2026-12-26T00:10:58.018961+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -5055,10 +5055,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/6.
   - Case statuses: pass=26, fail=10, known=0, unsupported=0, stale=0, not_run=0.
 - class_method_package_lookup:
-  - 2-factor combinations confirmed by a pass: 141/244.
-  - 3-factor combinations confirmed by a pass: 34/110.
-  - Mandatory cases: 1/6.
-  - Case statuses: pass=8, fail=26, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 225/244.
+  - 3-factor combinations confirmed by a pass: 83/110.
+  - Mandatory cases: 5/6.
+  - Case statuses: pass=26, fail=8, known=0, unsupported=0, stale=0, not_run=0.
 - generated_subroutine_binding:
   - 2-factor combinations confirmed by a pass: 228/228.
   - 3-factor combinations confirmed by a pass: 112/112.
@@ -5187,10 +5187,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 7/7.
   - Case statuses: pass=60, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - package_name_lookup:
-  - 2-factor combinations confirmed by a pass: 68/88.
-  - 3-factor combinations confirmed by a pass: 24/37.
-  - Mandatory cases: 2/7.
-  - Case statuses: pass=24, fail=13, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 59/88.
+  - 3-factor combinations confirmed by a pass: 21/37.
+  - Mandatory cases: 1/7.
+  - Case statuses: pass=21, fail=16, known=0, unsupported=0, stale=0, not_run=0.
 - escaped_name_binding:
   - 2-factor combinations confirmed by a pass: 100/100.
   - Mandatory cases: 7/7.
