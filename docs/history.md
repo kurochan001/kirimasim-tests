@@ -1534,3 +1534,13 @@ The README describes only the current state, so the following text of README.md 
   `cbRelease` ([#266](https://github.com/kurochan001/kirimasim/issues/266)). They stay known differences on Icarus Verilog 13.0
   and Verilator 5.054. The nine requirements that rest on these tests were
   reviewed again, and requirement coverage is unchanged.
+- The [Nightly of 26 December](https://github.com/kurochan001/kirimasim-tests/actions/runs/51864256984) has no result
+  of Lyra either: `uvm-1.2.tar.gz` arrived damaged in all five attempts that
+  the change of 20 December makes, as on 22 December. Another attempt does not
+  help, so the `lyra-build` job now keeps a file with the right checksum in the
+  cache and gives it to Bazel with `--distdir`. Without a cached file it asks
+  accellera.org and, if that file is damaged, takes the same file from the
+  Internet Archive. Only the checksum that Lyra pins decides whether a file is
+  used. Both sources gave the right file, and a small Bazel project built with
+  such a copy although its server returned damaged files. The change has not run
+  in a Nightly yet.

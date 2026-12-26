@@ -6,6 +6,7 @@ reason names a directory of the machine."""
 import os
 import copy
 import io
+import hashlib
 import json
 import re
 import subprocess
@@ -311,6 +312,51 @@ class LyraShardTests(unittest.TestCase):
                                      "GITHUB_STEP_SUMMARY": str(self.root / "summary")})
         self.assertEqual(result.returncode, 2, result.stderr)
         self.assertEqual(output.read_text(), "previous valid output")
+
+    def test_workflow_keeps_only_an_undamaged_uvm_archive(self):
+        workflow = (Path(__file__).resolve().parent.parent / ".github/workflows/nightly.yml").read_text()
+        step = re.search(r"      - name: Fetch the UVM archive\n(?:        [^\n]*\n)*?"
+                         r"        run: \|\n((?:          [^\n]*\n|\n)+)", workflow)
+        self.assertIsNotNone(step)
+        good = b"the archive that Lyra pins"
+        script = re.sub(r"(?m)^sha=[0-9a-f]{64}$", "sha=" + hashlib.sha256(good).hexdigest(),
+                        textwrap.dedent(step.group(1)))
+        self.assertIn(hashlib.sha256(good).hexdigest(), script)
+        binary = self.root / "bin"
+        binary.mkdir()
+        curl = binary / "curl"
+        # The last argument is the address; each source gives the file of its name.
+        curl.write_text('#!/bin/sh\nfor url; do :; done\nwhile [ "$1" != -o ]; do shift; done\n'
+                        'case "$url" in https://web.archive.org/*) from=archive ;; *) from=page ;; esac\n'
+                        'echo "$from" >> "$SOURCES/asked"\n[ -f "$SOURCES/$from" ] || exit 22\n'
+                        'cp "$SOURCES/$from" "$2"\n')
+        curl.chmod(0o755)
+        for name, page, archive, kept, asked in (
+                ("good", good, None, True, "page"),
+                ("damaged", b"damaged", good, True, "page archive"),
+                ("missing", None, good, True, "page archive"),
+                ("both-damaged", b"damaged", b"other", False, "page archive")):
+            with self.subTest(name):
+                home = self.root / name
+                home.mkdir()
+                for source, content in (("page", page), ("archive", archive)):
+                    if content is not None:
+                        (home / source).write_bytes(content)
+                output = home / "output"
+                output.touch()
+                result = subprocess.run(
+                    ["bash", "-e", "-c", script], cwd=home, capture_output=True, text=True,
+                    env={**os.environ, "PATH": str(binary) + os.pathsep + os.environ["PATH"],
+                         "HOME": str(home), "RUNNER_TEMP": str(home), "SOURCES": str(home),
+                         "GITHUB_OUTPUT": str(output)})
+                # Without a good copy the job goes on: Bazel downloads it itself.
+                self.assertEqual(result.returncode, 0, result.stderr)
+                saved = home / "lyra-distfiles" / "uvm-1.2.tar.gz"
+                self.assertEqual(saved.exists(), kept)
+                self.assertEqual(output.read_text(), "good=true\n" if kept else "")
+                self.assertEqual((home / "asked").read_text().split(), asked.split())
+                if kept:
+                    self.assertEqual(saved.read_bytes(), good)
 
 
 if __name__ == "__main__":

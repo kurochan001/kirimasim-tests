@@ -438,16 +438,60 @@ jobs:
             /opt/hostedtoolcache/CodeQL
           df -h /
 
+      # Bazel compares every archive with the checksum that Lyra pins. On four
+      # nights since 2026-12-16 the runner received a damaged uvm-1.2.tar.gz
+      # from accellera.org. Asking again does not help: on 2026-12-22 and
+      # 2026-12-26 five attempts in eight minutes gave a damaged file each
+      # time, with another checksum each time. So a copy with the right
+      # checksum stays in the cache, under a key that the cache cleanup never
+      # deletes, and Bazel takes it from there (--distdir). If the cache has
+      # none, the Internet Archive is the second source of the same file.
+      # When Lyra moves to another archive, Bazel ignores this copy.
+      - name: Restore the UVM archive
+        id: uvm
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/lyra-distfiles
+          key: lyra-uvm-1.2-502a2e605ce552bf
+
+      - name: Fetch the UVM archive
+        id: fetch-uvm
+        if: steps.cache.outputs.cache-hit != 'true' && steps.uvm.outputs.cache-hit != 'true'
+        timeout-minutes: 15
+        run: |
+          sha=502a2e605ce552bfd9767803c7e99a053715b00f7a9c4c511c3fbfddfb30157c
+          page=https://www.accellera.org/images/downloads/standards/uvm/uvm-1.2.tar.gz
+          mkdir -p "$HOME/lyra-distfiles"
+          part="$RUNNER_TEMP/uvm.part"
+          for url in "$page" "https://web.archive.org/web/20250328090023id_/$page"; do
+            rm -f "$part"
+            curl -fsSL --retry 2 --max-time 200 -o "$part" "$url" || true
+            # The checksum alone decides, not the exit status of curl.
+            if [ ! -s "$part" ]; then
+              echo "::warning::No download from $url"
+            elif echo "$sha  $part" | sha256sum -c - > /dev/null 2>&1; then
+              mv "$part" "$HOME/lyra-distfiles/uvm-1.2.tar.gz"
+              echo "good=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            else
+              echo "::warning::Damaged file from $url: $(wc -c < "$part") bytes, $(file -b "$part")"
+            fi
+          done
+          echo "::warning::No good copy of the UVM archive; Bazel downloads it itself."
+
+      - name: Save the UVM archive
+        if: steps.fetch-uvm.outputs.good == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/lyra-distfiles
+          key: lyra-uvm-1.2-502a2e605ce552bf
+
       # bazelisk is on the runner image and fetches the Bazel release that
-      # Lyra's .bazelversion names.
-      #
-      # Bazel compares every archive with the checksum that Lyra pins. On
-      # 2026-12-16 and 2026-12-19 the runner received a damaged uvm-1.2.tar.gz,
-      # with another checksum each time, and the night had no result of Lyra;
-      # on 2026-11-08 a download from GitHub timed out.
-      # Bazel does not keep a damaged archive, so the next attempt downloads it
-      # again. --nobuild stops after the analysis, which needs every archive
-      # and compiles nothing: only downloads are repeated, never the build.
+      # Lyra's .bazelversion names. The attempts are for the other archives:
+      # on 2026-11-08 a download from GitHub timed out. --nobuild stops after
+      # the analysis, which needs every archive and compiles nothing: only
+      # downloads are repeated, never the build.
       - name: Download the sources of Lyra
         if: steps.cache.outputs.cache-hit != 'true'
         timeout-minutes: 45
@@ -457,7 +501,7 @@ jobs:
           cd "$RUNNER_TEMP/lyra"
           git checkout -q --detach "$LYRA_COMMIT"
           for delay in 30 60 120 240 0; do
-            if bazelisk build --nobuild //:lyra; then
+            if bazelisk build --nobuild --distdir="$HOME/lyra-distfiles" //:lyra; then
               exit 0
             fi
             if [ "$delay" -gt 0 ]; then
@@ -472,7 +516,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           cd "$RUNNER_TEMP/lyra"
-          bazelisk build //:lyra
+          bazelisk build --distdir="$HOME/lyra-distfiles" //:lyra
           mkdir -p "$HOME/lyra"
           cp -L bazel-bin/lyra "$HOME/lyra/lyra"
           cp -rL bazel-bin/lyra.runfiles "$HOME/lyra/lyra.runfiles"
