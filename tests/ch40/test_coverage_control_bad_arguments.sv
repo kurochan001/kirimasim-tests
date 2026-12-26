@@ -20,6 +20,7 @@
 module test_coverage_control_bad_arguments;
   string names[4] = '{"start", "stop", "reset", "check"};
   int controls[4] = '{`SV_COV_START, `SV_COV_STOP, `SV_COV_RESET, `SV_COV_CHECK};
+  string scope_names[2] = '{"module", "hierarchy"};
   int scopes[2] = '{`SV_COV_MODULE, `SV_COV_HIER};
 
   function automatic string is_error(int r);
@@ -29,12 +30,12 @@ module test_coverage_control_bad_arguments;
   initial begin
     foreach (scopes[s]) begin
       foreach (controls[c])
-        $display("%s, %s: %s", s == 0 ? "module" : "hierarchy", names[c],
+        $display("%s, %s: %s", scope_names[s], names[c],
                  is_error($coverage_control(controls[c], `SV_COV_TOGGLE, scopes[s],
                                             "no_such_module")));
-      $display("%s, maximum: %s", s == 0 ? "module" : "hierarchy",
+      $display("%s, maximum: %s", scope_names[s],
                is_error($coverage_get_max(`SV_COV_STATEMENT, scopes[s], "no_such_module")));
-      $display("%s, current: %s", s == 0 ? "module" : "hierarchy",
+      $display("%s, current: %s", scope_names[s],
                is_error($coverage_get(`SV_COV_STATEMENT, scopes[s], "no_such_module")));
     end
   end

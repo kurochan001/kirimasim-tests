@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.15%, and execution coverage across all environments is 89.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.18%, and execution coverage across all environments is 89.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -42,7 +42,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `assertion-port-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:41:20.264804+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:06:31.980186+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `bitquery-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T16:18:16.466764+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 execution checked; 13 entries refer to older inputs.
+- `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 execution checked; 15 entries refer to older inputs.
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -93,10 +93,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `external-regressions-20261225-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T13:32:20.425047+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `external-regressions-20261225-kirimasim-87178d30.json`: `kirimasim 0.7.3 (commit 87178d30c5f9), built with GNU 13.3.0` / `2026-12-25T13:34:21.347673+00:00` / 17/12332 execution checked; 0 entries refer to older inputs.
-- `external-regressions-20261225-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:27.497488+00:00` / 22/12332 execution checked; 0 entries refer to older inputs.
-- `external-regressions-20261225-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:33.493502+00:00` / 22/12332 execution checked; 0 entries refer to older inputs.
+- `external-regressions-20261225-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T13:32:20.425047+00:00` / 4/12332 execution checked; 2 entries refer to older inputs.
+- `external-regressions-20261225-kirimasim-87178d30.json`: `kirimasim 0.7.3 (commit 87178d30c5f9), built with GNU 13.3.0` / `2026-12-25T13:34:21.347673+00:00` / 16/12332 execution checked; 2 entries refer to older inputs.
+- `external-regressions-20261225-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:27.497488+00:00` / 22/12332 execution checked; 2 entries refer to older inputs.
+- `external-regressions-20261225-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:33.493502+00:00` / 22/12332 execution checked; 2 entries refer to older inputs.
 - `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-kirimasim-9559fb63.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
@@ -107,7 +107,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 472 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 481 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -116,7 +116,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9917/12332 execution checked; 108 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9900/12332 execution checked; 126 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
@@ -140,7 +140,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5129/12332 execution checked; 15 entries refer to older inputs.
+- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5128/12332 execution checked; 33 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -244,7 +244,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-q-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:56.292641+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-r-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:34:55.604833+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-s-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:39:55.476612+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-t-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.091262+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-t-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T22:43:38.091262+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-u-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.135565+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-v-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:39.837294+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-w-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:06:33.432500+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -296,7 +296,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
-- `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 execution checked; 2 entries refer to older inputs.
+- `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 execution checked; 3 entries refer to older inputs.
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap5-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T14:45:27.599657+00:00` / 26/12332 execution checked; 13 entries refer to older inputs.
 - `reqgap6-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T15:46:16.026728+00:00` / 10/12332 execution checked; 1 entries refer to older inputs.
@@ -331,7 +331,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `test-fixes-20261226-kirimasim-3776daf6.json`: `kirimasim 0.7.3 (commit 3776daf69ea6), built with AppleClang 21.0.0.21000101` / `2026-12-25T17:15:04.621973+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261226-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-25T17:15:05.462018+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261226-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-25T17:15:05.461977+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261227-ghost.json`: `private build 8ea5d1885807` / `2026-12-26T23:34:47.500204+00:00` / 22/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261227-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-26T23:34:47.674237+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261227-kirimasim-73b756fc.json`: `kirimasim 0.7.4 (commit 73b756fcd3ae), built with AppleClang 21.0.0.21000503` / `2026-12-26T23:34:47.514974+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261227-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-26T23:35:28.794910+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261227-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-26T23:35:28.798464+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 4 entries refer to older inputs.
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -23261,7 +23266,7 @@ Acceptance criterion: Constructing a weak reference with a null referent issues 
 
 Normative role: `mandatory`.
 
-- [test_weak_reference_null_referent_no_warning.sv](../tests/ch8/test_weak_reference_null_referent_no_warning.sv) : weak_reference #(item) is constructed from a null referent in 6 ways (the literal new(null), a handle never assigned, a handle given an object and set back to null, a null handle of the derived class special_item , the null from get() of a null reference, and the module's declaration initializer new(null)); it is printed that each reference is an object (!= null) and its get() is null (each line '... reference is an object 1, get() is null 1' ) and that the 6 are different objects (equal pairs 0 ). As a control, it is printed that get() of a reference made from obj is obj with id 5 . : expected_stderr_regex : \A(?! \[ \s\S \] *(?i:warn(?:ing)?)) \[ \s\S \] *\Z and : expected_exit : 0 check that the messages contain no word warning. Distinguishing observation: A wrong implementation that warns about a null referent puts warning in the messages, so : expected_stderr_regex : does not match and the test fails (the kirimasim runner checks the whole standard error of kirimasim , which compiles and runs in 1 step, and the Icarus / Verilator runners check the standard output and standard error of the run). An implementation that stops construction from a null referent as an error does not match exit 0 and the output. An implementation that does not create a reference object for a null referent changes 'reference is an object 1' to 0 , and one that returns the same object for the 6 constructions makes equal pairs other than 0 . A wrong implementation whose get() always returns null is detected by the control line 'control: get() is obj 1, id 5' .
+- [test_weak_reference_null_referent_no_warning.sv](../tests/ch8/test_weak_reference_null_referent_no_warning.sv) : weak_reference #(item) is constructed from a null referent in 6 ways (the literal new(null), a handle never assigned, a handle given an object and set back to null, a null handle of the derived class special_item , the null from get() of a null reference, and the module's declaration initializer new(null)); it is printed that each reference is an object (!= null) and its get() is null (each line '... reference is an object 1, get() is null 1' ) and that the 6 are different objects (equal pairs 0 ). As a control, it is printed that get() of a reference made from obj is obj with id 5 . : expected_stderr_regex : \A(?! \[ \s\S \] *(?i:\bwarn(?:ings?)?\b)) \[ \s\S \] *\Z and : expected_exit : 0 check that the messages contain no separate word warning (the word inside a file name does not count). Distinguishing observation: A wrong implementation that warns about a null referent puts warning in the messages, so : expected_stderr_regex : does not match and the test fails (the kirimasim runner checks the whole standard error of kirimasim , which compiles and runs in 1 step, and the Icarus / Verilator runners check the standard output and standard error of the run). An implementation that stops construction from a null referent as an error does not match exit 0 and the output. An implementation that does not create a reference object for a null referent changes 'reference is an object 1' to 0 , and one that returns the same object for the 6 constructions makes equal pairs other than 0 . A wrong implementation whose get() always returns null is detected by the control line 'control: get() is obj 1, id 5' .
 
 ### SV2023-8.30.2-EXTRACT-SIGNATURE
 
@@ -39483,7 +39488,7 @@ Acceptance criterion: Unflushed final deferred reports mature and execute in Pos
 
 Normative role: `mandatory`.
 
-- [test_deferred_assertion_flush.sv](../tests/ch16/test_deferred_assertion_flush.sv): At time 20, w is in the Active region 1, and the program is in the Reactive region 1, and we observe that a_fin of the final delay succeeds in seeing z = 1 in the final region after Reactive (final pass 1), and a_obs of # 0 fails in z = 0 before Reactive. Distinguishing observation: In the implementation that matures the final report in the Observed or Reactive region, a_fin looks at z = 0 and fails, and "final fail" is 1. In an implementation that does not remove the queue after maturation, the final pass is repeated in the final region and exceeds 1.
+- [test_deferred_assertion_flush.sv](../tests/ch16/test_deferred_assertion_flush.sv): At time 20, w becomes 1 in the Active region and the program sets z to 1 in the Reactive region. The final deferred a_fin sees z = 1 in the region after Reactive and passes (20: final pass), and the #0 assertion a_obs fails with z = 0 before Reactive. Distinguishing observation: In an implementation that matures the final report in the Observed or Reactive region, a_fin sees z = 0, fails and prints "20: final fail". In an implementation that does not take the matured report out of the queue, it runs repeatedly in the final region and "20: final pass" is printed on 2 or more lines.
 
 ### SV2023-16.4.1-EXTRACT-FLUSH
 
@@ -39495,7 +39500,7 @@ Acceptance criterion: At a deferred assertion flush point all pending reports in
 
 Normative role: `mandatory`.
 
-- We observe that [test_deferred_assertion_flush.sv](../tests/ch16/test_deferred_assertion_flush.sv): always_comb queues the failure reports of x!=y with a change in x, and flushes the waiting array with a rerun of y by NBA at the same time step, so that 1 failure reports are not executed and only 1 deferred passes are left. Distinguishing observation: In the implementation that does not flush the retention report, a "deferred fail: 1" is added, and in the implementation that shares the queue and flush the reports of other processes, the "disable fail: 1" of a_dis and the "final pass: 1" of a_fin are lost.
+- We observe that [test_deferred_assertion_flush.sv](../tests/ch16/test_deferred_assertion_flush.sv): always_comb queues the failure reports of x!=y with a change in x, and flushes the waiting array with a rerun of y by NBA at the same time step, so that 1 failure reports are not executed and only 1 deferred passes are left. Distinguishing observation: An implementation whose flush does not clear the pending reports adds "deferred fail: 1", and one that shares the queue and clears the reports of other processes too loses "disable fail: 1" of a_dis and "20: final pass" of a_fin.
 
 ### SV2023-16.4.1-EXTRACT-OBSERVED-MATURE
 
@@ -55181,7 +55186,7 @@ Acceptance criterion: $dimensions returns all packed/unpacked static/dynamic arr
 Normative role: `definition`.
 
 - [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): Check that $dimensions returns 4 for n (packed 2 + unpacked 2), 2 for pv with only packed, 2 for unpacked array ua (including packed int dimensions), 2 for dynamic array dyn, 1 for 8-bit v, 1 for string s, 1 for int iv, and 0 for real r. Distinguishing observation: In an implementation that does not count the sum of packed and unpacked, n is 2, ua is 1, and dyn is 1. In implementations that do not have strings or simple bit vectors 1 and non-array types such as real 0, the values of s/v/r change. The 8 values represent the different categories of packed / unpacked /dynamic/string/simple bit vector/other.
-- [test_dimensions_of_types_without_dimensions.sv](../tests/ch20/test_dimensions_of_types_without_dimensions.sv): The dimension count is zero for real variables and for an unpacked structure and one for a string, a packed structure and an integer atom.
+- [test_dimensions_of_types_without_dimensions.sv](../tests/ch20/test_dimensions_of_types_without_dimensions.sv): The dimension count is one for a string, a packed structure and an integer atom, and two for a two-dimensional array of reals.
 
 ### SV2023-20.7-EXTRACT-DYNAMIC-CURRENT
 
@@ -92366,7 +92371,7 @@ Acceptance criterion: Threads, obsolete/out-of-scope thread references, iterator
 
 Normative role: `definition`.
 
-- [test_vpi_other_transient_objects.sv](../tests/ch37/test_vpi_other_transient_objects.sv): Read the outdated array element and block-scoped reference, then observe thread termination after scope exit, the terminal iterator scan, scheduled event delivery and handle release, and delivery of the retained callback.
+- [test_vpi_other_transient_objects.sv](../tests/ch37/test_vpi_other_transient_objects.sv): Read the outdated array element and the automatic variable in the frame of the caller, then observe thread termination after scope exit, the terminal iterator scan, scheduled event delivery and handle release, and delivery of the retained callback.
 
 ### SV2023-37.3.7-EXTRACT-SOURCE-STATIC-LIFETIME
 
@@ -103664,7 +103669,7 @@ Acceptance criterion: constraint exposes vpiVirtual as Boolean, representing vir
 
 Normative role: `definition`.
 
-- [test_vpi_pattern_constraint_properties.sv](../tests/ch37/test_vpi_pattern_constraint_properties.sv): Distinguish the pure declaration and the concrete final control through independent HDL analysis and check the true and false Boolean values on the actual constraint objects.
+- [test_vpi_pattern_constraint_properties.sv](../tests/ch37/test_vpi_pattern_constraint_properties.sv): Distinguish the pure declaration and the concrete final constraint through independent HDL analysis and read the Boolean property on the actual constraint objects. The standard does not define the value for a pure constraint, so both 0 and 1 are accepted there, and the final constraint must give 0.
 
 ### SV2023-37.34-EXTRACT-DIAGRAM-008
 
@@ -125934,6 +125939,7 @@ Acceptance criterion: A conditional predicate has one or more expression-or-patt
 Normative role: `definition`.
 
 - [test_syntax_cond_predicate_forms.sv](../tests/ch12/test_syntax_cond_predicate_forms.sv): two- and three-term predicates joined by &&& print two terms true and three terms true, a false second term prints second term false, and the pattern terms print each matches line. Distinguishing observation: If &&& combined the terms with or or ignored one, the false predicate would print its wrong line or a true one would not print.
+- [test_matches_with_a_boolean_condition.sv](../tests/ch12/test_matches_with_a_boolean_condition.sv): Run an if that joins a Boolean condition and a pattern match by &&& and an if that separates them by else if, for the four combinations of the condition and the match, and check and = 1 only when both hold and or = 1 when either holds. Distinguishing observation: In an implementation that ignores one term of &&&, the and value of the line allow = 0 code = 5 or allow = 1 code = 4 becomes 1.
 
 ### SV2023-A.6.7-EXTRACT-CASE
 
@@ -129267,7 +129273,7 @@ Acceptance criterion: matches has higher precedence than && and ||.
 
 Normative role: `mandatory`.
 
-- [test_matches_precedes_boolean_and_or.sv](../tests/ch12/test_matches_precedes_boolean_and_or.sv): Conjunction and disjunction use the pattern match as their right operand, as demonstrated by the truth table.
+- [test_cg_cross_matches_binds_before_or.sv](../tests/ch19/test_cg_cross_matches_binds_before_or.sv) : in a cross of ca and cb, which have the bins lo = { 0,1 } and hi = { 2,3 }, x1 gets the unparenthesized binsof( ca.lo ) || x1 with (ca + cb \>= 4 ) matches 2 , and x2 gets the parenthesized (binsof( ca.lo ) || x2 ) with (ca + cb \>= 4 ) matches 2 . Only \< hi,hi \> satisfies ca + cb \>= 4 for 2 or more value tuples, so p of x1 is the 3 products \< lo,lo \> , \< lo,hi \> and \< hi,hi \> ( 2 bins together with the 1 automatic bin), and q of x2 is \< hi,hi \> only ( 4 bins together with the 3 automatic bins). After the samples ( 0,0 ), ( 2,1 ) and ( 3,3 ), x1 50.00 , 100.00 , 100.00 and x2 25.00 , 50.00 , 75.00 are compared. Distinguishing observation: A wrong implementation that binds matches (and with) more loosely than || reads x1 as (binsof( ca.lo ) || x1 ) with ... matches 2 , the same as x2 , and the x1 column becomes 25.00 , 50.00 , 75.00 , the same values as x2 . A wrong implementation that does not treat || as a union, or that also applies the with filter to the binsof on the left, also changes the values for the 2 bins of x1 .
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-31
 

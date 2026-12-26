@@ -66764,10 +66764,10 @@
         },
         {
           "test": "tests/ch7/test_associative_key_uses_queue_and_string_values_structurally.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
           "observation": "文字列とキューを含む構造体で等価なキーを更新し、短いキューと異なる文字列のキーを別の項目として取得する。",
-          "inputs_sha256": "e3c971d609a1aac397b82d530401a93687e5511d3b6a9e10b17f71d67bcf51e6",
+          "inputs_sha256": "f959f3873469330c64fcb2f32498da5b685cd160e7617882c7ab7a5562999203",
           "evidence": [
             {
               "file": "tests/ch7/test_associative_key_uses_queue_and_string_values_structurally.sv",
@@ -90306,10 +90306,10 @@
       "checks": [
         {
           "test": "tests/ch8/test_weak_reference_null_referent_no_warning.sv",
-          "observation": "weak_reference #(item) を null の参照先から6通り（リテラル new(null)、一度も代入しないハンドル、オブジェクトを入れてから null に戻したハンドル、派生クラス special_item の null ハンドル、null 参照から得た get() の null、モジュールの宣言初期化子 new(null)）で構築し、各参照がオブジェクト（!= null）で get() が null であること（各行 '... reference is an object 1, get() is null 1'）、6つが互いに別のオブジェクトであること（equal pairs 0）を表示する。対照として obj から作った参照の get() が obj で id 5 であることを表示する。:expected_stderr_regex: \\A(?![\\s\\S]*(?i:warn(?:ing)?))[\\s\\S]*\\Z と :expected_exit: 0 により、メッセージに warning の語が一つも無いことを照合する。 区別: null の参照先について警告を出す誤実装では、メッセージに warning が現れて :expected_stderr_regex: が一致せず、テストが失敗する（kirimasim のランナーはコンパイルと実行を1工程で行う kirimasim の標準エラー全体、Icarus/Verilator のランナーは実行の標準出力と標準エラーを照合する）。null 参照先での構築を誤りとして止める実装は exit 0 と出力が合わない。null 参照先のとき参照オブジェクトを作らない実装では 'reference is an object 1' が 0 に、6回の構築で同じオブジェクトを返す実装では equal pairs が 0 でなくなる。get() が常に null を返す誤実装は対照行 'control: get() is obj 1, id 5' で検出する。",
-          "reviewed_on": "2026-11-14",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "a44cd3e2548d0ffb024d02cad4a1bde1dcd8b7ff9f7eebfca053ee0da1be3179",
+          "observation": "weak_reference #(item) を null の参照先から6通り（リテラル new(null)、一度も代入しないハンドル、オブジェクトを入れてから null に戻したハンドル、派生クラス special_item の null ハンドル、null 参照から得た get() の null、モジュールの宣言初期化子 new(null)）で構築し、各参照がオブジェクト（!= null）で get() が null であること（各行 '... reference is an object 1, get() is null 1'）、6つが互いに別のオブジェクトであること（equal pairs 0）を表示する。対照として obj から作った参照の get() が obj で id 5 であることを表示する。:expected_stderr_regex: \\A(?![\\s\\S]*(?i:\\bwarn(?:ings?)?\\b))[\\s\\S]*\\Z と :expected_exit: 0 により、メッセージに warning が独立した語として一つも無いことを照合する（ファイル名の中の warning は数えない）。 区別: null の参照先について警告を出す誤実装では、メッセージに warning が現れて :expected_stderr_regex: が一致せず、テストが失敗する（kirimasim のランナーはコンパイルと実行を1工程で行う kirimasim の標準エラー全体、Icarus/Verilator のランナーは実行の標準出力と標準エラーを照合する）。null 参照先での構築を誤りとして止める実装は exit 0 と出力が合わない。null 参照先のとき参照オブジェクトを作らない実装では 'reference is an object 1' が 0 に、6回の構築で同じオブジェクトを返す実装では equal pairs が 0 でなくなる。get() が常に null を返す誤実装は対照行 'control: get() is obj 1, id 5' で検出する。",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "1ba35911550e1c7887424fc4ce8e7888f19be365c7a4376493bbf50c65c68757",
           "evidence": [
             {
               "file": "tests/ch8/test_weak_reference_null_referent_no_warning.sv",
@@ -90325,7 +90325,7 @@
             },
             {
               "file": "tests/ch8/test_weak_reference_null_referent_no_warning.sv",
-              "contains": ":expected_stderr_regex: \\A(?![\\s\\S]*(?i:warn(?:ing)?))[\\s\\S]*\\Z"
+              "contains": ":expected_stderr_regex: \\A(?![\\s\\S]*(?i:\\bwarn(?:ings?)?\\b))[\\s\\S]*\\Z"
             },
             {
               "file": "tests/ch8/test_weak_reference_null_referent_no_warning.expected",
@@ -166142,14 +166142,14 @@
       "checks": [
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
-          "observation": "時刻20で w を Active 領域で 1 にし、program が Reactive 領域で z を 1 にする状況で、final 遅延の a_fin が Reactive 後の最終領域で z=1 を見て成功し（final pass 1）、#0 の a_obs は Reactive 前に z=0 で失敗することを観測する。 区別: final 報告を Observed 領域や Reactive 領域で成熟させる実装では a_fin が z=0 を見て失敗し「final fail」が 1 になる。成熟後に queue から取り除かない実装では最終領域で繰り返し実行され「final pass」が 1 を超える。",
-          "reviewed_on": "2026-12-03",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
+          "observation": "時刻20で w を Active 領域で 1 にし、program が Reactive 領域で z を 1 にする状況で、final 遅延の a_fin が Reactive 後の最終領域で z=1 を見て成功し（20: final pass）、#0 の a_obs は Reactive 前に z=0 で失敗することを観測する。 区別: final 報告を Observed 領域や Reactive 領域で成熟させる実装では a_fin が z=0 を見て失敗し「20: final fail」を出す。成熟後に queue から取り除かない実装では最終領域で繰り返し実行され「20: final pass」が 2 行以上になる。",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "af0c67d673010bff18edab058577be962d357d1e6e64a9fc02d0493831db0902",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
-              "contains": "a_fin: assert final (!(w && !z)) count(\"final pass\"); else count(\"final fail\");"
+              "contains": "a_fin: assert final (!(w && !z)) $display(\"%0d: final pass\", $time);"
             },
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -166157,7 +166157,7 @@
             },
             {
               "file": "tests/ch16/test_deferred_assertion_flush.expected",
-              "contains": "final pass: 1"
+              "contains": "20: final pass"
             },
             {
               "file": "tests/ch16/test_deferred_assertion_flush.expected",
@@ -166186,10 +166186,10 @@
       "checks": [
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
-          "observation": "always_comb が x の変化で x!=y の失敗報告を queue し、同じタイムステップの y の NBA による再実行で待ち行列を flush するため、失敗報告が 1 つも実行されず deferred pass だけが 1 回残ることを観測する。 区別: flush で保留報告を消さない実装では「deferred fail: 1」が加わり、queue を共有して他プロセスの報告まで消す実装では a_dis の「disable fail: 1」や a_fin の「final pass: 1」が失われる。",
-          "reviewed_on": "2026-12-03",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
+          "observation": "always_comb が x の変化で x!=y の失敗報告を queue し、同じタイムステップの y の NBA による再実行で待ち行列を flush するため、失敗報告が 1 つも実行されず deferred pass だけが 1 回残ることを観測する。 区別: flush で保留報告を消さない実装では「deferred fail: 1」が加わり、queue を共有して他プロセスの報告まで消す実装では a_dis の「disable fail: 1」や a_fin の「20: final pass」が失われる。",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "af0c67d673010bff18edab058577be962d357d1e6e64a9fc02d0493831db0902",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -166345,9 +166345,9 @@
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
           "observation": "時刻20で w が Active 領域で 1 になり a_obs が失敗を queue した後、program が Reactive 領域で z を 1 にすると、その変化で a_obs が Reactive から Active へ戻る反復で再評価されて成功を queue し、同じタイムステップで observed fail と observed pass の両方が実行されることを観測する。 区別: Reactive から Active への反復を起こさない実装では a_obs が再評価されず「observed pass: 1」が出ず、反復のたびに無制限に再評価する実装では観測報告が 1 回を超えて増える。",
-          "reviewed_on": "2026-12-03",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "af0c67d673010bff18edab058577be962d357d1e6e64a9fc02d0493831db0902",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -166461,9 +166461,9 @@
         {
           "test": "tests/ch16/test_deferred_assertion_flush.sv",
           "observation": "always @(go) の名前付きブロック b_dis で、10 の失敗報告が成熟した後、12 に cancel=1 で disable b_dis を実行して最外スコープを無効化し、その時点の新しい失敗報告が flush されて disable fail が 1 回だけになることを観測する。 区別: 最外スコープの disable を flush 点として扱わない実装では 12 の報告も実行されて「disable fail: 2」になり、disable を無視してブロックを継続する実装では同じく 2 になる。",
-          "reviewed_on": "2026-12-03",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "af0c67d673010bff18edab058577be962d357d1e6e64a9fc02d0493831db0902",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -190835,9 +190835,9 @@
         {
           "test": "tests/ch16/test_expect_action_control.sv",
           "observation": "aは常に0。else無しexpect(40行)が5で失敗し40行を示すerrorが出ること、$assertfailoff中はelse文(15)も既定$error(44行、25)も実行されないこと、$assertfailon後のelse文が35で、pass文が45で実行され、$assertpassoff中のpass文(55)は実行されず$assertpasson後65で再び実行されることを比較する。 区別: else無し失敗で$errorを呼ばない実装はstderr regexの40行条件を満たさず、FailOffで既定$errorを抑止しない実装は44行の報告で不一致、制御を無視する実装は'15: fail statement while off'や'55: pass statement while off'を出力し期待stdoutが変わる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "c42d8a6af3b446d27c59d8499079711cf8729114f7d12771cfa61159d764df35",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "313878a1c2f82804ab44cfd089efdf5c74284336b882bc29789c49d6e352999a",
           "evidence": [
             {
               "file": "tests/ch16/test_expect_action_control.sv",
@@ -190849,7 +190849,7 @@
             },
             {
               "file": "tests/ch16/test_expect_action_control.sv",
-              "contains": ":expected_stderr_regex: (?i)\\A(?=[\\s\\S]*error[^\\n]*test_expect_action_control\\.sv:40:)"
+              "contains": ":expected_stderr_regex: (?im)\\A(?=[\\s\\S]*^(?=[^\\n]*error)[^\\n]*test_expect_action_control\\.sv:40:)"
             },
             {
               "file": "tests/ch16/test_expect_action_control.expected",
@@ -191111,9 +191111,9 @@
         {
           "test": "tests/ch16/test_expect_action_control.sv",
           "observation": "null文のaction_block(40行)、elseのみ(35で実行)、passのみ(45で実行)の3形のexpectがいずれも受理され動作する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "c42d8a6af3b446d27c59d8499079711cf8729114f7d12771cfa61159d764df35",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "313878a1c2f82804ab44cfd089efdf5c74284336b882bc29789c49d6e352999a",
           "evidence": [
             {
               "file": "tests/ch16/test_expect_action_control.sv",
@@ -215948,9 +215948,9 @@
         {
           "test": "tests/ch19/test_cg_cross_matches_binds_before_or.sv",
           "observation": "lo = {0,1}、hi = {2,3} の bin を持つ ca と cb の cross で、x1 には括弧なしの binsof(ca.lo) || x1 with (ca + cb >= 4) matches 2、x2 には括弧付きの (binsof(ca.lo) || x2) with (ca + cb >= 4) matches 2 を置く。ca + cb >= 4 を 2 値タプル以上で満たすのは <hi,hi> だけなので、x1 の p は <lo,lo>、<lo,hi>、<hi,hi> の 3 積（自動 bin 1 個とで 2 bin）、x2 の q は <hi,hi> だけ（自動 bin 3 個とで 4 bin）になる。標本 (0,0)、(2,1)、(3,3) での x1 50.00、100.00、100.00 と x2 25.00、50.00、75.00 を比べる。 区別: matches（と with）を || より弱く結び付ける誤実装は、x1 を x2 と同じ (binsof(ca.lo) || x1) with ... matches 2 と解釈し、x1 の列が 25.00、50.00、75.00 になって x2 と同じ値に変わる。|| を和集合として扱わない、または with の絞り込みを左の binsof にも掛ける誤実装も x1 の 2 bin の値を変える。",
-          "reviewed_on": "2026-11-15",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "7d04f811e92d2f56eb2f919fb97ef103c70d430bfc74e2a6be0380878368faa1",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "23936087889a73a2ecb2d5c696a6a1ff5019e6e4b0fdd3b668a3f282f59ad8e8",
           "evidence": [
             {
               "file": "tests/ch19/test_cg_cross_matches_binds_before_or.sv",
@@ -226840,22 +226840,38 @@
         },
         {
           "test": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
-          "observation": "The dimension count is zero for real variables and for an unpacked structure and one for a string, a packed structure and an integer atom.",
-          "reviewed_on": "2026-12-25",
+          "observation": "The dimension count is one for a string, a packed structure and an integer atom, and two for a two-dimensional array of reals.",
+          "reviewed_on": "2026-12-27",
           "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
-          "inputs_sha256": "d62dfe1f7ec06772b90c58e6b60e6e0d3deebb2049b3a9edb96441804af23f11",
+          "inputs_sha256": "b740dabd8726a408a35d6827f0c2714aaa67a6eb20ef1158909fdd81321a1c5d",
           "evidence": [
             {
               "file": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
-              "contains": "$dimensions(r), $unpacked_dimensions(r)"
+              "contains": "$dimensions(table_of_reals),"
             },
             {
               "file": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
-              "contains": "$dimensions(u),"
+              "contains": "$dimensions(p),"
+            },
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.sv",
+              "contains": "$dimensions(text),"
             },
             {
               "file": "tests/ch20/test_dimensions_of_types_without_dimensions.expected",
-              "contains": "unpacked structure 0 0"
+              "contains": "packed structure 1 0"
+            },
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.expected",
+              "contains": "string 1 0"
+            },
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.expected",
+              "contains": "byte 1 0"
+            },
+            {
+              "file": "tests/ch20/test_dimensions_of_types_without_dimensions.expected",
+              "contains": "reals 2 2"
             }
           ]
         }
@@ -334567,9 +334583,9 @@
         {
           "test": "tests/ch28/test_supply_net_arrays_resolve_each_element.sv",
           "observation": "Elements of arrays of supply nets keep their value against a strong driver and become unknown against an opposite driver of supply strength.",
-          "reviewed_on": "2026-12-25",
+          "reviewed_on": "2026-12-27",
           "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
-          "inputs_sha256": "a0aeb6cea0b420b7fc4c2521f9a76cc592ce84aa4e291e7dd588fa527b2221a9",
+          "inputs_sha256": "7d0c9dd787f9735696f797929db13f272ce5cfbe4e1e9eb993bac62668b4039a",
           "evidence": [
             {
               "file": "tests/ch28/test_supply_net_arrays_resolve_each_element.sv",
@@ -334577,7 +334593,7 @@
             },
             {
               "file": "tests/ch28/test_supply_net_arrays_resolve_each_element.sv",
-              "contains": "assign (supply0, supply1) high[1][2] = 1'b0;"
+              "contains": "buf (supply0, supply1) low_driver(high[1][2], 1'b0);"
             },
             {
               "file": "tests/ch28/test_supply_net_arrays_resolve_each_element.expected",
@@ -403220,10 +403236,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_other_transient_objects.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "cc74a14e976f624ae9c02a462a31fa51e2fbdd155dcac7f9e47c2659d74a86fc",
-          "observation": "古い配列要素とブロック内の参照を読み、スコープを抜けた後にスレッドの終了を観測し、イテレータの最終走査、予約イベントの実行と解放、二つのコールバックのうち取り消していない側の通知を照合する。",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "inputs_sha256": "d8ad4107b356b6ea121fb38de4a485192d053ecfdcd1920e719cab549e33f248",
+          "observation": "古い配列要素と、呼び出し側のフレームにある automatic 変数を読み、スコープを抜けた後にスレッドの終了を観測し、イテレータの最終走査、予約イベントの実行と解放、二つのコールバックのうち取り消していない側の通知を照合する。",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_other_transient_objects.sv",
@@ -448576,10 +448592,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_pattern_constraint_properties.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "observation": "独立した構文解析で純粋制約と具体的な最終制約を区別し、実際の制約オブジェクトで真と偽の真偽値プロパティを照合する。",
-          "inputs_sha256": "68bb87cb60776cc7ed2c275477284314e72dccede7b6e83061781728632b0b1f",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "observation": "独立した構文解析で純粋制約と具体的な最終制約を区別し、実際の制約オブジェクトで真偽値プロパティを読む。純粋制約の値には規格に決まりがないので 0 と 1 のどちらも受け入れ、最終制約には 0 を求める。",
+          "inputs_sha256": "790b3311edc79f76baa2190646c78d0039819b16527beaff4672706015afa82b",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_pattern_constraint_properties.sv",
@@ -448595,7 +448611,7 @@
             },
             {
               "file": "tests/ch37/test_vpi_pattern_constraint_properties.expected",
-              "contains": "constraint pure_owner.pending virtual=0 boolean=1"
+              "contains": "constraint pure_owner.pending boolean=1"
             },
             {
               "file": "tests/ch37/test_vpi_pattern_constraint_properties.expected",
@@ -477136,10 +477152,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_pattern_constraint_properties.sv",
-          "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
           "observation": "名前付きの内側の構造体パターンを束縛変数で区別し、二つのフィールド名と名前を持たない外側の状態を照合する。",
-          "inputs_sha256": "68bb87cb60776cc7ed2c275477284314e72dccede7b6e83061781728632b0b1f",
+          "inputs_sha256": "790b3311edc79f76baa2190646c78d0039819b16527beaff4672706015afa82b",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_pattern_constraint_properties.sv",
@@ -512436,9 +512452,9 @@
         {
           "test": "tests/ch40/test_coverage_control_bad_arguments.sv",
           "observation": "不存在のmodule definitionをMODULE/HIERの両scopeで各controlへ渡し、戻り値をSV_COV_ERRORと実比較してERRORを表示する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "d5e73fd52b3776a705ca51d3c7389169dcfbae8571f018eb35e5dceb885e5c8f",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_control_bad_arguments.sv",
@@ -512592,9 +512608,9 @@
         {
           "test": "tests/ch40/test_coverage_control_bad_arguments.sv",
           "observation": "不存在のmodule definitionをMODULE/HIERの両scopeで各controlへ渡し、戻り値をSV_COV_ERRORと実比較してERRORを表示する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "d5e73fd52b3776a705ca51d3c7389169dcfbae8571f018eb35e5dceb885e5c8f",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_control_bad_arguments.sv",
@@ -512736,9 +512752,9 @@
         {
           "test": "tests/ch40/test_coverage_control_bad_arguments.sv",
           "observation": "不存在のmodule definitionをMODULE/HIERの両scopeで各controlへ渡し、戻り値をSV_COV_ERRORと実比較してERRORを表示する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "d5e73fd52b3776a705ca51d3c7389169dcfbae8571f018eb35e5dceb885e5c8f",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_control_bad_arguments.sv",
@@ -512900,9 +512916,9 @@
         {
           "test": "tests/ch40/test_coverage_control_bad_arguments.sv",
           "observation": "不存在のmodule definitionをMODULE/HIERの両scopeで各controlへ渡し、戻り値をSV_COV_ERRORと実比較してERRORを表示する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "d5e73fd52b3776a705ca51d3c7389169dcfbae8571f018eb35e5dceb885e5c8f",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_control_bad_arguments.sv",
@@ -513271,9 +513287,9 @@
         {
           "test": "tests/ch40/test_coverage_control_bad_arguments.sv",
           "observation": "存在しない定義名 \"no_such_module\" を SV_COV_MODULE と SV_COV_HIER で指定して $coverage_get を呼び、どちらも ERROR(-1) と出力する。 区別: 誤った引数に 0 や正の値を返す実装では current: の行が not ERROR になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "d5e73fd52b3776a705ca51d3c7389169dcfbae8571f018eb35e5dceb885e5c8f",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_control_bad_arguments.sv",
@@ -542534,6 +542550,27 @@
               "contains": "two terms true"
             }
           ]
+        },
+        {
+          "test": "tests/ch12/test_matches_with_a_boolean_condition.sv",
+          "observation": "真偽値の条件と照合を &&& でつないだ if と、else if に分けた if を、条件と照合の四つの組み合わせで実行し、両方が成り立つ場合だけ and=1、どちらかが成り立つ場合に or=1 になることを確かめる。 区別: &&& の片方の項を無視する実装では、allow=0 code=5 か allow=1 code=4 の行の and が 1 になる。",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "9498c9a522a96ddd49bb3ebf9c2992a86d2faae3bc80889421ff9e3f8d4cf5b4",
+          "evidence": [
+            {
+              "file": "tests/ch12/test_matches_with_a_boolean_condition.sv",
+              "contains": "if (allow &&& code matches (3'b101)) both = 1;"
+            },
+            {
+              "file": "tests/ch12/test_matches_with_a_boolean_condition.expected",
+              "contains": "allow=1 code=4 and=0 or=1"
+            },
+            {
+              "file": "tests/ch12/test_matches_with_a_boolean_condition.expected",
+              "contains": "allow=1 code=5 and=1 or=1"
+            }
+          ]
         }
       ],
       "source_spans": [
@@ -554247,27 +554284,31 @@
       "modality": "mandatory",
       "checks": [
         {
-          "test": "tests/ch12/test_matches_precedes_boolean_and_or.sv",
-          "observation": "照合の左に論理積と論理和を置き、照合を論理演算の右項として先に評価した場合の真理値を確認する。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "a368a11a0d1d428c6115380603696fbd7cc216e937c3ae272594d55dacff6fdd",
+          "test": "tests/ch19/test_cg_cross_matches_binds_before_or.sv",
+          "observation": "lo = {0,1}、hi = {2,3} の bin を持つ ca と cb の cross で、x1 には括弧なしの binsof(ca.lo) || x1 with (ca + cb >= 4) matches 2、x2 には括弧付きの (binsof(ca.lo) || x2) with (ca + cb >= 4) matches 2 を置く。ca + cb >= 4 を 2 値タプル以上で満たすのは <hi,hi> だけなので、x1 の p は <lo,lo>、<lo,hi>、<hi,hi> の 3 積（自動 bin 1 個とで 2 bin）、x2 の q は <hi,hi> だけ（自動 bin 3 個とで 4 bin）になる。標本 (0,0)、(2,1)、(3,3) での x1 50.00、100.00、100.00 と x2 25.00、50.00、75.00 を比べる。 区別: matches（と with）を || より弱く結び付ける誤実装は、x1 を x2 と同じ (binsof(ca.lo) || x1) with ... matches 2 と解釈し、x1 の列が 25.00、50.00、75.00 になって x2 と同じ値に変わる。|| を和集合として扱わない、または with の絞り込みを左の binsof にも掛ける誤実装も x1 の 2 bin の値を変える。",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "23936087889a73a2ecb2d5c696a6a1ff5019e6e4b0fdd3b668a3f282f59ad8e8",
           "evidence": [
             {
-              "file": "tests/ch12/test_matches_precedes_boolean_and_or.sv",
-              "contains": "allow && code matches"
+              "file": "tests/ch19/test_cg_cross_matches_binds_before_or.sv",
+              "contains": "x1: cross ca, cb { bins p = binsof(ca.lo) || x1 with (ca + cb >= 4) matches 2; }"
             },
             {
-              "file": "tests/ch12/test_matches_precedes_boolean_and_or.sv",
-              "contains": "allow || code matches"
+              "file": "tests/ch19/test_cg_cross_matches_binds_before_or.sv",
+              "contains": "x2: cross ca, cb { bins q = (binsof(ca.lo) || x2) with (ca + cb >= 4) matches 2; }"
             },
             {
-              "file": "tests/ch12/test_matches_precedes_boolean_and_or.expected",
-              "contains": "allow=1 code=4 and=0 or=1"
+              "file": "tests/ch19/test_cg_cross_matches_binds_before_or.expected",
+              "contains": "(0,0): x1 50.00, x2 25.00"
             },
             {
-              "file": "tests/ch12/test_matches_precedes_boolean_and_or.expected",
-              "contains": "allow=0 code=4 and=0 or=0"
+              "file": "tests/ch19/test_cg_cross_matches_binds_before_or.expected",
+              "contains": "(2,1): x1 100.00, x2 50.00"
+            },
+            {
+              "file": "tests/ch19/test_cg_cross_matches_binds_before_or.expected",
+              "contains": "(3,3): x1 100.00, x2 75.00"
             }
           ]
         }
@@ -576454,9 +576495,9 @@
         {
           "test": "tests/ch26/test_std_package_system_types.sv",
           "observation": "std::semaphore、std::mailbox#(int)、std::process、std::randomize、std::weak_reference#(item) をそれぞれ使い、キーの取得と返却、int の受け渡し、status()、制約付き randomize、referent の取得と clear を 8 行で比較する。 区別: いずれかの施設が std パッケージに無い実装ではコンパイルできず、semaphore や mailbox の意味が違う実装では該当する行が 0 になる。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "1a80c75da77fa01d86ef01b2dce5651b36d93f146543bb00c660a7a4c24458b5",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "435baf981996191407ae801aaca602dfcdc2b0399fe0a3ac48d8dd16f8999b81",
           "evidence": [
             {
               "file": "tests/ch26/test_std_package_system_types.sv",
@@ -576490,13 +576531,13 @@
         {
           "test": "tests/ch26/test_std_package_system_types.sv",
           "observation": "std:: を付けた semaphore・mailbox・process・weak_reference と、26.7 の暗黙の wildcard import による非修飾の semaphore・process を使い、それぞれの型の意味（キー、値、status、referent）を 8 行で比較する。 区別: 組み込みパッケージの型が暗黙に import されない実装では unqualified names work の行がコンパイルできず、型の意味が違えば各値の行が 0 になる。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "1a80c75da77fa01d86ef01b2dce5651b36d93f146543bb00c660a7a4c24458b5",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "435baf981996191407ae801aaca602dfcdc2b0399fe0a3ac48d8dd16f8999b81",
           "evidence": [
             {
               "file": "tests/ch26/test_std_package_system_types.sv",
-              "contains": "process mine = process::self();"
+              "contains": "mine = process::self();"
             },
             {
               "file": "tests/ch26/test_std_package_system_types.expected",

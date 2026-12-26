@@ -26,14 +26,19 @@ module test_coverage_root_hierarchy;
 
   test_coverage_root_hierarchy_leaf u(.d(d), .q(q));
 
+  // A string, since a conditional operator gives both literals the length of
+  // the longer one (11.4.11, 5.9).
+  function automatic string same(bit equal);
+    if (equal) return "equal";
+    return "different";
+  endfunction
+
   task compare(int t, string name);
     $display("%s: maximum %s, current %s", name,
-             $coverage_get_max(t, `SV_COV_HIER, $root)
-             == $coverage_get_max(t, `SV_COV_HIER, test_coverage_root_hierarchy)
-             ? "equal" : "different",
-             $coverage_get(t, `SV_COV_HIER, $root)
-             == $coverage_get(t, `SV_COV_HIER, test_coverage_root_hierarchy)
-             ? "equal" : "different");
+             same($coverage_get_max(t, `SV_COV_HIER, $root)
+                  == $coverage_get_max(t, `SV_COV_HIER, test_coverage_root_hierarchy)),
+             same($coverage_get(t, `SV_COV_HIER, $root)
+                  == $coverage_get(t, `SV_COV_HIER, test_coverage_root_hierarchy)));
   endtask
 
   initial begin

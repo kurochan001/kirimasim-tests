@@ -33,7 +33,7 @@ module test_associative_key_uses_queue_and_string_values_structurally;
     data[other_label] = 66;
     data[copied]++;
     first.samples[0] = 9;
-    $display("keys=%0d same=%0d short=%0d other=%0d mutated=%b",
+    $display("keys=%0d same=%0d short=%0d other=%0d mutated=%0d",
              data.num(), data[copied], data[shorter], data[other_label], data.exists(first));
   end
 endmodule

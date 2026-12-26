@@ -16210,9 +16210,9 @@
     },
     {
       "test": "tests/ch40/test_coverage_root_hierarchy.sv",
-      "inputs_sha256": "60389a6170d9f358c81c7bb931dd702d08a637c36b996dccb562af9d571b45b3",
-      "reviewed_on": "2026-10-25",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "7e1c4267c936798cba870f7be1a8de24262bca5f786f348885f59773afc45771",
+      "reviewed_on": "2026-12-27",
+      "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -16221,8 +16221,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$root と唯一の top instance の max/current が等しいことだけを見る。両方が 0 でも通り、$root が設計全体を指し、子孫を含むことを示す非零の対照が無い。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_root_hierarchy.sv",
@@ -16236,8 +16236,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "定義名と instance path の集計差を比べておらず、$root と top の等値だけでは Table 40-2 の定義名/instance の区別を観測しない。全型で 0 でも同じ 3 行になる。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_root_hierarchy.sv",
@@ -37134,9 +37134,9 @@
     },
     {
       "test": "tests/ch16/test_deferred_assertion_flush.sv",
-      "inputs_sha256": "31a2a4c8ea5b63591b5310356e37ea29d0dd4ee635f1c50d9ec4826b67ffb840",
-      "reviewed_on": "2026-12-03",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "af0c67d673010bff18edab058577be962d357d1e6e64a9fc02d0493831db0902",
+      "reviewed_on": "2026-12-27",
+      "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -37145,8 +37145,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "手続き外の a_static が module_common_item として受理されることは観測するが、期待出力に static fail が出ないため 16.4.3 の always_comb 相当の再評価を誤る実装（例：時刻 0 だけ評価）でも出力が変わらない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -37160,8 +37160,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "最外スコープ disable で保留中の 1 報告が flush されることは観測するが、同じ process queue に複数の報告があるときに全部が消えることを刺激しておらず、1 個だけ消す実装でも disable fail が 1 のままになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -37175,8 +37175,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "always_comb が x の変化で失敗を queue し、y の NBA による感度変化での再開が flush 点になることは観測するが、always_latch の再開については刺激が無く、always_comb だけを flush する実装でも同じ出力になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch16/test_deferred_assertion_flush.sv",
@@ -57198,9 +57198,9 @@
     },
     {
       "test": "tests/ch7/test_associative_key_uses_queue_and_string_values_structurally.sv",
-      "inputs_sha256": "e3c971d609a1aac397b82d530401a93687e5511d3b6a9e10b17f71d67bcf51e6",
-      "reviewed_on": "2026-11-24",
-      "reviewer": "Codex (AI)",
+      "inputs_sha256": "f959f3873469330c64fcb2f32498da5b685cd160e7617882c7ab7a5562999203",
+      "reviewed_on": "2026-12-27",
+      "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
         {
@@ -57209,8 +57209,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "別々に作った等しいキューと文字列を持つ構造体が同じキーを指すことと、要素数またはラベルの差が別キーを作ることを検査する。比較演算のない型の拒否は観測しない。",
-          "reviewed_on": "2026-11-24",
-          "reviewer": "Codex (AI)",
+          "reviewed_on": "2026-12-27",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
           "evidence": [
             {
               "file": "tests/ch7/test_associative_key_uses_queue_and_string_values_structurally.sv",

@@ -3,7 +3,7 @@
 :description: In a cross bin select expression a with clause and its matches clause bind more tightly than ||, so without parentheses they apply to the right operand of || only (IEEE 1800-2023 Section 19.6)
 :tags: ch19
 :type: simulation
-:lrm: 1800-2023 19.6
+:lrm: 1800-2023 19.6 A.10
 :oracle: spec verilator@5.054
 :spec_check: ai
 :fourstate: no

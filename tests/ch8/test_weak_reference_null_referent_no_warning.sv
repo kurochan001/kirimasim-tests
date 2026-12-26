@@ -10,7 +10,7 @@
 :nondeterministic: no
 :expected_exit: 0
 :expected_stdout: @test_weak_reference_null_referent_no_warning.expected
-:expected_stderr_regex: \A(?![\s\S]*(?i:warn(?:ing)?))[\s\S]*\Z
+:expected_stderr_regex: \A(?![\s\S]*(?i:\bwarn(?:ings?)?\b))[\s\S]*\Z
 */
 // IEEE 1800-2023 §8.30.2: the constructor new(referent) creates a weak
 // reference, which is an object of its own, and it issues no warning when the
@@ -26,10 +26,11 @@
 // is an object (not null) different from the five others, and its get()
 // returns null. A reference made from an object is the control: its get()
 // returns that object. The regular expression on the messages matches only
-// when they do not contain the word warning, so a tool that warns about a
-// null referent fails the test. Nothing is cleared, and obj keeps the object
-// of the control strongly reachable (8.29), so the memory system does not
-// change what get() returns.
+// when they do not contain warning as a word of its own, so a tool that warns
+// about a null referent fails the test, and one that only names this file,
+// whose name ends in _no_warning, does not. Nothing is cleared, and obj keeps
+// the object of the control strongly reachable (8.29), so the memory system
+// does not change what get() returns.
 
 module test_weak_reference_null_referent_no_warning;
   class item;

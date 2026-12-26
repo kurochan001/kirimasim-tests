@@ -9,7 +9,7 @@
 :fourstate: no
 :nondeterministic: no
 :expected_stdout: @test_expect_action_control.expected
-:expected_stderr_regex: (?i)\A(?=[\s\S]*error[^\n]*test_expect_action_control\.sv:40:)(?![\s\S]*test_expect_action_control\.sv:44:)
+:expected_stderr_regex: (?im)\A(?=[\s\S]*^(?=[^\n]*error)[^\n]*test_expect_action_control\.sv:40:)(?![\s\S]*test_expect_action_control\.sv:44:)
 */
 // IEEE 1800-2023 §16.17: when the property of an expect fails, its else
 // statement runs, and without an else clause the tool calls $error unless
@@ -24,9 +24,9 @@
 // without else at line 40 fails at 5 and has to be reported with an error;
 // the one at line 44 fails at 25 while fail actions are off and must not be
 // reported. The statements that may not run would print the lines that the
-// expected output lacks. The wording of the messages is not compared.
-// Icarus Verilog 13.0 and the 5.052 release of Verilator do not support
-// expect.
+// expected output lacks. Neither the wording of the messages nor the order of
+// severity, file and line is compared, since §20.10 gives none.
+// Icarus Verilog 13.0 and Verilator 5.054 do not support expect.
 
 `timescale 1ns/1ns
 

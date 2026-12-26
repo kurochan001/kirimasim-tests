@@ -55,8 +55,16 @@ static void observe_constraint(const char *class_name, const char *constraint_na
     }
 #endif
     const PLI_INT32 is_virtual = vpi_get(vpiVirtual, constraint);
+    const int boolean = is_virtual == 0 || is_virtual == 1;
+#ifndef SEED_PATTERN_CONSTRAINT
+    /* 37.34 does not tell whether a pure constraint counts as virtual, so its value is not printed. */
+    if (strcmp(class_name, "pure_owner") == 0) {
+        vpi_printf((PLI_BYTE8 *)"constraint %s.%s boolean=%d\n", class_name, constraint_name, boolean);
+        return;
+    }
+#endif
     vpi_printf((PLI_BYTE8 *)"constraint %s.%s virtual=%d boolean=%d\n",
-               class_name, constraint_name, is_virtual, is_virtual == 0 || is_virtual == 1);
+               class_name, constraint_name, is_virtual, boolean);
 }
 
 static const char *name(vpiHandle object)

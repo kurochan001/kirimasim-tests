@@ -26,10 +26,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Oracle | Tests |
 | --- | ---: |
-| both releases | 1839 |
+| both releases | 1840 |
 | Icarus Verilog 13.0 only | 8736 |
 | Verilator 5.052 or 5.054 only | 3678 |
-| standard only | 8968 |
+| standard only | 8967 |
 
 <a id="章別"></a>
 
@@ -54,7 +54,7 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 17 | Checkers | 145 | 11 | 13.2 | 0 | 96 |
 | 18 | Constrained random value generation | 318 | 44 | 7.2 | 0 | 165 |
 | 19 | Functional coverage | 263 | 24 | 11.0 | 0 | 190 |
-| 20 | Utility system tasks and system functions | 1092 | 32 | 34.1 | 0 | 376 |
+| 20 | Utility system tasks and system functions | 1092 | 32 | 34.1 | 0 | 375 |
 | 21 | Input/output system tasks and system functions | 1297 | 48 | 27.0 | 0 | 344 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
 | 23 | Modules and hierarchy | 625 | 34 | 18.4 | 0 | 196 |

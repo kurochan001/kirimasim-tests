@@ -1,0 +1,89 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.7.4 (commit 73b756fcd3ae), built with AppleClang 21.0.0.21000503",
+ "tests": {
+  "ch12/test_matches_with_a_boolean_condition": {
+   "status": "pass",
+   "inputs_sha256": "9498c9a522a96ddd49bb3ebf9c2992a86d2faae3bc80889421ff9e3f8d4cf5b4"
+  },
+  "ch16/test_deferred_assertion_flush": {
+   "status": "pass",
+   "inputs_sha256": "af0c67d673010bff18edab058577be962d357d1e6e64a9fc02d0493831db0902"
+  },
+  "ch16/test_expect_action_control": {
+   "status": "pass",
+   "inputs_sha256": "313878a1c2f82804ab44cfd089efdf5c74284336b882bc29789c49d6e352999a"
+  },
+  "ch16/test_expect_statement": {
+   "status": "pass",
+   "inputs_sha256": "3d58411fc99d5f8060ff1d8673c8d345c14d9effcee06adb2128390e50b75b87"
+  },
+  "ch16/test_expect_vacuous_and_nonblocking": {
+   "status": "pass",
+   "inputs_sha256": "3e7c36686788a6d24b109b757623a3a56135fdcacb8b072d1579c33eabf3f44c"
+  },
+  "ch19/test_cg_cross_matches_binds_before_or": {
+   "status": "pass",
+   "inputs_sha256": "23936087889a73a2ecb2d5c696a6a1ff5019e6e4b0fdd3b668a3f282f59ad8e8"
+  },
+  "ch20/test_dimensions_of_types_without_dimensions": {
+   "status": "pass",
+   "inputs_sha256": "b740dabd8726a408a35d6827f0c2714aaa67a6eb20ef1158909fdd81321a1c5d"
+  },
+  "ch26/test_std_package_system_types": {
+   "status": "pass",
+   "inputs_sha256": "435baf981996191407ae801aaca602dfcdc2b0399fe0a3ac48d8dd16f8999b81"
+  },
+  "ch28/test_supply_net_arrays_resolve_each_element": {
+   "status": "pass",
+   "inputs_sha256": "7d0c9dd787f9735696f797929db13f272ce5cfbe4e1e9eb993bac62668b4039a"
+  },
+  "ch37/test_vpi_other_transient_objects": {
+   "status": "pass",
+   "inputs_sha256": "d8ad4107b356b6ea121fb38de4a485192d053ecfdcd1920e719cab549e33f248"
+  },
+  "ch37/test_vpi_pattern_constraint_properties": {
+   "status": "pass",
+   "inputs_sha256": "790b3311edc79f76baa2190646c78d0039819b16527beaff4672706015afa82b"
+  },
+  "ch40/test_coverage_control_bad_arguments": {
+   "status": "pass",
+   "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2"
+  },
+  "ch40/test_coverage_root_hierarchy": {
+   "status": "pass",
+   "inputs_sha256": "7e1c4267c936798cba870f7be1a8de24262bca5f786f348885f59773afc45771"
+  },
+  "ch40/test_coverage_uninstantiated_module": {
+   "status": "pass",
+   "inputs_sha256": "af00830bbc97c4da118a7400292b4efc5dec1cf3c99296c16b616ce67fedb46f"
+  },
+  "ch7/test_associative_dynamic_array_key_equality": {
+   "status": "pass",
+   "inputs_sha256": "878f0ad168760889321f2ca1fe0cc7d75b7c123affba1b627e3c0c8a5e34569e"
+  },
+  "ch7/test_associative_event_key_identity": {
+   "status": "pass",
+   "inputs_sha256": "d7a6afe6a946947a2dbb004c9225c4efcb8077d0125fef9d49203d676a942370"
+  },
+  "ch7/test_associative_key_uses_queue_and_string_values_structurally": {
+   "status": "pass",
+   "inputs_sha256": "f959f3873469330c64fcb2f32498da5b685cd160e7617882c7ab7a5562999203"
+  },
+  "ch7/test_illegal_associative_index_contains_nested_real": {
+   "status": "pass",
+   "inputs_sha256": "44050a9950f44e6dc60537a27e347b8937b8a991bec870611cbd25c05b8a6cf6"
+  },
+  "ch8/test_weak_reference_null_referent_no_warning": {
+   "status": "pass",
+   "inputs_sha256": "1ba35911550e1c7887424fc4ce8e7888f19be365c7a4376493bbf50c65c68757"
+  }
+ },
+ "generated_at": "2026-12-26T23:34:47.514974+00:00",
+ "runner_sha256": "138fd5ff81da12f75777d6ec2e329fea3f72692e3690effc8b5d3816d2fd19c4",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false
+ }
+}

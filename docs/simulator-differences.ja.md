@@ -1935,5 +1935,4 @@ Verilator 5.054 は初期化シード 1 と 73 で次の結果になりました
 - Verilator 5.054 は、シーケンスの条件が偽のクロックでも、シーケンスに付けた `$display` を実行します（16.11）。`ch16/test_sequence_match_item_sampled_arguments`
 - Verilator 5.054 は、重みのビット 79 だけが 1 の `randcase` の項目を選びません（18.16）。`ch18/test_randcase_weights_wider_than_64_bits`
 - Verilator 5.054 では、大きさに制約を付けた動的配列とキューの `std::randomize` が 0 を返し、大きさも変わりません（18.12、18.4）。`ch18/test_scope_randomize_array_variables`
-- Verilator 5.054 は、アンパック構造体の `$dimensions` として 1 を返します（20.7）。`ch20/test_dimensions_of_types_without_dimensions`
 - Verilator 5.054 は、`sample` の引数の既定値でモジュールの関数を呼ぶと、内部エラーで止まります（19.8.1、13.5.3）。`ch19/test_sample_default_argument_calls_function`

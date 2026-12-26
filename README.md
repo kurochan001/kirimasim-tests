@@ -113,9 +113,9 @@ The suite has **23221 tests** in 38 chapters. 15289 of them are generated. The [
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10575 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10576 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3678 |
-| The standard only, with no fixed-release simulator oracle recorded | 8968 |
+| The standard only, with no fixed-release simulator oracle recorded | 8967 |
 
 6173 tests depend on x or z values (`:fourstate: yes`). 1316 tests include C code. 501 use DPI (`:dpi_c:`) and 820 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
@@ -138,7 +138,7 @@ The suite has **23221 tests** in 38 chapters. 15289 of them are generated. The [
 | 17 | Checkers | 145 |  | 49 | 96 |
 | 18 | Constrained random value generation | 318 | 4 | 149 | 165 |
 | 19 | Functional coverage | 263 |  | 73 | 190 |
-| 20 | Utility system tasks and system functions | 1092 | 553 | 163 | 376 |
+| 20 | Utility system tasks and system functions | 1092 | 554 | 163 | 375 |
 | 21 | Input/output system tasks and system functions | 1297 | 802 | 151 | 344 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 625 | 370 | 59 | 196 |

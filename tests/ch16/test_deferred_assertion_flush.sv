@@ -21,9 +21,12 @@
 // disabling the outermost scope of a procedure flushes its queue. At 20 the
 // module sets w and a program (§24.3) then sets z in the Reactive region: the
 // observed deferred assertion reports the failure and then the pass, the
-// final one only the pass. The always_comb actions have their own counts
-// and ignore time 0. The other counts are cleared at 1. The report lists
-// the nonzero counts from both sets in the order of their keys.
+// final one only the pass. The actions of the final assertion print a line
+// instead of counting, because they run in the Postponed region, where no
+// value may change (§16.4, §4.4.2.9); its pass at 0 is the first evaluation.
+// The always_comb actions have their own counts and ignore time 0. The other
+// counts are cleared at 1. The report lists the nonzero counts from both sets
+// in the order of their keys.
 
 `timescale 1ns/1ns
 
@@ -55,7 +58,8 @@ module test_deferred_assertion_flush;
   end
 
   a_obs: assert #0 (!(w && !z)) count("observed pass"); else count("observed fail");
-  a_fin: assert final (!(w && !z)) count("final pass"); else count("final fail");
+  a_fin: assert final (!(w && !z)) $display("%0d: final pass", $time);
+         else $display("%0d: final fail", $time);
 
   initial begin
     int report_counts[string];

@@ -22,6 +22,8 @@
 // with std::randomize, and follows an object through a weak reference until it
 // is cleared. Then it uses a semaphore and the process class by their
 // unqualified names, which reach them through the implicit wildcard import.
+// process::self() is called in the procedure and not in the initializer of the
+// static variable, which is evaluated before any process exists (6.21, 10.5).
 
 module test_std_package_system_types;
   class item;
@@ -63,7 +65,8 @@ module test_std_package_system_types;
 
     begin
       static semaphore unqualified = new(1);
-      static process mine = process::self();
+      static process mine;
+      mine = process::self();
       $display("unqualified names work %0d %0d",
                unqualified.try_get(1) == 1,
                mine.status() == process::RUNNING);

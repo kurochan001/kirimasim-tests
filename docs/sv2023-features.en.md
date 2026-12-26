@@ -23,7 +23,7 @@ For each feature added by 1800-2023, the number of tests that exercise it and wh
 | [Triple-quoted string literals](#triple-quoted-string) | 5.9, 5.9.1, A.8.8, 22.5.1 | 9 | 7 | 2 | 5 | 4 | 1 | 5 | 5 | 13/13 | the 18 DVCon items |
 | [rand real variables](#rand-real) | 18.4, 18.4.1, 18.5.3, 18.5.4, 18.5.5, 18.5.6, 18.5.9 | 10 | 4 | 6 | 0 | 10 | 4 | 3 | 4 | 8/8 | the 18 DVCon items |
 | [constraint :initial / :extends / :final](#constraint-dynamic-override) | 18.5.2, 18.5, 18.5.10, 8.3 | 15 | 4 | 11 | 5 | 10 | 11 | 10 | 11 | 11/11 | the 18 DVCon items |
-| [weak_reference class](#weak-reference) | 8.29, 8.30, 8.30.1, 8.30.2, 8.30.3, 8.30.4, 8.30.5, G.7, G.1 | 13 | 12 | 1 | 0 | 13 | 1 | 1 | 10 | 27/27 | the 18 DVCon items |
+| [weak_reference class](#weak-reference) | 8.29, 8.30, 8.30.1, 8.30.2, 8.30.3, 8.30.4, 8.30.5, G.7, G.1 | 13 | 12 | 1 | 0 | 13 | 1 | 3 | 10 | 27/27 | the 18 DVCon items |
 | [covergroup extends (derived embedded covergroup)](#covergroup-inheritance) | 19.3, 19.4, 19.4.1, A.2.11 | 13 | 6 | 7 | 0 | 13 | 7 | 3 | 7 | 12/12 | the 18 DVCon items |
 | [ref static arguments](#ref-static) | 13.5.2, 13.3, 13.4, A.2.7 | 22 | 18 | 4 | 0 | 22 | 0 | 9 | 10 | 8/8 | the three added items |
 | [Tolerance ranges [A +/- B] and [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 3 | 7 | 10/10 | the 18 DVCon items |
@@ -349,7 +349,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
-| [`ch26/test_std_package_system_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch26/test_std_package_system_types.sv) | legal | `spec` | `I- K- Gp` |
+| [`ch26/test_std_package_system_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch26/test_std_package_system_types.sv) | legal | `spec` | `I- Kp Gp` |
 | [`ch8/test_object_strongly_reachable`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_object_strongly_reachable.sv) | legal | `spec` | `I- K- G-` |
 | [`ch8/test_weak_reference_clear_void_no_arguments`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_clear_void_no_arguments.sv) | legal | `spec` | `I- K- G-` |
 | [`ch8/test_weak_reference_get_clear`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_get_clear.sv) | legal | `spec` | `I- K- Gp` |
@@ -357,7 +357,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch8/test_weak_reference_get_id_static_longint`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_get_id_static_longint.sv) | legal | `spec` | `I- K- Gp` |
 | [`ch8/test_weak_reference_get_id_unique_across_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_get_id_unique_across_types.sv) | legal | `spec` | `I- K- Gp` |
 | [`ch8/test_weak_reference_id_alias_after_clear`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_id_alias_after_clear.sv) | legal | `spec` | `I- K- G-` |
-| [`ch8/test_weak_reference_null_referent_no_warning`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_null_referent_no_warning.sv) | legal | `spec` | `I- K- Gp` |
+| [`ch8/test_weak_reference_null_referent_no_warning`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_null_referent_no_warning.sv) | legal | `spec` | `I- Kp Gp` |
 | [`ch8/test_weak_reference_prototypes`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_prototypes.sv) | legal | `spec` | `I- K- Gp` |
 | [`ch8/test_weak_reference_std_scope_and_strong_reachability`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_std_scope_and_strong_reachability.sv) | legal | `spec` | `I- K- Gp` |
 | [`ch8/test_weak_reference_wait_cleared`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_wait_cleared.sv) | legal | `spec` | `I- K- Gp` |

@@ -1544,3 +1544,47 @@ The README describes only the current state, so the following text of README.md 
   used. Both sources gave the right file, and a small Bazel project built with
   such a copy although its server returned damaged files. The change has not run
   in a Nightly yet.
+
+## 2026-12-27
+
+- Twelve tests that were stricter than the standard, or broke one of its rules,
+  were corrected.
+  - `test_matches_precedes_boolean_and_or` put `matches` under `&&` and `||` in the
+    condition of an `if`. Footnote 30 of A.10 gives that precedence only to the select
+    expressions of a cross; the condition of an `if` joins its terms by `&&&`
+    (12.6.2, A.6.6). The test is now [`test_matches_with_a_boolean_condition`](../tests/ch12/test_matches_with_a_boolean_condition.sv),
+    and the requirement of the footnote rests on
+    [`test_cg_cross_matches_binds_before_or`](../tests/ch19/test_cg_cross_matches_binds_before_or.sv) ([#164](https://github.com/kurochan001/kirimasim-tests/issues/164)).
+  - [`test_deferred_assertion_flush`](../tests/ch16/test_deferred_assertion_flush.sv) changed variables in the action of an
+    `assert final`, which runs in the Postponed region. It prints a line instead ([#165](https://github.com/kurochan001/kirimasim-tests/issues/165)).
+  - [`test_expect_action_control`](../tests/ch16/test_expect_action_control.sv) fixed the order of the severity and the file name in a
+    message, which 20.10 leaves open ([#166](https://github.com/kurochan001/kirimasim-tests/issues/166)).
+  - [`test_vpi_other_transient_objects`](../tests/ch37/test_vpi_other_transient_objects.sv) read an automatic variable of the caller through
+    the arguments of the call. It now walks the calling frames and their `vpiAutomatics` ([#172](https://github.com/kurochan001/kirimasim-tests/issues/172)).
+  - [`test_associative_key_uses_queue_and_string_values_structurally`](../tests/ch7/test_associative_key_uses_queue_and_string_values_structurally.sv) printed the
+    `int` result of `exists` with `%b` and required one digit ([#174](https://github.com/kurochan001/kirimasim-tests/issues/174)).
+  - [`test_weak_reference_null_referent_no_warning`](../tests/ch8/test_weak_reference_null_referent_no_warning.sv) forbade the letters `warn` anywhere in a
+    message, so its own file name matched. It now looks for the separate word ([#175](https://github.com/kurochan001/kirimasim-tests/issues/175)).
+  - [`test_coverage_control_bad_arguments`](../tests/ch40/test_coverage_control_bad_arguments.sv) and
+    [`test_coverage_root_hierarchy`](../tests/ch40/test_coverage_root_hierarchy.sv) printed the result of a conditional operator on two
+    string literals with `%s`, where the shorter literal is padded. They use the type
+    `string` now. The two other tests of [#176](https://github.com/kurochan001/kirimasim-tests/issues/176) are not changed yet.
+  - [`test_dimensions_of_types_without_dimensions`](../tests/ch20/test_dimensions_of_types_without_dimensions.sv) no longer calls `$dimensions` for a
+    `real` or a `shortreal` variable or for an unpacked structure, since 20.7 describes the
+    functions for arrays, integral types and strings. Icarus Verilog 13.0 and Verilator 5.054
+    now give the whole output, so both are named as oracles.
+  - [`test_vpi_pattern_constraint_properties`](../tests/ch37/test_vpi_pattern_constraint_properties.sv) accepts 0 and 1 as `vpiVirtual` of a pure
+    constraint, because 37.34 does not define the value.
+  - [`test_std_package_system_types`](../tests/ch26/test_std_package_system_types.sv) called `process::self()` in the initializer of a static
+    variable, before any process exists.
+  - [`test_supply_net_arrays_resolve_each_element`](../tests/ch28/test_supply_net_arrays_resolve_each_element.sv) gave a drive strength to a continuous
+    assignment to a supply net, which 10.3.4 forbids. A buffer with a strength drives the
+    element now.
+- The corrected tests were recorded alone, together with the test in ch19 and six tests that
+  share a requirement with them (`coverage/results/test-fixes-20261227-*.json`). Of the twelve,
+  Ghost passes ten and differs in the tests of ch28 and of the transient VPI objects.
+  kirimasim 0.7.4 `73b756fcd3ae` passes all twelve. The eleven other than the test of
+  ch20 stay known differences on Icarus Verilog 13.0 and Verilator 5.054. The 23
+  requirements that rest on these tests were reviewed again. Requirement coverage is
+  unchanged, and the requirements that Icarus Verilog, Verilator or SymbiYosys confirms
+  grew from 3,595 to 3,598.

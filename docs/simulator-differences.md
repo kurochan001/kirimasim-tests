@@ -2028,5 +2028,4 @@ The 43 tests added on 2026-12-25 (saved runs of [Icarus Verilog 13.0](../coverag
 - Verilator 5.054 runs a `$display` attached to a sequence at a tick where the condition of the sequence is false (16.11). `ch16/test_sequence_match_item_sampled_arguments`
 - Verilator 5.054 never takes a `randcase` item whose weight has only bit 79 set (18.16). `ch18/test_randcase_weights_wider_than_64_bits`
 - Verilator 5.054 returns 0 from `std::randomize` for a dynamic array and a queue with constraints on their sizes, and does not resize them (18.12, 18.4). `ch18/test_scope_randomize_array_variables`
-- Verilator 5.054 returns 1 as `$dimensions` of an unpacked structure (20.7). `ch20/test_dimensions_of_types_without_dimensions`
 - Verilator 5.054 stops with an internal error when the default value of a `sample` argument calls a function of the module (19.8.1, 13.5.3). `ch19/test_sample_default_argument_calls_function`

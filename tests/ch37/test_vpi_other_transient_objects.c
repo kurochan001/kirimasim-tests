@@ -1,5 +1,6 @@
 /* Observe several independent VPI objects before and after their lifetime ends. */
 #include <stddef.h>
+#include <string.h>
 #include "sv_vpi_user.h"
 
 #ifdef __cplusplus
@@ -91,19 +92,34 @@ static void arm(vpiHandle thread)
                removed_typed, kept_typed, distinct, cancelled, has_type(on_end, vpiCallback));
 }
 
-static int source_values(vpiHandle frame, int *scoped)
+/* The first argument of the call that activated the frame, an element of a static array. */
+static int outer_value(vpiHandle frame)
 {
     const vpiHandle origin = frame ? vpi_handle(vpiOrigin, frame) : NULL;
     const vpiHandle args = origin ? vpi_iterate(vpiArgument, origin) : NULL;
     const vpiHandle element = args ? vpi_scan(args) : NULL;
-    if (!element)
-        return -1;
-    const vpiHandle local = vpi_scan(args);
-    if (local) {
-        *scoped = read_value(local);
+    if (element)
         vpi_release_handle(args);
-    }
     return read_value(element);
+}
+
+/* An automatic variable of the nearest calling frame that has one of this name (37.43). */
+static int caller_value(vpiHandle frame, const char *name)
+{
+    vpiHandle caller = frame ? vpi_handle(vpiParent, frame) : NULL;
+    while (has_type(caller, vpiFrame)) {
+        const vpiHandle variables = vpi_iterate(vpiAutomatics, caller);
+        vpiHandle variable;
+        while (variables && (variable = vpi_scan(variables))) {
+            const char *found = vpi_get_str(vpiName, variable);
+            if (found && strcmp(found, name) == 0) {
+                vpi_release_handle(variables);
+                return read_value(variable);
+            }
+        }
+        caller = vpi_handle(vpiParent, caller);
+    }
+    return -1;
 }
 
 static PLI_INT32 sample(PLI_BYTE8 *unused)
@@ -128,8 +144,8 @@ static PLI_INT32 sample(PLI_BYTE8 *unused)
     if (phase == 1 || phase == 2) {
         const vpiHandle frame = vpi_handle(vpiFrame, NULL);
         const vpiHandle thread = frame ? vpi_handle(vpiThread, frame) : NULL;
-        int scoped = -1;
-        const int outer = source_values(frame, &scoped);
+        const int outer = outer_value(frame);
+        const int scoped = caller_value(frame, "local_value");
         vpi_printf("references phase=%d frame=%d thread=%d holder=%d outer=%d scoped=%d\n",
                    phase, has_type(frame, vpiFrame), has_type(thread, vpiThread), actual, outer, scoped);
         if (phase == 1)
