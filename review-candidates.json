@@ -1,24 +1,24 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1713-g4bf876f2)",
-   "time": "2026-12-26T00:50:34Z",
-   "suite_commit": "31fe0bc3b18c41d0e19584e9c422883a2a113008"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1783-g54277f8e)",
+   "time": "2026-12-27T04:54:36Z",
+   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-701-gfd909f1f",
-   "time": "2026-12-26T00:50:34Z",
-   "suite_commit": "31fe0bc3b18c41d0e19584e9c422883a2a113008"
+   "version": "Verilator 5.055 devel rev v5.054-704-g11755def",
+   "time": "2026-12-27T04:54:36Z",
+   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
   },
   "kirimasim": {
-   "version": "kirimasim 0.7.3 (commit da17b64574ef), built with GNU 13.3.0",
-   "time": "2026-12-26T00:50:34Z",
-   "suite_commit": "31fe0bc3b18c41d0e19584e9c422883a2a113008"
+   "version": "kirimasim 0.7.4 (commit 53a5c5595e45), built with GNU 13.3.0",
+   "time": "2026-12-27T04:54:36Z",
+   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
   },
   "lyra": {
-   "version": "Lyra (commit 96aa6f7a33b4)",
-   "time": "2026-12-25T02:46:41Z",
-   "suite_commit": "92f5cbe67d182beb2082ef6a731f13f583663f43"
+   "version": "Lyra (commit fffc3532c392)",
+   "time": "2026-12-27T04:54:36Z",
+   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
   },
   "ghost": {
    "version": "private build ef5233598b58",
@@ -26,25 +26,24 @@
    "suite_commit": "31fe0bc3b18c41d0e19584e9c422883a2a113008"
   },
   "xezim": {
-   "version": "xezim version 0.11.8 (commit 56caba9b083e)",
-   "time": "2026-12-26T00:50:34Z",
-   "suite_commit": "31fe0bc3b18c41d0e19584e9c422883a2a113008"
+   "version": "xezim version 0.11.8 (commit ab813bc5ba0d)",
+   "time": "2026-12-27T04:54:36Z",
+   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
   }
  },
  "candidates": {
   "spec_fail_all": [],
   "kirimasim_only": [
-   "ch28/test_supply_net_arrays_resolve_each_element"
+   "ch37/test_vpi_literal_argument_constant_types"
   ],
   "spec_no_pass": [
-   "ch18/test_constraint_inside_mixed_signedness",
-   "ch18/test_randcase_weights_wider_than_64_bits",
    "ch18/test_random_array_resize_modes",
-   "ch37/test_vpi_literal_argument_constant_types",
    "ch37/test_vpi_program_array_interface_port_relation",
    "ch37/test_vpi_program_scalar_interface_port_relation"
   ],
-  "oracle_ghost_lyra": []
+  "oracle_ghost_lyra": [
+   "ch6/test_enum_base_type_range_selects"
+  ]
  },
  "spec_only_clauses": [
   {
@@ -1943,7 +1942,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "fail",
+    "kirimasim": "pass",
     "lyra": "unsupported",
     "ghost": "pass",
     "xezim": "fail"
@@ -2087,7 +2086,7 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "pass",
-    "lyra": "pass",
+    "lyra": "fail",
     "ghost": "pass",
     "xezim": "fail"
    }
@@ -2100,7 +2099,7 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "pass",
-    "lyra": "pass",
+    "lyra": "fail",
     "ghost": "pass",
     "xezim": "fail"
    }
@@ -2113,7 +2112,7 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "unsupported",
-    "lyra": "pass",
+    "lyra": "fail",
     "ghost": "pass",
     "xezim": "fail"
    }
