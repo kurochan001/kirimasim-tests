@@ -1602,3 +1602,9 @@ The README describes only the current state, so the following text of README.md 
   the same form were in the ledger before. In this Nightly, Xezim rejects the form in all 13
   tests; six of them passed in the previous Nightly. The tests and their expectations stay as
   they are.
+- The 30 tests whose use clause has parameters in the same form, such as `#(.W(8))`, are in the
+  ledger now for the same reason. It has 291 entries.
+  [`test_config_cell_parameter`](../tests/ch33/test_config_cell_parameter.sv), with the same form,
+  was there before. Eight tests of illegal configurations use the form too, but they are errors
+  under both readings, so they are not in the ledger. The tests and their expectations stay as
+  they are.

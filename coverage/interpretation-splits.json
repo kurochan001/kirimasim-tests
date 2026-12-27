@@ -7396,6 +7396,816 @@
       "proposal": null,
       "status": "unresolved",
       "resolution": null
+    },
+    {
+      "test": "ch33/test_config_defparam_precedence",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_129_both_set_1_if_local_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_129_both_set_2_case_parent_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_129_defparam_reset_w_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_129_instance_reset_w_0_if_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_default_reset_w_0_case_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_default_set_0_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_default_set_0_if_local_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_default_set_1_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_default_set_2_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_defparam_set_0_case_parent_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_instance_reset_w_0_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_32_both_reset_w_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_32_default_reset_w_0_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_32_default_set_1_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_32_default_set_2_case_local_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_32_instance_set_2_if_parent_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_both_reset_w_0_if_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_default_reset_w_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_default_set_0_if_local_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_default_set_1_if_parent_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_defparam_set_2_case_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_64_default_reset_w_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_64_default_reset_w_0_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_64_defparam_set_2_case_parent_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_64_instance_set_1_if_local_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_65_both_reset_w_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_65_default_set_2_if_parent_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_65_defparam_reset_w_0_if_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_65_defparam_set_1_case_local_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
     }
   ]
 }
