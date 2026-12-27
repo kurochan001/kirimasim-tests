@@ -1588,3 +1588,17 @@ The README describes only the current state, so the following text of README.md 
   requirements that rest on these tests were reviewed again. Requirement coverage is
   unchanged, and the requirements that Icarus Verilog, Verilator or SymbiYosys confirms
   grew from 3,595 to 3,598.
+- The 165 tests whose result depends on what the DPI function `svDimensions` counts are now in
+  the [ledger of contested readings](interpretation-splits.en.md), which has 261 entries with the
+  nine of the next item. H.12.2 does not settle whether the packed dimension counts too
+  ([the two readings](svdimensions-interpretation.en.md)). Three tests with the same question were
+  in the ledger before. Lyra counts the packed dimension since
+  [#2787](https://github.com/hankhsu1996/lyra/commit/a0a0d6d7559d), so all 168 differ in the
+  [Nightly of December 27](https://github.com/kurochan001/kirimasim-tests/actions/runs/52020793986).
+  The tests and their expectations stay as they are.
+- Nine tests that write an empty `#()` in the use clause of a configuration are in the same ledger
+  now. The examples of 33.4.3 have this form, but Syntax 33-4 and A.1.5 do not
+  ([the recorded conflict](simulator-differences.md#config-use-parameter-form)). Four tests with
+  the same form were in the ledger before. In this Nightly, Xezim rejects the form in all 13
+  tests; six of them passed in the previous Nightly. The tests and their expectations stay as
+  they are.

@@ -2368,6 +2368,5034 @@
       },
       "status": "unresolved",
       "resolution": null
+    },
+    {
+      "test": "ch35/test_dpi_open_array_2d",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch35/test_svdpi_h_open_array_queries_and_whole_pointer",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_1_down_pos_one_4_open_normal_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_1_down_pos_varied_4_open_normal_switch_variable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_1_mixed_neg_varied_4_sized_offset_switch_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_1_up_neg_varied_33_sized_normal_switch_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_2_down_neg_one_33_sized_normal_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_2_down_neg_varied_4_sized_normal_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_2_mixed_pos_varied_33_open_offset_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_2_up_pos_varied_4_open_offset_switch_variable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_3_down_neg_one_4_sized_normal_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_3_down_neg_varied_33_open_offset_switch_variable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_3_mixed_neg_varied_33_sized_offset_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_3_mixed_pos_varied_4_sized_normal_switch_variable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch20/test_gen_cross_dpiquery_3_up_neg_varied_4_sized_normal_same_literal",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_inout_1_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_inout_3_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_inout_5_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_input_1_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_input_3_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_input_5_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_output_1_mixed_descending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_output_3_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_ascending_output_5_positive_descending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_inout_1_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_inout_3_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_inout_5_mixed_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_input_1_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_input_3_positive_descending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_input_5_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_output_1_mixed_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_output_3_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_descending_output_5_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_1_mixed_descending_resize",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_3_positive_ascending_resize",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_5_positive_ascending_resize",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_input_1_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_input_3_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_input_5_positive_descending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_queue_inout_1_positive_descending_resize",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_queue_inout_3_positive_ascending_resize",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_queue_inout_5_positive_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_queue_input_1_mixed_ascending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_queue_input_3_mixed_descending_stable",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_cross_dpi_array_queue_input_5_positive_ascending_resize",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_bit_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_bit_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_bit_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_logic_inout",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_logic_input",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_logic_output",
+      "kind": "contested",
+      "clauses": [
+        "H.12.2",
+        "20.7"
+      ],
+      "readings": {
+        "ja": {
+          "a": "`svDimensions`はunpackedの次元だけを数えます。",
+          "b": "H.12.2は20.7と同じ意味としており、`$dimensions`のようにpackedの部分も1次元として数えます。"
+        },
+        "en": {
+          "a": "`svDimensions` counts only the unpacked dimensions.",
+          "b": "H.12.2 gives it the meaning of 20.7, so like `$dimensions` it also counts the packed part, as one dimension."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/svdimensions-interpretation.md",
+        "anchor": "svdimensions-count"
+      },
+      "proposal": {
+        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch33/test_config_parameter_override",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_129_default_reset_all_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_129_default_reset_all_0_if_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_1_default_reset_all_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_default_reset_all_0_if_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_33_instance_reset_all_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_64_default_reset_all_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_65_default_reset_all_0_case_literal_direct",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "gen/ch33/test_gen_cross_config_65_instance_reset_all_0_if_literal_wrapped",
+      "kind": "contested",
+      "clauses": [
+        "33.4.1",
+        "A.1.5",
+        "33.4.3"
+      ],
+      "readings": {
+        "ja": {
+          "a": "use句に`#( )`の形のパラメータ指定を書けます(33.4.3の例)。",
+          "b": "構文33-4とA.1.5にはその形がありません。既に記録した食い違いと同じです。"
+        },
+        "en": {
+          "a": "A use clause may carry a parameter assignment in the form `#( )` (examples of 33.4.3).",
+          "b": "Syntax 33-4 and A.1.5 do not have that form. This is the conflict already recorded."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/ghost-only-review-rest-20261113.md",
+        "anchor": "contested"
+      },
+      "proposal": null,
+      "status": "unresolved",
+      "resolution": null
     }
   ]
 }
