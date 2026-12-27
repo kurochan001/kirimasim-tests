@@ -55185,7 +55185,7 @@ Acceptance criterion: $dimensions returns all packed/unpacked static/dynamic arr
 
 Normative role: `definition`.
 
-- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): Check that $dimensions returns 4 for n (packed 2 + unpacked 2), 2 for pv with only packed, 2 for unpacked array ua (including packed int dimensions), 2 for dynamic array dyn, 1 for 8-bit v, 1 for string s, 1 for int iv, and 0 for real r. Distinguishing observation: In an implementation that does not count the sum of packed and unpacked, n is 2, ua is 1, and dyn is 1. In implementations that do not have strings or simple bit vectors 1 and non-array types such as real 0, the values of s/v/r change. The 8 values represent the different categories of packed / unpacked /dynamic/string/simple bit vector/other.
+- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): Check that $dimensions returns 4 for n (packed 2 + unpacked 2), 2 for pv with only packed, 2 for unpacked array ua (including packed int dimensions), 2 for dynamic array dyn, 1 for 8-bit v, 1 for string s, and 1 for int iv. The test does not observe 0 for any other type. Distinguishing observation: In an implementation that does not count the sum of packed and unpacked, n is 2, ua is 1, and dyn is 1. In an implementation that does not give 1 for a string or a simple bit vector, the values of s and v change. The 7 values tell the categories packed / unpacked /dynamic/string/simple bit vector apart.
 - [test_dimensions_of_types_without_dimensions.sv](../tests/ch20/test_dimensions_of_types_without_dimensions.sv): The dimension count is one for a string, a packed structure and an integer atom, and two for a two-dimensional array of reals.
 
 ### SV2023-20.7-EXTRACT-DYNAMIC-CURRENT
@@ -55306,7 +55306,7 @@ Acceptance criterion: $unpacked_dimensions returns the unpacked static/dynamic d
 
 Normative role: `definition`.
 
-- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): $unpacked_dimensions becomes 2 at n, 0 in pv with only packed, unpacked in the array ua, 1 in the dynamic array dyn, 1 in iv of int, 0 in r of real, and 0 in the real array. Distinguishing observation: unpacked In an implementation that does not count only dimensions, n is 4, pv is 2, ua is 2, and dyn is 2. In an implementation that counts the packed dimensions, pv and iv do not become 0. The value of 2/0/1/1/0/0 indicates that the function counts only the static and dynamic dimensions of unpacked and returns 0 in other types.
+- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): Check that $unpacked_dimensions returns 2 for n, 0 for pv with only packed, 1 for unpacked array ua, 1 for dynamic array dyn, and 0 for int iv. Distinguishing observation: unpacked In an implementation that does not count only dimensions, n is 4, pv is 2, ua is 2, and dyn is 2. In an implementation that counts the packed dimensions, pv and iv do not become 0. The value of 2/0/1/1/0 indicates that the function counts only the static and dynamic dimensions of unpacked and returns 0 in other types.
 
 ### SV2023-20.7.1-EXTRACT-INNER-VARIABLE-DIMENSION
 

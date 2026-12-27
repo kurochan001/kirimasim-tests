@@ -55185,7 +55185,7 @@ $dimensionsは静的／動的配列の全packed / unpacked次元を返し、文�
 
 規定の性質: `definition`。
 
-- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): $dimensions が、n（packed 2 + unpacked 2）で4、packed のみの pv で2、unpacked 配列 ua（int の packed 次元を含む）で2、動的配列 dyn で2、8ビットの v で1、string の s で1、int の iv で1、real の r で0 になることを確認する。 区別: packed と unpacked の合計を数えない実装では n が2、ua が1、dyn が1 になる。string や simple bit vector を1、real などの非配列型を0 としない実装では s/v/r の値が変わる。8つの値が、packed/unpacked/動的/string/simple bit vector/その他の各分類を分けて示す。
+- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): $dimensions が、n（packed 2 + unpacked 2）で4、packed のみの pv で2、unpacked 配列 ua（int の packed 次元を含む）で2、動的配列 dyn で2、8ビットの v で1、string の s で1、int の iv で1 になることを確認する。その他の型で0 になることは観測しない。 区別: packed と unpacked の合計を数えない実装では n が2、ua が1、dyn が1 になる。string や simple bit vector を1 としない実装では s と v の値が変わる。7つの値が、packed/unpacked/動的/string/simple bit vector の各分類を分けて示す。
 - [test_dimensions_of_types_without_dimensions.sv](../tests/ch20/test_dimensions_of_types_without_dimensions.sv): 次元の数は、文字列、packed 構造体、integer atom では一、実数の二次元配列では二になる。
 
 ### SV2023-20.7-EXTRACT-DYNAMIC-CURRENT
@@ -55306,7 +55306,7 @@ $unpacked_dimensionsは unpacked 0 の静的/動的次元数を返します。
 
 規定の性質: `definition`。
 
-- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): $unpacked_dimensions が、n で2、packed のみの pv で0、unpacked 配列 ua で1、動的配列 dyn で1、int の iv で0、real の r で0 になることを確認する。 区別: unpacked 次元だけを数えない実装では n が4、pv が2、ua が2、dyn が2 になる。packed 次元を数えてしまう実装では pv や iv が0 にならない。2/0/1/1/0/0 の値が、unpacked の静的・動的次元だけを数え、他の型で0 を返すことを示す。
+- [test_array_query_functions.sv](../tests/ch20/test_array_query_functions.sv): $unpacked_dimensions が、n で2、packed のみの pv で0、unpacked 配列 ua で1、動的配列 dyn で1、int の iv で0 になることを確認する。 区別: unpacked 次元だけを数えない実装では n が4、pv が2、ua が2、dyn が2 になる。packed 次元を数えてしまう実装では pv や iv が0 にならない。2/0/1/1/0 の値が、unpacked の静的・動的次元だけを数え、他の型で0 を返すことを示す。
 
 ### SV2023-20.7.1-EXTRACT-INNER-VARIABLE-DIMENSION
 
