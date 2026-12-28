@@ -1,48 +1,45 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1783-g54277f8e)",
-   "time": "2026-12-27T04:54:36Z",
-   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1792-g3fe0dedf)",
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-704-g11755def",
-   "time": "2026-12-27T04:54:36Z",
-   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
+   "version": "Verilator 5.055 devel rev v5.054-711-g90890076",
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
   },
   "kirimasim": {
-   "version": "kirimasim 0.7.4 (commit 53a5c5595e45), built with GNU 13.3.0",
-   "time": "2026-12-27T04:54:36Z",
-   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
+   "version": "kirimasim 0.7.5 (commit 632a8c0b9fe9), built with GNU 13.3.0",
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
   },
   "lyra": {
-   "version": "Lyra (commit fffc3532c392)",
-   "time": "2026-12-27T04:54:36Z",
-   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
+   "version": "Lyra (commit 5342dca177d6)",
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
   },
   "ghost": {
-   "version": "private build ef5233598b58",
-   "time": "2026-12-26T00:50:34Z",
-   "suite_commit": "31fe0bc3b18c41d0e19584e9c422883a2a113008"
+   "version": "private build a0c3da890e5a",
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
   },
   "xezim": {
-   "version": "xezim version 0.11.8 (commit ab813bc5ba0d)",
-   "time": "2026-12-27T04:54:36Z",
-   "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359"
+   "version": "xezim version 0.11.8 (commit b05fda126be5)",
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
   }
  },
  "candidates": {
   "spec_fail_all": [],
-  "kirimasim_only": [
-   "ch37/test_vpi_literal_argument_constant_types"
-  ],
+  "kirimasim_only": [],
   "spec_no_pass": [
-   "ch18/test_random_array_resize_modes",
    "ch37/test_vpi_program_array_interface_port_relation",
    "ch37/test_vpi_program_scalar_interface_port_relation"
   ],
   "oracle_ghost_lyra": [
-   "ch6/test_enum_base_type_range_selects"
+   "ch23/test_non_ansi_port_declaration_kinds"
   ]
  },
  "spec_only_clauses": [
@@ -1468,6 +1465,32 @@
    }
   },
   {
+   "test": "ch33/test_config_defparam_precedence",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "ch33/test_config_parameter_override",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
    "test": "ch33/test_config_swaps_cell_bindings_in_work",
    "kind": "contested",
    "status": "resolved",
@@ -1501,6 +1524,32 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "fail",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "ch35/test_dpi_open_array_2d",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "ch35/test_svdpi_h_open_array_queries_and_whole_pointer",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
     "lyra": "fail",
     "ghost": "pass",
     "xezim": "fail"
@@ -1578,7 +1627,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "pass",
+    "kirimasim": "fail",
     "lyra": "unsupported",
     "ghost": "pass",
     "xezim": "fail"
@@ -2079,7 +2128,98 @@
    }
   },
   {
+   "test": "gen/ch20/test_gen_cross_dpiquery_1_down_pos_one_4_open_normal_same_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_1_down_pos_varied_4_open_normal_switch_variable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_1_mixed_neg_varied_4_sized_offset_switch_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
    "test": "gen/ch20/test_gen_cross_dpiquery_1_up_neg_one_4_sized_offset_same_variable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_1_up_neg_varied_33_sized_normal_switch_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_2_down_neg_one_33_sized_normal_same_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_2_down_neg_varied_4_sized_normal_same_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_2_mixed_pos_varied_33_open_offset_same_literal",
    "kind": "contested",
    "status": "unresolved",
    "results": {
@@ -2105,13 +2245,91 @@
    }
   },
   {
+   "test": "gen/ch20/test_gen_cross_dpiquery_2_up_pos_varied_4_open_offset_switch_variable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_3_down_neg_one_4_sized_normal_same_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_3_down_neg_varied_33_open_offset_switch_variable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_3_mixed_neg_varied_33_sized_offset_same_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_3_mixed_pos_varied_4_sized_normal_switch_variable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
    "test": "gen/ch20/test_gen_cross_dpiquery_3_up_neg_one_4_open_offset_switch_literal",
    "kind": "contested",
    "status": "unresolved",
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch20/test_gen_cross_dpiquery_3_up_neg_varied_4_sized_normal_same_literal",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
     "lyra": "fail",
     "ghost": "pass",
     "xezim": "fail"
@@ -2131,7 +2349,241 @@
    }
   },
   {
+   "test": "gen/ch33/test_gen_cross_config_129_both_set_1_if_local_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_129_both_set_2_case_parent_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_129_default_reset_all_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_129_default_reset_all_0_if_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_129_defparam_reset_w_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_129_instance_reset_w_0_if_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
    "test": "gen/ch33/test_gen_cross_config_1_both_reset_all_0_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_default_reset_all_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_default_reset_w_0_case_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "pass"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_default_set_0_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_default_set_0_if_local_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_default_set_1_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_default_set_2_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_defparam_set_0_case_parent_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_1_instance_reset_w_0_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_32_both_reset_w_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_32_default_reset_w_0_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "pass"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_32_default_set_1_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_32_default_set_2_case_local_wrapped",
    "kind": "contested",
    "status": "unresolved",
    "results": {
@@ -2170,7 +2622,2204 @@
    }
   },
   {
+   "test": "gen/ch33/test_gen_cross_config_32_instance_set_2_if_parent_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_both_reset_w_0_if_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_default_reset_all_0_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_default_reset_w_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "pass"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_default_set_0_if_local_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_default_set_1_if_parent_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_defparam_set_2_case_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_33_instance_reset_all_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
    "test": "gen/ch33/test_gen_cross_config_64_both_reset_all_0_if_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_64_default_reset_all_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_64_default_reset_w_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "pass"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_64_default_reset_w_0_if_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "pass"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_64_defparam_set_2_case_parent_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_64_instance_set_1_if_local_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_65_both_reset_w_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_65_default_reset_all_0_case_literal_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_65_default_set_2_if_parent_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_65_defparam_reset_w_0_if_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_65_defparam_set_1_case_local_direct",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch33/test_gen_cross_config_65_instance_reset_all_0_if_literal_wrapped",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_inout_1_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_inout_3_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_inout_5_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_input_1_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_input_3_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_input_5_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_output_1_mixed_descending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_output_3_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_ascending_output_5_positive_descending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_inout_1_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_inout_3_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_inout_5_mixed_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_input_1_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_input_3_positive_descending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_input_5_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_output_1_mixed_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_output_3_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_descending_output_5_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_1_mixed_descending_resize",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_3_positive_ascending_resize",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_inout_5_positive_ascending_resize",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_input_1_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_input_3_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_dynamic_input_5_positive_descending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_queue_inout_1_positive_descending_resize",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_queue_inout_3_positive_ascending_resize",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_queue_inout_5_positive_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_queue_input_1_mixed_ascending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_queue_input_3_mixed_descending_stable",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_cross_dpi_array_queue_input_5_positive_ascending_resize",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r1_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w129_r2_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r1_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w31_r2_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r1_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w32_r2_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r1_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w33_r2_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r1_offset_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_normal_logic_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_bit_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_bit_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_bit_output",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "pass",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_logic_inout",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_logic_input",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "fail",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "gen/ch35/test_gen_dpi_packed_modes_w65_r2_offset_logic_output",
    "kind": "contested",
    "status": "unresolved",
    "results": {

@@ -92446,6 +92446,1786 @@
      }
     }
    }
+  },
+  {
+   "time": "2026-12-28T02:37:42Z",
+   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce",
+   "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52184622333",
+   "tests": 23221,
+   "chapters": {
+    "10": 1360,
+    "11": 3774,
+    "12": 441,
+    "13": 813,
+    "14": 206,
+    "15": 218,
+    "16": 902,
+    "17": 145,
+    "18": 318,
+    "19": 263,
+    "20": 1092,
+    "21": 1297,
+    "22": 1332,
+    "23": 625,
+    "24": 236,
+    "25": 289,
+    "26": 273,
+    "27": 296,
+    "28": 424,
+    "29": 148,
+    "3": 166,
+    "30": 74,
+    "31": 94,
+    "32": 83,
+    "33": 112,
+    "34": 59,
+    "35": 492,
+    "36": 105,
+    "37": 305,
+    "38": 279,
+    "39": 51,
+    "4": 487,
+    "40": 46,
+    "5": 533,
+    "6": 1883,
+    "7": 2575,
+    "8": 648,
+    "9": 777
+   },
+   "simulators": {
+    "icarus": {
+     "name": "Icarus Verilog",
+     "version": "Icarus Verilog version 14.0 (devel) (s20260301-1792-g3fe0dedf)",
+     "counts": {
+      "pass": 12902,
+      "fail": 21,
+      "known": 10026,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       130,
+       166
+      ],
+      "4": [
+       450,
+       487
+      ],
+      "5": [
+       454,
+       533
+      ],
+      "6": [
+       1043,
+       1883
+      ],
+      "7": [
+       866,
+       2575
+      ],
+      "8": [
+       430,
+       648
+      ],
+      "9": [
+       663,
+       777
+      ],
+      "10": [
+       701,
+       1360
+      ],
+      "11": [
+       2640,
+       3774
+      ],
+      "12": [
+       234,
+       441
+      ],
+      "13": [
+       485,
+       813
+      ],
+      "14": [
+       27,
+       206
+      ],
+      "15": [
+       16,
+       218
+      ],
+      "16": [
+       158,
+       630
+      ],
+      "17": [
+       1,
+       145
+      ],
+      "18": [
+       69,
+       318
+      ],
+      "19": [
+       84,
+       263
+      ],
+      "20": [
+       606,
+       1092
+      ],
+      "21": [
+       850,
+       1297
+      ],
+      "22": [
+       1260,
+       1332
+      ],
+      "23": [
+       402,
+       625
+      ],
+      "24": [
+       48,
+       236
+      ],
+      "25": [
+       144,
+       289
+      ],
+      "26": [
+       104,
+       273
+      ],
+      "27": [
+       281,
+       296
+      ],
+      "28": [
+       339,
+       424
+      ],
+      "29": [
+       103,
+       148
+      ],
+      "30": [
+       40,
+       74
+      ],
+      "31": [
+       28,
+       94
+      ],
+      "32": [
+       28,
+       83
+      ],
+      "33": [
+       17,
+       112
+      ],
+      "34": [
+       45,
+       59
+      ],
+      "35": [
+       20,
+       492
+      ],
+      "36": [
+       36,
+       105
+      ],
+      "37": [
+       23,
+       305
+      ],
+      "38": [
+       75,
+       279
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       2,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 9,
+      "failing": 0,
+      "passing_tests": [
+       "ch20/test_dimensions_of_types_without_dimensions",
+       "gen/ch6/test_gen_enum_nav_17_bit_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_17_logic_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_33_bit_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_33_logic_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_5_bit_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_5_logic_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_65_bit_invalid_zero",
+       "gen/ch6/test_gen_enum_nav_65_logic_invalid_zero"
+      ],
+      "failing_tests": [],
+      "added": 1,
+      "added_passing": 0,
+      "removed": 1
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 12902,
+       "fail": 21,
+       "known": 10024,
+       "unsupported": 2,
+       "not_run": 0
+      },
+      "numerator": 12902,
+      "denominator": 22949,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "unsupported",
+        "reason": "VPI header capability unavailable",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [],
+      "raw_not_applicable_present": 0,
+      "recorded_core": 22949,
+      "expected_core": 22949
+     }
+    },
+    "verilator": {
+     "name": "Verilator",
+     "version": "Verilator 5.055 devel rev v5.054-711-g90890076",
+     "counts": {
+      "pass": 11901,
+      "fail": 27,
+      "known": 11021,
+      "unsupported": 0
+     },
+     "chapters": {
+      "3": [
+       73,
+       166
+      ],
+      "4": [
+       401,
+       487
+      ],
+      "5": [
+       426,
+       533
+      ],
+      "6": [
+       1097,
+       1883
+      ],
+      "7": [
+       1269,
+       2575
+      ],
+      "8": [
+       496,
+       648
+      ],
+      "9": [
+       329,
+       777
+      ],
+      "10": [
+       485,
+       1360
+      ],
+      "11": [
+       1739,
+       3774
+      ],
+      "12": [
+       264,
+       441
+      ],
+      "13": [
+       567,
+       813
+      ],
+      "14": [
+       160,
+       206
+      ],
+      "15": [
+       84,
+       218
+      ],
+      "16": [
+       264,
+       630
+      ],
+      "17": [
+       67,
+       145
+      ],
+      "18": [
+       191,
+       318
+      ],
+      "19": [
+       130,
+       263
+      ],
+      "20": [
+       660,
+       1092
+      ],
+      "21": [
+       606,
+       1297
+      ],
+      "22": [
+       1259,
+       1332
+      ],
+      "23": [
+       258,
+       625
+      ],
+      "24": [
+       89,
+       236
+      ],
+      "25": [
+       180,
+       289
+      ],
+      "26": [
+       155,
+       273
+      ],
+      "27": [
+       163,
+       296
+      ],
+      "28": [
+       90,
+       424
+      ],
+      "29": [
+       42,
+       148
+      ],
+      "30": [
+       4,
+       74
+      ],
+      "31": [
+       19,
+       94
+      ],
+      "32": [
+       0,
+       83
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       6,
+       59
+      ],
+      "35": [
+       234,
+       492
+      ],
+      "36": [
+       30,
+       105
+      ],
+      "37": [
+       4,
+       305
+      ],
+      "38": [
+       24,
+       279
+      ],
+      "39": [
+       1,
+       51
+      ],
+      "40": [
+       5,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 1,
+      "failing": 0,
+      "passing_tests": [
+       "ch20/test_dimensions_of_types_without_dimensions"
+      ],
+      "failing_tests": [],
+      "added": 1,
+      "added_passing": 0,
+      "removed": 1
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 11901,
+       "fail": 29,
+       "known": 11018,
+       "unsupported": 0,
+       "not_run": 0
+      },
+      "numerator": 11901,
+      "denominator": 22948,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "compile failed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22949,
+      "expected_core": 22949
+     }
+    },
+    "kirimasim": {
+     "name": "kirimasim",
+     "version": "kirimasim 0.7.5 (commit 632a8c0b9fe9), built with GNU 13.3.0",
+     "counts": {
+      "pass": 22785,
+      "fail": 59,
+      "known": 1,
+      "unsupported": 104
+     },
+     "chapters": {
+      "3": [
+       165,
+       166
+      ],
+      "4": [
+       487,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1877,
+       1883
+      ],
+      "7": [
+       2573,
+       2575
+      ],
+      "8": [
+       647,
+       648
+      ],
+      "9": [
+       770,
+       777
+      ],
+      "10": [
+       1358,
+       1360
+      ],
+      "11": [
+       3774,
+       3774
+      ],
+      "12": [
+       441,
+       441
+      ],
+      "13": [
+       812,
+       813
+      ],
+      "14": [
+       206,
+       206
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       624,
+       630
+      ],
+      "17": [
+       144,
+       145
+      ],
+      "18": [
+       308,
+       318
+      ],
+      "19": [
+       250,
+       263
+      ],
+      "20": [
+       1085,
+       1092
+      ],
+      "21": [
+       1294,
+       1297
+      ],
+      "22": [
+       1330,
+       1332
+      ],
+      "23": [
+       623,
+       625
+      ],
+      "24": [
+       236,
+       236
+      ],
+      "25": [
+       284,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       296,
+       296
+      ],
+      "28": [
+       424,
+       424
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       73,
+       74
+      ],
+      "31": [
+       87,
+       94
+      ],
+      "32": [
+       77,
+       83
+      ],
+      "33": [
+       95,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       487,
+       492
+      ],
+      "36": [
+       98,
+       105
+      ],
+      "37": [
+       273,
+       305
+      ],
+      "38": [
+       262,
+       279
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       44,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 152,
+      "failing": 1,
+      "passing_tests": [
+       "ch10/test_continuous_assignment_of_class_handle",
+       "ch10/test_nonblocking_assignment_copies_class_handle",
+       "ch11/test_class_stream_cycle_observation",
+       "ch11/test_conditional_class_branches_result_type",
+       "ch11/test_stream_item_order_struct_union_object_assoc",
+       "ch11/test_stream_unpack_consumes_left_converts_state_keeps_objects",
+       "ch13/test_function_controls_other_and_own_process",
+       "ch13/test_function_declaration_scoped_and_override_forms",
+       "ch16/test_assertion_clock_expressions_global_clock",
+       "ch16/test_assertion_gated_clock_current_value",
+       "ch16/test_assertion_sequence_clock_delay",
+       "ch16/test_concurrent_boolean_truth_array_samples",
+       "ch16/test_deferred_assertion_flush",
+       "ch16/test_expect_action_control",
+       "ch16/test_sampled_automatic_const_current",
+       "ch16/test_sampled_operands_of_inside_equivalence_and_queries",
+       "ch16/test_sampled_value_time_zero_defaults",
+       "ch16/test_sequence_match_item_and_triggered_method",
+       "ch18/test_active_constraint_functions_execute",
+       "ch18/test_constraint_foreach_scope_dimensions",
+       "ch18/test_constraint_function_argument_priority_holds_for_narrow_arguments",
+       "ch18/test_constraint_function_cycle_runtime_error",
+       "ch18/test_constraint_function_order",
+       "ch18/test_constraint_function_priority_does_not_prune_high_randc_cycle",
+       "ch18/test_constraint_function_priority_partition",
+       "ch18/test_constraint_inside_state_variables",
+       "ch18/test_dist_on_associative_array_element",
+       "ch18/test_extern_constraint_function",
+       "ch18/test_foreach_dynamic_multidim_constraint",
+       "ch18/test_rand_mode_struct_members",
+       "ch18/test_rand_two_dimensional_array_of_structures",
+       "ch18/test_random_array_kinds",
+       "ch18/test_solve_before_between_elements_of_one_array",
+       "ch18/test_unique_array_slice_single",
+       "ch19/test_19_extra_type_option_mutation",
+       "ch19/test_cg_bins_with_distribution_order",
+       "ch19/test_cg_block_event_begin_end",
+       "ch19/test_cg_coverage_event_kinds",
+       "ch19/test_cg_derived_option_override",
+       "ch19/test_cg_embedded_inheritance",
+       "ch19/test_cg_extends_inherited_event_base_handle",
+       "ch19/test_cg_extends_type_option_inherited",
+       "ch19/test_cg_inheritance_args_and_cross",
+       "ch19/test_cg_merge_auto_and_transition_names",
+       "ch19/test_cg_merge_auto_bin_names",
+       "ch19/test_cg_merge_state_bin_names",
+       "ch19/test_cg_real_fixed_bin_items_and_names",
+       "ch19/test_cg_real_open_bin_names_merge",
+       "ch19/test_cg_sampling_instant_and_strobe",
+       "ch19/test_cg_type_coverage_merge",
+       "ch19/test_cg_zero_denominator_groups",
+       "ch19/test_class_covergroup_extends_inherits_and_adds_sampled_bins",
+       "ch19/test_covergroup_block_event_forms",
+       "ch19/test_covergroup_declaration_and_option_forms",
+       "ch20/test_dimensions_of_types_without_dimensions",
+       "ch20/test_finish_ends_simulation",
+       "ch20/test_isunbounded_package_and_hierarchical_parameter_names",
+       "ch20/test_printtimescale_unit_root_names",
+       "ch21/test_illegal_readmem_address_outside_slice",
+       "ch21/test_illegal_readmem_higher_range",
+       "ch21/test_readmem_dynamic_array_not_resized",
+       "ch21/test_sscanf_m_hierarchical_path",
+       "ch21/test_sscanf_t_uses_timeformat",
+       "ch21/test_sscanf_v_strength_values",
+       "ch21/test_writemem_dynamic_array_no_addresses",
+       "ch23/test_ansi_port_ref_inout_initialized_output_default_input",
+       "ch23/test_module_ref_port",
+       "ch23/test_non_ansi_port_declaration_kinds",
+       "ch23/test_port_data_types_and_ref_share",
+       "ch23/test_syntax_port_declaration_forms",
+       "ch25/test_broadcast_read_updates_only_addressed_bank",
+       "ch25/test_extern_forkjoin_disable_interface_and_module",
+       "ch25/test_extern_forkjoin_without_definition_runtime_error",
+       "ch25/test_interface_abstract_methods_and_broadcast",
+       "ch25/test_interface_extern_and_generate_items",
+       "ch25/test_interface_task_export",
+       "ch25/test_modport_import_export_prototypes_clocking_and_named_port",
+       "ch26/test_std_package_system_types",
+       "ch28/test_gate_delay_forms",
+       "ch3/test_port_kinds_connect_two_name_spaces",
+       "ch3/test_step_is_global_time_precision",
+       "ch35/test_35_extra_H_8_10_1_string_arrays",
+       "ch35/test_a2_5_dpi_open_array_packed_dimension",
+       "ch35/test_dpi_open_array_unsized_ranges_per_call",
+       "ch35/test_dpi_open_packed_dimension",
+       "ch35/test_dpi_range_mapping_import_export",
+       "ch35/test_dpi_reference_arguments_forwarded",
+       "ch35/test_dpi_unpacked_aggregate_arguments",
+       "ch35/test_dpi_unpacked_struct",
+       "ch35/test_dpi_unpacked_struct_native_layout",
+       "ch35/test_dpi_unpacked_types_c_layout_and_embedded_arrays",
+       "ch35/test_svdpi_h_open_array_queries_and_whole_pointer",
+       "ch37/test_vpi_attribute_object",
+       "ch37/test_vpi_attribute_parents",
+       "ch37/test_vpi_attribute_ports_params",
+       "ch37/test_vpi_callback_relationship_arrows",
+       "ch37/test_vpi_direct_modport_expression",
+       "ch37/test_vpi_extended_attribute_owners",
+       "ch37/test_vpi_interface_program",
+       "ch37/test_vpi_interface_tf_decl_relations"
+      ],
+      "failing_tests": [
+       [
+        "ch37/test_vpi_attribute_value_types",
+        "fail",
+        "output differs: line 4 is 'text: format vpiStringVal, string AB', expected 'text: format vpiVectorVal, aval 4142 bval 0'"
+       ]
+      ],
+      "added": 1,
+      "added_passing": 1,
+      "removed": 1
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 22786,
+       "fail": 58,
+       "known": 0,
+       "unsupported": 104,
+       "not_run": 0
+      },
+      "numerator": 22786,
+      "denominator": 22948,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "observed",
+        "profile": "O",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "fail"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "observed",
+        "profile": "O",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "fail"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "pass",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [
+         "port actual identity",
+         "iodecl actual identity",
+         "shared actual same",
+         "actual owner is module",
+         "array elements identity and owner"
+        ],
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22949,
+      "expected_core": 22949
+     }
+    },
+    "lyra": {
+     "name": "Lyra",
+     "version": "Lyra (commit 5342dca177d6)",
+     "counts": {
+      "pass": 19750,
+      "fail": 1140,
+      "known": 0,
+      "unsupported": 2059
+     },
+     "chapters": {
+      "3": [
+       133,
+       166
+      ],
+      "4": [
+       365,
+       487
+      ],
+      "5": [
+       521,
+       533
+      ],
+      "6": [
+       1807,
+       1883
+      ],
+      "7": [
+       2379,
+       2575
+      ],
+      "8": [
+       630,
+       648
+      ],
+      "9": [
+       754,
+       777
+      ],
+      "10": [
+       1329,
+       1360
+      ],
+      "11": [
+       3630,
+       3774
+      ],
+      "12": [
+       431,
+       441
+      ],
+      "13": [
+       805,
+       813
+      ],
+      "14": [
+       190,
+       206
+      ],
+      "15": [
+       208,
+       218
+      ],
+      "16": [
+       454,
+       630
+      ],
+      "17": [
+       51,
+       145
+      ],
+      "18": [
+       272,
+       318
+      ],
+      "19": [
+       217,
+       263
+      ],
+      "20": [
+       1014,
+       1092
+      ],
+      "21": [
+       1103,
+       1297
+      ],
+      "22": [
+       1320,
+       1332
+      ],
+      "23": [
+       567,
+       625
+      ],
+      "24": [
+       226,
+       236
+      ],
+      "25": [
+       270,
+       289
+      ],
+      "26": [
+       265,
+       273
+      ],
+      "27": [
+       291,
+       296
+      ],
+      "28": [
+       168,
+       424
+      ],
+      "29": [
+       32,
+       148
+      ],
+      "30": [
+       12,
+       74
+      ],
+      "31": [
+       12,
+       94
+      ],
+      "32": [
+       0,
+       83
+      ],
+      "33": [
+       30,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       196,
+       492
+      ],
+      "36": [
+       2,
+       105
+      ],
+      "37": [
+       2,
+       305
+      ],
+      "38": [
+       1,
+       279
+      ],
+      "39": [
+       0,
+       51
+      ],
+      "40": [
+       4,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 4,
+      "failing": 0,
+      "passing_tests": [
+       "ch16/test_expect_action_control",
+       "ch20/test_dimensions_of_types_without_dimensions",
+       "ch26/test_std_package_system_types",
+       "ch7/test_associative_key_uses_queue_and_string_values_structurally"
+      ],
+      "failing_tests": [],
+      "added": 1,
+      "added_passing": 1,
+      "removed": 1
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 19750,
+       "fail": 1139,
+       "known": 0,
+       "unsupported": 2059,
+       "not_run": 0
+      },
+      "numerator": 19750,
+      "denominator": 22948,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "unsupported"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "unsupported"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "unsupported",
+        "reason": "base runner explicitly skips VPI; not executed",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22949,
+      "expected_core": 22949
+     }
+    },
+    "ghost": {
+     "name": "Ghost",
+     "version": "private build a0c3da890e5a",
+     "counts": {
+      "pass": 22918,
+      "fail": 28,
+      "known": 2,
+      "unsupported": 1
+     },
+     "special_results": {
+      "ch37/test_vpi_program_array_interface_port_relation": "contested",
+      "ch37/test_vpi_program_scalar_interface_port_relation": "contested",
+      "ch5/test_tool_system_function_raw_simulation_time": "not_applicable"
+     },
+     "chapters": {
+      "3": [
+       166,
+       166
+      ],
+      "4": [
+       484,
+       487
+      ],
+      "5": [
+       532,
+       533
+      ],
+      "6": [
+       1882,
+       1883
+      ],
+      "7": [
+       2575,
+       2575
+      ],
+      "8": [
+       646,
+       648
+      ],
+      "9": [
+       777,
+       777
+      ],
+      "10": [
+       1359,
+       1360
+      ],
+      "11": [
+       3774,
+       3774
+      ],
+      "12": [
+       441,
+       441
+      ],
+      "13": [
+       813,
+       813
+      ],
+      "14": [
+       206,
+       206
+      ],
+      "15": [
+       218,
+       218
+      ],
+      "16": [
+       630,
+       630
+      ],
+      "17": [
+       145,
+       145
+      ],
+      "18": [
+       318,
+       318
+      ],
+      "19": [
+       263,
+       263
+      ],
+      "20": [
+       1092,
+       1092
+      ],
+      "21": [
+       1297,
+       1297
+      ],
+      "22": [
+       1332,
+       1332
+      ],
+      "23": [
+       604,
+       625
+      ],
+      "24": [
+       236,
+       236
+      ],
+      "25": [
+       289,
+       289
+      ],
+      "26": [
+       273,
+       273
+      ],
+      "27": [
+       296,
+       296
+      ],
+      "28": [
+       424,
+       424
+      ],
+      "29": [
+       148,
+       148
+      ],
+      "30": [
+       74,
+       74
+      ],
+      "31": [
+       94,
+       94
+      ],
+      "32": [
+       83,
+       83
+      ],
+      "33": [
+       112,
+       112
+      ],
+      "34": [
+       59,
+       59
+      ],
+      "35": [
+       492,
+       492
+      ],
+      "36": [
+       105,
+       105
+      ],
+      "37": [
+       303,
+       305
+      ],
+      "38": [
+       279,
+       279
+      ],
+      "39": [
+       51,
+       51
+      ],
+      "40": [
+       46,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 36,
+      "failing": 28,
+      "passing_tests": [
+       "ch10/test_continuous_assignment_to_package_variables",
+       "ch10/test_force_package_variable_and_rooted_names",
+       "ch13/test_function_struct_return_member_or_scope",
+       "ch17/test_checker_assumptions_see_active_and_reactive_clock_events_at_same_time",
+       "ch18/test_constraint_inside_mixed_signedness",
+       "ch18/test_dist_on_associative_array_element",
+       "ch18/test_rand_two_dimensional_array_of_structures",
+       "ch18/test_randcase_weights_wider_than_64_bits",
+       "ch18/test_random_array_resize_modes",
+       "ch18/test_scope_randomize_array_variables",
+       "ch21/test_monitor_list_is_shared_by_all_instances",
+       "ch27/test_same_class_name_in_generate_blocks",
+       "ch28/test_supply_net_arrays_resolve_each_element",
+       "ch37/test_vpi_literal_argument_constant_types",
+       "ch6/test_enum_base_type_range_selects",
+       "ch9/test_disable_task_waiting_for_mailbox_semaphore_process",
+       "gen/ch17/test_gen_cross_checksample_1_interface_named_edge_blocking_posedge_explicit_parity",
+       "gen/ch17/test_gen_cross_checksample_8_interface_positional_edge_blocking_posedge_default_nonzero",
+       "gen/ch8/test_gen_cross_class_array_dynamic_1_1_first_alias_source_element",
+       "gen/ch8/test_gen_cross_class_array_dynamic_1_3_first_shallow_source_resize",
+       "gen/ch8/test_gen_cross_class_array_dynamic_33_1_last_shallow_source_element",
+       "gen/ch8/test_gen_cross_class_array_dynamic_33_3_first_alias_source_resize",
+       "gen/ch8/test_gen_cross_class_array_dynamic_8_1_first_alias_copy_resize",
+       "gen/ch8/test_gen_cross_class_array_dynamic_8_3_last_shallow_copy_resize",
+       "gen/ch8/test_gen_cross_class_array_fixed_1_1_last_shallow_source_element",
+       "gen/ch8/test_gen_cross_class_array_fixed_1_3_first_alias_source_element",
+       "gen/ch8/test_gen_cross_class_array_fixed_33_1_first_alias_source_element",
+       "gen/ch8/test_gen_cross_class_array_fixed_33_3_last_shallow_copy_element",
+       "gen/ch8/test_gen_cross_class_array_fixed_8_1_first_alias_copy_element",
+       "gen/ch8/test_gen_cross_class_array_fixed_8_1_first_shallow_source_element",
+       "gen/ch8/test_gen_cross_class_array_queue_1_1_first_alias_source_resize",
+       "gen/ch8/test_gen_cross_class_array_queue_1_3_first_shallow_copy_element",
+       "gen/ch8/test_gen_cross_class_array_queue_33_1_first_alias_source_element",
+       "gen/ch8/test_gen_cross_class_array_queue_33_1_last_shallow_source_resize",
+       "gen/ch8/test_gen_cross_class_array_queue_8_1_first_shallow_source_element",
+       "gen/ch8/test_gen_cross_class_array_queue_8_3_last_alias_source_element"
+      ],
+      "failing_tests": [
+       [
+        "ch10/test_continuous_assignment_of_class_handle",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch23/test_non_ansi_port_declaration_kinds",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch23/test_port_limit_and_port_type_kinds",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch23/test_syntax_port_declaration_forms",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch4/test_switch_unknown_control_same_value_resolution",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch6/test_cast_corner",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch8/test_class_copy_corner",
+        "fail",
+        "output differs"
+       ],
+       [
+        "ch8/test_class_inheritance_corner",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_129_bit_known_explicit_none_qualified",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_129_bit_z_wild_none_named",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_129_logic_z_wild_none_short",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_1_bit_z_explicit_none_qualified",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_32_bit_z_explicit_none_named",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_32_logic_z_explicit_none_star",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_33_bit_known_explicit_none_short",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_33_bit_x_explicit_none_named",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_33_logic_x_wild_none_qualified",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_33_logic_z_wild_none_qualified",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_64_bit_known_explicit_none_star",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_64_bit_x_explicit_none_qualified",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_64_logic_x_explicit_none_short",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_65_bit_known_wild_none_named",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_65_bit_x_wild_none_qualified",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_65_logic_known_explicit_none_named",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_65_logic_x_explicit_none_star",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch23/test_gen_cross_import_65_logic_z_explicit_none_short",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch4/test_gen_cross_sense_assign_fnglobal_read_task",
+        "fail",
+        "output differs"
+       ],
+       [
+        "gen/ch4/test_gen_cross_sense_netdecl_fnglobal_read_nba",
+        "fail",
+        "output differs"
+       ]
+      ],
+      "added": 1,
+      "added_passing": 1,
+      "removed": 1
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 22919,
+       "fail": 29,
+       "known": 0,
+       "unsupported": 0,
+       "not_run": 0
+      },
+      "numerator": 22919,
+      "denominator": 22948,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "observed",
+        "profile": "O",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "known"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "simulation reported an error",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "known"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "pass",
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "simulation reported an error",
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22949,
+      "expected_core": 22949
+     }
+    },
+    "xezim": {
+     "name": "Xezim",
+     "version": "xezim version 0.11.8 (commit b05fda126be5)",
+     "counts": {
+      "pass": 18022,
+      "fail": 4896,
+      "known": 0,
+      "unsupported": 31
+     },
+     "chapters": {
+      "3": [
+       111,
+       166
+      ],
+      "4": [
+       462,
+       487
+      ],
+      "5": [
+       501,
+       533
+      ],
+      "6": [
+       1621,
+       1883
+      ],
+      "7": [
+       2420,
+       2575
+      ],
+      "8": [
+       370,
+       648
+      ],
+      "9": [
+       698,
+       777
+      ],
+      "10": [
+       1143,
+       1360
+      ],
+      "11": [
+       3462,
+       3774
+      ],
+      "12": [
+       374,
+       441
+      ],
+      "13": [
+       644,
+       813
+      ],
+      "14": [
+       146,
+       206
+      ],
+      "15": [
+       165,
+       218
+      ],
+      "16": [
+       258,
+       630
+      ],
+      "17": [
+       70,
+       145
+      ],
+      "18": [
+       187,
+       318
+      ],
+      "19": [
+       116,
+       263
+      ],
+      "20": [
+       990,
+       1092
+      ],
+      "21": [
+       885,
+       1297
+      ],
+      "22": [
+       1298,
+       1332
+      ],
+      "23": [
+       370,
+       625
+      ],
+      "24": [
+       86,
+       236
+      ],
+      "25": [
+       209,
+       289
+      ],
+      "26": [
+       193,
+       273
+      ],
+      "27": [
+       268,
+       296
+      ],
+      "28": [
+       262,
+       424
+      ],
+      "29": [
+       88,
+       148
+      ],
+      "30": [
+       35,
+       74
+      ],
+      "31": [
+       47,
+       94
+      ],
+      "32": [
+       52,
+       83
+      ],
+      "33": [
+       16,
+       112
+      ],
+      "34": [
+       53,
+       59
+      ],
+      "35": [
+       123,
+       492
+      ],
+      "36": [
+       37,
+       105
+      ],
+      "37": [
+       36,
+       305
+      ],
+      "38": [
+       192,
+       279
+      ],
+      "39": [
+       8,
+       51
+      ],
+      "40": [
+       26,
+       46
+      ]
+     },
+     "changes": {
+      "passing": 91,
+      "failing": 5,
+      "passing_tests": [
+       "ch16/test_sequence_instance_vs_triggered",
+       "ch16/test_sequence_match_item_queue_method",
+       "ch16/test_sequence_method_empty_matches",
+       "ch16/test_triggered_local_variable_threads",
+       "ch16/test_triggered_matched_multiclock",
+       "ch18/test_random_stability_seeding",
+       "ch18/test_thread_stability_fork",
+       "ch19/test_cg_auto_bins_illegal_ignore",
+       "ch19/test_cg_zero_denominator_items",
+       "ch26/test_package_declaration_forms",
+       "ch6/test_bitstream_cast_destination_layout",
+       "ch6/test_bitstream_cast_source_domain",
+       "ch6/test_bitstream_cast_source_orders",
+       "ch6/test_logic_reg_same_type",
+       "ch6/test_type_operator_matching_types",
+       "ch6/test_variable_categories_and_modifiers",
+       "ch7/test_assoc_wildcard_packed_key_order",
+       "ch8/test_class_property_initializers_of_containers_and_structures",
+       "ch8/test_local_method_receiver_beats_derived_same_name_array",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_dynamic_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_frame_queue_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_greedy_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_greedy_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_greedy_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_greedy_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w129_greedy_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w129_greedy_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_dynamic_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_frame_queue_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_greedy_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_greedy_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_greedy_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_greedy_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w31_greedy_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w31_greedy_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_dynamic_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_frame_queue_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_greedy_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_greedy_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_greedy_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_greedy_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w33_greedy_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w33_greedy_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_dynamic_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_frame_queue_n4_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_greedy_n1_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_greedy_n1_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_greedy_n2_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_greedy_n2_xz",
+       "gen/ch6/test_gen_bitstream_frame_w65_greedy_n4_known",
+       "gen/ch6/test_gen_bitstream_frame_w65_greedy_n4_xz"
+      ],
+      "failing_tests": [
+       [
+        "ch19/test_illegal_cg_cross_name_in_method",
+        "fail",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "ch19/test_illegal_cg_point_name_in_method",
+        "fail",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "ch30/test_illegal_pathpulse_input_bit_select",
+        "fail",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "ch30/test_illegal_pathpulse_output_part_select",
+        "fail",
+        "the design was accepted, but it is illegal"
+       ],
+       [
+        "gen/ch23/test_gen_cross_hierproc_trigger_root_waiting_task",
+        "fail",
+        "output differs: line 2 is '8 end x=0', expected '2 woke x=0'"
+       ]
+      ],
+      "added": 1,
+      "added_passing": 1,
+      "removed": 1
+     },
+     "normative_scope": {
+      "counts": {
+       "pass": 18022,
+       "fail": 4896,
+       "known": 0,
+       "unsupported": 30,
+       "not_run": 0
+      },
+      "numerator": 18022,
+      "denominator": 22948,
+      "complete": true,
+      "interpretation": {
+       "ch37/test_vpi_program_scalar_interface_port_relation": {
+        "status": "fail",
+        "reason": "unexpected interpretation observation",
+        "inputs_sha256": "bf01a357a66d7a6369aa846c6c004b09756681eae5b513d93a27643b75e6880b",
+        "primary_status": "fail"
+       },
+       "ch37/test_vpi_program_array_interface_port_relation": {
+        "status": "fail",
+        "reason": "unexpected interpretation observation",
+        "inputs_sha256": "8389a12770acad82cce67e789bb871f007ccae9ff33574db54bb3a70a36b81e5",
+        "primary_status": "fail"
+       }
+      },
+      "supplementary": {
+       "ch37/program_vpi/scalar": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [],
+        "inputs_sha256": "0978bd7ad579f7b47989e62c3ca090299b20c4d83bb17cd693350b24720a9b54"
+       },
+       "ch37/program_vpi/array": {
+        "status": "fail",
+        "reason": "normative output differs",
+        "failed_checks": [],
+        "inputs_sha256": "b7db8249ddfff950f802c305450d88d5c648f83551527fcdb8cb65b68557ba64"
+       }
+      },
+      "not_applicable": [
+       "ch5/test_tool_system_function_raw_simulation_time"
+      ],
+      "raw_not_applicable_present": 1,
+      "recorded_core": 22949,
+      "expected_core": 22949
+     }
+    }
+   }
   }
  ]
 }
