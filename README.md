@@ -12,9 +12,9 @@ Both development heads are resolved once per campaign. A day uses its last forma
 
 [JSON](headline.json) · [Method / 測定方法](https://github.com/kurochan001/kirimasim-tests/blob/main/docs/daily-benchmark.md)
 
-Latest overall attempt: **2026-12-27 JST — 0.71627** (25/25; complete)
+Latest overall attempt: **2026-12-28 JST — 0.75796** (25/25; complete)
 
-[Raw / 生データ](runs/actions-52026285538-1.json) · [Actions logs / ログ](https://github.com/kurochan001/kirimasim-tests/actions/runs/52026285538/attempts/1)
+[Raw / 生データ](runs/actions-52191080777-1.json) · [Actions logs / ログ](https://github.com/kurochan001/kirimasim-tests/actions/runs/52191080777/attempts/1)
 
 <details><summary>Case results, fixed-version comparisons and earlier series</summary>
 
@@ -22,16 +22,16 @@ Latest overall attempt: **2026-12-27 JST — 0.71627** (25/25; complete)
 
 [JSON](latest-daily.json)
 
-**Run:** `actions-52026285538-1` — complete
-2026-12-27T01:12:41.718700+00:00 → 2026-12-27T01:54:53.820818+00:00
+**Run:** `actions-52191080777-1` — complete
+2026-12-28T00:57:48.121593+00:00 → 2026-12-28T02:09:44.059232+00:00
 
 Ratios = latest kirimasim / peer incremental elapsed; below 1 favors latest.
 
 This is a descriptive reference on this environment. Missing/failed values are not zero.
 
-[JSON](runs/actions-52026285538-1.json) · [Actions logs / ログ](https://github.com/kurochan001/kirimasim-tests/actions/runs/52026285538/attempts/1) · [Method / 測定方法](https://github.com/kurochan001/kirimasim-tests/blob/main/docs/daily-benchmark.md)
+[JSON](runs/actions-52191080777-1.json) · [Actions logs / ログ](https://github.com/kurochan001/kirimasim-tests/actions/runs/52191080777/attempts/1) · [Method / 測定方法](https://github.com/kurochan001/kirimasim-tests/blob/main/docs/daily-benchmark.md)
 
-Environment: github-hosted-ubuntu-24.04 / AMD EPYC 9V45 96-Core Processor / Linux-7.0.0-1020-azure-x86_64-with-glibc2.39
+Environment: github-hosted-ubuntu-24.04 / AMD EPYC 7763 64-Core Processor / Linux-7.0.0-1020-azure-x86_64-with-glibc2.39
 
 <details><summary>Measurement settings</summary>
 
@@ -40,7 +40,7 @@ Environment: github-hosted-ubuntu-24.04 / AMD EPYC 9V45 96-Core Processor / Linu
   "machine": {
     "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "cores": 4,
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "memory_gib": 16,
     "distribution": "Ubuntu 24.04.5 LTS",
     "architecture": "x86_64"
@@ -138,155 +138,155 @@ Environment: github-hosted-ubuntu-24.04 / AMD EPYC 9V45 96-Core Processor / Linu
 
 </details>
 
-- `latest`: `858e720d6c3e42d84ba03f92060e367798d9b758` — kirimasim 0.7.4 (commit 858e720d6c3e), built with GNU 13.3.0
+- `latest`: `fee7aa44685ed0f1d00f0719bf787c08b0ef7636` — kirimasim 0.7.5 (commit fee7aa44685e), built with GNU 13.3.0
 - `baseline`: `cfa2ccd75989c1ebb9ed63303271183377364cf0` — kirimasim 0.1.0 (commit cfa2ccd75989), built with GNU 13.3.0
 - `icarus`: `dfeee909ed9f20b4870dd93423156c0170c0e1ff` — Icarus Verilog version 13.0 (stable) (dfeee90-dirty)
 - `verilator`: `bbb60a403932a9f695cb6ff001ceb73de6ad9234` — Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261223-bbb60a4
-- `icarus_devel`: `54277f8e73b4e75989124dcead202a1ff3333a4d` — Icarus Verilog version 14.0 (devel) (54277f8)
+- `icarus_devel`: `3fe0dedf74decbe774a8da034e346cc4cb11b923` — Icarus Verilog version 14.0 (devel) (3fe0ded)
 
 Definition and measurement identity: `{'config_sha256': '4006a76543b7c88eed78ba128e7459c54ac2ee82a78efdd401ac2d85643bef9b', 'driver_sha256': '0edb91f5cbc17e8d1eec9e77ab4c87fb7dbcf4b9ff57d233c5e94628770ad077', 'comparison_sha256': '2896f429781d5eaff2d0ecec465726de342f840892056d20304d2df179ad6be0', 'history_sha256': 'bda014f86bbbea0bd769b5458656bfda07cbcaec712624cfad17960b10b5c887', 'setup_sha256': 'aa89dd6c7df5268f361f96049069cfe68b524ff93819afc4351fcb557c91d8f9', 'adapter_sha256': '4811f9d50d4a09d8794710296d644350468c49a9579a794f27af42ac9fb6b5bc', 'benchmark_commit': 'cfa2ccd75989c1ebb9ed63303271183377364cf0', 'reference_sha256': {'bench/reference_expanded.py': 'a1196d79efb88425f61cc69ba1d9ec99542f7f5dc41fac2a07ade82090b00f4a', 'bench/reference_fourstate_mix.py': '586fb643e9ef9df9e304df83e04e711aa1b875e6cb4393e6e3c98cd1707b70e1'}}`
 
 | Case | Tool | State | Build s | T(1) median s | T(N) median s | Incremental s | MAD T(N) s | RSS MiB | latest/peer | Reason / warning |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| casez_struct (N=5000000) | latest | measured | — | 0.0066264 | 2.0989 | 2.0923 | 0.012477 | 37.008 | — |  |
-| casez_struct (N=5000000) | baseline | measured | — | 0.0050134 | 4.0388 | 4.0338 | 0.032784 | 28.383 | 0.51869 |  |
-| casez_struct (N=5000000) | icarus | measured | 0.0052015 | 0.0033599 | 4.738 | 4.7346 | 0.045757 | 7.3633 | 0.44191 |  |
-| casez_struct (N=5000000) | verilator | measured | 4.5933 | 0.0016354 | 0.026028 | 0.024392 | 0.00012466 | 3.8008 | 85.777 | short incremental time; sensitive to timing noise |
-| casez_struct (N=5000000) | icarus_devel | measured | 0.0050779 | 0.0032874 | 3.0278 | 3.0245 | 0.0044742 | 7.6992 | 0.69177 |  |
-| comb_chain (N=3000000) | latest | measured | — | 0.0060445 | 3.3666 | 3.3606 | 0.010826 | 36.926 | — |  |
-| comb_chain (N=3000000) | baseline | measured | — | 0.0049291 | 11.035 | 11.03 | 0.070189 | 28.359 | 0.30469 |  |
-| comb_chain (N=3000000) | icarus | measured | 0.0059974 | 0.0032683 | 17.242 | 17.239 | 0.15538 | 7.3984 | 0.19495 |  |
-| comb_chain (N=3000000) | verilator | measured | 5.6897 | 0.0017054 | 0.25038 | 0.24868 | 0.0047855 | 3.8398 | 13.514 |  |
-| comb_chain (N=3000000) | icarus_devel | measured | 0.0048516 | 0.0030114 | 6.7947 | 6.7917 | 0.32986 | 7.8008 | 0.49481 |  |
-| dyn_queue (N=4000000) | latest | measured | — | 0.0060603 | 3.9063 | 3.9002 | 0.017527 | 39.039 | — |  |
-| dyn_queue (N=4000000) | baseline | measured | — | 0.0047981 | 4.4496 | 4.4448 | 0.01167 | 28.223 | 0.87749 |  |
-| dyn_queue (N=4000000) | icarus | measured | 0.0059727 | 0.0034156 | 9.554 | 9.5505 | 0.065016 | 7.3711 | 0.40838 |  |
-| dyn_queue (N=4000000) | verilator | measured | 4.757 | 0.0016287 | 0.093051 | 0.091422 | 0.0010267 | 3.8359 | 42.662 |  |
-| dyn_queue (N=4000000) | icarus_devel | measured | 0.0045726 | 0.0032992 | 8.0429 | 8.0396 | 0.163 | 7.9609 | 0.48513 |  |
-| fork_join (N=4000000) | latest | measured | — | 0.0052906 | 5.5935 | 5.5882 | 0.010426 | 37.066 | — |  |
-| fork_join (N=4000000) | baseline | measured | — | 0.0053831 | 6.3824 | 6.377 | 0.02968 | 28.172 | 0.87631 |  |
-| fork_join (N=4000000) | icarus | measured | 0.0057825 | 0.0032643 | 7.178 | 7.1748 | 0.036275 | 7.3555 | 0.77887 |  |
-| fork_join (N=4000000) | verilator | measured | 5.7364 | 0.001705 | 1.222 | 1.2203 | 0.0080876 | 3.8516 | 4.5794 |  |
-| fork_join (N=4000000) | icarus_devel | measured | 0.0048174 | 0.002985 | 4.1749 | 4.1719 | 0.027028 | 7.7148 | 1.3395 |  |
-| func_call (N=1500000) | latest | measured | — | 0.0051671 | 3.5234 | 3.5182 | 0.038165 | 37.051 | — |  |
-| func_call (N=1500000) | baseline | measured | — | 0.0047675 | 5.7484 | 5.7436 | 0.055088 | 28.184 | 0.61254 |  |
-| func_call (N=1500000) | icarus | measured | 0.0052813 | 0.0032701 | 13.054 | 13.05 | 0.052431 | 7.3242 | 0.26958 |  |
-| func_call (N=1500000) | verilator | measured | 4.9978 | 0.0016168 | 0.0073587 | 0.0057419 | 0.00013575 | 0.42188 | 612.72 | short incremental time; sensitive to timing noise |
-| func_call (N=1500000) | icarus_devel | measured | 0.0047915 | 0.0030006 | 6.1441 | 6.1411 | 0.02256 | 7.7266 | 0.57289 |  |
-| gate_udp (N=400000) | latest | measured | — | 0.0061037 | 4.0932 | 4.0871 | 0.030974 | 39.004 | — |  |
-| gate_udp (N=400000) | baseline | measured | — | 0.0058482 | 6.3049 | 6.2991 | 0.031875 | 28.27 | 0.64884 |  |
-| gate_udp (N=400000) | icarus | measured | 0.0063826 | 0.003838 | 4.1184 | 4.1146 | 0.019522 | 7.4844 | 0.99331 |  |
-| gate_udp (N=400000) | verilator | measured | 5.2179 | 0.00149 | 0.045181 | 0.043691 | 0.00045738 | 3.8516 | 93.546 | short incremental time; sensitive to timing noise |
-| gate_udp (N=400000) | icarus_devel | measured | 0.0060203 | 0.0037764 | 4.0022 | 3.9984 | 0.0053745 | 7.8867 | 1.0222 |  |
-| mem_rw (N=4000000) | latest | measured | — | 0.0070434 | 2.9441 | 2.937 | 0.029575 | 38.93 | — |  |
-| mem_rw (N=4000000) | baseline | measured | — | 0.0061992 | 5.7186 | 5.7124 | 0.079243 | 28.109 | 0.51414 |  |
-| mem_rw (N=4000000) | icarus | measured | 0.0061411 | 0.0035669 | 5.3288 | 5.3252 | 0.043869 | 7.4375 | 0.55153 |  |
-| mem_rw (N=4000000) | verilator | measured | 5.0576 | 0.0015594 | 0.75679 | 0.75523 | 0.0057538 | 3.8516 | 3.8889 |  |
-| mem_rw (N=4000000) | icarus_devel | measured | 0.0045281 | 0.0034293 | 2.2742 | 2.2707 | 0.02151 | 7.8086 | 1.2934 |  |
-| nba_burst (N=500000) | latest | measured | — | 0.0052234 | 0.060881 | 0.055657 | 0.00035814 | 112.75 | — |  |
-| nba_burst (N=500000) | baseline | measured | — | 0.0047549 | 0.11917 | 0.11442 | 0.0048648 | 124.4 | 0.48644 |  |
-| nba_burst (N=500000) | icarus | measured | 0.0056157 | 0.0028293 | 0.13635 | 0.13352 | 0.0010138 | 33.84 | 0.41686 |  |
-| nba_burst (N=500000) | verilator | measured | 5.1036 | 0.0014155 | 0.0014386 | 2.3095e-05 | 4.3093e-05 | 0.48047 | 2409.9 | short incremental time; sensitive to timing noise; incremental time is close to observed dispersion |
-| nba_burst (N=500000) | icarus_devel | measured | 0.048256 | 0.0025817 | 0.09448 | 0.091899 | 0.001399 | 34.152 | 0.60564 |  |
-| nba_shift (N=1000000) | latest | measured | — | 0.0062682 | 10.523 | 10.517 | 0.092431 | 37.145 | — |  |
-| nba_shift (N=1000000) | baseline | measured | — | 0.0052663 | 28.578 | 28.573 | 0.13051 | 28.223 | 0.36807 |  |
-| nba_shift (N=1000000) | icarus | measured | 0.0049456 | 0.003472 | 28.017 | 28.014 | 0.41988 | 7.4648 | 0.37542 |  |
-| nba_shift (N=1000000) | verilator | measured | 4.9128 | 0.0016579 | 0.22666 | 0.225 | 0.00041542 | 3.8203 | 46.74 |  |
-| nba_shift (N=1000000) | icarus_devel | measured | 0.0046675 | 0.0035454 | 19.927 | 19.923 | 0.33352 | 7.8594 | 0.52786 |  |
-| proc_wait (N=1000000) | latest | measured | — | 0.0086021 | 4.8969 | 4.8883 | 0.011899 | 41.207 | — |  |
-| proc_wait (N=1000000) | baseline | measured | — | 0.0069658 | 8.85 | 8.8431 | 0.038221 | 30.188 | 0.55279 |  |
-| proc_wait (N=1000000) | icarus | measured | 0.0077412 | 0.0043925 | 7.016 | 7.0116 | 0.064023 | 7.793 | 0.69718 |  |
-| proc_wait (N=1000000) | verilator | measured | 7.5094 | 0.0017259 | 2.3523 | 2.3505 | 0.0062866 | 3.9531 | 2.0797 |  |
-| proc_wait (N=1000000) | icarus_devel | measured | 0.0063766 | 0.0042628 | 7.0909 | 7.0866 | 0.0098532 | 8.2539 | 0.6898 |  |
-| string_fmt (N=500000) | latest | measured | — | 0.0056677 | 2.8461 | 2.8404 | 0.040126 | 38.922 | — |  |
-| string_fmt (N=500000) | baseline | measured | — | 0.0051191 | 4.7336 | 4.7285 | 0.092862 | 28.398 | 0.60071 |  |
-| string_fmt (N=500000) | icarus | measured | 0.0095977 | 0.0032147 | 12.971 | 12.968 | 0.017783 | 7.4023 | 0.21904 |  |
-| string_fmt (N=500000) | verilator | measured | 4.8206 | 0.0016312 | 0.12763 | 0.126 | 0.00027497 | 3.9297 | 22.544 |  |
-| string_fmt (N=500000) | icarus_devel | measured | 0.0042969 | 0.0032452 | 8.972 | 8.9688 | 0.11043 | 7.7734 | 0.3167 |  |
-| wide_arith (N=1500000) | latest | measured | — | 0.0059668 | 1.925 | 1.919 | 0.0026897 | 37.082 | — |  |
-| wide_arith (N=1500000) | baseline | measured | — | 0.0046015 | 6.4596 | 6.455 | 0.035273 | 28.168 | 0.29729 |  |
-| wide_arith (N=1500000) | icarus | measured | 0.0051448 | 0.0032466 | 12.27 | 12.267 | 0.089933 | 7.293 | 0.15644 |  |
-| wide_arith (N=1500000) | verilator | measured | 4.7029 | 0.0016696 | 0.085074 | 0.083405 | 0.00070617 | 3.8359 | 23.008 |  |
-| wide_arith (N=1500000) | icarus_devel | measured | 0.0047865 | 0.0027454 | 1.5664 | 1.5637 | 0.026486 | 7.6602 | 1.2272 |  |
-| fourstate_mix (N=1000000) | latest | measured | — | 0.0056555 | 0.75761 | 0.75196 | 0.0068212 | 37.02 | — |  |
-| fourstate_mix (N=1000000) | baseline | measured | — | 0.0047364 | 1.4107 | 1.406 | 0.021119 | 28.383 | 0.53483 |  |
-| fourstate_mix (N=1000000) | icarus | measured | 0.005833 | 0.00319 | 2.6652 | 2.662 | 0.032201 | 7.3711 | 0.28248 |  |
+| casez_struct (N=5000000) | latest | measured | — | 0.0063387 | 3.5034 | 3.497 | 0.01488 | 37.711 | — |  |
+| casez_struct (N=5000000) | baseline | measured | — | 0.0056916 | 7.7279 | 7.7222 | 0.024434 | 28.383 | 0.45285 |  |
+| casez_struct (N=5000000) | icarus | measured | 0.0068431 | 0.0038948 | 8.3647 | 8.3608 | 0.08565 | 7.3555 | 0.41826 |  |
+| casez_struct (N=5000000) | verilator | measured | 6.9021 | 0.0017644 | 0.031353 | 0.029589 | 2.5195e-05 | 3.7109 | 118.19 | short incremental time; sensitive to timing noise |
+| casez_struct (N=5000000) | icarus_devel | measured | 0.0057064 | 0.0038937 | 5.3708 | 5.3669 | 0.045599 | 7.6719 | 0.65159 |  |
+| comb_chain (N=3000000) | latest | measured | — | 0.0060982 | 6.9036 | 6.8975 | 0.0090911 | 37.621 | — |  |
+| comb_chain (N=3000000) | baseline | measured | — | 0.0065994 | 21.918 | 21.912 | 0.11063 | 28.363 | 0.31479 |  |
+| comb_chain (N=3000000) | icarus | measured | 0.0065923 | 0.0039519 | 26.436 | 26.432 | 0.10936 | 7.3672 | 0.26095 |  |
+| comb_chain (N=3000000) | verilator | measured | 7.9521 | 0.0018049 | 0.45961 | 0.45781 | 0.0026741 | 3.6914 | 15.066 |  |
+| comb_chain (N=3000000) | icarus_devel | measured | 0.0052714 | 0.0036865 | 12.45 | 12.446 | 0.025295 | 7.7305 | 0.55419 |  |
+| dyn_queue (N=4000000) | latest | measured | — | 0.0066642 | 6.9833 | 6.9766 | 0.045 | 39.68 | — |  |
+| dyn_queue (N=4000000) | baseline | measured | — | 0.0058419 | 8.7334 | 8.7275 | 0.023011 | 28.195 | 0.79938 |  |
+| dyn_queue (N=4000000) | icarus | measured | 0.005803 | 0.0039146 | 13.912 | 13.908 | 0.026716 | 7.3008 | 0.50162 |  |
+| dyn_queue (N=4000000) | verilator | measured | 6.859 | 0.0017809 | 0.16551 | 0.16373 | 0.00046949 | 3.6914 | 42.611 |  |
+| dyn_queue (N=4000000) | icarus_devel | measured | 0.0052379 | 0.0037816 | 12.249 | 12.245 | 0.087013 | 7.8906 | 0.56976 |  |
+| fork_join (N=4000000) | latest | measured | — | 0.0054909 | 10.478 | 10.472 | 0.019297 | 37.789 | — |  |
+| fork_join (N=4000000) | baseline | measured | — | 0.0050524 | 11.614 | 11.609 | 0.06517 | 28.383 | 0.90208 |  |
+| fork_join (N=4000000) | icarus | measured | 0.0069598 | 0.0037112 | 12.795 | 12.791 | 0.010048 | 7.332 | 0.81872 |  |
+| fork_join (N=4000000) | verilator | measured | 8.0283 | 0.0018308 | 2.5471 | 2.5453 | 0.043623 | 3.7266 | 4.1143 |  |
+| fork_join (N=4000000) | icarus_devel | measured | 0.0050679 | 0.0034475 | 7.9947 | 7.9912 | 0.031572 | 7.75 | 1.3105 |  |
+| func_call (N=1500000) | latest | measured | — | 0.005989 | 4.4235 | 4.4175 | 0.014226 | 37.465 | — |  |
+| func_call (N=1500000) | baseline | measured | — | 0.0061874 | 11.039 | 11.032 | 0.019124 | 28.195 | 0.40041 |  |
+| func_call (N=1500000) | icarus | measured | 0.0065015 | 0.0038787 | 20.967 | 20.963 | 0.084514 | 7.2656 | 0.21073 |  |
+| func_call (N=1500000) | verilator | measured | 6.9834 | 0.0017647 | 0.011483 | 0.0097187 | 5.4196e-05 | 3.6602 | 454.54 | short incremental time; sensitive to timing noise |
+| func_call (N=1500000) | icarus_devel | measured | 0.0053591 | 0.0036623 | 11.715 | 11.711 | 0.017133 | 7.7227 | 0.3772 |  |
+| gate_udp (N=400000) | latest | measured | — | 0.0074928 | 6.532 | 6.5246 | 0.020625 | 39.703 | — |  |
+| gate_udp (N=400000) | baseline | measured | — | 0.0066847 | 12.635 | 12.629 | 0.28913 | 28.41 | 0.51665 |  |
+| gate_udp (N=400000) | icarus | measured | 0.0083163 | 0.0054688 | 6.3196 | 6.3141 | 0.0081157 | 7.4609 | 1.0333 |  |
+| gate_udp (N=400000) | verilator | measured | 8.157 | 0.0017989 | 0.090312 | 0.088513 | 0.00020591 | 3.6953 | 73.713 |  |
+| gate_udp (N=400000) | icarus_devel | measured | 0.0073635 | 0.0049168 | 6.1969 | 6.192 | 0.0083438 | 7.8242 | 1.0537 |  |
+| mem_rw (N=4000000) | latest | measured | — | 0.0085803 | 5.6945 | 5.6859 | 0.015975 | 39.809 | — |  |
+| mem_rw (N=4000000) | baseline | measured | — | 0.0076935 | 11.563 | 11.555 | 0.054861 | 28.379 | 0.49206 |  |
+| mem_rw (N=4000000) | icarus | measured | 0.0062526 | 0.0044927 | 8.6723 | 8.6678 | 0.052971 | 7.3477 | 0.65598 |  |
+| mem_rw (N=4000000) | verilator | measured | 7.8971 | 0.0017617 | 1.3541 | 1.3523 | 0.0028722 | 3.6953 | 4.2046 |  |
+| mem_rw (N=4000000) | icarus_devel | measured | 0.0053824 | 0.0042958 | 3.9878 | 3.9836 | 0.0091153 | 7.75 | 1.4273 |  |
+| nba_burst (N=500000) | latest | measured | — | 0.0057824 | 0.10848 | 0.10269 | 0.0016653 | 113.68 | — |  |
+| nba_burst (N=500000) | baseline | measured | — | 0.0050497 | 0.22121 | 0.21616 | 0.00067996 | 124.33 | 0.47509 |  |
+| nba_burst (N=500000) | icarus | measured | 0.0063727 | 0.0033673 | 0.24288 | 0.23951 | 0.0011006 | 33.742 | 0.42876 |  |
+| nba_burst (N=500000) | verilator | measured | 7.9247 | 0.0017369 | 0.0021918 | 0.00045482 | 3.774e-05 | 0.55469 | 225.79 | short incremental time; sensitive to timing noise |
+| nba_burst (N=500000) | icarus_devel | measured | 0.0049535 | 0.0033866 | 0.17042 | 0.16703 | 0.00032946 | 34.098 | 0.61482 |  |
+| nba_shift (N=1000000) | latest | measured | — | 0.0066954 | 20.183 | 20.176 | 0.14436 | 37.566 | — |  |
+| nba_shift (N=1000000) | baseline | measured | — | 0.0065473 | 54.699 | 54.692 | 0.2086 | 28.383 | 0.36891 |  |
+| nba_shift (N=1000000) | icarus | measured | 0.007742 | 0.0042489 | 49.378 | 49.373 | 0.3294 | 7.3984 | 0.40865 |  |
+| nba_shift (N=1000000) | verilator | measured | 8.179 | 0.001804 | 0.41888 | 0.41708 | 0.0018984 | 3.7305 | 48.375 |  |
+| nba_shift (N=1000000) | icarus_devel | measured | 0.0061482 | 0.0043467 | 36.503 | 36.499 | 0.055201 | 7.7969 | 0.5528 |  |
+| proc_wait (N=1000000) | latest | measured | — | 0.010128 | 9.5511 | 9.5409 | 0.08842 | 42.008 | — |  |
+| proc_wait (N=1000000) | baseline | measured | — | 0.0082431 | 19.457 | 19.449 | 0.078463 | 30.199 | 0.49056 |  |
+| proc_wait (N=1000000) | icarus | measured | 0.0095535 | 0.0055297 | 10.225 | 10.219 | 0.021561 | 7.7422 | 0.9336 |  |
+| proc_wait (N=1000000) | verilator | measured | 10.245 | 0.0018362 | 4.1315 | 4.1297 | 0.019649 | 3.8516 | 2.3103 |  |
+| proc_wait (N=1000000) | icarus_devel | measured | 0.0073714 | 0.0052025 | 9.8752 | 9.87 | 0.0085216 | 8.1836 | 0.96666 |  |
+| string_fmt (N=500000) | latest | measured | — | 0.0056445 | 4.8838 | 4.8782 | 0.010186 | 40.238 | — |  |
+| string_fmt (N=500000) | baseline | measured | — | 0.0057141 | 9.1491 | 9.1434 | 0.05315 | 28.18 | 0.53352 |  |
+| string_fmt (N=500000) | icarus | measured | 0.007133 | 0.0038423 | 20.249 | 20.245 | 0.066228 | 7.3398 | 0.24096 |  |
+| string_fmt (N=500000) | verilator | measured | 6.8721 | 0.0017872 | 0.28597 | 0.28418 | 0.0017556 | 3.8047 | 17.166 |  |
+| string_fmt (N=500000) | icarus_devel | measured | 0.0051764 | 0.0037356 | 15.271 | 15.268 | 0.026982 | 7.707 | 0.31951 |  |
+| wide_arith (N=1500000) | latest | measured | — | 0.0058823 | 3.5406 | 3.5347 | 0.012017 | 37.773 | — |  |
+| wide_arith (N=1500000) | baseline | measured | — | 0.0055529 | 9.4543 | 9.4488 | 0.030083 | 28.121 | 0.37409 |  |
+| wide_arith (N=1500000) | icarus | measured | 0.0064636 | 0.0038253 | 16.099 | 16.095 | 0.017063 | 7.2656 | 0.21961 |  |
+| wide_arith (N=1500000) | verilator | measured | 6.7477 | 0.0017856 | 0.14446 | 0.14267 | 0.00017939 | 3.6719 | 24.774 |  |
+| wide_arith (N=1500000) | icarus_devel | measured | 0.0052599 | 0.0033706 | 3.125 | 3.1217 | 0.010925 | 7.6289 | 1.1323 |  |
+| fourstate_mix (N=1000000) | latest | measured | — | 0.0062683 | 1.286 | 1.2798 | 0.0039036 | 37.594 | — |  |
+| fourstate_mix (N=1000000) | baseline | measured | — | 0.0066053 | 2.7536 | 2.747 | 0.016476 | 28.461 | 0.46587 |  |
+| fourstate_mix (N=1000000) | icarus | measured | 0.0065817 | 0.0038526 | 4.1843 | 4.1805 | 0.016279 | 7.2969 | 0.30613 |  |
 | fourstate_mix (N=1000000) | verilator | unsupported | — | — | — | — | — | — | — | X/Z observations require four-state semantics; excluded before execution |
-| fourstate_mix (N=1000000) | icarus_devel | measured | 0.004711 | 0.0031709 | 1.5322 | 1.5291 | 0.024917 | 7.7734 | 0.49177 |  |
-| fifo_stream (N=200000) | latest | measured | — | 0.0060917 | 0.3503 | 0.34421 | 0.0045752 | 37.02 | — |  |
-| fifo_stream (N=200000) | baseline | measured | — | 0.0055003 | 0.63835 | 0.63285 | 0.0037254 | 28.367 | 0.5439 |  |
-| fifo_stream (N=200000) | icarus | measured | 0.0053127 | 0.0032756 | 0.46389 | 0.46061 | 0.0033328 | 7.4414 | 0.74728 |  |
-| fifo_stream (N=200000) | verilator | measured | 5.2836 | 0.0016155 | 0.053938 | 0.052322 | 9.6549e-05 | 3.8516 | 6.5787 |  |
-| fifo_stream (N=200000) | icarus_devel | measured | 0.0050362 | 0.0028708 | 0.31376 | 0.31089 | 0.0037325 | 7.7812 | 1.1072 |  |
-| uart_loopback (N=20000) | latest | measured | — | 0.0062547 | 0.39066 | 0.3844 | 0.0026265 | 37.086 | — |  |
-| uart_loopback (N=20000) | baseline | measured | — | 0.0055897 | 0.61695 | 0.61136 | 0.014546 | 28.375 | 0.62876 |  |
-| uart_loopback (N=20000) | icarus | measured | 0.0051898 | 0.0032789 | 0.28348 | 0.28021 | 0.0051204 | 7.3984 | 1.3719 |  |
-| uart_loopback (N=20000) | verilator | measured | 5.1967 | 0.0015814 | 0.063574 | 0.061993 | 0.00031479 | 3.8438 | 6.2008 |  |
-| uart_loopback (N=20000) | icarus_devel | measured | 0.0071863 | 0.0031684 | 0.17739 | 0.17422 | 0.00038021 | 7.8008 | 2.2064 |  |
-| bus_fabric (N=150000) | latest | measured | — | 0.0064471 | 0.8319 | 0.82545 | 0.008706 | 37.18 | — |  |
-| bus_fabric (N=150000) | baseline | measured | — | 0.0055763 | 1.7364 | 1.7308 | 0.03467 | 28.418 | 0.47691 |  |
-| bus_fabric (N=150000) | icarus | measured | 0.0066579 | 0.0035584 | 0.58664 | 0.58308 | 0.0071124 | 7.4648 | 1.4157 |  |
-| bus_fabric (N=150000) | verilator | measured | 5.2029 | 0.0015442 | 0.065482 | 0.063938 | 0.00067036 | 3.8516 | 12.91 |  |
-| bus_fabric (N=150000) | icarus_devel | measured | 0.0052982 | 0.0031471 | 0.47312 | 0.46997 | 0.0065809 | 7.8672 | 1.7564 |  |
-| hierarchy_fanout (N=100000) | latest | measured | — | 0.010856 | 4.4771 | 4.4663 | 0.063351 | 43.117 | — |  |
-| hierarchy_fanout (N=100000) | baseline | measured | — | 0.010365 | 9.7254 | 9.715 | 0.093646 | 36.32 | 0.45973 |  |
-| hierarchy_fanout (N=100000) | icarus | measured | 0.012326 | 0.0091081 | 23.128 | 23.119 | 0.33133 | 8.2773 | 0.19318 |  |
-| hierarchy_fanout (N=100000) | verilator | measured | 5.2146 | 0.0016176 | 0.023063 | 0.021445 | 8.3142e-05 | 3.8438 | 208.27 | short incremental time; sensitive to timing noise |
-| hierarchy_fanout (N=100000) | icarus_devel | measured | 0.009228 | 0.0083337 | 5.762 | 5.7537 | 0.040558 | 8.7109 | 0.77624 |  |
-| event_fanout (N=50000) | latest | measured | — | 0.012116 | 1.7108 | 1.6987 | 0.024315 | 43.023 | — |  |
-| event_fanout (N=50000) | baseline | measured | — | 0.012184 | 2.4961 | 2.4839 | 0.035004 | 42.383 | 0.68388 |  |
-| event_fanout (N=50000) | icarus | measured | 0.010836 | 0.0079534 | 2.8949 | 2.887 | 0.012902 | 9.1172 | 0.58841 |  |
-| event_fanout (N=50000) | verilator | measured | 5.9626 | 0.001675 | 0.050448 | 0.048773 | 0.00057419 | 3.8359 | 34.829 | short incremental time; sensitive to timing noise |
-| event_fanout (N=50000) | icarus_devel | measured | 0.010386 | 0.0070951 | 2.3852 | 2.3781 | 0.026456 | 9.3438 | 0.71431 |  |
-| word_boundary (N=4000000) | latest | measured | — | 0.0051245 | 3.5528 | 3.5477 | 0.082069 | 36.984 | — |  |
-| word_boundary (N=4000000) | baseline | measured | — | 0.0045987 | 8.1456 | 8.141 | 0.0047892 | 28.316 | 0.43578 |  |
-| word_boundary (N=4000000) | icarus | measured | 0.0056393 | 0.0032522 | 20.664 | 20.661 | 0.1108 | 7.3359 | 0.17171 |  |
-| word_boundary (N=4000000) | verilator | measured | 4.6885 | 0.0016335 | 0.036412 | 0.034778 | 0.00041794 | 3.8008 | 102.01 | short incremental time; sensitive to timing noise |
-| word_boundary (N=4000000) | icarus_devel | measured | 0.004981 | 0.0031855 | 5.1444 | 5.1412 | 0.033322 | 7.6953 | 0.69006 |  |
-| wide_divide (N=80000) | latest | measured | — | 0.0057609 | 0.10423 | 0.098468 | 0.0003098 | 36.918 | — |  |
-| wide_divide (N=80000) | baseline | measured | — | 0.0044947 | 1.08 | 1.0755 | 0.004002 | 28.363 | 0.091554 |  |
-| wide_divide (N=80000) | icarus | measured | 0.0051785 | 0.0030265 | 0.89733 | 0.8943 | 0.0058681 | 7.3125 | 0.11011 |  |
-| wide_divide (N=80000) | verilator | measured | 4.5073 | 0.0015977 | 0.0078777 | 0.00628 | 0.00016047 | 0.46484 | 15.68 | short incremental time; sensitive to timing noise |
-| wide_divide (N=80000) | icarus_devel | measured | 0.0046262 | 0.0027631 | 0.49802 | 0.49526 | 0.0010754 | 7.7109 | 0.19882 |  |
-| packed_slice (N=1500000) | latest | measured | — | 0.0065553 | 1.3815 | 1.375 | 0.0058795 | 36.938 | — |  |
-| packed_slice (N=1500000) | baseline | measured | — | 0.0047683 | 4.8503 | 4.8456 | 0.016443 | 28.164 | 0.28376 |  |
-| packed_slice (N=1500000) | icarus | measured | 0.0048639 | 0.0033029 | 6.9552 | 6.9519 | 0.0094591 | 7.3398 | 0.19778 |  |
-| packed_slice (N=1500000) | verilator | measured | 4.5655 | 0.0017035 | 0.05053 | 0.048827 | 0.00067501 | 3.8008 | 28.16 | short incremental time; sensitive to timing noise |
-| packed_slice (N=1500000) | icarus_devel | measured | 0.0046582 | 0.0033612 | 2.3623 | 2.359 | 0.036008 | 7.7109 | 0.58286 |  |
-| memory_scatter (N=5000000) | latest | measured | — | 0.036995 | 2.1394 | 2.1024 | 0.038736 | 44.789 | — |  |
-| memory_scatter (N=5000000) | baseline | measured | — | 0.043229 | 4.1408 | 4.0976 | 0.061473 | 42.391 | 0.51307 |  |
-| memory_scatter (N=5000000) | icarus | measured | 0.0051455 | 0.023457 | 10.865 | 10.842 | 0.039531 | 7.8281 | 0.19392 |  |
-| memory_scatter (N=5000000) | verilator | measured | 5.2434 | 0.0017495 | 0.009026 | 0.0072765 | 0.00015877 | 0.32031 | 288.92 | short incremental time; sensitive to timing noise |
-| memory_scatter (N=5000000) | icarus_devel | measured | 0.0049053 | 0.0124 | 4.5006 | 4.4882 | 0.036723 | 8.2188 | 0.46842 |  |
-| clock_domains (N=20000) | latest | measured | — | 0.005546 | 0.10356 | 0.098016 | 0.0028836 | 36.832 | — |  |
-| clock_domains (N=20000) | baseline | measured | — | 0.0044727 | 0.17624 | 0.17176 | 0.0016885 | 28.379 | 0.57065 |  |
-| clock_domains (N=20000) | icarus | measured | 0.0048449 | 0.0030759 | 0.089836 | 0.086761 | 0.0041517 | 7.4141 | 1.1297 |  |
-| clock_domains (N=20000) | verilator | measured | 5.3694 | 0.0015654 | 0.056323 | 0.054757 | 0.0011666 | 3.8203 | 1.79 |  |
-| clock_domains (N=20000) | icarus_devel | measured | 0.0043929 | 0.0029648 | 0.065761 | 0.062796 | 0.0025806 | 7.75 | 1.5609 |  |
-| fourstate_arith (N=100000) | latest | measured | — | 0.0056542 | 0.089855 | 0.0842 | 0.0018429 | 36.855 | — |  |
-| fourstate_arith (N=100000) | baseline | measured | — | 0.0054845 | 0.13939 | 0.1339 | 0.00031577 | 28.371 | 0.62883 |  |
-| fourstate_arith (N=100000) | icarus | measured | 0.0083706 | 0.003133 | 0.19708 | 0.19395 | 0.00042116 | 7.3359 | 0.43414 |  |
+| fourstate_mix (N=1000000) | icarus_devel | measured | 0.0055994 | 0.0038774 | 2.5939 | 2.59 | 0.016842 | 7.6758 | 0.49411 |  |
+| fifo_stream (N=200000) | latest | measured | — | 0.0065846 | 0.67809 | 0.67151 | 0.0043785 | 37.762 | — |  |
+| fifo_stream (N=200000) | baseline | measured | — | 0.0064735 | 1.2472 | 1.2408 | 0.012482 | 28.379 | 0.5412 |  |
+| fifo_stream (N=200000) | icarus | measured | 0.0074126 | 0.0038769 | 0.76046 | 0.75658 | 0.0023954 | 7.3789 | 0.88755 |  |
+| fifo_stream (N=200000) | verilator | measured | 8.1497 | 0.0017794 | 0.096031 | 0.094251 | 0.00029209 | 3.7266 | 7.1246 |  |
+| fifo_stream (N=200000) | icarus_devel | measured | 0.0056515 | 0.0036484 | 0.5327 | 0.52906 | 0.00098769 | 7.7422 | 1.2693 |  |
+| uart_loopback (N=20000) | latest | measured | — | 0.0065939 | 0.70191 | 0.69532 | 0.0059166 | 38.082 | — |  |
+| uart_loopback (N=20000) | baseline | measured | — | 0.0067382 | 1.1624 | 1.1557 | 0.0076611 | 28.355 | 0.60166 |  |
+| uart_loopback (N=20000) | icarus | measured | 0.0071859 | 0.0039598 | 0.49001 | 0.48605 | 0.003134 | 7.3789 | 1.4306 |  |
+| uart_loopback (N=20000) | verilator | measured | 8.1104 | 0.001793 | 0.11329 | 0.1115 | 0.0020895 | 3.6953 | 6.2361 |  |
+| uart_loopback (N=20000) | icarus_devel | measured | 0.005488 | 0.0038619 | 0.32013 | 0.31627 | 0.00108 | 7.6992 | 2.1985 |  |
+| bus_fabric (N=150000) | latest | measured | — | 0.0072708 | 1.5386 | 1.5314 | 0.012059 | 37.941 | — |  |
+| bus_fabric (N=150000) | baseline | measured | — | 0.0065969 | 3.3768 | 3.3702 | 0.024071 | 28.379 | 0.45438 |  |
+| bus_fabric (N=150000) | icarus | measured | 0.0092411 | 0.0045432 | 1.0421 | 1.0376 | 0.0034311 | 7.4375 | 1.4759 |  |
+| bus_fabric (N=150000) | verilator | measured | 8.1237 | 0.0018137 | 0.12597 | 0.12416 | 0.0017348 | 3.7227 | 12.334 |  |
+| bus_fabric (N=150000) | icarus_devel | measured | 0.0082352 | 0.0040329 | 0.84629 | 0.84226 | 0.0051995 | 7.7734 | 1.8182 |  |
+| hierarchy_fanout (N=100000) | latest | measured | — | 0.01461 | 8.5177 | 8.5031 | 0.06236 | 43.617 | — |  |
+| hierarchy_fanout (N=100000) | baseline | measured | — | 0.013304 | 20.397 | 20.384 | 0.31404 | 36.242 | 0.41715 |  |
+| hierarchy_fanout (N=100000) | icarus | measured | 0.014963 | 0.013522 | 31.371 | 31.357 | 0.086165 | 8.2773 | 0.27117 |  |
+| hierarchy_fanout (N=100000) | verilator | measured | 8.1703 | 0.0018112 | 0.063921 | 0.06211 | 0.00018221 | 3.6953 | 136.9 |  |
+| hierarchy_fanout (N=100000) | icarus_devel | measured | 0.013471 | 0.012935 | 9.7863 | 9.7733 | 0.067381 | 8.6211 | 0.87003 |  |
+| event_fanout (N=50000) | latest | measured | — | 0.017583 | 3.5267 | 3.5091 | 0.027255 | 44.004 | — |  |
+| event_fanout (N=50000) | baseline | measured | — | 0.016946 | 5.1332 | 5.1163 | 0.017492 | 42.371 | 0.68586 |  |
+| event_fanout (N=50000) | icarus | measured | 0.015449 | 0.011555 | 4.3383 | 4.3267 | 0.016202 | 9.0156 | 0.81103 |  |
+| event_fanout (N=50000) | verilator | measured | 9.0003 | 0.0018655 | 0.092564 | 0.090699 | 0.00080761 | 3.75 | 38.689 |  |
+| event_fanout (N=50000) | icarus_devel | measured | 0.015555 | 0.011114 | 3.4645 | 3.4534 | 0.0094664 | 9.3203 | 1.0161 |  |
+| word_boundary (N=4000000) | latest | measured | — | 0.0064718 | 6.4797 | 6.4732 | 0.040046 | 37.664 | — |  |
+| word_boundary (N=4000000) | baseline | measured | — | 0.0054259 | 13.809 | 13.803 | 0.073392 | 28.105 | 0.46897 |  |
+| word_boundary (N=4000000) | icarus | measured | 0.0072818 | 0.0038846 | 28.527 | 28.523 | 0.041572 | 7.2656 | 0.22695 |  |
+| word_boundary (N=4000000) | verilator | measured | 6.9862 | 0.0017232 | 0.076048 | 0.074325 | 0.00013855 | 3.707 | 87.093 |  |
+| word_boundary (N=4000000) | icarus_devel | measured | 0.0052946 | 0.0036706 | 8.9805 | 8.9769 | 0.030956 | 7.6367 | 0.7211 |  |
+| wide_divide (N=80000) | latest | measured | — | 0.0061496 | 0.18837 | 0.18223 | 0.000773 | 37.75 | — |  |
+| wide_divide (N=80000) | baseline | measured | — | 0.0056649 | 1.5536 | 1.548 | 0.011103 | 28.395 | 0.11772 |  |
+| wide_divide (N=80000) | icarus | measured | 0.0070837 | 0.0039513 | 1.2754 | 1.2714 | 0.0032387 | 7.25 | 0.14332 |  |
+| wide_divide (N=80000) | verilator | measured | 7.221 | 0.0018077 | 0.012706 | 0.010898 | 4.9497e-05 | 3.7031 | 16.721 | short incremental time; sensitive to timing noise |
+| wide_divide (N=80000) | icarus_devel | measured | 0.0053638 | 0.0036654 | 0.79755 | 0.79388 | 0.00070741 | 7.707 | 0.22954 |  |
+| packed_slice (N=1500000) | latest | measured | — | 0.0064254 | 2.5393 | 2.5329 | 0.0098784 | 37.762 | — |  |
+| packed_slice (N=1500000) | baseline | measured | — | 0.0058073 | 7.7554 | 7.7496 | 0.030802 | 28.359 | 0.32684 |  |
+| packed_slice (N=1500000) | icarus | measured | 0.0067911 | 0.0038416 | 11.147 | 11.144 | 0.32035 | 7.2773 | 0.22729 |  |
+| packed_slice (N=1500000) | verilator | measured | 7.1275 | 0.0018065 | 0.1043 | 0.10249 | 0.00035783 | 3.707 | 24.712 |  |
+| packed_slice (N=1500000) | icarus_devel | measured | 0.0055337 | 0.0037018 | 3.7482 | 3.7445 | 0.0048941 | 7.6406 | 0.67643 |  |
+| memory_scatter (N=5000000) | latest | measured | — | 0.059838 | 3.4322 | 3.3723 | 0.013046 | 45.75 | — |  |
+| memory_scatter (N=5000000) | baseline | measured | — | 0.071004 | 8.0535 | 7.9825 | 0.021989 | 42.367 | 0.42247 |  |
+| memory_scatter (N=5000000) | icarus | measured | 0.00568 | 0.034069 | 15.961 | 15.927 | 0.0090233 | 7.7969 | 0.21174 |  |
+| memory_scatter (N=5000000) | verilator | measured | 7.291 | 0.0019417 | 0.018405 | 0.016463 | 8.322e-05 | 3.8398 | 204.84 | short incremental time; sensitive to timing noise |
+| memory_scatter (N=5000000) | icarus_devel | measured | 0.0056344 | 0.018558 | 7.4769 | 7.4584 | 0.0053314 | 8.1523 | 0.45215 |  |
+| clock_domains (N=20000) | latest | measured | — | 0.0060902 | 0.20493 | 0.19884 | 0.0040999 | 37.613 | — |  |
+| clock_domains (N=20000) | baseline | measured | — | 0.0055288 | 0.3666 | 0.36107 | 0.0038904 | 28.398 | 0.55069 |  |
+| clock_domains (N=20000) | icarus | measured | 0.0067793 | 0.0038465 | 0.15736 | 0.15351 | 0.00071914 | 7.3125 | 1.2953 |  |
+| clock_domains (N=20000) | verilator | measured | 8.3423 | 0.0018167 | 0.10329 | 0.10147 | 0.00040736 | 3.6953 | 1.9596 |  |
+| clock_domains (N=20000) | icarus_devel | measured | 0.0054101 | 0.0038094 | 0.11404 | 0.11023 | 0.00066638 | 7.7344 | 1.8038 |  |
+| fourstate_arith (N=100000) | latest | measured | — | 0.0063384 | 0.15675 | 0.15041 | 0.00096162 | 37.887 | — |  |
+| fourstate_arith (N=100000) | baseline | measured | — | 0.0058235 | 0.24942 | 0.2436 | 0.0017424 | 28.387 | 0.61746 |  |
+| fourstate_arith (N=100000) | icarus | measured | 0.0077399 | 0.0037725 | 0.32996 | 0.32619 | 0.0017344 | 7.2539 | 0.46112 |  |
 | fourstate_arith (N=100000) | verilator | unsupported | — | — | — | — | — | — | — | X/Z observations require four-state semantics; excluded before execution |
-| fourstate_arith (N=100000) | icarus_devel | measured | 0.0043996 | 0.0030009 | 0.16567 | 0.16267 | 0.0039103 | 7.6992 | 0.51763 |  |
-| resolved_bus (N=50000) | latest | measured | — | 0.0059806 | 0.14238 | 0.1364 | 0.00094057 | 37.074 | — |  |
-| resolved_bus (N=50000) | baseline | measured | — | 0.0054907 | 0.28375 | 0.27826 | 0.0016166 | 28.398 | 0.49019 |  |
-| resolved_bus (N=50000) | icarus | measured | 0.0061947 | 0.0031792 | 0.37146 | 0.36828 | 0.0028447 | 7.4023 | 0.37038 |  |
+| fourstate_arith (N=100000) | icarus_devel | measured | 0.0053708 | 0.0035434 | 0.27217 | 0.26863 | 0.00095271 | 7.6016 | 0.55992 |  |
+| resolved_bus (N=50000) | latest | measured | — | 0.0063968 | 0.24574 | 0.23934 | 0.0072067 | 37.746 | — |  |
+| resolved_bus (N=50000) | baseline | measured | — | 0.005843 | 0.53236 | 0.52652 | 0.0038741 | 28.379 | 0.45457 |  |
+| resolved_bus (N=50000) | icarus | measured | 0.0076845 | 0.0040279 | 0.62641 | 0.62238 | 0.00093947 | 7.3203 | 0.38456 |  |
 | resolved_bus (N=50000) | verilator | unsupported | — | — | — | — | — | — | — | X/Z observations require four-state semantics; excluded before execution |
-| resolved_bus (N=50000) | icarus_devel | measured | 0.0056553 | 0.0030637 | 0.29581 | 0.29275 | 0.0025281 | 7.7695 | 0.46593 |  |
+| resolved_bus (N=50000) | icarus_devel | measured | 0.005886 | 0.0039278 | 0.50712 | 0.50319 | 0.0015708 | 7.7383 | 0.47565 |  |
 
 Fixed comparison sets (all members required):
 
-- **regression-common**: 0.52505; 12/12; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith
-- **regression-fourstate**: 0.53483; 1/1; fourstate_mix
-- **icarus-common**: 0.39657; 12/12; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith
-- **icarus-fourstate**: 0.28248; 1/1; fourstate_mix
-- **verilator-common**: 36.783; 12/12; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith
-- **expanded-regression-common**: 0.47428; 22/22; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains
-- **expanded-regression-fourstate**: 0.54832; 3/3; fourstate_mix, fourstate_arith, resolved_bus
-- **expanded-icarus-common**: 0.40274; 22/22; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains
-- **expanded-icarus-fourstate**: 0.3568; 3/3; fourstate_mix, fourstate_arith, resolved_bus
-- **expanded-verilator-common**: 30.764; 22/22; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains
-- **daily-overall-icarus14**: 0.71627; 25/25; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fourstate_mix, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains, fourstate_arith, resolved_bus
+- **regression-common**: 0.48736; 12/12; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith
+- **regression-fourstate**: 0.46587; 1/1; fourstate_mix
+- **icarus-common**: 0.44189; 12/12; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith
+- **icarus-fourstate**: 0.30613; 1/1; fourstate_mix
+- **verilator-common**: 29.705; 12/12; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith
+- **expanded-regression-common**: 0.45632; 22/22; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains
+- **expanded-regression-fourstate**: 0.50757; 3/3; fourstate_mix, fourstate_arith, resolved_bus
+- **expanded-icarus-common**: 0.46411; 22/22; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains
+- **expanded-icarus-fourstate**: 0.37864; 3/3; fourstate_mix, fourstate_arith, resolved_bus
+- **expanded-verilator-common**: 26.458; 22/22; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains
+- **daily-overall-icarus14**: 0.75796; 25/25; casez_struct, comb_chain, dyn_queue, fork_join, func_call, gate_udp, mem_rw, nba_burst, nba_shift, proc_wait, string_fmt, wide_arith, fourstate_mix, fifo_stream, uart_loopback, bus_fabric, hierarchy_fanout, event_fanout, word_boundary, wide_divide, packed_slice, memory_scatter, clock_domains, fourstate_arith, resolved_bus
 ## Latest weekly attempt
 
 [JSON](latest-weekly.json)
@@ -637,7 +637,7 @@ Runs, including failures:
 - [actions-47750726809-1](runs/actions-47750726809-1.json): complete — `fe2d808db8f6`
 ### `3d4202a18fc49303`
 
-5 runs; 2026-12-06T02:58:55.157986+00:00 → 2026-12-24T01:24:30.518540+00:00
+6 runs; 2026-12-06T02:58:55.157986+00:00 → 2026-12-28T00:57:48.121593+00:00
 
 Definition: `daily-v4-icarus14`; case count: **25**
 
@@ -665,6 +665,7 @@ Definition: `daily-v4-icarus14`; case count: **25**
 
 Runs, including failures:
 
+- [actions-52191080777-1](runs/actions-52191080777-1.json): complete — `fee7aa44685e`
 - [actions-51472264890-1](runs/actions-51472264890-1.json): complete — `1a0fe8abd877`
 - [actions-50551174471-1](runs/actions-50551174471-1.json): complete — `18b858aad742`
 - [actions-50184990713-1](runs/actions-50184990713-1.json): complete — `795504b5c558`
