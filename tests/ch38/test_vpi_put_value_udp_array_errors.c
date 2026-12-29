@@ -43,7 +43,7 @@ static PLI_INT32 udp_error_calltf(PLI_BYTE8 *user_data)
     at.low = 3;
     vpi_put_value(udp, &val, &at, vpiTransportDelay);
     vpi_printf((PLI_BYTE8 *)"a delay mode other than vpiNoDelay reports an error: %d\n",
-               vpi_chk_error(NULL) != 0);
+               vpi_chk_error(NULL) >= vpiError);
     return 0;
 }
 

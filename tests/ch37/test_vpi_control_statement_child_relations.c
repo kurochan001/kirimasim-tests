@@ -48,7 +48,7 @@ static PLI_INT32 children(PLI_BYTE8 *data)
         case vpiIfElse:
             ok[8] = has(h, vpiCondition) && has(h, vpiStmt) && has(h, vpiElseStmt); break;
         case vpiExpectStmt:
-            ok[9] = has(h, vpiProperty) && has(h, vpiStmt) && has(h, vpiElseStmt); break;
+            ok[9] = has(h, vpiPropertySpec) && has(h, vpiStmt) && has(h, vpiElseStmt); break;
         case vpiFor:
             ok[10] = has(h, vpiCondition) && has(h, vpiStmt)
                 && count(h, vpiForInitStmt) == 1 && count(h, vpiForIncStmt) == 1; break;

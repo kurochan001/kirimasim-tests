@@ -27,7 +27,7 @@
 
 `timescale 1ns/1ns
 
-module test_vpi_put_delays_layout_flags (
+module layout_paths (
   input logic a,
   input logic b,
   output logic y
@@ -38,6 +38,12 @@ module test_vpi_put_delays_layout_flags (
     (a => y) = (4, 6);
     (b => y) = (8, 10);
   endspecify
+endmodule
+
+module test_vpi_put_delays_layout_flags;
+  logic a = 0, b = 1;
+  wire y;
+  layout_paths dut(a, b, y);
 
   initial begin
     #1 $vt_put;

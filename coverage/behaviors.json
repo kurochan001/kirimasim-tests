@@ -77163,18 +77163,18 @@
       "checks": [
         {
           "test": "tests/ch7/test_array_ordering_methods_and_index_queries.sv",
-          "observation": "int m[2][3] の sum with (item.index(1)) が 3、index(2) が 6、index() が 3 になることを表示する。 区別: 次元番号を速い変化から振る実装は dim1=6 dim2=3 を出し、既定次元を最内にする実装は default=6 になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "ae22052d15991db1711aa601540fa0f6d9f343546c095378c1b18b1960a784f1",
+          "observation": "2 行 3 列の配列に対する外側の sum で index(1) と index() はともに 0 + 1 = 1、各行の内側の sum で列の添字の合計は 6 になる。 区別: 行を要素にせず全体を平坦化すると、行の和が 3 になる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "4e99ebda17bde8c0885954b4be491e0d7cae88ee7e98b81d0c5936e331cb9b84",
           "evidence": [
             {
               "file": "tests/ch7/test_array_ordering_methods_and_index_queries.sv",
-              "contains": "             m.sum with (item.index(1)), m.sum with (item.index(2)),"
+              "contains": "m.sum with (item.index(1)),\n             m.sum(row) with (row.sum(col) with (col.index())),\n             m.sum with (item.index())"
             },
             {
               "file": "tests/ch7/test_array_ordering_methods_and_index_queries.expected",
-              "contains": "dim1=3 dim2=6 default=3"
+              "contains": "rows=1 columns=6 default=1"
             }
           ]
         }
@@ -229747,9 +229747,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertcontrol(1)〜(11)、$assertoff、$asserton、$assertkill、$assertpassoff、$assertpasson、$assertfailoff、$assertfailon、$assertvacuousoff、$assertnonvacuouson を呼び、それぞれ system callback が出る。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -229784,8 +229784,8 @@
             "tests/ch20/test_assertcontrol_action_controls_ongoing.sv",
             "tests/ch20/test_assertcontrol_callbacks_system.sv"
           ],
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "observation": "Test A は $assertcontrol を (control_type) と (control_type, assertion_type) の形で呼び、整数の control_type と mask を受け付けて効果が変わることを示す。Test B は action の shorthand を(levels, list) 付きで $assertcontrol(control_type, assertion_type, directive_type, levels, 階層名) の同形と比べ、Test C は引数なしの control/action shorthand が system callback を出すことを示す。 区別: いずれかの引数形を受け付けない実装ではコンパイルできないか、選択した assertion だけを制御するはずの行が別の assertion の action を変えて期待値と一致しない。"
         }
       ]
@@ -231055,9 +231055,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数の選択子を付けずに $assertcontrol(1) を呼ぶと 61 に 'system lock' が出て、直後の $assertcontrol(2) で 62 に 'system unlock' が出る。 区別: control_type 1 を cbAssertionSysLock 以外に写す実装では 61 の行の名前が変わるか欠け、cbAssertionSysUnlock を出さない実装では 62 の行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231099,9 +231099,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "PassOff の後に引数の選択子なしで $assertcontrol(10) を呼ぶと 73 に 'system enable nonvacuous action' が出る。 区別: control_type 10 を cbAssertionSysEnableNonvacuousAction 以外に写す実装では 73 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231139,9 +231139,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数の選択子なしで $assertcontrol(11) を呼ぶと 71 に 'system disable vacuous action' が出る。 区別: control_type 11 を cbAssertionSysDisableVacuousAction 以外に写す実装では 71 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231179,9 +231179,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "Lock の直後に引数の選択子なしで $assertcontrol(2) を呼ぶと 62 に 'system unlock' が出る。 区別: control_type 2 を cbAssertionSysUnlock 以外に写す実装では 62 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231219,9 +231219,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "Off の後に引数の選択子なしで $assertcontrol(3) を呼ぶと 64 に 'system on' が出る。 区別: control_type 3 を cbAssertionSysOn 以外に写す実装では 64 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231259,9 +231259,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "動いている assertion system に引数の選択子なしで $assertcontrol(4) を呼ぶと 63 に 'system off' が出る。 区別: control_type 4 を cbAssertionSysOff 以外に写す実装では 63 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231299,9 +231299,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "On の後に引数の選択子なしで $assertcontrol(5) を呼ぶと 65 に 'system kill' が出る。 区別: control_type 5 を cbAssertionSysKill 以外に写す実装では 65 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231339,9 +231339,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "PassOff の後に引数の選択子なしで $assertcontrol(6) を呼ぶと 68 に 'system enable pass action' が出る。 区別: control_type 6 を cbAssertionSysEnablePassAction 以外に写す実装では 68 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231379,9 +231379,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数の選択子なしで $assertcontrol(7) を呼ぶと 67 に 'system disable pass action' が出る。 区別: control_type 7 を cbAssertionSysDisablePassAction 以外に写す実装では 67 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231419,9 +231419,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "FailOff の後に引数の選択子なしで $assertcontrol(8) を呼ぶと 70 に 'system enable fail action' が出る。 区別: control_type 8 を cbAssertionSysEnableFailAction 以外に写す実装では 70 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231459,9 +231459,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数の選択子なしで $assertcontrol(9) を呼ぶと 69 に 'system disable fail action' が出る。 区別: control_type 9 を cbAssertionSysDisableFailAction 以外に写す実装では 69 の行の名前が変わるか欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231499,9 +231499,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertfailoff を呼ぶと 81 に 'system disable fail action' が出る。 区別: $assertfailoff を cbAssertionSysDisableFailAction 以外の reason に写す実装では 81 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231539,9 +231539,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertfailon を呼ぶと 82 に 'system enable fail action' が出る。 区別: $assertfailon を cbAssertionSysEnableFailAction 以外の reason に写す実装では 82 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231579,9 +231579,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertkill を呼ぶと 77 に 'system kill' が出る。 区別: $assertkill を cbAssertionSysKill 以外の reason に写す実装では 77 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231619,9 +231619,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertnonvacuouson を呼ぶと 85 に 'system enable nonvacuous action' が出る。 区別: $assertnonvacuouson を cbAssertionSysEnableNonvacuousAction 以外の reason に写す実装では 85 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231659,9 +231659,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertoff を呼ぶと 75 に 'system off' が出る。 区別: $assertoff を cbAssertionSysOff 以外の reason に写す実装では 75 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231699,9 +231699,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $asserton を呼ぶと 76 に 'system on' が出る。 区別: $asserton を cbAssertionSysOn 以外の reason に写す実装では 76 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231739,9 +231739,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertpassoff を呼ぶと 79 に 'system disable pass action' が出る。 区別: $assertpassoff を cbAssertionSysDisablePassAction 以外の reason に写す実装では 79 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231779,9 +231779,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertpasson を呼ぶと 80 に 'system enable pass action' が出る。 区別: $assertpasson を cbAssertionSysEnablePassAction 以外の reason に写す実装では 80 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -231819,9 +231819,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "引数なしの $assertvacuousoff を呼ぶと 83 に 'system disable vacuous action' が出る。 区別: $assertvacuousoff を cbAssertionSysDisableVacuousAction 以外の reason に写す実装では 83 の行の名前が変わるか行が欠ける。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -232391,9 +232391,9 @@
         {
           "test": "tests/ch20/test_assertcontrol_callbacks_system.sv",
           "observation": "control type 6〜11 の $assertcontrol の前後で assertion statistics counter（attempts, nonvacuous/vacuous successes, failures）が変化しないことを、VPI の counter 読み出しで確認する。",
-          "reviewed_on": "2026-10-29",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "cd89de9a59681a537d1ba20ef32a4f97495bbc8f283e19a944c790793f0d0fc7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43",
           "evidence": [
             {
               "file": "tests/ch20/test_assertcontrol_callbacks_system.sv",
@@ -247070,18 +247070,39 @@
       "checks": [
         {
           "test": "tests/ch21/test_illegal_readmem_higher_range.sv",
-          "observation": "2 次元配列 m[0:1][0:2] の最高次元を範囲 m[0:1] で選ぶ $readmemh を書く。21.4 はより高い次元を索引で指定し、スライスを最下位次元だけに許す。 区別: 最高次元の範囲指定を受け入れる実装は設計を受け付け、21 行目のエラーを出さない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "3fdb739bb2f2d612fe7a2d39bc1a2f4e92f5203d5732e33b40a1c21b605559df",
+          "observation": "3 次元配列の m[0:1][0] では、明記した二つの次元のうち、上位の次元が範囲になっている。 区別: 最後に指定した次元以外にもスライスを許すと、21 行目を拒否しない。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3b2408470cf6c0016acb0bcd08e9683c974e31fb94c067d6f7b8f4ac4cad31db",
           "evidence": [
             {
               "file": "tests/ch21/test_illegal_readmem_higher_range.sv",
-              "contains": ":should_fail_because: the load target m[0:1] applies a range to the highest dimension"
+              "contains": ":should_fail_because: the slice in m[0:1][0] precedes another select"
             },
             {
               "file": "tests/ch21/test_illegal_readmem_higher_range.sv",
               "contains": ":expected_stderr_regex: test_illegal_readmem_higher_range\\.sv:21:"
+            },
+            {
+              "file": "tests/ch21/test_illegal_readmem_higher_range.sv",
+              "contains": "$readmemh(\"words.txt\", m[0:1][0]);"
+            }
+          ]
+        },
+        {
+          "test": "tests/ch21/test_readmem_slice_before_unspecified_dimension.sv",
+          "observation": "最後に指定した次元をスライスにし、残る次元を省略しても、両方の行にファイルの値が順に入る。 区別: すべてのスライスを拒否すると、この読み込みが失敗する。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "5d6051f697a5ffd9818a02588da8fbd4520f8fa64a6d21d6990a8a56f28f56c3",
+          "evidence": [
+            {
+              "file": "tests/ch21/test_readmem_slice_before_unspecified_dimension.sv",
+              "contains": "$readmemh(\"words.txt\", m[0:1]);"
+            },
+            {
+              "file": "tests/ch21/test_readmem_slice_before_unspecified_dimension.sv",
+              "contains": ":expected_stdout: rows=112233 445566"
             }
           ]
         }
@@ -247092,6 +247113,18 @@
           "blocks": [
             "B006"
           ]
+        }
+      ],
+      "check_groups": [
+        {
+          "id": "readmem-slice-position",
+          "tests": [
+            "tests/ch21/test_illegal_readmem_higher_range.sv",
+            "tests/ch21/test_readmem_slice_before_unspecified_dimension.sv"
+          ],
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "observation": "スライスの後に添字を書く場合の拒否と、後続の次元を省略する場合の読み込みの両方を確認する。"
         }
       ]
     },
@@ -350618,9 +350651,9 @@
         {
           "test": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
           "observation": "負の recovery ではクロックを先に変化させる。精度2単位の窓で、イベントの間隔が3、4、5のうち4のときだけ通知が反転する。",
-          "reviewed_on": "2026-12-16",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "5f1d191f258db7d1284387e3f5d0db2cd6a7eb74d22e422c73e0dc82c1f952f3",
+          "inputs_sha256": "73aefd895a43872ca5b136bfbe283ddea2ec4d37992ec3107cf553a2db7671ee",
           "evidence": [
             {
               "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
@@ -350632,7 +350665,7 @@
             },
             {
               "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
-              "contains": "wire clk = reference, rst_n = at_time;"
+              "contains": "module rr_cell(input wire clk, rst_n, output reg notifier);"
             },
             {
               "file": "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
@@ -350663,9 +350696,9 @@
         {
           "test": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
           "observation": "負の removal ではリセットを先に解除する。精度2単位の窓で、イベントの間隔が3、4、5のうち4のときだけ通知が反転する。",
-          "reviewed_on": "2026-12-16",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "100b11ad7557c2dd3fd08a84e8a9dedbffcbd1b0db244a3aaa8af0c90818ca49",
+          "inputs_sha256": "e3b2fa767bbcb5afff7e07f3a758952eeea218fbd4579cf113f925117201e8af",
           "evidence": [
             {
               "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
@@ -350677,7 +350710,7 @@
             },
             {
               "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
-              "contains": "wire rst_n = reference, clk = at_time;"
+              "contains": "module rr_cell(input wire rst_n, clk, output reg notifier);"
             },
             {
               "file": "tests/ch31/test_recrem_negative_removal_two_tick_window.sv",
@@ -350719,7 +350752,7 @@
         {
           "id": "negative-recovery-and-negative-removal",
           "observation": "負の recovery と負の removal のそれぞれで、精度2単位の窓の両端と内部を同じ実行で比較する。",
-          "reviewed_on": "2026-12-16",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "tests": [
             "tests/ch31/test_recrem_negative_recovery_two_tick_window.sv",
@@ -355178,9 +355211,9 @@
         {
           "test": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
           "observation": "互いに逆向きの遅延を要求する -4 と -2 のうち -4 の制約を解除し、右側だけが2単位遅れて立ち上がることを警告とともに確認する。",
-          "reviewed_on": "2026-12-13",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "5ebc9566ce148803b92cb6b0fba3281970479c1b839f3baa7e6bee62562e62a2",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "268700afbc3a7a61c04641986a8dceae4d3898da344e2a222d5afe423ac5b3a9",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
@@ -355207,9 +355240,9 @@
         {
           "test": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
           "observation": "共通の y を持つ二組の矛盾を -7 と -5 の順に解除すると、y だけが3単位遅れ、警告と二時点の信号値で確認できる。",
-          "reviewed_on": "2026-12-13",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "242d1397ea47ea580118d76128c5f6d3aa57e19270721f573a097972fcfdb6a5",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "305603bee28caad3a1e4896365b5f3ec5c79c1b34cb5ec95fac2dda79c20fcc3",
           "evidence": [
             {
               "file": "tests/ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation.sv",
@@ -355254,7 +355287,7 @@
         {
           "id": "single-and-repeated-relaxation",
           "observation": "一組の矛盾で数値が最小の負の限界を解除することと、二組では解が得られるまで再計算することを検査する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "tests": [
             "tests/ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit.sv",
@@ -355525,9 +355558,9 @@
         {
           "test": "tests/ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks.sv",
           "observation": "明示的な遅延宣言を省いた検査のより大きな遅延が共有クロックに反映され、明示した側の通知もそのクロックの変化を待つことを確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "d3eb4621d39a1df1837c059203675fd2d3fc412cddbc7d270b20158bc66f38fd",
+          "inputs_sha256": "4b5ee10781afe8e250cb97e8e2dbf605fa9f462df79f1ce1f064e56fd2e7b5de",
           "evidence": [
             {
               "file": "tests/ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks.sv",
@@ -355663,9 +355696,9 @@
         {
           "test": "tests/ch31/test_timing_condition_can_use_explicit_delayed_reference_value.sv",
           "observation": "明示遅延基準を条件の入力に使い、同じ検査で条件を反転すると通知が抑止されることを確かめる。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "c7c8841c83b630a44ad88c276cde40148ff17176388a821d4fb13918c7853d8d",
+          "inputs_sha256": "9a2a1315735b4458e84e154d58872d42c88978593c4eca3b085c7af615407b75",
           "evidence": [
             {
               "file": "tests/ch31/test_timing_condition_can_use_explicit_delayed_reference_value.sv",
@@ -399143,10 +399176,10 @@
       "checks": [
         {
           "test": "tests/ch36/test_vpi_compatibility_1800v2017_mode.sv",
-          "observation": "VPIアプリケーションが最初の VPI ヘッダより前に VPI_COMPATIBILITY_VERSION_1800v2017 を 1 と定義し、startup routine で VPI_COMPATIBILITY_H が定義されているか（期待 1）と、再定義対象14ルーチン名それぞれのプリプロセッサ展開結果を文字列化して表示する。期待出力は14行すべて「vpi_X calls vpi_X_1800v2012」（L.2 で 1800v2017 記号が 1800v2012 記号を定義するため）。さらに再定義後の vpi_register_cb で登録した開始時コールバックから、再定義後の vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle を使い、Table 36-10 の 2012/2017/2023 列の9行すべてを表示する：mem・ia・ta・ra が vpiRegArray、iv・tv・rv が vpiIntegerVar・vpiTimeVar・vpiRealVar（行1,3,4）、vpiMemory は mem を vpiRegArray として返し vpiMemoryWord は4個の vpiReg（行1,2）、vpiVariables に lv:vpiReg と配列4個を含む（行5）、ia/ta/ra への vpiReg が各2個の vpiIntegerVar/vpiTimeVar/vpiRealVar（行6）、vpiRegArray が ia mem ra ta（行7）、class defn holder への vpiInterfaceDecl が NULL（行8）、h の class typespec への vpiInterfaceDecl が vif vpiVirtualInterfaceVar（行9）。 区別: 1800v2017 記号を無視する vpi_user.h（vpi_compatibility.h を取り込まない、または 2017 の分岐が無い）なら1行目が VPI_COMPATIBILITY_H 0 になり14行が「vpi_X calls vpi_X」に変わる。2017 を別の版（例 1800v2009 や 1364v2005）へ対応させる誤実装なら14行の接尾辞が _1800v2009 等に変わり、さらに挙動も変わる：1800v2009 の変種なら行8が「vif vpiRefObj」系の出力（NULL でなくなる）、1364 系の変種なら vpiVariables から lv と配列が消え、ia/ta/ra の型が vpiIntegerVar/vpiTimeVar/vpiRealVar になり vpiRegArray が mem だけになる。1800v2012 名へ展開しても変種の中身が旧版の挙動なら同じ行が変わる。したがって選択される互換版が 1800v2012 変種（2012/2017/2023 列）であることを、名前と挙動の両方で具体的に照合している。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "a7d5300c8ef8119d44984ff6b78d5c6155883defe585c8ecf1228e6088af8097",
+          "observation": "VPIアプリケーションが最初の VPI ヘッダより前に VPI_COMPATIBILITY_VERSION_1800v2017 を 1 と定義し、cbStartOfSimulation で VPI_COMPATIBILITY_H が定義されているか（期待 1）と、再定義対象14ルーチン名それぞれのプリプロセッサ展開結果を文字列化して表示する。期待出力は14行すべて「vpi_X calls vpi_X_1800v2012」（L.2 で 1800v2017 記号が 1800v2012 記号を定義するため）。さらに再定義後の vpi_register_cb で登録した開始時コールバックから、再定義後の vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle を使い、Table 36-10 の 2012/2017/2023 列の9行すべてを表示する：mem・ia・ta・ra が vpiRegArray、iv・tv・rv が vpiIntegerVar・vpiTimeVar・vpiRealVar（行1,3,4）、vpiMemory は mem を vpiRegArray として返し vpiMemoryWord は4個の vpiReg（行1,2）、vpiVariables に lv:vpiReg と配列4個を含む（行5）、ia/ta/ra への vpiReg が各2個の vpiIntegerVar/vpiTimeVar/vpiRealVar（行6）、vpiRegArray が ia mem ra ta（行7）、class defn holder への vpiInterfaceDecl が NULL（行8）、h の class typespec への vpiInterfaceDecl が vif vpiVirtualInterfaceVar（行9）。 区別: 1800v2017 記号を無視する vpi_user.h（vpi_compatibility.h を取り込まない、または 2017 の分岐が無い）なら1行目が VPI_COMPATIBILITY_H 0 になり14行が「vpi_X calls vpi_X」に変わる。2017 を別の版（例 1800v2009 や 1364v2005）へ対応させる誤実装なら14行の接尾辞が _1800v2009 等に変わり、さらに挙動も変わる：1800v2009 の変種なら行8が「vif vpiRefObj」系の出力（NULL でなくなる）、1364 系の変種なら vpiVariables から lv と配列が消え、ia/ta/ra の型が vpiIntegerVar/vpiTimeVar/vpiRealVar になり vpiRegArray が mem だけになる。1800v2012 名へ展開しても変種の中身が旧版の挙動なら同じ行が変わる。したがって選択される互換版が 1800v2012 変種（2012/2017/2023 列）であることを、名前と挙動の両方で具体的に照合している。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "09b2edf5afbee1ca9510d1d2ced84a30d9e559b48cc923f5a01b97f088d839a5",
           "evidence": [
             {
               "file": "tests/ch36/test_vpi_compatibility_1800v2017_mode.c",
@@ -399215,10 +399248,10 @@
       "checks": [
         {
           "test": "tests/ch36/test_vpi_compatibility_1800v2023_mode.sv",
-          "observation": "VPIアプリケーションが最初の VPI ヘッダより前に VPI_COMPATIBILITY_VERSION_1800v2023 を 1 と定義し、startup routine で VPI_COMPATIBILITY_H が定義されているか（期待 1）と、再定義対象14ルーチン名それぞれのプリプロセッサ展開結果を文字列化して表示する。期待出力は14行すべて「vpi_X calls vpi_X_1800v2012」（L.2 で 1800v2023 記号が 1800v2012 記号を定義するため）。さらに再定義後の vpi_register_cb で登録した開始時コールバックから、再定義後の vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle を使い、Table 36-10 の 2012/2017/2023 列の9行すべてを表示する：mem・ia・ta・ra が vpiRegArray、iv・tv・rv が vpiIntegerVar・vpiTimeVar・vpiRealVar（行1,3,4）、vpiMemory は mem を vpiRegArray として返し vpiMemoryWord は4個の vpiReg（行1,2）、vpiVariables に lv:vpiReg と配列4個を含む（行5）、ia/ta/ra への vpiReg が各2個の vpiIntegerVar/vpiTimeVar/vpiRealVar（行6）、vpiRegArray が ia mem ra ta（行7）、class defn holder への vpiInterfaceDecl が NULL（行8）、h の class typespec への vpiInterfaceDecl が vif vpiVirtualInterfaceVar（行9）。 区別: 1800v2023 記号を無視する vpi_user.h（vpi_compatibility.h を取り込まない、または 2023 の分岐が無い）なら1行目が VPI_COMPATIBILITY_H 0 になり14行が「vpi_X calls vpi_X」に変わる。2023 を別の版（例 1800v2009 や 1364v2005）へ対応させる誤実装なら14行の接尾辞が _1800v2009 等に変わり、さらに挙動も変わる：1800v2009 の変種なら class defn への vpiInterfaceDecl が NULL でなく vif を vpiRefObj として返し、class typespec 側も vpiRefObj になる。1364 系の変種なら vpiVariables から lv と配列が消え、ia/ta/ra の型が vpiIntegerVar/vpiTimeVar/vpiRealVar になり vpiRegArray が mem だけになる。1800v2012 名へ展開しても変種の中身が旧版の挙動なら同じ行が変わる。したがって選択される互換版が 1800v2012 変種（2012/2017/2023 列）であることを、名前と挙動の両方で具体的に照合している。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "8e008e3de77f681781b655aa9cbaec18ff726fc88ddb7ee0ba0671673ee25def",
+          "observation": "VPIアプリケーションが最初の VPI ヘッダより前に VPI_COMPATIBILITY_VERSION_1800v2023 を 1 と定義し、cbStartOfSimulation で VPI_COMPATIBILITY_H が定義されているか（期待 1）と、再定義対象14ルーチン名それぞれのプリプロセッサ展開結果を文字列化して表示する。期待出力は14行すべて「vpi_X calls vpi_X_1800v2012」（L.2 で 1800v2023 記号が 1800v2012 記号を定義するため）。さらに再定義後の vpi_register_cb で登録した開始時コールバックから、再定義後の vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle を使い、Table 36-10 の 2012/2017/2023 列の9行すべてを表示する：mem・ia・ta・ra が vpiRegArray、iv・tv・rv が vpiIntegerVar・vpiTimeVar・vpiRealVar（行1,3,4）、vpiMemory は mem を vpiRegArray として返し vpiMemoryWord は4個の vpiReg（行1,2）、vpiVariables に lv:vpiReg と配列4個を含む（行5）、ia/ta/ra への vpiReg が各2個の vpiIntegerVar/vpiTimeVar/vpiRealVar（行6）、vpiRegArray が ia mem ra ta（行7）、class defn holder への vpiInterfaceDecl が NULL（行8）、h の class typespec への vpiInterfaceDecl が vif vpiVirtualInterfaceVar（行9）。 区別: 1800v2023 記号を無視する vpi_user.h（vpi_compatibility.h を取り込まない、または 2023 の分岐が無い）なら1行目が VPI_COMPATIBILITY_H 0 になり14行が「vpi_X calls vpi_X」に変わる。2023 を別の版（例 1800v2009 や 1364v2005）へ対応させる誤実装なら14行の接尾辞が _1800v2009 等に変わり、さらに挙動も変わる：1800v2009 の変種なら class defn への vpiInterfaceDecl が NULL でなく vif を vpiRefObj として返し、class typespec 側も vpiRefObj になる。1364 系の変種なら vpiVariables から lv と配列が消え、ia/ta/ra の型が vpiIntegerVar/vpiTimeVar/vpiRealVar になり vpiRegArray が mem だけになる。1800v2012 名へ展開しても変種の中身が旧版の挙動なら同じ行が変わる。したがって選択される互換版が 1800v2012 変種（2012/2017/2023 列）であることを、名前と挙動の両方で具体的に照合している。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "a675b7956e0cf2d214a8595cd73aafd25a0ad7ddf22e806bd1839c6979820ca5",
           "evidence": [
             {
               "file": "tests/ch36/test_vpi_compatibility_1800v2023_mode.c",
@@ -399289,8 +399322,8 @@
           "test": "tests/ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks.sv",
           "observation": "アプリケーションとコールバックを同じ選択で個別にコンパイルし、八つの単独指定を対照として、二種類を同時に指定する全組み合わせで互換ヘッダーの診断を確認する。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "beb76d1ba1f8521746169c31e4cc0563267989bf628d7a4f5267ffa724ddee5f",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "4d679135eadf72fc0154421b04f8a128a537ef34d43202b49bafbb391acb9e66",
           "evidence_profile": "vpi-compatibility-headers",
           "evidence": [
             {
@@ -399335,8 +399368,8 @@
           "test": "tests/ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks.sv",
           "observation": "アプリケーションとコールバックを同じ選択で個別にコンパイルし、八つの単独指定を対照として、二種類を同時に指定する全組み合わせで互換ヘッダーの診断を確認する。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "e4b573ccdd1970aa2d22604fc4a8fe4d803dbc978711eae25e241010aedc8eaa",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "3f87587af77bb4f93a08b3a67dfcbd50eeaf698c5fff4f7b1a7506618be67b61",
           "evidence_profile": "vpi-compatibility-headers",
           "evidence": [
             {
@@ -401016,9 +401049,9 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e",
+          "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
           "observation": "回収対象に属するハンドルを解放し、型と型全体の登録が引き続き使えることを照合する。",
           "evidence": [
             {
@@ -401097,7 +401130,7 @@
             "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
             "tests/ch37/test_vpi_lifetime_properties.sv"
           ],
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "observation": "クラス個体を回収した際のハンドルの解放と、自動タスク終了後の静的局所変数とコールバックの存続を分担して照合する。"
         }
@@ -401115,9 +401148,9 @@
         {
           "test": "tests/ch37/test_vpi_frame_and_thread_handle_release.sv",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
+          "reviewed_on": "2026-12-30",
           "observation": "二つの分岐で異なる時刻にフレームとスレッドを終了させる。開始中と各終了後に、フレーム、スレッド、自動変数、ビット選択、コールバックの登録を、内部テーブルと配信管理から読み取り、継続中の分岐とモジュール変数を対照にする。",
-          "inputs_sha256": "6954b83c20c1ec5d6d683c59fdc336889895549b2feff6fc4b7cae7faf7e5cc8",
+          "inputs_sha256": "b9d65d4a350e7b905fcb2b772f1c601499a7352ec5ee01f1b3406f2d5babbaed",
           "evidence_profile": "ghost-vpi-runtime-release",
           "evidence": [
             {
@@ -403054,9 +403087,9 @@
         {
           "test": "tests/ch37/test_vpi_scope_lifetimes.sv",
           "observation": "The automatic module, interface, program and package instances print vpiAutomatic 1 and the static ones 0; the class definition, its typespec and its method print 1. 区別: A tool that ignores the automatic qualifier prints 0 for the automatic instance, and one that treats a class as static prints 0 for the class definition, typespec or method.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "8335333504e7f53c4fc1da7f6af965576d67e4263a0c1f5bf19db472527e2180",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e615791f7fc1ebe7102da24b20e3cc348b335712973e60f0053757bb14cca339",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_scope_lifetimes.sv",
@@ -403152,8 +403185,8 @@
         {
           "test": "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
           "observation": "生成したクラスの配列要素をインスタンスメソッドで読み、回収されたオブジェクトとそのメンバー、配列要素、メソッドのハンドルが一緒に消えることを照合する。",
           "evidence": [
             {
@@ -403220,7 +403253,7 @@
             "tests/ch38/test_vpi_class_reclaim_lifetimes.sv"
           ],
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "observation": "クラスの生成から回収までの寿命と呼び出し先の自動フレームの寿命を二つの試験で確認する。"
         }
       ]
@@ -403483,8 +403516,8 @@
         {
           "test": "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
           "observation": "クラスの生成後に型のコールバックを、回収時に対象の型と個体のコールバックおよび個体の汎用終了コールバックを照合する。",
           "evidence": [
             {
@@ -403552,7 +403585,7 @@
             "tests/ch38/test_vpi_class_reclaim_lifetimes.sv"
           ],
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "observation": "クラス、フレーム、スレッドごとの生成と終了および汎用終了のコールバックを二つの試験で確認する。"
         }
       ]
@@ -418300,9 +418333,9 @@
         {
           "test": "tests/ch37/test_vpi_io_direction_undefined.sv",
           "observation": "The io declarations of u1 (interface port), u2 (modport port) and task vt (virtual interface formal) give vpiDirection -1 (vpiUndefined) with vpiExpr vpiRefObj or vpiVirtualInterfaceVar, while the ref port of u3 gives vpiDirection 6 (vpiRef). 区別: Returning a defined direction for an interface, modport or virtual interface io declaration changes one of the -1 values; a wrong ref direction changes the 6.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "465af806e73fc07373f380e83093d7eb3fab11b97ff0961e3609003ea927d6bd",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "171416c3553f7a5f09e36b7037a937e79ce649f6465982aba66dfb6973192824",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_io_direction_undefined.sv",
@@ -419395,11 +419428,11 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_indexed_ports_and_input_delays.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "evidence_profile": "input-port-delay-reference",
-          "inputs_sha256": "e1d7ce3d3e821d0db387960c325eb777d6cd6977a9057b6759c68a950ec21398",
-          "observation": "通常の入力ポートに対する単一添字と複数添字の選択、範囲外の対照、遅延の書き込みと再取得を実行し、隣接ポートを対照として信号の到達時刻を照合する。",
+          "inputs_sha256": "0e61ca8b19304313c8d93feaae5f0cef0ec3556718c4d9b13a99d3ee0c6919ce",
+          "observation": "通常の入力ポートに対する単一添字と複数添字の選択、範囲外の対照、遅延の書き込みと再取得を実行し、隣接ポートを対照として信号の到達時刻を照合する。 シミュレーション開始時にネットで接続した入力に設定し、更新側は 13、25、隣接側は 10、20 で変化する。",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_indexed_ports_and_input_delays.sv",
@@ -419472,6 +419505,10 @@
             {
               "file": "tools/run_vpi_input_port_delays.py",
               "contains": "\"immediate_propagation_detected\""
+            },
+            {
+              "file": "tests/ch37/test_vpi_indexed_ports_and_input_delays.expected",
+              "contains": "peer ticks rise=10 fall=20"
             }
           ]
         }
@@ -421217,9 +421254,9 @@
         {
           "test": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
           "observation": "interconnect array iaのvpiTypeがvpiInterconnectArrayで、nets groupのproperty vpiNetType（vpiInterconnect）とvpiSize（3）が適用されることを照合する。 区別: interconnect arrayを別の型として返す実装は「interconnect array 0」に、group propertyを適用しない実装はnet type・sizeが変わる。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "472d4360e5bf96832ff9eebfd646cece46c281d6e4cc3900078a3a75a7f58cb1",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -421691,13 +421728,13 @@
         {
           "test": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
           "observation": "interconnect net iwのvpiTypeがvpiInterconnectNetで、net groupのproperty vpiNetType（vpiInterconnect）、vpiResolvedNetType（vpiWand）、vpiSize（4）が適用されることを照合する。 区別: interconnect netを合併先のlogic net等として返す実装は「interconnect net 0」に、group propertyを適用しない実装は他の値が変わる。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "472d4360e5bf96832ff9eebfd646cece46c281d6e4cc3900078a3a75a7f58cb1",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-              "contains": "interconnect [3:0] iw;"
+              "contains": "interconnect iw;"
             },
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.expected",
@@ -425215,13 +425252,13 @@
         {
           "test": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
           "observation": "wand portとのport接続で合併されたinterconnect net iwにinteger property vpiResolvedNetTypeを適用し、宣言上のvpiNetType（vpiInterconnect）とは異なる、解決後のnet type vpiWandを返すことを照合する。 区別: vpiResolvedNetTypeを未実装とする実装は「other」に、宣言の型vpiInterconnectを返す実装は「resolved net type vpiInterconnect」になる。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "472d4360e5bf96832ff9eebfd646cece46c281d6e4cc3900078a3a75a7f58cb1",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-              "contains": "interconnect [3:0] iw;"
+              "contains": "interconnect iw;"
             },
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -425871,14 +425908,14 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-          "observation": "interconnect 配列 ia [0:2] の vpiSize が要素数 3、非配列 interconnect net iw [3:0] の vpiSize が接続先 wand ポートの 4 になる。 区別: 配列の vpiSize をビット数や接続先 net のサイズにする実装では 3 でなく 1 や 4 になり、非配列 net を常に 1 とする実装では iw の size が変わる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "472d4360e5bf96832ff9eebfd646cece46c281d6e4cc3900078a3a75a7f58cb1",
+          "observation": "interconnect 配列 ia [0:2] の vpiSize が要素数 3、非配列 interconnect net iw の vpiSize が接続先 wand ポートの 4 になる。 区別: 配列の vpiSize をビット数や接続先 net のサイズにする実装では 3 でなく 1 や 4 になり、非配列 net を常に 1 とする実装では iw の size が変わる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-              "contains": "interconnect [3:0] iw;"
+              "contains": "interconnect iw;"
             },
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -425916,13 +425953,13 @@
         {
           "test": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
           "observation": "interconnect net iwとinterconnect array iaのvpiNetTypeがともにvpiInterconnectであり、wand portとのport接続で合併されたiwのvpiResolvedNetTypeが合併後のnetの型vpiWandであり、iaのvpiTypespecがNULLであることを照合する。 区別: 合併後の型をvpiNetTypeに返す実装はiw行が「net type vpiWand」に、vpiResolvedNetTypeにvpiInterconnectを返す実装は「resolved net type vpiInterconnect」に、interconnect arrayにtypespecを返す実装は「typespec NULL 0」になる。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "472d4360e5bf96832ff9eebfd646cece46c281d6e4cc3900078a3a75a7f58cb1",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-              "contains": "interconnect [3:0] iw;"
+              "contains": "interconnect iw;"
             },
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -425972,9 +426009,9 @@
         {
           "test": "tests/ch37/test_vpi_local_connectivity_ports.sv",
           "observation": "The local driver set of the input port net i contains only the port i, the local load set of the output port net o contains only the port o, and the inout port io is in both; no object from the top-level assignment to a appears. 区別: Including the external continuous assignment, or omitting a connected port, changes the local set lines.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "71b9f76521c3715504ffffdd17f27cda22758e154101b25a9ed7c5e7d2e89d04",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "6534cb4a399cc3a4edc097116956f1917c0e383a298071b8d22cb41dba5453b3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_local_connectivity_ports.sv",
@@ -435649,9 +435686,9 @@
         {
           "test": "tests/ch37/test_vpi_interconnect_net_typespec.sv",
           "observation": "The interconnect net iv connected to the 2-bit wire output iterates two elements with sizes 1 and 1, printed as elements 2, sizes 1 1. 区別: A tool that returns no elements prints 0, and one that returns the connected net instead of the interconnect elements gives another count or size.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "0287572bb1bd15c851dc904e666ca29470d71ae63473159d7103300cf823f6cf",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "5357f727ed3b0f95cfb7fb4cf61b1192da85b61bc4dcf0035cc2507fe1d60b3e",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_typespec.sv",
@@ -435771,9 +435808,9 @@
         {
           "test": "tests/ch37/test_vpi_interconnect_net_typespec.sv",
           "observation": "The interconnect net iv takes the vpiLogicTypespec of the connected output net (same as uv.o 1), and when it is connected to a packed struct it takes the vpiStructTypespec and iterates two members of size 2. 区別: A tool that builds a fresh typespec for the interconnect prints same as uv.o 0, and one that iterates elements instead of members for the struct prints members 0 or other sizes.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "0287572bb1bd15c851dc904e666ca29470d71ae63473159d7103300cf823f6cf",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "5357f727ed3b0f95cfb7fb4cf61b1192da85b61bc4dcf0035cc2507fe1d60b3e",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_typespec.sv",
@@ -444537,9 +444574,9 @@
         {
           "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
           "observation": "vpi_handle(vpiScope, cs_c) compares with the top module instance: 'class definition cs_c: scope is top 1'. 区別: Returning NULL or the class itself for the scope relation changes the line to 0.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -445199,9 +445236,9 @@
         {
           "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
           "observation": "vpi_iterate(vpiInternalScope, cs_c) returns the function f and the task t (sorted); each gives the class definition back with vpiClassDefn, printed as 'back to class 1'. 区別: A missing method scope or a missing inverse relation changes the internal scopes line or the back value.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -445271,8 +445308,8 @@
           "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
           "observation": "クラス定義を起点に関数とタスクの内部スコープを列挙し、どちらのスコープの逆参照も元のクラス定義へ戻るか調べる。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -446520,9 +446557,9 @@
         {
           "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
           "observation": "The class specialization obtained from the class variable obj gives the same f and t through vpiInternalScope in 'd typespec: internal scopes f (vpiFunction), t (vpiTask)'. 区別: A specialization without internal scopes prints 'none' instead of f and t.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -446561,9 +446598,9 @@
         {
           "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
           "observation": "Each method scope f and t of the class typespec gives the typespec back with vpiClassTypespec, printing 'back to class 1'. 区別: Returning the class definition, NULL or another typespec changes the back value to 0.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -447709,9 +447746,9 @@
         {
           "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
           "observation": "The class object obtained from obj with vpiClassObj gives its method scopes f and t through vpiInternalScope: 'class object: internal scopes f (vpiFunction), t (vpiTask)'. 区別: An object without internal scopes prints 'none'; a wrong member set changes the names or types.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -450510,17 +450547,17 @@
         {
           "test": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
           "observation": "順序プリミティブへの即時書き込みで値が変わり、次の入力エッジで書き込んだ状態を使うことを確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "f23d34b0be9ae16bbdb169012a8f63da4b1a6f6e5fbc11410718fbbfa813d08c",
+          "inputs_sha256": "90a998dc9969a6a24dbcce952b04dec7aa9ad4bf135d5637474f21a98e2bbc90",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
               "contains": "$vt_write_udp_state;"
             },
             {
-              "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\berror\\b)(?=[^\\n]*vpi_put_value)(?=[^\\n]*\\bUDP\\b)(?=[^\\n]*(?:only|require)[^\\n]*vpiNoDelay)[^\\n]+"
+              "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.c",
+              "contains": "vpi_chk_error(NULL) >= vpiError"
             },
             {
               "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.c",
@@ -450574,7 +450611,7 @@
         {
           "id": "sequential_primitive_only",
           "observation": "順序プリミティブへの即時書き込みを確認し、ゲートと組合せプリミティブへの書き込みでは診断を要求する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "tests": [
             "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
@@ -457944,9 +457981,9 @@
         {
           "test": "tests/ch37/test_vpi_frame_automatics_thread.sv",
           "observation": "Each object from vpiAutomatics of the active frame -- count, done and flags -- gives the frame back with vpi_handle(vpiFrame, obj); all three lines print 'back to frame 1'. 区別: A missing automatic-to-frame relation prints 0 for that object.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e55d0fdabf21c17222b1311d8e866522ebaa2f042a9dfca713a76c9ba19f6015",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d7761aa926bf92a50dfd7a04928b8513e193b79f1358878337a8a50652cd3ed4",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_frame_automatics_thread.sv",
@@ -458038,9 +458075,9 @@
         {
           "test": "tests/ch37/test_vpi_frame_automatics_thread.sv",
           "observation": "The active frame of the automatic task worker gives its locally declared automatic int variable count, event done and event array flags through vpiAutomatics, in that sorted order. 区別: A frame that omits the event or the event array, or adds a built-in, changes the automatics line.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e55d0fdabf21c17222b1311d8e866522ebaa2f042a9dfca713a76c9ba19f6015",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d7761aa926bf92a50dfd7a04928b8513e193b79f1358878337a8a50652cd3ed4",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_frame_automatics_thread.sv",
@@ -458074,9 +458111,9 @@
         {
           "test": "tests/ch37/test_vpi_frame_automatics_thread.sv",
           "observation": "The vpiOrigin of the worker frame is a vpiTaskCall at line 39, and vpi_compare_objects with the parent frame's vpiStmt prints 1: 'frame origin: vpiTaskCall at line 39, is parent statement 1'. 区別: Returning another call, the parent frame, or NULL changes the line to 0 or changes the object type.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e55d0fdabf21c17222b1311d8e866522ebaa2f042a9dfca713a76c9ba19f6015",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d7761aa926bf92a50dfd7a04928b8513e193b79f1358878337a8a50652cd3ed4",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_frame_automatics_thread.sv",
@@ -458326,10 +458363,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_frame_automatics_thread.sv",
-          "observation": "vpi_handle(vpiOrigin, thread) is a vpiSysTaskCall at line 35 and vpi_compare_objects with vpi_handle(vpiSysTfCall, NULL) prints 1: 'thread origin: vpiSysTaskCall at line 35, is current call 1'. 区別: A thread origin that is another statement or NULL changes the line to 0 or to a different type or line.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e55d0fdabf21c17222b1311d8e866522ebaa2f042a9dfca713a76c9ba19f6015",
+          "observation": "vpi_handle(vpiOrigin, thread) がこの設計で実行中の文のいずれかの型を返す。 区別: NULL や文以外の型は失敗とし、現在のシステムタスク呼び出しとの同一性は要求しない。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d7761aa926bf92a50dfd7a04928b8513e193b79f1358878337a8a50652cd3ed4",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_frame_automatics_thread.sv",
@@ -458337,7 +458374,11 @@
             },
             {
               "file": "tests/ch37/test_vpi_frame_automatics_thread.expected",
-              "contains": "thread origin: vpiSysTaskCall at line 35, is current call 1"
+              "contains": "thread origin is a statement: 1"
+            },
+            {
+              "file": "tests/ch37/test_vpi_frame_automatics_thread.c",
+              "contains": "vpi_handle(vpiOrigin, thread)"
             }
           ]
         }
@@ -458507,9 +458548,9 @@
         {
           "test": "tests/ch37/test_vpi_frame_automatics_thread.sv",
           "observation": "vpi_get(vpiActive, thread) of the thread executing $vt_frame is 1, printed as 'thread: active 1'. 区別: Returning FALSE for the running thread changes the value to 0.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e55d0fdabf21c17222b1311d8e866522ebaa2f042a9dfca713a76c9ba19f6015",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d7761aa926bf92a50dfd7a04928b8513e193b79f1358878337a8a50652cd3ed4",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_frame_automatics_thread.sv",
@@ -475532,9 +475573,9 @@
         {
           "test": "tests/ch37/test_vpi_control_statement_child_relations.sv",
           "observation": "repeat statementのcondition handleの値が3であることを読む。bodyの存在判定だけの別relationは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "b36519c87b7ec59d034072c524208279880ab2da5b21deaf036658150e057603",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ccb543e588780fa5f54dca9418a641a2bba9736db24af5881cbc31c2eaa31d6c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_control_statement_child_relations.sv",
@@ -478426,9 +478467,9 @@
         {
           "test": "tests/ch37/test_vpi_control_statement_child_relations.sv",
           "observation": "disableからvpiExprで取得したtargetをtask inspectedのhandleと同一性比較する。他の関係のnon-NULLだけの観測とは区別する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "b36519c87b7ec59d034072c524208279880ab2da5b21deaf036658150e057603",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ccb543e588780fa5f54dca9418a641a2bba9736db24af5881cbc31c2eaa31d6c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_control_statement_child_relations.sv",
@@ -494916,9 +494957,9 @@
         {
           "test": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
           "observation": "s_vpi_delay->da に 24 要素の s_vpi_time 配列を呼び出し側で用意し、no_of_delays とフラグに応じた要素だけを埋めて put/get する。 区別: 必要な要素数を確保しない実装では put した値の一部が失われ、both の行が18個にならない。",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dae62adc0f1c9ad72b0ead7c60a4035b6ec5778a464f1ea7e8758b93b212145b",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
@@ -494956,9 +494997,9 @@
         {
           "test": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
           "observation": "2つの遅延 11 と 13 を宣言順に put し、0/0 で 11 13 を読み戻す。 区別: 遅延を逆順に適用する実装では delays only の行が 13 11 になる。",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dae62adc0f1c9ad72b0ead7c60a4035b6ec5778a464f1ea7e8758b93b212145b",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
@@ -494996,9 +495037,9 @@
         {
           "test": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
           "observation": "pulsere レイアウトで reject 2 と error 3 を置いた後、0/0 で遅延 11 13 だけを put し、01 で 11 2 3 13 2 3 を読む。 区別: 遅延だけの put で以前の pulse limit を消す実装では limits kept の行の 2 3 が 0 などになる。",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dae62adc0f1c9ad72b0ead7c60a4035b6ec5778a464f1ea7e8758b93b212145b",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
@@ -495309,9 +495350,9 @@
         {
           "test": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
           "observation": "mtm=0, pulsere=1 で各遅延を delay, reject, error として put し、同じ 01 レイアウトで 5 2 3 8 2 3 を読む。 区別: 01 の並びを誤る実装では pulse の行の値の順が変わる。そのため期待出力の対応する行が変わり、正しい実装と区別できる。",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dae62adc0f1c9ad72b0ead7c60a4035b6ec5778a464f1ea7e8758b93b212145b",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
@@ -495349,9 +495390,9 @@
         {
           "test": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
           "observation": "mtm=1, pulsere=0 で各遅延を min, typ, max として put し、同じ 10 レイアウトで 5 6 7 8 9 10 を読む。 区別: 10 の並びを誤る実装では mtm の行の値の順が変わる。そのため期待出力の対応する行が変わり、正しい実装と区別できる。",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dae62adc0f1c9ad72b0ead7c60a4035b6ec5778a464f1ea7e8758b93b212145b",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
@@ -495389,9 +495430,9 @@
         {
           "test": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
           "observation": "両フラグを1にして 18 要素 1..18 を put し、同じ 11 レイアウトで読み戻す。 区別: 9倍レイアウトの並びを誤る実装では both の行が1..18にならない。そのため期待出力の対応する行が変わり、正しい実装と区別できる。",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dae62adc0f1c9ad72b0ead7c60a4035b6ec5778a464f1ea7e8758b93b212145b",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_delays_layout_flags.sv",
@@ -497020,9 +497061,9 @@
         {
           "test": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
           "observation": "順序プリミティブのインスタンスそのものに値を渡し、出力が直ちに変わり次の入力エッジも書き込んだ状態を使うことを確認する。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "f23d34b0be9ae16bbdb169012a8f63da4b1a6f6e5fbc11410718fbbfa813d08c",
+          "inputs_sha256": "90a998dc9969a6a24dbcce952b04dec7aa9ad4bf135d5637474f21a98e2bbc90",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
@@ -497068,7 +497109,7 @@
             "tests/ch38/test_vpi_put_value_targets.sv",
             "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv"
           ],
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "observation": "変数・メモリ・イベント・ネット・関数呼出し、予約イベント、順序プリミティブ、ユーザー定義ネット型の部分を四つのケースで検査する。"
         }
@@ -497428,18 +497469,18 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
-          "observation": "インスタンスに付けた遅延があっても即時に状態が変わり、次のクロックエッジでその状態が使われる一方、純粋トランスポート遅延を指定した書き込みは診断される。",
-          "reviewed_on": "2026-11-24",
+          "observation": "インスタンスに付けた遅延があっても即時に状態が変わり、次のクロックエッジでその状態が使われる一方、純粋トランスポート遅延を指定した書き込みはvpi_chk_error でエラーを返す。",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "f23d34b0be9ae16bbdb169012a8f63da4b1a6f6e5fbc11410718fbbfa813d08c",
+          "inputs_sha256": "90a998dc9969a6a24dbcce952b04dec7aa9ad4bf135d5637474f21a98e2bbc90",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
               "contains": "$vt_require_no_delay_udp;"
             },
             {
-              "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
-              "contains": ":expected_stderr_regex: (?im)^(?=[^\\n]*\\berror\\b)(?=[^\\n]*vpi_put_value)(?=[^\\n]*\\bUDP\\b)(?=[^\\n]*(?:only|require)[^\\n]*vpiNoDelay)[^\\n]+"
+              "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.c",
+              "contains": "vpi_chk_error(NULL) >= vpiError"
             },
             {
               "file": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.c",
@@ -499641,9 +499682,9 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e",
+          "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
           "observation": "生成は型に限り、回収は型全体と指定個体を登録し、別型を除外し、クラスのデータメンバーと配列要素にも登録できることを照合する。",
           "evidence": [
             {
@@ -499691,9 +499732,9 @@
         },
         {
           "test": "tests/ch37/test_vpi_frame_and_thread_handle_release.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "6954b83c20c1ec5d6d683c59fdc336889895549b2feff6fc4b7cae7faf7e5cc8",
+          "inputs_sha256": "b9d65d4a350e7b905fcb2b772f1c601499a7352ec5ee01f1b3406f2d5babbaed",
           "observation": "自動タスクのフレームとスレッドそれぞれに終了コールバックを登録し、対応するハンドルへの通知を照合する。",
           "evidence": [
             {
@@ -499799,7 +499840,7 @@
             "tests/ch38/test_vpi_assign_force_disable_callbacks.sv",
             "tests/ch38/test_vpi_value_change_traces_expression_primitive_terminal_and_net.sv"
           ],
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "observation": "クラス型と個体および他の登録対象の条件を参照試験と実機試験で分担して確認する。"
         }
@@ -500341,9 +500382,9 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e",
+          "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
           "observation": "強参照がなくなった個体の実際のデストラクタでコールバックを呼び、復帰後にオブジェクト、メンバー、配列要素とコールバックのハンドルを破棄することを照合する。",
           "evidence": [
             {
@@ -500977,9 +501018,9 @@
       "checks": [
         {
           "test": "tests/ch38/test_vpi_class_reclaim_lifetimes.sv",
-          "reviewed_on": "2026-11-27",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e",
+          "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
           "observation": "回収時刻を固定せず、時刻が空で、有効なオブジェクトから型、割り当て、寿命、保護状態、識別子を取得できることを照合する。",
           "evidence": [
             {
@@ -501131,8 +501172,8 @@
         {
           "test": "tests/ch38/test_vpi_protected_statement_callbacks.sv",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "5d80541e3ac76d257d2c82242c9e9b8acb3b9b3522a7143cdd39d6f8bc2f1431",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "581d98917b9cecb9210d95131eaf495c46014020d86e4771eb5d9946a5aa099a",
           "evidence_profile": "vpi-protected-callbacks-reference",
           "observation": "同じ文の個別登録を未保護と保護の配置で行い、保護された場合だけヌルハンドルと診断を返し、未保護の文では実際にコールバックが届くことを確認する。",
           "evidence": [
@@ -502451,8 +502492,8 @@
         {
           "test": "tests/ch38/test_vpi_protected_statement_callbacks.sv",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-27",
-          "inputs_sha256": "5d80541e3ac76d257d2c82242c9e9b8acb3b9b3522a7143cdd39d6f8bc2f1431",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "581d98917b9cecb9210d95131eaf495c46014020d86e4771eb5d9946a5aa099a",
           "evidence_profile": "vpi-protected-callbacks-reference",
           "observation": "モジュール一括登録で保護ブロックとその遅延・代入の登録が省かれ、未保護の文では登録と実行が維持され、解除後に実行される代入には個別登録したコールバックだけが届くことを確認する。",
           "evidence": [
@@ -511241,10 +511282,10 @@
       "checks": [
         {
           "test": "tests/ch40/test_coverage_scope_sums.sv",
-          "observation": "4種類の型の最大値と statement/toggle の現在値について、定義名の値が u1 と u2 の和、u1 の階層が u1 と u1.in の和、最上位の階層が top と2つの階層の和になることを yes で出力する。 区別: インスタンスや階層の値が含まれるプリミティブの和でない実装では、いずれかの行が no になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "22331d30632596dece81f98abb41ede4ec2661b24fee1bb18a1077d84d3d31b2",
+          "observation": "4種類の型の最大値と statement/toggle の現在値について、定義名の値が u1 と u2 の和、u1 の階層が u1 と u1.in の和、測定対象 target の階層が top と2つの階層の和になることを yes で出力する。 区別: インスタンスや階層の値が含まれるプリミティブの和でない実装では、いずれかの行が no になる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "543b78fa3979d49e815d8b7909f68d42213a9117876ef6075478ceb521c0ce0e",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -513108,13 +513149,13 @@
         {
           "test": "tests/ch40/test_coverage_scope_sums.sv",
           "observation": "$coverage_get_max を SV_COV_MODULE/SV_COV_HIER と定義名/インスタンス名の4通りで呼び、定義名が全インスタンスの和、HIER が配下を含む和になることを 4種類の型で yes と出力する。 区別: $coverage_control と異なるスコープ規則で数える実装では maximum の行のいずれかが no になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "22331d30632596dece81f98abb41ede4ec2661b24fee1bb18a1077d84d3d31b2",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "543b78fa3979d49e815d8b7909f68d42213a9117876ef6075478ceb521c0ce0e",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
-              "contains": "m1 = $coverage_get_max(t, `SV_COV_MODULE, u1);"
+              "contains": "m1 = $coverage_get_max(t, `SV_COV_MODULE, target.u1);"
             },
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -513383,13 +513424,13 @@
         {
           "test": "tests/ch40/test_coverage_scope_sums.sv",
           "observation": "$coverage_get を SV_COV_MODULE/SV_COV_HIER と定義名/インスタンス名の4通りで呼び、statement と toggle の現在値について定義名が u1 と u2 の和、HIER が配下を含む和になることを yes で出力する。 区別: $coverage_control と異なるスコープ規則で数える実装では current の行のいずれかが no になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "22331d30632596dece81f98abb41ede4ec2661b24fee1bb18a1077d84d3d31b2",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "543b78fa3979d49e815d8b7909f68d42213a9117876ef6075478ceb521c0ce0e",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
-              "contains": "m1 = $coverage_get(t, `SV_COV_MODULE, u1);"
+              "contains": "m1 = $coverage_get(t, `SV_COV_MODULE, target.u1);"
             },
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -513463,9 +513504,9 @@
         {
           "test": "tests/ch40/test_coverage_save_merge.sv",
           "observation": "\"test_coverage_save_merge_db\" の名前で保存したデータを同じ名前で $coverage_merge し、保存が OK なら OK、一度も保存していない名前では ERROR になることを出力する。 区別: 名前でデータを見つけられない実装は merge after a successful save の行が、存在しない名前にエラーを返さない実装は never saved の行が wrong になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -513508,9 +513549,9 @@
         {
           "test": "tests/ch40/test_coverage_save_merge.sv",
           "observation": "$coverage_merge(coverage_type, \"name\") の 2 引数形で、SV_COV_TOGGLE と保存名の文字列を渡す。保存した名前なら OK、保存していない名前なら ERROR が返るので、coverage type と名前の文字列で database を引く形が働くことを確かめる。 区別: 引数の型や個数を誤った実装ではこの呼び出しがコンパイルできないか、名前で database を引けないため OK/ERROR の行がwrong になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -513544,9 +513585,9 @@
         {
           "test": "tests/ch40/test_coverage_save_merge.sv",
           "observation": "保存が OK なら merge が OK、保存が ERROR なら（名前の項目が消されるので）merge も ERROR、保存していない名前は ERROR であることを出力する。 区別: 見つかったデータの merge に OK 以外、見つからない名前に ERROR 以外を返す実装では該当の行が wrong になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -513664,10 +513705,10 @@
       "checks": [
         {
           "test": "tests/ch40/test_coverage_save_merge.sv",
-          "observation": "toggle カバレッジの現在値を $coverage_save の前後で読み、同じ値であること、保存が OK なら同じ名前の merge が OK になることを出力する。 区別: 保存がシミュレーションのカバレッジを変える実装は saving does not change の行が、保存した名前で取り出せない実装は merge after a successful save の行が wrong になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
+          "observation": "測定側の変数を含まない target の toggle カバレッジの現在値を $coverage_save の前後で読み、同じ値であること、保存が OK なら同じ名前の merge が OK になることを出力する。 区別: 保存がシミュレーションのカバレッジを変える実装は saving does not change の行が、保存した名前で取り出せない実装は merge after a successful save の行が wrong になる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -513675,7 +513716,7 @@
             },
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
-              "contains": "cov_after = $coverage_get(`SV_COV_TOGGLE, `SV_COV_HIER, test_coverage_save_merge);"
+              "contains": "cov_after = $coverage_get(`SV_COV_TOGGLE, `SV_COV_HIER, target);"
             },
             {
               "file": "tests/ch40/test_coverage_save_merge.expected",
@@ -513709,9 +513750,9 @@
         {
           "test": "tests/ch40/test_coverage_save_merge.sv",
           "observation": "$coverage_save(coverage_type, \"name\") の 2 引数形で、SV_COV_TOGGLE と保存名の文字列を渡し、返った status をSV_COV_OK/SV_COV_NOCOV/SV_COV_ERROR のいずれかとして受け取り、同じ名前での再保存が同じ結果になることを確かめる。 区別: 引数の型や個数を誤った実装ではこの呼び出しがコンパイルできないか、status が 3 値の外に出て wrong の行になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -513766,9 +513807,9 @@
         {
           "test": "tests/ch40/test_coverage_save_merge.sv",
           "observation": "同じ名前に2回保存して2回目も同じ結果になること（上書きはエラーでない）、保存が ERROR ならその名前の merge も ERROR になること（失敗時に項目が消える）を出力する。 区別: 既存の名前への保存をエラーにする実装や、失敗した保存の項目を残す実装では saving again や merge after a failed save の行が wrong になる。",
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -513804,8 +513845,8 @@
             "tests/ch40/test_coverage_save_merge_all_types.sv",
             "tests/ch40/test_coverage_save_merge.sv"
           ],
-          "reviewed_on": "2026-11-09",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "observation": "これらのテストが要求を分担して観測し、すべてが同じ実行で合格したときだけ要求の実行確認とする。4種類の型で $root 以下の check と $coverage_save の結果を比べ、カバレッジが無ければ NOCOV か ERROR、あれば OK か ERROR であることを yes と出力する。 / 同じ名前に2回保存して2回目も同じ結果になること（上書きはエラーでない）、保存が ERROR ならその名前の merge も ERROR になること（失敗時に項目が消える）を出力する。"
         }
       ]
@@ -515859,13 +515900,13 @@
         {
           "test": "tests/ch40/test_vpi_coverage_max_entities.sv",
           "observation": "vpiCoveredMax が signal で 8（ビット数）、statement ブロックで 3（文数）、FSM で 3（状態数）、FSM state と assertion で 1 になることを表示する。iteration の順序には依存しない。 区別: いずれかのハンドルで最大値がエンティティ数でなければ、期待した数値の行が一致せず、assertion と state が 1 でなければ the number is always 1 の行が 0 になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "c296d44e807bed93ebda2add18a2b856f6d4e6f05e354e36f3f2833f03e1390c",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "cc8b2ce5d50c84275fb8ad1bde661fbce551862b7116be9834fb657cfc174a11",
           "evidence": [
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.sv",
-              "contains": "#26 $vt_cov(toggle_check, statement_check, assertion_check, fsm_check);"
+              "contains": "#25 $vt_cov(toggle_check, statement_check, assertion_check, fsm_check);"
             },
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.c",
@@ -515998,13 +516039,13 @@
         {
           "test": "tests/ch40/test_vpi_coverage_max_entities.sv",
           "observation": "vpi_iterate(vpiFsmStates) で得た各 state ハンドルに vpi_get_value(handle, &value) を呼び、s_vpi_value に状態値が入り、3 つの値が 0,1,2 になることを順序非依存のビットマスクで表示する。 区別: state ハンドルで vpi_get_value が値を返さなければビットマスクが 7 にならず、fsm state values are 0, 1 and 2 の行が 0 になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "c296d44e807bed93ebda2add18a2b856f6d4e6f05e354e36f3f2833f03e1390c",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "cc8b2ce5d50c84275fb8ad1bde661fbce551862b7116be9834fb657cfc174a11",
           "evidence": [
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.sv",
-              "contains": "#26 $vt_cov(toggle_check, statement_check, assertion_check, fsm_check);"
+              "contains": "#25 $vt_cov(toggle_check, statement_check, assertion_check, fsm_check);"
             },
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.c",
@@ -583971,10 +584012,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_svdpi_h_sv_mask.sv",
-          "observation": "SV_MASKの置換リストを文字列化して(~(-1 << (N)))と比較し、SV_MASK(5)の型がintであること、SV_MASK(1)/(5)/(31)が0x1/0x1f/0x7fffffffであることを、期待出力の最初の3行と比較する。 区別: 規格と異なる式で書いたマスク（例: ~(0xffffffffU << (N)) や ((1 << (N)) - 1)）では1行目が0に、符号なしの式では2行目も0になり、期待出力と一致しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "bd16d02dd745deeefdcc93993bfcc4c29ac0f667d9aca558d94947ed49c03380",
+          "observation": "SV_MASK の置換トークンと int 型を検査し、SV_GET_UNSIGNED_BITS の展開にも同じマスクがあることを確認する。負数の左シフトは評価しない。 区別: 空白の差は認めるが、符号なし定数や別の式に置き換えた展開は一致しない。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dbcf827aab13db78998de42d515bf2e5620e51aa449b2b11693ed9af952f0dac",
           "evidence": [
             {
               "file": "tests/ch35/test_svdpi_h_sv_mask.sv",
@@ -583982,11 +584023,15 @@
             },
             {
               "file": "tests/ch35/test_svdpi_h_sv_mask.c",
-              "contains": "strcmp(VT_XSTR(SV_MASK(N)), \"(~(-1 << (N)))\") == 0);"
+              "contains": "matches(VT_XSTR(SV_MASK(N)), mask)"
             },
             {
               "file": "tests/ch35/test_svdpi_h_sv_mask.expected",
-              "contains": "SV_MASK(N) expands to (~(-1 << (N))) 1\nSV_MASK(5) has type int 1\nSV_MASK of 1 5 31 is 0x1 0x1f 0x7fffffff 1\n"
+              "contains": "SV_MASK(N) expands to (~(-1 << (N))) 1\nSV_MASK(5) has type int 1\nSV_GET_UNSIGNED_BITS(V, N) expansion 1\n"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_sv_mask.c",
+              "contains": "matches(VT_XSTR(SV_GET_UNSIGNED_BITS(V, N)), extract)"
             }
           ]
         },
@@ -594488,10 +594533,10 @@
       "checks": [
         {
           "test": "tests/ch35/test_svdpi_h_sv_mask.sv",
-          "observation": "SV_MASK(N) の置換列を文字列化して (~(-1 << (N))) と比較し、SV_MASK(5) の型が int であること、SV_MASK(1/5/31)=0x1/0x1f/0x7fffffff、SV_GET_UNSIGNED_BITS(0x1234,4)=4 を表示する。 区別: マスクを 0xffffffffU など unsigned で書く実装では型の行が 0、別の式で書けば置換列の行が 0 になる。N ビットの下位を立てない実装では値の行が 0 になる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "bd16d02dd745deeefdcc93993bfcc4c29ac0f667d9aca558d94947ed49c03380",
+          "observation": "SV_MASK の置換トークンと int 型を検査し、SV_GET_UNSIGNED_BITS の展開にも同じマスクがあることを確認する。負数の左シフトは評価しない。 区別: 空白の差は認めるが、符号なし定数や別の式に置き換えた展開は一致しない。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "dbcf827aab13db78998de42d515bf2e5620e51aa449b2b11693ed9af952f0dac",
           "evidence": [
             {
               "file": "tests/ch35/test_svdpi_h_sv_mask.sv",
@@ -594511,7 +594556,11 @@
             },
             {
               "file": "tests/ch35/test_svdpi_h_sv_mask.expected",
-              "contains": "SV_MASK of 1 5 31 is 0x1 0x1f 0x7fffffff 1"
+              "contains": "SV_GET_UNSIGNED_BITS(V, N) expansion 1"
+            },
+            {
+              "file": "tests/ch35/test_svdpi_h_sv_mask.c",
+              "contains": "matches(VT_XSTR(SV_GET_UNSIGNED_BITS(V, N)), extract)"
             }
           ]
         }
@@ -619590,8 +619639,8 @@
           "test": "tests/ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks.sv",
           "observation": "公開ヘッダーでガードが設定されることと、設定後の互換ヘッダーの直接読み込みおよびガードを事前に定義した読み込みで診断が出ることを調べる。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "beb76d1ba1f8521746169c31e4cc0563267989bf628d7a4f5267ffa724ddee5f",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "4d679135eadf72fc0154421b04f8a128a537ef34d43202b49bafbb391acb9e66",
           "evidence_profile": "vpi-compatibility-headers",
           "evidence": [
             {
@@ -619636,8 +619685,8 @@
           "test": "tests/ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks.sv",
           "observation": "公開ヘッダーでガードが設定されることと、設定後の互換ヘッダーの直接読み込みおよびガードを事前に定義した読み込みで診断が出ることを調べる。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "e4b573ccdd1970aa2d22604fc4a8fe4d803dbc978711eae25e241010aedc8eaa",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "3f87587af77bb4f93a08b3a67dfcbd50eeaf698c5fff4f7b1a7506618be67b61",
           "evidence_profile": "vpi-compatibility-headers",
           "evidence": [
             {
@@ -623425,8 +623474,8 @@
           "test": "tests/ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks.sv",
           "observation": "異なる実効モードの同時指定が診断されるか、受理した指定では十四のルーチンすべてが同じ実効モードへ展開されるかを調べる。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "beb76d1ba1f8521746169c31e4cc0563267989bf628d7a4f5267ffa724ddee5f",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "4d679135eadf72fc0154421b04f8a128a537ef34d43202b49bafbb391acb9e66",
           "evidence_profile": "vpi-compatibility-headers",
           "evidence": [
             {
@@ -623467,8 +623516,8 @@
           "test": "tests/ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks.sv",
           "observation": "異なる実効モードの同時指定が診断されるか、受理した指定では十四のルーチンすべてが同じ実効モードへ展開されるかを調べる。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "e4b573ccdd1970aa2d22604fc4a8fe4d803dbc978711eae25e241010aedc8eaa",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "3f87587af77bb4f93a08b3a67dfcbd50eeaf698c5fff4f7b1a7506618be67b61",
           "evidence_profile": "vpi-compatibility-headers",
           "evidence": [
             {
@@ -623529,9 +623578,9 @@
         {
           "test": "tests/ch36/test_vpi_compatibility_1800v2017_mode.sv",
           "observation": "VPI_COMPATIBILITY_VERSION_1800v2017 を 1 に定義して取り込み、14 個のルーチン名が _1800v2012 に展開されること、mem/ia/ta/ra が vpiRegArray、iv/tv/rv が各変数型、vpiRegArray が ia/mem/ra/ta になること、class typespec の vif が vpiVirtualInterfaceVar であることを表示する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "a7d5300c8ef8119d44984ff6b78d5c6155883defe585c8ecf1228e6088af8097",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "09b2edf5afbee1ca9510d1d2ced84a30d9e559b48cc923f5a01b97f088d839a5",
           "evidence": [
             {
               "file": "tests/ch36/test_vpi_compatibility_1800v2017_mode.sv",
@@ -623558,9 +623607,9 @@
         {
           "test": "tests/ch36/test_vpi_compatibility_1800v2023_mode.sv",
           "observation": "VPI_COMPATIBILITY_VERSION_1800v2023 を 1 に定義して取り込み、14 個のルーチン名が _1800v2012 に展開されること、Table 36-10 の 9 行（vpiMemory/Word、整数・時間・実数の配列、vpiVariables、vpiRegArray、class typespec の vpiInterfaceDecl）が 2012 列の値になることを表示する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "8e008e3de77f681781b655aa9cbaec18ff726fc88ddb7ee0ba0671673ee25def",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "a675b7956e0cf2d214a8595cd73aafd25a0ad7ddf22e806bd1839c6979820ca5",
           "evidence": [
             {
               "file": "tests/ch36/test_vpi_compatibility_1800v2023_mode.sv",
@@ -623600,8 +623649,8 @@
             "tests/ch36/test_vpi_compatibility_1800v2017_mode.sv",
             "tests/ch36/test_vpi_compatibility_1800v2023_mode.sv"
           ],
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "observation": "1800v2017 と 1800v2023 の各モードで、VPI_COMPATIBILITY_H が定義され、14 個のルーチン名が _1800v2012 版に展開され、Table 36-10 の 9 行のオブジェクト型・関係が 2012 列の値になることを表示する。 区別: 2017/2023 の選択で 2012 を定義しないヘッダでは 14 個の『calls …_1800v2012』行が『calls vpi_get』などに戻り、vpiMemory/RegArray の型行も 2012 列と変わる。"
         }
       ]

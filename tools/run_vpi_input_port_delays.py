@@ -94,7 +94,9 @@ def project_sources(sv: str, c: str) -> tuple[str, str, tuple, tuple]:
     width = (outer_high - outer_low + 1) * (inner_high - inner_low + 1)
     # Flatten the VPI-facing port only. The actual at the caller stays multidimensional.
     sv = replace_once(sv, f"input wire {multidimensional}", f"input wire [{width - 1}:0] multi_index")
-    sv = replace_once(sv, "assign seen = direct;", f"assign #({rise}, {fall}) seen = direct;")
+    # Drive the reference from the undelayed peer. Using direct would add
+    # both the native input delay and the reference delay on capable tools.
+    sv = replace_once(sv, "assign seen = direct;", f"assign #({rise}, {fall}) seen = adjacent;")
     names = ("SINGLE_HIGH", "SINGLE_LOW", "OUTER_HIGH", "OUTER_LOW", "INNER_HIGH", "INNER_LOW")
     bounds = "".join(f"#define {name} {bound}\n" for name, bound in zip(names, shapes, strict=True))
     index_probe = "static void examine_indices("
@@ -145,7 +147,7 @@ def qualify(ghost: str, compiler: str, include: Path, profile: dict, work: Path)
     reverse_c = replace_once(projected_c, "indices[0], OUTER_HIGH", "indices[1], OUTER_HIGH")
     reverse_c = replace_once(reverse_c, "indices[1], INNER_HIGH", "indices[0], INNER_HIGH")
     wrong_order = observe(ghost, compiler, include, profile, work, "wrong_order", projected_sv, reverse_c)
-    bypass = replace_once(projected_sv, f"assign #({rise}, {fall}) seen = direct;", "assign seen = direct;")
+    bypass = replace_once(projected_sv, f"assign #({rise}, {fall}) seen = adjacent;", "assign seen = adjacent;")
     missing_delay = observe(ghost, compiler, include, profile, work, "missing_delay", bypass, projected_c)
 
     wrong_order_expected = expected.copy()

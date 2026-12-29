@@ -14,8 +14,7 @@
 `timescale 1ns/1ns
 // The rst_n edge at 10 precedes the clk edges at 13, 14 and 15.
 // Only the gap of four ticks lies strictly between three and five.
-module rr_cell(input wire reference, at_time, output reg notifier);
-  wire rst_n = reference, clk = at_time;
+module rr_cell(input wire rst_n, clk, output reg notifier);
   initial notifier = 0;
   specify
     $recrem(posedge rst_n, posedge clk, 5, -3, notifier);

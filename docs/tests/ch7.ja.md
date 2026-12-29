@@ -502,7 +502,7 @@
 | [`test_member_array`](../../tests/ch7/test_member_array.sv) |テスト配列メソッドメンバアクセス (.size,.findなど)| 7.12.1 7.12.3 7.5 7.10 | Verilator 5.052 ||
 | [`test_array_ordering`](../../tests/ch7/test_array_ordering.sv) |テスト配列順序付け法| 7.12.2 | Verilator 5.052 ||
 | [`test_array_ordering_methods`](../../tests/ch7/test_array_ordering_methods.sv) |配列操作法| 7.12.2 | Verilator 5.052 ||
-| [`test_array_ordering_methods_and_index_queries`](../../tests/ch7/test_array_ordering_methods_and_index_queries.sv) |unpacked 配列を宣言通りにソート、rsort、逆順に並べ替えます。反復インデックスは最も遅い次元を先に数えます。| 7.12.2 7.12.4 |規格のみ||
+| [`test_array_ordering_methods_and_index_queries`](../../tests/ch7/test_array_ordering_methods_and_index_queries.sv) |unpacked 配列を宣言通りにソート、rsort、逆順に並べ替えます。反復インデックスは最も遅い次元を先に数えます。| 7.12.2 7.12.3 7.12.4 |規格のみ||
 | [`test_array_ordering_methods_with_and_iterator`](../../tests/ch7/test_array_ordering_methods_with_and_iterator.sv) |sort()・rsort()は、動的配列・固定配列・キューを、要素の値、またはitem・名前付き反復子を使ったwith式で並べ替えます。reverse()は逆順にし、shuffle()は元の要素の置換になります。| 7.12.2 |規格のみ||
 | [`test_array_reverse`](../../tests/ch7/test_array_reverse.sv) |配列の順序付けメソッド - reverse()| 7.12.2 | Verilator 5.052 ||
 | [`test_array_reverse_2`](../../tests/ch7/test_array_reverse_2.sv) |配列逆法のテスト| 7.12.2 | Verilator 5.052 ||

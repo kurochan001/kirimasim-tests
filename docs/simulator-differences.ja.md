@@ -323,7 +323,7 @@ Icarus Verilog 13.0安定版（v13_0-dirty）は、連想配列またはunpacked
 
 規定のCヘッダ（附属書I、K、L、M）の新しいテストは、シミュレータが提供するヘッダの定数、型、インクルードガード、宣言を、附属書の内容と比べます。規格と異なる定義をしているヘッダが1つあります。
 
-- IEEE H.10.1.2、I.3：Verilator 5.052のsvdpi.hは、`SV_MASK(N)`を符号なしintの`~(0xffffffffU << (N))`と定義しています。規格の定義は、intの`~(-1 << (N))`です。1になる下位ビットは同じです。`ch35/test_svdpi_h_sv_mask`は、マクロの本文と型について0を出力するため、`:oracle:`にシミュレータを書いていません。
+- IEEE H.10.1.2、I.3：Verilator 5.052のsvdpi.hは、`SV_MASK(N)`を符号なしintの`~(0xffffffffU << (N))`と定義しています。規格の定義は、intの`~(-1 << (N))`です。1になる下位ビットは同じです。[`ch35/test_svdpi_h_sv_mask`](../tests/ch35/test_svdpi_h_sv_mask.sv)は、C11で負数の左シフトを評価せずに展開後のトークンと型を照合します。空白を無視してもこの差は残ります。境界での値は[数値テスト](../tests/ch35/test_svdpi_h_mask_numeric_boundaries.sv)で別に調べます。
 
 これらのテストが示すほかの差異は、上と同じく、対応していない機能として載せていません。Icarus Verilog 13.0のvpi_user.hとsv_vpi_user.hは、K.2とM.2の855個の定数のうち218個を定義しており、値はすべて附属書のとおりです。K.2とM.2の宣言は、ほとんどありません。そのため、定数のテストでは行が欠け、宣言のテストはコンパイルできません。vpi_compatibility.hは、どちらのリリースも提供していません（Verilatorのvpi_user.hでは、これをincludeする行がコメントになっています）。そのため、`ch36/test_vpi_compatibility_h_*`の6本では、ルーチン名が置き換わらないまま表示されます。同じ日に追加した37章のVPIの新しいテスト24本（`ch37/test_vpi_*`）は、Icarus Verilog 13.0のヘッダにない定数と、vpi_register_systfで登録したシステムタスクを使います。Verilator 5.052は、このシステムタスクを呼び出せません。24本のうち1本はIcarus Verilog 13.0に一致し、ほかは`:oracle: spec`です。
 

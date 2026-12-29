@@ -33,8 +33,8 @@ static void decls(const char *label, vpiHandle owner)
     }
     while ((h = vpi_scan(it)) != NULL) {
         vpiHandle expr = vpi_handle(vpiExpr, h);
-        vpi_printf((PLI_BYTE8 *)"%s %s: direction %d, expr %s\n", label,
-                   sprop(vpiName, h), (int)vpi_get(vpiDirection, h),
+        vpi_printf((PLI_BYTE8 *)"%s %s", label, sprop(vpiName, h));
+        vpi_printf((PLI_BYTE8 *)": direction %d, expr %s\n", (int)vpi_get(vpiDirection, h),
                    sprop(vpiType, expr));
     }
 }

@@ -13,8 +13,7 @@
 */
 // The expected results require negative timing checks to be enabled.
 `timescale 1ns/1ns
-module test_timing_condition_can_use_explicit_delayed_reference_value;
-  bit clock, data, guard_clock, guard_data;
+module timing_target(input var bit clock, data, guard_clock, guard_data);
   wire delayed_clock, delayed_data;
   wire delayed_guard, delayed_guard_data;
   wire sample_when_reference_high = delayed_guard;
@@ -29,12 +28,16 @@ module test_timing_condition_can_use_explicit_delayed_reference_value;
     $setuphold(posedge clock, posedge data, -3, 10, low_notify, ,
                sample_when_reference_low, delayed_clock, delayed_data);
   endspecify
+endmodule
 
+module test_timing_condition_can_use_explicit_delayed_reference_value;
+  bit clock, data, guard_clock, guard_data;
+  timing_target dut(clock, data, guard_clock, guard_data);
   initial begin
     #20 clock = 1;
     guard_clock = 1;
-    #5 $display("condition input: raw=%b delayed=%b", guard_clock, delayed_guard);
+    #5 $display("condition input: raw=%b delayed=%b", guard_clock, dut.delayed_guard);
     #1 data = 1;
-    #4 $display("high=%b low=%b", high_notify, low_notify);
+    #4 $display("high=%b low=%b", dut.high_notify, dut.low_notify);
   end
 endmodule

@@ -11,17 +11,20 @@
 :expected_stdout: @test_recrem_allows_both_negative_limit_signs_above_sum_boundary.expected
 */
 `timescale 1ns/1ns
-module test_recrem_allows_both_negative_limit_signs_above_sum_boundary;
-  reg reset_in = 0, clock_in = 0;
-  wire rst_n = reset_in, clk = clock_in;
+module timing_target(input wire rst_n, clk);
   reg negative_recovery = 0, negative_removal = 0;
   specify
     $recrem(posedge rst_n, posedge clk, -3, 5, negative_recovery);
     $recrem(posedge rst_n, posedge clk, 5, -3, negative_removal);
   endspecify
+endmodule
+
+module test_recrem_allows_both_negative_limit_signs_above_sum_boundary;
+  reg reset_in = 0, clock_in = 0;
+  timing_target dut(reset_in, clock_in);
   initial begin
     #10 reset_in = 1;
     #10 clock_in = 1;
-    #5 $display("recovery=%b removal=%b", negative_recovery, negative_removal);
+    #5 $display("recovery=%b removal=%b", dut.negative_recovery, dut.negative_removal);
   end
 endmodule

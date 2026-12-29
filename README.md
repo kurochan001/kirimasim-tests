@@ -109,15 +109,15 @@ To change a test or a document, follow [changing the suite](docs/changing-the-su
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23221 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23222 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
-| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10576 |
+| Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10579 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3678 |
-| The standard only, with no fixed-release simulator oracle recorded | 8967 |
+| The standard only, with no fixed-release simulator oracle recorded | 8965 |
 
-6173 tests depend on x or z values (`:fourstate: yes`). 1316 tests include C code. 501 use DPI (`:dpi_c:`) and 820 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6174 tests depend on x or z values (`:fourstate: yes`). 1316 tests include C code. 501 use DPI (`:dpi_c:`) and 820 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -139,7 +139,7 @@ The suite has **23221 tests** in 38 chapters. 15289 of them are generated. The [
 | 18 | Constrained random value generation | 318 | 4 | 149 | 165 |
 | 19 | Functional coverage | 263 |  | 73 | 190 |
 | 20 | Utility system tasks and system functions | 1092 | 554 | 163 | 375 |
-| 21 | Input/output system tasks and system functions | 1297 | 802 | 151 | 344 |
+| 21 | Input/output system tasks and system functions | 1298 | 802 | 151 | 345 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 625 | 370 | 59 | 196 |
 | 24 | Programs | 236 | 38 | 44 | 154 |
@@ -149,7 +149,7 @@ The suite has **23221 tests** in 38 chapters. 15289 of them are generated. The [
 | 28 | Gate-level and switch-level modeling | 424 | 329 | 3 | 92 |
 | 29 | User-defined primitives | 148 | 97 | 14 | 37 |
 | 30 | Specify blocks | 74 | 38 | 1 | 35 |
-| 31 | Timing checks | 94 | 18 | 1 | 75 |
+| 31 | Timing checks | 94 | 21 | 1 | 72 |
 | 32 | Backannotation using the standard delay format | 83 | 19 |  | 64 |
 | 33 | Configuring the contents of a design | 112 | 7 | 9 | 96 |
 | 34 | Protected envelopes | 59 | 31 | 2 | 26 |
@@ -976,11 +976,22 @@ negative limits. kirimasim before 0.6.0 has no such option and uses a negative
 limit as 0, so on those builds the test is unsupported without running it.
 A test marked `:requires_vectored_select: yes` is also unsupported if the only errors prohibit selects on vectored nets. For SDF probes, the runner recognizes specific diagnostics for LABEL annotation of specparams, PORT delays on variable-driven loads and named configuration files. Other SDF errors still fail the probes.
 
-The 21 tests in `DEDICATED_SETUP` of the runner are also unsupported without
-running them. They need a setup that kirimasim has no option for: library maps,
-cells compiled separately, a resume after `$stop`, the standard include
-location or a selected default keyword set. These are requested as kirimasim
-[#231](https://github.com/kurochan001/kirimasim/issues/231), [#232](https://github.com/kurochan001/kirimasim/issues/232) and [#233](https://github.com/kurochan001/kirimasim/issues/233).
+The runner checks the available options and applies each only to the tests that
+need it. It enables VPI delay writes with `--vpi-delays` and selects assertion
+or FSM measurement with `--code-coverage=assertion` or `--code-coverage=fsm`.
+The two interactive tests use `--stop=suspend` to check stop and resume times
+and compare the default diagnostics with explicit levels. The include test
+separates the working directory, `+incdir+` and `--isystem`. The keyword test
+uses `--keywords=1364-2005` and checks rejection under `1800-2023`.
+Missing options are reported as unsupported, as are the 18 tests in
+`DEDICATED_SETUP` that require library maps or separately compiled cells.
+
+The two `$system` tests are unsupported by default. On a trusted, isolated host,
+pass `--allow-system` to `tools/run_kirimasim.py` to run them. The runner checks
+the source hashes and passes the option only for temporary copies of those
+reviewed inputs. Review any change to the inputs before updating the hashes.
+Nightly opts in on `main` only.
+
 When a test has only another simulator's expectation and neither a common
 nor a kirimasim-specific expectation, it is `known` and excluded from the
 terminal match-rate denominator. Its status is still recorded in JSON.

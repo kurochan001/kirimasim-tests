@@ -26,11 +26,14 @@ module test_vpi_indexed_ports_and_input_delays;
   bit [7:4] single_index;
   bit [2:1][5:4] multi_index;
   bit drive;
+  wire source = drive;
   wire seen, control;
-  time rise_tick, fall_tick;
+  time rise_tick, fall_tick, peer_rise, peer_fall;
 
-  indexed_delay_sink sink(single_index, multi_index, drive, drive, seen, control);
+  indexed_delay_sink sink(single_index, multi_index, source, source, seen, control);
 
+  always @(posedge control) peer_rise = $time;
+  always @(negedge control) peer_fall = $time;
   always @(posedge seen) rise_tick = $time;
   always @(negedge seen) fall_tick = $time;
 
@@ -42,6 +45,7 @@ module test_vpi_indexed_ports_and_input_delays;
     #1 $display("fall before=%b peer=%b", seen, control);
     #5 $display("fall after=%b peer=%b", seen, control);
     $display("edge ticks rise=%0d fall=%0d", rise_tick, fall_tick);
+    $display("peer ticks rise=%0d fall=%0d", peer_rise, peer_fall);
     $finish(0);
   end
 endmodule

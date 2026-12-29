@@ -16,13 +16,9 @@
 // N, so with an int -1 the mask is an int whose N low bits are 1, and
 // SV_GET_UNSIGNED_BITS(VALUE, N) keeps the N low bits of VALUE with it.
 //
-// The C function, called once through an import, prints 1 when the
-// replacement list of SV_MASK, made into a string by the preprocessor, is
-// the expression that H.10.1.2 and I.3 give, when SV_MASK(5) has type int,
-// compared at compile time (C11 _Generic in C, decltype in C++), and when
-// SV_MASK gives 0x1, 0x1f and 0x7fffffff for 1, 5 and 31. A mask written
-// another way prints 0 on the first line, and one with an unsigned operand
-// has type unsigned int and prints 0 on the second.
+// Compare preprocessing tokens for both macros and inspect the type with
+// C11 _Generic or C++ decltype. Evaluating the specified left shift of a
+// negative int would have undefined behavior in C11 (6.5.7).
 // The svdpi.h of Verilator 5.052 writes it with 0xffffffffU (see
 // docs/simulator-differences.md), so :oracle: lists no simulator.
 

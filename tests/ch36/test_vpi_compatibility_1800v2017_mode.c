@@ -140,6 +140,22 @@ static PLI_INT32 on_start(p_cb_data data)
     int mem_found = 0;
 
     (void)data;
+    vpi_printf((PLI_BYTE8 *)"VPI_COMPATIBILITY_H %d\n", COMPATIBILITY_INCLUDED);
+    SHOW(vpi_compare_objects);
+    SHOW(vpi_control);
+    SHOW(vpi_get);
+    SHOW(vpi_get_str);
+    SHOW(vpi_get_value);
+    SHOW(vpi_handle);
+    SHOW(vpi_handle_by_index);
+    SHOW(vpi_handle_by_multi_index);
+    SHOW(vpi_handle_by_name);
+    SHOW(vpi_handle_multi);
+    SHOW(vpi_iterate);
+    SHOW(vpi_put_value);
+    SHOW(vpi_register_cb);
+    SHOW(vpi_scan);
+
     if (top == NULL || cls == NULL) {
         vpi_printf((PLI_BYTE8 *)"top module or u_cls not found\n");
         return 0;
@@ -209,22 +225,6 @@ static PLI_INT32 on_start(p_cb_data data)
 static void startup(void)
 {
     s_cb_data d;
-
-    vpi_printf((PLI_BYTE8 *)"VPI_COMPATIBILITY_H %d\n", COMPATIBILITY_INCLUDED);
-    SHOW(vpi_compare_objects);
-    SHOW(vpi_control);
-    SHOW(vpi_get);
-    SHOW(vpi_get_str);
-    SHOW(vpi_get_value);
-    SHOW(vpi_handle);
-    SHOW(vpi_handle_by_index);
-    SHOW(vpi_handle_by_multi_index);
-    SHOW(vpi_handle_by_name);
-    SHOW(vpi_handle_multi);
-    SHOW(vpi_iterate);
-    SHOW(vpi_put_value);
-    SHOW(vpi_register_cb);
-    SHOW(vpi_scan);
 
     memset(&d, 0, sizeof d);
     d.reason = cbStartOfSimulation;

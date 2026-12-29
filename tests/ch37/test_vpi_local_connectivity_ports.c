@@ -38,8 +38,10 @@ static void set(const char *label, PLI_INT32 relation, const char *name)
 
     it = h != NULL ? vpi_iterate(relation, h) : NULL;
     while (it != NULL && (o = vpi_scan(it)) != NULL && n < MAX) {
-        snprintf(storage[n], sizeof storage[0], "%s (%s)", sprop(vpiName, o),
-                 sprop(vpiType, o));
+        /* 38.11: the next vpi_get_str may overwrite the name. */
+        char name[sizeof storage[0]];
+        snprintf(name, sizeof name, "%s", sprop(vpiName, o));
+        snprintf(storage[n], sizeof storage[0], "%s (%s)", name, sprop(vpiType, o));
         names[n] = storage[n];
         n++;
     }

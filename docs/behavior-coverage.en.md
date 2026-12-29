@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.18%, and execution coverage across all environments is 89.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.23%, and execution coverage across all environments is 89.95%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11089/12332 ( 89.92% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11093/12332 ( 89.95% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -47,35 +47,27 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 21/12332 execution checked; 1 entries refer to older inputs.
-- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
-- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 execution checked; 1 entries refer to older inputs.
-- `composition-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:40:33.726165+00:00` / 7/12332 execution checked; 1 entries refer to older inputs.
-- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 execution checked; 1 entries refer to older inputs.
-- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 execution checked; 1 entries refer to older inputs.
-- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 execution checked; 1 entries refer to older inputs.
+- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 20/12332 execution checked; 3 entries refer to older inputs.
+- `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
+- `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
+- `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
+- `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 execution checked; 3 entries refer to older inputs.
 - `composition-arguments-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T04:19:31.101007+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T04:19:31.119052+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T04:19:31.162217+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `composition-arguments-20261222-kirimasim-efc4dcdb1.json`: `kirimasim 0.7.1 (commit efc4dcdb1adc), built with AppleClang 21.0.0.21000503` / `2026-12-22T04:19:34.388567+00:00` / 30/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:19:47.211106+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:20:05.635662+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `composition-arguments-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T04:19:31.053300+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `composition-open-output-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T06:55:37.540641+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `composition-open-output-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T06:55:37.002564+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `composition-open-output-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T06:55:37.002977+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `composition-open-output-20261222-kirimasim-112ca85b5.json`: `kirimasim 0.7.1 (commit 112ca85b526c), built with AppleClang 21.0.0.21000503` / `2026-12-22T06:59:33.847370+00:00` / 31/12332 execution checked; 0 entries refer to older inputs.
 - `composition-open-output-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T06:55:45.151049+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `composition-open-output-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T06:55:53.107155+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `composition-open-output-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T06:55:37.461792+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `composition-recheck-20261222-kirimasim-c0d876873.json`: `kirimasim 0.7.1 (commit c0d876873eea), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:43:50.935687+00:00` / 13/12332 execution checked; 1 entries refer to older inputs.
-- `composition-recheck-20261222-kirimasim-c4081323f.json`: `kirimasim 0.7.1 (commit c4081323f49d), built with AppleClang 21.0.0.21000503` / `2026-12-22T10:57:07.347627+00:00` / 31/12332 execution checked; 0 entries refer to older inputs.
-- `composition-recheck-20261222-kirimasim-cd76fe861.json`: `kirimasim 0.7.1 (commit cd76fe861de2), built with AppleClang 21.0.0.21000503` / `2026-12-22T09:44:42.335485+00:00` / 31/12332 execution checked; 0 entries refer to older inputs.
-- `composition-recheck-20261222-kirimasim-e7a1e0c8e.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-22T00:21:29.113216+00:00` / 12/12332 execution checked; 1 entries refer to older inputs.
 - `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:02:32.723659+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:02:32.782798+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `composition-targets-20261222-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with AppleClang 21.0.0.21000503` / `2026-12-21T22:02:32.735289+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:03:51.392872+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:05:06.687633+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `composition-targets-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:02:32.697630+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
@@ -94,11 +86,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `external-regressions-20261225-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T13:32:20.425047+00:00` / 4/12332 execution checked; 2 entries refer to older inputs.
-- `external-regressions-20261225-kirimasim-87178d30.json`: `kirimasim 0.7.3 (commit 87178d30c5f9), built with GNU 13.3.0` / `2026-12-25T13:34:21.347673+00:00` / 16/12332 execution checked; 2 entries refer to older inputs.
 - `external-regressions-20261225-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:27.497488+00:00` / 22/12332 execution checked; 2 entries refer to older inputs.
 - `external-regressions-20261225-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-25T13:34:33.493502+00:00` / 22/12332 execution checked; 2 entries refer to older inputs.
 - `fixture-review-20261218-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-18T00:38:20.744201+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
-- `fixture-review-20261218-kirimasim-9559fb63.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 16/12332 execution checked; 0 entries refer to older inputs.
 - `fixture-review-20261218-verilator.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)` / `2026-12-18T00:32:23.498587+00:00` / 12/12332 execution checked; 0 entries refer to older inputs.
 - `focused-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:49:11.346963+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -107,7 +97,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 481 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 550 entries refer to older inputs.
+- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9761/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -116,10 +107,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9900/12332 execution checked; 126 entries refer to older inputs.
-- `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 11/12332 execution checked; 8 entries refer to older inputs.
-- `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 16/12332 execution checked; 3 entries refer to older inputs.
-- `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 17/12332 execution checked; 1 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9829/12332 execution checked; 202 entries refer to older inputs.
+- `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 9/12332 execution checked; 10 entries refer to older inputs.
+- `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 14/12332 execution checked; 5 entries refer to older inputs.
+- `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 14/12332 execution checked; 5 entries refer to older inputs.
 - `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-stacktrace-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.209496+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-waveform-sections-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:23.947378+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -131,7 +122,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `inferred-formals-20261223-ghost.json`: `private build 21e088d167b7` / `2026-12-23T11:17:57.455870+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `inferred-formals-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T11:17:57.276734+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `inferred-formals-20261223-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0` / `2026-12-23T11:17:57.318081+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `inferred-formals-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403001+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `inferred-formals-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403455+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `instance-array-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:53:34.126372+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -140,7 +130,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim-mapped-witnesses-9559fb63-20261218.json`: `kirimasim 0.6.2 (commit 9559fb63b20e), built with AppleClang 21.0.0.21000401` / `2026-12-18T19:18:31.670123+00:00` / 5128/12332 execution checked; 33 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -175,7 +164,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-bg-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:27:03.095617+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:35:08.667883+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:47:02.737965+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-gaps-bj-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T02:59:06.090248+00:00` / 0/12332 execution checked; 6 entries refer to older inputs.
 - `language-gaps-bk-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:12:42.447458+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bl-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:18:31.359282+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bm-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T03:31:01.930588+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -185,8 +174,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-bq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:10:04.077450+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-br-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:26:23.135735+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-bs-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:38:59.333441+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-bt-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:46:35.523714+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
-- `language-gaps-bu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:58:58.886269+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
+- `language-gaps-bt-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:46:35.523714+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-bu-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T04:58:58.886269+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-bv-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:00:31.500075+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bw-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:04:55.719072+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-bx-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T05:15:40.576392+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
@@ -261,7 +250,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 execution checked; 15 entries refer to older inputs.
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `package-imports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T11:19:38.381360+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -292,8 +281,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 execution checked; 3 entries refer to older inputs.
@@ -317,25 +306,26 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `sv-policy-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:56:47.821428+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `sv2023-thin-20261121-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-20T21:24:39.791096+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 4 entries refer to older inputs.
+- `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 execution checked; 7 entries refer to older inputs.
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261223-ghost.json`: `private build a64904786773` / `2026-12-23T03:19:17.765872+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T03:19:17.474209+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `test-fix-20261223-kirimasim-e7a1e0c8.json`: `kirimasim 0.7.1 (commit e7a1e0c8ec14), built with GNU 13.3.0` / `2026-12-23T03:19:32.803620+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.519050+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fix-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.520665+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 execution checked; 7 entries refer to older inputs.
 - `test-fixes-20261226-ghost.json`: `private build 4a50bec71229` / `2026-12-25T17:15:04.988287+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261226-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T17:15:04.414859+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `test-fixes-20261226-kirimasim-3776daf6.json`: `kirimasim 0.7.3 (commit 3776daf69ea6), built with AppleClang 21.0.0.21000101` / `2026-12-25T17:15:04.621973+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261226-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-25T17:15:05.462018+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261226-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-25T17:15:05.461977+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261227-ghost.json`: `private build 8ea5d1885807` / `2026-12-26T23:34:47.500204+00:00` / 22/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261227-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-26T23:34:47.674237+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `test-fixes-20261227-kirimasim-73b756fc.json`: `kirimasim 0.7.4 (commit 73b756fcd3ae), built with AppleClang 21.0.0.21000503` / `2026-12-26T23:34:47.514974+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261227-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-26T23:35:28.794910+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261227-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-26T23:35:28.798464+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:05:48.404392+00:00` / 187/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-29T22:05:47.933603+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329802+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329805+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 4 entries refer to older inputs.
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -360,7 +350,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-live-handle-release-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:26:18.899826+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-runtime-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:03:03.112774+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 execution checked; 6 entries refer to older inputs.
 - `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `vpi-subtypes-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:44:11.512512+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-typespec-expressions-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:22:11.314750+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -544,6 +535,14 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: compilation-unit-20261111-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: compilation-unit-20261111-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-20261222-kirimasim-e7a1e0c8.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-arguments-20261222-kirimasim-efc4dcdb1.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-open-output-20261222-kirimasim-112ca85b5.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-recheck-20261222-kirimasim-c0d876873.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-recheck-20261222-kirimasim-c4081323f.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-recheck-20261222-kirimasim-cd76fe861.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-recheck-20261222-kirimasim-e7a1e0c8e.json : legacy, unknown, or stale runner provenance.
+- Not used: composition-targets-20261222-kirimasim-e7a1e0c8.json : legacy, unknown, or stale runner provenance.
 - Not used: config-expansion-20261126-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-function-ports-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: constant-function-ports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
@@ -651,7 +650,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: extended-gaps-20261124-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: extended-gaps-20261124-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: external-regressions-20261225-kirimasim-87178d30.json : legacy, unknown, or stale runner provenance.
 - Not used: finish-diagnostic-control-20261204-ghost.json : legacy, unknown, or stale runner provenance.
+- Not used: fixture-review-20261218-kirimasim-9559fb63.json : legacy, unknown, or stale runner provenance.
 - Not used: fixture-review-20261218-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: focused-gaps-20261124-kirimasim.json : legacy, unknown, or stale runner provenance.
@@ -804,6 +805,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: identifier-1024-isolated-20261125-verilator.json : legacy, unknown, or stale runner provenance.
 - Not used: identifier-1024-requalification-20261125-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: identifier-1024-requalification-20261125-verilator5.054.json : legacy, unknown, or stale runner provenance.
+- Not used: inferred-formals-20261223-kirimasim-e7a1e0c8.json : legacy, unknown, or stale runner provenance.
 - Not used: instance-array-ports-20261123-ghost-strict.json : legacy, unknown, or stale runner provenance.
 - Not used: instance-array-ports-20261123-kirimasim.json : legacy, unknown, or stale runner provenance.
 - Not used: instance-array-ports-20261123-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
@@ -854,6 +856,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: kirimasim-mapped-witnesses-683c3126-20261206.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212-negative-timing.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-mapped-witnesses-683c3126-20261212.json : legacy, unknown, or stale runner provenance.
+- Not used: kirimasim-mapped-witnesses-9559fb63-20261218.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-negative-timing-883908ce-20261212.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-negative-timing-883908ce-20261213.json : legacy, unknown, or stale runner provenance.
 - Not used: kirimasim-runner-revalidation-20261203.json : legacy, unknown, or stale runner provenance.
@@ -1597,6 +1600,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: test-fix-20261113-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fix-20261113-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fix-20261113-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fix-20261223-kirimasim-e7a1e0c8.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-icarus-include.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261031-icarus13.json : legacy, unknown, or stale runner provenance.
@@ -1606,6 +1610,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - Not used: test-fixes-20261112-kirimasim-7de185f7.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261112-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: test-fixes-20261112-verilator5.052-seed73.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fixes-20261226-kirimasim-3776daf6.json : legacy, unknown, or stale runner provenance.
+- Not used: test-fixes-20261227-kirimasim-73b756fc.json : legacy, unknown, or stale runner provenance.
 - Not used: test-issues-113-120-20261203-ghost.json : legacy, unknown, or stale runner provenance.
 - Not used: test-issues-113-120-20261203-verilator5.054-seed1.json : legacy, unknown, or stale runner provenance.
 - Not used: test-issues-113-120-20261203-verilator5.054-seed73.json : legacy, unknown, or stale runner provenance.
@@ -20146,7 +20152,7 @@ Acceptance criterion: Index query dimensions start with the slowest-varying at o
 
 Normative role: `mandatory`.
 
-- [test_array_ordering_methods_and_index_queries.sv](../tests/ch7/test_array_ordering_methods_and_index_queries.sv): Shows that the sum of int m \[ 2 \] \[ 3 \] with (item.index (1) is 3, index(2) is 6, and index() is 3. Distinguishing observation: Implementations that shake the dimension number from a fast change produce dim1 = 6 dim2 = 3, while implementations that keep the dimension within the default value produce default = 6.
+- [test_array_ordering_methods_and_index_queries.sv](../tests/ch7/test_array_ordering_methods_and_index_queries.sv) checks the outer sum of an array with 2 rows and 3 columns. Both index(1) and index() give 0 + 1 = 1. Summing the column indices inside each row and combining the results gives 6. Distinguishing observation: Flattening the array would produce a row index sum of 3.
 
 ### SV2023-7.12.4-EXTRACT-INDEX-QUERY
 
@@ -47338,7 +47344,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5-EXTRACT-BLOCK-GRAMMAR
 
-`18.5` / `normal` / Test mapped; execution unconfirmed
+`18.5` / `normal` / Execution confirmed
 
 Constraint blocks use braces containing solve-before and constraint expressions, supporting soft, distributions, uniqueness, implication, if/else, foreach and disable-soft forms under Syntax 18-2.
 
@@ -51273,7 +51279,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5-EXTRACT-POINT-GRAMMAR
 
-`19.5` / `normal` / Test mapped; execution unconfirmed
+`19.5` / `normal` / Execution confirmed
 
 Syntax 19-2 defines optional point type/name/iff, value/set/transition/default bins and options, with bins/ignore_bins/illegal_bins and optional wildcard forms and expression restrictions.
 
@@ -51577,7 +51583,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-CONSTRUCTION
 
-`19.5.1.1` / `normal` / Test mapped; execution unconfirmed
+`19.5.1.1` / `normal` / Execution confirmed
 
 with acts as evaluation for every candidate at covergroup construction; by default filter before bin distribution, or distribute before filtering with distribute_first.
 
@@ -60308,7 +60314,8 @@ Acceptance criterion: The load target may be an unpacked array or partially inde
 
 Normative role: `mandatory`.
 
-- [test_illegal_readmem_higher_range.sv](../tests/ch21/test_illegal_readmem_higher_range.sv): 2 Choose the highest dimension of the dimension array m \[ 0:1 \] \[ 0:2 \] in the range m \[ 0:1 \] Write $readmemh. 21.4 indexes higher dimensions and allows slicing only to the lowest dimension. Distinguishing observation: Implementations that accept maximum dimension ranges accept the design and do not issue line 21 error.
+- In [test_illegal_readmem_higher_range.sv](../tests/ch21/test_illegal_readmem_higher_range.sv), the higher of the two specified dimensions of the 3-dimensional array is a range in m\[0:1\]\[0\]. Distinguishing observation: Allowing a slice before the last specified dimension would make line 21 pass.
+- In [test_readmem_slice_before_unspecified_dimension.sv](../tests/ch21/test_readmem_slice_before_unspecified_dimension.sv), both rows receive the file values in order when a slice selects the last specified dimension and the trailing dimension is omitted. Distinguishing observation: An implementation that rejects all slices fails this load.
 
 ### SV2023-21.4-EXTRACT-MEMORY-DIRECTION
 
@@ -91567,7 +91574,7 @@ Acceptance criterion: VPI_COMPATIBILITY_VERSION_1800v2017 selects the correspond
 
 Normative role: `definition`.
 
-- [test_vpi_compatibility_1800v2017_mode.sv](../tests/ch36/test_vpi_compatibility_1800v2017_mode.sv): Displays the preprocessor deployment result in strings for each of the following: VPI the application defines VPI_COMPATIBILITY_VERSION_1800v2017 as 1 before the first VPI header, VPI_COMPATIBILITY_H is defined in the startup routine (expected 1), and the redefined object 14 routine name. The expected output is "vpi_X calls vpi_X_1800v2012" for all rows 14 (because the symbol 1800v 2017 in L.2 defines the symbol 1800v 2012). From the start-time callback registered in vpi_register_cb after redefinition, use the redefined vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle to display all the 9 rows in column 2012/2017/2023 of Table 36-10: mem·ia·ta·ra returns vpiRegArray, iv·tv·rv returns vpiIntegerVar·vpiTimeVar·vpiRealVar (line 1,3,4), vpiMemory returns mem as vpiRegArray and vpiMemoryWord returns vpiReg of 4 (line 1,2), vpiVariables contains lv: vpiReg and an array of 4 (line 5), vpiReg to ia/ta/ra returns vpiIntegerVar / vpiTimeVar / vpiRealVar of 2 each (line 6), vpiRegArray returns ia mem ra ta (line 7), vpiInterfaceDecl to class defn holder returns NULL (line 8), and vpiInterfaceDecl to class typespec from h returns vif vpiVirtualInterfaceVar (line 9). Distinguishing observation: 1800v 2017 Ignore symbol vpi_user.h (if vpi_compatibility.h is not included, or there is no branch of 2017), line 1 becomes VPI_COMPATIBILITY_H 0 and line 14 becomes "vpi_X calls vpi_X". If 2017 is mismatched to a different version (e.g. 1800v 2009 or 1364v 2005), the 14 line suffix will change to _1800v2009, etc., and the behavior will also change: 1800v In the 2009 variant, line 8 will output "vif" vpiRefObj (not NULL), and in the 1364 variant, the array lv and the type vpiVariables will disappear, and the type of ia/ta/ra will be vpiIntegerVar / vpiTimeVar / vpiRealVar and vpiRegArray will be only mem. 1800v Even if the contents of the variant behave like the old version, the same line will change even if it is expanded to 2012 name. 1800v 2012/2017/2023 columns are specifically matched to the selected compatible version, both in name and behavior.
+- In [test_vpi_compatibility_1800v2017_mode.sv](../tests/ch36/test_vpi_compatibility_1800v2017_mode.sv), the VPI application defines VPI_COMPATIBILITY_VERSION_1800v2017 as 1 before its first VPI header. In cbStartOfSimulation it reports whether VPI_COMPATIBILITY_H is defined (expected 1) and prints the stringified expansions of the 14 routine names subject to remapping. The expected output is "vpi_X calls vpi_X_1800v2012" for all rows 14 (because the symbol 1800v 2017 in L.2 defines the symbol 1800v 2012). From the start-time callback registered in vpi_register_cb after redefinition, use the redefined vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle to display all the 9 rows in column 2012/2017/2023 of Table 36-10: mem·ia·ta·ra returns vpiRegArray, iv·tv·rv returns vpiIntegerVar·vpiTimeVar·vpiRealVar (line 1,3,4), vpiMemory returns mem as vpiRegArray and vpiMemoryWord returns vpiReg of 4 (line 1,2), vpiVariables contains lv: vpiReg and an array of 4 (line 5), vpiReg to ia/ta/ra returns vpiIntegerVar / vpiTimeVar / vpiRealVar of 2 each (line 6), vpiRegArray returns ia mem ra ta (line 7), vpiInterfaceDecl to class defn holder returns NULL (line 8), and vpiInterfaceDecl to class typespec from h returns vif vpiVirtualInterfaceVar (line 9). Distinguishing observation: 1800v 2017 Ignore symbol vpi_user.h (if vpi_compatibility.h is not included, or there is no branch of 2017), line 1 becomes VPI_COMPATIBILITY_H 0 and line 14 becomes "vpi_X calls vpi_X". If 2017 is mismatched to a different version (e.g. 1800v 2009 or 1364v 2005), the 14 line suffix will change to _1800v2009, etc., and the behavior will also change: 1800v In the 2009 variant, line 8 will output "vif" vpiRefObj (not NULL), and in the 1364 variant, the array lv and the type vpiVariables will disappear, and the type of ia/ta/ra will be vpiIntegerVar / vpiTimeVar / vpiRealVar and vpiRegArray will be only mem. 1800v Even if the contents of the variant behave like the old version, the same line will change even if it is expanded to 2012 name. 1800v 2012/2017/2023 columns are specifically matched to the selected compatible version, both in name and behavior.
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2023
 
@@ -91579,7 +91586,7 @@ Acceptance criterion: VPI_COMPATIBILITY_VERSION_1800v2023 selects the correspond
 
 Normative role: `definition`.
 
-- [test_vpi_compatibility_1800v2023_mode.sv](../tests/ch36/test_vpi_compatibility_1800v2023_mode.sv): Displays the preprocessor deployment result in strings for each of the following: VPI the application defines VPI_COMPATIBILITY_VERSION_1800v2023 as 1 before the first VPI header, VPI_COMPATIBILITY_H is defined in the startup routine (expected 1), and the redefined object 14 routine name. 14 vpi_X calls vpi_X_1800v2012 L.2 1800v 1800v 2023 is expected to define the 2012 symbol. From the start-time callback registered in vpi_register_cb after redefinition, use the redefined vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle to display all the 9 rows in column 2012/2017/2023 of Table 36-10: mem·ia·ta·ra returns vpiRegArray, iv·tv·rv returns vpiIntegerVar·vpiTimeVar·vpiRealVar (line 1,3,4), vpiMemory returns mem as vpiRegArray and vpiMemoryWord returns vpiReg of 4 (line 1,2), vpiVariables contains lv: vpiReg and an array of 4 (line 5), vpiReg to ia/ta/ra returns vpiIntegerVar / vpiTimeVar / vpiRealVar of 2 each (line 6), vpiRegArray returns ia mem ra ta (line 7), vpiInterfaceDecl to class defn holder returns NULL (line 8), and vpiInterfaceDecl to class typespec from h returns vif vpiVirtualInterfaceVar (line 9). Distinguishing observation: vpi_user.h that ignores the 1800v 2023 symbol (by not including vpi_compatibility.h or lacking the 2023 branch) makes line 1 give VPI_COMPATIBILITY_H 0 and changes line 14 to vpi_X calls vpi_X. Mapping 2023 to another version, such as 1800v 2009 or 1364v 2005, changes the suffix on the 14 lines to _1800v2009 or similar and also changes behavior. The 1800v 2009 variant makes vpiInterfaceDecl on a class definition return vif as vpiRefObj rather than NULL, and the class typespec side also becomes vpiRefObj. In the 1364 system, the lv and the sequence are deleted from vpiVariables, the type of ia/ta/ra becomes vpiIntegerVar / vpiTimeVar / vpiRealVar, and vpiRegArray becomes only mem. 1800v Even if the contents of the variant behave like the old version, the same line will change even if it is expanded to 2012 name. 1800v 2012/2017/2023 columns are specifically matched to the selected compatible version, both in name and behavior.
+- In [test_vpi_compatibility_1800v2023_mode.sv](../tests/ch36/test_vpi_compatibility_1800v2023_mode.sv), the VPI application defines VPI_COMPATIBILITY_VERSION_1800v2023 as 1 before its first VPI header. In cbStartOfSimulation it reports whether VPI_COMPATIBILITY_H is defined (expected 1) and prints the stringified expansions of the 14 routine names subject to remapping. 14 vpi_X calls vpi_X_1800v2012 L.2 1800v 1800v 2023 is expected to define the 2012 symbol. From the start-time callback registered in vpi_register_cb after redefinition, use the redefined vpi_handle_by_name / vpi_iterate / vpi_scan / vpi_get / vpi_get_str / vpi_handle to display all the 9 rows in column 2012/2017/2023 of Table 36-10: mem·ia·ta·ra returns vpiRegArray, iv·tv·rv returns vpiIntegerVar·vpiTimeVar·vpiRealVar (line 1,3,4), vpiMemory returns mem as vpiRegArray and vpiMemoryWord returns vpiReg of 4 (line 1,2), vpiVariables contains lv: vpiReg and an array of 4 (line 5), vpiReg to ia/ta/ra returns vpiIntegerVar / vpiTimeVar / vpiRealVar of 2 each (line 6), vpiRegArray returns ia mem ra ta (line 7), vpiInterfaceDecl to class defn holder returns NULL (line 8), and vpiInterfaceDecl to class typespec from h returns vif vpiVirtualInterfaceVar (line 9). Distinguishing observation: vpi_user.h that ignores the 1800v 2023 symbol (by not including vpi_compatibility.h or lacking the 2023 branch) makes line 1 give VPI_COMPATIBILITY_H 0 and changes line 14 to vpi_X calls vpi_X. Mapping 2023 to another version, such as 1800v 2009 or 1364v 2005, changes the suffix on the 14 lines to _1800v2009 or similar and also changes behavior. The 1800v 2009 variant makes vpiInterfaceDecl on a class definition return vif as vpiRefObj rather than NULL, and the class typespec side also becomes vpiRefObj. In the 1364 system, the lv and the sequence are deleted from vpiVariables, the type of ia/ta/ra becomes vpiIntegerVar / vpiTimeVar / vpiRealVar, and vpiRegArray becomes only mem. 1800v Even if the contents of the variant behave like the old version, the same line will change even if it is expanded to 2012 name. 1800v 2012/2017/2023 columns are specifically matched to the selected compatible version, both in name and behavior.
 
 ### SV2023-36.12.2.1-EXTRACT-ONE-CONSISTENT-MODE
 
@@ -92264,7 +92271,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.3.5-EXTRACT-PROPERTY-EFFECT-ERROR
 
-`37.3.5` / `error` / Test mapped; execution unconfirmed
+`37.3.5` / `error` / Execution confirmed
 
 Requesting a property/relation is an error if the implementation cannot determine it without evaluating side effects; detection ability may vary among implementations.
 
@@ -96243,7 +96250,7 @@ Acceptance criterion: Ports support indexed/multi-indexed access and get/put_del
 
 Normative role: `definition`.
 
-- [test_vpi_indexed_ports_and_input_delays.sv](../tests/ch37/test_vpi_indexed_ports_and_input_delays.sv): Exercise single and multiple indices, an out-of-range control, and delay writes and readbacks on ordinary input ports, then compare signal arrival times with an adjacent input as the control.
+- [test_vpi_indexed_ports_and_input_delays.sv](../tests/ch37/test_vpi_indexed_ports_and_input_delays.sv): Exercise single and multiple indices, an out-of-range control, and delay writes and readbacks on ordinary input ports, then compare signal arrival times with an adjacent input as the control. At simulation start the application sets delays on the net-connected input. Its edges occur at 13 and 25, and those of its neighbor at 10 and 20.
 
 ### SV2023-37.14-EXTRACT-INTERFACE-NO-DELAY
 
@@ -97697,7 +97704,7 @@ Acceptance criterion: Interconnect-array vpiSize is its element count; a nonarra
 
 Normative role: `mandatory`.
 
-- [test_vpi_interconnect_net_type_size.sv](../tests/ch37/test_vpi_interconnect_net_type_size.sv): The vpiSize of the interconnect array ia \[ 0:2 \] is the number of elements 3, and the vpiSize of the non-array interconnect net iw \[ 3:0 \] is the number of the wand port of the connection 4. Distinguishing observation: In an implementation where the vpiSize of the array is the bit number and the size of the net of the connection, it becomes 3 instead of 1 or 4, and in an implementation where the non-array net is always 1, the size of iw changes.
+- In [test_vpi_interconnect_net_type_size.sv](../tests/ch37/test_vpi_interconnect_net_type_size.sv), the interconnect array ia\[0:2\] has vpiSize equal to its element count 3. The scalar interconnect declaration iw takes its vpiSize of 4 from the connected wand port. Distinguishing observation: In an implementation where the vpiSize of the array is the bit number and the size of the net of the connection, it becomes 3 instead of 1 or 4, and in an implementation where the non-array net is always 1, the size of iw changes.
 
 ### SV2023-37.16-EXTRACT-INTERCONNECT-TYPE
 
@@ -106138,7 +106145,7 @@ Acceptance criterion: 37.44 defines a one-to-one relation from thread to stateme
 
 Normative role: `definition`.
 
-- [test_vpi_frame_automatics_thread.sv](../tests/ch37/test_vpi_frame_automatics_thread.sv): vpi_handle(vpiOrigin, thread) is a vpiSysTaskCall at line 35 and vpi_compare_objects with vpi_handle(vpiSysTfCall, NULL) prints 1: 'thread origin: vpiSysTaskCall at line 35, is current call 1'. Distinguishing observation: A thread origin that is another statement or NULL changes the line to 0 or to a different type or line.
+- In [test_vpi_frame_automatics_thread.sv](../tests/ch37/test_vpi_frame_automatics_thread.sv), the object returned by vpi_handle(vpiOrigin, thread) has the type of a statement active in this design. Distinguishing observation: The test rejects NULL and non-statement objects. It allows the origin to differ from the current system task call.
 
 ### SV2023-37.44-EXTRACT-DIAGRAM-004
 
@@ -115367,7 +115374,7 @@ Acceptance criterion: Sequential UDP updates require vpiNoDelay and ignore primi
 
 Normative role: `mandatory`.
 
-- [test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv](../tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv): Verify that the state write is immediate despite the instance delay and is used by the next clock edge; require an error for a pure-transport write.
+- In [test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv](../tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv), the state changes immediately despite the instance delay and the next clock edge uses that state. A pure transport write reports an error through vpi_chk_error.
 
 ### SV2023-38.35-EXTRACT-ONE-VALUE
 
@@ -118441,7 +118448,7 @@ Acceptance criterion: Coverage over an instance/block is the sum of its containe
 
 Normative role: `mandatory`.
 
-- [test_coverage_scope_sums.sv](../tests/ch40/test_coverage_scope_sums.sv): for the maximum of 4 types and the current value of statement/toggle, the test prints yes when the value for the definition name is the sum of u1 and u2, the hierarchy of u1 gives the sum of u1 and u1.in, and the top hierarchy gives the sum of top and the 2 hierarchies. Distinguishing observation: In an implementation where the value of an instance or a hierarchy is not the sum over the primitives it contains, one of the lines becomes no.
+- For the maxima of 4 coverage types and the current statement and toggle counts, [test_coverage_scope_sums.sv](../tests/ch40/test_coverage_scope_sums.sv) prints yes if the definition equals the sum of u1 and u2, the u1 hierarchy equals the sum of u1 and u1.in, and the target hierarchy equals top plus its 2 subtrees. Distinguishing observation: In an implementation where the value of an instance or a hierarchy is not the sum over the primitives it contains, one of the lines becomes no.
 
 ### SV2023-40.2.2-EXTRACT-FSM-COVERAGE-DEFINITION
 
@@ -119150,7 +119157,7 @@ Acceptance criterion: Save current coverage under the name using implementation-
 
 Normative role: `mandatory`.
 
-- [test_coverage_save_merge.sv](../tests/ch40/test_coverage_save_merge.sv): the test reads the current value of toggle coverage before and after $coverage_save and prints that it is the same value and that, if the save is OK, a merge of the same name gives OK. Distinguishing observation: In an implementation where saving changes the coverage of the simulation, the saving does not change line becomes wrong, and in one that cannot retrieve the data by the saved name, the merge after a successful save line becomes wrong.
+- [test_coverage_save_merge.sv](../tests/ch40/test_coverage_save_merge.sv) compares toggle coverage before and after $coverage_save in target, which excludes the measuring variables. It reports whether the counts agree and whether saving with status OK leads to a merge with status OK under the same name. Distinguishing observation: In an implementation where saving changes the coverage of the simulation, the saving does not change line becomes wrong, and in one that cannot retrieve the data by the saved name, the merge after a successful save line becomes wrong.
 
 ### SV2023-40.3.2.5-EXTRACT-SAVE-SIGNATURE
 
@@ -137742,7 +137749,7 @@ Acceptance criterion: SV_MASK(N) uses bitwise complement of (-1 shifted left N),
 
 Normative role: `definition`.
 
-- [test_svdpi_h_sv_mask.sv](../tests/ch35/test_svdpi_h_sv_mask.sv): Stringify the replacement list of SV_MASK and compare it with (~(-1\<\<(N))). Compare the first 3 expected-output lines to show that SV_MASK(5) has type int and that SV_MASK(1) / (5) / (31) yields 0x1 / 0x1f / 0x7fffffff. Distinguishing observation: A mask written with a formula differing from the standard, such as ~(0xffffffffU \< \< (N)) or ((1 \< \< (N)) - 1), makes line 1 give 0. An unsigned expression also makes line 2 give 0, differing from expected output.
+- [test_svdpi_h_sv_mask.sv](../tests/ch35/test_svdpi_h_sv_mask.sv) checks the replacement tokens and int type of SV_MASK and verifies that SV_GET_UNSIGNED_BITS expands to include the same mask. The test never evaluates a left shift of a negative number. Distinguishing observation: Whitespace may differ. An unsigned constant or a different expression fails the comparison.
 - [test_svdpi_h_mask_expansion_only.sv](../tests/ch35/test_svdpi_h_mask_expansion_only.sv): Stringify a symbolic expansion of SV_MASK and check its replacement tokens without evaluating it.
 
 ### SV2023-H.10.1.2-EXTRACT-NCHUNKS
@@ -140543,7 +140550,7 @@ Acceptance criterion: SV_MASK(N) is complement of (-1\<\<N), as supplied; unused
 
 Normative role: `definition`.
 
-- [test_svdpi_h_sv_mask.sv](../tests/ch35/test_svdpi_h_sv_mask.sv): Stringify the replacement sequence of SV_MASK(N) and compare it with (~(-1\<\<(N))). Print that SV_MASK(5) has type int, that SV_MASK(1/5/31) = 0x1 / 0x1f / 0x7fffffff, and that SV_GET_UNSIGNED_BITS(0x1234, 4) = 4. Distinguishing observation: In an implementation where the mask is written with unsigned, such as 0xffffffffU, the type row is 0, and if it is written in another expression, the substitution column row is 0. In the implementation without subtracting N bits, the value row is 0.
+- [test_svdpi_h_sv_mask.sv](../tests/ch35/test_svdpi_h_sv_mask.sv) checks the replacement tokens and int type of SV_MASK and verifies that SV_GET_UNSIGNED_BITS expands to include the same mask. The test never evaluates a left shift of a negative number. Distinguishing observation: Whitespace may differ. An unsigned constant or a different expression fails the comparison.
 
 ### SV2023-I.3-EXTRACT-NCHUNKS
 

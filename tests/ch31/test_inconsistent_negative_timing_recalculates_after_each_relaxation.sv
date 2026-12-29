@@ -26,8 +26,7 @@
 // of the checks that still conflict: -7 first, then -5. Either reading leaves
 // y delayed by 3.
 `timescale 1ns/100ps
-module test_inconsistent_negative_timing_recalculates_after_each_relaxation;
-  bit x, y, z;
+module timing_target(input var bit x, y, z);
   wire delayed_x, delayed_y, delayed_z;
   time y_rise;
   always @(posedge delayed_y) y_rise = $time;
@@ -37,11 +36,17 @@ module test_inconsistent_negative_timing_recalculates_after_each_relaxation;
     $setuphold(posedge z, posedge y, -5, 9, , , , delayed_z, delayed_y);
     $setuphold(posedge y, posedge z, -3, 7, , , , delayed_y, delayed_z);
   endspecify
+endmodule
+
+module test_inconsistent_negative_timing_recalculates_after_each_relaxation;
+  bit x, y, z;
+  timing_target dut(x, y, z);
   initial begin
     #20 x = 1;
     y = 1;
     z = 1;
-    #1 $display("early x/y/z=%b%b%b", delayed_x, delayed_y, delayed_z);
-    #6 $display("late x/y/z=%b%b%b y_rise=%0d", delayed_x, delayed_y, delayed_z, y_rise);
+    #1 $display("early x/y/z=%b%b%b", dut.delayed_x, dut.delayed_y, dut.delayed_z);
+    #6 $display("late x/y/z=%b%b%b y_rise=%0d",
+                dut.delayed_x, dut.delayed_y, dut.delayed_z, dut.y_rise);
   end
 endmodule

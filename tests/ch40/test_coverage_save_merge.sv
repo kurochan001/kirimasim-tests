@@ -23,8 +23,14 @@
 // data in files named after the given names, in the current directory or
 // elsewhere.
 
+module save_target(input logic [3:0] data);
+  logic [3:0] observed;
+  always @(data) observed = data;
+endmodule
+
 module test_coverage_save_merge;
   logic [3:0] d = 0;
+  save_target target(d);
   int cov_before, cov_after, saved, saved_again, merged, missing;
 
   task automatic expect_ok(string what, bit ok);
@@ -39,9 +45,9 @@ module test_coverage_save_merge;
     #1 d = 4'b0101;
     #1 d = 4'b1010;
     #1;
-    cov_before = $coverage_get(`SV_COV_TOGGLE, `SV_COV_HIER, test_coverage_save_merge);
+    cov_before = $coverage_get(`SV_COV_TOGGLE, `SV_COV_HIER, target);
     saved = $coverage_save(`SV_COV_TOGGLE, "test_coverage_save_merge_db");
-    cov_after = $coverage_get(`SV_COV_TOGGLE, `SV_COV_HIER, test_coverage_save_merge);
+    cov_after = $coverage_get(`SV_COV_TOGGLE, `SV_COV_HIER, target);
     saved_again = $coverage_save(`SV_COV_TOGGLE, "test_coverage_save_merge_db");
     merged = $coverage_merge(`SV_COV_TOGGLE, "test_coverage_save_merge_db");
     missing = $coverage_merge(`SV_COV_TOGGLE, "test_coverage_save_merge_never_saved");

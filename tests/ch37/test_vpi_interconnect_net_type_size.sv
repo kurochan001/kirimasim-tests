@@ -29,7 +29,7 @@ module icts_tri1 (inout tri1 t);
 endmodule
 
 module test_vpi_interconnect_net_type_size;
-  interconnect [3:0] iw;
+  interconnect iw;
   interconnect ia [0:2];
 
   icts_wand cw (.w(iw));

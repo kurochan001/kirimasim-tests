@@ -22,8 +22,7 @@
 // precision is finer than the time unit, so $time gives the same times under
 // either reading.
 `timescale 1ns/100ps
-module test_inconsistent_negative_limits_clear_numerically_smallest_limit;
-  bit left_signal, right_signal;
+module timing_target(input var bit left_signal, right_signal);
   wire delayed_left, delayed_right;
   time right_rise;
   always @(posedge delayed_right) right_rise = $time;
@@ -33,11 +32,15 @@ module test_inconsistent_negative_limits_clear_numerically_smallest_limit;
     $setuphold(posedge right_signal, posedge left_signal, -2, 6, , , ,
                delayed_right, delayed_left);
   endspecify
+endmodule
 
+module test_inconsistent_negative_limits_clear_numerically_smallest_limit;
+  bit left_signal, right_signal;
+  timing_target dut(left_signal, right_signal);
   initial begin
     #20 left_signal = 1;
     right_signal = 1;
-    #1 $display("early=%b%b", delayed_left, delayed_right);
-    #4 $display("late=%b%b right_rise=%0d", delayed_left, delayed_right, right_rise);
+    #1 $display("early=%b%b", dut.delayed_left, dut.delayed_right);
+    #4 $display("late=%b%b right_rise=%0d", dut.delayed_left, dut.delayed_right, dut.right_rise);
   end
 endmodule

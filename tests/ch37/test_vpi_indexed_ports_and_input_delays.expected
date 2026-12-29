@@ -9,3 +9,4 @@ rise after=1 peer=1
 fall before=1 peer=0
 fall after=0 peer=0
 edge ticks rise=13 fall=25
+peer ticks rise=10 fall=20

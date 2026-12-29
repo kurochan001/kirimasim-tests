@@ -4,7 +4,7 @@ output with its expected output.
 
 Usage:
     python3 tools/run_kirimasim.py [--kirimasim PATH] [--include DIR] [-j N]
-                                   [--json FILE] [TEST ...]
+                                   [--allow-system] [--json FILE] [TEST ...]
 
 With no TEST arguments, runs every test whose :type: is not formal. A formal
 test belongs to tools/run_sby.py and has no expected output, so a simulation
@@ -39,13 +39,10 @@ the build has the option and that the option, and only the option, delays
 the references of negative limits; the test then runs with it. Without a
 qualified option the test is unsupported without running it, as in
 tools/run_ghost.py.
-The tests of DEDICATED_SETUP need a setup that this runner does not give
-kirimasim and that kirimasim has no option for, so they are unsupported
-without running them, as in tools/run_ghost.py: library maps, which no runner
-passes (they are not sources, see suite_results.files), cells compiled
-separately and bound by a configuration, a resume after an interactive $stop,
-staged standard include paths and a selected default keyword set.
-
+The library map and precompiled cell tests of DEDICATED_SETUP need setup
+that this runner does not provide. Other special options apply only to the
+cases in SPECIAL_OPTIONS. --allow-system opts in to the two reviewed
+$system tests on a trusted, isolated host.
 A test with `:should_fail_because:` is an illegal design, which matches when
 kirimasim rejects it (exit code 2) with an error at the place
 `:expected_stderr_regex:` names; when the error says the design uses what
@@ -74,6 +71,7 @@ that tools/suite_results.py describes.
 import argparse
 import concurrent.futures
 import functools
+import hashlib
 import os
 import re
 import shutil
@@ -129,9 +127,6 @@ NEGATIVE_TIMING_LINE = re.compile(r"setup=(\d+) recovery=(\d+)")
 _LIBRARY_MAPS = "requires ordered library maps"
 _PRECOMPILED = "requires separate library compilation and binding"
 DEDICATED_SETUP = {
-    "ch20/test_stop_suspends_each_call_and_resumes_same_tick": "requires interactive resume",
-    "ch22/test_angle_include_search_uses_only_standard_files": "requires staged standard include paths",
-    "ch22/test_selected_default_keyword_set_controls_bit": "requires a selected default keyword set",
     "ch33/test_config_precompiled_cells": _PRECOMPILED,
     "ch33/test_config_precompiled_transitive_cells": _PRECOMPILED,
     "ch3/test_library_contains_all_seven_cell_categories": _LIBRARY_MAPS,
@@ -150,6 +145,33 @@ DEDICATED_SETUP = {
     "ch33/test_library_search_option_follows_two_names_in_order": _LIBRARY_MAPS,
     "ch33/test_library_search_option_overrides_map_default_order": _LIBRARY_MAPS,
     "ch33/test_nested_library_map_includes_restore_the_containing_directory": _LIBRARY_MAPS,
+}
+REPEATED_STOP = "ch20/test_stop_suspends_each_call_and_resumes_same_tick"
+DEFAULT_LEVEL = "ch20/test_control_diagnostic_argument_defaults_to_one"
+ANGLE_INCLUDE = "ch22/test_angle_include_search_uses_only_standard_files"
+DEFAULT_KEYWORDS = "ch22/test_selected_default_keyword_set_controls_bit"
+# Only these two self-contained inputs were reviewed for host execution.
+# Recheck the source before updating a digest, even for a comment change.
+SYSTEM_SOURCES = {
+    "ch20/test_system_call_null_command": "171d71e2e8339240f1948a0593ac534878c58c51ec966c5739720d803eb47639",
+    "ch20/test_system_call_status": "deb3921a6e37915ee46c2006b3ca000cba57c2c7f9c0d28d2dcace696ecd2b2f",
+}
+SPECIAL_OPTIONS = {
+    **dict.fromkeys(SYSTEM_SOURCES, "--allow-system"),
+    REPEATED_STOP: "--stop=suspend",
+    DEFAULT_LEVEL: "--stop=suspend",
+    ANGLE_INCLUDE: "--isystem",
+    DEFAULT_KEYWORDS: "--keywords=1364-2005",
+    "ch20/test_assertcontrol_callbacks_system": "--code-coverage=assertion",
+    "ch40/test_vpi_covered_count_assertion_successes": "--code-coverage=assertion",
+    "ch40/test_vpi_covered_count_fsm_state_sum": "--code-coverage=fsm",
+    "ch37/test_vpi_delay_source_and_effective": "--vpi-delays",
+    "ch37/test_vpi_handle_creating_routines": "--vpi-delays",
+    "ch37/test_vpi_intermod_path_delays": "--vpi-delays",
+    "ch37/test_vpi_indexed_ports_and_input_delays": "--vpi-delays",
+    "ch38/test_38_extra_intermod_delays": "--vpi-delays",
+    "ch38/test_vpi_gate_delays": "--vpi-delays",
+    "ch38/test_vpi_put_delays_primitive_counts": "--vpi-delays",
 }
 UNSUPPORTED = re.compile(r"error: unsupported: (.*)")
 MISSING_SOLVER = re.compile(
@@ -344,21 +366,86 @@ def stacktrace_frames(module: str, lines: list[str]) -> str:
     return ",".join(scope.rsplit(".", 1)[-1] for scope in scopes[:-1]) or "top level"
 
 
+@functools.lru_cache(maxsize=None)
+def option_help(exe: str) -> str:
+    with tempfile.TemporaryDirectory() as work:
+        result = subprocess.run([exe, "--help"], cwd=work, capture_output=True,
+                                text=True, errors="replace", timeout=25)
+    if result.returncode:
+        raise RuntimeError(f"kirimasim --help exited with {result.returncode}")
+    return result.stdout + "\n" + result.stderr
+
+
+def supports(exe: str, option: str) -> bool:
+    help_text = option_help(exe)
+    name, _, value = option.partition("=")
+    if not re.search(r"(?<!\S)" + re.escape(name) + r"(?=[=\s]|$)", help_text):
+        return False
+    if name == "--stop":
+        return bool(re.search(r"--stop=[^\s]*\bsuspend\b", help_text))
+    if name == "--code-coverage":
+        return bool(re.search(r"\b" + value + r"\b", help_text))
+    return True
+
+
+def run_control(test: Path, exe: str, tmp: str, case: str) -> tuple[str, str]:
+    """Check suspension independently of the debugger's presentation."""
+    def invoke(commands, *args):
+        return subprocess.run([exe, "--stop=suspend", str(test.resolve()), *args],
+                              cwd=tmp, input=commands, text=True, errors="replace",
+                              capture_output=True, timeout=RUN_TIMEOUT)
+
+    def matches(result, lines):
+        return (result.returncode == 0 and result.stdout.splitlines() == lines
+                and not re.search(r": (error|fatal): ", result.stderr)
+                and not suite_results.judge_run(test, result.returncode, result.stderr))
+
+    expected = expected_output(test).splitlines()
+    if case == REPEATED_STOP:
+        # The shared transcript includes debugger output. Compare every
+        # design line and prove that either stop can terminate the run.
+        lines = [line for line in expected
+                 if not re.fullmatch(r"\d+ ticks|\*\* Continue \*\*", line)]
+        for commands, want in (("finish\n", lines[:1]), ("continue\nfinish\n", lines[:3]),
+                               ("continue\ncontinue\n", lines)):
+            if not matches(invoke(commands), want):
+                return "fail", "stop/resume sequence or simulation time differs"
+        return "pass", ""
+
+    for task in ("stop", "finish"):
+        args = [] if task == "stop" else ["+finish-control"]
+        want = expected if task == "stop" else expected[:1]
+        for level in (None, 0, 1, 2):
+            extra = [] if level is None else [f"+level={level}"]
+            result = invoke("continue\n" if task == "stop" else "", *args, *extra)
+            if not matches(result, want):
+                return "fail", f"${task} execution sequence differs at level {level}"
+            # Omitted and explicit arguments occur on different source lines.
+            notices = re.findall(r"(?m)^.*?" + re.escape(test.name) +
+                                 r":\d+(?::\d+)?: (\$(?:stop|finish) at .*)$", result.stderr)
+            usage = "kirimasim: info: usage " in result.stderr
+            if notices != ([] if level == 0 else [f"${task} at 17 ns"]) or usage != (level == 2):
+                return "fail", f"${task} diagnostic differs at level {level}"
+    return "pass", ""
+
+
 def run(test: Path, kirimasim: str, prefix: Path | None = None,
-        negative_timing: tuple[str, ...] = (), include: Path | None = None) -> tuple[str, str]:
+        negative_timing: tuple[str, ...] = (), include: Path | None = None,
+        allow_system: bool = False) -> tuple[str, str]:
     """The status of the test (pass, fail, known or unsupported) and the
     reason. Whatever goes wrong with one test, such as an error of this
     script, is a failure of that test and does not end the run of the others."""
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         try:
-            status, why = judge(test, kirimasim, tmp, prefix, negative_timing, include)
+            status, why = judge(test, kirimasim, tmp, prefix, negative_timing, include, allow_system)
         except Exception as error:   # one test must not end the run
             status, why = "fail", f"runner error: {type(error).__name__}: {error}"
         return status, neutral(why, tmp, prefix)
 
 
 def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
-          negative_timing: tuple[str, ...] = (), include: Path | None = None) -> tuple[str, str]:
+          negative_timing: tuple[str, ...] = (), include: Path | None = None,
+          allow_system: bool = False) -> tuple[str, str]:
     negative = header_field(test, "negative_timing") == "enabled"
     if negative and not negative_timing:
         return "unsupported", "requires a negative timing check option"
@@ -368,6 +455,22 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
         case = None
     if case in DEDICATED_SETUP:
         return "unsupported", DEDICATED_SETUP[case]
+    path = test.resolve()
+    option = SPECIAL_OPTIONS.get(case)
+    if case in SYSTEM_SOURCES:
+        if not allow_system:
+            return "unsupported", "requires explicit --allow-system on a trusted isolated host"
+        source = path.read_bytes()
+        if hashlib.sha256(source).hexdigest() != SYSTEM_SOURCES[case]:
+            return "fail", "unreviewed $system input"
+        path = Path(tmp) / test.name
+        path.write_bytes(source)
+        shutil.copyfile(test.with_suffix(".expected"), path.with_suffix(".expected"))
+        test = path
+    if option and not supports(kirimasim, option):
+        return "unsupported", f"requires kirimasim {option}"
+    if case in (REPEATED_STOP, DEFAULT_LEVEL):
+        return run_control(test, kirimasim, tmp, case)
     libraries, why = c_libraries(test, include or c_headers(kirimasim), tmp)
     if why:
         return "fail", why
@@ -387,8 +490,25 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
         options.append(f"--wave={fst_file}")
     if negative:
         options.extend(negative_timing)
-    path = test.resolve()
+    if any(arg.split("=", 1)[0] == "--allow-system" for arg in args):
+        return "fail", "--allow-system cannot be set by test metadata"
+    if case == ANGLE_INCLUDE:
+        fixture = path.parent / "angle_include_search"
+        shutil.copytree(fixture / "working", tmp, dirs_exist_ok=True)
+        include_dirs = [fixture / "user"]
+        options.append(f"--isystem={fixture / 'standard'}")
+    elif option:
+        if option == "--code-coverage=fsm":
+            args.remove("--fsm-coverage")
+        options.append(option)
     try:
+        if case == DEFAULT_KEYWORDS:
+            control = subprocess.run([kirimasim, "--keywords=1800-2023", str(path)],
+                                     capture_output=True, text=True, errors="replace", cwd=tmp,
+                                     timeout=RUN_TIMEOUT)
+            if control.returncode != 2 or not re.search(
+                    re.escape(test.name) + r":\d+:\d+: error:", control.stderr):
+                return "fail", "SystemVerilog keyword control did not reject the identifier"
         r = subprocess.run([kirimasim, *[f"+incdir+{d}" for d in include_dirs],
                             *[f"+define+{d}" for d in suite_results.defines(test)],
                             *options, *libraries,
@@ -462,8 +582,10 @@ def judge(test: Path, kirimasim: str, tmp: str, prefix: Path | None = None,
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0], allow_abbrev=False)
     ap.add_argument("--kirimasim", default="kirimasim", help="kirimasim executable")
+    ap.add_argument("--allow-system", action="store_true",
+                    help="permit the two reviewed $system tests on a trusted isolated host")
     ap.add_argument("--include", type=Path, default=None,
                     help="directory of kirimasim's svdpi.h and vpi_user.h (default: found from "
                          "the executable)")
@@ -493,7 +615,8 @@ def main() -> int:
     failed = unsupported = known = 0
     statuses = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        results = pool.map(lambda t: run(t, exe, prefix, negative_timing, include), tests)
+        results = pool.map(
+            lambda t: run(t, exe, prefix, negative_timing, include, args.allow_system), tests)
         for t, (status, why) in zip(tests, results):
             name = t.relative_to(ROOT) if t.is_absolute() else t
             if status == "unsupported":
@@ -513,7 +636,8 @@ def main() -> int:
         suite_results.write(args.json, "kirimasim", "kirimasim",
                             suite_results.tool_version([exe, "--version"]), statuses,
                             inputs=inputs, runner_sha256=runner_hash,
-                            configuration={"negative_timing_qualified": bool(negative_timing)})
+                            configuration={"negative_timing_qualified": bool(negative_timing),
+                                           "allow_system": args.allow_system})
     return 1 if failed or unsupported else 0
 
 

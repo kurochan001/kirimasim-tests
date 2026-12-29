@@ -11114,9 +11114,9 @@
     },
     {
       "test": "tests/ch37/test_vpi_control_statement_child_relations.sv",
-      "inputs_sha256": "b36519c87b7ec59d034072c524208279880ab2da5b21deaf036658150e057603",
-      "reviewed_on": "2026-10-23",
-      "reviewer": "Codex (AI); not an independent human review",
+      "inputs_sha256": "ccb543e588780fa5f54dca9418a641a2bba9736db24af5881cbc31c2eaa31d6c",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -11125,8 +11125,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "M60: body relationは非NULLしか確認しない。誤ったstatement handleも通るため、値3を読むrepeat conditionとtask同一性を読むdisable以外の子関係は個別に保留する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_control_statement_child_relations.sv",
@@ -13218,9 +13218,9 @@
     },
     {
       "test": "tests/ch40/test_coverage_scope_sums.sv",
-      "inputs_sha256": "22331d30632596dece81f98abb41ede4ec2661b24fee1bb18a1077d84d3d31b2",
-      "reviewed_on": "2026-10-23",
-      "reviewer": "Codex (AI); not an independent human review",
+      "inputs_sha256": "543b78fa3979d49e815d8b7909f68d42213a9117876ef6075478ceb521c0ce0e",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -13231,8 +13231,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "M76: scope和の関係は検査するが、全返値がNOCOV=0でも全てyesとなる。異なるscopeに非零のcoverageを準備し、定義集計/単instance/子階層の違いを観測する前提がないため、scope意味の対応は保留。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -13246,8 +13246,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "定義の max/current が instance の和に等しいことだけを見る。全値が 0 でも yes になり、item の同一性や重複排除、非零の被覆を用意した合計を観測しない。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -13261,8 +13261,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "同一 simulation 内で stop/reset/start の前後比だけを見る。常に 0 の実装でも通り、別 compile 間の一定性や、coverable item の集合が変わらないことを観測しない。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -13276,8 +13276,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "definition の max/current が instance の和に等しいことは見るが、全値が 0 でも真になり、非零の被覆を用意した合計や item の同一性・重複排除を観測していない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
@@ -13295,12 +13295,12 @@
           ],
           "disposition": "partial_observation",
           "explanation": "current の definition/instance/階層の和を見るが、全値が 0 でも等式は真になり、scope_def を無視した実装と区別できない。非零の被覆を用意した scope 選択を観測していない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_scope_sums.sv",
-              "contains": "m1 = $coverage_get(t, `SV_COV_MODULE, u1);"
+              "contains": "m1 = $coverage_get(t, `SV_COV_MODULE, target.u1);"
             },
             {
               "file": "tests/ch40/test_coverage_scope_sums.expected",
@@ -16303,9 +16303,9 @@
     },
     {
       "test": "tests/ch40/test_coverage_save_merge.sv",
-      "inputs_sha256": "53d6801232129c5a3f0c5ade6e5cbbb3be3a824c6ae87c82b9a1c570efc5f7ed",
-      "reviewed_on": "2026-10-25",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -16314,8 +16314,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "save の戻り値が 3 値のどれかであることと再 save の一致だけを見る。被覆の有無に応じたOK/NOCOV の区別、失敗時の ERROR と名前エントリ削除を観測しない。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -16329,8 +16329,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "未保存名の ERROR は見るが、保存済み名の OK は save 成功時のみ条件付きで、型違いで見つかった場合の NOCOV と wrong-design の ERROR を観測しない。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -16344,8 +16344,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "save 前後の current が等しいことだけを見る。両方が 0 でも通り、保存したデータを merge で読み戻せることと、save が状態を変えないことを非零値で確かめない。",
-          "reviewed_on": "2026-10-25",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -16359,8 +16359,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "保存した名前で merge して OK、保存していない名前で ERROR になることは見るが、別の設計の database を指す名前でERROR になることは刺激がない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -16378,8 +16378,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "database の形式と、名前から file や directory への対応が実装依存で、特定の path 対応を要求しないことは、出力に現れない実装の自由であり、テストで観測できない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -16397,8 +16397,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "save の戻り値が 3 値のどれかであることと、再 save が同じ結果になることだけを見ており、被覆の有無に応じたOK/NOCOV の区別、失敗時の ERROR と名前エントリの自動削除を観測していない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_coverage_save_merge.sv",
@@ -21755,9 +21755,9 @@
     },
     {
       "test": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-      "inputs_sha256": "472d4360e5bf96832ff9eebfd646cece46c281d6e4cc3900078a3a75a7f58cb1",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -21766,12 +21766,12 @@
           ],
           "disposition": "partial_observation",
           "explanation": "interconnect net とポート net の併合は vpiResolvedNetType で確認するが、vpiSimNet は一度も読まない。net から net への vpiSimNet 関係の実装有無は出力に現れない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-              "contains": "interconnect [3:0] iw;"
+              "contains": "interconnect iw;"
             },
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.c",
@@ -21785,12 +21785,12 @@
           ],
           "disposition": "partial_observation",
           "explanation": "ポート接続による net の併合は起きるが、vpiSimNet を読んでおらず、collapse 後の一意な simulated net を返すことを確かめていない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
-              "contains": "interconnect [3:0] iw;"
+              "contains": "interconnect iw;"
             },
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.c",
@@ -21808,8 +21808,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "interconnect array の vpiPacked は読まない。type・size・typespec だけを表示する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21827,8 +21827,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "interconnect array の vpiRange 反復は行わない。範囲を欠く実装でも size と typespec の行は同じになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21846,8 +21846,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "vpiLeftRange を interconnect array から読まない。左境界を誤る実装でも出力は変わらない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21865,8 +21865,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "vpiRightRange も interconnect array から読まない。右境界を誤る実装でも出力は変わらない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21884,8 +21884,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "The requirement is the one-to-one vpiSimNet relation from a net to a net when an implementation collapses nets across hierarchy. Collapsing is allowed but not required, and the chosen representative net is implementation-dependent, so no fixed handle or name can be expected.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21899,8 +21899,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "The requirement is that vpiSimNet returns the unique simulated net after collapsing. Since collapsing is optional and the returned net is implementation-dependent, the only fixed observation would be conditional, which the expected-output format cannot express.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21914,8 +21914,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "The requirement is the vpiPacked Boolean of an interconnect array. The 2023 text defines no value for it: 6.6.8 describes unpacked interconnect arrays, and 37.24 gives only the property name, so no expected TRUE or FALSE can be derived.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -21929,8 +21929,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "vpiSimNet is defined only if the implementation collapses nets across hierarchy; with no collapse the clause fixes no handle, so a test cannot choose an expected net.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_interconnect_net_type_size.sv",
@@ -49250,9 +49250,9 @@
     },
     {
       "test": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
-      "inputs_sha256": "26eda33b25f69c50bf33876593389e9de1d8dafb16a3f2099a211b035d6cb073",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "cb071376ca1bcb3d32c2ba4ad79e1f29b68a0fe4ed436e551da9436616e319ab",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -49261,8 +49261,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "この要求は kind=error で登録されているため、照合プロトコルは :should_fail_because: を持つ不正設計テストしか受け付けない。しかし 38.34 の「エラー」は VPI アプリケーションが実行時に起こす API 誤用へのエラーであり、設計の非法性ではないので、どのテストも :type: elaboration にできない。書いたテストは誤用がエラーとして報告されること（と、その前後の合法な呼び出しが値を設定すること）を観測しており、要求の内容は検証しているが、この分類のままでは対応付けを登録できない。要求の kind を実行時エラー用に分ける抽出の見直しが必要。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49288,8 +49288,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "この要求は kind=error で登録されているため、照合プロトコルは :should_fail_because: を持つ不正設計テストしか受け付けない。しかし 38.35 の「エラー」は VPI アプリケーションが実行時に起こす API 誤用へのエラーであり、設計の非法性ではないので、どのテストも :type: elaboration にできない。書いたテストは誤用がエラーとして報告されること（と、その前後の合法な呼び出しが値を設定すること）を観測しており、要求の内容は検証しているが、この分類のままでは対応付けを登録できない。要求の kind を実行時エラー用に分ける抽出の見直しが必要。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49315,8 +49315,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "この要求は kind=error で登録されているため、照合プロトコルは :should_fail_because: を持つ不正設計テストしか受け付けない。しかし 38.35 の「エラー」は VPI アプリケーションが実行時に起こす API 誤用へのエラーであり、設計の非法性ではないので、どのテストも :type: elaboration にできない。書いたテストは誤用がエラーとして報告されること（と、その前後の合法な呼び出しが値を設定すること）を観測しており、要求の内容は検証しているが、この分類のままでは対応付けを登録できない。要求の kind を実行時エラー用に分ける抽出の見直しが必要。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49338,8 +49338,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "The requirement is an error kind for a sequential UDP update with a delay mode other than vpiNoDelay. The design is not illegal in SystemVerilog: the error is a runtime VPI error, so it cannot use :should_fail_because:, and Icarus Verilog 13.0 does not expose the UDP instance handle for the put.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49353,8 +49353,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "Verilator 5.052 rejects vpiPropagateOff (flags 0x8000) on vpi_put_value_array, and Icarus Verilog 13.0 has no array VPI in its vpi_user.h. The inhibition of array-fanout value-change notification and the later update that restores correct propagation cannot be observed.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49369,8 +49369,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "Both requirements are runtime VPI errors: a scheduling flag other than vpiPropagateOff, vpiOneValue or vpiNoDelay, and a format outside the bulk-put list. A design that calls vpi_put_value_array is legal SystemVerilog, so the error kind cannot be represented by :should_fail_because:; Verilator rejects the allowed flags themselves and aborts on unsupported formats, and Icarus has no array VPI, so no clean vpi_chk_error result is observable.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49386,8 +49386,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "3 つは VPI 呼び出しの実行時エラー（UDP への vpiNoDelay 以外の遅延モード、bulk put のスケジューリングフラグ、未対応形式）で、テストはエラー報告と値の不変を観測している。要求の kind は error だが照合規則は設計拒否テストだけを認めるため、合法な設計のこのテストは登録できない。実行時エラーとして分類し直すべき事例。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch38/test_vpi_put_value_udp_array_errors.sv",
@@ -49636,9 +49636,9 @@
     },
     {
       "test": "tests/ch40/test_vpi_coverage_max_entities.sv",
-      "inputs_sha256": "c296d44e807bed93ebda2add18a2b856f6d4e6f05e354e36f3f2833f03e1390c",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "cc8b2ce5d50c84275fb8ad1bde661fbce551862b7116be9834fb657cfc174a11",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -49647,8 +49647,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "covered count の照会は coverage type ごとの available[] が 1 のときだけ行われ、0 のときは !available[...] || ... で真になる。収集しない実装でも期待出力を満たし、sum の誤りを識別できない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.sv",
@@ -49666,8 +49666,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "signal/statement/FSM/assertion の covered 値は available[] が 1 の type だけ照会され、収集しない type は !available[...] || ... で飛ばされる。entity 種別ごとの covered を未収集実装でも満たすため、entity の取り違えを識別できない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.sv",
@@ -49685,8 +49685,8 @@
           ],
           "disposition": "oracle_issue",
           "explanation": "instance handle の coverage count は vpiToggleCoverage を 1 回だけ読み、しかも sig の covered 以上という不等式で、!available[0] なら飛ばす。count の一致も未収集時の挙動も規格の「その type の covered item 数」を判定していない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch40/test_vpi_coverage_max_entities.sv",
@@ -50895,9 +50895,9 @@
     },
     {
       "test": "tests/ch36/test_vpi_compatibility_1800v2017_mode.sv",
-      "inputs_sha256": "a7d5300c8ef8119d44984ff6b78d5c6155883defe585c8ecf1228e6088af8097",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "09b2edf5afbee1ca9510d1d2ced84a30d9e559b48cc923f5a01b97f088d839a5",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -50906,8 +50906,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "各テストは互換版マクロを 1 つだけ定義しており、2 つ以上を同時に定義したときに #error で 1 つに絞る規則を刺激しない。複数定義を許す実装でも単一選択の出力は同じになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch36/test_vpi_compatibility_1800v2017_mode.sv",
@@ -50963,9 +50963,9 @@
     },
     {
       "test": "tests/ch36/test_vpi_compatibility_1800v2023_mode.sv",
-      "inputs_sha256": "8e008e3de77f681781b655aa9cbaec18ff726fc88ddb7ee0ba0671673ee25def",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "a675b7956e0cf2d214a8595cd73aafd25a0ad7ddf22e806bd1839c6979820ca5",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -50974,8 +50974,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "互換モードのテストは実オブジェクトに対して vpi_get を呼ぶが、object 引数 NULL で vpiCompatibilityMode を問い合わせる刺激がない。NULL 以外のオブジェクトを要求する誤実装でも互換モードの型・関係の行は同じになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch36/test_vpi_compatibility_1800v2023_mode.sv",
@@ -53314,9 +53314,9 @@
     },
     {
       "test": "tests/ch37/test_vpi_class_internal_scopes.sv",
-      "inputs_sha256": "4bca8d1ae0a5624508e809dad1d5446dd5b660c8da8a2dc731d12ea05f94c70e",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -53325,8 +53325,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "The requirement is the one-to-one relation from a scope to a class definition. 37.31 draws class definition to scope (vpiScope) and class definition to internal scope (vpiInternalScope); the opposite direction and its access type are not stated, so an exact expected handle cannot be derived.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -53340,8 +53340,8 @@
           ],
           "disposition": "citation_refinement",
           "explanation": "The class defn diagram draws an untagged scope arrow, but that scope is the enclosing scope, whose reverse relation is the one-to-many scope-to-class-defn relation of 37.12, not the one-to-one relation the row states; the class body is reached with vpiInternalScope.",
-          "reviewed_on": "2026-10-27",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_class_internal_scopes.sv",
@@ -57966,8 +57966,8 @@
     },
     {
       "test": "tests/ch31/test_recrem_allows_both_negative_limit_signs_above_sum_boundary.sv",
-      "inputs_sha256": "d71f6bd82eadaa86fc49d5bcb683b6a8cec1c56fd91c1efac99971f7d83fece5",
-      "reviewed_on": "2026-12-16",
+      "inputs_sha256": "c11e0bc3e338d09889183ed307209b4d1664efa303c350397c0b6efe4bc34a28",
+      "reviewed_on": "2026-12-30",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -57977,7 +57977,7 @@
           ],
           "disposition": "partial_observation",
           "explanation": "ネット端子を使い、和が精度2単位になる2通りの符号を一緒に指定して実行できることを確認する。負の制限を有効にした窓の内部と両端は別々のテストで検査する。",
-          "reviewed_on": "2026-12-16",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "evidence": [
             {
@@ -59291,8 +59291,8 @@
     },
     {
       "test": "tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv",
-      "inputs_sha256": "f23d34b0be9ae16bbdb169012a8f63da4b1a6f6e5fbc11410718fbbfa813d08c",
-      "reviewed_on": "2026-11-24",
+      "inputs_sha256": "90a998dc9969a6a24dbcce952b04dec7aa9ad4bf135d5637474f21a98e2bbc90",
+      "reviewed_on": "2026-12-30",
       "reviewer": "Codex (AI)",
       "scope": "Review of the listed requirement observations.",
       "decisions": [
@@ -59302,7 +59302,7 @@
           ],
           "disposition": "partial_observation",
           "explanation": "順序プリミティブの即時の出力変化と、書き込んだ状態を次の入力エッジで使う動作を検査する値書き込みの観測。",
-          "reviewed_on": "2026-11-24",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
           "evidence": [
             {

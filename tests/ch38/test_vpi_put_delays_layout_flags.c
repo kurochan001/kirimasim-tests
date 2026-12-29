@@ -20,10 +20,12 @@ extern "C" {
 static vpiHandle first_path(void)
 {
     vpiHandle mod = vpi_handle_by_name(
-        (PLI_BYTE8 *)"test_vpi_put_delays_layout_flags", NULL);
-    vpiHandle it = vpi_iterate(vpiModPath, mod);
-
-    return it != NULL ? vpi_scan(it) : NULL;
+        (PLI_BYTE8 *)"test_vpi_put_delays_layout_flags.dut", NULL);
+    vpiHandle it = mod != NULL ? vpi_iterate(vpiModPath, mod) : NULL;
+    vpiHandle path = it != NULL ? vpi_scan(it) : NULL;
+    if (path != NULL)
+        vpi_release_handle(it);
+    return path;
 }
 
 static void put(vpiHandle path, int count, int mtm, int pulsere,
@@ -45,6 +47,8 @@ static void put(vpiHandle path, int count, int mtm, int pulsere,
     d.mtm_flag = mtm;
     d.pulsere_flag = pulsere;
     vpi_put_delays(path, &d);
+    if (vpi_chk_error(NULL) >= vpiError)
+        vpi_printf((PLI_BYTE8 *)"vpi_put_delays rejected\n");
 }
 
 static void show(const char *tag, vpiHandle path, int count, int mtm,
@@ -65,6 +69,8 @@ static void show(const char *tag, vpiHandle path, int count, int mtm,
     d.mtm_flag = mtm;
     d.pulsere_flag = pulsere;
     vpi_get_delays(path, &d);
+    if (vpi_chk_error(NULL) >= vpiError)
+        vpi_printf((PLI_BYTE8 *)"vpi_get_delays rejected\n");
     vpi_printf((PLI_BYTE8 *)"%s:", tag);
     for (k = 0; k < n; k++)
         vpi_printf((PLI_BYTE8 *)" %.0f", da[k].real);

@@ -22,12 +22,13 @@ static vpiHandle find(const char *name)
 static vpiHandle port_net_typespec(const char *inst)
 {
     vpiHandle m = find(inst);
-    vpiHandle it = m != NULL ? vpi_iterate(vpiPorts, m) : NULL, p;
+    vpiHandle it = m != NULL ? vpi_iterate(vpiPort, m) : NULL, p;
 
     while (it != NULL && (p = vpi_scan(it)) != NULL) {
         const char *name = vpi_get_str(vpiName, p);
         if (name != NULL && strcmp(name, "o") == 0) {
             vpiHandle low = vpi_handle(vpiLowConn, p);
+            vpi_release_handle(it);
             return low != NULL ? vpi_handle(vpiTypespec, low) : NULL;
         }
     }
@@ -50,12 +51,16 @@ static void sizes(const char *name, PLI_INT32 relation, const char *inst)
     while (it != NULL && (h = vpi_scan(it)) != NULL && n < 8)
         values[n++] = (int)vpi_get(vpiSize, h);
     qsort(values, (size_t)n, sizeof values[0], by_int);
-    vpi_printf((PLI_BYTE8 *)"%s: %s, typespec %s, same as %s.o %d, %ss %d, sizes",
-               name, vpi_get_str(vpiType, obj),
-               vpi_get_str(vpiType, vpi_handle(vpiTypespec, obj)),
-               inst,
-               vpi_compare_objects(vpi_handle(vpiTypespec, obj),
-                                   port_net_typespec(inst)) ? 1 : 0,
+    vpiHandle spec = obj != NULL ? vpi_handle(vpiTypespec, obj) : NULL;
+    vpiHandle peer = port_net_typespec(inst);
+    if (spec == NULL || peer == NULL) {
+        vpi_printf((PLI_BYTE8 *)"%s: missing typespec\n", name);
+        return;
+    }
+    vpi_printf((PLI_BYTE8 *)"%s: %s", name, vpi_get_str(vpiType, obj));
+    vpi_printf((PLI_BYTE8 *)", typespec %s", vpi_get_str(vpiType, spec));
+    vpi_printf((PLI_BYTE8 *)", same as %s.o %d, %ss %d, sizes",
+               inst, vpi_compare_objects(spec, peer) ? 1 : 0,
                relation == vpiElement ? "element" : "member", n);
     for (i = 0; i < n; i++)
         vpi_printf((PLI_BYTE8 *)" %d", values[i]);

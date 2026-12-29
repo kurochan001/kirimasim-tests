@@ -3,7 +3,7 @@
 :description: sort, rsort and reverse reorder an unpacked array as declared, and the iterator index numbers the slowest-varying dimension first
 :tags: ch7
 :type: simulation
-:lrm: 1800-2023 7.12.2 7.12.4
+:lrm: 1800-2023 7.12.2 7.12.3 7.12.4
 :oracle: spec
 :spec_check: ai
 :fourstate: no
@@ -17,7 +17,8 @@
 // slowest-varying dimension 1 and successively faster dimensions higher, and
 // an omitted dimension means 1. The test sorts, reverse-sorts and reverses a
 // fixed array and a queue, sorts with an iterator expression, and sums the
-// dimension-1 and dimension-2 indices of a two-dimensional array.
+// row indices. The outer sum visits two rows (7.12.3). A separate
+// reduction within each row visits its three columns.
 
 module test_array_ordering_methods_and_index_queries;
   int a[6];
@@ -41,8 +42,9 @@ module test_array_ordering_methods_and_index_queries;
     for (int i = 0; i < 2; i++)
       for (int j = 0; j < 3; j++)
         m[i][j] = i * 10 + j;
-    $display("dim1=%0d dim2=%0d default=%0d",
-             m.sum with (item.index(1)), m.sum with (item.index(2)),
+    $display("rows=%0d columns=%0d default=%0d",
+             m.sum with (item.index(1)),
+             m.sum(row) with (row.sum(col) with (col.index())),
              m.sum with (item.index()));
   end
 endmodule

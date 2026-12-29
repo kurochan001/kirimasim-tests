@@ -1,0 +1,382 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch20/test_assertcontrol_action_controls_ongoing": {
+   "status": "known",
+   "reason": "output differs: line 1 is '7 in flight: passes 0, failures 0', expected '7 in flight: passes 1, failures 0'",
+   "inputs_sha256": "496e08e6eb51f45e70a6951adfdf504deed146276dcda49a42a11da2f28217f4"
+  },
+  "ch20/test_assertcontrol_callbacks_system": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch20/test_assertcontrol_callbacks_system.sv:54:5: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_control'",
+   "inputs_sha256": "52ed987037de9d499c29f7b90a38761aa7410e86ed1ecf940e47ff6d9f7f4b43"
+  },
+  "ch20/test_assertcontrol_off_kill_on_pending": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch20/test_assertcontrol_off_kill_on_pending.sv:136:5: Unsupported: expect",
+   "inputs_sha256": "466dec0f60433ada5d8829778356ba9ae63ed59744ef56089165aff9398dd706"
+  },
+  "ch20/test_control_diagnostic_argument_defaults_to_one": {
+   "status": "pass",
+   "inputs_sha256": "5b396e00e8bba000332c0f5f1e23614587dc6ca6e0cee4dc23294af1600a5f7f"
+  },
+  "ch20/test_stop_suspends_each_call_and_resumes_same_tick": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'first resume at 7', expected '7 ticks'",
+   "inputs_sha256": "5f29704948e37d15dfd36e2b3228fc9669c9fd3284be4dfca4bf99ce37abcfaa"
+  },
+  "ch20/test_system_call_null_command": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch20/test_system_call_null_command.sv:22:21: syntax error, unexpected ')', expecting IDENTIFIER-for-type",
+   "inputs_sha256": "d97bf5f295ee346d812432e73cd4ceea18a5f6b595e6e57805b6d6410824e713"
+  },
+  "ch20/test_system_call_status": {
+   "status": "pass",
+   "inputs_sha256": "c92352e50ece7533a6837a953f06c76be8d7ce8013d918bd76d7c902ecdd3d47"
+  },
+  "ch21/test_illegal_readmem_address_outside_slice": {
+   "status": "pass",
+   "inputs_sha256": "bb59b2227194345d749d590b7cfba70500695c2031fb1f4a1778749b9516d81d"
+  },
+  "ch21/test_illegal_readmem_higher_range": {
+   "status": "pass",
+   "inputs_sha256": "3b2408470cf6c0016acb0bcd08e9683c974e31fb94c067d6f7b8f4ac4cad31db"
+  },
+  "ch21/test_readmem_slice_before_unspecified_dimension": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch21/test_readmem_slice_before_unspecified_dimension.sv:22:5: $readmemh loading non-variable",
+   "inputs_sha256": "5d6051f697a5ffd9818a02588da8fbd4520f8fa64a6d21d6990a8a56f28f56c3"
+  },
+  "ch22/test_angle_include_search_uses_only_standard_files": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch22/test_angle_include_search_uses_only_standard_files.sv:16:10: Cannot find include file: 'markers/search_value.svh'",
+   "inputs_sha256": "fc3e38bcc4a79431dcdb3e5732833b04b83fdac332160efa89d4d0af085c6220"
+  },
+  "ch22/test_selected_default_keyword_set_controls_bit": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch22/test_selected_default_keyword_set_controls_bit.sv:16:12: syntax error, unexpected '='",
+   "inputs_sha256": "48fe97c8e851512bf33cb6d9e77bfab50ce3da8a1b43db7bac268ccf42d44e05"
+  },
+  "ch31/test_inconsistent_negative_limits_clear_numerically_smallest_limit": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'early=11', expected 'early=10'",
+   "inputs_sha256": "268700afbc3a7a61c04641986a8dceae4d3898da344e2a222d5afe423ac5b3a9"
+  },
+  "ch31/test_inconsistent_negative_timing_recalculates_after_each_relaxation": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'early x/y/z=111', expected 'early x/y/z=101'",
+   "inputs_sha256": "305603bee28caad3a1e4896365b5f3ec5c79c1b34cb5ec95fac2dda79c20fcc3"
+  },
+  "ch31/test_recrem_allows_both_negative_limit_signs_above_sum_boundary": {
+   "status": "pass",
+   "inputs_sha256": "c11e0bc3e338d09889183ed307209b4d1664efa303c350397c0b6efe4bc34a28"
+  },
+  "ch31/test_recrem_negative_recovery_sum_at_one_precision_unit": {
+   "status": "pass",
+   "inputs_sha256": "94f3a180537b2e7a2acb7ccc2e69e11f42eaa7018d39d5ec51101d243a79d8c1"
+  },
+  "ch31/test_recrem_negative_recovery_two_tick_window": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'start=0 interior=0 end=0', expected 'start=0 interior=1 end=0'",
+   "inputs_sha256": "73aefd895a43872ca5b136bfbe283ddea2ec4d37992ec3107cf553a2db7671ee"
+  },
+  "ch31/test_recrem_negative_removal_sum_at_one_precision_unit": {
+   "status": "pass",
+   "inputs_sha256": "96271f5013886258d04911887e39b943f5990a4bf42374ffaa0d58e1b951edd7"
+  },
+  "ch31/test_recrem_negative_removal_two_tick_window": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'start=0 interior=0 end=0', expected 'start=0 interior=1 end=0'",
+   "inputs_sha256": "e3b2fa767bbcb5afff7e07f3a758952eeea218fbd4579cf113f925117201e8af"
+  },
+  "ch31/test_setuphold_negative_sum_at_one_precision_unit": {
+   "status": "pass",
+   "inputs_sha256": "ccfe94ea00d9960afd251e0f86c0a8e61adbcf6f0082809a12bf06db1ace35f8"
+  },
+  "ch31/test_setuphold_uses_explicit_delayed_reference_for_both_checks": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'at24 reference=1 delayed=1 early=0', expected 'at24 reference=1 delayed=0 early=0'",
+   "inputs_sha256": "4b5ee10781afe8e250cb97e8e2dbf605fa9f462df79f1ce1f064e56fd2e7b5de"
+  },
+  "ch31/test_timing_condition_can_use_explicit_delayed_reference_value": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'condition input: raw=1 delayed=1', expected 'condition input: raw=1 delayed=0'",
+   "inputs_sha256": "9a2a1315735b4458e84e154d58872d42c88978593c4eca3b085c7af615407b75"
+  },
+  "ch35/test_svdpi_h_mask_expansion_only": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'tokens 0', expected 'tokens 1'",
+   "inputs_sha256": "1d73ac68f305efb0ec68d74e12ca3f7f4a06d275b7a720597939ab87fa6558fb"
+  },
+  "ch35/test_svdpi_h_signed_bits_macro_tokens": {
+   "status": "pass",
+   "inputs_sha256": "2cb66e806df15d287665adff7b9490416fffef8cc75765ccfa9dcb33a8894971"
+  },
+  "ch35/test_svdpi_h_sv_mask": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'SV_MASK(N) expands to (~(-1 << (N))) 0', expected 'SV_MASK(N) expands to (~(-1 << (N))) 1'",
+   "inputs_sha256": "dbcf827aab13db78998de42d515bf2e5620e51aa449b2b11693ed9af952f0dac"
+  },
+  "ch36/test_vpi_compatibility_1800v2017_mode": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'VPI_COMPATIBILITY_H 0', expected 'VPI_COMPATIBILITY_H 1'",
+   "inputs_sha256": "09b2edf5afbee1ca9510d1d2ced84a30d9e559b48cc923f5a01b97f088d839a5"
+  },
+  "ch36/test_vpi_compatibility_1800v2023_mode": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'VPI_COMPATIBILITY_H 0', expected 'VPI_COMPATIBILITY_H 1'",
+   "inputs_sha256": "a675b7956e0cf2d214a8595cd73aafd25a0ad7ddf22e806bd1839c6979820ca5"
+  },
+  "ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'application vpi_get guard=0', expected 'application vpi_get_1364v2001 guard=1'",
+   "inputs_sha256": "4d679135eadf72fc0154421b04f8a128a537ef34d43202b49bafbb391acb9e66"
+  },
+  "ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'application vpi_get guard=0', expected 'application vpi_get_1800v2012 guard=1'",
+   "inputs_sha256": "3f87587af77bb4f93a08b3a67dfcbd50eeaf698c5fff4f7b1a7506618be67b61"
+  },
+  "ch37/test_vpi_automatic_frame_lifetime": {
+   "status": "pass",
+   "inputs_sha256": "72994fdcec856f3da3a27198b61a83ed7d071d7f440bfb2e162149fd1d32e4eb"
+  },
+  "ch37/test_vpi_class_internal_scopes": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_class_internal_scopes.sv:41:8: Unsupported or unknown PLI call: '$vt_classscope'",
+   "inputs_sha256": "98380f4b4e785288e2e486e1e421593999ca851d80b88f3c8865303429eeb3a3"
+  },
+  "ch37/test_vpi_cont_assign_bits_delays": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_cont_assign_bits_delays.sv:47:8: Unsupported or unknown PLI call: '$vt_setup'",
+   "inputs_sha256": "30705dfff88c1366b61ed9205fad153cbfe6824fa563abd279dae152e617b8e1"
+  },
+  "ch37/test_vpi_control_statement_child_relations": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch37/test_vpi_control_statement_child_relations.sv:35:5: Unsupported: expect",
+   "inputs_sha256": "ccb543e588780fa5f54dca9418a641a2bba9736db24af5881cbc31c2eaa31d6c"
+  },
+  "ch37/test_vpi_delay_source_and_effective": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'g1 source delay: NULL', expected 'g1 source delay: expression of value 3'",
+   "inputs_sha256": "874c02f9108fa5a283a72a5a57b6d7a2be26f3008eca90578c8b22b8574ffdc3"
+  },
+  "ch37/test_vpi_frame_and_thread_handle_release": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_frame_and_thread_handle_release.sv:22:5: Unsupported or unknown PLI call: '$record_runtime_handles'",
+   "inputs_sha256": "b9d65d4a350e7b905fcb2b772f1c601499a7352ec5ee01f1b3406f2d5babbaed"
+  },
+  "ch37/test_vpi_frame_automatics_thread": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_frame_automatics_thread.sv:35:5: Unsupported or unknown PLI call: '$vt_frame'",
+   "inputs_sha256": "d7761aa926bf92a50dfd7a04928b8513e193b79f1358878337a8a50652cd3ed4"
+  },
+  "ch37/test_vpi_handle_creating_routines": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_handle_creating_routines.sv:51:8: Unsupported or unknown PLI call: '$vt_a'",
+   "inputs_sha256": "503c41ffac62ca2e640c424f34af0b19f25f5abb5f02fc2a22c9ce9a5dc1063b"
+  },
+  "ch37/test_vpi_indexed_ports_and_input_delays": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'missing scalar ports', expected 'ordinary input=1 peer=1'",
+   "inputs_sha256": "0e61ca8b19304313c8d93feaae5f0cef0ec3556718c4d9b13a99d3ee0c6919ce"
+  },
+  "ch37/test_vpi_interconnect_array_packed_contrast": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch37/test_vpi_interconnect_array_packed_contrast.sv:27:3: Unsupported: interconnect",
+   "inputs_sha256": "a1901cbc4ea8d10a66a0859b8f9f6b3c3af8432ab4a246440f0c44696ed55d58"
+  },
+  "ch37/test_vpi_interconnect_net_type_size": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch37/test_vpi_interconnect_net_type_size.sv:32:3: Unsupported: interconnect",
+   "inputs_sha256": "7e3e1bd728aac384b032ffb84466547b02fb4fa35ce4ca6e650c51a411b960b3"
+  },
+  "ch37/test_vpi_interconnect_net_typespec": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch37/test_vpi_interconnect_net_typespec.sv:35:3: Unsupported: interconnect",
+   "inputs_sha256": "5357f727ed3b0f95cfb7fb4cf61b1192da85b61bc4dcf0035cc2507fe1d60b3e"
+  },
+  "ch37/test_vpi_intermod_path_delays": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_intermod_path_delays.sv:40:14: Unsupported or unknown PLI call: '$vt_path'",
+   "inputs_sha256": "dfce3948dfb175ba676fbd47f3e1941b74fe2d2bb9a872ff529796569e179c9b"
+  },
+  "ch37/test_vpi_io_direction_undefined": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_io_direction_undefined.sv:48:8: Unsupported or unknown PLI call: '$vt_dir'",
+   "inputs_sha256": "171416c3553f7a5f09e36b7037a937e79ce649f6465982aba66dfb6973192824"
+  },
+  "ch37/test_vpi_lifetime_properties": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_lifetime_properties.sv:59:21: Unsupported or unknown PLI call: '$vt_keep'",
+   "inputs_sha256": "66c1d3d4d104a155e0bda8cf9cd6d7e6e33115ef2fe8741bffb708733f59542d"
+  },
+  "ch37/test_vpi_local_connectivity_ports": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_local_connectivity_ports.sv:37:14: Unsupported or unknown PLI call: '$vt_local'",
+   "inputs_sha256": "6534cb4a399cc3a4edc097116956f1917c0e383a298071b8d22cb41dba5453b3"
+  },
+  "ch37/test_vpi_scope_lifetimes": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_scope_lifetimes.sv:68:8: Unsupported or unknown PLI call: '$vt_auto'",
+   "inputs_sha256": "e615791f7fc1ebe7102da24b20e3cc348b335712973e60f0053757bb14cca339"
+  },
+  "ch37/test_vpi_udp_defn_entries": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_udp_defn_entries.sv:58:8: Unsupported or unknown PLI call: '$vt_udp'",
+   "inputs_sha256": "fd774037a94e64c3ba2d20a061a155e315323317c447d5e7d9c728844327948c"
+  },
+  "ch38/test_38_extra_intermod_delays": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_38_extra_intermod_delays.sv:40:8: Unsupported or unknown PLI call: '$vt_delays'",
+   "inputs_sha256": "b8102fa9568fd6f37e714293d65094374bcae73c78620277f0444632849e6ee2"
+  },
+  "ch38/test_vpi_assign_force_disable_callbacks": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'cbAssign: not registered', expected '2: cbStmt vpiAssignStmt, q=0'",
+   "inputs_sha256": "6bda5aa6d568b81a3925e0ee24fb98bef0f8530333734fddb41b80d08003ac3b"
+  },
+  "ch38/test_vpi_class_reclaim_lifetimes": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_class_reclaim_lifetimes.sv:46:5: Unsupported or unknown PLI call: '$vt_reclaim_setup'",
+   "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011"
+  },
+  "ch38/test_vpi_gate_delays": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_gate_delays.sv:33:8: Unsupported or unknown PLI call: '$vt_delays'",
+   "inputs_sha256": "aee6c4cd246090f7af373ff6e6baa1f5fe69ed62ec26c11615da1420db72669d"
+  },
+  "ch38/test_vpi_get_value_strength": {
+   "status": "known",
+   "reason": "output differs: line 1 is '%Error: <verilator>/share/verilator/include/verilated_vpi...', expected 'wk: logic vpi1, s1 vpiWeakDrive'",
+   "inputs_sha256": "90756c7593eea439be559372b8b909adf98031e964c52661ccb2e73f22bce409"
+  },
+  "ch38/test_vpi_get_value_vector_val": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'w element 0: aval 80000002 bval 00000000', expected 'w element 0: aval 80000006 bval 0000000c'",
+   "inputs_sha256": "d0f49f8165749d3738119936c31a9946af18f837b52482d01fab2bacc1eb91ca"
+  },
+  "ch38/test_vpi_protected_statement_callbacks": {
+   "status": "known",
+   "reason": "build failed: %Error-BADSTDPRAGMA: tests/ch38/test_vpi_protected_statement_callbacks.sv:28:17: Unknown '`pragma protect' error",
+   "inputs_sha256": "581d98917b9cecb9210d95131eaf495c46014020d86e4771eb5d9946a5aa099a"
+  },
+  "ch38/test_vpi_put_delays_layout_flags": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_put_delays_layout_flags.sv:49:8: Unsupported or unknown PLI call: '$vt_put'",
+   "inputs_sha256": "19eb4ddde059b2f9406690748ea12a8f155c44880495ca2209de0f92ddedee43"
+  },
+  "ch38/test_vpi_put_delays_primitive_counts": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch38/test_vpi_put_delays_primitive_counts.sv:40:21: Unsupported tristate construct (not in propagation graph): BUFIF1",
+   "inputs_sha256": "de2b591604f4f51c6441664f1ed852e8f3c230429d18e56becc18a0c29437ab5"
+  },
+  "ch38/test_vpi_put_value_event_vector_scaled": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'objects not found', expected '5: ev triggered'",
+   "inputs_sha256": "8c339b6454dd3091618f69d30214c727bc023f9881037b54355ef7b10ad5ab4b"
+  },
+  "ch38/test_vpi_put_value_rejects_gate_and_combinational_udp_instances": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_put_value_rejects_gate_and_combinational_udp_instances.sv:35:8: Unsupported or unknown PLI call: '$vt_write_primitives'",
+   "inputs_sha256": "6220813bded2d8ee9a3b2ef5caff5dd64d3ea26502ca0521d1284f303de5d849"
+  },
+  "ch38/test_vpi_put_value_rejects_user_nettype_subelement": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch38/test_vpi_put_value_rejects_user_nettype_subelement.sv:16:3: Unsupported: nettype",
+   "inputs_sha256": "ae1a2a0d47bb9c0c4991cad38f8789485c4d5cc3582261fd48821925b6434cad"
+  },
+  "ch38/test_vpi_put_value_sched_event": {
+   "status": "known",
+   "reason": "output differs: line 1 is '%Error: <verilator>/share/verilator/include/verilated_vpi...', expected '10: a 1 at 20 with vpiReturnEvent: a vpiSchedEvent yes, v...'",
+   "inputs_sha256": "fd14d8e75cf3787926eb9e80596e8ce7ae4dabd5932933bd09a6067a66c0eb2f"
+  },
+  "ch38/test_vpi_put_value_targets": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_put_value_targets.sv:46:8: Unsupported or unknown PLI call: '$vt_put'",
+   "inputs_sha256": "1bcdbad3815c67a0fcbd18c0050af7a1220d1a071066f9a2c83966689e7fed83"
+  },
+  "ch38/test_vpi_put_value_udp_array_errors": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_put_value_udp_array_errors.sv:55:5: Unsupported or unknown PLI call: '$vt_udp_put'",
+   "inputs_sha256": "cb071376ca1bcb3d32c2ba4ad79e1f29b68a0fe4ed436e551da9436616e319ab"
+  },
+  "ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_udp_no_delay_put_is_visible_in_next_state_transition.sv:45:8: Unsupported or unknown PLI call: '$vt_write_udp_state'",
+   "inputs_sha256": "90a998dc9969a6a24dbcce952b04dec7aa9ad4bf135d5637474f21a98e2bbc90"
+  },
+  "ch38/test_vpi_value_change_traces_expression_primitive_terminal_and_net": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch38/test_vpi_value_change_traces_expression_primitive_terminal_and_net.sv:28:8: Unsupported or unknown PLI call: '$vt_watch_value_targets'",
+   "inputs_sha256": "295aebb7e6d19c0b581d1c7b2203395451b93ce6798e2904dcc215549859206f"
+  },
+  "ch38/test_vpi_value_time_delay_structures": {
+   "status": "pass",
+   "inputs_sha256": "2c0362bbd553e0eaf5ed0b6cca4f6f8b50e3843aed3144a66dd2d3d1c349e7dc"
+  },
+  "ch40/test_coverage_control_bad_arguments": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_coverage_control_bad_arguments.sv:34:27: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_control'",
+   "inputs_sha256": "5f17f7d63737a74bfb263de65a1bdb5a0baaa8fa757eb06ecdac02dbd9053dd2"
+  },
+  "ch40/test_coverage_root_hierarchy": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_coverage_root_hierarchy.sv:38:19: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_get_max'",
+   "inputs_sha256": "7e1c4267c936798cba870f7be1a8de24262bca5f786f348885f59773afc45771"
+  },
+  "ch40/test_coverage_save_merge": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_coverage_save_merge.sv:48:18: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_get'",
+   "inputs_sha256": "eef8f916c55232626ff49c5170d08a96d0b6515df08bc075ad7cdbeea6817f01"
+  },
+  "ch40/test_coverage_save_merge_all_types": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_coverage_save_merge_all_types.sv:50:18: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_control'",
+   "inputs_sha256": "1adb7d421cac70e60db920181d203184b13a34cebe5caa9c5a7651fbc721d374"
+  },
+  "ch40/test_coverage_scope_sums": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_coverage_scope_sums.sv:55:13: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_get'",
+   "inputs_sha256": "543b78fa3979d49e815d8b7909f68d42213a9117876ef6075478ceb521c0ce0e"
+  },
+  "ch40/test_coverage_uninstantiated_module": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_coverage_uninstantiated_module.sv:35:15: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_control'",
+   "inputs_sha256": "af00830bbc97c4da118a7400292b4efc5dec1cf3c99296c16b616ce67fedb46f"
+  },
+  "ch40/test_vpi_coverage_max_entities": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_vpi_coverage_max_entities.sv:69:9: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_control'",
+   "inputs_sha256": "cc8b2ce5d50c84275fb8ad1bde661fbce551862b7116be9834fb657cfc174a11"
+  },
+  "ch40/test_vpi_covered_count_assertion_successes": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'all: assertion=0 attempts=-1 successes=-1 covered_count=-1', expected 'all: assertion=1 attempts=3 successes=3 covered_count=3'",
+   "inputs_sha256": "7b3b74b82f4f568476d687bb42458257a960cf83a4b8562954f6d04e0e7cf186"
+  },
+  "ch40/test_vpi_covered_count_fsm_state_sum": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'fsm: first_sum=0 final_sum=0 added=0', expected 'fsm: first_sum=1 final_sum=1 added=4'",
+   "inputs_sha256": "cc7dff479f2de0ba3368941a157677d189f7345ee3c57b4884278e6f0fa57962"
+  },
+  "ch40/test_vpi_covered_count_optional_entity_sums": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch40/test_vpi_covered_count_optional_entity_sums.sv:31:25: Unsupported: IEEE 1800-2005 reserved word not implemented: '$coverage_control'",
+   "inputs_sha256": "751705ce3913a0d9dd71a3c8bc91cb5fc7da1d5f932b29d2090482ada7de35c9"
+  },
+  "ch7/test_array_ordering_methods_and_index_queries": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch7/test_array_ordering_methods_and_index_queries.sv:46:31: Unknown built-in array method 'index'",
+   "inputs_sha256": "4e99ebda17bde8c0885954b4be491e0d7cae88ee7e98b81d0c5936e331cb9b84"
+  }
+ },
+ "generated_at": "2026-12-29T22:06:57.329805+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

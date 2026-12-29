@@ -30,7 +30,7 @@ These pages are written by `tools/suite_catalog.py` from the metadata of the tes
 | 18 | [Constrained random value generation](ch18.md) | 318 | 57 |
 | 19 | [Functional coverage](ch19.md) | 263 | 50 |
 | 20 | [Utility system tasks and system functions](ch20.md) | 1092 | 761 |
-| 21 | [Input/output system tasks and system functions](ch21.md) | 1297 | 1020 |
+| 21 | [Input/output system tasks and system functions](ch21.md) | 1298 | 1020 |
 | 22 | [Compiler directives](ch22.md) | 1332 | 1206 |
 | 23 | [Modules and hierarchy](ch23.md) | 625 | 337 |
 | 24 | [Programs](ch24.md) | 236 | 181 |

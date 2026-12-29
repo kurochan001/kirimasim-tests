@@ -52,7 +52,10 @@ static vpiHandle method(vpiHandle defn, const char *name)
 static PLI_INT32 auto_calltf(PLI_BYTE8 *user_data)
 {
     vpiHandle defn = class_defn();
-    vpiHandle ts = defn != NULL ? vpi_handle(vpiClassTypespec, defn) : NULL;
+    vpiHandle specs = defn != NULL ? vpi_iterate(vpiClassTypespec, defn) : NULL;
+    vpiHandle ts = specs != NULL ? vpi_scan(specs) : NULL;
+    if (ts != NULL)
+        vpi_release_handle(specs);
 
     (void)user_data;
     show("module m_auto", find(TOP ".u_ma"));

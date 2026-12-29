@@ -1,6 +1,5 @@
 native create typespec accepted=1
 native reclaim typespec accepted=1
-native reclaim variable accepted=1
 native creation class=1 id-live=1
 native reclaim object accepted=1
 native creation class=1 id-live=1

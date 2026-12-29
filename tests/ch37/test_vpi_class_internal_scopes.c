@@ -36,8 +36,10 @@ static void scopes(const char *label, vpiHandle owner, PLI_INT32 relation)
     for (i = 0; i < MAX; i++)
         names[i] = NULL;
     while (it != NULL && (h = vpi_scan(it)) != NULL && n < MAX) {
-        snprintf(storage[n], sizeof storage[0], "%s (%s)", sprop(vpiName, h),
-                 sprop(vpiType, h));
+        /* 38.11: the next vpi_get_str may overwrite the name. */
+        char name[sizeof storage[0]];
+        snprintf(name, sizeof name, "%s", sprop(vpiName, h));
+        snprintf(storage[n], sizeof storage[0], "%s (%s)", name, sprop(vpiType, h));
         names[n] = storage[n];
         handles[n++] = h;
     }

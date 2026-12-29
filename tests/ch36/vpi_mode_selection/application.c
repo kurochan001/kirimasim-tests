@@ -15,16 +15,22 @@ extern "C" {
 
 PLI_INT32 vpi_mode_selection_callback(struct t_cb_data *data);
 
-static void vpi_mode_selection_startup(void)
+/* Expand the application names here even when callback.c is built separately. */
+static PLI_INT32 on_start(struct t_cb_data *data)
 {
-    s_cb_data callback = {0};
-    callback.reason = cbStartOfSimulation;
-    callback.cb_rtn = vpi_mode_selection_callback;
 #ifdef VPI_COMPATIBILITY_H
     vpi_printf("application %s guard=1\n", VPI_NAME(vpi_get));
 #else
     vpi_printf("application %s guard=0\n", VPI_NAME(vpi_get));
 #endif
+    return vpi_mode_selection_callback(data);
+}
+
+static void vpi_mode_selection_startup(void)
+{
+    s_cb_data callback = {0};
+    callback.reason = cbStartOfSimulation;
+    callback.cb_rtn = on_start;
     vpi_register_cb(&callback);
 }
 

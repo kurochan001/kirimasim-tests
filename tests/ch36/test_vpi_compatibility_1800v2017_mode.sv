@@ -22,10 +22,10 @@
 // header has to treat it as selecting the 1800v2012 variants. Table 36-10
 // (36.12.1) gives IEEE 1800-2012, 1800-2017 and this standard one column.
 //
-// The VPI application defines the 1800v2017 symbol, prints from its startup
-// routine whether VPI_COMPATIBILITY_H is defined and the name each routine
-// name expands to (made into a string by the preprocessor), and registers a
-// start of simulation callback, which uses the remapped vpi_handle_by_name,
+// The VPI application defines the 1800v2017 symbol and registers a start
+// callback. It prints whether VPI_COMPATIBILITY_H is defined and the name
+// each routine expands to (made into a string by the preprocessor) in that
+// callback (36.10.2). It then uses the remapped vpi_handle_by_name,
 // vpi_handle, vpi_iterate, vpi_scan, vpi_get and vpi_get_str. For each row of
 // the column of Table 36-10 it prints what the mode gives, with the
 // application's own names for the type constants (vpiReg is vpiLogicVar and

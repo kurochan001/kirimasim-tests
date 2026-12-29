@@ -502,7 +502,7 @@ First reading: [follow a real test from input to expectation](../faq.en.md#q49-r
 | [`test_member_array`](../../tests/ch7/test_member_array.sv) | Test array method member access (.size, .find, etc.) | 7.12.1 7.12.3 7.5 7.10 | Verilator 5.052 ||
 | [`test_array_ordering`](../../tests/ch7/test_array_ordering.sv) | Test array ordering methods | 7.12.2 | Verilator 5.052 ||
 | [`test_array_ordering_methods`](../../tests/ch7/test_array_ordering_methods.sv) | Array manipulation methods | 7.12.2 | Verilator 5.052 ||
-| [`test_array_ordering_methods_and_index_queries`](../../tests/ch7/test_array_ordering_methods_and_index_queries.sv) | sort, rsort and reverse reorder an unpacked array as declared, and the iterator index numbers the slowest-varying dimension first | 7.12.2 7.12.4 | standard only ||
+| [`test_array_ordering_methods_and_index_queries`](../../tests/ch7/test_array_ordering_methods_and_index_queries.sv) | sort, rsort and reverse reorder an unpacked array as declared, and the iterator index numbers the slowest-varying dimension first | 7.12.2 7.12.3 7.12.4 | standard only ||
 | [`test_array_ordering_methods_with_and_iterator`](../../tests/ch7/test_array_ordering_methods_with_and_iterator.sv) | sort() and rsort() order a dynamic array, a fixed array and a queue by the element value or by a with expression using item or a named iterator, reverse() reverses, and shuffle() leaves a permutation of the elements | 7.12.2 | standard only ||
 | [`test_array_reverse`](../../tests/ch7/test_array_reverse.sv) | Array ordering method - reverse() | 7.12.2 | Verilator 5.052 ||
 | [`test_array_reverse_2`](../../tests/ch7/test_array_reverse_2.sv) | Test for array reverse method | 7.12.2 | Verilator 5.052 ||

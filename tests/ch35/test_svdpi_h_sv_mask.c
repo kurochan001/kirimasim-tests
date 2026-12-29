@@ -20,15 +20,34 @@ template <typename A> struct vt_same<A, A> { enum { value = 1 }; };
 extern "C" {
 #endif
 
+/* Compare preprocessing tokens without evaluating the negative shift.
+   Each literal below is one token, including << and ==. */
+static int matches(const char *s, const char *const *tokens)
+{
+    for (; *tokens; ++tokens) {
+        size_t n = strlen(*tokens);
+        s += strspn(s, " \t");
+        if (strncmp(s, *tokens, n) != 0)
+            return 0;
+        s += n;
+    }
+    return s[strspn(s, " \t")] == 0;
+}
+
+#define MASK_TOKENS "(", "~", "(", "-", "1", "<<", "(", "N", ")", ")", ")"
+
 void dpi_check_sv_mask(void)
 {
+    static const char *const mask[] = { MASK_TOKENS, NULL };
+    static const char *const extract[] = {
+        "(", "(", "N", ")", "==", "32", "?", "(", "V", ")", ":",
+        "(", "(", "V", ")", "&", MASK_TOKENS, ")", ")", NULL
+    };
     printf("SV_MASK(N) expands to (~(-1 << (N))) %d\n",
-           strcmp(VT_XSTR(SV_MASK(N)), "(~(-1 << (N)))") == 0);
+           matches(VT_XSTR(SV_MASK(N)), mask));
     printf("SV_MASK(5) has type int %d\n", SAME_TYPE(SV_MASK(5), int));
-    printf("SV_MASK of 1 5 31 is 0x1 0x1f 0x7fffffff %d\n",
-           SV_MASK(1) == 0x1 && SV_MASK(5) == 0x1f && SV_MASK(31) == 0x7fffffff);
-    printf("SV_GET_UNSIGNED_BITS of 0x1234 with 4 is 0x4 %d\n",
-           SV_GET_UNSIGNED_BITS(0x1234, 4) == 0x4);
+    printf("SV_GET_UNSIGNED_BITS(V, N) expansion %d\n",
+           matches(VT_XSTR(SV_GET_UNSIGNED_BITS(V, N)), extract));
     fflush(stdout);
 }
 

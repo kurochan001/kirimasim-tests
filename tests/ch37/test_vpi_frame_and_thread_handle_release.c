@@ -106,7 +106,7 @@ static PLI_INT32 arm(PLI_BYTE8 *unused)
                index, handle[FRAME] && vpi_get(vpiType, handle[FRAME]) == vpiFrame,
                handle[THREAD] && vpi_get(vpiType, handle[THREAD]) == vpiThread,
                int_value(handle[STAMP]), handle[VECTOR] && vpi_get(vpiAutomatic, handle[VECTOR]) == 1,
-               handle[BIT] && vpi_get(vpiIndex, handle[BIT]) == 1,
+               handle[BIT] && int_value(vpi_handle(vpiIndex, handle[BIT])) == 1,
                registered(handle[FRAME_CALLBACK], cbEndOfFrame, handle[FRAME], branch),
                registered(handle[THREAD_CALLBACK], cbEndOfThread, handle[THREAD], branch));
     return 0;

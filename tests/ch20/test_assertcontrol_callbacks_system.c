@@ -100,11 +100,9 @@ static void add_task(const char *name, PLI_INT32 (*calltf)(PLI_BYTE8 *))
     vpi_register_systf(&d);
 }
 
-static void register_all(void)
+static PLI_INT32 on_start(p_cb_data data)
 {
-    add_task("$vt_watch", watch_calltf);
-    add_task("$vt_begin", begin_calltf);
-    add_task("$vt_counters", counters_calltf);
+    (void)data;
     place(cbAssertionSysLock, "lock");
     place(cbAssertionSysUnlock, "unlock");
     place(cbAssertionSysOn, "on");
@@ -116,6 +114,18 @@ static void register_all(void)
     place(cbAssertionSysDisableFailAction, "disable fail action");
     place(cbAssertionSysEnableNonvacuousAction, "enable nonvacuous action");
     place(cbAssertionSysDisableVacuousAction, "disable vacuous action");
+    return 0;
+}
+
+static void register_all(void)
+{
+    add_task("$vt_watch", watch_calltf);
+    add_task("$vt_begin", begin_calltf);
+    add_task("$vt_counters", counters_calltf);
+    s_cb_data cb = {0};
+    cb.reason = cbStartOfSimulation;
+    cb.cb_rtn = on_start;
+    vpi_register_cb(&cb);
 }
 
 void (*vlog_startup_routines[])(void) = {register_all, 0};

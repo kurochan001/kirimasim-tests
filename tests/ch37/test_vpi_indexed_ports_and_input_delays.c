@@ -58,6 +58,8 @@ static void report_delays(const char *label, vpiHandle port)
     s_vpi_time values[2] = {{vpiSimTime, 0, 99, 0.0}, {vpiSimTime, 0, 99, 0.0}};
     s_vpi_delay info = {values, 2, vpiSimTime, 0, 0, 0};
     vpi_get_delays(port, &info);
+    if (vpi_chk_error(NULL) >= vpiError)
+        vpi_printf("input delay read rejected\n");
     vpi_printf("%s rise=%u fall=%u\n", label, (unsigned)values[0].low, (unsigned)values[1].low);
 }
 
@@ -82,6 +84,8 @@ static PLI_INT32 configure(p_cb_data cb)
     s_vpi_time values[2] = {{vpiSimTime, 0, 3, 0.0}, {vpiSimTime, 0, 5, 0.0}};
     s_vpi_delay info = {values, 2, vpiSimTime, 0, 0, 0};
     vpi_put_delays(input, &info);
+    if (vpi_chk_error(NULL) >= vpiError)
+        vpi_printf("input delay write rejected\n");
     report_delays("after", named_port(sink, "direct"));
     report_delays("untouched", adjacent);
 
@@ -92,7 +96,7 @@ static PLI_INT32 configure(p_cb_data cb)
 static void install(void)
 {
     s_cb_data cb = {0};
-    cb.reason = cbEndOfCompile;
+    cb.reason = cbStartOfSimulation;
     cb.cb_rtn = configure;
     vpi_register_cb(&cb);
 }

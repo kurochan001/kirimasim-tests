@@ -39,8 +39,10 @@ static PLI_INT32 frame_calltf(PLI_BYTE8 *user_data)
     vpi_printf((PLI_BYTE8 *)"frame: active %d\n", (int)vpi_get(vpiActive, f));
     it = vpi_iterate(vpiAutomatics, f);
     while (it != NULL && (h = vpi_scan(it)) != NULL && n < MAX) {
-        snprintf(storage[n], sizeof storage[0], "%s (%s)", sprop(vpiName, h),
-                 sprop(vpiType, h));
+        /* 38.11: the next vpi_get_str may overwrite the name. */
+        char name[sizeof storage[0]];
+        snprintf(name, sizeof name, "%s", sprop(vpiName, h));
+        snprintf(storage[n], sizeof storage[0], "%s (%s)", name, sprop(vpiType, h));
         names[n] = storage[n];
         handles[n++] = h;
     }
@@ -75,13 +77,13 @@ static PLI_INT32 frame_calltf(PLI_BYTE8 *user_data)
     {
         vpiHandle thread = vpi_handle(vpiThread, f);
         vpiHandle origin = thread != NULL ? vpi_handle(vpiOrigin, thread) : NULL;
-        vpiHandle call = vpi_handle(vpiSysTfCall, NULL);
+        /* 37.44 names a statement relation without choosing a stack level. */
+        int kind = origin == NULL ? 0 : vpi_get(vpiType, origin);
 
         vpi_printf((PLI_BYTE8 *)"thread: active %d\n",
                    thread != NULL ? (int)vpi_get(vpiActive, thread) : -1);
-        vpi_printf((PLI_BYTE8 *)"thread origin: %s at line %d, is current call %d\n",
-                   sprop(vpiType, origin), (int)vpi_get(vpiLineNo, origin),
-                   origin != NULL && call != NULL && vpi_compare_objects(origin, call));
+        vpi_printf((PLI_BYTE8 *)"thread origin is a statement: %d\n",
+                   kind == vpiBegin || kind == vpiTaskCall || kind == vpiSysTaskCall);
     }
     return 0;
 }

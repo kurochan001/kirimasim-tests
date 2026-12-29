@@ -34,11 +34,16 @@ module test_coverage_scope_sums_leaf(input logic d, output logic q);
   always @(t) q = t;
 endmodule
 
-module test_coverage_scope_sums;
-  logic d = 0, q1, q2;
+module scope_target(input logic d);
+  logic q1, q2;
 
   test_coverage_scope_sums_leaf u1(.d(d), .q(q1));
   test_coverage_scope_sums_leaf u2(.d(d), .q(q2));
+endmodule
+
+module test_coverage_scope_sums;
+  logic d = 0;
+  scope_target target(d);
 
   function automatic string yes_no(bit ok);
     return ok ? "yes" : "no";
@@ -48,23 +53,23 @@ module test_coverage_scope_sums;
     int def, m1, m2, in1, h1, h2, top, htop, hdef;
     if (current) begin
       def = $coverage_get(t, `SV_COV_MODULE, "test_coverage_scope_sums_leaf");
-      m1 = $coverage_get(t, `SV_COV_MODULE, u1);
-      m2 = $coverage_get(t, `SV_COV_MODULE, u2);
-      in1 = $coverage_get(t, `SV_COV_MODULE, u1.in);
-      h1 = $coverage_get(t, `SV_COV_HIER, u1);
-      h2 = $coverage_get(t, `SV_COV_HIER, u2);
-      top = $coverage_get(t, `SV_COV_MODULE, test_coverage_scope_sums);
-      htop = $coverage_get(t, `SV_COV_HIER, test_coverage_scope_sums);
+      m1 = $coverage_get(t, `SV_COV_MODULE, target.u1);
+      m2 = $coverage_get(t, `SV_COV_MODULE, target.u2);
+      in1 = $coverage_get(t, `SV_COV_MODULE, target.u1.in);
+      h1 = $coverage_get(t, `SV_COV_HIER, target.u1);
+      h2 = $coverage_get(t, `SV_COV_HIER, target.u2);
+      top = $coverage_get(t, `SV_COV_MODULE, target);
+      htop = $coverage_get(t, `SV_COV_HIER, target);
       hdef = $coverage_get(t, `SV_COV_HIER, "test_coverage_scope_sums_leaf");
     end else begin
       def = $coverage_get_max(t, `SV_COV_MODULE, "test_coverage_scope_sums_leaf");
-      m1 = $coverage_get_max(t, `SV_COV_MODULE, u1);
-      m2 = $coverage_get_max(t, `SV_COV_MODULE, u2);
-      in1 = $coverage_get_max(t, `SV_COV_MODULE, u1.in);
-      h1 = $coverage_get_max(t, `SV_COV_HIER, u1);
-      h2 = $coverage_get_max(t, `SV_COV_HIER, u2);
-      top = $coverage_get_max(t, `SV_COV_MODULE, test_coverage_scope_sums);
-      htop = $coverage_get_max(t, `SV_COV_HIER, test_coverage_scope_sums);
+      m1 = $coverage_get_max(t, `SV_COV_MODULE, target.u1);
+      m2 = $coverage_get_max(t, `SV_COV_MODULE, target.u2);
+      in1 = $coverage_get_max(t, `SV_COV_MODULE, target.u1.in);
+      h1 = $coverage_get_max(t, `SV_COV_HIER, target.u1);
+      h2 = $coverage_get_max(t, `SV_COV_HIER, target.u2);
+      top = $coverage_get_max(t, `SV_COV_MODULE, target);
+      htop = $coverage_get_max(t, `SV_COV_HIER, target);
       hdef = $coverage_get_max(t, `SV_COV_HIER, "test_coverage_scope_sums_leaf");
     end
     $display("%s %s: definition is u1 + u2: %s, u1 hierarchy is u1 + u1.in: %s",
@@ -77,11 +82,11 @@ module test_coverage_scope_sums;
 
   task keeps_max(int t, string name);
     int max_before, max_after, r;
-    max_before = $coverage_get_max(t, `SV_COV_HIER, test_coverage_scope_sums);
-    r = $coverage_control(`SV_COV_STOP, t, `SV_COV_HIER, test_coverage_scope_sums);
-    r = $coverage_control(`SV_COV_RESET, t, `SV_COV_HIER, test_coverage_scope_sums);
-    r = $coverage_control(`SV_COV_START, t, `SV_COV_HIER, test_coverage_scope_sums);
-    max_after = $coverage_get_max(t, `SV_COV_HIER, test_coverage_scope_sums);
+    max_before = $coverage_get_max(t, `SV_COV_HIER, target);
+    r = $coverage_control(`SV_COV_STOP, t, `SV_COV_HIER, target);
+    r = $coverage_control(`SV_COV_RESET, t, `SV_COV_HIER, target);
+    r = $coverage_control(`SV_COV_START, t, `SV_COV_HIER, target);
+    max_after = $coverage_get_max(t, `SV_COV_HIER, target);
     $display("%s maximum unchanged by stop, reset and start: %s", name, yes_no(max_before == max_after));
   endtask
 

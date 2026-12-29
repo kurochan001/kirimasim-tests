@@ -304,7 +304,7 @@ class KirimasimClassificationTests(unittest.TestCase):
                 self.assertEqual(run_kirimasim.qualify_negative_timing(simulator), qualified)
 
     def test_dedicated_setup_tests_are_unsupported_without_running(self):
-        self.assertEqual(len(run_kirimasim.DEDICATED_SETUP), 21)
+        self.assertEqual(len(run_kirimasim.DEDICATED_SETUP), 18)
         for case, explanation in run_kirimasim.DEDICATED_SETUP.items():
             test = run_kirimasim.ROOT / "tests" / (case + ".sv")
             self.assertTrue(test.is_file(), case)

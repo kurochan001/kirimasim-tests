@@ -471,12 +471,39 @@ Registers $fmonitor on queues and dynamic arrays with static lifetime from 9 kin
 
 - Edition: kirimasim 0.6.2 (commit 9559fb63b20e ), built with AppleClang 21.0.0.21000401.
 - Execution timestamp: 2026-12-18T19:18:31.670123+00:00.
-- All tests: pass = 70, fail = 0, known = 0, unsupported = 18, stale = 0, not_run = 0.
-- E01: some main observations are not met. unsupported = 2.
-- E02: some main observations are not met. unsupported = 2.
+- All tests: pass = 0, fail = 0, known = 0, unsupported = 0, stale = 88, not_run = 0.
+- Evidence problem: runner fingerprint differs.
+- E01: some main observations are not met. stale = 2.
+- E02: some main observations are not met. stale = 2.
+- E03: some main observations are not met. stale = 1.
+- E04: some main observations are not met. stale = 2.
+- E05: some main observations are not met. stale = 2.
+- E06: some main observations are not met. stale = 2.
+- N01: some main observations are not met. stale = 2.
+- N02: some main observations are not met. stale = 4.
+- N03: some main observations are not met. stale = 4.
+- N04: some main observations are not met. stale = 2.
+- A01: some main observations are not met. stale = 1.
+- A02: some main observations are not met. stale = 3.
+- A03: some main observations are not met. stale = 1.
+- A04: some main observations are not met. stale = 4.
+- S01: some main observations are not met. stale = 8.
+- S02: some main observations are not met. stale = 7.
+- F01: some main observations are not met. stale = 3.
+- F02: some main observations are not met. stale = 2.
+- H01: some main observations are not met. stale = 8.
+- U01: some main observations are not met. stale = 18.
+
+### coverage/combination-results/issue21-20261230-kirimasim-b6266ce0.json
+
+- Edition: kirimasim 0.7.5 (commit b6266ce0efea ), built with AppleClang 21.0.0.21000503.
+- Execution timestamp: 2026-12-29T22:06:20.815769+00:00.
+- All tests: pass = 79, fail = 0, known = 0, unsupported = 9, stale = 0, not_run = 0.
+- E01: all main observations passed. pass = 2.
+- E02: all main observations passed. pass = 2.
 - E03: all main observations passed. pass = 1.
 - E04: some main observations are not met. unsupported = 2.
-- E05: some main observations are not met. unsupported = 2.
+- E05: all main observations passed. pass = 2.
 - E06: all main observations passed. pass = 2.
 - N01: all main observations passed. pass = 2.
 - N02: all main observations passed. pass = 4.
@@ -487,7 +514,7 @@ Registers $fmonitor on queues and dynamic arrays with static lifetime from 9 kin
 - A03: all main observations passed. pass = 1.
 - A04: all main observations passed. pass = 4.
 - S01: all main observations passed. pass = 8.
-- S02: some main observations are not met. pass = 5 , unsupported = 2.
+- S02: all main observations passed. pass = 7.
 - F01: some main observations are not met. unsupported = 3.
 - F02: all main observations passed. pass = 2.
 - H01: some main observations are not met. pass = 4 , unsupported = 4.

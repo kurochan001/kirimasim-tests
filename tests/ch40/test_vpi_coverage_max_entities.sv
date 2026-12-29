@@ -22,9 +22,9 @@
 // at an instance handle with a coverage type counts its covered items
 // (§40.5.2), and that count cannot be smaller than the covered bits of a
 // signal of the instance. vpiCovered is the number of covered entities and
-// vpiCoveredCount the sum of the times they were covered, so neither can
-// exceed the maximum and the second cannot be smaller than the first. Each of
-// the eight bits of sig toggles once and the task runs once, so the covered
+// vpiCoveredCount the sum of their hit counts. Only vpiCovered is bounded
+// by the maximum. Each bit of sig toggles once in a separate time step
+// after initialization, and the task runs once, so the covered
 // counts of the signal and of the statement block are their maxima; the FSM
 // goes through all three of its states before the counts are read at 26, so
 // its covered value is its maximum too. A tool that collects no coverage for a
@@ -63,7 +63,7 @@ module test_vpi_coverage_max_entities;
   endtask
 
   initial begin
-    sig = 8'hff;
+    #1 sig = 8'hff;
     steps();
     toggle_check =
         $coverage_control(`SV_COV_CHECK, `SV_COV_TOGGLE, `SV_COV_HIER,
@@ -77,7 +77,7 @@ module test_vpi_coverage_max_entities;
     fsm_check =
         $coverage_control(`SV_COV_CHECK, `SV_COV_FSM_STATE, `SV_COV_HIER,
                           test_vpi_coverage_max_entities);
-    #26 $vt_cov(toggle_check, statement_check, assertion_check, fsm_check);
+    #25 $vt_cov(toggle_check, statement_check, assertion_check, fsm_check);
     $finish;
   end
 endmodule

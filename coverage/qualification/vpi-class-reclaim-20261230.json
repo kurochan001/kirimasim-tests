@@ -1,0 +1,84 @@
+{
+  "profile": "verilator-class-reclaim-reference",
+  "checker_sha256": "6ca4a194e011faa8d4905b79d941e785cf4825c34d2b2a46a43264599c80f105",
+  "artifact_sha256": {
+    "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+    "make": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+    "verilated.cpp": "e45571af0e4f710c251e91b18e186c689764fd0f1355746e2dbc55c26eb65b03",
+    "verilated_types.h": "cfefa84195f0ff462a5a35c1ee33fbc2e6146cc9855424eb6423268f43f51df4",
+    "vpi_user.h": "b9f3fc98128296a9067b0a8b27e50cc0a7270cfa2cef36d92e473e0417aa43c7",
+    "sv_vpi_user.h": "57e8fbbc5d94c0de1b293d3e1f9cd41fda4acbebd88a564d0e937baa25079306",
+    "verilator_bin": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  },
+  "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+  "sanitizer": "address",
+  "leak_detection": false,
+  "tests": {
+    "ch38/test_vpi_class_reclaim_lifetimes": {
+      "inputs_sha256": "5ca8555df4eeead5ac0a59f18cbea44d05784edbb29081ec47b4b0b39c6fb011",
+      "generated_destructor_hooks": {
+        "reclaim_record": {
+          "header": "Vreclaim___024unit__03a__03areclaim_record__Vclpkg.h",
+          "before": "~Vreclaim___024unit__03a__03areclaim_record() {}",
+          "call": "observe_class_destruction(this, __PVT__serial);"
+        },
+        "reclaim_peer": {
+          "header": "Vreclaim___024unit__03a__03areclaim_peer__Vclpkg.h",
+          "before": "~Vreclaim___024unit__03a__03areclaim_peer() {}",
+          "call": "observe_class_destruction(this, __PVT__serial);"
+        }
+      },
+      "trials": {
+        "reference": {
+          "exit": 0,
+          "output": [
+            "registrations create-type=1 reclaim-type=1 variable-rejected=1",
+            "live slots=32,50 other=63",
+            "create serial=29 class=1 id64=1",
+            "create serial=47 class=1 id64=1",
+            "object registrations reclaim=1 end=1 create-rejected=1",
+            "member registrations property=1 element=1",
+            "reclaim serial=29 objects=2 members=2 elements=1 methods=1 callbacks=4",
+            "callback type serial=29 no-time=1 class=1 dynamic=1 auto=1 clear=1 id64=1",
+            "callback object serial=29 no-time=1 class=1 dynamic=1 auto=1 clear=1 id64=1",
+            "callback end serial=29 no-time=1 class=1 dynamic=1 auto=1 clear=1 id64=1",
+            "after serial=29 retired=10 remaining=0",
+            "reclaim serial=63 objects=2 members=0 elements=0 methods=0 callbacks=0",
+            "after serial=63 retired=2 remaining=0",
+            "reclaim serial=47 objects=2 members=2 elements=1 methods=1 callbacks=0",
+            "callback type serial=47 no-time=1 class=1 dynamic=1 auto=1 clear=1 id64=1",
+            "after serial=47 retired=6 remaining=0",
+            "counts type=2 object=1 end=1 first-live=0 type-handle=1 type-callback=1"
+          ],
+          "diagnostics": []
+        },
+        "held": {
+          "exit": 0,
+          "output": [
+            "registrations create-type=1 reclaim-type=1 variable-rejected=1",
+            "live slots=32,50 other=63",
+            "create serial=29 class=1 id64=1",
+            "create serial=47 class=1 id64=1",
+            "object registrations reclaim=1 end=1 create-rejected=1",
+            "member registrations property=1 element=1",
+            "reclaim serial=63 objects=2 members=0 elements=0 methods=0 callbacks=0",
+            "after serial=63 retired=2 remaining=0",
+            "reclaim serial=47 objects=2 members=2 elements=1 methods=1 callbacks=0",
+            "callback type serial=47 no-time=1 class=1 dynamic=1 auto=1 clear=1 id64=1",
+            "after serial=47 retired=6 remaining=0",
+            "counts type=1 object=0 end=0 first-live=1 type-handle=1 type-callback=1"
+          ],
+          "diagnostics": []
+        }
+      },
+      "checks": {
+        "reference_trace_matches": true,
+        "held_trace_matches": true,
+        "typespec_and_direct_registration_select_different_instances": true,
+        "callback_observes_valid_properties_before_release": true,
+        "surviving_strong_reference_prevents_reclaim": true
+      },
+      "pass": true
+    }
+  }
+}

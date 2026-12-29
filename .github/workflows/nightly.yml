@@ -288,7 +288,10 @@ jobs:
         run: |
           mkdir -p results
           status=0
-          python3 tools/run_kirimasim.py --kirimasim kirimasim/build/release/src/driver/kirimasim \
+          # Allow the two reviewed $system fixtures only on the isolated main run.
+          system_flags=()
+          if [[ "$GITHUB_REF" == refs/heads/main ]]; then system_flags+=(--allow-system); fi
+          python3 tools/run_kirimasim.py "${system_flags[@]}" --kirimasim kirimasim/build/release/src/driver/kirimasim \
             -j "$(nproc)" --json results/kirimasim.json > results/kirimasim.log || status=$?
           cat results/kirimasim.log
           tail -n 1 results/kirimasim.log >> "$GITHUB_STEP_SUMMARY"

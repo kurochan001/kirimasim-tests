@@ -1,0 +1,474 @@
+{
+  "profile": "vpi-compatibility-headers",
+  "checker_sha256": "07dd3e1ed2dda6fa743326f61a26349387ff1332b0a0d36d00b9abf44ee69e27",
+  "sha256": {
+    "vpi_user.h": "7e646cba30f8f960d3154fc2a84de1478db97361a737a408ea83090ee3ca8983",
+    "vpi_compatibility.h": "918d1787025077b6aa426b85c64052e35dc28996c9ade8ff778f78924ef571d4",
+    "c": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+    "c++": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e"
+  },
+  "compilers": {
+    "c": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "c++": "Apple clang version 21.0.0 (clang-2100.5.3.3)"
+  },
+  "tests": {
+    "ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks": {
+      "inputs_sha256": "4d679135eadf72fc0154421b04f8a128a537ef34d43202b49bafbb391acb9e66",
+      "languages": {
+        "c": {
+          "application": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          },
+          "callback": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          }
+        },
+        "c++": {
+          "application": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          },
+          "callback": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          }
+        }
+      }
+    },
+    "ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks": {
+      "inputs_sha256": "3f87587af77bb4f93a08b3a67dfcbd50eeaf698c5fff4f7b1a7506618be67b61",
+      "languages": {
+        "c": {
+          "application": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          },
+          "callback": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          }
+        },
+        "c++": {
+          "application": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          },
+          "callback": {
+            "single_modes": {
+              "1364v1995": "selected_1364v1995",
+              "1364v2001": "selected_1364v2001",
+              "1364v2005": "selected_1364v2005",
+              "1800v2005": "selected_1800v2005",
+              "1800v2009": "selected_1800v2009",
+              "1800v2012": "selected_1800v2012",
+              "1800v2017": "selected_1800v2012",
+              "1800v2023": "selected_1800v2012"
+            },
+            "pairs": {
+              "1364v1995+1364v2001": "diagnosed",
+              "1364v1995+1364v2005": "diagnosed",
+              "1364v1995+1800v2005": "diagnosed",
+              "1364v1995+1800v2009": "diagnosed",
+              "1364v1995+1800v2012": "diagnosed",
+              "1364v1995+1800v2017": "diagnosed",
+              "1364v1995+1800v2023": "diagnosed",
+              "1364v2001+1364v2005": "diagnosed",
+              "1364v2001+1800v2005": "diagnosed",
+              "1364v2001+1800v2009": "diagnosed",
+              "1364v2001+1800v2012": "diagnosed",
+              "1364v2001+1800v2017": "diagnosed",
+              "1364v2001+1800v2023": "diagnosed",
+              "1364v2005+1800v2005": "diagnosed",
+              "1364v2005+1800v2009": "diagnosed",
+              "1364v2005+1800v2012": "diagnosed",
+              "1364v2005+1800v2017": "diagnosed",
+              "1364v2005+1800v2023": "diagnosed",
+              "1800v2005+1800v2009": "diagnosed",
+              "1800v2005+1800v2012": "diagnosed",
+              "1800v2005+1800v2017": "diagnosed",
+              "1800v2005+1800v2023": "diagnosed",
+              "1800v2009+1800v2012": "diagnosed",
+              "1800v2009+1800v2017": "diagnosed",
+              "1800v2009+1800v2023": "diagnosed",
+              "1800v2012+1800v2017": "diagnosed",
+              "1800v2012+1800v2023": "diagnosed",
+              "1800v2017+1800v2023": "diagnosed"
+            },
+            "guard_attempts": {
+              "reentry": "other_error",
+              "predefined": "other_error"
+            },
+            "checks": {
+              "single_modes_match": true,
+              "all_original_pairs_rejected": true,
+              "one_effective_branch": true,
+              "public_header_sets_guard": true,
+              "guarded_reentry_rejected": false,
+              "predefined_guard_rejected": false,
+              "valid_source_compiles": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

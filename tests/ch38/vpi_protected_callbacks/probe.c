@@ -31,6 +31,19 @@ static PLI_INT32 on_statement(p_cb_data data)
             return 0;
         }
     }
+    /* A #1; in either branch can deliver its null statement separately.
+       Only the module-wide registration covers these two statements. */
+    if (data->user_data == NULL && data->obj && vpi_get(vpiType, data->obj) == vpiNullStmt) {
+        static int seen[2];
+        int line = vpi_get(vpiLineNo, data->obj);
+        for (int i = 0; i < 2; ++i) {
+            vpiHandle block = statements[i == 0 ? left_block : right_block];
+            if (line == vpi_get(vpiLineNo, block) + 1 && !seen[i]) {
+                seen[i] = 1;
+                return 0;
+            }
+        }
+    }
     ++unknown_events;
     return 0;
 }

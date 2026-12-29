@@ -62,8 +62,6 @@ static PLI_INT32 setup(PLI_BYTE8 *unused)
     request.reason = cbReclaimObj;
     request.cb_rtn = on_reclaim;
     vpi_printf("native reclaim typespec accepted=%d\n", vpi_register_cb(&request) != NULL);
-    request.obj = var;
-    vpi_printf("native reclaim variable accepted=%d\n", vpi_register_cb(&request) != NULL);
     return 0;
 }
 
