@@ -60,6 +60,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Daily and weekly simulation-speed benchmarks | [English](daily-benchmark.md) | [日本語](daily-benchmark.ja.md) |
 | Human review of a sample of tests | [English](review-sample.en.md) | [日本語](review-sample.md) |
 | Metamorphic checks | [English](metamorphic.en.md) | [日本語](metamorphic.md) |
+| VPI handles for continuous assignments that read a variable bit | [English](vpi-continuous-load-interpretation.en.md) | [日本語](vpi-continuous-load-interpretation.md) |
 | Specify blocks in interfaces and VPI | [English](vpi-interface-specify-interpretation.en.md) | [日本語](vpi-interface-specify-interpretation.md) |
 | Disabling the caller of an imported DPI function | [English](dpi-function-disable-interpretation.en.md) | [日本語](dpi-function-disable-interpretation.md) |
 | Explicit event controls that name a component of a virtual interface | [English](virtual-interface-event-control-interpretation.en.md) | [日本語](virtual-interface-event-control-interpretation.md) |

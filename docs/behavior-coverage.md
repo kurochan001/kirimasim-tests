@@ -98,7 +98,7 @@
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 動作確認、古い入力との対応 550 件。
-- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9761/12332 動作確認、古い入力との対応 0 件。
+- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9761/12332 動作確認、古い入力との対応 4 件。
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -309,10 +309,10 @@
 - `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 動作確認、古い入力との対応 7 件。
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261223-ghost.json`: `private build a64904786773` / `2026-12-23T03:19:17.765872+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T03:19:17.474209+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.519050+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.520665+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `test-fix-20261223-ghost.json`: `private build a64904786773` / `2026-12-23T03:19:17.765872+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
+- `test-fix-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T03:19:17.474209+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
+- `test-fix-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.519050+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
+- `test-fix-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.520665+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 動作確認、古い入力との対応 7 件。
 - `test-fixes-20261226-ghost.json`: `private build 4a50bec71229` / `2026-12-25T17:15:04.988287+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261226-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T17:15:04.414859+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -348,6 +348,11 @@
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `vpi-legacy-applicability-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:13:35.544322+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-live-handle-release-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:26:18.899826+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `vpi-loads-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:44:52.308348+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `vpi-loads-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-29T22:44:51.998924+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `vpi-loads-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:44:52.183592+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
+- `vpi-loads-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.060399+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `vpi-loads-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.080408+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-runtime-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:03:03.112774+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -99999,7 +100004,7 @@ bit／part‐selectとネスト部品の寄与を含む構造／共用体／ク�
 
 規定の性質: `definition`。
 
-- [test_vpi_variable_driver_load_arrays.sv](../tests/ch37/test_vpi_variable_driver_load_arrays.sv): 変数bit v \[ 2 \]の負荷は、assign ov = v \[ 2 \]に含まれる1つの継続代入bitです。vpiContAssignBitと、vpiOffset 0として出力されます。区別: 継続代入全体を返すツールや負荷を返さないツールでは、v \[ 2 \]の負荷について出力される型またはオフセットが変わります。
+- [test_vpi_variable_driver_load_arrays.sv](../tests/ch37/test_vpi_variable_driver_load_arrays.sv): 幅2の連続代入で、変数のビット v\[2\] と v\[1\] の負荷をそれぞれ1件たどる。両方とも ov への代入のビットで、位置は順に1と0になる。 区別: 代入全体や別の親を返す場合、元の添字や常に0を返す場合、位置の問い合わせに失敗する場合は不一致になる。
 
 ### SV2023-37.22-EXTRACT-DIAGRAM-001
 

@@ -1,0 +1,22 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503",
+ "tests": {
+  "ch37/test_vpi_scalar_continuous_load": {
+   "status": "pass",
+   "inputs_sha256": "12751223f35e6ca69a385cfe3df1d9933b090adcb8438467f9dda8ab83fa905e"
+  },
+  "ch37/test_vpi_variable_driver_load_arrays": {
+   "status": "pass",
+   "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d"
+  }
+ },
+ "generated_at": "2026-12-29T22:44:52.183592+00:00",
+ "runner_sha256": "d94f90fbcfafdc1d1e9593c6230dcee2019db9e9d54463e5cbbb8946b19e5a7a",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false,
+  "allow_system": false
+ }
+}

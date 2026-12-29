@@ -1,0 +1,21 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch37/test_vpi_scalar_continuous_load": {
+   "status": "known",
+   "reason": "VPI build failed: 6 errors generated.",
+   "inputs_sha256": "12751223f35e6ca69a385cfe3df1d9933b090adcb8438467f9dda8ab83fa905e"
+  },
+  "ch37/test_vpi_variable_driver_load_arrays": {
+   "status": "known",
+   "reason": "VPI build failed: 18 errors generated.",
+   "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d"
+  }
+ },
+ "generated_at": "2026-12-29T22:44:51.998924+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

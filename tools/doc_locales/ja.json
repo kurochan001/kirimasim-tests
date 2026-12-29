@@ -27044,6 +27044,7 @@
     "A literal argument of a user-defined system task is a constant whose ZXQPH0QXZ tells the base of the literal, and whose size and value are those of the literal": "ユーザー定義システムタスクのリテラルの引数は定数で、ZXQPH0QXZ がリテラルの基数を表し、大きさと値もリテラルのとおりになる",
     "ZXQPH0QXZ : The constant kind property of the literal arguments of a call tells decimal, binary, hexadecimal, octal, string and real literals apart.": "ZXQPH0QXZ: 呼び出しのリテラルの引数について、定数の種類のプロパティが十進、二進、十六進、八進、文字列、実数のリテラルを区別する。",
     "The value change callback of an array reports the declared index of the element, after a blocking and after a nonblocking assignment and for every kind of range": "配列の値変化コールバックは、ブロッキング代入の後もノンブロッキング代入の後も、どの種類の範囲でも、要素の宣言どおりの添字を返す",
-    "ZXQPH0QXZ : Callbacks on arrays with a descending, an ascending and a partly negative range report the declared index and the new value of the written element.": "ZXQPH0QXZ: 降順、昇順、負の添字を含む範囲を持つ配列のコールバックが、書かれた要素の宣言どおりの添字と新しい値を返す。"
+    "ZXQPH0QXZ : Callbacks on arrays with a descending, an ascending and a partly negative range report the declared index and the new value of the written element.": "ZXQPH0QXZ: 降順、昇順、負の添字を含む範囲を持つ配列のコールバックが、書かれた要素の宣言どおりの添字と新しい値を返す。",
+    "The sole load of a variable ZXQPH0QXZ identifies its scalar continuous assignment and only a ZXQPH1QXZ handle has an offset": "変数のZXQPH0QXZの唯一の負荷が対応するスカラの連続代入を指し、ZXQPH1QXZのハンドルだけが位置を持つ"
   }
 }

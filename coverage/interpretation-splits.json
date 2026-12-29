@@ -8206,6 +8206,37 @@
       "proposal": null,
       "status": "unresolved",
       "resolution": null
+    },
+    {
+      "test": "ch37/test_vpi_scalar_continuous_load",
+      "kind": "contested",
+      "clauses": [
+        "37.21",
+        "37.47",
+        "38.2",
+        "K"
+      ],
+      "readings": {
+        "ja": {
+          "a": "変数ビットの負荷には幅1でも連続代入ビットを返す。",
+          "b": "幅1なら連続代入全体を返してもよい。"
+        },
+        "en": {
+          "a": "A load of a variable bit must be an assignment bit even for a scalar assignment.",
+          "b": "A scalar assignment can itself be the load."
+        }
+      },
+      "expectation_follows": "both",
+      "source": {
+        "document": "docs/vpi-continuous-load-interpretation.md",
+        "anchor": "scalar-load"
+      },
+      "proposal": {
+        "ja": "代入の同一性を照合し、ビットだけに位置を問い合わせる。複数ビットの対照で位置1と0を検査する。",
+        "en": "Check assignment identity and query offsets only on bits. Require offsets 1 and 0 in the vector test."
+      },
+      "status": "unresolved",
+      "resolution": null
     }
   ]
 }

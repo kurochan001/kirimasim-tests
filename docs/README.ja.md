@@ -60,6 +60,7 @@
 | 日次・週次シミュレーション速度ベンチマーク | [日本語](daily-benchmark.ja.md) | [English](daily-benchmark.md) |
 | 人による抽き取りレビュー | [日本語](review-sample.md) | [English](review-sample.en.md) |
 | メタモルフィック検査 | [日本語](metamorphic.md) | [English](metamorphic.en.md) |
+| 変数ビットを読む連続代入のVPIハンドル | [日本語](vpi-continuous-load-interpretation.md) | [English](vpi-continuous-load-interpretation.en.md) |
 | インターフェース内の specify と VPI | [日本語](vpi-interface-specify-interpretation.md) | [English](vpi-interface-specify-interpretation.en.md) |
 | DPI の import 関数の呼び出し元を停止する disable | [日本語](dpi-function-disable-interpretation.md) | [English](dpi-function-disable-interpretation.en.md) |
 | 仮想インタフェースの要素を挙げる明示的なイベント制御 | [日本語](virtual-interface-event-control-interpretation.md) | [English](virtual-interface-event-control-interpretation.en.md) |

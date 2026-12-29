@@ -25639,6 +25639,9 @@
     "負数の左シフトは評価しない。": "The test never evaluates a left shift of a negative number.",
     "空白の差は認めるが、符号なし定数や別の式に置き換えた展開は一致しない。": "Whitespace may differ. An unsigned constant or a different expression fails the comparison.",
     "ZXQPH0QXZ : 最後に指定した次元をスライスにし、残る次元を省略しても、両方の行にファイルの値が順に入る。": "In ZXQPH0QXZ, both rows receive the file values in order when a slice selects the last specified dimension and the trailing dimension is omitted.",
-    "すべてのスライスを拒否すると、この読み込みが失敗する。": "An implementation that rejects all slices fails this load."
+    "すべてのスライスを拒否すると、この読み込みが失敗する。": "An implementation that rejects all slices fails this load.",
+    "ZXQPH0QXZ : 幅 ZXQPH1QXZ の連続代入で、変数のビット v ZXQPH2QXZ ZXQPH3QXZ ZXQPH4QXZ と v ZXQPH5QXZ ZXQPH6QXZ ZXQPH7QXZ の負荷をそれぞれ ZXQPH8QXZ 件たどる。": "For a continuous assignment of width ZXQPH1QXZ, ZXQPH0QXZ finds ZXQPH8QXZ load each for variable bits vZXQPH2QXZZXQPH3QXZZXQPH4QXZ and vZXQPH5QXZZXQPH6QXZZXQPH7QXZ.",
+    "両方とも ov への代入のビットで、位置は順に ZXQPH0QXZ と ZXQPH1QXZ になる。": "Both loads are bits of the assignment to ov, with offsets ZXQPH0QXZ and ZXQPH1QXZ respectively.",
+    "代入全体や別の親を返す場合、元の添字や常に ZXQPH0QXZ を返す場合、位置の問い合わせに失敗する場合は不一致になる。": "The test rejects a whole assignment, a bit with the wrong parent, the original variable index, a constant ZXQPH0QXZ or a failed offset query."
   }
 }

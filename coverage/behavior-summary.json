@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
-  "registry_sha256": "8979192338cac1b2927b19f96f5e7df753af32732295894f4e8c6e3ef311e2cb",
+  "registry_sha256": "24e81b05b7cf7031976a6d2e9a93d72009e4232915965541a2bdd5ddc541ebe0",
   "source_url": null,
   "source_audit": {
     "audited": 1740,
@@ -54,9 +54,9 @@
     "interpretation_pending": 5
   },
   "test_mapping": {
-    "suite_test_files": 23222,
+    "suite_test_files": 23223,
     "linked_test_files": 7530,
-    "unlinked_test_files": 15692
+    "unlinked_test_files": 15693
   },
   "collective_requirement_count": 883,
   "requirement_status_counts": {
@@ -15682,14 +15682,14 @@
           "SV2023-N.2-EXTRACT-VALIDATE-T",
           "SV2023-N.2-EXTRACT-ZERO-SEED"
         ],
-        "stale_links": 0,
+        "stale_links": 4,
         "status_counts": {
           "pass": 9761,
-          "fail": 128,
+          "fail": 124,
           "known": 1,
           "unsupported": 116,
           "unreviewed_oracle": 1554,
-          "stale": 0,
+          "stale": 4,
           "not_run": 767,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30112,20 +30112,15 @@
         "simulator": "ghost",
         "version": "private build a64904786773",
         "generated_at": "2026-12-23T03:19:17.765872+00:00",
-        "executed": [
-          "SV2023-37.21-EXTRACT-ARRAY-DRIVER-LOAD",
-          "SV2023-37.21-EXTRACT-COMPOSITE-DRIVER-LOAD",
-          "SV2023-37.21-EXTRACT-DIAGRAM-006",
-          "SV2023-37.21-EXTRACT-DIAGRAM-011"
-        ],
-        "stale_links": 0,
+        "executed": [],
+        "stale_links": 4,
         "status_counts": {
-          "pass": 4,
+          "pass": 0,
           "fail": 0,
           "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 4,
           "not_run": 12323,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30137,14 +30132,14 @@
         "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
         "generated_at": "2026-12-23T03:19:17.474209+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 4,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 4,
           "not_run": 12323,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30156,14 +30151,14 @@
         "version": "Verilator 5.054 2026-11-01 rev v5.054",
         "generated_at": "2026-12-23T03:19:17.519050+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 4,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 4,
           "not_run": 12323,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -30175,14 +30170,14 @@
         "version": "Verilator 5.054 2026-11-01 rev v5.054",
         "generated_at": "2026-12-23T03:19:17.520665+00:00",
         "executed": [],
-        "stale_links": 0,
+        "stale_links": 4,
         "status_counts": {
           "pass": 0,
           "fail": 0,
-          "known": 4,
+          "known": 0,
           "unsupported": 0,
           "unreviewed_oracle": 0,
-          "stale": 0,
+          "stale": 4,
           "not_run": 12323,
           "unmapped": 0,
           "interpretation_pending": 5
@@ -31153,6 +31148,111 @@
           "unreviewed_oracle": 0,
           "stale": 0,
           "not_run": 12326,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "vpi-loads-20261230-ghost.json",
+        "simulator": "ghost",
+        "version": "private build 43e935ee35f2",
+        "generated_at": "2026-12-29T22:44:52.308348+00:00",
+        "executed": [
+          "SV2023-37.21-EXTRACT-ARRAY-DRIVER-LOAD",
+          "SV2023-37.21-EXTRACT-COMPOSITE-DRIVER-LOAD",
+          "SV2023-37.21-EXTRACT-DIAGRAM-006",
+          "SV2023-37.21-EXTRACT-DIAGRAM-011"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "vpi-loads-20261230-icarus13.json",
+        "simulator": "icarus",
+        "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+        "generated_at": "2026-12-29T22:44:51.998924+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "vpi-loads-20261230-kirimasim-b6266ce0.json",
+        "simulator": "kirimasim",
+        "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503",
+        "generated_at": "2026-12-29T22:44:52.183592+00:00",
+        "executed": [
+          "SV2023-37.21-EXTRACT-ARRAY-DRIVER-LOAD",
+          "SV2023-37.21-EXTRACT-COMPOSITE-DRIVER-LOAD",
+          "SV2023-37.21-EXTRACT-DIAGRAM-006",
+          "SV2023-37.21-EXTRACT-DIAGRAM-011"
+        ],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 4,
+          "fail": 0,
+          "known": 0,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "vpi-loads-20261230-verilator5.054-seed1.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-29T22:44:52.060399+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
+          "unmapped": 0,
+          "interpretation_pending": 5
+        }
+      },
+      {
+        "file": "vpi-loads-20261230-verilator5.054-seed73.json",
+        "simulator": "verilator",
+        "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+        "generated_at": "2026-12-29T22:44:52.080408+00:00",
+        "executed": [],
+        "stale_links": 0,
+        "status_counts": {
+          "pass": 0,
+          "fail": 0,
+          "known": 4,
+          "unsupported": 0,
+          "unreviewed_oracle": 0,
+          "stale": 0,
+          "not_run": 12323,
           "unmapped": 0,
           "interpretation_pending": 5
         }

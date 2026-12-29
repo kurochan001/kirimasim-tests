@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "da845e88966c6bdc059a9520826f97c00688d9e16062c29e863d403516af8cbc",
-        "ja": "0cb8c5f6c219f07affac7e9a2d071bbca63676dfa89db8a49d5f5e0ac7bd171c"
+        "en": "848b626152f25e3981eb45a62b49a341093e5d09cc0dec11a290422dc720e542",
+        "ja": "2de7220c9e25b8d578f6118d3ba63ad27e02e45f022e0b5df2e92c51afc7a80a"
       }
     },
     {
@@ -491,8 +491,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "79250a2d199a7e68bde5c18637930fb708ed6d9e448ec874a29758620e3ce851",
-        "ja": "5347a1781db62ca92003ae5243b9fc6b06cb4b5b23c274d4f04b799879f3b36b"
+        "en": "6327a38898f10042bf213850da1dfc2b1597a6deb66e1067fa651a3ede13115e",
+        "ja": "b56fe25d3aa58813a597128e85049b7388cf6cd8c39fe4dc5470384f0a6926a0"
       }
     },
     {
@@ -1478,6 +1478,17 @@
       "sha256": {
         "en": "26428ebca1372e66ccd781b64926c8fd2af81e26b662d83b375993e349ed62bd",
         "ja": "bc3454914a6ffb650a3388ad57176efb9cb891512b237a9fdb00875d9b2b39e7"
+      }
+    },
+    {
+      "en": "docs/vpi-continuous-load-interpretation.en.md",
+      "ja": "docs/vpi-continuous-load-interpretation.md",
+      "source": "docs/vpi-continuous-load-interpretation.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "316c048240baac8952d3f38763a8481b66fcbd5a8cb4a22f726dd2e13690f598",
+        "ja": "48672e500eaa61c74e19a1687232055809725aee6e31a89073aaa03310000f09"
       }
     },
     {

@@ -109,15 +109,15 @@ To change a test or a document, follow [changing the suite](docs/changing-the-su
 These are inventory and expectation-provenance counts, not current simulator passes. See [what `:lrm:` and `:oracle:` record](docs/faq.en.md#q4-are-expected-outputs-copied-from-a-simulator).
 
 <!-- suite-stats:begin -->
-The suite has **23222 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23223 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10579 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3678 |
-| The standard only, with no fixed-release simulator oracle recorded | 8965 |
+| The standard only, with no fixed-release simulator oracle recorded | 8966 |
 
-6174 tests depend on x or z values (`:fourstate: yes`). 1316 tests include C code. 501 use DPI (`:dpi_c:`) and 820 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6174 tests depend on x or z values (`:fourstate: yes`). 1317 tests include C code. 501 use DPI (`:dpi_c:`) and 821 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -155,7 +155,7 @@ The suite has **23222 tests** in 38 chapters. 15289 of them are generated. The [
 | 34 | Protected envelopes | 59 | 31 | 2 | 26 |
 | 35 | Direct programming interface | 492 |  | 145 | 347 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 36 | 22 | 47 |
-| 37 | VPI object model diagrams | 305 | 20 | 1 | 284 |
+| 37 | VPI object model diagrams | 306 | 20 | 1 | 285 |
 | 38 | VPI routine definitions | 279 | 70 | 10 | 199 |
 | 39 | Assertion API | 51 |  | 1 | 50 |
 | 40 | Code coverage control and API | 46 | 1 | 3 | 42 |

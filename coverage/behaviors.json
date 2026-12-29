@@ -434381,9 +434381,9 @@
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
           "observation": "The array variable av iterates two drivers with left-hand sides av[0] and av[1] and two loads with right-hand sides av[0] and av[1]. 区別: A tool that returns only whole-array drivers prints 0 or one entry instead of the two element drivers and loads.",
-          "reviewed_on": "2026-12-23",
-          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
-          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
@@ -434417,9 +434417,9 @@
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
           "observation": "The struct variables svw, svm and svb each iterate one driver: the force on the whole variable svw, the force on the member svm.x and the continuous assignment to the bit-select svb[0], printed as their left-hand sides. 区別: A tool that reports only drivers of the whole struct prints a count of 0 for svm and svb, so the nested member and bit-select contributions are missing.",
-          "reviewed_on": "2026-12-23",
-          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
-          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
@@ -434710,9 +434710,9 @@
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
           "observation": "The driver of the variable bit v[2] is one continuous assignment bit, printed as vpiContAssignBit with vpiOffset 2. 区別: A tool that returns the whole continuous assignment or no driver prints another type or offset, and one that reports the bit without its offset prints a different number.",
-          "reviewed_on": "2026-12-23",
-          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
-          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
@@ -434942,18 +434942,42 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
-          "observation": "The load of the variable bit v[2] is one continuous assignment bit of assign ov = v[2], printed as vpiContAssignBit with vpiOffset 0. 区別: A tool that returns the whole continuous assignment or no load prints another type or offset for the load of v[2].",
-          "reviewed_on": "2026-12-23",
-          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
-          "inputs_sha256": "57709da70b42db0f91744f9c6e6b1f2023a4876a92a8d20669d237592cc0cc25",
+          "observation": "幅2の連続代入で、変数のビット v[2] と v[1] の負荷をそれぞれ1件たどる。両方とも ov への代入のビットで、位置は順に1と0になる。 区別: 代入全体や別の親を返す場合、元の添字や常に0を返す場合、位置の問い合わせに失敗する場合は不一致になる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
-              "contains": "  assign ov = v[2];"
+              "contains": "  wire [1:0] ov;"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.sv",
+              "contains": "  assign ov = v[2:1];"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.c",
+              "contains": "kind != vpiContAssignBit"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.c",
+              "contains": "int offset = vpi_get(vpiOffset, h);\n        if (vpi_chk_error(NULL) >= vpiError)"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.c",
+              "contains": "vpiHandle parent = vpi_handle(vpiParent, h);"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.c",
+              "contains": "const char *expected = relation == vpiLoad ? \"ov\" : \"v\";"
             },
             {
               "file": "tests/ch37/test_vpi_variable_driver_load_arrays.expected",
-              "contains": "load of v[2]: vpiContAssignBit, offset 0"
+              "contains": "load of v[2]: vpiContAssignBit, offset 1"
+            },
+            {
+              "file": "tests/ch37/test_vpi_variable_driver_load_arrays.expected",
+              "contains": "load of v[1]: vpiContAssignBit, offset 0"
             }
           ]
         }

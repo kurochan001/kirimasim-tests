@@ -82,9 +82,26 @@ static void report_bit(const char *label, vpiHandle bit, PLI_INT32 relation)
     int n = 0;
 
     while (it != NULL && (h = vpi_scan(it)) != NULL) {
-        n++;
-        vpi_printf((PLI_BYTE8 *)"%s: %s, offset %d\n", label, vpi_get_str(vpiType, h),
-                   (int)vpi_get(vpiOffset, h));
+        int kind = vpi_get(vpiType, h);
+        ++n;
+        if (vpi_chk_error(NULL) >= vpiError || kind != vpiContAssignBit) {
+            vpi_printf((PLI_BYTE8 *)"%s: expected an assignment bit, got type %d\n", label, kind);
+            continue;
+        }
+        int offset = vpi_get(vpiOffset, h);
+        if (vpi_chk_error(NULL) >= vpiError) {
+            vpi_printf((PLI_BYTE8 *)"%s: offset query failed\n", label);
+            continue;
+        }
+        vpiHandle parent = vpi_handle(vpiParent, h);
+        vpiHandle lhs = parent ? vpi_handle(vpiLhs, parent) : NULL;
+        const char *name = lhs ? vpi_get_str(vpiName, lhs) : NULL;
+        const char *expected = relation == vpiLoad ? "ov" : "v";
+        if (!name || strcmp(name, expected) != 0) {
+            vpi_printf((PLI_BYTE8 *)"%s: wrong parent assignment\n", label);
+            continue;
+        }
+        vpi_printf((PLI_BYTE8 *)"%s: vpiContAssignBit, offset %d\n", label, offset);
     }
     if (n == 0)
         vpi_printf((PLI_BYTE8 *)"%s: none\n", label);
@@ -102,6 +119,7 @@ static PLI_INT32 vl_calltf(PLI_BYTE8 *user_data)
     side("drivers", "svb", vpiDriver, vpiLhs);
     report_bit("driver of v[2]", vb, vpiDriver);
     report_bit("load of v[2]", vb, vpiLoad);
+    report_bit("load of v[1]", var_bit(find("v"), 1), vpiLoad);
     return 0;
 }
 

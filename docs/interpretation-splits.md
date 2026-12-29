@@ -8,9 +8,9 @@
 
 | 区分 | 未解決 | 解決済み | 本数 |
 | --- | ---: | ---: | ---: |
-| 読み方が割れる | 285 | 2 | 287 |
+| 読み方が割れる | 286 | 2 | 288 |
 | 規格の不備に依存 | 4 | 0 | 4 |
-| | 289 | 2 | 291 |
+| | 290 | 2 | 292 |
 
 ## 読み方が割れる：未解決
 
@@ -72,6 +72,7 @@
 | [`ch37/test_vpi_program_array_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_program_array_interface_port_relation.sv) | 24.3, 37.9, 37.10, A.1.7 | 37.9の関係図はポート接続を含み、program から得たオブジェクトの逆参照は program を返します。 | 37.10の所有関係は実際の宣言元に従い、ポート接続だけで program 側の別オブジェクトを作ることは規定されていません。 | aに従う | [vpi-program-interface-port-interpretation](vpi-program-interface-port-interpretation.md#program-interface-port-ownership) | ポート接続と関係図の対応が明確になるまで四要件を未対応とします。 |
 | [`ch37/test_vpi_program_scalar_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_program_scalar_interface_port_relation.sv) | 24.3, 37.9, 37.10, A.1.7 | 37.9の関係図はポート接続を含み、program から得たオブジェクトの逆参照は program を返します。 | 37.10の所有関係は実際の宣言元に従い、ポート接続だけで program 側の別オブジェクトを作ることは規定されていません。 | aに従う | [vpi-program-interface-port-interpretation](vpi-program-interface-port-interpretation.md#program-interface-port-ownership) | ポート接続と関係図の対応が明確になるまで四要件を未対応とします。 |
 | [`ch37/test_vpi_property_operator_kinds`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_property_operator_kinds.sv) | 37.52, A.2.10 | 先頭のクロックはproperty specに属し、`p_clk`と`p_clk2`はクロックイベントとその下のプロパティ式として返ります。 | 先頭のクロックがclocked propertyになる、という読み方もあり、この2行が変わります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
+| [`ch37/test_vpi_scalar_continuous_load`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_scalar_continuous_load.sv) | 37.21, 37.47, 38.2, K | 変数ビットの負荷には幅1でも連続代入ビットを返す。 | 幅1なら連続代入全体を返してもよい。 | どちらでも同じ | [vpi-continuous-load-interpretation](vpi-continuous-load-interpretation.md#scalar-load) | 代入の同一性を照合し、ビットだけに位置を問い合わせる。複数ビットの対照で位置1と0を検査する。 |
 | [`ch37/test_vpi_select_objects_event_arrays`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_select_objects_event_arrays.sv) | 37.17, 37.19 | 配列変数の要素はvar selectです。 | 37.17の詳細7・18・26の読み方によっては、その型の変数になります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
 | [`ch37/test_vpi_size_change_callback`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_size_change_callback.sv) | 37.17 | サイズ変更のコールバックの中で、文字列はまだ古い値のままです。 | 文字列がすでに新しい値かどうかは、37.17の詳細14から決まらず、新しい値という読み方もあります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |
 | [`ch37/test_vpi_statement_control_kinds`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch37/test_vpi_statement_control_kinds.sv) | 37.60, 9.3.5 | ラベル付きの文は、そのままの文(immediate assertなど)として残ります。 | ラベル付きの文が名前付きブロックになる、という読み方もあり、3行が変わります。 | aに従う | [ghost-only-review-ch37-20261113](ghost-only-review-ch37-20261113.md#contested) |  |

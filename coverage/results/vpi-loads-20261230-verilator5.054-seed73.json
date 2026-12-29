@@ -1,0 +1,23 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch37/test_vpi_scalar_continuous_load": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_scalar_continuous_load.sv:23:14: Unsupported or unknown PLI call: '$vt_scalar_load'",
+   "inputs_sha256": "12751223f35e6ca69a385cfe3df1d9933b090adcb8438467f9dda8ab83fa905e"
+  },
+  "ch37/test_vpi_variable_driver_load_arrays": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_variable_driver_load_arrays.sv:57:8: Unsupported or unknown PLI call: '$vt_vl'",
+   "inputs_sha256": "ea2ad7cc5ed014143d2d9fa0a2a829f9c8cbbe7d8419028ff9783cade1e5fb3d"
+  }
+ },
+ "generated_at": "2026-12-29T22:44:52.080408+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}
