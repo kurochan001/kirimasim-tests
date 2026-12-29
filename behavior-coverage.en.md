@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/requirement-extraction.en.md) / [Procedures](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/coverage/README.en.md) / [Number of citations per paragraph](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.39%, and execution coverage across all environments is 81.11%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.45%, and execution coverage across all environments is 81.11%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -32,12 +32,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `ghost.json`: `private build a0c3da890e5a` / `2026-12-27T23:39:58.581156+00:00` / 9986/12332 execution checked; 0 entries refer to older inputs.
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1792-g3fe0dedf)` / `2026-12-27T23:34:27.838536+00:00` / 2794/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim.json`: `kirimasim 0.7.5 (commit 632a8c0b9fe9), built with GNU 13.3.0` / `2026-12-28T00:10:44.572726+00:00` / 9626/12332 execution checked; 0 entries refer to older inputs.
-- `lyra.json`: `Lyra (commit 5342dca177d6)` / `2026-12-28T02:32:48.181547+00:00` / 4507/12332 execution checked; 0 entries refer to older inputs.
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-711-g90890076` / `2026-12-28T00:01:03.961315+00:00` / 3936/12332 execution checked; 0 entries refer to older inputs.
-- `xezim.json`: `xezim version 0.11.8 (commit b05fda126be5)` / `2026-12-27T23:42:04.040134+00:00` / 4907/12332 execution checked; 0 entries refer to older inputs.
+- `ghost.json`: `private build 7add36d71caa` / `2026-12-29T05:15:15.548943+00:00` / 9986/12332 execution checked; 0 entries refer to older inputs.
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1852-g3541ac29)` / `2026-12-29T04:44:47.603996+00:00` / 2819/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim.json`: `kirimasim 0.7.5 (commit 47050bf6049c), built with GNU 13.3.0` / `2026-12-29T05:27:58.205032+00:00` / 9669/12332 execution checked; 0 entries refer to older inputs.
+- `lyra.json`: `Lyra (commit e5362eb42f56)` / `2026-12-29T06:34:22.101120+00:00` / 4563/12332 execution checked; 0 entries refer to older inputs.
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-29T04:51:40.787120+00:00` / 3935/12332 execution checked; 0 entries refer to older inputs.
+- `xezim.json`: `xezim version 0.11.8 (commit f82cf0c94fad)` / `2026-12-29T04:57:02.689638+00:00` / 4964/12332 execution checked; 0 entries refer to older inputs.
 
 <a id="章附属書別の調査状態"></a>
 

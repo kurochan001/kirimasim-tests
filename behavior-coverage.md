@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/requirement-extraction.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/coverage/README.md) / [節の引用数](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 44.39%、全環境での実行確認 81.11%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 44.45%、全環境での実行確認 81.11%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -32,12 +32,12 @@
 
 複数テストで一つの要求を分担する `check_groups` は、同じ実行環境・実行回で グループ内の全テストが成功した場合に限り成功とします。未指定の対応は独立した代替証拠です。
 
-- `ghost.json`: `private build a0c3da890e5a` / `2026-12-27T23:39:58.581156+00:00` / 9986/12332 動作確認、古い入力との対応 0 件。
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1792-g3fe0dedf)` / `2026-12-27T23:34:27.838536+00:00` / 2794/12332 動作確認、古い入力との対応 0 件。
-- `kirimasim.json`: `kirimasim 0.7.5 (commit 632a8c0b9fe9), built with GNU 13.3.0` / `2026-12-28T00:10:44.572726+00:00` / 9626/12332 動作確認、古い入力との対応 0 件。
-- `lyra.json`: `Lyra (commit 5342dca177d6)` / `2026-12-28T02:32:48.181547+00:00` / 4507/12332 動作確認、古い入力との対応 0 件。
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-711-g90890076` / `2026-12-28T00:01:03.961315+00:00` / 3936/12332 動作確認、古い入力との対応 0 件。
-- `xezim.json`: `xezim version 0.11.8 (commit b05fda126be5)` / `2026-12-27T23:42:04.040134+00:00` / 4907/12332 動作確認、古い入力との対応 0 件。
+- `ghost.json`: `private build 7add36d71caa` / `2026-12-29T05:15:15.548943+00:00` / 9986/12332 動作確認、古い入力との対応 0 件。
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1852-g3541ac29)` / `2026-12-29T04:44:47.603996+00:00` / 2819/12332 動作確認、古い入力との対応 0 件。
+- `kirimasim.json`: `kirimasim 0.7.5 (commit 47050bf6049c), built with GNU 13.3.0` / `2026-12-29T05:27:58.205032+00:00` / 9669/12332 動作確認、古い入力との対応 0 件。
+- `lyra.json`: `Lyra (commit e5362eb42f56)` / `2026-12-29T06:34:22.101120+00:00` / 4563/12332 動作確認、古い入力との対応 0 件。
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-29T04:51:40.787120+00:00` / 3935/12332 動作確認、古い入力との対応 0 件。
+- `xezim.json`: `xezim version 0.11.8 (commit f82cf0c94fad)` / `2026-12-29T04:57:02.689638+00:00` / 4964/12332 動作確認、古い入力との対応 0 件。
 
 <a id="review-status-by-chapter-and-annex"></a>
 

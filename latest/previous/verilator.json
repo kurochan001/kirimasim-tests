@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-704-g11755def",
- "time": "2026-12-27T04:54:36Z",
- "suite_commit": "2f12e8bd15416783ac25ae18c9f8b7b130e83359",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52020793986",
+ "version": "Verilator 5.055 devel rev v5.054-711-g90890076",
+ "time": "2026-12-28T02:37:42Z",
+ "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52184622333",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -974,7 +974,7 @@
   "ch12/test_loops": "pass",
   "ch12/test_loops_2": "pass",
   "ch12/test_loops_edge_cases": "pass",
-  "ch12/test_matches_precedes_boolean_and_or": "known",
+  "ch12/test_matches_with_a_boolean_condition": "known",
   "ch12/test_pattern_case_priority_allows_overlap_and_reports_miss": "known",
   "ch12/test_pattern_case_unique_reports_overlap_and_miss": "known",
   "ch12/test_pattern_casez_casex_ignored_bits": "known",
@@ -2603,7 +2603,7 @@
   "ch20/test_countones_bits": "pass",
   "ch20/test_countones_func": "pass",
   "ch20/test_dimensions": "pass",
-  "ch20/test_dimensions_of_types_without_dimensions": "known",
+  "ch20/test_dimensions_of_types_without_dimensions": "pass",
   "ch20/test_dist_annex_n_poisson_chi_square_t_erlang": "pass",
   "ch20/test_dist_annex_n_random_uniform_normal_exponential": "known",
   "ch20/test_dist_chi_square_odd_even_df_and_rounding": "pass",
@@ -22957,13 +22957,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 11900,
+   "pass": 11901,
    "fail": 29,
-   "known": 11019,
+   "known": 11018,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 11900,
+  "numerator": 11901,
   "denominator": 22948,
   "complete": true,
   "interpretation": {
