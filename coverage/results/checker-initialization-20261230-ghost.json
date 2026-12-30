@@ -1,0 +1,71 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch17/test_checker_free_initial_values_before_any_clock": {
+   "status": "fail",
+   "reason": "invariant checker initialization across seeds: active, inactive, const",
+   "inputs_sha256": "2145e1cb561a88c2620be36c1bf74d706337f160b5967d1fbfe783d2e569a89d"
+  }
+ },
+ "generated_at": "2026-12-30T04:35:26.742125+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-checker-initialization",
+  "checker_sha256": "5e9748247369a262637f19f1eb1e073bebeadd3763b26a7fe34739d84f25581e",
+  "binary_sha256": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59",
+  "seed_observations": [
+   {
+    "seed": 1,
+    "active": "0000000000000000",
+    "inactive": "0000000000000000",
+    "const": "0000000000000000",
+    "control": "6ac1f425",
+    "initializer_preserved": true
+   },
+   {
+    "seed": 7,
+    "active": "0000000000000000",
+    "inactive": "0000000000000000",
+    "const": "0000000000000000",
+    "control": "1388f0af",
+    "initializer_preserved": true
+   },
+   {
+    "seed": 31,
+    "active": "0000000000000000",
+    "inactive": "0000000000000000",
+    "const": "0000000000000000",
+    "control": "493ad2d2",
+    "initializer_preserved": true
+   },
+   {
+    "seed": 73,
+    "active": "0000000000000000",
+    "inactive": "0000000000000000",
+    "const": "0000000000000000",
+    "control": "a4875396",
+    "initializer_preserved": true
+   },
+   {
+    "seed": 101,
+    "active": "0000000000000000",
+    "inactive": "0000000000000000",
+    "const": "0000000000000000",
+    "control": "8432b35f",
+    "initializer_preserved": true
+   },
+   {
+    "seed": 509,
+    "active": "0000000000000000",
+    "inactive": "0000000000000000",
+    "const": "0000000000000000",
+    "control": "c180e57a",
+    "initializer_preserved": true
+   }
+  ],
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}

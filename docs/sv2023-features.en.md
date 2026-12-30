@@ -8,26 +8,26 @@ For each feature added by 1800-2023, the number of tests that exercise it and wh
 
 | Feature | Clauses | Tests | Legal | Illegal | Fixed-release oracle | Standard only | I | V | K | G | Requirements (mapped / rows) | Listed in |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [type(this)](#type-this) | 6.23, 8.11 | 5 | 4 | 1 | 4 | 1 | 1 | 0 | 5 | 1 | 2/2 | the 18 DVCon items |
-| [Logical expressions in the ifdef directives](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 2 | 4 | 3 | 5/5 | the 18 DVCon items |
+| [type(this)](#type-this) | 6.23, 8.11 | 5 | 4 | 1 | 4 | 1 | 1 | 4 | 5 | 1 | 2/2 | the 18 DVCon items |
+| [Logical expressions in the ifdef directives](#ifdef-expression) | 22.6 | 4 | 3 | 1 | 2 | 2 | 1 | 3 | 4 | 3 | 5/5 | the 18 DVCon items |
 | [Index argument of an array method call](#array-method-index-argument) | 7.12, 7.12.4 | 5 | 5 | 0 | 0 | 5 | 0 | 0 | 5 | 1 | 3/3 | the 18 DVCon items |
-| [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 3 | 11 | 3 | 2/2 | the 18 DVCon items |
-| [default item of dist](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 0 | 8 | 5 | 3/3 | the 18 DVCon items |
-| [Real coverpoints, real bins and type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 0 | 21 | 17 | 26/26 | the three added items |
-| [$stacktrace](#stacktrace) | 20.17.2, 11.2.1 | 6 | 3 | 3 | 6 | 0 | 2 | 0 | 6 | 0 | 2/2 | the 18 DVCon items |
+| [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 11 | 3 | 2/2 | the 18 DVCon items |
+| [default item of dist](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 8 | 5 | 3/3 | the 18 DVCon items |
+| [Real coverpoints, real bins and type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 5 | 21 | 17 | 26/26 | the three added items |
+| [$stacktrace](#stacktrace) | 20.17.2, 11.2.1 | 6 | 3 | 3 | 6 | 0 | 2 | 6 | 6 | 0 | 2/2 | the 18 DVCon items |
 | [$timeunit and $timeprecision system functions](#timeunit-timeprecision-functions) | 20.4, 20.4.1, 11.2.1 | 8 | 8 | 0 | 1 | 7 | 0 | 1 | 8 | 5 | 25/25 | the 18 DVCon items |
-| [Restricted type parameters (type enum/struct/union/class/interface class)](#type-parameter-restriction) | 6.20.3 | 10 | 5 | 5 | 8 | 2 | 4 | 3 | 10 | 3 | 2/2 | the three added items |
-| [default in constructor argument lists (function new(default...), super.new(default), extends Base(default))](#constructor-default-arguments) | 8.17, 8.3, 8.15 | 15 | 6 | 9 | 0 | 15 | 7 | 0 | 15 | 10 | 14/14 | the 18 DVCon items |
-| [map array method](#array-map-method) | 7.12.5, 7.12 | 8 | 5 | 3 | 2 | 6 | 2 | 1 | 8 | 3 | 3/3 | the 18 DVCon items |
+| [Restricted type parameters (type enum/struct/union/class/interface class)](#type-parameter-restriction) | 6.20.3 | 10 | 5 | 5 | 8 | 2 | 4 | 8 | 10 | 3 | 2/2 | the three added items |
+| [default in constructor argument lists (function new(default...), super.new(default), extends Base(default))](#constructor-default-arguments) | 8.17, 8.3, 8.15 | 15 | 6 | 9 | 0 | 15 | 7 | 8 | 15 | 10 | 14/14 | the 18 DVCon items |
+| [map array method](#array-map-method) | 7.12.5, 7.12 | 8 | 5 | 3 | 2 | 6 | 3 | 2 | 8 | 3 | 3/3 | the 18 DVCon items |
 | [union soft (soft packed union)](#soft-packed-union) | 7.3.1, 7.3, 7.2 | 8 | 7 | 1 | 4 | 4 | 0 | 4 | 8 | 8 | 8/8 | the 18 DVCon items |
-| [Triple-quoted string literals](#triple-quoted-string) | 5.9, 5.9.1, A.8.8, 22.5.1 | 9 | 7 | 2 | 5 | 4 | 1 | 4 | 9 | 5 | 13/13 | the 18 DVCon items |
-| [rand real variables](#rand-real) | 18.4, 18.4.1, 18.5.3, 18.5.4, 18.5.5, 18.5.6, 18.5.9 | 10 | 4 | 6 | 0 | 10 | 4 | 0 | 6 | 4 | 8/8 | the 18 DVCon items |
-| [constraint :initial / :extends / :final](#constraint-dynamic-override) | 18.5.2, 18.5, 18.5.10, 8.3 | 15 | 4 | 11 | 5 | 10 | 11 | 2 | 15 | 11 | 11/11 | the 18 DVCon items |
-| [weak_reference class](#weak-reference) | 8.29, 8.30, 8.30.1, 8.30.2, 8.30.3, 8.30.4, 8.30.5, G.7, G.1 | 13 | 12 | 1 | 0 | 13 | 1 | 0 | 13 | 10 | 27/27 | the 18 DVCon items |
-| [covergroup extends (derived embedded covergroup)](#covergroup-inheritance) | 19.3, 19.4, 19.4.1, A.2.11 | 13 | 6 | 7 | 0 | 13 | 7 | 0 | 13 | 7 | 12/12 | the 18 DVCon items |
+| [Triple-quoted string literals](#triple-quoted-string) | 5.9, 5.9.1, A.8.8, 22.5.1 | 9 | 7 | 2 | 5 | 4 | 1 | 5 | 9 | 5 | 13/13 | the 18 DVCon items |
+| [rand real variables](#rand-real) | 18.4, 18.4.1, 18.5.3, 18.5.4, 18.5.5, 18.5.6, 18.5.9 | 10 | 4 | 6 | 0 | 10 | 4 | 5 | 6 | 4 | 8/8 | the 18 DVCon items |
+| [constraint :initial / :extends / :final](#constraint-dynamic-override) | 18.5.2, 18.5, 18.5.10, 8.3 | 15 | 4 | 11 | 5 | 10 | 11 | 7 | 15 | 11 | 11/11 | the 18 DVCon items |
+| [weak_reference class](#weak-reference) | 8.29, 8.30, 8.30.1, 8.30.2, 8.30.3, 8.30.4, 8.30.5, G.7, G.1 | 13 | 12 | 1 | 0 | 13 | 1 | 1 | 13 | 10 | 27/27 | the 18 DVCon items |
+| [covergroup extends (derived embedded covergroup)](#covergroup-inheritance) | 19.3, 19.4, 19.4.1, A.2.11 | 13 | 6 | 7 | 0 | 13 | 7 | 6 | 13 | 7 | 12/12 | the 18 DVCon items |
 | [ref static arguments](#ref-static) | 13.5.2, 13.3, 13.4, A.2.7 | 22 | 18 | 4 | 0 | 22 | 0 | 0 | 21 | 10 | 8/8 | the three added items |
-| [Tolerance ranges [A +/- B] and [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 0 | 27 | 7 | 10/10 | the 18 DVCon items |
-| [function/task :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 12 | 33 | 25 | 24/24 | the 18 DVCon items |
+| [Tolerance ranges [A +/- B] and [A +%- B]](#tolerance-ranges) | 11.4.13, 18.5.3, 19.5.1, A.2.11, A.6.7 | 29 | 26 | 3 | 0 | 29 | 3 | 2 | 27 | 7 | 10/10 | the 18 DVCon items |
+| [function/task :initial / :extends / :final](#method-dynamic-override) | 8.20, 8.3, 8.24, 13.3, 13.4, 35.5.4, A.2.6, A.2.7 | 33 | 11 | 22 | 17 | 16 | 14 | 19 | 33 | 25 | 24/24 | the 18 DVCon items |
 
 Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost, X Xezim. p when a result saved for the current input of the test passes, - otherwise. For an illegal design a rejection caused by unsupported syntax can also look like a pass.
 
@@ -42,10 +42,10 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
 | [`ch8/test_type_this`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this.sv) | legal | `spec` | `I- V- Kp Gp` |
-| [`ch8/test_type_this_final_class_typedef`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_final_class_typedef.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch8/test_type_this_inherited_method_lexical_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_inherited_method_lexical_class.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch8/test_type_this_parameterized_specialization`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_parameterized_specialization.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch8/test_illegal_type_this_outside_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_type_this_outside_class.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
+| [`ch8/test_type_this_final_class_typedef`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_final_class_typedef.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch8/test_type_this_inherited_method_lexical_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_inherited_method_lexical_class.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch8/test_type_this_parameterized_specialization`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_parameterized_specialization.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch8/test_illegal_type_this_outside_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_type_this_outside_class.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
 
 <a id="ifdef-expression"></a>
 
@@ -60,7 +60,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch22/test_ifdef_branches_and_expressions`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_branches_and_expressions.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch22/test_ifdef_directive_names_not_defined`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_directive_names_not_defined.sv) | legal | `spec` | `I- Vp Kp Gp` |
 | [`ch22/test_ifdef_expression`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_ifdef_expression.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
-| [`ch22/test_illegal_ifdef_expression_operator`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_illegal_ifdef_expression_operator.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
+| [`ch22/test_illegal_ifdef_expression_operator`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_illegal_ifdef_expression_operator.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
 
 <a id="array-method-index-argument"></a>
 
@@ -88,17 +88,17 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
-| [`ch6/test_type_param_restricted_abstract_final_scoped`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_abstract_final_scoped.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
+| [`ch6/test_type_param_restricted_abstract_final_scoped`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_abstract_final_scoped.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
 | [`ch8/test_class_declaration_grammar_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_declaration_grammar_forms.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch8/test_constructor_default_through_implicit_constructor`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_constructor_default_through_implicit_constructor.sv) | legal | `spec` | `I- V- Kp G-` |
-| [`ch8/test_final_class_and_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_and_method.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
-| [`ch8/test_final_class_parameterized_implements`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_parameterized_implements.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
+| [`ch8/test_final_class_and_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_and_method.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
+| [`ch8/test_final_class_parameterized_implements`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_parameterized_implements.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
 | [`ch8/test_syntax_class_and_interface_class_headers`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_syntax_class_and_interface_class_headers.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
-| [`ch8/test_type_this_final_class_typedef`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_final_class_typedef.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch8/test_illegal_final_class_extended`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_class_extended.sv) | illegal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch8/test_type_this_final_class_typedef`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_type_this_final_class_typedef.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch8/test_illegal_final_class_extended`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_class_extended.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp G-` |
 | [`ch8/test_illegal_final_class_extends`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_class_extends.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp Gp` |
-| [`ch8/test_illegal_final_class_specialization_extended`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_class_specialization_extended.sv) | illegal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch8/test_illegal_final_derived_class_in_package_extended`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_derived_class_in_package_extended.sv) | illegal | `spec verilator@5.054` | `I- V- Kp G-` |
+| [`ch8/test_illegal_final_class_specialization_extended`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_class_specialization_extended.sv) | illegal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch8/test_illegal_final_derived_class_in_package_extended`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_derived_class_in_package_extended.sv) | illegal | `spec verilator@5.054` | `I- Vp Kp G-` |
 
 <a id="dist-default"></a>
 
@@ -115,9 +115,9 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch18/test_dist_default_in_implication_inline_foreach`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_dist_default_in_implication_inline_foreach.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`ch18/test_dist_default_only_and_conflicts`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_dist_default_only_and_conflicts.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`ch18/test_dist_default_weight`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_dist_default_weight.sv) | legal | `spec` | `I- V- Kp G-` |
-| [`ch18/test_illegal_dist_default_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_default_colon_equal.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch18/test_illegal_dist_default_no_weight`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_default_no_weight.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch18/test_illegal_dist_two_defaults`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_two_defaults.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch18/test_illegal_dist_default_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_default_colon_equal.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch18/test_illegal_dist_default_no_weight`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_default_no_weight.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch18/test_illegal_dist_two_defaults`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_two_defaults.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 
 <a id="real-coverpoint"></a>
 
@@ -142,12 +142,12 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch19/test_option_struct_member_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_member_types.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch19/test_option_struct_members`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_members.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch19/test_illegal_cg_cross_real_variable`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_cross_real_variable.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_real_bins_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_bins_with.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch19/test_illegal_cg_real_default_bin_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_default_bin_array.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch19/test_illegal_cg_real_default_bin_n`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_default_bin_n.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch19/test_illegal_cg_real_no_bins`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_no_bins.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch19/test_illegal_cg_real_bins_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_bins_with.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_real_default_bin_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_default_bin_array.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_real_default_bin_n`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_default_bin_n.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_real_no_bins`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_no_bins.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch19/test_illegal_cg_real_transition_bins`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_transition_bins.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_real_transition_domain`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_transition_domain.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch19/test_illegal_cg_real_transition_domain`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_transition_domain.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch19/test_illegal_cg_real_wildcard`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_wildcard.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`gen/ch19/test_gen_cglevel_type_option_real_interval_cross`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/gen/ch19/test_gen_cglevel_type_option_real_interval_cross.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 
@@ -161,12 +161,12 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
-| [`ch20/test_stacktrace_function`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_stacktrace_function.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
-| [`ch20/test_stacktrace_function_call_contexts`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_stacktrace_function_call_contexts.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
-| [`ch20/test_stacktrace_function_string_value`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_stacktrace_function_string_value.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
-| [`ch11/test_illegal_stacktrace_in_constant_expression`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch11/test_illegal_stacktrace_in_constant_expression.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
-| [`ch13/test_illegal_stacktrace_in_constant_function`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_illegal_stacktrace_in_constant_function.sv) | illegal | `spec verilator@5.054` | `Ip V- Kp G-` |
-| [`ch20/test_illegal_stacktrace_argument`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_illegal_stacktrace_argument.sv) | illegal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch20/test_stacktrace_function`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_stacktrace_function.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
+| [`ch20/test_stacktrace_function_call_contexts`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_stacktrace_function_call_contexts.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
+| [`ch20/test_stacktrace_function_string_value`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_stacktrace_function_string_value.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
+| [`ch11/test_illegal_stacktrace_in_constant_expression`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch11/test_illegal_stacktrace_in_constant_expression.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
+| [`ch13/test_illegal_stacktrace_in_constant_function`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_illegal_stacktrace_in_constant_function.sv) | illegal | `spec verilator@5.054` | `Ip Vp Kp G-` |
+| [`ch20/test_illegal_stacktrace_argument`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch20/test_illegal_stacktrace_argument.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp G-` |
 
 <a id="timeunit-timeprecision-functions"></a>
 
@@ -198,15 +198,15 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
 | [`ch6/test_parameter_declaration_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_parameter_declaration_forms.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
-| [`ch6/test_type_param_restricted_abstract_final_scoped`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_abstract_final_scoped.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch6/test_type_param_restricted_class_and_interface_lists`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_class_and_interface_lists.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
-| [`ch6/test_type_param_restricted_conforming_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_conforming_types.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch6/test_type_param_restricted_abstract_final_scoped`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_abstract_final_scoped.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch6/test_type_param_restricted_class_and_interface_lists`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_class_and_interface_lists.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
+| [`ch6/test_type_param_restricted_conforming_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_conforming_types.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
 | [`ch6/test_type_param_restricted_kinds`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_type_param_restricted_kinds.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
-| [`ch6/test_illegal_class_restricted_type_parameter_via_type_parameter`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_class_restricted_type_parameter_via_type_parameter.sv) | illegal | `spec verilator@5.054` | `Ip V- Kp G-` |
+| [`ch6/test_illegal_class_restricted_type_parameter_via_type_parameter`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_class_restricted_type_parameter_via_type_parameter.sv) | illegal | `spec verilator@5.054` | `Ip Vp Kp G-` |
 | [`ch6/test_illegal_enum_restricted_type_parameter_default_int`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_enum_restricted_type_parameter_default_int.sv) | illegal | `spec` | `Ip V- Kp G-` |
 | [`ch6/test_illegal_enum_restricted_type_parameter_given_int`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_enum_restricted_type_parameter_given_int.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp Gp` |
 | [`ch6/test_illegal_interface_class_restricted_type_parameter_given_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_interface_class_restricted_type_parameter_given_class.sv) | illegal | `spec` | `I- V- Kp G-` |
-| [`ch6/test_illegal_struct_restricted_type_parameter_given_union`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_struct_restricted_type_parameter_given_union.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
+| [`ch6/test_illegal_struct_restricted_type_parameter_given_union`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch6/test_illegal_struct_restricted_type_parameter_given_union.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
 
 <a id="constructor-default-arguments"></a>
 
@@ -224,15 +224,15 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch8/test_constructor_default_parameterized_superclass`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_constructor_default_parameterized_superclass.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`ch8/test_constructor_default_through_implicit_constructor`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_constructor_default_through_implicit_constructor.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`ch8/test_super_new_default`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_super_new_default.sv) | legal | `spec` | `I- V- Kp Gp` |
-| [`ch8/test_illegal_constructor_default_name_conflict`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_name_conflict.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_constructor_default_outside_subclass`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_outside_subclass.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_constructor_default_repeated`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_repeated.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_constructor_default_twice`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_twice.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_default_depends_on_local_member`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_default_depends_on_local_member.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch8/test_illegal_constructor_default_name_conflict`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_name_conflict.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch8/test_illegal_constructor_default_outside_subclass`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_outside_subclass.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch8/test_illegal_constructor_default_repeated`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_repeated.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch8/test_illegal_constructor_default_twice`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_constructor_default_twice.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch8/test_illegal_default_depends_on_local_member`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_default_depends_on_local_member.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch8/test_illegal_extends_default_without_default_argument`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_extends_default_without_default_argument.sv) | illegal | `spec` | `I- V- Kp Gp` |
-| [`ch8/test_illegal_super_default_without_expansion`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_super_default_without_expansion.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_super_new_default_with_extends_default`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_super_new_default_with_extends_default.sv) | illegal | `spec` | `I- V- Kp G-` |
-| [`ch8/test_illegal_super_new_default_without_default`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_super_new_default_without_default.sv) | illegal | `spec` | `Ip V- Kp G-` |
+| [`ch8/test_illegal_super_default_without_expansion`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_super_default_without_expansion.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch8/test_illegal_super_new_default_with_extends_default`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_super_new_default_with_extends_default.sv) | illegal | `spec` | `I- Vp Kp G-` |
+| [`ch8/test_illegal_super_new_default_without_default`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_super_new_default_without_default.sv) | illegal | `spec` | `Ip Vp Kp G-` |
 
 <a id="array-map-method"></a>
 
@@ -246,12 +246,12 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | --- | --- | --- | --- |
 | [`ch7/test_array_map_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_array_map_method.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch7/test_map_element_types_and_index_names`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_map_element_types_and_index_names.sv) | legal | `spec` | `I- V- Kp G-` |
-| [`ch7/test_map_result_to_same_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_map_result_to_same_array.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch7/test_map_result_to_same_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_map_result_to_same_array.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
 | [`ch7/test_map_result_type_range_and_keys`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_map_result_type_range_and_keys.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch7/test_map_selects_order_and_empty`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_map_selects_order_and_empty.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`ch7/test_illegal_map_assoc_result_to_other_index_type`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_illegal_map_assoc_result_to_other_index_type.sv) | illegal | `spec` | `Ip V- Kp G-` |
 | [`ch7/test_illegal_map_int_elements_to_string_queue`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_illegal_map_int_elements_to_string_queue.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch7/test_illegal_map_without_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_illegal_map_without_with.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp Gp` |
+| [`ch7/test_illegal_map_without_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch7/test_illegal_map_without_with.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp Gp` |
 
 <a id="soft-packed-union"></a>
 
@@ -284,7 +284,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | --- | --- | --- | --- |
 | [`ch22/test_macro_grave_triple_quote`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_macro_grave_triple_quote.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch22/test_macro_grave_triple_quote_expansion_steps`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_macro_grave_triple_quote_expansion_steps.sv) | legal | `spec` | `I- V- Kp G-` |
-| [`ch22/test_macro_grave_triple_quote_inner_quotes`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_macro_grave_triple_quote_inner_quotes.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch22/test_macro_grave_triple_quote_inner_quotes`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_macro_grave_triple_quote_inner_quotes.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
 | [`ch22/test_macro_triple_quoted_string_newline`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch22/test_macro_triple_quoted_string_newline.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch5/test_string_backslash_newline_continuation`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch5/test_string_backslash_newline_continuation.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch5/test_triple_quoted_and_quoted_string_contents`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch5/test_triple_quoted_and_quoted_string_contents.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
@@ -306,12 +306,12 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch18/test_rand_real_kinds_and_arrays`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_rand_real_kinds_and_arrays.sv) | legal | `spec` | `I- V- K- G-` |
 | [`ch18/test_rand_real_uniform_and_dist`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_rand_real_uniform_and_dist.sv) | legal | `spec` | `I- V- K- Gp` |
 | [`ch18/test_rand_real_unique_and_conditions`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_rand_real_unique_and_conditions.sv) | legal | `spec` | `I- V- K- G-` |
-| [`ch18/test_illegal_dist_real_range_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_range_colon_equal.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch18/test_illegal_dist_real_range_no_weight`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_range_no_weight.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch18/test_illegal_dist_real_range_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_range_colon_equal.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch18/test_illegal_dist_real_range_no_weight`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_range_no_weight.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch18/test_illegal_dist_real_tolerance_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_tolerance_colon_equal.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch18/test_illegal_randc_real`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real.sv) | illegal | `spec` | `I- V- Kp Gp` |
-| [`ch18/test_illegal_randc_real_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real_array.sv) | illegal | `spec` | `I- V- Kp G-` |
-| [`ch18/test_illegal_unique_real_and_int`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_unique_real_and_int.sv) | illegal | `spec` | `Ip V- Kp G-` |
+| [`ch18/test_illegal_randc_real`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real.sv) | illegal | `spec` | `I- Vp Kp Gp` |
+| [`ch18/test_illegal_randc_real_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real_array.sv) | illegal | `spec` | `I- Vp Kp G-` |
+| [`ch18/test_illegal_unique_real_and_int`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_unique_real_and_int.sv) | illegal | `spec` | `Ip Vp Kp G-` |
 
 <a id="constraint-dynamic-override"></a>
 
@@ -323,9 +323,9 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 
 | Test | Kind | `:oracle:` | Saved results |
 | --- | --- | --- | --- |
-| [`ch18/test_constraint_final_constraint_mode_inline`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_final_constraint_mode_inline.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch18/test_constraint_override_specifiers_prototypes_pure_param`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_override_specifiers_prototypes_pure_param.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
-| [`ch18/test_constraint_override_specifiers_three_levels`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_override_specifiers_three_levels.sv) | legal | `spec verilator@5.054` | `I- V- Kp G-` |
+| [`ch18/test_constraint_final_constraint_mode_inline`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_final_constraint_mode_inline.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch18/test_constraint_override_specifiers_prototypes_pure_param`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_override_specifiers_prototypes_pure_param.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
+| [`ch18/test_constraint_override_specifiers_three_levels`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_override_specifiers_three_levels.sv) | legal | `spec verilator@5.054` | `I- Vp Kp G-` |
 | [`ch18/test_constraint_prototype_and_specifier_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_constraint_prototype_and_specifier_forms.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch18/test_illegal_constraint_extends_no_override`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_constraint_extends_no_override.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`ch18/test_illegal_constraint_final_replaced`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_constraint_final_replaced.sv) | illegal | `spec` | `Ip V- Kp Gp` |
@@ -334,10 +334,10 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch18/test_illegal_constraint_initial_override`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_constraint_initial_override.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`ch18/test_illegal_constraint_specifier_block_mismatch`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_constraint_specifier_block_mismatch.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`ch18/test_illegal_constraint_specifier_prototype_mismatch`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_constraint_specifier_prototype_mismatch.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch18/test_illegal_pure_constraint_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_pure_constraint_final.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch18/test_illegal_pure_constraint_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_pure_constraint_final.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch18/test_illegal_static_constraint_override`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_static_constraint_override.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`ch18/test_illegal_static_constraint_specifier`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_static_constraint_specifier.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_pure_constraint_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_pure_constraint_final.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch8/test_illegal_pure_constraint_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_pure_constraint_final.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 
 <a id="weak-reference"></a>
 
@@ -361,7 +361,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch8/test_weak_reference_prototypes`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_prototypes.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch8/test_weak_reference_std_scope_and_strong_reachability`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_std_scope_and_strong_reachability.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch8/test_weak_reference_wait_cleared`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_weak_reference_wait_cleared.sv) | legal | `spec` | `I- V- Kp Gp` |
-| [`ch8/test_illegal_weak_reference_scalar_type`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_weak_reference_scalar_type.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch8/test_illegal_weak_reference_scalar_type`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_weak_reference_scalar_type.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 
 <a id="covergroup-inheritance"></a>
 
@@ -379,12 +379,12 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch19/test_cg_extends_type_option_inherited`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_cg_extends_type_option_inherited.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`ch19/test_cg_inheritance_args_and_cross`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_cg_inheritance_args_and_cross.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch19/test_covergroup_declaration_and_option_forms`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_covergroup_declaration_and_option_forms.sv) | legal | `spec` | `I- V- Kp Gp` |
-| [`ch19/test_illegal_cg_extends_missing_base`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_missing_base.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_extends_not_base`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_not_base.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch19/test_illegal_cg_extends_outside_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_outside_class.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch19/test_illegal_cg_extends_own_arguments`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_own_arguments.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_extends_own_event`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_own_event.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_extends_property_name`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_property_name.sv) | illegal | `spec` | `Ip V- Kp G-` |
+| [`ch19/test_illegal_cg_extends_missing_base`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_missing_base.sv) | illegal | `spec` | `Ip Vp Kp G-` |
+| [`ch19/test_illegal_cg_extends_not_base`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_not_base.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_extends_outside_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_outside_class.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_extends_own_arguments`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_own_arguments.sv) | illegal | `spec` | `Ip Vp Kp G-` |
+| [`ch19/test_illegal_cg_extends_own_event`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_own_event.sv) | illegal | `spec` | `Ip Vp Kp G-` |
+| [`ch19/test_illegal_cg_extends_property_name`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_extends_property_name.sv) | illegal | `spec` | `Ip Vp Kp G-` |
 | [`ch19/test_illegal_covergroup_derived_base_local`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_covergroup_derived_base_local.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 
 <a id="ref-static"></a>
@@ -456,9 +456,9 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`gen/ch11/test_gen_cross_range_w65_n_ss_l_rel_tol_known_s`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/gen/ch11/test_gen_cross_range_w65_n_ss_l_rel_tol_known_s.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`gen/ch11/test_gen_cross_range_w65_n_us_l_abs_tol_known_m`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/gen/ch11/test_gen_cross_range_w65_n_us_l_abs_tol_known_m.sv) | legal | `spec` | `I- V- Kp G-` |
 | [`gen/ch11/test_gen_cross_range_w65_s_su_b_rel_tol_known_m`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/gen/ch11/test_gen_cross_range_w65_s_su_b_rel_tol_known_m.sv) | legal | `spec` | `I- V- Kp G-` |
-| [`ch11/test_illegal_inside_tolerance_string_center`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch11/test_illegal_inside_tolerance_string_center.sv) | illegal | `spec` | `Ip V- Kp G-` |
+| [`ch11/test_illegal_inside_tolerance_string_center`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch11/test_illegal_inside_tolerance_string_center.sv) | illegal | `spec` | `Ip Vp Kp G-` |
 | [`ch18/test_illegal_dist_real_tolerance_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_tolerance_colon_equal.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch18/test_illegal_unique_tolerance_range`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_unique_tolerance_range.sv) | illegal | `spec` | `Ip V- Kp G-` |
+| [`ch18/test_illegal_unique_tolerance_range`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_unique_tolerance_range.sv) | illegal | `spec` | `Ip Vp Kp G-` |
 
 <a id="method-dynamic-override"></a>
 
@@ -477,7 +477,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch8/test_class_virtual_dispatch_and_initial`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_virtual_dispatch_and_initial.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch8/test_class_virtual_override_of_nonvirtual_and_initial`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_class_virtual_override_of_nonvirtual_and_initial.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch8/test_extern_method_prototype_qualifiers`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_extern_method_prototype_qualifiers.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
-| [`ch8/test_final_class_and_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_and_method.sv) | legal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch8/test_final_class_and_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_class_and_method.sv) | legal | `spec verilator@5.052` | `I- Vp Kp G-` |
 | [`ch8/test_final_method_not_virtual_vpi`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_final_method_not_virtual_vpi.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch8/test_method_initial_extends`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_method_initial_extends.sv) | legal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch9/test_structured_procedure_forms_and_subroutine_lifetimes`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch9/test_structured_procedure_forms_and_subroutine_lifetimes.sv) | legal | `spec verilator@5.054` | `I- Vp Kp Gp` |
@@ -487,18 +487,18 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch13/test_illegal_function_override_specifier_outside_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch13/test_illegal_function_override_specifier_outside_class.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`ch35/test_illegal_dpi_import_override_specifier`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch35/test_illegal_dpi_import_override_specifier.sv) | illegal | `spec` | `Ip V- Kp G-` |
 | [`ch8/test_illegal_extends_nonvirtual_method`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_extends_nonvirtual_method.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_final_method_overridden`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_method_overridden.sv) | illegal | `spec verilator@5.052` | `I- V- Kp G-` |
+| [`ch8/test_illegal_final_method_overridden`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_method_overridden.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp G-` |
 | [`ch8/test_illegal_final_pure_virtual`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_final_pure_virtual.sv) | illegal | `spec` | `Ip V- Kp G-` |
 | [`ch8/test_illegal_initial_method_overrides_pure_virtual`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_initial_method_overrides_pure_virtual.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp Gp` |
 | [`ch8/test_illegal_initial_method_overrides_virtual`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_initial_method_overrides_virtual.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp Gp` |
-| [`ch8/test_illegal_method_extends_without_base`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_extends_without_base.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
-| [`ch8/test_illegal_method_initial_and_extends`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_initial_and_extends.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
-| [`ch8/test_illegal_method_initial_overrides`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_initial_overrides.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
-| [`ch8/test_illegal_method_initial_with_extends_specifier`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_initial_with_extends_specifier.sv) | illegal | `spec verilator@5.052` | `Ip V- Kp G-` |
+| [`ch8/test_illegal_method_extends_without_base`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_extends_without_base.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
+| [`ch8/test_illegal_method_initial_and_extends`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_initial_and_extends.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
+| [`ch8/test_illegal_method_initial_overrides`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_initial_overrides.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
+| [`ch8/test_illegal_method_initial_with_extends_specifier`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_method_initial_with_extends_specifier.sv) | illegal | `spec verilator@5.052` | `Ip Vp Kp G-` |
 | [`ch8/test_illegal_nonvirtual_final_method_overridden`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_nonvirtual_final_method_overridden.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch8/test_illegal_override_specifier_in_interface_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_override_specifier_in_interface_class.sv) | illegal | `spec` | `I- V- Kp Gp` |
 | [`ch8/test_illegal_override_specifier_outside_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_override_specifier_outside_class.sv) | illegal | `spec` | `Ip V- Kp Gp` |
-| [`ch8/test_illegal_pure_virtual_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_pure_virtual_final.sv) | illegal | `spec` | `Ip V- Kp Gp` |
+| [`ch8/test_illegal_pure_virtual_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_pure_virtual_final.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch8/test_illegal_pure_virtual_method_final`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_pure_virtual_method_final.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`ch8/test_illegal_virtual_final_method_overridden_in_subclass`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch8/test_illegal_virtual_final_method_overridden_in_subclass.sv) | illegal | `spec verilator@5.052` | `I- Vp Kp Gp` |
 | [`ch9/test_illegal_override_specifier_in_interface_class`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch9/test_illegal_override_specifier_in_interface_class.sv) | illegal | `spec` | `I- V- Kp Gp` |

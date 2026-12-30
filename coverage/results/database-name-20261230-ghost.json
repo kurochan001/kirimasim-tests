@@ -1,0 +1,19 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch19/test_coverage_db_name_and_type_data_across_two_runs": {
+   "status": "pass",
+   "inputs_sha256": "a829c95f04745db71dc266fd1b3c90e84a58452caba11ffcb394b6908032d648"
+  }
+ },
+ "generated_at": "2026-12-30T04:35:26.567281+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-coverage-db-set-name",
+  "checker_sha256": "29b63b47a01e70ad56f2c636347c75aac0fa4e4546f9fa9a265b4400a7f3ee9d",
+  "binary_sha256": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59"
+ }
+}

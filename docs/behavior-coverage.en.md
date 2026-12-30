@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 53.18%, and execution coverage across all environments is 92.03%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.01%, and execution coverage across all environments is 92.09%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11349/12332 ( 92.03% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11356/12332 ( 92.09% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -48,6 +48,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `checker-initialization-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.742125+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `class-collection-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:49.415379+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 20/12332 execution checked; 3 entries refer to older inputs.
@@ -81,12 +82,15 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `coverage-bin-effects-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:49.471947+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `database-load-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.581393+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `database-name-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.567281+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
 - `defparam-sources-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:27:02.283851+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-locations-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:06:44.915319+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-locations-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T21:06:45.565652+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `directive-extension-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:15.358762+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `distribution-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:27.019649+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:24.011263+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -95,6 +99,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `dpi-cxx-boundary-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.366826+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-disabled-values-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:41.205761+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-foreign-preconditions-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.877419+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-loading-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:31:25.755646+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-native-struct-layout-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:39.234885+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-output-initial-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:58.360897+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-packed-storage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:27.986678+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -270,16 +275,23 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `libmap-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:00.281711+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `libmap-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:28:57.483114+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `libmap-20261230-verilator5.055-cc0cb5ce-seed1.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T04:34:15.959027+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `libmap-20261230-verilator5.055-cc0cb5ce-seed73.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T04:34:28.328582+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `library-database-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:24:49.046221+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `mailbox-bound-domain-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.337398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `managed-storage-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:34.647482+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `mapped-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:23:34.986848+00:00` / 226/12332 execution checked; 0 entries refer to older inputs.
+- `mapped-20261230-icarus14-3d9bdcc7.json`: `Icarus Verilog version 14.0 (devel) (3d9bdcc)` / `2026-12-30T04:29:41.316276+00:00` / 175/12332 execution checked; 0 entries refer to older inputs.
+- `mapped-20261230-verilator5.055-cc0cb5ce-seed1.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T04:30:27.292894+00:00` / 124/12332 execution checked; 0 entries refer to older inputs.
+- `mapped-20261230-verilator5.055-cc0cb5ce-seed73.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T04:30:33.355998+00:00` / 124/12332 execution checked; 0 entries refer to older inputs.
 - `memory-file-boundaries-20261119k-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T02:39:43.830642+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
+- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 execution checked; 19 entries refer to older inputs.
+- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 execution checked; 19 entries refer to older inputs.
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-features-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.756854+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `optional-headers-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.758013+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -336,6 +348,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `sdf-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:28:37.272872+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `sdf-20261230-xezim-d79a26a4.json`: `xezim version 0.11.7 (commit d79a26a4fd0f)` / `2026-12-30T02:27:30.336032+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `sdf-20261230-xezim-f82cf0c9.json`: `xezim version 0.11.8 (commit f82cf0c94fad)` / `2026-12-30T02:43:35.350635+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
 - `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
@@ -405,6 +418,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-dpi-bridge-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:42.348416+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-expression-traversal-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:28:35.445845+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-frame-start-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:25.872031+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-interactive-scope-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:27.090975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-legacy-1364v1995-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.552996+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -420,9 +434,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-loads-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:44:52.183592+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-loads-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.060399+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-loads-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.080408+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-option-files-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:27.158876+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-reserved-constant-ranges-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:13.984562+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-restart-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.999442+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-runtime-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:03:03.112774+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 execution checked; 6 entries refer to older inputs.
 - `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
@@ -432,6 +448,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `waveform-sections-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.765614+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `waveform-sections-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.735669+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `waveform-sections-ordinary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.958372+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-array-shapes-20261119ab-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T08:03:33.006792+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-bitvector-queries-20261119z-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:22:17.840650+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -14110,7 +14127,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.20.5-EXTRACT-PARAMETER-OVERRIDE-MECHANISMS
 
-`6.20.5` / `normal` / Test mapped; execution unconfirmed
+`6.20.5` / `normal` / Execution confirmed
 
 Ordinary overridable parameters use defparam or instance parameter-value passing under 23.10, whereas specparams use SDF.
 
@@ -53789,7 +53806,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.9-EXTRACT-LOAD-DATABASE
 
-`19.9` / `normal` / Test mapped; execution unconfirmed
+`19.9` / `normal` / Execution confirmed
 
 $load_coverage_db(filename) loads cumulative coverage data for all group types from that file.
 
@@ -53813,7 +53830,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.9-EXTRACT-SET-DATABASE-NAME
 
-`19.9` / `normal` / Test mapped; execution unconfirmed
+`19.9` / `normal` / Execution confirmed
 
 $set_coverage_db_name(filename) sets the database file receiving end-of-run coverage information.
 
@@ -83140,7 +83157,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.2-EXTRACT-BACKANNOTATION
 
-`32.2` / `normal` / Test mapped; execution unconfirmed
+`32.2` / `normal` / Execution confirmed
 
 SDF backannotation updates specify path delays, specparams, timing constraints and interconnect delays.
 
@@ -83188,7 +83205,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.4-EXTRACT-SDF-SECTION-MAPPING
 
-`32.4` / `normal` / Test mapped; execution unconfirmed
+`32.4` / `normal` / Execution confirmed
 
 Within CELL, DELAY maps path/interconnect propagation values, TIMINGCHECK maps constraints and LABEL maps specparams; matching declarations receive replacement timing values.
 
@@ -83514,7 +83531,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.4.3-EXTRACT-LABEL-SPECPARAM
 
-`32.4.3` / `normal` / Test mapped; execution unconfirmed
+`32.4.3` / `normal` / Execution confirmed
 
 SDF LABEL updates specparams and reevaluates every expression containing an annotated specparam.
 
@@ -114436,7 +114453,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.17-EXTRACT-VLOG-OPTION-FILES
 
-`38.17` / `normal` / Test mapped; execution unconfirmed
+`38.17` / `normal` / Execution confirmed
 
 If the vendor supports a file-of-options argument, argv contains its option string followed by a pointer to a NULL-terminated pointer array of parsed file options, with file name at element 0; recursively apply the same representation for nested option files.
 

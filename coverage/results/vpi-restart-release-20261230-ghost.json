@@ -1,0 +1,25 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch37/test_vpi_restart_releases_previous_handles": {
+   "status": "fail",
+   "reason": "old handles or callbacks survived a successful restart",
+   "inputs_sha256": "18aaf24aba97028c79236b8fa5a794e5790ee84fbe5e194e6b73cbeb5e6b526b"
+  }
+ },
+ "generated_at": "2026-12-30T04:35:26.999442+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-vpi-restart-release",
+  "checker_sha256": "2c2cc563e3d7a8164f18b8c3725fa1edeb0692f861d59729f4d9c0627988f14d",
+  "artifact_sha256": {
+   "ghost": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59",
+   "header": "7e646cba30f8f960d3154fc2a84de1478db97361a737a408ea83090ee3ca8983",
+   "compiler": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e"
+  },
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}

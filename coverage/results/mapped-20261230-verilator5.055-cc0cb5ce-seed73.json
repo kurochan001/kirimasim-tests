@@ -1,0 +1,364 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
+ "tests": {
+  "ch10/test_alias_overlapping_statements_accumulate": {
+   "status": "pass",
+   "inputs_sha256": "8843b2a6a8f31a502546b3193c8a3dacfe75d7f737a3ffa535be6be8b4a0330e"
+  },
+  "ch11/test_assignment_operator_level_uses_parentheses_and_nonblocking_rhs": {
+   "status": "pass",
+   "inputs_sha256": "f50adb2ba02369603b3f53c587235d3362582e86d5b1db1b9174b343b41428fd"
+  },
+  "ch11/test_constant_primary_null_empty_arrays_and_operator_attributes": {
+   "status": "pass",
+   "inputs_sha256": "58d28482681840e6cf697291431174d102c1ce019ebc23ab15c04a9c670e9155"
+  },
+  "ch11/test_inside_associative_array_values": {
+   "status": "pass",
+   "inputs_sha256": "505866d7fdc13cad16f04f9679a42f2efe134d76cfd0997a3ac0df6784348f38"
+  },
+  "ch11/test_inside_nested_unpacked_arrays": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch11/test_inside_nested_unpacked_arrays.sv:33:50: Unsupported: 'inside' on array of unpacked arrays",
+   "inputs_sha256": "5c24e589000873fdd479a28f2a56947ed50671aef90d05cd5ea2d542cb5bf32d"
+  },
+  "ch11/test_operator_associativity_each_row": {
+   "status": "pass",
+   "inputs_sha256": "e23a681b8b7bb9bfba32bb36ebedc34f40202d8adc91bad6f447cf759d2fad8b"
+  },
+  "ch13/test_return_stmt": {
+   "status": "pass",
+   "inputs_sha256": "59a6ccfa8bff9e7f3daad58c75837b25fa4aa1b080d8fa9f1ca49c3581d927fa"
+  },
+  "ch13/test_stmt_return_2": {
+   "status": "pass",
+   "inputs_sha256": "6e20c576fcb36f7a39ba34f5f7b88577db5c821852938a1187d7eff3aadb7f3a"
+  },
+  "ch13/test_subroutine_call_scoped_attributed_and_randomize_forms": {
+   "status": "pass",
+   "inputs_sha256": "e9ef92889bd6c94a6eb9c2a30eba7c64e3904a4715ee5509bed32d8757d57742"
+  },
+  "ch13/test_subroutine_input_expressions_and_call_forms": {
+   "status": "pass",
+   "inputs_sha256": "a034341b3ac231a06255ce7b24a627658a556d9061579c944911889c89625068"
+  },
+  "ch13/test_system_tf_call_forms_without_assertions": {
+   "status": "pass",
+   "inputs_sha256": "6dd82242006802009df64eda6483751372fd7d6fcbbd1f19397a4e17e4b42b7e"
+  },
+  "ch14/test_clocking_block_event_after_nba_before_reactive": {
+   "status": "pass",
+   "inputs_sha256": "75f39adae8d8be3189e3a32e0cddd58085e9188e80a9b253a11b984604abb32c"
+  },
+  "ch14/test_clocking_zero_skew_input_not_resampled": {
+   "status": "pass",
+   "inputs_sha256": "bb9f317be6fa22791c9992ae1c1f978ab886a1ad417e3056de6943403a08a304"
+  },
+  "ch15/test_delayed_nonblocking_event_preserves_large_integer_tick": {
+   "status": "pass",
+   "inputs_sha256": "752c57c7e20f5be63b27aea74a013e790b3e1c9142628d69dcc6f89d457a6667"
+  },
+  "ch15/test_delayed_nonblocking_event_repeat_counts_only_enabled_edges": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch15/test_delayed_nonblocking_event_repeat_counts_only_enabled_edges.sv:25:9: Unsupported: repeat event control",
+   "inputs_sha256": "484a512b38fa7ba0a249c7e38c26143df1939417ffe478aca3286ffe95aa5450"
+  },
+  "ch15/test_event_named": {
+   "status": "pass",
+   "inputs_sha256": "117fb685bcc4de87da286d36024e6d7520c15a2b5b2d337526478cfa56528469"
+  },
+  "ch15/test_event_nonblocking_trigger": {
+   "status": "pass",
+   "inputs_sha256": "982c7e3319808f2c9f7a5002fba59f3a9ca95ee1e9e888f91e72bfc7c77755e6"
+  },
+  "ch15/test_nonblocking_event_with_condition_uses_nba_of_enabled_edge": {
+   "status": "pass",
+   "inputs_sha256": "4c8b316002c694a4e336968a742a575324a80d1d7c337a4b829a8d70ada7db10"
+  },
+  "ch15/test_nonblocking_event_zero_repeat_enqueues_in_current_nba": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch15/test_nonblocking_event_zero_repeat_enqueues_in_current_nba.sv:26:9: Unsupported: repeat event control",
+   "inputs_sha256": "a0e6fdb2aab84fb350694a0abfd8c7edec89d8b1a64d8da08090760a7cd91d0e"
+  },
+  "ch16/test_assertion_clock_expressions_global_clock": {
+   "status": "pass",
+   "inputs_sha256": "794ba1523444ebced2c755087db896f4b92462ba24583a1714efa3a88c3752e4"
+  },
+  "ch16/test_deferred_assertion_default_error": {
+   "status": "pass",
+   "inputs_sha256": "7d22870874322f7e1b968fd7eeda67a7f20fc189106dfa632bd529f87a30f10c"
+  },
+  "ch16/test_global_clocking_sampled_functions": {
+   "status": "pass",
+   "inputs_sha256": "e1ebb9e370dd4dbe98b42f3f2612db8f4cc88ae8fed013e04e68911f8b9c1517"
+  },
+  "ch16/test_immediate_assertion_default_error": {
+   "status": "pass",
+   "inputs_sha256": "f9cb526a33c4845b487a7ec8ce3810f9ed47796c8a1f51da96bc766c5b3899fd"
+  },
+  "ch16/test_immediate_assertion_statement_places": {
+   "status": "pass",
+   "inputs_sha256": "80e6413b3335db87eb0a6c7f40bdcdbb42cad7a7195c38bb02e39bcb47937cca"
+  },
+  "ch16/test_sampled_value_functions_with_clocking_event": {
+   "status": "pass",
+   "inputs_sha256": "2582d09fed3e756452b5f33ad4c5fbcdd0d6a2f7a797c011bf72d251bd407506"
+  },
+  "ch18/test_dist_weights_changed": {
+   "status": "pass",
+   "inputs_sha256": "e5edba871ae374593b15b3cf9af8b0640c61470d939a6b6a0de3612ac1bf510e"
+  },
+  "ch18/test_randomize_checker_state_only": {
+   "status": "pass",
+   "inputs_sha256": "18e460e1bf95d5ac3f9911ba6e4a21b6cc7f22c5f20a7c50054bd5ecbff54ce6"
+  },
+  "ch18/test_randomize_failure_keeps_values": {
+   "status": "pass",
+   "inputs_sha256": "3e48d8fbf526d1764d136c43db30ecd599fa8e05741ecdb4a5e243d71cd781bb"
+  },
+  "ch18/test_randsequence_production_weights": {
+   "status": "pass",
+   "inputs_sha256": "8219878e6a1b1ff44902968b7cde7f61953f2c1825e90d0964fb475036599e4f"
+  },
+  "ch18/test_randsequence_recursive_code": {
+   "status": "pass",
+   "inputs_sha256": "969b4673bf49c341374fc1313210b8ad2d09c8df9e422e30b8f87b9d069fc6e5"
+  },
+  "ch18/test_scope_randomize_keeps_selected_variables_after_failure": {
+   "status": "pass",
+   "inputs_sha256": "fa5d1bacfa9dd4f1e4a7b5eeeb7bf0215ce347db6c66e7217984db8876e4a944"
+  },
+  "ch18/test_std_randomize_task_locals": {
+   "status": "pass",
+   "inputs_sha256": "4e257e3bb285f7f0fbba80dd393fdafbe541303b5d9581ccbfa952609fb523c7"
+  },
+  "ch21/test_sscanf_format_from_variables": {
+   "status": "pass",
+   "inputs_sha256": "ab45bb89c62fee97049606c8d4c1f53b70bb32e30bfe9ff1bfa28e9cc1381837"
+  },
+  "ch21/test_writemem_dynamic_array_no_addresses": {
+   "status": "pass",
+   "inputs_sha256": "d159a029b115b5f469861f378a125f2760c7724b5a99f69f6a79d5210133e5c0"
+  },
+  "ch21/test_writememh_readback": {
+   "status": "pass",
+   "inputs_sha256": "76a9888b6e054ba730ac354834a8a43c59492e6f499700e48497804f4a7c7344"
+  },
+  "ch23/test_hierarchical_identifier_forms_through_instances": {
+   "status": "pass",
+   "inputs_sha256": "d8e8484f4d7189bacdb4f99267ef61ae408a0c2bf10b81b7fff40213cf50ec92"
+  },
+  "ch23/test_non_ansi_port_declaration_kinds": {
+   "status": "pass",
+   "inputs_sha256": "e0b07b76a5df020182f64aacd54c2bb15cb423c8f8b8ce87576e4ad8cf256c7b"
+  },
+  "ch23/test_root_and_array_scope_hierarchical_names": {
+   "status": "pass",
+   "inputs_sha256": "e4fc6d2cc9d66b6893e35223368b146c1cdb0cd05d0c2e79f132bdc5f9a323ed"
+  },
+  "ch23/test_top_level_instances": {
+   "status": "pass",
+   "inputs_sha256": "3f5eb2c568b2c6d58c4cf4eeba7c3ba2c1c25bc85b4bbc09f834eb2fbf950936"
+  },
+  "ch24/test_program_design_signals_in_package_unit_and_interface": {
+   "status": "pass",
+   "inputs_sha256": "236541a9d1e38dac44bffaef7cd05957debfea05d3a21ac7eea291a4c59c1964"
+  },
+  "ch24/test_program_reactive_region_after_nba": {
+   "status": "pass",
+   "inputs_sha256": "4822406933c2623007fe901cf5715fcc910bf758969769cefe3438b7267a7173"
+  },
+  "ch24/test_program_scope_shared_by_its_initial_procedures": {
+   "status": "pass",
+   "inputs_sha256": "ac687fe016795a05f7136b7fe4603d9f1c27e63dda684a493b2d047317150c69"
+  },
+  "ch24/test_program_stimulus_after_clock_edge": {
+   "status": "pass",
+   "inputs_sha256": "d395cb301764a933d38d636cc969887448915bc45375efcd7eb765f8ed0802c7"
+  },
+  "ch25/test_modport_access_unlisted_type_parameter_and_enum": {
+   "status": "pass",
+   "inputs_sha256": "48dcf0b79fdc6521b7b32d9a8c0d53fb2d5ce2f5144b32cafa01764a5539f52e"
+  },
+  "ch25/test_non_ansi_interface_port_declarations": {
+   "status": "pass",
+   "inputs_sha256": "7496bc195a7545cf7f9ca42baf45c8f7ec124b332b4fc371f6be7f0888d0faa9"
+  },
+  "ch27/test_generate_block_and_item_forms": {
+   "status": "pass",
+   "inputs_sha256": "3764923c237ac8ed3950ff3fc0119efd7f42a727e003451bb259695e0489b81d"
+  },
+  "ch27/test_generate_syntax_forms": {
+   "status": "pass",
+   "inputs_sha256": "c622e939813ff671d789de5a27c51c1942a5053257968e97ba8cb9b4b2a354cb"
+  },
+  "ch27/test_genvar_hierarchical_reference": {
+   "status": "pass",
+   "inputs_sha256": "aa832f875c5f9e192cee08e7ee3d711e1ee35ffbc1b29f70b310e5159041c777"
+  },
+  "ch3/test_program_runs_in_reactive_region_set": {
+   "status": "pass",
+   "inputs_sha256": "1d59a5678692e4f313b4e1f57c8553aa296bdbfd8d69b4217eeb0973df3572eb"
+  },
+  "ch3/test_seven_design_element_keywords_coexist_in_one_source_file": {
+   "status": "pass",
+   "inputs_sha256": "e69348629811e0308779a6080a47fd5c9d73d004cc65b13d9157f8c06b757cdd"
+  },
+  "ch35/test_dpi_export_task_time": {
+   "status": "known",
+   "reason": "output differs: line 2 is '4: back in SystemVerilog', expected '8: step 2'",
+   "inputs_sha256": "4e6039508f52230cc7eb1d3a41ec688a8a748247c5139af5d64ffd9ba3019988"
+  },
+  "ch35/test_dpi_import_function_zero_time_callers": {
+   "status": "pass",
+   "inputs_sha256": "d354d6b14586612b0a9a9cbfaaef9580a2bcc6b0a6cb63ff94513a7740fdffec"
+  },
+  "ch35/test_dpi_import_task_consumes_time": {
+   "status": "known",
+   "reason": "output differs: line 2 is '9: task returned, done=0, 4 passed', expected '10: another process runs while the task waits'",
+   "inputs_sha256": "2db1d81b1da36240810f4cf36f89b4f2fd6cd7789668ad0670ce716e61244082"
+  },
+  "ch35/test_dpi_import_task_reentrant": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'most calls active at once: 2', expected 't=3: thread 2 back in C, local=200'",
+   "inputs_sha256": "056f48839d176be509599c80521f31766765f1c4f671dabf7a1467fb8ecd06d9"
+  },
+  "ch35/test_dpi_import_task_reentrant_wait": {
+   "status": "known",
+   "reason": "output differs: line 1 is 't=15: all calls returned', expected 't=5: thread 1 back in C, 3 call(s) inside, own value 11'",
+   "inputs_sha256": "5314406da6ac391813e59556e74f7f53c178123bf0ea2f82de0d19bcefd017ee"
+  },
+  "ch35/test_dpi_packed_struct_union_formals": {
+   "status": "pass",
+   "inputs_sha256": "3b8253a70d1c219267c2143f0796470d4527c0cf73c89fc3ee447e97bb734598"
+  },
+  "ch35/test_dpi_sized_unpacked_array": {
+   "status": "pass",
+   "inputs_sha256": "1143698b2713e4219a478fc4405c5fdbec4a7d777605ba873acdda9131ba1700"
+  },
+  "ch35/test_dpi_unpacked_struct": {
+   "status": "pass",
+   "inputs_sha256": "a68b5c8c5f2593daecbbf56755ff1e6149dc8cb8c6d6e6e6a673a92229decadb"
+  },
+  "ch35/test_dpi_unsigned_atoms_and_packed_by_reference": {
+   "status": "pass",
+   "inputs_sha256": "a4534f9895636cccd30b1ff690405fa35ffb9122032437b5433e5d51c4dac7d5"
+  },
+  "ch36/test_vpi_user_h_applies_application_dll_qualifiers": {
+   "status": "pass",
+   "inputs_sha256": "a9d2a4f811d0affd46f928d21cad81c40471b4110951c52aa5d4a8e737528ecd"
+  },
+  "ch36/test_vpi_user_h_macro_linkage_types": {
+   "status": "pass",
+   "inputs_sha256": "1130e6d714f570f6eb0193d5a16ce9a93cb2531d1c19dab28ba881ae79984d05"
+  },
+  "ch4/test_active_order_preserves_each_process_write_before_read": {
+   "status": "pass",
+   "inputs_sha256": "a7fc2700621519ead5a78d3e5288002b457b3d17f2040a4f9a21d83463581dae"
+  },
+  "ch4/test_reactive_order_preserves_process_order_after_module_nba": {
+   "status": "pass",
+   "inputs_sha256": "22242094e4fda15cf0860f48ef469a788d7e1373bd3fb1cdcb49c9442eef3de8"
+  },
+  "ch4/test_sched_procedural_assign_deassign": {
+   "status": "pass",
+   "inputs_sha256": "38b4777023a2d9af4a24ba85f7595497109e48e67664279e41d20c90561ed0e9"
+  },
+  "ch5/test_system_call_argument_forms": {
+   "status": "pass",
+   "inputs_sha256": "3ce050718c0ad53cb15e4fc195a7db32a5c66e6f1b4a40c6d0a621ba99d273af"
+  },
+  "ch6/test_bitstream_array_to_packed_order": {
+   "status": "pass",
+   "inputs_sha256": "844e593fa0c7464767f6f7709924030ebe60ddae95985e909f06056707bddbdf"
+  },
+  "ch6/test_integer_queue_single_element_bitstream": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch6/test_integer_queue_single_element_bitstream.sv:23:34: Unsupported: static cast to 'int' from 'int$[$]'",
+   "inputs_sha256": "2529117f29133da2c388141924fa26fc28dcee55332a5a8918ed8622d3984eba"
+  },
+  "ch7/test_array_argument_fixed_dynamic_queue_compatibility": {
+   "status": "pass",
+   "inputs_sha256": "d26eb36e6e2bbd9d27058dd7c4294a9528ba262bf13d77cd7c9d6427c322c819"
+  },
+  "ch7/test_array_assign_resize_concat_source_slice_overlap": {
+   "status": "pass",
+   "inputs_sha256": "f36373d7bb7ce85f79fe58038059f8260b4ac22e969deabfa83856316bde827d"
+  },
+  "ch7/test_assoc_integral_index_cast_context": {
+   "status": "pass",
+   "inputs_sha256": "48b294abd08f1ef8f40e98e7e95690aa2fdcfd90ee9b38c678d812e033809114"
+  },
+  "ch7/test_empty_unpacked_concatenation_constant_primary": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch7/test_empty_unpacked_concatenation_constant_primary.sv:16:44: Expecting expression to be constant, but can't convert a 'size' to constant.",
+   "inputs_sha256": "9a6e3c90d78b69979573028b0cf5a1fbd2504a8bf9d3ee2f48c00372455a4de2"
+  },
+  "ch7/test_integer_atom_types_match_vector_types": {
+   "status": "pass",
+   "inputs_sha256": "9711edae9a4def621f7c588c461fa57a327e9088b75c0451ad103a14bf7b6d73"
+  },
+  "ch7/test_member_access_advanced": {
+   "status": "pass",
+   "inputs_sha256": "f59245c9a726ba7de96b073a8cc9ec87d6d2c7a02f8509ab006d1461f1c0017c"
+  },
+  "ch7/test_nested_rows_resize_dynamic_target_and_respect_queue_bound": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch7/test_nested_rows_resize_dynamic_target_and_respect_queue_bound.sv:24:16: Unsupported LHS tristate construct: ARRAYSEL",
+   "inputs_sha256": "0bf8c555f518aecbfae732d36fcc561d67ad486e7709a50ce02e70c65081c0f2"
+  },
+  "ch7/test_packed_48bit_arithmetic_and_integer_selects": {
+   "status": "pass",
+   "inputs_sha256": "30544ef58c70c29c31ced647a8b7723a02f1304327cf37b04fe22bc41f55562b"
+  },
+  "ch7/test_queue_dimension_and_array_operations": {
+   "status": "pass",
+   "inputs_sha256": "aabbc007a0900ff22849cd6d1935d0103353da944e838f0ad9047fa680d28435"
+  },
+  "ch7/test_struct_and_class_members": {
+   "status": "pass",
+   "inputs_sha256": "bb8c4cd328a28f8737039580e3197d6c73518dea280741f977f0e0a9eec713bb"
+  },
+  "ch7/test_structure_matrix_member_defaults": {
+   "status": "pass",
+   "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65"
+  },
+  "ch7/test_unpacked_struct_defaults_and_net_initializer": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'c1 a=3 b_unknown=0 s=hi', expected 'c1 a=3 b_unknown=1 s=hi'",
+   "inputs_sha256": "3edd993940b876227f679c1af1640ba0e58c190331a6fbbf9d5895e8c52c104d"
+  },
+  "ch8/test_interface_class_cast": {
+   "status": "pass",
+   "inputs_sha256": "e05c5ac763f4591e80a8c44bf4035dc052ad2af35acab7539e83a009fb58c061"
+  },
+  "ch8/test_nested_member_access": {
+   "status": "pass",
+   "inputs_sha256": "90dcb2411a2afa7ba6f8aec256727fe11ebcbb6c8f96b5ed43df8b9979765109"
+  },
+  "ch9/test_a6_5_event_trigger_forms": {
+   "status": "pass",
+   "inputs_sha256": "5c82167fbf1a1c79bcbe69f889d5e48ecb4e2c5192930755a084910fd8895e61"
+  },
+  "ch9/test_final": {
+   "status": "pass",
+   "inputs_sha256": "a7ae442db175b780875ad9529d3c9eb002e00423d016b7502beaa85f02401f87"
+  },
+  "ch9/test_process_kill_self": {
+   "status": "pass",
+   "inputs_sha256": "9bd7ce3bbea5432585c771ab9a37ee004879658a579e99838eeca0fb2a6b2e83"
+  },
+  "ch9/test_process_kill_terminates_descendants": {
+   "status": "pass",
+   "inputs_sha256": "c951e1475e28378f9cdd3c7be363e5a7735d5404b65549e813a48c5fb5e7fc28"
+  }
+ },
+ "generated_at": "2026-12-30T04:30:33.355998+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

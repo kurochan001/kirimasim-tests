@@ -1,0 +1,284 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 14.0 (devel) (3d9bdcc)",
+ "tests": {
+  "ch10/test_continuous_strength_on_individual_net_bits": {
+   "status": "pass",
+   "inputs_sha256": "1c866cc5653e45c1c49f582f835da472f3453aaed45528805a75897659f812e2"
+  },
+  "ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver": {
+   "status": "pass",
+   "inputs_sha256": "8bcd9761b13b96abb66440380dbb3cbd7009056fc65a1ae99ee11c67cd78f4e6"
+  },
+  "ch10/test_scalar_drive_strength_from_supply_sources": {
+   "status": "pass",
+   "inputs_sha256": "11e7e3e78b7f6cc67d1a8aa12582efe9a9aa1219bd0998762ec0e25629417839"
+  },
+  "ch11/test_concatenation_pattern_string_operand_and_replication_once": {
+   "status": "pass",
+   "inputs_sha256": "bb4e86f9d19cf21dde8500bbdaa67e65ca2a1da14e2e87cf7bd77a5bbeb58a77"
+  },
+  "ch11/test_conditional_ambiguous_condition_evaluates_both_branches": {
+   "status": "pass",
+   "inputs_sha256": "e8374581125194e1c808a3583ecb816d9a62b8f0f24c3e4e80431ad241ffbead"
+  },
+  "ch11/test_logical_operands_evaluated_once_and_unknown_left": {
+   "status": "pass",
+   "inputs_sha256": "3519f8a5960772a2d88781601c99913468051d5b2b0f8e275795e1b7b090ac7d"
+  },
+  "ch11/test_memory_invalid_address_2state": {
+   "status": "pass",
+   "inputs_sha256": "a38a0632b910cb950d22078056c9d6e2fc832c8b5770a488ef299f6f2e1b0f7c"
+  },
+  "ch11/test_operator_grammar_and_operand_types": {
+   "status": "pass",
+   "inputs_sha256": "9ff0a60d3f8b64948a010496b237c617f8d89eb8161c2dcf195c3b1b4f996235"
+  },
+  "ch12/test_repeat_nonpositive_or_unknown_count": {
+   "status": "pass",
+   "inputs_sha256": "db730320fceb127b39317bd9d683922bd85ee75e96f8bdf9ed30fa2e7c98efad"
+  },
+  "ch12/test_unique_and_priority_report_when_no_branch_matches": {
+   "status": "pass",
+   "inputs_sha256": "50185511c7a0b9f9f7e421a22b5c3fe07815a73151138202a535066aba8d2b3e"
+  },
+  "ch12/test_unique_and_unique0_overlap_reports_first_branch": {
+   "status": "pass",
+   "inputs_sha256": "98dc3b22ab826f02981919b5b56598e2cb9e313bbea76338853bf28c3023d146"
+  },
+  "ch12/test_unique_if_rechecks_overlapping_predicates_after_false_guard": {
+   "status": "pass",
+   "inputs_sha256": "024c68dea9f6430266cfcffb42640ce64426adc08971c03a0eacce6a585384b6"
+  },
+  "ch12/test_unique_if_report_flush_on_comb_latch_retrigger": {
+   "status": "pass",
+   "inputs_sha256": "88682d43d73c8e8d7eb86d0d80225ada7d983ef39c3a2da00a221e2e24a6a681"
+  },
+  "ch12/test_unique_if_report_flush_on_event_or_wait_resume": {
+   "status": "pass",
+   "inputs_sha256": "b719c213f3024531937e004459db7ab85cf522782af2f881cfa4f76a0ef93ecd"
+  },
+  "ch13/test_formal_type_default_and_inheritance": {
+   "status": "pass",
+   "inputs_sha256": "439d6d2ea59e23256d60868c70372075a528edd7082d1ab66d3902790f52bccd"
+  },
+  "ch13/test_function_array_formals_inherit_type": {
+   "status": "pass",
+   "inputs_sha256": "a6f9c0bb8beac45a6c677bdd5830d3dd6c3686d5728d4c4a17bf705a4132441b"
+  },
+  "ch13/test_return_stmt": {
+   "status": "pass",
+   "inputs_sha256": "59a6ccfa8bff9e7f3daad58c75837b25fa4aa1b080d8fa9f1ca49c3581d927fa"
+  },
+  "ch13/test_stmt_return_2": {
+   "status": "pass",
+   "inputs_sha256": "6e20c576fcb36f7a39ba34f5f7b88577db5c821852938a1187d7eff3aadb7f3a"
+  },
+  "ch21/test_fseek_append_and_gap": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'a: seek=0 position after write=2', expected 'a: seek=0 position after write=5'",
+   "inputs_sha256": "b5345f4653d084ad4b92bd908db872d0936a697d7a9825e49d8b6ccf5e66c592"
+  },
+  "ch21/test_sscanf_format_from_variables": {
+   "status": "pass",
+   "inputs_sha256": "ab45bb89c62fee97049606c8d4c1f53b70bb32e30bfe9ff1bfa28e9cc1381837"
+  },
+  "ch23/test_defparam_assignment_lists": {
+   "status": "pass",
+   "inputs_sha256": "902726d5629fa2681993ca423214c9bb64385509258d27117456db89b18125e3"
+  },
+  "ch23/test_empty_named_connection_ignores_default": {
+   "status": "pass",
+   "inputs_sha256": "98e5fb2853ef15e64298ce4f5f1e4f24c1c91e97844809f035aea3caea979b3c"
+  },
+  "ch23/test_port_connection_blank_omitted_empty": {
+   "status": "pass",
+   "inputs_sha256": "33ac6c7cd327135001fcd4783c5cc66374e5aea2abcdaf8fb0a28091ed270671"
+  },
+  "ch23/test_subroutine_unit_before_parent_module": {
+   "status": "pass",
+   "inputs_sha256": "a59498bdf1a2d68d7b50ca184deaa64cdf1e496e07b7aa1e260fc403360ff0ff"
+  },
+  "ch23/test_wildcard_port_connection_defaults": {
+   "status": "pass",
+   "inputs_sha256": "e80948bf03613ed84f1ff7320c3784d2da1a01d6d660c2b05d04a440aee77e63"
+  },
+  "ch23/test_wildcard_port_connection_package_import": {
+   "status": "pass",
+   "inputs_sha256": "8fa5d2bde2afc5db8840ac2a93f7ecd6a0b3fadc3ed06980853c28e3fb712290"
+  },
+  "ch25/test_interface_named_bundle_ports_share_variable_and_net": {
+   "status": "pass",
+   "inputs_sha256": "a3ae610552f5eeae97fca5fcf286c2b9be947e076ede09c022d38fdd190a3b40"
+  },
+  "ch25/test_interface_port_default_ref_and_inout_access": {
+   "status": "pass",
+   "inputs_sha256": "844e4494353de812404d1f5d4d2db6c13bbacf09d3425a0d557f8bcf545ebdd3"
+  },
+  "ch25/test_virtual_interface_null_component_access_fatal": {
+   "status": "pass",
+   "inputs_sha256": "3064dbabf9af3bbba3e20a485946350022e3b2421fd8a3427c8ed4938aa27857"
+  },
+  "ch26/test_package_local_visibility": {
+   "status": "pass",
+   "inputs_sha256": "1ac7c9ce3215605eb33e4df29bf128b096784b4ac1fd540188ce382838c09274"
+  },
+  "ch26/test_package_lookup_reference_point": {
+   "status": "pass",
+   "inputs_sha256": "8de8e31e4c9508de71a25186e94abf0ffcc65d55df9086a4aefda56111903330"
+  },
+  "ch28/test_bufif_gate_truth_table_all_inputs": {
+   "status": "pass",
+   "inputs_sha256": "6476b17b40a479fbb4359d00d8b04b9b2f76ffdae498de3cb5e26acb7dc1eacb"
+  },
+  "ch28/test_cmos_switch_nmos_pmos_equivalence": {
+   "status": "pass",
+   "inputs_sha256": "c95174f9a829ead39c7909f3f915c6e142ebe2821d02d3c3fa9d9331dfe4df61"
+  },
+  "ch28/test_mos_switch_truth_tables": {
+   "status": "pass",
+   "inputs_sha256": "868168963ddf40412af93b2e0efc7964eb924478f336880b4e4c6a98d90e0f32"
+  },
+  "ch28/test_notif_gate_truth_table_all_inputs": {
+   "status": "pass",
+   "inputs_sha256": "18e6465ab7fa0de65b1ac1dc82c67b1219a88849b02cb1c3381cc8e67cafc9ff"
+  },
+  "ch28/test_rcmos_switch_rnmos_rpmos_equivalence": {
+   "status": "pass",
+   "inputs_sha256": "d3f1cff3225ac0bab622fed1275015fb10cbbe901d6d23578acf73e5b0356e46"
+  },
+  "ch28/test_syntax_mos_cmos_switches": {
+   "status": "pass",
+   "inputs_sha256": "d1193fa799120290f080e00c7f2b2170350e7dde3ccc958d0a8919b280bb0f50"
+  },
+  "ch28/test_syntax_resistive_mos_switches": {
+   "status": "pass",
+   "inputs_sha256": "b98be3610910ecbd1cc475c8a25b4ce6879bf374fd804c472222fb8f7b562dff"
+  },
+  "ch3/test_name_lookup_scope_order": {
+   "status": "pass",
+   "inputs_sha256": "4eebb480fd786f1b53c8f70f28b70ce7cf1ffe4d53684a450747db39d653aec1"
+  },
+  "ch30/test_specify_condition_lsb": {
+   "status": "pass",
+   "inputs_sha256": "a35d44422fbec476db0d3a3e91c27de3ea12c58974b7ffc084072ec056478c90"
+  },
+  "ch30/test_specify_condition_unknown_true": {
+   "status": "pass",
+   "inputs_sha256": "33c418a356509e9d30f14619a69e97751513701596f1416111f208f6895bbe71"
+  },
+  "ch32/test_sdf_cond_iopath": {
+   "status": "pass",
+   "inputs_sha256": "a2852e95a9d71a335e4b78ff9c3939145eb3ad31b39a07009ebdbbcedc0773e5"
+  },
+  "ch37/test_vpi_timing_checks": {
+   "status": "pass",
+   "inputs_sha256": "fa677a9d973691427769a6170abe6f5dbb8958b785da51459f92d3ac3b98981c"
+  },
+  "ch38/test_vpi_get_delays_tchk_limit_counts": {
+   "status": "pass",
+   "inputs_sha256": "327a4b374409df8c8d62b4a15c5ab4b00871c9172d37d8ddd1193ea3a56a2050"
+  },
+  "ch38/test_vpi_put_delays_tchk_limit_counts": {
+   "status": "pass",
+   "inputs_sha256": "4076e898f02a61b313be367fa3f6364aa98e38a3f86a8222aad042c0df8cedaf"
+  },
+  "ch5/test_string_literal_to_unpacked_byte_array": {
+   "status": "pass",
+   "inputs_sha256": "6554e4b21d5a004bcc0d2c908e74fb26e9660b5976e4da8f65c8e50aa3d2695d"
+  },
+  "ch6/test_param_without_default_not_implicit_top": {
+   "status": "pass",
+   "inputs_sha256": "9d6d7f59d1dc5a7c09c0ddf88f3f129eea01541818f6aee9b3ee4f340f52c1d2"
+  },
+  "ch6/test_simple_bit_vector_types_and_packed_equivalents": {
+   "status": "pass",
+   "inputs_sha256": "260312a8336c63f19dfd70607cdba7a93550d455ee7f8411825c96062692ef45"
+  },
+  "ch7/test_array_ranges_and_invalid_indices": {
+   "status": "pass",
+   "inputs_sha256": "2dc25b5ce0e7debab76da0c30013ded6c8775b8ff090c8821f7ba55a44d08fab"
+  },
+  "ch7/test_assoc_first_2": {
+   "status": "pass",
+   "inputs_sha256": "9aa36165415e1b5cb422d28ccb7ab3732fd99a2407c1c62c62e61724205ed374"
+  },
+  "ch7/test_assoc_invalid_write_reports_diagnostic": {
+   "status": "pass",
+   "inputs_sha256": "0a5991678a35818e4badba21c87536a782a123dc9b3bc3b54d4ea6daf0ba0427"
+  },
+  "ch7/test_assoc_last_2": {
+   "status": "pass",
+   "inputs_sha256": "b48c2998c6d7f04f93ecc8c31b8ca402e8e77b90ef79affa9947ad791a29382b"
+  },
+  "ch7/test_assoc_missing_read_reports_diagnostic": {
+   "status": "pass",
+   "inputs_sha256": "9bb3932ad20a2c89ed808812341ca33a97ebd96c7e8506dc0d24d9739fc4bf32"
+  },
+  "ch7/test_assoc_narrow_prev_next_overflow": {
+   "status": "pass",
+   "inputs_sha256": "a86736251a25475abee609af0b443d7d070fbeb506db519251a45eda2a94df74"
+  },
+  "ch7/test_assoc_next_2": {
+   "status": "pass",
+   "inputs_sha256": "3d140ae63c41bc8c8e355eae02eaea2e1ed36bf158844394388d4a4b637f6fbe"
+  },
+  "ch7/test_assoc_signed_boundary_order": {
+   "status": "pass",
+   "inputs_sha256": "c446b4bbe709a4317a49fa9e8baf665fca2563092536b4b7f4fea13dd43c4e18"
+  },
+  "ch7/test_assoc_traversal_gaps_and_preserved_keys": {
+   "status": "pass",
+   "inputs_sha256": "ccbfff71b20ec23aed21b2b49fbd51de388b9036773ad621880ea1569982f53a"
+  },
+  "ch7/test_assoc_traversal_narrow_index": {
+   "status": "pass",
+   "inputs_sha256": "eae42ec98334add682e74f567cb3c5125eed0af4d5fb5c724767fdadca10144b"
+  },
+  "ch7/test_assoc_unknown_write_does_not_allocate": {
+   "status": "pass",
+   "inputs_sha256": "76b91aeadbf3d7a08173d7390db51a78fe2ae4b49128fb22eec6cc92d3a2c0b2"
+  },
+  "ch7/test_assoc_wildcard_wide_invalid_keys_do_not_collapse": {
+   "status": "pass",
+   "inputs_sha256": "8fc33e95c95a58d6dd4d4c5b6d0896594aa1d1be53401cf707074c2b74b8c18e"
+  },
+  "ch7/test_queue_method_edges": {
+   "status": "pass",
+   "inputs_sha256": "a7192f46c357397d2bd2da336c8b9eb8fb6d1409f04c4b5084558ae97274f0c6"
+  },
+  "ch7/test_queue_slice_bounds_clip_and_empty": {
+   "status": "pass",
+   "inputs_sha256": "dd1855a0a3a0b9b749f4c48352906305fcc327c152cb62287837ebd0618045c8"
+  },
+  "ch9/test_intra_repeat_count_not_positive_or_unknown": {
+   "status": "pass",
+   "inputs_sha256": "ee814c6805b49b74dff5b5de064df175360a1ee2d7ce7f3ec76367f5c81800c6"
+  },
+  "ch9/test_statement_labels_name_blocks": {
+   "status": "pass",
+   "inputs_sha256": "fa46100cd065b987da408be95d85e9017d86c68a25998e1bb5d33fa1b74ec7d1"
+  },
+  "ch9/test_syntax_star_event_controls": {
+   "status": "pass",
+   "inputs_sha256": "300f1ffc45620527ba2a8969cfd946e5c623d45df0665cce6ae847968ca3c75c"
+  },
+  "ch9/test_syntax_timing_control_and_event_expressions": {
+   "status": "pass",
+   "inputs_sha256": "083d70f9ef9cea4b7a8780f33a4862e7cf49296777289c953c0402c430deedda"
+  },
+  "gen/ch11/test_gen_xz_cond_07": {
+   "status": "pass",
+   "inputs_sha256": "849e4860d82f44ae945a1b0a9e7adbad41d055834747db0fdd47b02a5d2fdd31"
+  },
+  "gen/ch11/test_gen_xz_cond_08": {
+   "status": "pass",
+   "inputs_sha256": "66c7d92a6d967c320c43aa12418eebfc59c0992c412e64c1da3588f62b9537e8"
+  }
+ },
+ "generated_at": "2026-12-30T04:29:41.316276+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

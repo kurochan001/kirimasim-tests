@@ -1,0 +1,27 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch18/test_disable_soft_preserves_distribution_weights": {
+   "status": "fail",
+   "reason": "equal or unequal soft distribution differed",
+   "inputs_sha256": "457b772664ede77eade9bd76650c9533040800c7e189bb3349786e1cf59cd7dc"
+  }
+ },
+ "generated_at": "2026-12-30T04:35:27.019649+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "checker_sha256": "18da08a040af1ebe4171abec3dc2a77c23e8fe3383fb6e38d464d432dbc772c2",
+  "binary_sha256": {
+   "executable": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59"
+  },
+  "seeds": [
+   1,
+   73
+  ],
+  "evidence_profile": "ghost-soft-distribution-weights",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}
