@@ -13,7 +13,7 @@ For each feature added by 1800-2023, the number of tests that exercise it and wh
 | [Index argument of an array method call](#array-method-index-argument) | 7.12, 7.12.4 | 5 | 5 | 0 | 0 | 5 | 0 | 0 | 5 | 1 | 3/3 | the 18 DVCon items |
 | [class :final](#class-final) | 8.3, 8.13 | 11 | 7 | 4 | 10 | 1 | 0 | 10 | 11 | 3 | 2/2 | the 18 DVCon items |
 | [default item of dist](#dist-default) | 18.5.3 | 8 | 5 | 3 | 0 | 8 | 3 | 3 | 8 | 5 | 3/3 | the 18 DVCon items |
-| [Real coverpoints, real bins and type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 0 | 21 | 9 | 5 | 21 | 17 | 26/26 | the three added items |
+| [Real coverpoints, real bins and type_option.real_interval](#real-coverpoint) | 19.5, 19.5.1, 19.5.1.1, 19.5.2, 19.5.3, 19.5.4, 19.6, 19.7.1, 19.10 | 21 | 12 | 9 | 3 | 18 | 9 | 5 | 21 | 17 | 26/26 | the three added items |
 | [$stacktrace](#stacktrace) | 20.17.2, 11.2.1 | 6 | 3 | 3 | 6 | 0 | 2 | 6 | 6 | 0 | 2/2 | the 18 DVCon items |
 | [$timeunit and $timeprecision system functions](#timeunit-timeprecision-functions) | 20.4, 20.4.1, 11.2.1 | 8 | 8 | 0 | 1 | 7 | 0 | 1 | 8 | 5 | 25/25 | the 18 DVCon items |
 | [Restricted type parameters (type enum/struct/union/class/interface class)](#type-parameter-restriction) | 6.20.3 | 10 | 5 | 5 | 8 | 2 | 4 | 8 | 10 | 3 | 2/2 | the three added items |
@@ -21,7 +21,7 @@ For each feature added by 1800-2023, the number of tests that exercise it and wh
 | [map array method](#array-map-method) | 7.12.5, 7.12 | 8 | 5 | 3 | 2 | 6 | 3 | 2 | 8 | 3 | 3/3 | the 18 DVCon items |
 | [union soft (soft packed union)](#soft-packed-union) | 7.3.1, 7.3, 7.2 | 8 | 7 | 1 | 4 | 4 | 0 | 4 | 8 | 8 | 8/8 | the 18 DVCon items |
 | [Triple-quoted string literals](#triple-quoted-string) | 5.9, 5.9.1, A.8.8, 22.5.1 | 9 | 7 | 2 | 5 | 4 | 1 | 5 | 9 | 5 | 13/13 | the 18 DVCon items |
-| [rand real variables](#rand-real) | 18.4, 18.4.1, 18.5.3, 18.5.4, 18.5.5, 18.5.6, 18.5.9 | 10 | 4 | 6 | 0 | 10 | 4 | 5 | 6 | 4 | 8/8 | the 18 DVCon items |
+| [rand real variables](#rand-real) | 18.4, 18.4.1, 18.5.3, 18.5.4, 18.5.5, 18.5.6, 18.5.9 | 10 | 4 | 6 | 1 | 9 | 4 | 5 | 6 | 4 | 8/8 | the 18 DVCon items |
 | [constraint :initial / :extends / :final](#constraint-dynamic-override) | 18.5.2, 18.5, 18.5.10, 8.3 | 15 | 4 | 11 | 5 | 10 | 11 | 7 | 15 | 11 | 11/11 | the 18 DVCon items |
 | [weak_reference class](#weak-reference) | 8.29, 8.30, 8.30.1, 8.30.2, 8.30.3, 8.30.4, 8.30.5, G.7, G.1 | 13 | 12 | 1 | 0 | 13 | 1 | 1 | 13 | 10 | 27/27 | the 18 DVCon items |
 | [covergroup extends (derived embedded covergroup)](#covergroup-inheritance) | 19.3, 19.4, 19.4.1, A.2.11 | 13 | 6 | 7 | 0 | 13 | 7 | 6 | 13 | 7 | 12/12 | the 18 DVCon items |
@@ -142,12 +142,12 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch19/test_option_struct_member_types`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_member_types.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch19/test_option_struct_members`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_option_struct_members.sv) | legal | `spec` | `I- V- Kp Gp` |
 | [`ch19/test_illegal_cg_cross_real_variable`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_cross_real_variable.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_real_bins_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_bins_with.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_real_bins_with`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_bins_with.sv) | illegal | `spec verilator@5.054` | `Ip Vp Kp Gp` |
 | [`ch19/test_illegal_cg_real_default_bin_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_default_bin_array.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch19/test_illegal_cg_real_default_bin_n`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_default_bin_n.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
-| [`ch19/test_illegal_cg_real_no_bins`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_no_bins.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_real_no_bins`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_no_bins.sv) | illegal | `spec verilator@5.054` | `Ip Vp Kp Gp` |
 | [`ch19/test_illegal_cg_real_transition_bins`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_transition_bins.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch19/test_illegal_cg_real_transition_domain`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_transition_domain.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
+| [`ch19/test_illegal_cg_real_transition_domain`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_transition_domain.sv) | illegal | `spec verilator@5.054` | `Ip Vp Kp Gp` |
 | [`ch19/test_illegal_cg_real_wildcard`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch19/test_illegal_cg_real_wildcard.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 | [`gen/ch19/test_gen_cglevel_type_option_real_interval_cross`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/gen/ch19/test_gen_cglevel_type_option_real_interval_cross.sv) | illegal | `spec` | `Ip V- Kp Gp` |
 
@@ -309,7 +309,7 @@ Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, G Ghost,
 | [`ch18/test_illegal_dist_real_range_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_range_colon_equal.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch18/test_illegal_dist_real_range_no_weight`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_range_no_weight.sv) | illegal | `spec` | `Ip Vp Kp Gp` |
 | [`ch18/test_illegal_dist_real_tolerance_colon_equal`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_dist_real_tolerance_colon_equal.sv) | illegal | `spec` | `Ip V- Kp G-` |
-| [`ch18/test_illegal_randc_real`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real.sv) | illegal | `spec` | `I- Vp Kp Gp` |
+| [`ch18/test_illegal_randc_real`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real.sv) | illegal | `spec verilator@5.054` | `I- Vp Kp Gp` |
 | [`ch18/test_illegal_randc_real_array`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_randc_real_array.sv) | illegal | `spec` | `I- Vp Kp G-` |
 | [`ch18/test_illegal_unique_real_and_int`](https://github.com/kurochan001/kirimasim-tests/blob/main/tests/ch18/test_illegal_unique_real_and_int.sv) | illegal | `spec` | `Ip Vp Kp G-` |
 

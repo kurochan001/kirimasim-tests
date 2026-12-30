@@ -24,10 +24,10 @@ This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. 
 | Measure | Requirements | Share |
 | --- | ---: | ---: |
 | Linked to reviewed test observations | 12,327 / 12,332 | 99.96% |
-| Confirmed by a passing run in at least one environment | 11,366 / 12,332 | 92.17% |
-| Confirmed with Icarus Verilog, Verilator or SymbiYosys | 6,784 / 12,332 | 55.01% |
+| Confirmed by a passing run in at least one environment | 11,392 / 12,332 | 92.38% |
+| Confirmed with Icarus Verilog, Verilator or SymbiYosys | 6,810 / 12,332 | 55.22% |
 
-The last row is a subset of the preceding row. Five requirements await interpretation. These provisional percentages describe the [requirement ledger](coverage/README.en.md). An AI model checked the tests against the standard. [Independent human review](docs/review-sample.en.md) is still pending.
+The last row is a subset of the preceding row. The provisional percentages use the full [requirement ledger](coverage/README.en.md). Five requirements await interpretation, one on [same-named cells](docs/portable-fixtures-20261216.en.md#bindings) and four on [VPI relations between programs and interfaces](docs/vpi-program-interface-port-interpretation.en.md#program-interface-port-ownership). An AI model checked the tests against the standard. [Independent human review](docs/review-sample.en.md) is still pending.
 
 The [latest published Nightly](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) below uses its own suite commit and only that run’s results. Check the revision and test count on the chart before comparing with `main`.
 
@@ -69,7 +69,7 @@ To change a test or a document, follow [changing the suite](docs/changing-the-su
 
 ## Contents
 
-The `:oracle:` columns show which pinned release confirmed the expected result. When both match, the test counts once under Icarus. **Standard only** means no pinned simulator is recorded. The 8,960 include the 272 formal tests. Other simulator runs may still provide evidence.
+The `:oracle:` columns show which pinned release confirmed the expected result. When both match, the test counts once under Icarus. **Standard only** means no pinned simulator is recorded. The 8,936 include the 272 formal tests. Other simulator runs may still provide evidence.
 
 <details>
 <summary>Inventory by chapter and fixed release</summary>
@@ -80,8 +80,8 @@ The suite has **23223 tests** in 38 chapters. 15289 of them are generated. The [
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10585 |
-| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3678 |
-| The standard only, with no fixed-release simulator oracle recorded | 8960 |
+| Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3702 |
+| The standard only, with no fixed-release simulator oracle recorded | 8936 |
 
 6175 tests depend on x or z values (`:fourstate: yes`). 1317 tests include C code. 501 use DPI (`:dpi_c:`) and 821 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
@@ -91,26 +91,26 @@ The suite has **23223 tests** in 38 chapters. 15289 of them are generated. The [
 | 4 | Scheduling semantics | 487 | 446 | 8 | 33 |
 | 5 | Lexical conventions | 533 | 448 | 31 | 54 |
 | 6 | Data types | 1883 | 749 | 304 | 830 |
-| 7 | Aggregate data types | 2575 | 419 | 696 | 1460 |
-| 8 | Classes | 648 | 79 | 293 | 276 |
+| 7 | Aggregate data types | 2575 | 419 | 698 | 1458 |
+| 8 | Classes | 648 | 79 | 294 | 275 |
 | 9 | Processes | 777 | 635 | 59 | 83 |
 | 10 | Assignment statements | 1360 | 648 | 123 | 589 |
-| 11 | Operators and expressions | 3774 | 2340 | 260 | 1174 |
+| 11 | Operators and expressions | 3774 | 2340 | 262 | 1172 |
 | 12 | Procedural programming statements | 441 | 216 | 83 | 142 |
 | 13 | Tasks and functions (subroutines) | 813 | 335 | 300 | 178 |
 | 14 | Clocking blocks | 206 |  | 135 | 71 |
 | 15 | Interprocess synchronization and communication | 218 | 3 | 69 | 146 |
-| 16 | Assertions | 902 | 32 | 136 | 734 |
+| 16 | Assertions | 902 | 32 | 141 | 729 |
 | 17 | Checkers | 145 |  | 49 | 96 |
-| 18 | Constrained random value generation | 318 | 4 | 149 | 165 |
-| 19 | Functional coverage | 263 |  | 73 | 190 |
+| 18 | Constrained random value generation | 318 | 4 | 152 | 162 |
+| 19 | Functional coverage | 263 |  | 81 | 182 |
 | 20 | Utility system tasks and system functions | 1092 | 554 | 163 | 375 |
-| 21 | Input/output system tasks and system functions | 1298 | 803 | 151 | 344 |
+| 21 | Input/output system tasks and system functions | 1298 | 803 | 153 | 342 |
 | 22 | Compiler directives | 1332 | 1245 | 42 | 45 |
 | 23 | Modules and hierarchy | 625 | 371 | 59 | 195 |
 | 24 | Programs | 236 | 38 | 44 | 154 |
 | 25 | Interfaces | 289 | 91 | 130 | 68 |
-| 26 | Packages | 273 | 98 | 72 | 103 |
+| 26 | Packages | 273 | 98 | 73 | 102 |
 | 27 | Generate constructs | 296 | 238 | 22 | 36 |
 | 28 | Gate-level and switch-level modeling | 424 | 329 | 3 | 92 |
 | 29 | User-defined primitives | 148 | 97 | 14 | 37 |

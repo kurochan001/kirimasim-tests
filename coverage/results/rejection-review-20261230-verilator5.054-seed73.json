@@ -1,0 +1,113 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch11/test_illegal_conditional_operands_not_equivalent": {
+   "status": "pass",
+   "inputs_sha256": "5b783292219d00ad5023cdeec1dbeea5098eaa73a6a7e9c5ffa19b477487586e"
+  },
+  "ch11/test_illegal_inside_unpacked_array_operand": {
+   "status": "pass",
+   "inputs_sha256": "2958ae29f50148e39145353a5811dee249541d6779243e7cd6fc5934b70c1542"
+  },
+  "ch16/test_illegal_always_bounds_reversed": {
+   "status": "pass",
+   "inputs_sha256": "d80e7776b64eba834ba857ee5a9b178982dbbb9b79d5931aefbd7cd1fee2fccb"
+  },
+  "ch16/test_illegal_assertion_expression_unpacked_array": {
+   "status": "pass",
+   "inputs_sha256": "bf9d8382bd9502f4ab5199b1c58fca5b985f962a570788af2def4a5d57b0a896"
+  },
+  "ch16/test_illegal_past_count_variable": {
+   "status": "pass",
+   "inputs_sha256": "99464962aace3c84b7bbb55d76d05d0dfe3eee4b05b5857ac50e2971604dee57"
+  },
+  "ch16/test_illegal_property_flattened_delay_variable": {
+   "status": "pass",
+   "inputs_sha256": "389942cab49b4b94928e3804ec2de0862540edbceb021f6583580057be3bc135"
+  },
+  "ch16/test_illegal_repetition_upper_bound_variable": {
+   "status": "pass",
+   "inputs_sha256": "587c995021baca48ac7bfc04289da804ac71f3f5bfa6556e54864306259bf682"
+  },
+  "ch18/test_illegal_constraint_foreach_dimensions": {
+   "status": "pass",
+   "inputs_sha256": "f4cfd2d206180ab38b47278faaf32025f23784e940f254c641a02e5c9fd15044"
+  },
+  "ch18/test_illegal_constraint_increment": {
+   "status": "pass",
+   "inputs_sha256": "5f6782a49eb94ac18bc54674e2b33c7c4e302f476b2aa47c1e958217a1ecfe92"
+  },
+  "ch18/test_illegal_randc_real": {
+   "status": "pass",
+   "inputs_sha256": "3e5cef3b6007b0a079a95c0b335bc3fbdd526f81f80d7f788ca81ab41c52ab05"
+  },
+  "ch19/test_illegal_cg_matches_negative": {
+   "status": "pass",
+   "inputs_sha256": "7e075b327a6e618a4250de1e68b59dde026c50be8fe5df3181f2a4ab74793f2b"
+  },
+  "ch19/test_illegal_cg_matches_zero": {
+   "status": "pass",
+   "inputs_sha256": "a1024156a97d5eee2611b42b2917e1060740ee456df60c375a43fff5aa0d1d54"
+  },
+  "ch19/test_illegal_cg_real_bins_with": {
+   "status": "pass",
+   "inputs_sha256": "66796ab9952ef6d8865e417b8821d2efde08d2933f161d5d5e8ebcff7ea7073c"
+  },
+  "ch19/test_illegal_cg_real_no_bins": {
+   "status": "pass",
+   "inputs_sha256": "d11bc4f5b5ba8382fcce1202bbfc2944b441215e5fabd029d79df4246389ac94"
+  },
+  "ch19/test_illegal_cg_real_transition_domain": {
+   "status": "pass",
+   "inputs_sha256": "400014e71947861919051c556dd83df31dc052c17881c548d4a0852d71392d7d"
+  },
+  "ch19/test_illegal_cg_self_cross_other": {
+   "status": "pass",
+   "inputs_sha256": "3973ed0212372b90073fc88cab1bfbc1e5c2d57e8c9c3a3feae7dbc25ec082b6"
+  },
+  "ch19/test_illegal_cg_self_point_range": {
+   "status": "pass",
+   "inputs_sha256": "e9c298be039021dd77c38ce8ab5e27e7827ed4fc40d0c7ff970deda460db1121"
+  },
+  "ch19/test_illegal_cg_type_option_formal": {
+   "status": "pass",
+   "inputs_sha256": "f38771c6b57ce3dca6754ef47501298c415e29f8fbc5dbb09ae82d9cb517ddc2"
+  },
+  "ch19/test_illegal_embedded_covergroup_new_outside_constructor": {
+   "status": "pass",
+   "inputs_sha256": "d3151364fe1de35ff717188d8c0491cc51bae8ea1fdb905d433512c545446a06"
+  },
+  "ch21/test_illegal_readmem_assoc_string_index": {
+   "status": "pass",
+   "inputs_sha256": "d3008ac4ccd5a44113ede18d59daa15783f912c62703855e593146fdeccbd08f"
+  },
+  "ch21/test_illegal_writemem_assoc_string_index": {
+   "status": "pass",
+   "inputs_sha256": "f0e3c73b6d37215024500d6f48caf408a36ce499544c199361c00586bf638a39"
+  },
+  "ch26/test_illegal_std_package_declaration": {
+   "status": "pass",
+   "inputs_sha256": "ec670c201e56c7ef23734a1298496d1b1100d9c4251c4032724a99ea7854f39d"
+  },
+  "ch7/test_illegal_union_packed_dimension_without_qualifier": {
+   "status": "pass",
+   "inputs_sha256": "df0f622551e0378520abbde26aa7d2730922bfa5e6d2df0596a414e09fb86b13"
+  },
+  "ch7/test_illegal_unpacked_struct_packed_dimension": {
+   "status": "pass",
+   "inputs_sha256": "ef103da6fd991700d2d298567f68d94f06a49a1df5cf0fd08c32e6d7b7a8b103"
+  },
+  "ch8/test_illegal_inherited_nonvirtual_method_for_interface": {
+   "status": "pass",
+   "inputs_sha256": "046657b7ed535db9a44fd907c2b026b72095916245c43fdbec8a0d21b58e76d7"
+  }
+ },
+ "generated_at": "2026-12-30T05:26:30.080482+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

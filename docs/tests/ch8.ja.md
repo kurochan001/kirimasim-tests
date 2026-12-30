@@ -325,7 +325,7 @@
 | [`test_illegal_class_extends_interface_class`](../../tests/ch8/test_illegal_class_extends_interface_class.sv) |クラスはインタフェースクラスを拡張できません実行しなければなりません| 8.26.2 8.26 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_class_extends_two_base_classes`](../../tests/ch8/test_illegal_class_extends_two_base_classes.sv) |クラスは複数のインタフェースクラスを実装しても 最大で1つのクラスを拡張できます| 8.26.2 8.13 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_class_implements_noninterface_class`](../../tests/ch8/test_illegal_class_implements_noninterface_class.sv) |クラスはインタフェースクラスでないクラスを実装できません| 8.26.2 8.26 | Verilator 5.052 |規格違反の設計|
-| [`test_illegal_inherited_nonvirtual_method_for_interface`](../../tests/ch8/test_illegal_inherited_nonvirtual_method_for_interface.sv) |継承された非仮想メソッドは インタフェースクラスのメソッドを実装していません| 8.26.2 8.26 |規格のみ|規格違反の設計|
+| [`test_illegal_inherited_nonvirtual_method_for_interface`](../../tests/ch8/test_illegal_inherited_nonvirtual_method_for_interface.sv) |継承された非仮想メソッドは インタフェースクラスのメソッドを実装していません| 8.26.2 8.26 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_interface_class_extends_class`](../../tests/ch8/test_illegal_interface_class_extends_class.sv) |インタフェースクラスは インタフェースクラ스でないクラスを拡張できません| 8.26.2 8.26 |規格のみ|規格違反の設計|
 | [`test_illegal_interface_class_implements_class`](../../tests/ch8/test_illegal_interface_class_implements_class.sv) |インタフェースクラスはクラスや仮想クラスを実装できません| 8.26.2 8.26 | Verilator 5.052 |規格違反の設計|
 | [`test_illegal_interface_class_implements_interface`](../../tests/ch8/test_illegal_interface_class_implements_interface.sv) |インタフェースクラスはインタフェースクラスを拡張できますが、実装することはできません。| 8.26.2 8.26 |規格のみ|規格違反の設計|

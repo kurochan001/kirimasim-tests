@@ -4,7 +4,7 @@
 :tags: ch19
 :type: elaboration
 :lrm: 1800-2023 19.6.1.2
-:oracle: spec
+:oracle: spec verilator@5.054
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
@@ -17,8 +17,8 @@
 //
 // Icarus Verilog 13.0 does not implement covergroups; its cascading
 // syntax errors fall on every line of the construct, including the line
-// named below, so they are no evidence for the rule there. The cited
-// clause alone decides this test.
+// named below, so they are no evidence for the rule there.
+// In Verilator 5.054 a matches count of one passes and zero fails.
 
 module test_illegal_cg_matches_zero;
   covergroup cg(input int a, input int b);

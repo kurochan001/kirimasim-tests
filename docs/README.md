@@ -27,6 +27,9 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Document | English | 日本語 |
 | --- | --- | --- |
 | kirimasim-tests | [English](../README.md) | [日本語](../README.ja.md) |
+| AI-assisted development in kirimasim-tests | [English](../AI_POLICY.md) | [日本語](../AI_POLICY.ja.md) |
+| Proposing changes (kirimasim-tests) | [English](../CONTRIBUTING.md) | [日本語](../CONTRIBUTING.ja.md) |
+| Guidance for coding agents (kirimasim-tests) | [English](../AGENTS.md) | [日本語](../AGENTS.ja.md) |
 | OpenCode handoff | [English](../HANDOFF.md) | [日本語](../HANDOFF.ja.md) |
 | Claude Code handoff | [English](../CLAUDE-HANDOFF.md) | [日本語](../CLAUDE-HANDOFF.ja.md) |
 | Codex handoff | [English](../CODEX-HANDOFF.md) | [日本語](../CODEX-HANDOFF.ja.md) |
@@ -205,3 +208,4 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Proposed classification of the generated tests (2026-11-20) | [English](generator-classification-20261120.en.md) | [日本語](generator-classification-20261120.md) |
 | Repository review (2026-11-21) | [English](repo-review-20261121.en.md) | [日本語](repo-review-20261121.md) |
 | Test review of December 16, 2026 | [English](portable-fixtures-20261216.en.md) | [日本語](portable-fixtures-20261216.md) |
+| Rejection diagnostics and controls on December 30, 2026 | [English](verilator-rejection-review-20261230.md) | [日本語](verilator-rejection-review-20261230.ja.md) |

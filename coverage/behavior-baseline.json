@@ -28166,7 +28166,7 @@
     "SV2023-6.7.1-EXTRACT-IMPLICIT-NET-LOGIC": "5bed669303e49c7eab9122d62261db8997ce380e4e5b969c7a597bae38ca4f77",
     "SV2023-6.7.1-EXTRACT-NET-RECURSIVE-TYPE-DOMAIN": "e63687339bf747cb040158733ad419fc79b33c8c983ee42ad85cecc3b6582366",
     "SV2023-6.8-EXTRACT-DEFAULT-TWO-STATE": "a84936489c42b4db13165a9b02fca251c81fc111351d88d5f023d81ed7ee68b6",
-    "SV2023-6.8-EXTRACT-PACKED-STRUCT-DIMENSION": "d4408bf738c285133f26475f6af29ba972f2732bac32de43317b025b16e76f0c",
+    "SV2023-6.8-EXTRACT-PACKED-STRUCT-DIMENSION": "7ce79384dc1f6b2c08d1dc0bf924a3ab44aba7af4a6b0df90d9184a5fcb20932",
     "SV2023-6.9.1-EXTRACT-RANGE-CONSTANT-INTEGERS": "819233e0d918caf8fa2255de3b666a1577fd1a766843f1589f03ba204e13734e",
     "SV2023-6.9.1-EXTRACT-RANGE-KNOWN-ENDPOINTS": "8b794e07f834082864b0be2f202674e6fdafe7868849e76b6aca0ca4c228c66c",
     "SV2023-6.12-EXTRACT-NO-REAL-VECTOR-INDEX": "7ad10a8b0ae767b53a91c3007c39b50916d6adc3f2233b825796d044f0c5bdee",
@@ -28593,7 +28593,7 @@
     "SV2023-19.5.6-EXTRACT-ILLEGAL-ERROR": "a9d40490b25b062bb85cc558bfa24db8850809dcb32f2dd50be261c56f240341",
     "SV2023-19.5.7-EXTRACT-WARN-UNKNOWN-TEXT": "fe4e689be0604434de6d49d8ca4e7796dab1c880dd6aaa9173a7196dbbe9669f",
     "SV2023-19.6-EXTRACT-CROSS-EXPRESSIONS": "f114b7a675a2722e049df4a4ac19a6811ed0cfdb3821d4e0fed32e865d403672",
-    "SV2023-19.6.1.2-EXTRACT-MATCHES-POSITIVE": "c6d3d567efccad8641f5be07a9cc6dd93663bdb976457725f0fe96e607540f60",
+    "SV2023-19.6.1.2-EXTRACT-MATCHES-POSITIVE": "7484f17eb9f5f78bcd69a22a99a10240eb034df88b467b458f17d6d67e3ca4a8",
     "SV2023-19.6.1.4-EXTRACT-CROSS-SET-EXPRESSION": "cef4489bc31c939816c4102f45220337b0405f8164b15289ad88a58610522ca9",
     "SV2023-19.7-EXTRACT-DEFINITION-ONLY-OPTIONS": "9cbbbb82abd069e02a67b35525dd718a9881e258bd96462c53fe6e0aaa193c9e",
     "SV2023-19.7-EXTRACT-INSTANCE-VERSUS-TYPE": "565e48139a88fb79ed3b6d9cbabc5db58f9d337dbf49ffa0dd053f13f0b41499",
@@ -44813,5 +44813,5 @@
     "P",
     "Q"
   ],
-  "reason": "Rechecked the three 10.3.4 drive-strength cases together after adding the Icarus 13.0 oracle for the scalar supply-source test. All three matched in a single run on each of kirimasim and Ghost. Group membership and acceptance criteria are unchanged."
+  "reason": "Rechecked the unchanged pairs for packed dimensions in 6.8 and positive matches counts in 19.6.1.2 after recording the Verilator 5.054 oracle. Both members of each pair passed together with seeds 1 and 73. The group members, diagnostics and requirement contracts are unchanged."
 }

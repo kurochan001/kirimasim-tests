@@ -9,8 +9,41 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "10fe0d099d6e857318906bfde9ed5a876c9c5745a6fbd4e20b1bd09d3376d33c",
-        "ja": "94b6756f749239a9139c103a52b8f2e226bcb73aa8f177aa484d1c175420ba9e"
+        "en": "58d8b591a0206f56377b55408df8d0b6aedb7a8e0d62b8136b55383a8600512e",
+        "ja": "f6cb1901962c3c34e13bdaac0ed6c7ccbbaa8285747836811d736c5af3e49e0a"
+      }
+    },
+    {
+      "en": "AI_POLICY.md",
+      "ja": "AI_POLICY.ja.md",
+      "source": "AI_POLICY.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "decb8ff3298933246f6200f72b92e2c6f1ce44e3620e603550da73fccf6e9f7a",
+        "ja": "0f74c19e5c3bda483f9adddc5a220486cc9fa2ae7aac2d4d55e3c826d371e847"
+      }
+    },
+    {
+      "en": "CONTRIBUTING.md",
+      "ja": "CONTRIBUTING.ja.md",
+      "source": "CONTRIBUTING.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "26e3a19f92798e1d7aa426c33d19ef11f1c6d405153abb0ca1eb65847c99f27a",
+        "ja": "427dff14770457589cc35c012516623187cc62f144df14b8d456ea9c35b1c6bd"
+      }
+    },
+    {
+      "en": "AGENTS.md",
+      "ja": "AGENTS.ja.md",
+      "source": "AGENTS.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "144a6381103bfc2bc4b95c97e0e749690f677626c57c2624c0298bab05efcf1d",
+        "ja": "b47e263592316365759eff2eb9a7d72772e4491dac33c86d994233fdda5fbe0d"
       }
     },
     {
@@ -42,8 +75,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "5929bdda61dab5ab2ee00049e7ffc20b3f5bed31d9946232837faa9cb04fe919",
-        "ja": "f5b3b210c4e7192abb92784e6f32abcfdbf61439522864f0f73818e9bc6a185d"
+        "en": "ad502120ea1c05d3e4f5acc0ad7ec2e8dca1263f06d336d393b67b1318da4c04",
+        "ja": "b21c27ca0d02f65b0a7644fe1f0e4a0aedd254cd5895428954c77480914b6062"
       }
     },
     {
@@ -53,8 +86,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "01933af55ca2d8ec1ed072f75180cb75944578d256b9b81a2e44d2b5dad529c5",
-        "ja": "91ea7909f69befa4b848b4fb431e669109f41ac9928da0857a326069f9bf3a78"
+        "en": "04a6cf1dcd949f157fe41e41ab6314f2fee033c484ead651348bd86a7e9e5a6e",
+        "ja": "4c0e86741e2556a6d4902a93edf42e5860b2b8134cc8545ee5a88361115a6ffd"
       }
     },
     {
@@ -513,8 +546,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "64407bccfa7a966433444aff7cd3c3d90fcee540909d45d2015bac59b77fe357",
-        "ja": "a86307a242ab4cf135d89f94e1d28b22c710543442ad26815e6a808c1754122b"
+        "en": "3cbd75f8da2f57cf5e275bf4214b6fc9d3ca95346d8fca27645683cb7b1f0e35",
+        "ja": "b05f8bae608c4b454edf1c375c0f3723d219260fed9b9ddbff1afbe212ce1e38"
       }
     },
     {
@@ -703,8 +736,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "32f96014cb12e0d57c2dd5c49fddc117cbef3175012d58f379c806797667858d",
-        "ja": "b425826b154b5509152ad7ff094cbcf010ca4cabc66afb5026a65891815632fe"
+        "en": "7c10944ae28b5aae82a0cb0173494c27aa0ecd1f9b40ba4de210a9df53a216b1",
+        "ja": "1bcccece913e9e046550526df5f183ba743abeb3f2945a8fb27c43cabd234f8b"
       }
     },
     {
@@ -1621,6 +1654,17 @@
       "sha256": {
         "en": "5ba3f9cafdfa0a4a748ff3bf70fa01a844c2a7996a3cd57344c3c33db36ada75",
         "ja": "75b2e8ebc4675a8dcf5310e57e173dd38e1f148e1fed9b0cf7553ee760a72dce"
+      }
+    },
+    {
+      "ja": "docs/verilator-rejection-review-20261230.ja.md",
+      "en": "docs/verilator-rejection-review-20261230.md",
+      "source": "docs/verilator-rejection-review-20261230.ja.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "df3aa8cb94230af6ea8118fe37a5f549e86f9d85821db1736f1d751135fa49da",
+        "ja": "8caa5290f49387f18727bd6c0b26c19ad476e96e0c4b5b0016094dbe365c750f"
       }
     }
   ]

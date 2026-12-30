@@ -4,7 +4,7 @@
 :tags: ch8
 :type: elaboration
 :lrm: 1800-2023 8.26.2 8.26
-:oracle: spec
+:oracle: spec verilator@5.054
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no

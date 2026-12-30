@@ -31933,9 +31933,9 @@
         {
           "test": "tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv",
           "observation": "struct { bit [3:0] a; } [1:0] bad;(30行目)でのエラーを求める。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "dacf513156eb729431eff79dbcb6a0b8fcc5097e4b1aca67469022dcd8e6bd18",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ef103da6fd991700d2d298567f68d94f06a49a1df5cf0fd08c32e6d7b7a8b103",
           "evidence": [
             {
               "file": "tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv",
@@ -31954,9 +31954,9 @@
         {
           "test": "tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv",
           "observation": "union { bit [3:0] a; bit [3:0] b; } [1:0] bad;(31行目)でのエラーを求める。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "4576f204dc9f5cec3bd42b2fb8bc80bc32f9daf587280775e1175200f2eab9ac",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "df0f622551e0378520abbde26aa7d2730922bfa5e6d2df0596a414e09fb86b13",
           "evidence": [
             {
               "file": "tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv",
@@ -55458,9 +55458,9 @@
         {
           "test": "tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv",
           "observation": "packed を付けない構造体にパックド次元 [1:0] を続ける struct { bit [3:0] a; } [1:0] bad;(30行目)でのエラーを求める。packed 付きの同じ構造体と次元の okp は合法な対照で、制御版は両シミュレータで 8 a ($bits(okp) と上位要素のメンバ a)を表示する。 区別: packed のない構造体にパックド次元を許す誤実装(Verilator 5.052 がこれ)は30行目でエラーを出さず不合格になる。合法な対照の行は設計の違反を指定行の1つに限るためのもので、判定は指定行でエラーが報告されるかを見る。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "dacf513156eb729431eff79dbcb6a0b8fcc5097e4b1aca67469022dcd8e6bd18",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ef103da6fd991700d2d298567f68d94f06a49a1df5cf0fd08c32e6d7b7a8b103",
           "evidence": [
             {
               "file": "tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv",
@@ -55570,9 +55570,9 @@
         {
           "test": "tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv",
           "observation": "packed も soft も付けない共用体にパックド次元 [1:0] を続ける union { bit [3:0] a; bit [3:0] b; } [1:0] bad;(31行目)でのエラーを求める。packed 付きの同じ共用体と次元の okp は合法な対照で、制御版は両シミュレータで 8 3 c を表示する。 区別: packed も soft もない共用体にパックド次元を許す誤実装(Verilator 5.052 がこれ)は31行目でエラーを出さず不合格になる。合法な対照の行は設計の違反を指定行の1つに限るためのもので、判定は指定行でエラーが報告されるかを見る。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "4576f204dc9f5cec3bd42b2fb8bc80bc32f9daf587280775e1175200f2eab9ac",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "df0f622551e0378520abbde26aa7d2730922bfa5e6d2df0596a414e09fb86b13",
           "evidence": [
             {
               "file": "tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv",
@@ -87823,9 +87823,9 @@
         {
           "test": "tests/ch8/test_illegal_inherited_nonvirtual_method_for_interface.sv",
           "observation": "run_if を implements する2つのクラスのうち、ok_c は virtual の run を継承し（39行目、合法な対照）、bad_c は非 virtual の run だけを plain_base_c から継承する（42行目）。:expected_stderr_regex: はクラス宣言42行目またはその終わり43行目を指す。 区別: 継承した非 virtual メソッドをインタフェースメソッドの実装と見なす誤実装は bad_c を受理して失敗する。継承による実装をすべて拒否する実装は ok_c の39行目でエラーを出し、指定行と一致しない。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "83af3492f552471bd22448edc97ca1e409c6427bc8e2a506cf9fd44c117f750f",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "046657b7ed535db9a44fd907c2b026b72095916245c43fdbec8a0d21b58e76d7",
           "evidence": [
             {
               "file": "tests/ch8/test_illegal_inherited_nonvirtual_method_for_interface.sv",
@@ -132202,9 +132202,9 @@
         {
           "test": "tests/ch11/test_illegal_conditional_operands_not_equivalent.sv",
           "observation": "条件演算子の第2・第3オペランドとして、同じ型の int 配列2つ（ia と ib）、real と int、クラスハンドルと null を合法な対照とし、それまでの規則に当てはまらない int[3] と byte[3]（等価でない型）を使う sel ? ia : ba（39行目）を違反とする。:expected_stderr_regex: は39行目を指す。 区別: 集合型のオペランドに等価性を求めず代入互換などで受け付ける誤実装は39行目を受理して失敗する。等価な配列同士や、整数・実数・クラスの規則に当たる組合せまで拒否する実装は36〜38行目でエラーを出し、指定行と一致しない。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "cf3d89da4219f2e1b22b3c73280594e5d811dcb200c24c4935a741890c9ffbeb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "5b783292219d00ad5023cdeec1dbeea5098eaa73a6a7e9c5ffa19b477487586e",
           "evidence": [
             {
               "file": "tests/ch11/test_illegal_conditional_operands_not_equivalent.sv",
@@ -133584,9 +133584,9 @@
         {
           "test": "tests/ch11/test_illegal_inside_unpacked_array_operand.sv",
           "observation": "集合側に unpacked 配列を置く x inside {arr} と、左辺に配列の要素（単一の値）を置く arr[1] inside {[1:2]} を合法な対照とし、左辺に unpacked 配列 arr 自体を置く arr inside {1, 2, 3}（30行目）を違反とする。:expected_stderr_regex: は30行目を指す。 区別: 左辺の配列を要素ごとに比べるなどして受け付ける誤実装は30行目を受理して失敗する。集合側の配列の展開や要素を左辺にする形まで拒否する実装は28・29行目でエラーを出し、指定行と一致しない。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "a3dd30b191f28d7dce59c323fef625998a78b48d834a5960415fd4727524093d",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "2958ae29f50148e39145353a5811dee249541d6779243e7cd6fc5934b70c1542",
           "evidence": [
             {
               "file": "tests/ch11/test_illegal_inside_unpacked_array_operand.sv",
@@ -168380,9 +168380,9 @@
         {
           "test": "tests/ch16/test_illegal_assertion_expression_unpacked_array.sv",
           "observation": "並行アサーション p_bad の式全体を非パック配列 arr にした28行目を唯一の違反とする（整数型へキャスト互換でない）。非パック配列 arr と arr2 を被演算子にした等価比較（結果は1ビット）の p_eq と、要素の比較の p_el は合法で、部分式が整数型でなくてよいことを示す合法な形である。regex は28行目を指す。 区別: 式全体の型を検査しない処理系は受理して失敗する（Verilator 5.052 は受理して生成した C++ のコンパイルで失敗するが、これは診断として数えない）。判定は regex に一致するエラー行が1つあれば合格なので、対照の行は誤って報告されても合否を変えないが、設計中の違反を1つにして、違反の行を報告せず対照の行だけを報告する処理系を不合格にする。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "92951e397331780747e5d4de0d1a86157956d1ab36295f04f0f26cfc1afc1a58",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "bf9d8382bd9502f4ab5199b1c58fca5b985f962a570788af2def4a5d57b0a896",
           "evidence": [
             {
               "file": "tests/ch16/test_illegal_assertion_expression_unpacked_array.sv",
@@ -172545,9 +172545,9 @@
         {
           "test": "tests/ch16/test_illegal_repetition_upper_bound_variable.sv",
           "observation": "a[*1:n] の upper bound に変数 n を使う。 区別: repetition の bound が定数であることを検査しない実装はこの設計を受理し、elaboration 時の値を固定しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "5f3d221cde15247ede2c6a9b8bb4bfd2ecd8b5879e99475b0468c8d78ea03fdf",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "587c995021baca48ac7bfc04289da804ac71f3f5bfa6556e54864306259bf682",
           "evidence": [
             {
               "file": "tests/ch16/test_illegal_repetition_upper_bound_variable.sv",
@@ -173974,9 +173974,9 @@
         {
           "test": "tests/ch16/test_illegal_past_count_variable.sv",
           "observation": "$past(a, n) の tick 数に変数 n を使う。 区別: $past の tick 数が elaboration-time 定数であることを検査しない実装はこの設計を受理する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "68e069353d521f03858fa477b6f28db0c86ce32c3d547fa6048f995b378a6af4",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "99464962aace3c84b7bbb55d76d05d0dfe3eee4b05b5857ac50e2971604dee57",
           "evidence": [
             {
               "file": "tests/ch16/test_illegal_past_count_variable.sv",
@@ -178354,9 +178354,9 @@
         {
           "test": "tests/ch16/test_illegal_property_flattened_delay_variable.sv",
           "observation": "非再帰のプロパティ p_dly(n) の本体 a ##n b に、インスタンス p_dly(k) で変数 k を渡すと、実引数を置き換えた a ##(k) b は遅延が定数でなく違法になる。遅延の行 29 かインスタンスの行 32 でのエラーを求める(p_dly(2) なら合法)。 区別: インスタンスを置き換え後のプロパティとして検査しない誤実装は、宣言だけを見て合法と判断し設計を受け付けるので、エラーが出ずテストが不合格になる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "b5aae18ee0db26f20222db9887a86ef182aa07b6e05e2b9ee93dfbaa0f21dff2",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "389942cab49b4b94928e3804ec2de0862540edbceb021f6583580057be3bc135",
           "evidence": [
             {
               "file": "tests/ch16/test_illegal_property_flattened_delay_variable.sv",
@@ -181168,9 +181168,9 @@
         {
           "test": "tests/ch16/test_illegal_always_bounds_reversed.sv",
           "observation": "always[3:1] の上限 1 が下限 3 より小さい。 区別: range の下限と上限の関係を検査しない実装はこの設計を受理する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "46d848ca7006acbbb7ea211d2a584c26c79e83d6493146616630d2174d0b04ef",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d80e7776b64eba834ba857ee5a9b178982dbbb9b79d5931aefbd7cd1fee2fccb",
           "evidence": [
             {
               "file": "tests/ch16/test_illegal_always_bounds_reversed.sv",
@@ -196730,9 +196730,9 @@
         {
           "test": "tests/ch18/test_illegal_randc_real.sv",
           "observation": "実数型の変数 r を randc で宣言した c_randc_real がエラーになる。 区別: randc real を受理する実装では設計が通る。実数は rand には使えるが randc には使えない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "08dd81c0a617982ace133d15f4ae9503c3f3dabacdadc109f598eff9a36fa9d6",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3e5cef3b6007b0a079a95c0b335bc3fbdd526f81f80d7f788ca81ab41c52ab05",
           "evidence": [
             {
               "file": "tests/ch18/test_illegal_randc_real.sv",
@@ -197452,9 +197452,9 @@
         {
           "test": "tests/ch18/test_illegal_constraint_increment.sv",
           "observation": "制約式 x++ == 3 が副作用演算子 ++ を含むためエラーになる。 区別: ++ を制約式で受理する実装では設計が通る。制約は宣言的で副作用演算子を含められない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "8d4245a4bc17186a9cad9621ce169b0632004eb259968f69ef773ad8497e790f",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "5f6782a49eb94ac18bc54674e2b33c7c4e302f476b2aa47c1e958217a1ecfe92",
           "evidence": [
             {
               "file": "tests/ch18/test_illegal_constraint_increment.sv",
@@ -200001,9 +200001,9 @@
         {
           "test": "tests/ch18/test_illegal_constraint_foreach_dimensions.sv",
           "observation": "The array a (rand bit [3:0] a[4]) has two dimensions, the unpacked [4] and the packed [3:0]. The legal constraint ok iterates over the unpacked dimension with the single loop variable i; bad names i, j and k, one more than the two dimensions, and a tool must reject line 27. 区別: A tool that accepted three loop variables for two dimensions would have no dimension to bind k to, which the count rule of 18.5.7.1 excludes. Whether a tool counts the packed dimension (a[i, j] would be legal) is not separately observed.",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "986e6f2079d21724e3b4a3ccdbd2343f3537161f745cf3fd7a8e7a4e950ed28c",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "f4cfd2d206180ab38b47278faaf32025f23784e940f254c641a02e5c9fd15044",
           "evidence": [
             {
               "file": "tests/ch18/test_illegal_constraint_foreach_dimensions.sv",
@@ -211020,9 +211020,9 @@
         {
           "test": "tests/ch19/test_illegal_embedded_covergroup_new_outside_constructor.sv",
           "observation": "The constructor of c_emb creates the embedded covergroup cg with new, which is legal, and reset assigns new to cg again; a tool must reject the assignment at line 33. 区別: A tool that allowed a second new outside the constructor would replace the embedded instance during the life of the object, which 19.4 permits only in the parent constructor.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "e21967e00532b6c1c9050c89ee69d8533de2ab5cbd9df083f75c7f94bb471dbe",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d3151364fe1de35ff717188d8c0491cc51bae8ea1fdb905d433512c545446a06",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_embedded_covergroup_new_outside_constructor.sv",
@@ -211715,9 +211715,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_real_transition_domain.sv",
           "observation": "real coverpoint rv は 2 つの value bin を持ち、integral coverpoint iv の transition bin と cross rx も存在する。real coverpoint bad だけが (1.0 => 2.0) の transition bin を持ち、real 式の被覆は sampled value bin と cross に限られるため 36/37 行目がエラーになる。 区別: real coverpoint の transition bin を受け付ける実装は設計を受け入れ、36/37 行目の診断を出さない。real 被覆をすべて拒否する実装は rv の value bin や rx の cross で先にエラーになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "b9954d2b2006490b65b23199235d56d356e3980c1a80cd2eb589aca89f62cfe9",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "400014e71947861919051c556dd83df31dc052c17881c548d4a0852d71392d7d",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_real_transition_domain.sv",
@@ -212489,9 +212489,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_real_no_bins.sv",
           "observation": "The real coverpoint r of cg declares no explicit bins, although real coverpoints receive no automatic bins and need an explicit bins construct. 区別: A tool that creates automatic bins for a real coverpoint would accept the design, while the clause forbids automatic bins for real expressions.",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "d59dbb71e5b715110a8ef6467c1a45a959b2b1804177d2041f5119a4a6a3de69",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d11bc4f5b5ba8382fcce1202bbfc2944b441215e5fabd029d79df4246389ac94",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_real_no_bins.sv",
@@ -213440,9 +213440,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_self_point_range.sv",
           "observation": "coverpoint pa の bin all と odd は pa 自身を range list の代わりに使い、許される。coverpoint pb の bin bad は別の coverpoint pa を with 付きで使うため 30 行目がエラーになる。 区別: 別の coverpoint 名を bin の値リストとして受け付ける実装は設計を受け入れ、30 行目の診断を出さない。自分の coverpoint 名も拒否する実装は all/odd で先にエラーになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4e9c12eb0f9ab2e2e664c7e07554e29bd5102444e68beacd29564caad731a5b7",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e9c298be039021dd77c38ce8ab5e27e7827ed4fc40d0c7ff970deda460db1121",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_self_point_range.sv",
@@ -213536,9 +213536,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_real_bins_with.sv",
           "observation": "違法系の設計を拒否で19.5.1.1-EXTRACT-WITH-FILTERを観測する。bins b = {[0.0:1.0]} with (item > 0.5) on a real coverpoint is required to be rejected because with is illegal for real bins; the test is the direct negative case for that sentence. Verilator 5.052 accepts the declaration and then fails in generated C++ for an 区別: 既存テストの再利用で要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-28",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "f71881230c9eeef3090cb501f765356a09e91c9b002787fdf087d9b266cf5f6c",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "66796ab9952ef6d8865e417b8821d2efde08d2933f161d5d5e8ebcff7ea7073c",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_real_bins_with.sv",
@@ -214293,9 +214293,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_real_transition_domain.sv",
           "observation": "integral coverpoint iv の transition bin (1=>2) は整数遷移として合法で、real coverpoint bad の (1.0=>2.0) は実数遷移なので 36/37 行目がエラーになる。 区別: 実数の遷移値を受け付ける実装は設計を受け入れ、36/37 行目の診断を出さない。整数の transition bin も拒否する実装は iv の 33 行目で先にエラーになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "b9954d2b2006490b65b23199235d56d356e3980c1a80cd2eb589aca89f62cfe9",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "400014e71947861919051c556dd83df31dc052c17881c548d4a0852d71392d7d",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_real_transition_domain.sv",
@@ -216589,9 +216589,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_matches_zero.sv",
           "observation": "cross cr の bin s = cr with (1) matches 0 の行 28 での拒否を照合する。0 は正の整数ではない。",
-          "reviewed_on": "2026-11-15",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "818948a8f7a4a9ce4914c25af56173d7e0bd55a9bb544a0d61c03eae8b785aa9",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "a1024156a97d5eee2611b42b2917e1060740ee456df60c375a43fff5aa0d1d54",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_matches_zero.sv",
@@ -216658,9 +216658,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_self_cross_other.sv",
           "observation": "cross X1 の bin all は自分自身の cross 識別子 X1 を with 付きで使い、全 bin tuple を選ぶ合法例。cross X2 の bin bad は別の cross X1 を使うため 30 行目がエラーになる。 区別: 別の cross 識別子を select 式で受け付ける実装は設計を受け入れ、30 行目の診断を出さない。自分の cross 識別子も拒否する実装は X1 の all で先にエラーになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "38082f64450f998e8025db8fee7cd89a603dce1aa3766cc5703f4817e138e050",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "3973ed0212372b90073fc88cab1bfbc1e5c2d57e8c9c3a3feae7dbc25ec082b6",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_self_cross_other.sv",
@@ -219306,9 +219306,9 @@
         {
           "test": "tests/ch19/test_illegal_cg_type_option_formal.sv",
           "observation": "covergroup cg は type_option.weight をコンストラクタ引数 w から初期化し、g1 = new(1) と g2 = new(2) が異なる値を与える。type option の初期化子は定数式でなければならないため 26 行目がエラーになる。cg2 は定数 3 を使い 2 インスタンスで同じ値になる合法例。 区別: 非定数の type option 初期化子を受け付ける実装は設計を受け入れ、26 行目の診断を出さない。定数の type option も拒否する実装は cg2 で先にエラーになる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "8b3025d2bf1ef006cb1f5aba1acf00437d5fe59818fee215b3c1046cd75f93a0",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "f38771c6b57ce3dca6754ef47501298c415e29f8fbc5dbb09ae82d9cb517ddc2",
           "evidence": [
             {
               "file": "tests/ch19/test_illegal_cg_type_option_formal.sv",
@@ -247515,9 +247515,9 @@
         {
           "test": "tests/ch21/test_illegal_readmem_assoc_string_index.sv",
           "observation": "string を索引とする連想配列 int m[string] を $readmemh に渡す。21.4.1 は連想配列の索引を整数型に限る。 区別: string 索引の連想配列へのロードを受け入れる実装は設計を受け付け、20 行目のエラーを出さない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "2422cc60b290e269e6bf504aa8435cffb0cc30f1ebd3d253fe256b2ec7f20ea1",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "d3008ac4ccd5a44113ede18d59daa15783f912c62703855e593146fdeccbd08f",
           "evidence": [
             {
               "file": "tests/ch21/test_illegal_readmem_assoc_string_index.sv",
@@ -248194,9 +248194,9 @@
         {
           "test": "tests/ch21/test_illegal_writemem_assoc_string_index.sv",
           "observation": "string を索引とする連想配列 int m[string] を $writememh に渡す。21.5.3 は連想配列の索引を整数型に限る。 区別: string 索引の連想配列の書き出しを受け入れる実装は設計を受け付け、22 行目のエラーを出さない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4bf67f6f5dcce4c7a6284a3cecbce8960ce7ec815348564b0ea24038fb37e4b6",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "f0e3c73b6d37215024500d6f48caf408a36ce499544c199361c00586bf638a39",
           "evidence": [
             {
               "file": "tests/ch21/test_illegal_writemem_assoc_string_index.sv",
@@ -312182,9 +312182,9 @@
         {
           "test": "tests/ch26/test_illegal_std_package_declaration.sv",
           "observation": "利用者のコードで package std を宣言し、その中に変数 extra を加えようとする。:expected_stderr_regex: が package std の行（18 行）か宣言を加える行（19 行）のエラーを照合する。設計にはほかに空のモジュール t しか無い。 区別: 組込みパッケージ std に利用者の宣言を加えられる（あるいは利用者の std で置き換えられる）実装はこの設計を受理し『受理された』で失敗する。規則は利用者による std への宣言の追加を禁じるもので、どちらの行で報告しても同じ違反の診断として照合される。",
-          "reviewed_on": "2026-11-20",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "b96f1f3abcb2a32095fcf5d3f73f87748d176f0a4f26de490bcc38fe7068e44f",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "ec670c201e56c7ef23734a1298496d1b1100d9c4251c4032724a99ea7854f39d",
           "evidence": [
             {
               "file": "tests/ch26/test_illegal_std_package_declaration.sv",

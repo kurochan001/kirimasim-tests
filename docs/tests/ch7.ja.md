@@ -19,8 +19,8 @@
 | [`test_illegal_rand_member_in_packed_struct`](../../tests/ch7/test_illegal_rand_member_in_packed_struct.sv) |packed構造のメンバは rand 限定符を持つことができません。 unpacked構造のメンバだけが持つことができる限定符です。| 7.2 |規格のみ|規格違反の設計|
 | [`test_illegal_rand_member_in_union`](../../tests/ch7/test_illegal_rand_member_in_union.sv) |組合のメンバは rand を持つことができません unpacked 構造のメンバだけが持つことができる| 7.2 |規格のみ|規格違反の設計|
 | [`test_illegal_struct_c_style_tag`](../../tests/ch7/test_illegal_struct_c_style_tag.sv) |構造宣言は開括弧の前に C スタイルの構造タグを持たない| 7.2 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_illegal_union_packed_dimension_without_qualifier`](../../tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv) |次元が packed の共用体は packed またはソフトを宣言しなければなりません| 7.2 6.8 |規格のみ|規格違反の設計|
-| [`test_illegal_unpacked_struct_packed_dimension`](../../tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv) |次元が packed の構造は packed で宣言される必要があります| 7.2 6.8 |規格のみ|規格違反の設計|
+| [`test_illegal_union_packed_dimension_without_qualifier`](../../tests/ch7/test_illegal_union_packed_dimension_without_qualifier.sv) |次元が packed の共用体は packed またはソフトを宣言しなければなりません| 7.2 6.8 | Verilator 5.054 |規格違反の設計|
+| [`test_illegal_unpacked_struct_packed_dimension`](../../tests/ch7/test_illegal_unpacked_struct_packed_dimension.sv) |次元が packed の構造は packed で宣言される必要があります| 7.2 6.8 | Verilator 5.054 |規格違反の設計|
 | [`test_illegal_void_member_in_struct`](../../tests/ch7/test_illegal_void_member_in_struct.sv) |構造メンバは タイプvoidを持つことができない。 これは タグ付けされた組合のメンバにのみ合法なのだ。| 7.2 |規格のみ|規格違反の設計|
 | [`test_illegal_void_member_in_untagged_union`](../../tests/ch7/test_illegal_void_member_in_untagged_union.sv) |タイプvoidの組合員は タグ付けされた組合のみで合法です| 7.2 |規格のみ|規格違反の設計|
 | [`test_member_access`](../../tests/ch7/test_member_access.sv) |メンバアクセスのテスト| 7.2 7.4 | Icarus Verilog 13.0 ||

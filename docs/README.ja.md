@@ -27,6 +27,9 @@
 | 資料 | 日本語 | English |
 | --- | --- | --- |
 | kirimasim-tests | [日本語](../README.ja.md) | [English](../README.md) |
+| kirimasim-tests の AI 開発方針 | [日本語](../AI_POLICY.ja.md) | [English](../AI_POLICY.md) |
+| 変更の提案 (kirimasim-tests) | [日本語](../CONTRIBUTING.ja.md) | [English](../CONTRIBUTING.md) |
+| コーディングエージェント向けの手順 (kirimasim-tests) | [日本語](../AGENTS.ja.md) | [English](../AGENTS.md) |
 | OpenCode への引き継ぎ | [日本語](../HANDOFF.ja.md) | [English](../HANDOFF.md) |
 | Claude Code への引き継ぎ | [日本語](../CLAUDE-HANDOFF.ja.md) | [English](../CLAUDE-HANDOFF.md) |
 | Codex への引き継ぎ | [日本語](../CODEX-HANDOFF.ja.md) | [English](../CODEX-HANDOFF.md) |
@@ -205,3 +208,4 @@
 | 生成テストの仕分けの案（2026-11-20） | [日本語](generator-classification-20261120.md) | [English](generator-classification-20261120.en.md) |
 | リポジトリのレビュー（2026-11-21） | [日本語](repo-review-20261121.md) | [English](repo-review-20261121.en.md) |
 | 2026年12月16日のテスト見直し | [日本語](portable-fixtures-20261216.md) | [English](portable-fixtures-20261216.en.md) |
+| 規格違反テストの拒否理由と対照（2026年12月30日） | [日本語](verilator-rejection-review-20261230.ja.md) | [English](verilator-rejection-review-20261230.md) |

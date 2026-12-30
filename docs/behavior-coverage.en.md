@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.01%, and execution coverage across all environments is 92.17%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.22%, and execution coverage across all environments is 92.38%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11366/12332 ( 92.17% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11392/12332 ( 92.38% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -125,8 +125,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transition-coverage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.599886+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 execution checked; 566 entries refer to older inputs.
-- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 execution checked; 23 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 execution checked; 591 entries refer to older inputs.
+- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 execution checked; 50 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -135,7 +135,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9813/12332 execution checked; 220 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9813/12332 execution checked; 247 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 9/12332 execution checked; 10 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 14/12332 execution checked; 5 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 14/12332 execution checked; 5 entries refer to older inputs.
@@ -291,16 +291,16 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 execution checked; 19 entries refer to older inputs.
-- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 execution checked; 19 entries refer to older inputs.
+- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 execution checked; 46 entries refer to older inputs.
+- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 execution checked; 46 entries refer to older inputs.
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-features-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.756854+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `optional-headers-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.758013+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.937204+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 execution checked; 15 entries refer to older inputs.
-- `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 execution checked; 16 entries refer to older inputs.
+- `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 execution checked; 1 entries refer to older inputs.
 - `package-imports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T11:19:38.381360+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -333,6 +333,14 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T05:26:27.920088+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T05:26:28.655477+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-icarus14-3d9bdcc7.json`: `Icarus Verilog version 14.0 (devel) (3d9bdcc)` / `2026-12-30T05:26:30.538570+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-30T05:26:28.265867+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T05:26:29.378541+00:00` / 26/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T05:26:30.080482+00:00` / 26/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-verilator5.055-cc0cb5ce-seed1.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T05:26:31.144720+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `rejection-review-20261230-verilator5.055-cc0cb5ce-seed73.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T05:26:31.790867+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `reproducible-20261230-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:27:58.958429+00:00` / 2677/12332 execution checked; 0 entries refer to older inputs.
 - `reproducible-20261230-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:29:25.335963+00:00` / 2677/12332 execution checked; 0 entries refer to older inputs.
 - `reproducible-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:00.544167+00:00` / 77/12332 execution checked; 0 entries refer to older inputs.
@@ -9839,7 +9847,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.8-EXTRACT-PACKED-STRUCT-DIMENSION
 
-`6.8` / `error` / Test mapped; execution unconfirmed
+`6.8` / `error` / Execution confirmed
 
 Using packed dimensions with an inline struct/union type requires the packed keyword.
 
@@ -15885,7 +15893,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.2-EXTRACT-STRUCT-DIMENSION-PACKED
 
-`7.2` / `error` / Test mapped; execution unconfirmed
+`7.2` / `error` / Execution confirmed
 
 A structure with a following packed dimension must include packed.
 
@@ -15921,7 +15929,7 @@ Normative role: `definition`.
 
 ### SV2023-7.2-EXTRACT-UNION-DIMENSION-QUALIFIER
 
-`7.2` / `error` / Test mapped; execution unconfirmed
+`7.2` / `error` / Execution confirmed
 
 A union with a following packed dimension must include soft or packed or both.
 
@@ -22747,7 +22755,7 @@ Normative role: `definition`.
 
 ### SV2023-8.26.2-EXTRACT-INHERITED-NONVIRTUAL-INSUFFICIENT
 
-`8.26.2` / `error` / Test mapped; execution unconfirmed
+`8.26.2` / `error` / Execution confirmed
 
 An inherited nonvirtual method does not fulfill an interface method implementation requirement.
 
@@ -31780,7 +31788,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.4.11-EXTRACT-OTHER-EQUIVALENT-TYPES
 
-`11.4.11` / `error` / Test mapped; execution unconfirmed
+`11.4.11` / `error` / Execution confirmed
 
 For other conditional operand categories not handled by prior rules, both branch types must be equivalent.
 
@@ -32073,7 +32081,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.4.13-EXTRACT-INSIDE-SINGULAR-LHS
 
-`11.4.13` / `error` / Test mapped; execution unconfirmed
+`11.4.13` / `error` / Execution confirmed
 
 The inside left operand must be singular.
 
@@ -40151,7 +40159,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.6-EXTRACT-RESULT-TYPE
 
-`16.6` / `error` / Test mapped; execution unconfirmed
+`16.6` / `error` / Execution confirmed
 
 The overall expression shall have a result type cast-compatible with an integral type; its subexpressions need not.
 
@@ -41041,7 +41049,7 @@ Normative role: `definition`.
 
 ### SV2023-16.9.2-EXTRACT-COUNT-BOUNDS
 
-`16.9.2` / `error` / Test mapped; execution unconfirmed
+`16.9.2` / `error` / Execution confirmed
 
 Repetition exact counts and lower bounds shall be nonnegative integer constant expressions; upper bounds shall be such constants or $ for finite but unbounded repetition.
 
@@ -41388,7 +41396,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.9.3-EXTRACT-PAST-COUNT
 
-`16.9.3` / `error` / Test mapped; execution unconfirmed
+`16.9.3` / `error` / Execution confirmed
 
 The $past tick count shall be an elaboration-time constant at least 1 and defaults to 1.
 
@@ -42524,7 +42532,7 @@ Normative role: `definition`.
 
 ### SV2023-16.12-EXTRACT-FLATTEN-NONRECURSIVE
 
-`16.12` / `error` / Test mapped; execution unconfirmed
+`16.12` / `error` / Execution confirmed
 
 A nonrecursive property instance follows the F.4.1 flattened property after name resolution and actual substitution; illegal rewriting makes the instance an error.
 
@@ -43234,7 +43242,7 @@ Normative role: `definition`.
 
 ### SV2023-16.12.11-EXTRACT-ALWAYS-BOUNDS
 
-`16.12.11` / `error` / Test mapped; execution unconfirmed
+`16.12.11` / `error` / Execution confirmed
 
 Always range bounds shall be nonnegative integer constant expressions, with upper \>= lower when finite; $ means a finite but unbounded maximum where allowed.
 
@@ -47293,7 +47301,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.4-EXTRACT-SINGULAR-TYPES
 
-`18.4` / `error` / Test mapped; execution unconfirmed
+`18.4` / `error` / Execution confirmed
 
 The solver supports singular integral and real random variables, but real variables shall not be randc.
 
@@ -47499,7 +47507,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5-EXTRACT-NO-SIDE-EFFECT-OPS
 
-`18.5` / `error` / Test mapped; execution unconfirmed
+`18.5` / `error` / Execution confirmed
 
 Side-effect operators such as ++ and -- shall not occur in constraint expressions.
 
@@ -48162,7 +48170,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.7.1-EXTRACT-LOOP-COUNT-NAMES
 
-`18.5.7.1` / `error` / Test mapped; execution unconfirmed
+`18.5.7.1` / `error` / Execution confirmed
 
 The loop-variable count shall not exceed array dimensions and no loop variable may have the same identifier as the array.
 
@@ -51065,7 +51073,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.4-EXTRACT-CONSTRUCTOR-ONLY
 
-`19.4` / `error` / Test mapped; execution unconfirmed
+`19.4` / `error` / Execution confirmed
 
 An embedded covergroup instance variable may be assigned new only in its parent class constructor; without that assignment it is uncreated and collects no data.
 
@@ -51249,7 +51257,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5-EXTRACT-COVERPOINT-DOMAIN
 
-`19.5` / `error` / Test mapped; execution unconfirmed
+`19.5` / `error` / Execution confirmed
 
 Coverpoints cover integral or real expressions; real-expression coverage permits only sampled value bins and their crosses, not transition bins.
 
@@ -51445,7 +51453,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5-EXTRACT-REAL-EXPLICIT-BINS
 
-`19.5` / `error` / Test mapped; execution unconfirmed
+`19.5` / `error` / Execution confirmed
 
 Real coverpoints shall have at least one explicit bins construct and receive no automatic bins.
 
@@ -51664,7 +51672,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5.1.1-EXTRACT-SELF-POINT-RANGE
 
-`19.5.1.1` / `error` / Test mapped; execution unconfirmed
+`19.5.1.1` / `error` / Execution confirmed
 
 The containing coverpoint name may replace a range list to denote all its values; another coverpoint name is prohibited.
 
@@ -51688,7 +51696,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-FILTER
 
-`19.5.1.1` / `error` / Test mapped; execution unconfirmed
+`19.5.1.1` / `error` / Execution confirmed
 
 A bin with clause includes only candidate values making its expression true; item denotes a candidate of the coverpoint type. with is illegal for real bins.
 
@@ -51884,7 +51892,7 @@ Normative role: `definition`.
 
 ### SV2023-19.5.2-EXTRACT-TRANSITION-INTEGRAL
 
-`19.5.2` / `error` / Test mapped; execution unconfirmed
+`19.5.2` / `error` / Execution confirmed
 
 Transition bins shall use integral values; real transitions are prohibited.
 
@@ -52489,7 +52497,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.6.1.2-EXTRACT-MATCHES-POSITIVE
 
-`19.6.1.2` / `error` / Test mapped; execution unconfirmed
+`19.6.1.2` / `error` / Execution confirmed
 
 The integer_covergroup_expression of a matches clause shall evaluate to a positive integer or $; a constant value of zero or less is an error.
 
@@ -52502,7 +52510,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.6.1.2-EXTRACT-SELF-CROSS
 
-`19.6.1.2` / `error` / Test mapped; execution unconfirmed
+`19.6.1.2` / `error` / Execution confirmed
 
 The enclosing cross identifier denotes all possible bin tuples; another cross identifier is prohibited in this selection.
 
@@ -53241,7 +53249,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.7.1-EXTRACT-NO-PER-INSTANCE-TYPE-VALUES
 
-`19.7.1` / `error` / Test mapped; execution unconfirmed
+`19.7.1` / `error` / Execution confirmed
 
 Different group instances shall not initialize different type option values; declaration initializers must be constant expressions.
 
@@ -60496,7 +60504,7 @@ Normative role: `definition`.
 
 ### SV2023-21.4.1-EXTRACT-ASSOCIATIVE-LOAD
 
-`21.4.1` / `error` / Test mapped; execution unconfirmed
+`21.4.1` / `error` / Execution confirmed
 
 Associative memory indices shall be integral; a loaded new address creates its element, and enum index addresses use their associated numeric values.
 
@@ -60677,7 +60685,7 @@ Normative role: `mandatory`.
 
 ### SV2023-21.5.3-EXTRACT-ASSOCIATIVE-ADDRESSES
 
-`21.5.3` / `error` / Test mapped; execution unconfirmed
+`21.5.3` / `error` / Execution confirmed
 
 Associative memory writes shall emit @ address words and require integral index types.
 
@@ -73094,7 +73102,7 @@ Normative role: `mandatory`.
 
 ### SV2023-26.7-EXTRACT-BUILTIN-PACKAGE-CLOSED
 
-`26.7` / `error` / Test mapped; execution unconfirmed
+`26.7` / `error` / Execution confirmed
 
 The built-in package may contain system types, variables and subroutines; users cannot add declarations to it.
 

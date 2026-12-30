@@ -55398,9 +55398,9 @@
     },
     {
       "test": "tests/ch19/test_illegal_cg_matches_zero.sv",
-      "inputs_sha256": "818948a8f7a4a9ce4914c25af56173d7e0bd55a9bb544a0d61c03eae8b785aa9",
-      "reviewed_on": "2026-10-27",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "a1024156a97d5eee2611b42b2917e1060740ee456df60c375a43fff5aa0d1d54",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {

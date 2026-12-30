@@ -13,8 +13,8 @@
 ## 全規格の要求台帳に対する暫定値
 
 - 要求カバレッジ（テスト設計）: **99.96%** (12327/12332)。
-- Icarus Verilog・Verilator・SymbiYosysによる実行確認率は **55.01%** (6784/12332)です。いずれかのツールで確認した要求を重複なく数えます。うちシミュレータで確認した要求は6491行、formalだけで確認した要求は293行です。
-- 全環境での実行確認率は **92.17%** (11366/12332)です。うちシミュレータで確認した要求は11073行、formalだけで確認した要求は293行です。
+- Icarus Verilog・Verilator・SymbiYosysによる実行確認率は **55.22%** (6810/12332)です。いずれかのツールで確認した要求を重複なく数えます。うちシミュレータで確認した要求は6517行、formalだけで確認した要求は293行です。
+- 全環境での実行確認率は **92.38%** (11392/12332)です。うちシミュレータで確認した要求は11099行、formalだけで確認した要求は293行です。
 - 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。
 - 登録単位は要求の出現箇所・条件・初期の観測ケースであり、意味の重複整理前の暫定値です。 全プログラム・全入力の組み合わせを試した割合や、単一シミュレータの規格適合率ではありません。
 
@@ -41,8 +41,8 @@
 
 ## 残件
 
-- 現行入力に対応するパス結果の記録あり: 11366 行。
-- 対応済み・パス結果の記録なし: 961 行。
+- 現行入力に対応するパス結果の記録あり: 11392 行。
+- 対応済み・パス結果の記録なし: 935 行。
 - テスト対応未確認（解釈保留以外）: 0 行。
 - 解釈保留: 5 行。
 
@@ -147,8 +147,8 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T00:24:25.210824+00:00` / `fourstate-boundaries-20261119d-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build 43e935ee35f2`: 1/12332 (0.01%)。 計測元: `2026-12-30T02:33:44.599886+00:00` / `fsm-transition-coverage-20261230-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T04:05:33.735254+00:00` / `fsm-transitions-and-selects-20261125-icarus13.json`。 失敗 0、既知不一致 1、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 3075/12332 (24.94%)。 計測元: `2026-11-11T16:51:00.391888+00:00` / `full-20261112-icarus13.json`。 失敗 0、既知不一致 7191、未対応 0、未実行 1455、古い証跡 425、規格違反テストの判定根拠が未承認 181 行。
-- `kirimasim` / `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503`: 9745/12332 (79.02%)。 計測元: `2026-12-29T22:10:42.426878+00:00` / `full-20261230-kirimasim-b6266ce0.json`。 失敗 124、既知不一致 1、未対応 116、未実行 767、古い証跡 21、規格違反テストの判定根拠が未承認 1553 行。
+- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 3075/12332 (24.94%)。 計測元: `2026-11-11T16:51:00.391888+00:00` / `full-20261112-icarus13.json`。 失敗 0、既知不一致 7179、未対応 0、未実行 1455、古い証跡 449、規格違反テストの判定根拠が未承認 169 行。
+- `kirimasim` / `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503`: 9745/12332 (79.02%)。 計測元: `2026-12-29T22:10:42.426878+00:00` / `full-20261230-kirimasim-b6266ce0.json`。 失敗 124、既知不一致 1、未対応 116、未実行 767、古い証跡 46、規格違反テストの判定根拠が未承認 1528 行。
 - `ghost` / `private build d6a13b60e2a3`: 1/12332 (0.01%)。 計測元: `2026-12-03T23:12:25.931178+00:00` / `ghost-class-stream-cycle-refreshed-20261204.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 3/12332 (0.02%)。 計測元: `2026-12-03T23:11:26.761502+00:00` / `ghost-dpi-function-ack-refreshed-20261204.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12324、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 4/12332 (0.03%)。 計測元: `2026-12-03T23:11:28.776138+00:00` / `ghost-dpi-object-loading-refreshed-20261204.json`。 失敗 10、既知不一致 0、未対応 0、未実行 12313、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -157,7 +157,7 @@
 - `ghost` / `private build d6a13b60e2a3`: 1/12332 (0.01%)。 計測元: `2026-12-03T23:03:40.285211+00:00` / `ghost-finish-paired-control-20261204.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 24/12332 (0.19%)。 計測元: `2026-12-03T23:11:27.876504+00:00` / `ghost-language-latitude-refreshed-20261204.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12303、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 1/12332 (0.01%)。 計測元: `2026-12-03T23:12:25.427329+00:00` / `ghost-library-cells-refreshed-20261204.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
-- `ghost` / `private build d6a13b60e2a3`: 9813/12332 (79.57%)。 計測元: `2026-12-03T23:08:12.590153+00:00` / `ghost-mapped-witnesses-negative-timing-20261204.json`。 失敗 1、既知不一致 0、未対応 1、未実行 773、古い証跡 191、規格違反テストの判定根拠が未承認 1548 行。
+- `ghost` / `private build d6a13b60e2a3`: 9813/12332 (79.57%)。 計測元: `2026-12-03T23:08:12.590153+00:00` / `ghost-mapped-witnesses-negative-timing-20261204.json`。 失敗 1、既知不一致 0、未対応 1、未実行 773、古い証跡 216、規格違反テストの判定根拠が未承認 1523 行。
 - `ghost` / `private build d6a13b60e2a3`: 9/12332 (0.07%)。 計測元: `2026-12-03T23:05:32.554567+00:00` / `ghost-negative-timing-qualified-20261204.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12309、古い証跡 9、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 14/12332 (0.11%)。 計測元: `2026-12-12T20:58:00.847033+00:00` / `ghost-negative-timing-qualified-20261212.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12309、古い証跡 4、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build d6a13b60e2a3`: 14/12332 (0.11%)。 計測元: `2026-12-13T00:36:53.883953+00:00` / `ghost-negative-timing-qualified-20261213.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12309、古い証跡 4、規格違反テストの判定根拠が未承認 0 行。
@@ -313,16 +313,16 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T03:05:52.617864+00:00` / `negative-power-controls-20261119l-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build f0160ea38840`: 1/12332 (0.01%)。 計測元: `2026-12-15T15:21:01.325345+00:00` / `negative-timing-categories-20261216-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T00:47:54.639595+00:00` / `negative-timing-oracles-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12322、古い証跡 5、規格違反テストの判定根拠が未承認 0 行。
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)`: 2824/12332 (22.90%)。 計測元: `2026-12-30T01:14:32.377326+00:00` / `nightly-52649079950-icarus.json`。 失敗 22、既知不一致 7534、未対応 0、未実行 765、古い証跡 17、規格違反テストの判定根拠が未承認 1165 行。
-- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 3932/12332 (31.88%)。 計測元: `2026-12-30T01:47:02.063064+00:00` / `nightly-52649079950-verilator.json`。 失敗 14、既知不一致 6547、未対応 0、未実行 765、古い証跡 16、規格違反テストの判定根拠が未承認 1053 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)`: 2824/12332 (22.90%)。 計測元: `2026-12-30T01:14:32.377326+00:00` / `nightly-52649079950-icarus.json`。 失敗 22、既知不一致 7522、未対応 0、未実行 765、古い証跡 42、規格違反テストの判定根拠が未承認 1152 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 3932/12332 (31.88%)。 計測元: `2026-12-30T01:47:02.063064+00:00` / `nightly-52649079950-verilator.json`。 失敗 14、既知不一致 6547、未対応 0、未実行 765、古い証跡 41、規格違反テストの判定根拠が未承認 1028 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-12-30T02:26:28.202942+00:00` / `null-instance-access-20261230-verilator5.054.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 1 行。
 - `ghost` / `private build 43e935ee35f2`: 1/12332 (0.01%)。 計測元: `2026-12-30T02:33:44.756854+00:00` / `optional-features-20261230-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build 43e935ee35f2`: 2/12332 (0.02%)。 計測元: `2026-12-30T02:33:44.758013+00:00` / `optional-headers-20261230-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T03:42:53.252911+00:00` / `optional-lexical-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `ghost` / `private build 43e935ee35f2`: 2/12332 (0.02%)。 計測元: `2026-12-30T02:33:37.937204+00:00` / `optional-lexical-20261230-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-11T22:25:00.780016+00:00` / `oracle-tokens-2-20261112-icarus13.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12318、古い証跡 1、規格違反テストの判定根拠が未承認 5 行。
-- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 4/12332 (0.03%)。 計測元: `2026-11-11T19:14:33.552454+00:00` / `oracle-tokens-20261112-icarus13.json`。 失敗 0、既知不一致 31、未対応 0、未実行 12136、古い証跡 6、規格違反テストの判定根拠が未承認 150 行。
-- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 1/12332 (0.01%)。 計測元: `2026-11-11T23:13:00.161260+00:00` / `oracle-tokens-3-20261112-icarus13.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12319、古い証跡 0、規格違反テストの判定根拠が未承認 4 行。
+- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 4/12332 (0.03%)。 計測元: `2026-11-11T19:14:33.552454+00:00` / `oracle-tokens-20261112-icarus13.json`。 失敗 0、既知不一致 31、未対応 0、未実行 12136、古い証跡 7、規格違反テストの判定根拠が未承認 149 行。
+- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 1/12332 (0.01%)。 計測元: `2026-11-11T23:13:00.161260+00:00` / `oracle-tokens-3-20261112-icarus13.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12319、古い証跡 1、規格違反テストの判定根拠が未承認 3 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 2/12332 (0.02%)。 計測元: `2026-11-23T11:19:38.381360+00:00` / `package-imports-20261123-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12325、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-18T23:25:07.469975+00:00` / `packed-lanes-20261119b-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T06:26:59.765398+00:00` / `packed-read-controls-20261119w-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -355,6 +355,14 @@
 - `ghost` / `private build f0160ea38840`: 0/12332 (0.00%)。 計測元: `2026-12-15T20:56:08.787985+00:00` / `recrem-boundary-20261216-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-12-15T20:59:57.040420+00:00` / `recrem-boundary-20261216-icarus.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0-dirty)`: 1/12332 (0.01%)。 計測元: `2026-11-30T13:13:24.480860+00:00` / `regex-order-callback-relations-20261130-icarus13.json`。 失敗 0、既知不一致 2、未対応 0、未実行 12324、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
+- `ghost` / `private build 43e935ee35f2`: 0/12332 (0.00%)。 計測元: `2026-12-30T05:26:27.920088+00:00` / `rejection-review-20261230-ghost.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 26 行。
+- `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-12-30T05:26:28.655477+00:00` / `rejection-review-20261230-icarus13.json`。 失敗 0、既知不一致 12、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 14 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (3d9bdcc)`: 0/12332 (0.00%)。 計測元: `2026-12-30T05:26:30.538570+00:00` / `rejection-review-20261230-icarus14-3d9bdcc7.json`。 失敗 0、既知不一致 12、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 14 行。
+- `kirimasim` / `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503`: 0/12332 (0.00%)。 計測元: `2026-12-30T05:26:28.265867+00:00` / `rejection-review-20261230-kirimasim-b6266ce0.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 26 行。
+- `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 26/12332 (0.21%)。 計測元: `2026-12-30T05:26:29.378541+00:00` / `rejection-review-20261230-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
+- `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 26/12332 (0.21%)。 計測元: `2026-12-30T05:26:30.080482+00:00` / `rejection-review-20261230-verilator5.054-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 0/12332 (0.00%)。 計測元: `2026-12-30T05:26:31.144720+00:00` / `rejection-review-20261230-verilator5.055-cc0cb5ce-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 26 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 0/12332 (0.00%)。 計測元: `2026-12-30T05:26:31.790867+00:00` / `rejection-review-20261230-verilator5.055-cc0cb5ce-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12301、古い証跡 0、規格違反テストの判定根拠が未承認 26 行。
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052`: 2677/12332 (21.71%)。 計測元: `2026-12-30T02:27:58.958429+00:00` / `reproducible-20261230-verilator5.052-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 9650、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.052 2026-09-05 rev v5.052`: 2677/12332 (21.71%)。 計測元: `2026-12-30T02:29:25.335963+00:00` / `reproducible-20261230-verilator5.052-seed73.json`。 失敗 0、既知不一致 0、未対応 0、未実行 9650、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 77/12332 (0.62%)。 計測元: `2026-12-30T02:26:00.544167+00:00` / `reproducible-20261230-verilator5.054-seed1.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12250、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -497,27 +505,27 @@
 - 3 Design and verification building blocks: テスト対応 146/146 (100.00%)、実行確認 141/146 (96.58%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 132/146 (90.41%)、解釈保留 0 行。
 - 4 Scheduling semantics: テスト対応 107/107 (100.00%)、実行確認 93/107 (86.92%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 65/107 (60.75%)、解釈保留 0 行。
 - 5 Lexical conventions: テスト対応 155/155 (100.00%)、実行確認 151/155 (97.42%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 140/155 (90.32%)、解釈保留 0 行。
-- 6 Data types: テスト対応 720/720 (100.00%)、実行確認 661/720 (91.81%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 539/720 (74.86%)、解釈保留 0 行。
-- 7 Aggregate data types: テスト対応 347/347 (100.00%)、実行確認 307/347 (88.47%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 227/347 (65.42%)、解釈保留 0 行。
-- 8 Classes: テスト対応 255/255 (100.00%)、実行確認 195/255 (76.47%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 158/255 (61.96%)、解釈保留 0 行。
+- 6 Data types: テスト対応 720/720 (100.00%)、実行確認 662/720 (91.94%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 540/720 (75.00%)、解釈保留 0 行。
+- 7 Aggregate data types: テスト対応 347/347 (100.00%)、実行確認 309/347 (89.05%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 229/347 (65.99%)、解釈保留 0 行。
+- 8 Classes: テスト対応 255/255 (100.00%)、実行確認 196/255 (76.86%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 159/255 (62.35%)、解釈保留 0 行。
 - 9 Processes: テスト対応 192/192 (100.00%)、実行確認 182/192 (94.79%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 131/192 (68.23%)、解釈保留 0 行。
 - 10 Assignment statements: テスト対応 156/156 (100.00%)、実行確認 135/156 (86.54%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 93/156 (59.62%)、解釈保留 0 行。
-- 11 Operators and expressions: テスト対応 459/459 (100.00%)、実行確認 440/459 (95.86%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 378/459 (82.35%)、解釈保留 0 行。
+- 11 Operators and expressions: テスト対応 459/459 (100.00%)、実行確認 442/459 (96.30%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 380/459 (82.79%)、解釈保留 0 行。
 - 12 Procedural programming statements: テスト対応 115/115 (100.00%)、実行確認 106/115 (92.17%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 66/115 (57.39%)、解釈保留 0 行。
 - 13 Tasks and functions (subroutines): テスト対応 124/124 (100.00%)、実行確認 103/124 (83.06%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 87/124 (70.16%)、解釈保留 0 行。
 - 14 Clocking blocks: テスト対応 87/87 (100.00%)、実行確認 79/87 (90.80%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 64/87 (73.56%)、解釈保留 0 行。
 - 15 Interprocess synchronization and communication: テスト対応 88/88 (100.00%)、実行確認 80/88 (90.91%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 49/88 (55.68%)、解釈保留 0 行。
-- 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 455/557 (81.69%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 126/557 (22.62%)、解釈保留 0 行。
+- 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 460/557 (82.59%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 131/557 (23.52%)、解釈保留 0 行。
 - 17 Checkers: テスト対応 81/81 (100.00%)、実行確認 55/81 (67.90%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 14/81 (17.28%)、解釈保留 0 行。
-- 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 279/323 (86.38%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 158/323 (48.92%)、解釈保留 0 行。
-- 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 226/276 (81.88%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 45/276 (16.30%)、解釈保留 0 行。
+- 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 282/323 (87.31%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 161/323 (49.85%)、解釈保留 0 行。
+- 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 235/276 (85.14%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 54/276 (19.57%)、解釈保留 0 行。
 - 20 Utility system tasks and system functions: テスト対応 320/320 (100.00%)、実行確認 306/320 (95.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 140/320 (43.75%)、解釈保留 0 行。
-- 21 Input/output system tasks and system functions: テスト対応 383/383 (100.00%)、実行確認 368/383 (96.08%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 235/383 (61.36%)、解釈保留 0 行。
+- 21 Input/output system tasks and system functions: テスト対応 383/383 (100.00%)、実行確認 370/383 (96.61%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 237/383 (61.88%)、解釈保留 0 行。
 - 22 Compiler directives: テスト対応 363/363 (100.00%)、実行確認 353/363 (97.25%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 350/363 (96.42%)、解釈保留 0 行。
 - 23 Modules and hierarchy: テスト対応 260/260 (100.00%)、実行確認 231/260 (88.85%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 140/260 (53.85%)、解釈保留 0 行。
 - 24 Programs: テスト対応 29/29 (100.00%)、実行確認 25/29 (86.21%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 9/29 (31.03%)、解釈保留 0 行。
 - 25 Interfaces: テスト対応 63/63 (100.00%)、実行確認 41/63 (65.08%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 30/63 (47.62%)、解釈保留 0 行。
-- 26 Packages: テスト対応 44/44 (100.00%)、実行確認 39/44 (88.64%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 37/44 (84.09%)、解釈保留 0 行。
+- 26 Packages: テスト対応 44/44 (100.00%)、実行確認 40/44 (90.91%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 38/44 (86.36%)、解釈保留 0 行。
 - 27 Generate constructs: テスト対応 32/32 (100.00%)、実行確認 28/32 (87.50%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 26/32 (81.25%)、解釈保留 0 行。
 - 28 Gate-level and switch-level modeling: テスト対応 384/384 (100.00%)、実行確認 381/384 (99.22%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 355/384 (92.45%)、解釈保留 0 行。
 - 29 User-defined primitives: テスト対応 52/52 (100.00%)、実行確認 44/52 (84.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 40/52 (76.92%)、解釈保留 0 行。
