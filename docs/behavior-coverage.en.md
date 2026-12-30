@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.01%, and execution coverage across all environments is 92.09%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.01%, and execution coverage across all environments is 92.17%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11356/12332 ( 92.09% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11366/12332 ( 92.17% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -100,6 +100,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `dpi-disabled-values-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:41.205761+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-foreign-preconditions-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.877419+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-loading-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:31:25.755646+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-loading-retry-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T05:07:51.191717+00:00` / 14/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-native-struct-layout-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:39.234885+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-output-initial-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:58.360897+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `dpi-packed-storage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:27.986678+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -140875,7 +140876,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.2-EXTRACT-MULTIPLE-METHODS
 
-`J.2` / `normal` / Test mapped; execution unconfirmed
+`J.2` / `normal` / Execution confirmed
 
 Inclusion facilities support both self-contained bootstrap-file use and user/project selections through tool switches.
 
@@ -140914,7 +140915,7 @@ Normative role: `definition`.
 
 ### SV2023-J.3-EXTRACT-ROOT
 
-`J.3` / `normal` / Test mapped; execution unconfirmed
+`J.3` / `normal` / Execution confirmed
 
 Relative inclusion paths are prefixed by selected root directory; absent a prior root selection,current working directory is default. -sv_root is recommended switch spelling.
 
@@ -140927,7 +140928,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4-EXTRACT-BOOTSTRAP
 
-`J.4` / `normal` / Test mapped; execution unconfirmed
+`J.4` / `normal` / Execution confirmed
 
 Support specifying bootstrap-file location, repeatable for multiple files; -sv_liblist is recommended spelling.
 
@@ -140940,7 +140941,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4-EXTRACT-DIRECT
 
-`J.4` / `normal` / Test mapped; execution unconfirmed
+`J.4` / `normal` / Execution confirmed
 
 Support specifying shared-library path without platform extension,appending proper extension automatically; selection repeatable for multiple libraries; -sv_lib is recommended spelling.
 
@@ -140992,7 +140993,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4-EXTRACT-MIX
 
-`J.4` / `normal` / Test mapped; execution unconfirmed
+`J.4` / `normal` / Execution confirmed
 
 Both selection methods must be concurrently available and freely mixable; absolute and root-prefixed relative paths allowed.
 
@@ -141005,7 +141006,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4-EXTRACT-ORDER
 
-`J.4` / `normal` / Test mapped; execution unconfirmed
+`J.4` / `normal` / Execution confirmed
 
 Load all bootstrap entries in specification/line order first,then direct-library selections in occurrence order; load any library only once.
 
@@ -141018,7 +141019,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4-EXTRACT-PRECEDENCE
 
-`J.4` / `normal` / Test mapped; execution unconfirmed
+`J.4` / `normal` / Execution confirmed
 
 Duplicate identical files selected through bootstrap override direct-library selection,including easily identifiable aliases such as inode-equal paths.
 
@@ -141044,7 +141045,7 @@ Normative role: `definition`.
 
 ### SV2023-J.4.1-EXTRACT-COMMENTS
 
-`J.4.1` / `normal` / Test mapped; execution unconfirmed
+`J.4.1` / `normal` / Execution confirmed
 
 Arbitrary comment lines may appear between entries; first nonblank character # starts comment terminated by newline.
 
@@ -141057,7 +141058,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4.1-EXTRACT-ENTRIES
 
-`J.4.1` / `normal` / Test mapped; execution unconfirmed
+`J.4.1` / `normal` / Execution confirmed
 
 Each following library-entry line contains exactly one path without platform extension,with at least one leading blank and arbitrary surrounding blanks; zero or more entries permitted.
 
@@ -141070,7 +141071,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4.1-EXTRACT-MAGIC
 
-`J.4.1` / `normal` / Test mapped; execution unconfirmed
+`J.4.1` / `normal` / Execution confirmed
 
 Bootstrap first line contains #!SV_LIBRARIES.
 

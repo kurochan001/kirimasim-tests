@@ -14,7 +14,7 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 - Requirement coverage (test design): 99.96% ( 12327/12332 ).
 - Execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.01% (6784/12332). Each requirement counts once if any of these tools confirms it. Of these, 6491 rows are confirmed by a simulator and 293 rows by formal checks alone.
-- Execution coverage across all environments is 92.09% (11356/12332). Of these, 11063 rows are confirmed by a simulator and 293 rows by formal checks alone.
+- Execution coverage across all environments is 92.17% (11366/12332). Of these, 11073 rows are confirmed by a simulator and 293 rows by formal checks alone.
 - The denominator includes pending interpretations and items without test mappings. Requirements for unimplemented or unsupported features remain in the denominator.
 - Entries represent occurrences, conditions, and initial observations. The figures remain provisional until semantic duplicates are reviewed. This is neither the fraction of all program/input combinations tested nor a single simulator's standard conformance rate.
 
@@ -41,8 +41,8 @@ The denominator counts requirement-ledger rows, not test files. See [Design, exe
 
 ## Remaining work
 
-- Passing result recorded for the current inputs: 11356 rows.
-- Mapped, but no passing result recorded: 971 rows.
+- Passing result recorded for the current inputs: 11366 rows.
+- Mapped, but no passing result recorded: 961 rows.
 - No confirmed test mapping (other than interpretations on hold): 0 rows.
 - Interpretation on hold: 5 rows.
 
@@ -122,6 +122,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - `ghost` / `private build 43e935ee35f2` : 0/12332 ( 0.00% ). Measurement source: `2026-12-30T02:33:41.205761+00:00` / `dpi-disabled-values-20261230-ghost.json`. Fail 1, known mismatch 0, unsupported 0, not run 12326, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 1/12332 ( 0.01% ). Measurement source: `2026-12-30T02:27:01.877419+00:00` / `dpi-foreign-preconditions-20261230-verilator5.054.json`. Fail 0, known mismatch 0, unsupported 0, not run 12326, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
 - `ghost` / `private build 43e935ee35f2` : 0/12332 ( 0.00% ). Measurement source: `2026-12-30T04:31:25.755646+00:00` / `dpi-loading-20261230-ghost.json`. Fail 14, known mismatch 0, unsupported 0, not run 12313, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
+- `ghost` / `private build 43e935ee35f2` : 14/12332 ( 0.11% ). Measurement source: `2026-12-30T05:07:51.191717+00:00` / `dpi-loading-retry-20261230-ghost.json`. Fail 0, known mismatch 0, unsupported 0, not run 12313, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
 - `ghost` / `private build 43e935ee35f2` : 1/12332 ( 0.01% ). Measurement source: `2026-12-30T02:33:39.234885+00:00` / `dpi-native-struct-layout-20261230-ghost.json`. Fail 0, known mismatch 0, unsupported 0, not run 12326, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` : 2/12332 ( 0.02% ). Measurement source: `2026-12-30T02:25:58.360897+00:00` / `dpi-output-initial-20261230-verilator5.054.json`. Fail 0, known mismatch 0, unsupported 0, not run 12325, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
 - `ghost` / `private build 43e935ee35f2` : 1/12332 ( 0.01% ). Measurement source: `2026-12-30T02:35:27.986678+00:00` / `dpi-packed-storage-20261230-ghost.json`. Fail 0, known mismatch 0, unsupported 0, not run 12326, stale evidence 0, standard-violation tests whose basis is not approved 0 rows.
@@ -541,7 +542,7 @@ Each row is a separate saved run. A narrow run can leave many tests unexecuted; 
 - G Std package: test mapping 32/32 ( 100.00% ), execution confirmed 30/32 ( 93.75% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 20/32 ( 62.50% ), interpretation pending 0 rows.
 - H DPI C layer: test mapping 223/223 ( 100.00% ), execution confirmed 219/223 ( 98.21% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 139/223 ( 62.33% ), interpretation pending 0 rows.
 - I svdpi.h : test mapping 147/147 ( 100.00% ), execution confirmed 147/147 ( 100.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 116/147 ( 78.91% ), interpretation pending 0 rows.
-- J Inclusion of foreign language code: test mapping 16/16 ( 100.00% ), execution confirmed 6/16 ( 37.50% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 1/16 ( 6.25% ), interpretation pending 0 rows.
+- J Inclusion of foreign language code: test mapping 16/16 ( 100.00% ), execution confirmed 16/16 ( 100.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 1/16 ( 6.25% ), interpretation pending 0 rows.
 - K vpi_user.h : test mapping 544/544 ( 100.00% ), execution confirmed 543/544 ( 99.82% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 542/544 ( 99.63% ), interpretation pending 0 rows.
 - L vpi_compatibility.h : test mapping 88/88 ( 100.00% ), execution confirmed 86/88 ( 97.73% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 0/88 ( 0.00% ), interpretation pending 0 rows.
 - M sv_vpi_user.h : test mapping 412/412 ( 100.00% ), execution confirmed 412/412 ( 100.00% ), confirmed by Icarus Verilog, Verilator or SymbiYosys 409/412 ( 99.27% ), interpretation pending 0 rows.
