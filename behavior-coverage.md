@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/requirement-extraction.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/coverage/README.md) / [節の引用数](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 44.51%、全環境での実行確認 81.11%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 44.51%、全環境での実行確認 79.87%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 10003/12332 (81.11%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 9849/12332 (79.87%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -32,7 +32,6 @@
 
 複数テストで一つの要求を分担する `check_groups` は、同じ実行環境・実行回で グループ内の全テストが成功した場合に限り成功とします。未指定の対応は独立した代替証拠です。
 
-- `ghost.json`: `private build 43426de1fb0f` / `2026-12-30T01:35:17.033539+00:00` / 9976/12332 動作確認、古い入力との対応 0 件。
 - `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2830/12332 動作確認、古い入力との対応 0 件。
 - `kirimasim.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0` / `2026-12-30T02:09:31.830502+00:00` / 9765/12332 動作確認、古い入力との対応 0 件。
 - `lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T03:32:49.738728+00:00` / 4827/12332 動作確認、古い入力との対応 0 件。
@@ -4939,7 +4938,7 @@ bit 1 の値を持つ属性は、その属性に対して明示的な値を持�
 
 ### SV2023-5.12-EXTRACT-ATTRIBUTE-EXPRESSION-TYPE
 
-`5.12` / `normal` / 実行確認あり
+`5.12` / `normal` / テスト対応あり・実行未確認
 
 値を持つ属性はその値式のタイプを持つ。
 
@@ -7036,7 +7035,7 @@ supply0とsupply1 logicはそれぞれの固定値を供給強度でモデル化
 
 ### SV2023-6.6.7-EXTRACT-DATA-FIXED-UNPACKED
 
-`6.6.7` / `normal` / 実行確認あり
+`6.6.7` / `normal` / テスト対応あり・実行未確認
 
 unpacked配列／構造／共用体を用いたユーザー定義ネットタイプは、要素型がユーザーネットタイプの有効性を再帰的に満たす。
 
@@ -12247,7 +12246,7 @@ localparam 値式は specparams を含めません。
 
 ### SV2023-6.20.5-EXTRACT-PARAMETER-OVERRIDE-MECHANISMS
 
-`6.20.5` / `normal` / 実行確認あり
+`6.20.5` / `normal` / テスト対応あり・実行未確認
 
 一般的なオバーライド可能パラメータはdefparamまたは23.10以下のインスタンスパラメータ値を使用しますが、スペックパラメータはSDFを使用します。
 
@@ -34950,7 +34949,7 @@ ref static の仮引数には、自動変数、動的サイズの配列変数の
 
 ### SV2023-13.5.2-EXTRACT-REF-STATIC-AUTOMATIC-CONTEXTS
 
-`13.5.2` / `normal` / 実行確認あり
+`13.5.2` / `normal` / テスト対応あり・実行未確認
 
 ref static の仮引数は、自動変数に禁じられた文脈で使える。
 
@@ -35188,7 +35187,7 @@ DPIのインポート外国サブルートをSVのサブルートと呼び、SV�
 
 ### SV2023-14.3-EXTRACT-CLOCKING-GRAMMAR
 
-`14.3` / `normal` / 実行確認あり
+`14.3` / `normal` / テスト対応あり・実行未確認
 
 クロック文法は、デフォルトまたはグローバル形式、クロッキングイベント、オプション識別子／閉じる名前、デフォルトスキュー、方向信号代入、アサーション宣言をサポートする。スキューがエッジや遅延構文を使う。
 
@@ -35312,7 +35311,7 @@ DPIのインポート外国サブルートをSVのサブルートと呼び、SV�
 
 ### SV2023-14.3-EXTRACT-SKEW-DIRECTIONS
 
-`14.3` / `normal` / 実行確認あり
+`14.3` / `normal` / テスト対応あり・実行未確認
 
 入力スキューはクロック前の時間を表し、出力スキューはその後の時間を表す。許容エッジスキューとデフォルトスキュー項目はクロック文法に従います。
 
@@ -37988,7 +37987,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5.1-EXTRACT-DEFAULT-METHOD
 
-`16.5.1` / `normal` / 実行確認あり
+`16.5.1` / `normal` / テスト対応あり・実行未確認
 
 標準サンプル値 event.triggered と sequence.triggered /matched は false です。
 
@@ -38000,7 +37999,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5.1-EXTRACT-DEFAULT-OTHER
 
-`16.5.1` / `normal` / 実行確認あり
+`16.5.1` / `normal` / テスト対応あり・実行未確認
 
 変数の値が変化すると、その値が変化する変数の値が同じになる。
 
@@ -38024,7 +38023,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5.1-EXTRACT-METHOD-CURRENT
 
-`16.5.1` / `normal` / 実行確認あり
+`16.5.1` / `normal` / テスト対応あり・実行未確認
 
 event.triggeredとsequence.triggered／マッチングのサンプル値がその方法の現在の結果である。過去/未来の参照は、対応するtickでその Postponed 値を使用します。
 
@@ -40088,7 +40087,7 @@ withinは、seq1が内部の部分区間にマッチするとき、seq2の区間
 
 ### SV2023-16.9.11-EXTRACT-TRIGGERED
 
-`16.9.11` / `normal` / 実行確認あり
+`16.9.11` / `normal` / テスト対応あり・実行未確認
 
 トリガーはオプションの引数を持つ名前付きのシーケンスインスタンスに適用され、 非空のオペランドの終点に到達したときに、その始点のtickに関係なく、正確に one-bit true を返します。
 
@@ -50645,7 +50644,7 @@ CrossQueueType は CrossValType の無制限キューです。
 
 ### SV2023-19.6.1.3-EXTRACT-CROSS-TYPE-SCOPE
 
-`19.6.1.3` / `normal` / 実行確認あり
+`19.6.1.3` / `normal` / テスト対応あり・実行未確認
 
 各クロスは、そのスコープ内でのみアクセスできるCrossValTypeとCrossQueueTypeを暗黙的に定義する。
 
@@ -56244,7 +56243,7 @@ $stacktraceは呼び出しコンテキストからトップレベルプロセス
 
 規定の性質: `implementation_defined`。
 
-- [test_stacktrace_task_and_function_results.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch20/test_stacktrace_task_and_function_results.sv): 関数呼び出し区間の無出力と非空のstring戻り値を確認し、戻り値を表示した区間とタスク呼び出し区間の両方に実行中のフレームが現れることをGhostの出力から照合する。
+- [test_stacktrace_task_and_function_results.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch20/test_stacktrace_task_and_function_results.sv): 関数呼び出し中に表示がなく、空でない string が返ることを確認する。返された文字列とタスクが表示するトレースのそれぞれについて現在のフレームを検査する。表示の書式は固定しない。
 
 ### SV2023-21.2.1-EXTRACT-ARGUMENT-ORDER
 
@@ -66518,7 +66517,7 @@ begin_keywords がなければ、実装依存のデフォルトキーワード�
 
 ### SV2023-23.2.2.1-EXTRACT-NONANSI-GRAMMAR
 
-`23.2.2.1` / `normal` / 実行確認あり
+`23.2.2.1` / `normal` / テスト対応あり・実行未確認
 
 非ANSIヘッダはポート参照をボディ方向/タイプ宣言から分離します。定数選択参照を連結する。
 
@@ -66604,7 +66603,7 @@ begin_keywords がなければ、実装依存のデフォルトキーワード�
 
 ### SV2023-23.2.2.2-EXTRACT-ANSI-EXPLICIT-EXPRESSIONS
 
-`23.2.2.2` / `normal` / 実行確認あり
+`23.2.2.2` / `normal` / テスト対応あり・実行未確認
 
 ANSIポートは配列／構造要素、その連結、モジュール、インタフェース、プログラムで宣言された要素の代入パターンを指すことができる。
 
@@ -66719,7 +66718,7 @@ ANSI ANSI ポート宣言構文を使用する。
 
 ### SV2023-23.2.2.3-EXTRACT-AFTER-EXPLICIT-INFERENCE
 
-`23.2.2.3` / `normal` / 実行確認あり
+`23.2.2.3` / `normal` / テスト対応あり・実行未確認
 
 明示的なポートの直後のポートは省略された方向のみを継承します。タイプはファーストポート推論を使う
 
@@ -66731,7 +66730,7 @@ ANSI ANSI ポート宣言構文を使用する。
 
 ### SV2023-23.2.2.3-EXTRACT-EXPLICIT-PORT-INFERENCE
 
-`23.2.2.3` / `normal` / 実行確認あり
+`23.2.2.3` / `normal` / テスト対応あり・実行未確認
 
 明示的に名前付けられたポートは、タイプや種類ではなく、省略された方向だけを継承し、自己決定式タイプを得る。
 
@@ -77289,7 +77288,7 @@ is =\> は並列接続演算子であり、完全接続演算子は *\> であ�
 
 ### SV2023-30.4.2-EXTRACT-SIMPLE-PATH-GRAMMAR
 
-`30.4.2` / `normal` / 実行確認あり
+`30.4.2` / `normal` / テスト対応あり・実行未確認
 
 単純なパスは、並列単端子または完全なコンマ分離端子リストに遅延を割り当て、極性で注釈する。ターミナルには input/output/inout/interface メンバとオプションの定数 select が含まれます。
 
@@ -79965,7 +79964,7 @@ recremでは、オプションのタイムスタンプ条件が負のチェッ�
 
 ### SV2023-31.4-EXTRACT-CLOCK-CONTROL-CHECK
 
-`31.4` / `normal` / 実行確認あり
+`31.4` / `normal` / テスト対応あり・実行未確認
 
 クロック／制御チェックは、過去のイベント時間をそのチェック特有の限界と比較し、違反を報告する。1信号のチェックでは、両方のイベントをその信号から導きます。
 
@@ -79979,7 +79978,7 @@ recremでは、オプションのタイムスタンプ条件が負のチェッ�
 
 ### SV2023-31.4-EXTRACT-NOCHANGE-THREE-EVENTS
 
-`31.4` / `normal` / 実行確認あり
+`31.4` / `normal` / テスト対応あり・実行未確認
 
 Nochange は2つの遷移の代わりに3つの遷移を使用する。
 
@@ -80639,7 +80638,7 @@ $widthは、異なるシミュレーション時間に基準とデータの遷�
 
 ### SV2023-31.4.6-EXTRACT-DATA
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 変更なしの場合、データタイムスタンプまたはタイムチェックを使用します。
 
@@ -80651,7 +80650,7 @@ $widthは、異なるシミュレーション時間に基準とデータの遷�
 
 ### SV2023-31.4.6-EXTRACT-END
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、終端オフセットは一定である。
 
@@ -80663,7 +80662,7 @@ $widthは、異なるシミュレーション時間に基準とデータの遷�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-BOUNDARIES
 
-`31.4.6` / `boundary` / 実行確認あり
+`31.4.6` / `boundary` / テスト対応あり・実行未確認
 
 ノーチェンジは開始 \< 日時 \< 終了のみを報告します。両端点は除外され オフセットがタイムスタンプ/タイムチェックの役割を決定します
 
@@ -80687,7 +80686,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-OFFSETS
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 また、正の開始／終了オフセットは、それぞれ、侵害窓を早く／遅く拡大する。負のオフセットは縮小し 両方のゼロは 基準の活性レベル間隔を保持します
 
@@ -80699,7 +80698,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-SYNTAX
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジは、参照、データ、開始オフセット、終了オフセット、およびオプションのノーティファイヤを取る。
 
@@ -80711,7 +80710,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-WINDOW
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジは、先頭と後端の参照端とデータ遷移を用いる。先行参照時間を減らし 始点オフセットを加えて 後行参照時間を増やす
 
@@ -80723,7 +80722,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOTIFIER
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、オプションのノーティファイヤは変数である。
 
@@ -80735,7 +80734,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-REFERENCE
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、参照はエッジトリガタイムスタンプ／タイムチェックである。
 
@@ -80747,7 +80746,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-START
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、開始オフセットは一定である。
 
@@ -80951,7 +80950,7 @@ zを含むタイミングエッジ遷移を対応するx遷移として扱う。
 
 ### SV2023-31.6-EXTRACT-NOTIFIER-POSITION-TEXT
 
-`31.6` / `boundary` / 実行確認あり
+`31.6` / `boundary` / テスト対応あり・実行未確認
 
 ノーティファイアは各タイミングチェックの構文で定義されたノーティファイア位置に渡される：$setup , $hold , $recovery , $removal , $skew , $period , $widthと$nochangeの最後の引数であるが、$setuphold / $recremではオプションのtimestamp_condition , timecheck_condition , delayed_referenceとdelayed_data、$timeskew / $fullskewではオプションのevent_based_flagとremain_active_flagが続く。
 
@@ -81277,7 +81276,7 @@ Skew／fullskew／timeskewは内部遅延タイミング信号を使用しない
 
 ### SV2023-32.2-EXTRACT-BACKANNOTATION
 
-`32.2` / `normal` / 実行確認あり
+`32.2` / `normal` / テスト対応あり・実行未確認
 
 SDF バックアノテーション更新はパス遅延、スペックパラメータ、タイミング制約、相互接続遅延を指定します。
 
@@ -81325,7 +81324,7 @@ SDF 値のないタイミング値は変化しない。
 
 ### SV2023-32.4-EXTRACT-SDF-SECTION-MAPPING
 
-`32.4` / `normal` / 実行確認あり
+`32.4` / `normal` / テスト対応あり・実行未確認
 
 CELL , DELAYのパス／相互接続伝搬値、TIMINGCHECKの制約、LABELのスペクトルパラメータをマップした。適合する宣言は 置換タイミング値を受け取ります
 
@@ -81651,7 +81650,7 @@ SDF SystemVerilogの条件を省略したタイミングチェックは、それ
 
 ### SV2023-32.4.3-EXTRACT-LABEL-SPECPARAM
 
-`32.4.3` / `normal` / 実行確認あり
+`32.4.3` / `normal` / テスト対応あり・実行未確認
 
 SDF LABELはspecparamを更新し、アノテーションを適用したspecparamを含むすべての式を再評価します。
 
@@ -81713,7 +81712,7 @@ output/inoutモジュールポートから入出力モジュールポートへ�
 
 ### SV2023-32.4.4-EXTRACT-INTERCONNECT-HIERARCHICAL-EFFECT
 
-`32.4.4` / `normal` / 実行確認あり
+`32.4.4` / `normal` / テスト対応あり・実行未確認
 
 階層的な注釈は、方向に応じて接続された上位／下位ポートに影響を与える。ソースからの注釈は 適用される階層方向のすべてのソースポートを表します
 
@@ -81812,7 +81811,7 @@ PORTは、そのネット上のすべてのソースから遅延を伴う既存�
 
 ### SV2023-32.4.4-EXTRACT-UPWARD-INTERCONNECT
 
-`32.4.4` / `normal` / 実行確認あり
+`32.4.4` / `normal` / テスト対応あり・実行未確認
 
 負荷源より上の負荷に対して、負荷遅延は負荷上のポートや負荷上の接続にも適用される。
 
@@ -83479,7 +83478,7 @@ liblist は階層的に継承される順序付けされた検索リストです
 
 規定の性質: `mandatory`。
 
-- [test_config_precompiled_cells.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch33/test_config_precompiled_cells.sv): 同じ構成をソース入力とコンパイル済みセルの入力に使い、Slangが選んだ階層とGhostの出力を、独立した結合とYosysの証明結果に照合し、構成を切り替えると二つの出力が入れ替わることを確認する。
+- [test_config_precompiled_cells.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch33/test_config_precompiled_cells.sv): 同じ構成をソース入力とコンパイル済みセルから構築し、再利用するセルの二つのインスタンスで指定した子セルが選ばれるかを東西の出力で照合する。コンパイル済みのオブジェクトを用いる経路はソース入力だけでは確認できない。
 
 ### SV2023-33.5.1-EXTRACT-SINGLE-PASS-PERSISTENCE
 
@@ -88980,7 +88979,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiVariablesにvpiReg/vpiRegArrayが含まれることは「あり」である。
 
@@ -88992,7 +88991,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiVariablesにvpiReg/vpiRegArrayが含まれることは「あり」である。
 
@@ -89052,7 +89051,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiRegArrayでのvpiRegの反復にほかの変数のオブジェクトが含まれることは「あり」である。
 
@@ -89064,7 +89063,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiRegArrayでのvpiRegの反復にほかの変数のオブジェクトが含まれることは「あり」である。
 
@@ -89125,7 +89124,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiRegArrayの反復にほかの変数の配列が含まれることは「あり」である。
 
@@ -89137,7 +89136,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiRegArrayの反復にほかの変数の配列が含まれることは「あり」である。
 
@@ -89197,7 +89196,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「あり」である。
 
@@ -89209,7 +89208,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「あり」である。
 
@@ -89269,7 +89268,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「あり」である。
 
@@ -89281,7 +89280,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「あり」である。
 
@@ -89342,7 +89341,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiMemoryのオブジェクトは「なし、または対象外」である。
 
@@ -89354,7 +89353,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiMemoryのオブジェクトは「なし、または対象外」である。
 
@@ -89415,7 +89414,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiMemoryWordのオブジェクトは「なし、または対象外」である。
 
@@ -89427,7 +89426,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiMemoryWordのオブジェクトは「なし、または対象外」である。
 
@@ -89487,7 +89486,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiIntegerVar/vpiTimeVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -89499,7 +89498,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiIntegerVar/vpiTimeVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -89560,7 +89559,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiRealVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -89572,7 +89571,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiRealVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -89778,7 +89777,7 @@ VPI_COMPATIBILITY_VERSION_1800v2012は対応するコンパイル拘束互換性
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2017
 
-`36.12.2.1` / `normal` / 実行確認あり
+`36.12.2.1` / `normal` / テスト対応あり・実行未確認
 
 VPI_COMPATIBILITY_VERSION_1800v2017は対応するコンパイル拘束互換性バージョンを選択する。
 
@@ -89790,7 +89789,7 @@ VPI_COMPATIBILITY_VERSION_1800v2017は対応するコンパイル拘束互換性
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2023
 
-`36.12.2.1` / `normal` / 実行確認あり
+`36.12.2.1` / `normal` / テスト対応あり・実行未確認
 
 VPI_COMPATIBILITY_VERSION_1800v2023は対応するコンパイル拘束互換性バージョンを選択する。
 
@@ -90384,7 +90383,7 @@ vpi_iterateはvpiIteratorvpi_scanを生成し、1対多関連オブジェクト�
 
 ### SV2023-37.3.2-EXTRACT-ADDITIONAL-TYPE
 
-`37.3.2` / `normal` / 実行確認あり
+`37.3.2` / `normal` / テスト対応あり・実行未確認
 
 適用可能なオブジェクトに対しては、vpiDelayType / vpiNetType / vpiOpType / vpiPrimType / vpiResolvedNetType / vpiTchkTypeはvpi_getを通してintegerサブタイプ定数を、vpi_get_strを通して定数名を返します。
 
@@ -90787,7 +90786,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-002
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからexpressionへの1対1の関係を、タグvpiIndexで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -90799,7 +90798,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-003
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからclocking blockへの1対1の関係を、タグvpiGlobalClockingで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -90811,7 +90810,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-004
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからclocking blockへの1対1の関係を、タグvpiDefaultClockingで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -90823,7 +90822,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-005
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからexpression/distributionへの1対1の関係を、タグvpiDefaultDisableIffで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -91207,7 +91206,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-037
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからalias statementへの1対多の関係を、37.3で導かれるタグなしのアクセス型(alias statement)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -91267,7 +91266,7 @@ moduleは、vpiTopModuleをブール値として持つ(最上位モジュール�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-042
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 moduleは、vpiDefDecayTimeをintegerとして持つ(既定の減衰時間)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -91279,7 +91278,7 @@ moduleは、vpiDefDecayTimeをintegerとして持つ(既定の減衰時間)。37
 
 ### SV2023-37.5-EXTRACT-MODULE-INDEX
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 vpiIndex NULL は、モジュールが配列要素である場合、モジュール配列のインデックスを返します。
 
@@ -91907,7 +91906,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-001
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 37.10 VPIのモデルでは、instanceのグループにpackageが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -91919,7 +91918,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-002
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 37.10 VPIのモデルでは、instanceのグループにinterfaceが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -91931,7 +91930,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-003
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 37.10 VPIのモデルでは、instanceのグループにprogramが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -92567,7 +92566,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-056
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 packageは、vpiUnitをブール値として持つ(コンパイル単位かどうか)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -92807,7 +92806,7 @@ instanceは、vpiTopをブール値として持つ(最上位かどうか)。37.3
 
 ### SV2023-37.10-EXTRACT-INSTANCE-FULLNAME
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 コンパイルユニットオブジェクトのフルネームは $unit :: で始まり、曖昧なものになる場合があります。パッケージ vpiFullName はパッケージ名であり、 ::; で終わるべきです。パッケージのメンバは package-name:: から始まり、パッケージと次のコンポーネントの間に :: が付く。クラス定義を除いて他のセパレータは である。
 
@@ -92843,7 +92842,7 @@ vpiMemory vpiMemory オブジェクトを返すのではなく、配列変数オ
 
 ### SV2023-37.10-EXTRACT-MODULE-ENCLOSURE
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 vpiModule NULL はモジュールのインスタンスを返します。vpiInstance は常に直近のパッケージ/モジュール/インタフェース/プログラムのインスタンスを返します。
 
@@ -94178,7 +94177,7 @@ IO declarationは、vpiVectorをブール値として持つ(ベクトルかど�
 
 ### SV2023-37.13-EXTRACT-IO-DIRECTION-UNDEFINED
 
-`37.13` / `normal` / 実行確認あり
+`37.13` / `normal` / テスト対応あり・実行未確認
 
 IO 方向は、実際の参照がインタフェース／modport宣言または式が仮想インタフェース変数である参照に対して定義されていない。
 
@@ -94587,7 +94586,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-003
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからportsへの1対多の関係を、37.3で導かれるタグなしのアクセス型(ports)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -94599,7 +94598,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-004
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからportsへの1対多の関係を、タグvpiPortInstで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -94611,7 +94610,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからinstanceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(instance)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -94623,7 +94622,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-006
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからtask/functionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task/function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -94635,7 +94634,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-007
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからtypespecへの1対1の関係を、37.3で導かれるタグなしのアクセス型(typespec)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -94683,7 +94682,7 @@ reference objectは、vpiNameを文字列として持つ(参照のローカル�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-011
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 reference objectは、vpiFullNameを文字列として持つ(参照の完全な名前)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -94719,7 +94718,7 @@ reference objectは、vpiDefNameを文字列として持つ(参照する定義�
 
 ### SV2023-37.15-EXTRACT-REF-ACQUISITION
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 参照オブジェクトは、ポート接続、それらを用いた式、またはインスタンス／サブルートニンIO宣言を通して得られる。
 
@@ -94743,7 +94742,7 @@ reference objectは、vpiDefNameを文字列として持つ(参照する定義�
 
 ### SV2023-37.15-EXTRACT-REF-CASES
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 参照オブジェクトは、インスタンス化された実体に対する宣言された参照を表す：ref‐port低接続変数／イベント／イベント配列とそのサブ要素、インタフェース／modportローカルポート宣言とそのnets／変数／イベンツ／イベントアレー、またはrefタスク／function形式とそのサブ要件。
 
@@ -94767,7 +94766,7 @@ vpiDefNameはインタフェースの定義名またはmodポートの名前を�
 
 ### SV2023-37.15-EXTRACT-REF-GENERIC
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 vpiGeneric vpiUndefined は一般的なインタフェース参照に対してtrueであり、非一般的なインタフェース参照にはfalseであり、その他のすべての参照種類に対してtrueとなる。
 
@@ -103349,7 +103348,7 @@ vpiTchkRefTerm vpiTchkDataTerm はデータイベントを表す。
 
 ### SV2023-37.41-EXTRACT-DIAGRAM-005
 
-`37.41` / `normal` / 実行確認あり
+`37.41` / `normal` / テスト対応あり・実行未確認
 
 37.41は、function callからfunctionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103361,7 +103360,7 @@ vpiTchkRefTerm vpiTchkDataTerm はデータイベントを表す。
 
 ### SV2023-37.41-EXTRACT-DIAGRAM-006
 
-`37.41` / `normal` / 実行確認あり
+`37.41` / `normal` / テスト対応あり・実行未確認
 
 37.41は、task callからtaskへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103589,7 +103588,7 @@ DPI / DPI-CのインポートはvpiDPIImportAcc エクスポートはvpiDPIExpor
 
 ### SV2023-37.41-EXTRACT-DPI-VERSION-NAME
 
-`37.41` / `normal` / 実行確認あり
+`37.41` / `normal` / テスト対応あり・実行未確認
 
 vpiDPICStr は DPI に対して vpiDPI を、 DPI-C に対してvpiDPIC を返します。vpiDPICIdentifier は C のリンク名を返します。
 
@@ -103650,7 +103649,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-BUILTIN-METHOD-DECLARATION
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 内蔵メソッドの関数呼出しは return NULL vpiFunction であり、内蔵メソッドタスク呼出しは task NULL vpiTask である。
 
@@ -103662,7 +103661,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-001
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにtask callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -103674,7 +103673,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-002
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにfunction callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -103686,7 +103685,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-003
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにmethod function callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -103698,7 +103697,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-004
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにmethod task callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -103734,7 +103733,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-007
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、task/function callからscopeへの1対1の関係を、37.3で導かれるタグなしのアクセス型(scope)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103758,7 +103757,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-009
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、task callからtaskへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103770,7 +103769,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-010
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、function callからfunctionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103782,7 +103781,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-011
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method function callからfunctionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103794,7 +103793,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-012
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method task callからtaskへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103806,7 +103805,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-013
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method function callからexpressionへの1対1の関係を、タグvpiPrefixで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103818,7 +103817,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-014
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method function callからexpression/constraintへの1対1の関係を、タグvpiWithで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103830,7 +103829,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-015
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 method function callは、vpiUserDefnをブール値として持つ(ユーザー定義のメソッドかどうか)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -103842,7 +103841,7 @@ method function callは、vpiUserDefnをブール値として持つ(ユーザー
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-016
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method task callからexpressionへの1対1の関係を、タグvpiPrefixで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103854,7 +103853,7 @@ method function callは、vpiUserDefnをブール値として持つ(ユーザー
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-017
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method task callからexpression/constraintへの1対1の関係を、タグvpiWithで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -103866,7 +103865,7 @@ method function callは、vpiUserDefnをブール値として持つ(ユーザー
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-018
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 method task callは、vpiUserDefnをブール値として持つ(ユーザー定義のメソッドかどうか)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -103878,7 +103877,7 @@ method task callは、vpiUserDefnをブール値として持つ(ユーザー定�
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-019
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 function callは、vpiFuncTypeをintegerとして持つ(関数の結果の型)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -103914,7 +103913,7 @@ system function callは、vpiFuncTypeをintegerとして持つ(関数の結果�
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-022
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 関数コールは vpi_get_value を通して値の評価をサポートします。
 
@@ -104059,7 +104058,7 @@ vpi_handle（vpiSysTfCall , NULL）を使ってアプリケーションを呼び
 
 ### SV2023-37.42-EXTRACT-METHOD-PREFIX
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 vpiPrefix はメソッド呼び出しを受け取るオブジェクトを返します。
 
@@ -104071,7 +104070,7 @@ vpiPrefix はメソッド呼び出しを受け取るオブジェクトを返し�
 
 ### SV2023-37.42-EXTRACT-METHOD-WITH
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 vpiWithはランダム化と配列位置決め法でのみ利用可能である。
 
@@ -104421,7 +104420,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-001
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay deviceからmoduleへの1対1の関係を、37.3で導かれるタグなしのアクセス型(module)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -104434,7 +104433,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-002
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay deviceからinput delay terminalへの1対1の関係を、タグvpiInTermで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -104447,7 +104446,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-003
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay deviceからoutput delay terminalへの1対1の関係を、タグvpiOutTermで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -104460,7 +104459,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-004
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay terminalからdelay deviceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(delay device)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -104473,7 +104472,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-005
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、input delay terminalからnet driversへの1対多の関係を、タグvpiDriverで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -104486,7 +104485,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-006
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、output delay terminalからnet loadsへの1対多の関係を、タグvpiLoadで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -104499,7 +104498,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-007
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 delay deviceは、vpiDelayTypeをintegerとして持つ(遅延素子の種類)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -104512,7 +104511,7 @@ delay deviceは、vpiDelayTypeをintegerとして持つ(遅延素子の種類)�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-008
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 delay terminalは、vpiDelayTypeをintegerとして持つ(遅延端子の種類)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -104525,7 +104524,7 @@ delay terminalは、vpiDelayTypeをintegerとして持つ(遅延端子の種類)
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-009
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 vpi_get_value を通して遅延端子値を読み取ることができる。
 
@@ -104538,7 +104537,7 @@ vpi_get_value を通して遅延端子値を読み取ることができる。
 
 ### SV2023-37.45-EXTRACT-INPUT-BEFORE-DELAY
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 入力遅延‐端子値変化は関連するデバイス遅延に先行する。出力端子の値は その遅延後に変わります
 
@@ -104611,7 +104610,7 @@ vpi_get_value を通して遅延端子値を読み取ることができる。
 
 ### SV2023-37.46-EXTRACT-DIAGRAM-005
 
-`37.46` / `normal` / 実行確認あり
+`37.46` / `normal` / テスト対応あり・実行未確認
 
 37.46 VPIのモデルでは、net driversのグループにdelay terminalが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -104660,7 +104659,7 @@ vpi_get_value を通して遅延端子値を読み取ることができる。
 
 ### SV2023-37.46-EXTRACT-DIAGRAM-009
 
-`37.46` / `normal` / 実行確認あり
+`37.46` / `normal` / テスト対応あり・実行未確認
 
 37.46 VPIのモデルでは、net loadsのグループにdelay terminalが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -104926,7 +104925,7 @@ continuous assignment/bitは、vpiStrength1をintegerとして持つ(1の強度)
 
 ### SV2023-37.48-EXTRACT-CLOCKING-DEFAULTS
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 ブロック入出力スキュー関係とエッジ特性はデフォルトを記述する。それはクロックのIO宣言で 個々のIOを記述します
 
@@ -104951,7 +104950,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-CLOCKING-VIRTUAL-PREFIX
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 仮想インタフェースに直接接頭辞を付けたソースクロックブロック式に対して、vpiPrefixはNULLでない。値がない場合は vpiActual が NULL を返します。
 
@@ -105011,7 +105010,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-005
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking blockからinstanceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(instance)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105095,7 +105094,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-012
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking blockからvirtual-interface variableへの1対1の関係を、タグvpiPrefixで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105107,7 +105106,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-013
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking blockからclocking blockへの1対1の関係を、タグvpiActualで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105119,7 +105118,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-014
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking IO declarationからdelay controlへの1対1の関係を、タグvpiInputSkewで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105131,7 +105130,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-015
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking IO declarationからexpressionへの1対1の関係を、タグvpiOutputSkewで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105167,7 +105166,7 @@ clocking blockは、vpiNameを文字列として持つ(名前)。37.3.1 の下�
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-018
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking blockは、vpiInputEdgeをintegerとして持つ(入力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -105179,7 +105178,7 @@ clocking blockは、vpiInputEdgeをintegerとして持つ(入力スキューの�
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-019
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking blockは、vpiOutputEdgeをintegerとして持つ(出力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -105203,7 +105202,7 @@ clocking IO declarationは、vpiNameを文字列として持つ(名前)。37.3.1
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-021
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking IO declarationは、vpiInputEdgeをintegerとして持つ(入力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -105215,7 +105214,7 @@ clocking IO declarationは、vpiInputEdgeをintegerとして持つ(入力スキ�
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-022
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking IO declarationは、vpiOutputEdgeをintegerとして持つ(出力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -109273,7 +109272,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-001
 
-`37.76` / `normal` / 実行確認あり
+`37.76` / `normal` / テスト対応あり・実行未確認
 
 37.76は、instanceからalias statementへの1対多の関係を、37.3で導かれるタグなしのアクセス型(alias statement)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -109297,7 +109296,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-003
 
-`37.76` / `normal` / 実行確認あり
+`37.76` / `normal` / テスト対応あり・実行未確認
 
 37.76は、alias statementからexpressionへの1対1の関係を、タグvpiLhsで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -109309,7 +109308,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-004
 
-`37.76` / `normal` / 実行確認あり
+`37.76` / `normal` / テスト対応あり・実行未確認
 
 37.76は、alias statementからexpressionへの1対1の関係を、タグvpiRhsで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -111326,7 +111325,7 @@ vpiFinishはinteger診断レベルを取得し、アプリケーション返却�
 
 ### SV2023-38.4-EXTRACT-CONTROL-RESET
 
-`38.4` / `normal` / 実行確認あり
+`38.4` / `normal` / テスト対応あり・実行未確認
 
 vpiResetは$resetに対応するstop_value , reset_valueとdiagnostics_valueの整数を取って、アプリケーションが返ってきた後に実行する。
 
@@ -111859,7 +111858,7 @@ s_vpi_timeはPLI_INT32 PLI_UINT32はシミュレーションtickに対して高�
 
 ### SV2023-38.14-EXTRACT-USERDATA-RESTART
 
-`38.14` / `normal` / 実行確認あり
+`38.14` / `normal` / テスト対応あり・実行未確認
 
 再起動後に get_userdata は NULL を返します。put_data / get_dataを cbEndOfRestart / cbEndOfResetに変換すると、アプリケーションは基礎データを保存・復元し、その間にまたはその後に関連性を再確立する。
 
@@ -113238,7 +113237,7 @@ mtm_flag =True, pulsere_flag =True の場合、9 * no_of_delays 要素を提供�
 
 ### SV2023-38.33-EXTRACT-PUT-USERDATA-RESET
 
-`38.33` / `normal` / 実行確認あり
+`38.33` / `normal` / テスト対応あり・実行未確認
 
 ユーザーデータの関連付けを NULL にリセット/リスタートする;アプリケーションのデータを put_data / get_data を使って保存/復元し、 end-of-reset/restart コールバックの間/後に再関連化することができる。
 
@@ -115056,7 +115055,7 @@ cbPLIError PLI 呼び出しのランタイムエラーに対して呼び出す�
 
 ### SV2023-38.36.3-EXTRACT-ACTIONS-VERSUS-FEATURES
 
-`38.36.3` / `normal` / 実行確認あり
+`38.36.3` / `normal` / テスト対応あり・実行未確認
 
 VPI 互換ツールはすべてアクションコールバックを必要とします。選択的なツール機能は 必ずしも あらゆる場所に存在する必要はありません
 
@@ -115074,7 +115073,7 @@ VPI 互換ツールはすべてアクションコールバックを必要とし�
 
 ### SV2023-38.36.3-EXTRACT-RESET-CALLBACK-ORDER
 
-`38.36.3` / `normal` / 実行確認あり
+`38.36.3` / `normal` / テスト対応あり・実行未確認
 
 cbStartOfReset はリセット時間がゼロに戻る前に発生します。cbEndOfResetは時間／初期のネット変数復元後と初期／常に手続き的実行の前に起こる。$resetとvpi_controlの直接リセットに対して両方とも起こる。
 
@@ -115087,7 +115086,7 @@ cbStartOfReset はリセット時間がゼロに戻る前に発生します。cb
 
 ### SV2023-38.36.3-EXTRACT-RESTART-CALLBACK-SURVIVAL
 
-`38.36.3` / `normal` / 実行確認あり
+`38.36.3` / `normal` / テスト対応あり・実行未確認
 
 再起動は cbStartOfRestart / cbEndOfRestart を除くすべてのコールバックを削除します。既存の登録のみが生き残ります
 
@@ -118650,7 +118649,7 @@ timeunits_declaration は時間単位の文字列セミコロンに時間精度�
 
 ### SV2023-A.1.3-EXTRACT-ANSI-EXPLICIT-PORT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ANSIポートは任意の方向、ドットポート識別子、および任意の式を含む括弧を持つ。
 
@@ -118710,7 +118709,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-NONANSI-PORT-LIST
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 非ANSIポートリストは、括弧内にある1つ以上のコンマで区切られたポートの生成である。ポート自体が空である場合もあります。
 
@@ -118770,7 +118769,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INOUT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -118782,7 +118781,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INPUT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -118794,7 +118793,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INTERFACE-PORT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する規則である。
 
@@ -118806,7 +118805,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-OUTPUT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -118818,7 +118817,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-REF
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -118842,7 +118841,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-EXPRESSION
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポート式は、一つのポート参照または、一つ以上のコンマで区切られたポート参照の括弧連結である。ポート参照は constant_select を持つ識別子です。
 
@@ -118854,7 +118853,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-FORMS
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 非 ANSI ポートは、オプションポート式またはドット識別子と、オプションポ ート式を含む括弧である。
 
@@ -122569,7 +122568,7 @@ s_nexttimeは、角括弧で囲んだ定数式の遅延を前置する場合と�
 
 ### SV2023-A.2.11-EXTRACT-BIN-KINDS
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 illegal_bins ignore_bins はビンキーワードです。bins/optionsは、カバレッジオプションにもなり得ます。
 
@@ -122581,7 +122580,7 @@ illegal_bins ignore_bins はビンキーワードです。bins/optionsは、カ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-DEFAULT
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリはbinsキーワード、任意のサイズの括弧付き識別子、 =デフォルト、オプションのiffを許可します。文法的な式を追加する
 
@@ -122593,7 +122592,7 @@ bins/optionエントリはbinsキーワード、任意のサイズの括弧付�
 
 ### SV2023-A.2.11-EXTRACT-BINS-DEFAULT-SEQUENCE
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリはbinsキーワードを許可します。identifier =デフォルトの順序、オプションのiff;文法的な式を追加する
 
@@ -122605,7 +122604,7 @@ bins/optionエントリはbinsキーワードを許可します。identifier =�
 
 ### SV2023-A.2.11-EXTRACT-BINS-RANGE
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、オプションの covergroup 式を含むオプションの括弧付き識別子、=括弧で区切られた範囲リスト、式とオプション、およびオプションのiffを許可します。文法的な式を追加する
 
@@ -122617,7 +122616,7 @@ bins/optionエントリは、オプションのワイルドカード、binsキ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-SET
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、サイズの括弧付きの識別子、=set式、オプションのiffを許可します。文法的な式を追加する
 
@@ -122629,7 +122628,7 @@ bins/optionエントリは、オプションのワイルドカード、binsキ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-TRANS
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、空の括弧を含む識別子、=遷移リスト、オプションのiffを許可します。文法的な式を追加する
 
@@ -122641,7 +122640,7 @@ bins/optionエントリは、オプションのワイルドカード、binsキ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-WITH
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、サイズの括弧付きの識別子、式付きの =coverpoint識別子、オプションのiffを許可します。文法的な式を追加する
 
@@ -122689,7 +122688,7 @@ clarification31はwith-covergroup式に、clarification32はset-covergroup式に
 
 ### SV2023-A.2.11-EXTRACT-COVERAGE-RANGES
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 covergroup 範囲リストは空でないコンマで区切られた値/範囲です。各式は、括弧内の low:high, $:high, low:$, center +/- delta または center +%- パーセントを許可します。
 
@@ -122894,7 +122893,7 @@ identifier = select 式を選択し、 iff(式) を選択する。
 
 ### SV2023-A.2.11-EXTRACT-TRANSITION-REPEAT
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 遷移範囲リストは、範囲リスト項目に、省略可能な\[ * repeat \]、\[ -\> repeat \]、または\[ = repeat \]を続けたものです。繰り返しは covergroup 式または式コロン式です。
 
@@ -122906,7 +122905,7 @@ identifier = select 式を選択し、 iff(式) を選択する。
 
 ### SV2023-A.2.11-EXTRACT-TRANSITIONS
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 遷移リストは空でないコンマで区切られた括弧付き遷移集合である。各セットは by =\> で区切られた 1 つ以上の遷移範囲リストを含む。
 
@@ -146780,7 +146779,7 @@ VPI_COMPATIBILITY_Hを設定する。
 
 ### SV2023-L.2-EXTRACT-RECENT-VERSIONS
 
-`L.2` / `normal` / 実行確認あり
+`L.2` / `normal` / テスト対応あり・実行未確認
 
 2023と20172012の互換性選択は、関数リマッピングに対する互換性選択を定義する。
 
@@ -146853,7 +146852,7 @@ vpi_assertion_callback_func が PLI_INT32 を返し、次の順序の理由 PLI_
 
 ### SV2023-M.2-EXTRACT-CLOCK-EDGES
 
-`M.2` / `normal` / 実行確認あり
+`M.2` / `normal` / テスト対応あり・実行未確認
 
 入出力端のプロパティは vpiNoEdge , vpiPosedge または vpiNegedge を返します。
 
@@ -146865,7 +146864,7 @@ vpi_assertion_callback_func が PLI_INT32 を返し、次の順序の理由 PLI_
 
 ### SV2023-M.2-EXTRACT-COMPAT-QUERY
 
-`M.2` / `normal` / 実行確認あり
+`M.2` / `normal` / テスト対応あり・実行未確認
 
 互換性モードのプロパティクエリは NULL オブジェクトを使用します。
 

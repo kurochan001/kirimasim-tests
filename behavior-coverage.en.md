@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/requirement-extraction.en.md) / [Procedures](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/coverage/README.en.md) / [Number of citations per paragraph](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.51%, and execution coverage across all environments is 81.11%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.51%, and execution coverage across all environments is 79.87%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 10003/12332 ( 81.11% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 9849/12332 ( 79.87% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -32,7 +32,6 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `ghost.json`: `private build 43426de1fb0f` / `2026-12-30T01:35:17.033539+00:00` / 9976/12332 execution checked; 0 entries refer to older inputs.
 - `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2830/12332 execution checked; 0 entries refer to older inputs.
 - `kirimasim.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0` / `2026-12-30T02:09:31.830502+00:00` / 9765/12332 execution checked; 0 entries refer to older inputs.
 - `lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T03:32:49.738728+00:00` / 4827/12332 execution checked; 0 entries refer to older inputs.
@@ -4939,7 +4938,7 @@ Normative role: `permission`.
 
 ### SV2023-5.12-EXTRACT-ATTRIBUTE-EXPRESSION-TYPE
 
-`5.12` / `normal` / Execution confirmed
+`5.12` / `normal` / Test mapped; execution unconfirmed
 
 An attribute with a value has the type of that value expression.
 
@@ -7036,7 +7035,7 @@ Normative role: `definition`.
 
 ### SV2023-6.6.7-EXTRACT-DATA-FIXED-UNPACKED
 
-`6.6.7` / `normal` / Execution confirmed
+`6.6.7` / `normal` / Test mapped; execution unconfirmed
 
 A user-defined nettype may use a fixed-size unpacked array/structure/union whose element types recursively satisfy user-nettype type validity.
 
@@ -12247,7 +12246,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.20.5-EXTRACT-PARAMETER-OVERRIDE-MECHANISMS
 
-`6.20.5` / `normal` / Execution confirmed
+`6.20.5` / `normal` / Test mapped; execution unconfirmed
 
 Ordinary overridable parameters use defparam or instance parameter-value passing under 23.10, whereas specparams use SDF.
 
@@ -34950,7 +34949,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.5.2-EXTRACT-REF-STATIC-AUTOMATIC-CONTEXTS
 
-`13.5.2` / `normal` / Execution confirmed
+`13.5.2` / `normal` / Test mapped; execution unconfirmed
 
 A ref static formal can be used in the contexts that are forbidden for automatic variables.
 
@@ -35188,7 +35187,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.3-EXTRACT-CLOCKING-GRAMMAR
 
-`14.3` / `normal` / Execution confirmed
+`14.3` / `normal` / Test mapped; execution unconfirmed
 
 Clocking grammar supports default or global form, clocking event, optional identifiers/closing name, default skews, directional signal assignments and assertion declarations; skews use edge and/or delay syntax.
 
@@ -35312,7 +35311,7 @@ Normative role: `definition`.
 
 ### SV2023-14.3-EXTRACT-SKEW-DIRECTIONS
 
-`14.3` / `normal` / Execution confirmed
+`14.3` / `normal` / Test mapped; execution unconfirmed
 
 Input skew denotes time before the clock and output skew denotes time after it; permitted edge skews and default skew items follow the clocking grammar.
 
@@ -37988,7 +37987,7 @@ Normative role: `definition`.
 
 ### SV2023-16.5.1-EXTRACT-DEFAULT-METHOD
 
-`16.5.1` / `normal` / Execution confirmed
+`16.5.1` / `normal` / Test mapped; execution unconfirmed
 
 Default sampled values of event.triggered and sequence.triggered/matched are false.
 
@@ -38000,7 +37999,7 @@ Normative role: `definition`.
 
 ### SV2023-16.5.1-EXTRACT-DEFAULT-OTHER
 
-`16.5.1` / `normal` / Execution confirmed
+`16.5.1` / `normal` / Test mapped; execution unconfirmed
 
 The default sampled value of any other variable or net is its type default.
 
@@ -38024,7 +38023,7 @@ Normative role: `definition`.
 
 ### SV2023-16.5.1-EXTRACT-METHOD-CURRENT
 
-`16.5.1` / `normal` / Execution confirmed
+`16.5.1` / `normal` / Test mapped; execution unconfirmed
 
 The sampled value of event.triggered and sequence.triggered/matched is the current result of that method; past/future references use its Postponed value at the corresponding tick.
 
@@ -40088,7 +40087,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.9.11-EXTRACT-TRIGGERED
 
-`16.9.11` / `normal` / Execution confirmed
+`16.9.11` / `normal` / Test mapped; execution unconfirmed
 
 triggered applies to a named sequence instance with optional arguments, an untyped formal or a sequence-typed formal where allowed, returning one-bit true exactly when a nonempty operand end point is reached, independently of its starting tick.
 
@@ -50645,7 +50644,7 @@ Normative role: `definition`.
 
 ### SV2023-19.6.1.3-EXTRACT-CROSS-TYPE-SCOPE
 
-`19.6.1.3` / `normal` / Execution confirmed
+`19.6.1.3` / `normal` / Test mapped; execution unconfirmed
 
 Each cross implicitly defines CrossValType and CrossQueueType accessible only in its own scope.
 
@@ -56244,7 +56243,7 @@ Acceptance criterion: As a task stacktrace prints call information; as a functio
 
 Normative role: `implementation_defined`.
 
-- [test_stacktrace_task_and_function_results.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch20/test_stacktrace_task_and_function_results.sv): Check that function evaluation produces no direct output and returns a nonempty string, then decode Ghost’s output to verify the active frame in the returned string and in the separately displayed task trace.
+- [test_stacktrace_task_and_function_results.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch20/test_stacktrace_task_and_function_results.sv) : The function call produces no output and returns a nonempty string. Check the current frame in both the returned string and the trace displayed by the task. Trace formatting may vary.
 
 ### SV2023-21.2.1-EXTRACT-ARGUMENT-ORDER
 
@@ -66518,7 +66517,7 @@ Normative role: `definition`.
 
 ### SV2023-23.2.2.1-EXTRACT-NONANSI-GRAMMAR
 
-`23.2.2.1` / `normal` / Execution confirmed
+`23.2.2.1` / `normal` / Test mapped; execution unconfirmed
 
 Non-ANSI headers separate port references from body direction/type declarations; port expressions may be absent, explicitly named or concatenated constant-selected references.
 
@@ -66604,7 +66603,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.2.2.2-EXTRACT-ANSI-EXPLICIT-EXPRESSIONS
 
-`23.2.2.2` / `normal` / Execution confirmed
+`23.2.2.2` / `normal` / Test mapped; execution unconfirmed
 
 Explicitly named ANSI ports may refer to array/structure elements, their concatenations or assignment patterns of elements declared in the module, interface or program.
 
@@ -66719,7 +66718,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.2.2.3-EXTRACT-AFTER-EXPLICIT-INFERENCE
 
-`23.2.2.3` / `normal` / Execution confirmed
+`23.2.2.3` / `normal` / Test mapped; execution unconfirmed
 
 A port immediately after an explicit port inherits only omitted direction; kind/type use first-port inference.
 
@@ -66731,7 +66730,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.2.2.3-EXTRACT-EXPLICIT-PORT-INFERENCE
 
-`23.2.2.3` / `normal` / Execution confirmed
+`23.2.2.3` / `normal` / Test mapped; execution unconfirmed
 
 An explicitly named port inherits only omitted direction, not kind/type, and obtains its self-determined expression type.
 
@@ -77289,7 +77288,7 @@ Normative role: `definition`.
 
 ### SV2023-30.4.2-EXTRACT-SIMPLE-PATH-GRAMMAR
 
-`30.4.2` / `normal` / Execution confirmed
+`30.4.2` / `normal` / Test mapped; execution unconfirmed
 
 Simple paths assign delays to parallel single-terminal or full comma-separated terminal lists, optionally annotated with polarity; terminals include input/output/inout/interface members and optional constant selects.
 
@@ -79965,7 +79964,7 @@ Normative role: `definition`.
 
 ### SV2023-31.4-EXTRACT-CLOCK-CONTROL-CHECK
 
-`31.4` / `normal` / Execution confirmed
+`31.4` / `normal` / Test mapped; execution unconfirmed
 
 Clock/control checks compare elapsed event times with their check-specific limits and report violations; one-signal checks derive both events from that signal.
 
@@ -79979,7 +79978,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4-EXTRACT-NOCHANGE-THREE-EVENTS
 
-`31.4` / `normal` / Execution confirmed
+`31.4` / `normal` / Test mapped; execution unconfirmed
 
 Nochange uses three transitions rather than two.
 
@@ -80639,7 +80638,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-DATA
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 For nochange, data timestamps or timechecks.
 
@@ -80651,7 +80650,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-END
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 For nochange, end offset is constant.
 
@@ -80663,7 +80662,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-BOUNDARIES
 
-`31.4.6` / `boundary` / Execution confirmed
+`31.4.6` / `boundary` / Test mapped; execution unconfirmed
 
 Nochange reports only for beginning \< data time \< end; both endpoints are excluded and offsets determine timestamp/timecheck roles.
 
@@ -80687,7 +80686,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-OFFSETS
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 Positive start/end offsets expand the violation window earlier/later respectively; negative offsets shrink it and both zero retain the reference active-level interval.
 
@@ -80699,7 +80698,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-SYNTAX
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 Nochange takes reference, data, start offset, end offset and optional notifier.
 
@@ -80711,7 +80710,7 @@ Normative role: `definition`.
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-WINDOW
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 Nochange uses leading and trailing reference edges plus a data transition; its window is leading reference time minus start offset through trailing reference time plus end offset.
 
@@ -80723,7 +80722,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-NOTIFIER
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 For nochange, optional notifier is a variable.
 
@@ -80735,7 +80734,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-REFERENCE
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 For nochange, reference is an edge-triggered timestamp/timecheck.
 
@@ -80747,7 +80746,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.4.6-EXTRACT-START
 
-`31.4.6` / `normal` / Execution confirmed
+`31.4.6` / `normal` / Test mapped; execution unconfirmed
 
 For nochange, start offset is constant.
 
@@ -80951,7 +80950,7 @@ Normative role: `mandatory`.
 
 ### SV2023-31.6-EXTRACT-NOTIFIER-POSITION-TEXT
 
-`31.6` / `boundary` / Execution confirmed
+`31.6` / `boundary` / Test mapped; execution unconfirmed
 
 The notifier is passed in the notifier position defined by each timing check's syntax: it is the last argument of $setup, $hold, $recovery, $removal, $skew, $period, $width and $nochange, while in $setuphold/$recrem it may be followed by optional timestamp_condition, timecheck_condition, delayed_reference and delayed_data, and in $timeskew/$fullskew by optional event_based_flag and remain_active_flag.
 
@@ -81277,7 +81276,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.2-EXTRACT-BACKANNOTATION
 
-`32.2` / `normal` / Execution confirmed
+`32.2` / `normal` / Test mapped; execution unconfirmed
 
 SDF backannotation updates specify path delays, specparams, timing constraints and interconnect delays.
 
@@ -81325,7 +81324,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.4-EXTRACT-SDF-SECTION-MAPPING
 
-`32.4` / `normal` / Execution confirmed
+`32.4` / `normal` / Test mapped; execution unconfirmed
 
 Within CELL, DELAY maps path/interconnect propagation values, TIMINGCHECK maps constraints and LABEL maps specparams; matching declarations receive replacement timing values.
 
@@ -81651,7 +81650,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.4.3-EXTRACT-LABEL-SPECPARAM
 
-`32.4.3` / `normal` / Execution confirmed
+`32.4.3` / `normal` / Test mapped; execution unconfirmed
 
 SDF LABEL updates specparams and reevaluates every expression containing an annotated specparam.
 
@@ -81713,7 +81712,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.4.4-EXTRACT-INTERCONNECT-HIERARCHICAL-EFFECT
 
-`32.4.4` / `normal` / Execution confirmed
+`32.4.4` / `normal` / Test mapped; execution unconfirmed
 
 A hierarchical annotation affects connected higher/lower ports according to direction; annotating from a source represents all source ports in its applicable hierarchy direction.
 
@@ -81812,7 +81811,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.4.4-EXTRACT-UPWARD-INTERCONNECT
 
-`32.4.4` / `normal` / Execution confirmed
+`32.4.4` / `normal` / Test mapped; execution unconfirmed
 
 For a load above its source, that load delay also applies to ports above the load or connecting above it.
 
@@ -83479,7 +83478,7 @@ Acceptance criterion: Configuration mechanisms support use of precompiled source
 
 Normative role: `mandatory`.
 
-- [test_config_precompiled_cells.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch33/test_config_precompiled_cells.sv) : Use the same configurations with source inputs and compiled cells. Compare the Slang hierarchy and Ghost output with the independent binding and Yosys proofs, then verify that selecting the alternate configuration swaps both outputs.
+- [test_config_precompiled_cells.sv](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/tests/ch33/test_config_precompiled_cells.sv) : Build the same configuration from source and from precompiled cells, then compare the east and west outputs to check which child was selected for each instance of the reused cell. The precompiled object path requires a separate check.
 
 ### SV2023-33.5.1-EXTRACT-SINGLE-PASS-PERSISTENCE
 
@@ -88980,7 +88979,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiVariables includes vpiReg/vpiRegArray is present, per Table 36-10.
 
@@ -88992,7 +88991,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiVariables includes vpiReg/vpiRegArray is present, per Table 36-10.
 
@@ -89052,7 +89051,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiReg iteration on vpiRegArray includes other variable objects is present, per Table 36-10.
 
@@ -89064,7 +89063,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiReg iteration on vpiRegArray includes other variable objects is present, per Table 36-10.
 
@@ -89125,7 +89124,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiRegArray iteration includes other variable arrays is present, per Table 36-10.
 
@@ -89137,7 +89136,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiRegArray iteration includes other variable arrays is present, per Table 36-10.
 
@@ -89197,7 +89196,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is present, per Table 36-10.
 
@@ -89209,7 +89208,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is present, per Table 36-10.
 
@@ -89269,7 +89268,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is present, per Table 36-10.
 
@@ -89281,7 +89280,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is present, per Table 36-10.
 
@@ -89342,7 +89341,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiMemory object is not applicable or absent, per Table 36-10.
 
@@ -89354,7 +89353,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiMemory object is not applicable or absent, per Table 36-10.
 
@@ -89415,7 +89414,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiMemoryWord object is not applicable or absent, per Table 36-10.
 
@@ -89427,7 +89426,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiMemoryWord object is not applicable or absent, per Table 36-10.
 
@@ -89487,7 +89486,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiIntegerVar/vpiTimeVar array objects is not applicable or absent, per Table 36-10.
 
@@ -89499,7 +89498,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiIntegerVar/vpiTimeVar array objects is not applicable or absent, per Table 36-10.
 
@@ -89560,7 +89559,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2005
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2005 compatibility, vpiRealVar array object is not applicable or absent, per Table 36-10.
 
@@ -89572,7 +89571,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2009
 
-`36.12.1` / `normal` / Execution confirmed
+`36.12.1` / `normal` / Test mapped; execution unconfirmed
 
 Under 1800-2009 compatibility, vpiRealVar array object is not applicable or absent, per Table 36-10.
 
@@ -89778,7 +89777,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2017
 
-`36.12.2.1` / `normal` / Execution confirmed
+`36.12.2.1` / `normal` / Test mapped; execution unconfirmed
 
 VPI_COMPATIBILITY_VERSION_1800v2017 selects the corresponding compile-bound compatibility version.
 
@@ -89790,7 +89789,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2023
 
-`36.12.2.1` / `normal` / Execution confirmed
+`36.12.2.1` / `normal` / Test mapped; execution unconfirmed
 
 VPI_COMPATIBILITY_VERSION_1800v2023 selects the corresponding compile-bound compatibility version.
 
@@ -90384,7 +90383,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.3.2-EXTRACT-ADDITIONAL-TYPE
 
-`37.3.2` / `normal` / Execution confirmed
+`37.3.2` / `normal` / Test mapped; execution unconfirmed
 
 For applicable objects, vpiDelayType/vpiNetType/vpiOpType/vpiPrimType/vpiResolvedNetType/vpiTchkType return integer subtype constants via vpi_get and constant names via vpi_get_str.
 
@@ -90787,7 +90786,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-002
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 37.5 defines a one-to-one relation from module to expression, using tag vpiIndex; traverse with vpi_handle and the stated special-case constraints.
 
@@ -90799,7 +90798,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-003
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 37.5 defines a one-to-one relation from module to clocking block, using tag vpiGlobalClocking; traverse with vpi_handle and the stated special-case constraints.
 
@@ -90811,7 +90810,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-004
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 37.5 defines a one-to-one relation from module to clocking block, using tag vpiDefaultClocking; traverse with vpi_handle and the stated special-case constraints.
 
@@ -90823,7 +90822,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-005
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 37.5 defines a one-to-one relation from module to expression/distribution, using tag vpiDefaultDisableIff; traverse with vpi_handle and the stated special-case constraints.
 
@@ -91207,7 +91206,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-037
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 37.5 defines a one-to-many relation from module to alias statement, using the untagged alias statement access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -91267,7 +91266,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-042
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 module exposes vpiDefDecayTime as integer, representing default decay time; access it with the appropriate property routine under 37.3.1.
 
@@ -91279,7 +91278,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-MODULE-INDEX
 
-`37.5` / `normal` / Execution confirmed
+`37.5` / `normal` / Test mapped; execution unconfirmed
 
 vpiIndex returns the module array index when the module is an array element, otherwise NULL.
 
@@ -91907,7 +91906,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-001
 
-`37.10` / `normal` / Execution confirmed
+`37.10` / `normal` / Test mapped; execution unconfirmed
 
 The 37.10 VPI model includes package in the instance group; group properties and relationships apply to this member.
 
@@ -91919,7 +91918,7 @@ Normative role: `definition`.
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-002
 
-`37.10` / `normal` / Execution confirmed
+`37.10` / `normal` / Test mapped; execution unconfirmed
 
 The 37.10 VPI model includes interface in the instance group; group properties and relationships apply to this member.
 
@@ -91931,7 +91930,7 @@ Normative role: `definition`.
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-003
 
-`37.10` / `normal` / Execution confirmed
+`37.10` / `normal` / Test mapped; execution unconfirmed
 
 The 37.10 VPI model includes program in the instance group; group properties and relationships apply to this member.
 
@@ -92567,7 +92566,7 @@ Normative role: `definition`.
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-056
 
-`37.10` / `normal` / Execution confirmed
+`37.10` / `normal` / Test mapped; execution unconfirmed
 
 package exposes vpiUnit as Boolean, representing compilation-unit status; access it with the appropriate property routine under 37.3.1.
 
@@ -92807,7 +92806,7 @@ Normative role: `definition`.
 
 ### SV2023-37.10-EXTRACT-INSTANCE-FULLNAME
 
-`37.10` / `normal` / Execution confirmed
+`37.10` / `normal` / Test mapped; execution unconfirmed
 
 Compilation-unit object full names begin $unit:: and may be ambiguous. Package vpiFullName is its package name and should end ::; package members begin package-name::, with :: between package and following component. Other separators are . except class definitions.
 
@@ -92843,7 +92842,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.10-EXTRACT-MODULE-ENCLOSURE
 
-`37.10` / `normal` / Execution confirmed
+`37.10` / `normal` / Test mapped; execution unconfirmed
 
 vpiModule returns the containing module instance if any, otherwise NULL; vpiInstance always returns the immediate package/module/interface/program instance.
 
@@ -94178,7 +94177,7 @@ Normative role: `definition`.
 
 ### SV2023-37.13-EXTRACT-IO-DIRECTION-UNDEFINED
 
-`37.13` / `normal` / Execution confirmed
+`37.13` / `normal` / Test mapped; execution unconfirmed
 
 IO direction is undefined for a reference whose actual is an interface/modport declaration, or whose expression is a virtual-interface variable.
 
@@ -94587,7 +94586,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-003
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 37.15 defines a one-to-many relation from reference object to ports, using the untagged ports access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -94599,7 +94598,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-004
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 37.15 defines a one-to-many relation from reference object to ports, using tag vpiPortInst; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -94611,7 +94610,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 37.15 defines a one-to-one relation from reference object to instance, using the untagged instance access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -94623,7 +94622,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-006
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 37.15 defines a one-to-one relation from reference object to task/function, using the untagged task/function access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -94635,7 +94634,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-007
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 37.15 defines a one-to-one relation from reference object to typespec, using the untagged typespec access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -94683,7 +94682,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-011
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 reference object exposes vpiFullName as string, representing full reference name; access it with the appropriate property routine under 37.3.1.
 
@@ -94719,7 +94718,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-REF-ACQUISITION
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 Reference objects can be obtained through port connections, expressions using them, or instance/subroutine IO declarations.
 
@@ -94743,7 +94742,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.15-EXTRACT-REF-CASES
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 A reference object represents a declared reference to an instantiated actual: ref-port low-connection variable/event/event-array and its subelements, interface/modport local port declarations and their nets/variables/events/event-arrays, or ref task/function formal and subelements.
 
@@ -94767,7 +94766,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.15-EXTRACT-REF-GENERIC
 
-`37.15` / `normal` / Execution confirmed
+`37.15` / `normal` / Test mapped; execution unconfirmed
 
 vpiGeneric is true for generic-interface references, false for nongeneric-interface references and vpiUndefined for every other reference kind.
 
@@ -103349,7 +103348,7 @@ Normative role: `definition`.
 
 ### SV2023-37.41-EXTRACT-DIAGRAM-005
 
-`37.41` / `normal` / Execution confirmed
+`37.41` / `normal` / Test mapped; execution unconfirmed
 
 37.41 defines a one-to-one relation from function call to function, using the untagged function access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103361,7 +103360,7 @@ Normative role: `definition`.
 
 ### SV2023-37.41-EXTRACT-DIAGRAM-006
 
-`37.41` / `normal` / Execution confirmed
+`37.41` / `normal` / Test mapped; execution unconfirmed
 
 37.41 defines a one-to-one relation from task call to task, using the untagged task access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103589,7 +103588,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.41-EXTRACT-DPI-VERSION-NAME
 
-`37.41` / `normal` / Execution confirmed
+`37.41` / `normal` / Test mapped; execution unconfirmed
 
 vpiDPICStr returns vpiDPI for DPI and vpiDPIC for DPI-C; vpiDPICIdentifier returns the C linkage name.
 
@@ -103650,7 +103649,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.42-EXTRACT-BUILTIN-METHOD-DECLARATION
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 Built-in method function calls return NULL vpiFunction and built-in method task calls NULL vpiTask.
 
@@ -103662,7 +103661,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-001
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 The 37.42 VPI model includes task call in the task/function call group; group properties and relationships apply to this member.
 
@@ -103674,7 +103673,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-002
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 The 37.42 VPI model includes function call in the task/function call group; group properties and relationships apply to this member.
 
@@ -103686,7 +103685,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-003
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 The 37.42 VPI model includes method function call in the task/function call group; group properties and relationships apply to this member.
 
@@ -103698,7 +103697,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-004
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 The 37.42 VPI model includes method task call in the task/function call group; group properties and relationships apply to this member.
 
@@ -103734,7 +103733,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-007
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from task/function call to scope, using the untagged scope access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103758,7 +103757,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-009
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from task call to task, using the untagged task access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103770,7 +103769,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-010
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from function call to function, using the untagged function access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103782,7 +103781,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-011
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from method function call to function, using the untagged function access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103794,7 +103793,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-012
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from method task call to task, using the untagged task access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103806,7 +103805,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-013
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from method function call to expression, using tag vpiPrefix; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103818,7 +103817,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-014
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from method function call to expression/constraint, using tag vpiWith; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103830,7 +103829,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-015
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 method function call exposes vpiUserDefn as Boolean, representing user-defined method; access it with the appropriate property routine under 37.3.1.
 
@@ -103842,7 +103841,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-016
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from method task call to expression, using tag vpiPrefix; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103854,7 +103853,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-017
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 37.42 defines a one-to-one relation from method task call to expression/constraint, using tag vpiWith; traverse with vpi_handle and the stated special-case constraints.
 
@@ -103866,7 +103865,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-018
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 method task call exposes vpiUserDefn as Boolean, representing user-defined method; access it with the appropriate property routine under 37.3.1.
 
@@ -103878,7 +103877,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-019
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 function call exposes vpiFuncType as integer, representing function result type; access it with the appropriate property routine under 37.3.1.
 
@@ -103914,7 +103913,7 @@ Normative role: `definition`.
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-022
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 method function call supports value evaluation via vpi_get_value.
 
@@ -104059,7 +104058,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.42-EXTRACT-METHOD-PREFIX
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 vpiPrefix returns the object receiving the method invocation.
 
@@ -104071,7 +104070,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.42-EXTRACT-METHOD-WITH
 
-`37.42` / `normal` / Execution confirmed
+`37.42` / `normal` / Test mapped; execution unconfirmed
 
 vpiWith is available only on randomize and array-locator methods.
 
@@ -104421,7 +104420,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-001
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 37.45 defines a one-to-one relation from delay device to module, using the untagged module access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -104434,7 +104433,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-002
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 37.45 defines a one-to-one relation from delay device to input delay terminal, using tag vpiInTerm; traverse with vpi_handle and the stated special-case constraints.
 
@@ -104447,7 +104446,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-003
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 37.45 defines a one-to-one relation from delay device to output delay terminal, using tag vpiOutTerm; traverse with vpi_handle and the stated special-case constraints.
 
@@ -104460,7 +104459,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-004
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 37.45 defines a one-to-one relation from delay terminal to delay device, using the untagged delay device access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -104473,7 +104472,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-005
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 37.45 defines a one-to-many relation from input delay terminal to net drivers, using tag vpiDriver; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -104486,7 +104485,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-006
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 37.45 defines a one-to-many relation from output delay terminal to net loads, using tag vpiLoad; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -104499,7 +104498,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-007
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 delay device exposes vpiDelayType as integer, representing delay device kind; access it with the appropriate property routine under 37.3.1.
 
@@ -104512,7 +104511,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-008
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 delay terminal exposes vpiDelayType as integer, representing delay terminal kind; access it with the appropriate property routine under 37.3.1.
 
@@ -104525,7 +104524,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-009
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 Delay-terminal values are readable through vpi_get_value.
 
@@ -104538,7 +104537,7 @@ Normative role: `definition`.
 
 ### SV2023-37.45-EXTRACT-INPUT-BEFORE-DELAY
 
-`37.45` / `normal` / Execution confirmed
+`37.45` / `normal` / Test mapped; execution unconfirmed
 
 Input delay-terminal value changes precede the associated device delay; output terminal values change only after that delay.
 
@@ -104611,7 +104610,7 @@ Normative role: `definition`.
 
 ### SV2023-37.46-EXTRACT-DIAGRAM-005
 
-`37.46` / `normal` / Execution confirmed
+`37.46` / `normal` / Test mapped; execution unconfirmed
 
 The 37.46 VPI model includes delay terminal in the net drivers group; group properties and relationships apply to this member.
 
@@ -104660,7 +104659,7 @@ Normative role: `definition`.
 
 ### SV2023-37.46-EXTRACT-DIAGRAM-009
 
-`37.46` / `normal` / Execution confirmed
+`37.46` / `normal` / Test mapped; execution unconfirmed
 
 The 37.46 VPI model includes delay terminal in the net loads group; group properties and relationships apply to this member.
 
@@ -104926,7 +104925,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-CLOCKING-DEFAULTS
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 Block input/output skew relations and edge properties describe defaults; on a clocking IO declaration they describe that individual IO.
 
@@ -104951,7 +104950,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.48-EXTRACT-CLOCKING-VIRTUAL-PREFIX
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 vpiPrefix is non-NULL for a source clocking-block expression immediately prefixed by a virtual interface; if that interface currently has no value, vpiActual returns NULL.
 
@@ -105011,7 +105010,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-005
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 37.48 defines a one-to-one relation from clocking block to instance, using the untagged instance access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -105095,7 +105094,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-012
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 37.48 defines a one-to-one relation from clocking block to virtual-interface variable, using tag vpiPrefix; traverse with vpi_handle and the stated special-case constraints.
 
@@ -105107,7 +105106,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-013
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 37.48 defines a one-to-one relation from clocking block to clocking block, using tag vpiActual; traverse with vpi_handle and the stated special-case constraints.
 
@@ -105119,7 +105118,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-014
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 37.48 defines a one-to-one relation from clocking IO declaration to delay control, using tag vpiInputSkew; traverse with vpi_handle and the stated special-case constraints.
 
@@ -105131,7 +105130,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-015
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 37.48 defines a one-to-one relation from clocking IO declaration to expression, using tag vpiOutputSkew; traverse with vpi_handle and the stated special-case constraints.
 
@@ -105167,7 +105166,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-018
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 clocking block exposes vpiInputEdge as integer, representing input skew edge; access it with the appropriate property routine under 37.3.1.
 
@@ -105179,7 +105178,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-019
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 clocking block exposes vpiOutputEdge as integer, representing output skew edge; access it with the appropriate property routine under 37.3.1.
 
@@ -105203,7 +105202,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-021
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 clocking IO declaration exposes vpiInputEdge as integer, representing input skew edge; access it with the appropriate property routine under 37.3.1.
 
@@ -105215,7 +105214,7 @@ Normative role: `definition`.
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-022
 
-`37.48` / `normal` / Execution confirmed
+`37.48` / `normal` / Test mapped; execution unconfirmed
 
 clocking IO declaration exposes vpiOutputEdge as integer, representing output skew edge; access it with the appropriate property routine under 37.3.1.
 
@@ -109273,7 +109272,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-001
 
-`37.76` / `normal` / Execution confirmed
+`37.76` / `normal` / Test mapped; execution unconfirmed
 
 37.76 defines a one-to-many relation from instance to alias statement, using the untagged alias statement access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -109297,7 +109296,7 @@ Normative role: `definition`.
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-003
 
-`37.76` / `normal` / Execution confirmed
+`37.76` / `normal` / Test mapped; execution unconfirmed
 
 37.76 defines a one-to-one relation from alias statement to expression, using tag vpiLhs; traverse with vpi_handle and the stated special-case constraints.
 
@@ -109309,7 +109308,7 @@ Normative role: `definition`.
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-004
 
-`37.76` / `normal` / Execution confirmed
+`37.76` / `normal` / Test mapped; execution unconfirmed
 
 37.76 defines a one-to-one relation from alias statement to expression, using tag vpiRhs; traverse with vpi_handle and the stated special-case constraints.
 
@@ -111326,7 +111325,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.4-EXTRACT-CONTROL-RESET
 
-`38.4` / `normal` / Execution confirmed
+`38.4` / `normal` / Test mapped; execution unconfirmed
 
 vpiReset takes stop_value, reset_value and diagnostics_value integers matching $reset and executes it after application return.
 
@@ -111859,7 +111858,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.14-EXTRACT-USERDATA-RESTART
 
-`38.14` / `normal` / Execution confirmed
+`38.14` / `normal` / Test mapped; execution unconfirmed
 
 After reset/restart get_userdata returns NULL; the application saves/restores underlying data through put_data/get_data and may reestablish associations during/after cbEndOfRestart/cbEndOfReset.
 
@@ -113238,7 +113237,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.33-EXTRACT-PUT-USERDATA-RESET
 
-`38.33` / `normal` / Execution confirmed
+`38.33` / `normal` / Test mapped; execution unconfirmed
 
 Reset/restart clears userdata associations to NULL; application data must be saved/restored using put_data/get_data and may be reassociated during/after end-of-reset/restart callbacks.
 
@@ -115056,7 +115055,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.36.3-EXTRACT-ACTIONS-VERSUS-FEATURES
 
-`38.36.3` / `normal` / Execution confirmed
+`38.36.3` / `normal` / Test mapped; execution unconfirmed
 
 Action callbacks are required in all VPI-compliant tools; optional tool features need not exist everywhere.
 
@@ -115074,7 +115073,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.36.3-EXTRACT-RESET-CALLBACK-ORDER
 
-`38.36.3` / `normal` / Execution confirmed
+`38.36.3` / `normal` / Test mapped; execution unconfirmed
 
 cbStartOfReset occurs before reset time returns to zero; cbEndOfReset occurs after time/initial net-variable restoration and before initial/always procedural execution. Both occur for direct $reset and vpi_control reset.
 
@@ -115087,7 +115086,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.36.3-EXTRACT-RESTART-CALLBACK-SURVIVAL
 
-`38.36.3` / `normal` / Execution confirmed
+`38.36.3` / `normal` / Test mapped; execution unconfirmed
 
 Restart removes all callbacks except cbStartOfRestart/cbEndOfRestart; only those existing registrations survive.
 
@@ -118650,7 +118649,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-ANSI-EXPLICIT-PORT
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 An explicit ANSI port has optional direction, dot port identifier and parentheses with an optional expression.
 
@@ -118710,7 +118709,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-NONANSI-PORT-LIST
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A non-ANSI port list is parenthesized one-or-more comma-separated port productions; a port may itself be empty.
 
@@ -118770,7 +118769,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INOUT
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A port declaration may be a inout declaration preceded by zero or more attributes.
 
@@ -118782,7 +118781,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INPUT
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A port declaration may be a input declaration preceded by zero or more attributes.
 
@@ -118794,7 +118793,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INTERFACE-PORT
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A port declaration may be a interface port declaration preceded by zero or more attributes.
 
@@ -118806,7 +118805,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-OUTPUT
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A port declaration may be a output declaration preceded by zero or more attributes.
 
@@ -118818,7 +118817,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-REF
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A port declaration may be a ref declaration preceded by zero or more attributes.
 
@@ -118842,7 +118841,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-EXPRESSION
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A port expression is one port reference or a brace concatenation of one or more comma-separated port references; a port reference is an identifier with constant_select.
 
@@ -118854,7 +118853,7 @@ Normative role: `definition`.
 
 ### SV2023-A.1.3-EXTRACT-PORT-FORMS
 
-`A.1.3` / `normal` / Execution confirmed
+`A.1.3` / `normal` / Test mapped; execution unconfirmed
 
 A non-ANSI port is an optional port expression or dot identifier and parentheses containing an optional port expression.
 
@@ -122569,7 +122568,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BIN-KINDS
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 Bins keywords are bins, illegal_bins and ignore_bins; bins/options may also be coverage option.
 
@@ -122581,7 +122580,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BINS-DEFAULT
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A bins/option entry permits bins keyword, identifier with optional size brackets, = default, optional iff; all parenthesized with/iff expressions follow their respective grammar productions.
 
@@ -122593,7 +122592,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BINS-DEFAULT-SEQUENCE
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A bins/option entry permits bins keyword, identifier = default sequence, optional iff; all parenthesized with/iff expressions follow their respective grammar productions.
 
@@ -122605,7 +122604,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BINS-RANGE
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A bins/option entry permits optional wildcard, bins keyword, identifier with optional brackets containing optional covergroup expression, = brace-delimited range list, optional with expression and optional iff; all parenthesized with/iff expressions follow their respective grammar productions.
 
@@ -122617,7 +122616,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BINS-SET
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A bins/option entry permits optional wildcard, bins keyword, identifier with optional size brackets, = set expression, optional iff; all parenthesized with/iff expressions follow their respective grammar productions.
 
@@ -122629,7 +122628,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BINS-TRANS
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A bins/option entry permits optional wildcard, bins keyword, identifier with optional empty brackets, = transition list, optional iff; all parenthesized with/iff expressions follow their respective grammar productions.
 
@@ -122641,7 +122640,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-BINS-WITH
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A bins/option entry permits optional wildcard, bins keyword, identifier with optional size brackets, = coverpoint identifier with(with expression), optional iff; all parenthesized with/iff expressions follow their respective grammar productions.
 
@@ -122689,7 +122688,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-COVERAGE-RANGES
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A covergroup range list is nonempty comma-separated values/ranges; each permits expression, bracketed low:high, $:high, low:$, center +/- delta or center +%- percentage.
 
@@ -122894,7 +122893,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-TRANSITION-REPEAT
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A transition-range list is range-list item optionally followed by \[* repeat\], \[-\> repeat\] or \[= repeat\]; repeat is covergroup expression or expression colon expression.
 
@@ -122906,7 +122905,7 @@ Normative role: `definition`.
 
 ### SV2023-A.2.11-EXTRACT-TRANSITIONS
 
-`A.2.11` / `normal` / Execution confirmed
+`A.2.11` / `normal` / Test mapped; execution unconfirmed
 
 A transition list is nonempty comma-separated parenthesized transition sets; each set contains one or more transition-range lists separated by =\>.
 
@@ -146780,7 +146779,7 @@ Normative role: `mandatory`.
 
 ### SV2023-L.2-EXTRACT-RECENT-VERSIONS
 
-`L.2` / `normal` / Execution confirmed
+`L.2` / `normal` / Test mapped; execution unconfirmed
 
 2023 and 2017 compatibility selections define the 2012 compatibility selection for function remapping.
 
@@ -146853,7 +146852,7 @@ Normative role: `definition`.
 
 ### SV2023-M.2-EXTRACT-CLOCK-EDGES
 
-`M.2` / `normal` / Execution confirmed
+`M.2` / `normal` / Test mapped; execution unconfirmed
 
 Input/output edge properties return vpiNoEdge,vpiPosedge or vpiNegedge.
 
@@ -146865,7 +146864,7 @@ Normative role: `definition`.
 
 ### SV2023-M.2-EXTRACT-COMPAT-QUERY
 
-`M.2` / `normal` / Execution confirmed
+`M.2` / `normal` / Test mapped; execution unconfirmed
 
 Compatibility-mode property queries use NULL object.
 
