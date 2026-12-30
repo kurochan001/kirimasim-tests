@@ -6,9 +6,9 @@
 
 This report covers only the registered finite models. It does not give requirement coverage or coverage of the combinations of the whole language. Coverage by the plan is kept apart from passes confirmed by results. No existing test was removed. A reduction in selected case count is not a measured reduction in runtime.
 
-See the [introduction guide](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/interaction-verification.en.md) for the generators, how to use them and the limits of this method.
+See the [introduction guide](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/interaction-verification.en.md) for the generators, how to use them and the limits of this method.
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2378,7 +2378,7 @@ Each snapshot is evaluated independently. Partial successes of different version
 ### results/icarus.json
 
 - Environment: Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7).
-- Execution timestamp: 2026-12-30T01:14:32.377326+00:00.
+- Execution timestamp: 2026-12-30T07:31:52.584408+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-30T02:09:31.830502+00:00.
+- Environment: kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-30T08:17:24.342482+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -3518,7 +3518,7 @@ Each snapshot is evaluated independently. Partial successes of different version
 ### results/lyra.json
 
 - Environment: Lyra (commit 388adebdc273).
-- Execution timestamp: 2026-12-30T03:32:49.738728+00:00.
+- Execution timestamp: 2026-12-30T07:46:54.142003+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 111/126.
@@ -4088,7 +4088,7 @@ Each snapshot is evaluated independently. Partial successes of different version
 ### results/verilator.json
 
 - Environment: Verilator 5.055 devel rev v5.054-720-gcc0cb5ce.
-- Execution timestamp: 2026-12-30T01:47:02.063064+00:00.
+- Execution timestamp: 2026-12-30T08:04:50.958820+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/xezim.json
 
-- Environment: xezim version 0.11.8 (commit 2e105fd85fd1).
-- Execution timestamp: 2026-12-30T02:10:14.658105+00:00.
+- Environment: xezim version 0.11.8 (commit 51ef873639f4).
+- Execution timestamp: 2026-12-30T07:49:53.049119+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -4796,9 +4796,9 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/4.
   - Case statuses: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - heap_file_monitor_context:
-  - 2-factor combinations confirmed by a pass: 0/40.
-  - Mandatory cases: 0/3.
-  - Case statuses: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 36/40.
+  - Mandatory cases: 2/3.
+  - Case statuses: pass=16, fail=2, known=0, unsupported=0, stale=0, not_run=0.
 - compound_shift_target:
   - 2-factor combinations confirmed by a pass: 308/308.
   - 3-factor combinations confirmed by a pass: 90/90.
@@ -4880,10 +4880,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 0/6.
   - Case statuses: pass=0, fail=39, known=0, unsupported=0, stale=0, not_run=0.
 - typed_memory_file:
-  - 2-factor combinations confirmed by a pass: 0/248.
-  - 3-factor combinations confirmed by a pass: 0/82.
-  - Mandatory cases: 0/6.
-  - Case statuses: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 248/248.
+  - 3-factor combinations confirmed by a pass: 82/82.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - program_descendant_shutdown:
   - 2-factor combinations confirmed by a pass: 0/109.
   - 3-factor combinations confirmed by a pass: 0/38.
@@ -4915,10 +4915,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 1/6.
   - Case statuses: pass=4, fail=21, known=0, unsupported=0, stale=0, not_run=0.
 - generated_udp_state:
-  - 2-factor combinations confirmed by a pass: 131/165.
-  - 3-factor combinations confirmed by a pass: 38/68.
-  - Mandatory cases: 3/6.
-  - Case statuses: pass=18, fail=18, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 165/165.
+  - 3-factor combinations confirmed by a pass: 68/68.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - interface_header_import:
   - 2-factor combinations confirmed by a pass: 183/183.
   - 3-factor combinations confirmed by a pass: 78/78.

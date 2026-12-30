@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
  "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
- "time": "2026-12-29T06:34:52Z",
- "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52433672528",
+ "time": "2026-12-30T03:33:18Z",
+ "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52649079950",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -3004,6 +3004,7 @@
   "ch21/test_readmem_dynamic_array_not_resized": "known",
   "ch21/test_readmem_multidim_packed": "known",
   "ch21/test_readmem_range_error_keeps_prior_words_with_nonzero_memory_bounds": "known",
+  "ch21/test_readmem_slice_before_unspecified_dimension": "known",
   "ch21/test_readmem_stops_at_address_outside_selected_slice_without_resuming": "known",
   "ch21/test_readmem_text_accepts_comments_as_the_only_word_separator": "known",
   "ch21/test_readmemb_honors_multiple_address_tokens_on_one_line": "pass",
@@ -5200,6 +5201,7 @@
   "ch37/test_vpi_resolved_net_type_strings_match_distinct_interconnect_merges": "known",
   "ch37/test_vpi_restart_releases_previous_handles": "known",
   "ch37/test_vpi_root_lookup_restrictions": "known",
+  "ch37/test_vpi_scalar_continuous_load": "known",
   "ch37/test_vpi_scope_item_back_relations": "known",
   "ch37/test_vpi_scope_lifetimes": "known",
   "ch37/test_vpi_scopes": "known",
@@ -22959,12 +22961,12 @@
   "counts": {
    "pass": 11898,
    "fail": 32,
-   "known": 11018,
+   "known": 11020,
    "unsupported": 0,
    "not_run": 0
   },
   "numerator": 11898,
-  "denominator": 22948,
+  "denominator": 22950,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22996,7 +22998,7 @@
    "ch5/test_tool_system_function_raw_simulation_time"
   ],
   "raw_not_applicable_present": 1,
-  "recorded_core": 22949,
-  "expected_core": 22949
+  "recorded_core": 22951,
+  "expected_core": 22951
  }
 }

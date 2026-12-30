@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "527996e2c79872a220de02758492e181367beec086b9fa2ecbe35ec9c59474c4",
+  "source_sha256": "3e2899d7d8e5b64b042183275aaedcf867d0b8d2e92917ea41e4754fb4e0c8e7",
   "models": [
     {
       "id": "scheduling_visibility",
@@ -66246,7 +66246,7 @@
       "source": "results/icarus.json",
       "simulator": "icarus",
       "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
-      "generated_at": "2026-12-30T01:14:32.377326+00:00",
+      "generated_at": "2026-12-30T07:31:52.584408+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -69865,8 +69865,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0",
-      "generated_at": "2026-12-30T02:09:31.830502+00:00",
+      "version": "kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0",
+      "generated_at": "2026-12-30T08:17:24.342482+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -73486,7 +73486,7 @@
       "source": "results/lyra.json",
       "simulator": "lyra",
       "version": "Lyra (commit 388adebdc273)",
-      "generated_at": "2026-12-30T03:32:49.738728+00:00",
+      "generated_at": "2026-12-30T07:46:54.142003+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -77106,7 +77106,7 @@
       "source": "results/verilator.json",
       "simulator": "verilator",
       "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
-      "generated_at": "2026-12-30T01:47:02.063064+00:00",
+      "generated_at": "2026-12-30T08:04:50.958820+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -80725,8 +80725,8 @@
     {
       "source": "results/xezim.json",
       "simulator": "xezim",
-      "version": "xezim version 0.11.8 (commit 2e105fd85fd1)",
-      "generated_at": "2026-12-30T02:10:14.658105+00:00",
+      "version": "xezim version 0.11.8 (commit 51ef873639f4)",
+      "generated_at": "2026-12-30T07:49:53.049119+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -81541,8 +81541,8 @@
         },
         "heap_file_monitor_context": {
           "case_statuses": {
-            "pass": 0,
-            "fail": 18,
+            "pass": 16,
+            "fail": 2,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -81550,15 +81550,15 @@
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 36,
               "total": 40,
-              "missing": 40
+              "missing": 4
             }
           },
           "mandatory_witnesses": {
             "tests/gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_program.sv": "fail",
-            "tests/gen/ch21/test_gen_comb_file_monitor_queue_fd_package.sv": "fail",
-            "tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_function.sv": "fail"
+            "tests/gen/ch21/test_gen_comb_file_monitor_queue_fd_package.sv": "pass",
+            "tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_function.sv": "pass"
           },
           "provenance_problem": "",
           "complete": false
@@ -82076,8 +82076,8 @@
         },
         "typed_memory_file": {
           "case_statuses": {
-            "pass": 0,
-            "fail": 36,
+            "pass": 36,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -82085,26 +82085,26 @@
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 248,
               "total": 248,
-              "missing": 248
+              "missing": 0
             },
             "3": {
-              "passed": 0,
+              "passed": 82,
               "total": 82,
-              "missing": 82
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch21/test_gen_cross_memfile_1_bit_plain_known_bin_all_up_logic_forward.sv": "fail",
-            "tests/gen/ch21/test_gen_cross_memfile_129_logic_enum_z_hex_middle_down_bit_reverse.sv": "fail",
-            "tests/gen/ch21/test_gen_cross_memfile_65_logic_plain_x_bin_all_down_logic_reverse.sv": "fail",
-            "tests/gen/ch21/test_gen_cross_memfile_33_bit_enum_x_hex_single_up_logic_forward.sv": "fail",
-            "tests/gen/ch21/test_gen_cross_memfile_32_logic_enum_known_bin_middle_up_bit_reverse.sv": "fail",
-            "tests/gen/ch21/test_gen_cross_memfile_64_bit_plain_known_hex_all_down_bit_forward.sv": "fail"
+            "tests/gen/ch21/test_gen_cross_memfile_1_bit_plain_known_bin_all_up_logic_forward.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_memfile_129_logic_enum_z_hex_middle_down_bit_reverse.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_memfile_65_logic_plain_x_bin_all_down_logic_reverse.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_memfile_33_bit_enum_x_hex_single_up_logic_forward.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_memfile_32_logic_enum_known_bin_middle_up_bit_reverse.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_memfile_64_bit_plain_known_hex_all_down_bit_forward.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "program_descendant_shutdown": {
           "case_statuses": {
@@ -82298,8 +82298,8 @@
         },
         "generated_udp_state": {
           "case_statuses": {
-            "pass": 18,
-            "fail": 18,
+            "pass": 36,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -82307,26 +82307,26 @@
           },
           "coverage": {
             "2": {
-              "passed": 131,
+              "passed": 165,
               "total": 165,
-              "missing": 34
+              "missing": 0
             },
             "3": {
-              "passed": 38,
+              "passed": 68,
               "total": 68,
-              "missing": 30
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch29/test_gen_cross_udpstate_1_bit_known_rise_0_if_shared.sv": "fail",
+            "tests/gen/ch29/test_gen_cross_udpstate_1_bit_known_rise_0_if_shared.sv": "pass",
             "tests/gen/ch29/test_gen_cross_udpstate_129_logic_z_fall_2_case_masked.sv": "pass",
-            "tests/gen/ch29/test_gen_cross_udpstate_65_bit_x_rise_1_if_masked.sv": "fail",
+            "tests/gen/ch29/test_gen_cross_udpstate_65_bit_x_rise_1_if_masked.sv": "pass",
             "tests/gen/ch29/test_gen_cross_udpstate_33_logic_x_fall_0_case_shared.sv": "pass",
             "tests/gen/ch29/test_gen_cross_udpstate_32_logic_known_rise_1_case_masked.sv": "pass",
-            "tests/gen/ch29/test_gen_cross_udpstate_64_bit_z_fall_2_if_shared.sv": "fail"
+            "tests/gen/ch29/test_gen_cross_udpstate_64_bit_z_fall_2_if_shared.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "interface_header_import": {
           "case_statuses": {

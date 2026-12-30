@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2378,7 +2378,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/icarus.json
 
 - 環境: Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)。
-- 実行日時: 2026-12-30T01:14:32.377326+00:00。
+- 実行日時: 2026-12-30T07:31:52.584408+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2947,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0。
-- 実行日時: 2026-12-30T02:09:31.830502+00:00。
+- 環境: kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0。
+- 実行日時: 2026-12-30T08:17:24.342482+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3518,7 +3518,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/lyra.json
 
 - 環境: Lyra (commit 388adebdc273)。
-- 実行日時: 2026-12-30T03:32:49.738728+00:00。
+- 実行日時: 2026-12-30T07:46:54.142003+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4088,7 +4088,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/verilator.json
 
 - 環境: Verilator 5.055 devel rev v5.054-720-gcc0cb5ce。
-- 実行日時: 2026-12-30T01:47:02.063064+00:00。
+- 実行日時: 2026-12-30T08:04:50.958820+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4657,8 +4657,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/xezim.json
 
-- 環境: xezim version 0.11.8 (commit 2e105fd85fd1)。
-- 実行日時: 2026-12-30T02:10:14.658105+00:00。
+- 環境: xezim version 0.11.8 (commit 51ef873639f4)。
+- 実行日時: 2026-12-30T07:49:53.049119+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4796,9 +4796,9 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 4/4。
   - ケース状態: pass=27, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - heap_file_monitor_context:
-  - 2因子の合格確認済み組合せ: 0/40。
-  - 必須ケース: 0/3。
-  - ケース状態: pass=0, fail=18, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 36/40。
+  - 必須ケース: 2/3。
+  - ケース状態: pass=16, fail=2, known=0, unsupported=0, stale=0, not_run=0。
 - compound_shift_target:
   - 2因子の合格確認済み組合せ: 308/308。
   - 3因子の合格確認済み組合せ: 90/90。
@@ -4880,10 +4880,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 0/6。
   - ケース状態: pass=0, fail=39, known=0, unsupported=0, stale=0, not_run=0。
 - typed_memory_file:
-  - 2因子の合格確認済み組合せ: 0/248。
-  - 3因子の合格確認済み組合せ: 0/82。
-  - 必須ケース: 0/6。
-  - ケース状態: pass=0, fail=36, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 248/248。
+  - 3因子の合格確認済み組合せ: 82/82。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - program_descendant_shutdown:
   - 2因子の合格確認済み組合せ: 0/109。
   - 3因子の合格確認済み組合せ: 0/38。
@@ -4915,10 +4915,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 1/6。
   - ケース状態: pass=4, fail=21, known=0, unsupported=0, stale=0, not_run=0。
 - generated_udp_state:
-  - 2因子の合格確認済み組合せ: 131/165。
-  - 3因子の合格確認済み組合せ: 38/68。
-  - 必須ケース: 3/6。
-  - ケース状態: pass=18, fail=18, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 165/165。
+  - 3因子の合格確認済み組合せ: 68/68。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=36, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - interface_header_import:
   - 2因子の合格確認済み組合せ: 183/183。
   - 3因子の合格確認済み組合せ: 78/78。

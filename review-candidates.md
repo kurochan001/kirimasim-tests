@@ -8,20 +8,20 @@ Tests and clauses whose expected results rest least on anything but the reading 
 
 | Simulator | Version | Time | Suite commit |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` | 2026-12-30T03:33:18Z | `677d252b` |
-| Verilator | `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` | 2026-12-30T03:33:18Z | `677d252b` |
-| kirimasim | `kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0` | 2026-12-30T03:33:18Z | `677d252b` |
-| Lyra | `Lyra (commit 388adebdc273)` | 2026-12-30T03:33:18Z | `677d252b` |
-| Xezim | `xezim version 0.11.8 (commit 2e105fd85fd1)` | 2026-12-30T03:33:18Z | `677d252b` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` | 2026-12-30T08:18:26Z | `eea292de` |
+| Verilator | `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` | 2026-12-30T08:18:26Z | `eea292de` |
+| kirimasim | `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` | 2026-12-30T08:18:26Z | `eea292de` |
+| Lyra | `Lyra (commit 388adebdc273)` | 2026-12-30T08:18:26Z | `eea292de` |
+| Xezim | `xezim version 0.11.8 (commit 51ef873639f4)` | 2026-12-30T08:18:26Z | `eea292de` |
 
 ## Counts
 
 | Candidate | Number |
 | --- | ---: |
 | Spec only, failing on Xezim, kirimasim and Lyra | 3 |
-| Spec only, passing on kirimasim alone | 1189 |
-| Other spec-only tests passing nowhere | 63 |
-| Release oracle, failing on both Xezim and Lyra | 92 |
+| Spec only, passing on kirimasim alone | 1166 |
+| Other spec-only tests passing nowhere | 62 |
+| Release oracle, failing on both Xezim and Lyra | 90 |
 | Clauses whose citing tests are all spec only | 253 |
 | Tests with contested readings | 292 |
 
@@ -44,13 +44,7 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch10/test_illegal_user_nettype_assignment_two_delays`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch10/test_illegal_user_nettype_assignment_two_delays.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch10/test_interconnect_array_declaration_delay_and_two_declarators`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch10/test_interconnect_array_declaration_delay_and_two_declarators.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch10/test_net_declaration_delay_preserves_large_integral_tick`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch10/test_net_declaration_delay_preserves_large_integral_tick.sv) | `Ik Vk Kp Lu Xf` |
-| [`ch11/test_conditional_real_shortreal_branch_promotion`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_conditional_real_shortreal_branch_promotion.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch11/test_illegal_stream_with_negative_index_on_dynamic_array`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_illegal_stream_with_negative_index_on_dynamic_array.sv) | `Ik Vk Kp Lf Xf` |
-| [`ch11/test_stream_item_order_struct_union_object_assoc`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_stream_item_order_struct_union_object_assoc.sv) | `Ik Vk Kp Lf Xf` |
-| [`ch11/test_stream_unpack_below_declared_range_discards_only_prefix`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_stream_unpack_below_declared_range_discards_only_prefix.sv) | `Ik Vk Kp Lf Xf` |
-| [`ch11/test_stream_unpack_outside_fixed_array_updates_only_in_range_entries`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_stream_unpack_outside_fixed_array_updates_only_in_range_entries.sv) | `Ik Vk Kp Lf Xf` |
-| [`ch11/test_stream_unpack_partial_fixed_extent_reports_runtime_error`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_stream_unpack_partial_fixed_extent_reports_runtime_error.sv) | `Ik Vk Kp Lf Xf` |
-| [`ch11/test_stream_unpack_reports_fixed_range_overflow_and_preserves_overlap`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_stream_unpack_reports_fixed_range_overflow_and_preserves_overlap.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch11/test_wide_stream_unpack_inverts_short_chunk_permutation`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_wide_stream_unpack_inverts_short_chunk_permutation.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch11/test_wide_stream_unpacks_across_fields_and_converts_only_two_state_field`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_wide_stream_unpacks_across_fields_and_converts_only_two_state_field.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch13/test_discarded_function_return_warns_only_without_void_cast`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch13/test_discarded_function_return_warns_only_without_void_cast.sv) | `Ik Vk Kp Lf Xf` |
@@ -169,7 +163,6 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch21/test_evcd_node_grammar_preserves_both_declared_range_directions`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_evcd_node_grammar_preserves_both_declared_range_directions.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch21/test_evcd_port_node_declarations`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_evcd_port_node_declarations.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch21/test_evcd_port_states_strengths_and_controls`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_evcd_port_states_strengths_and_controls.sv) | `Ik Vk Kp Lf Xf` |
-| [`ch21/test_fclose_cancels_fmonitor_fstrobe`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_fclose_cancels_fmonitor_fstrobe.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch21/test_fread_unpacked_struct_union`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_fread_unpacked_struct_union.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch21/test_illegal_display_strength_vector_net`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_illegal_display_strength_vector_net.sv) | `Ik Vk Kp Lf Xf` |
 | [`ch21/test_illegal_value_plusargs_bad_format`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch21/test_illegal_value_plusargs_bad_format.sv) | `Ik Vk Kp Lf Xf` |
@@ -543,6 +536,7 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch37/test_vpi_put_value_rejects_side_effect_in_bit_select_index`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_put_value_rejects_side_effect_in_bit_select_index.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_put_value_side_effect`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_put_value_side_effect.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_ref_obj_actual`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_ref_obj_actual.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch37/test_vpi_ref_obj_kinds_relations`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_ref_obj_kinds_relations.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_ref_port_simple_expression_use`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_ref_port_simple_expression_use.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_reg_array_scope_index`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_reg_array_scope_index.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_resolved_net_type_strings_match_distinct_interconnect_merges`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_resolved_net_type_strings_match_distinct_interconnect_merges.sv) | `Ik Vk Kp Lu Xf` |
@@ -957,24 +951,8 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`gen/ch20/test_gen_cross_dpiquery_3_down_neg_varied_33_open_offset_switch_variable`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch20/test_gen_cross_dpiquery_3_down_neg_varied_33_open_offset_switch_variable.sv) | `Ik Vk Kp Lf Xf` |
 | [`gen/ch20/test_gen_cross_dpiquery_3_mixed_neg_varied_33_sized_offset_same_literal`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch20/test_gen_cross_dpiquery_3_mixed_neg_varied_33_sized_offset_same_literal.sv) | `Ik Vk Kp Lf Xf` |
 | [`gen/ch20/test_gen_cross_dpiquery_3_up_neg_one_4_open_offset_switch_literal`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch20/test_gen_cross_dpiquery_3_up_neg_one_4_open_offset_switch_literal.sv) | `Ik Vk Kp Lf Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_always`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_always.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_fork`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_fork.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_function`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_function.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_generate`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_generate.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_initial`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_initial.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_interface`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_interface.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_fd_task`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_fd_task.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_package`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_package.sv) | `Ik Vk Kp Lu Xf` |
 | [`gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_program`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_program.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_fd_package`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_fd_package.sv) | `Ik Vk Kp Lu Xf` |
 | [`gen/ch21/test_gen_comb_file_monitor_queue_fd_program`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_fd_program.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_always`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_always.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_fork`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_fork.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_function`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_function.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_generate`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_generate.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_initial`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_initial.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_interface`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_interface.sv) | `Ik Vk Kp Lu Xf` |
-| [`gen/ch21/test_gen_comb_file_monitor_queue_mcd_task`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch21/test_gen_comb_file_monitor_queue_mcd_task.sv) | `Ik Vk Kp Lu Xf` |
 | [`gen/ch24/test_gen_cross_progmod_nested_one_absolute_default_none_none`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch24/test_gen_cross_progmod_nested_one_absolute_default_none_none.sv) | `Ik Vk Kp Lf Xf` |
 | [`gen/ch24/test_gen_cross_progmod_nested_one_absolute_defparam_none_none`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch24/test_gen_cross_progmod_nested_one_absolute_defparam_none_none.sv) | `Ik Vk Kp Lf Xf` |
 | [`gen/ch24/test_gen_cross_progmod_nested_one_upward_default_none_ignored`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch24/test_gen_cross_progmod_nested_one_upward_default_none_ignored.sv) | `Ik Vk Kp Lf Xf` |
@@ -1226,7 +1204,6 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`gen/ch35/test_gen_legacy_dpi_w97_offset_up_word_cross_bit`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch35/test_gen_legacy_dpi_w97_offset_up_word_cross_bit.sv) | `Ik Vk Kp Lf Xf` |
 | [`gen/ch35/test_gen_legacy_dpi_w97_offset_up_word_cross_logic`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/gen/ch35/test_gen_legacy_dpi_w97_offset_up_word_cross_logic.sv) | `Ik Vk Kp Lf Xf` |
 | [`imported/ch20/test_time_query_matrix`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/imported/ch20/test_time_query_matrix.sv) | `Ik Vk Kp Lu Xf` |
-| [`imported/ch21/test_file_close_fd`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/imported/ch21/test_file_close_fd.sv) | `Ik Vk Kp Lu Xf` |
 | [`imported/ch23/test_net_port_merge_kinds`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/imported/ch23/test_net_port_merge_kinds.sv) | `Ik Vk Kp Lu Xf` |
 
 ## Other spec-only tests passing nowhere
@@ -1283,7 +1260,6 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch37/test_vpi_program_scalar_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_program_scalar_interface_port_relation.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_ref_obj_actual_port_insts`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_ref_obj_actual_port_insts.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_ref_obj_declared_cases`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_ref_obj_declared_cases.sv) | `Ik Vk Ku Lu Xf` |
-| [`ch37/test_vpi_ref_obj_kinds_relations`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_ref_obj_kinds_relations.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_restart_releases_previous_handles`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_restart_releases_previous_handles.sv) | `Ik Vk Ku Lu Xf` |
 | [`ch37/test_vpi_sdf_delay_device_and_terminal_type_names`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_sdf_delay_device_and_terminal_type_names.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_tf_call_kinds_relations`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_tf_call_kinds_relations.sv) | `Ik Vk Ku Lu Xf` |
@@ -1301,11 +1277,9 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 
 | Test | Results |
 | --- | --- |
-| [`ch11/test_constant_function_scalar_one_bit_update`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_constant_function_scalar_one_bit_update.sv) | `Ip Vp Kp Lf Xf` |
 | [`ch11/test_illegal_unsized_constant_in_concatenation`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch11/test_illegal_unsized_constant_in_concatenation.sv) | `Ip Vk Kp Lf Xf` |
 | [`ch13/test_constant_function_call_constant_argument_forms`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch13/test_constant_function_call_constant_argument_forms.sv) | `Ik Vp Kp Lf Xf` |
 | [`ch13/test_function_return_type_handle_categories`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch13/test_function_return_type_handle_categories.sv) | `Ik Vp Kp Lf Xf` |
-| [`ch16/test_clocking_block_other_clock_assertion`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch16/test_clocking_block_other_clock_assertion.sv) | `Ik Vp Kp Lf Xf` |
 | [`ch16/test_property_formal_cast_sum_width`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch16/test_property_formal_cast_sum_width.sv) | `Ik Vp Kp Lf Xf` |
 | [`ch16/test_sequence_formal_cast_sum_width`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch16/test_sequence_formal_cast_sum_width.sv) | `Ik Vp Kp Lf Xf` |
 | [`ch17/test_illegal_checker_writes_input`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch17/test_illegal_checker_writes_input.sv) | `Ik Vp Kp Lf Xf` |

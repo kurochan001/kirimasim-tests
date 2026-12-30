@@ -4,9 +4,9 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/requirement-extraction-notes.md)
+[全項目の詳細](behavior-coverage.md) / [管理手順](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/coverage/README.md) / [解釈・再検討記録](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/requirement-extraction-notes.md)
 
-割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
+割合の分母は要求台帳の行で、テスト本数ではありません。[設計・実行・PASSの違い](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.md#q16-how-do-design-and-execution-coverage-differ)を具体例で確認できます。
 
 <a id="provisional-values-for-the-ledger-of-the-whole-standard"></a>
 
@@ -14,7 +14,7 @@
 
 - 要求カバレッジ（テスト設計）: **99.96%** (12327/12332)。
 - Icarus Verilog・Verilator・SymbiYosysによる実行確認率は **44.51%** (5489/12332)です。いずれかのツールで確認した要求を重複なく数えます。うちシミュレータで確認した要求は5489行、formalだけで確認した要求は0行です。
-- 全環境での実行確認率は **79.87%** (9849/12332)です。うちシミュレータで確認した要求は9849行、formalだけで確認した要求は0行です。
+- 全環境での実行確認率は **79.92%** (9856/12332)です。うちシミュレータで確認した要求は9856行、formalだけで確認した要求は0行です。
 - 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。
 - 登録単位は要求の出現箇所・条件・初期の観測ケースであり、意味の重複整理前の暫定値です。 全プログラム・全入力の組み合わせを試した割合や、単一シミュレータの規格適合率ではありません。
 
@@ -41,8 +41,8 @@
 
 ## 残件
 
-- 現行入力に対応するパス結果の記録あり: 9849 行。
-- 対応済み・パス結果の記録なし: 2478 行。
+- 現行入力に対応するパス結果の記録あり: 9856 行。
+- 対応済み・パス結果の記録なし: 2471 行。
 - テスト対応未確認（解釈保留以外）: 0 行。
 - 解釈保留: 5 行。
 
@@ -52,13 +52,13 @@
 
 ## シミュレータ別の実行確認率
 
-各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
+各行は独立した保存実行です。小範囲の実行で未実行が多い場合もあるため、[日時・版・対象範囲の読み方](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.md#q14-why-do-main-results-or-simulator-totals-differ)と計測元を確認してください。
 
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)`: 2830/12332 (22.95%)。 計測元: `2026-12-30T01:14:32.377326+00:00` / `icarus.json`。 失敗 22、既知不一致 7544、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1166 行。
-- `kirimasim` / `kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0`: 9765/12332 (79.18%)。 計測元: `2026-12-30T02:09:31.830502+00:00` / `kirimasim.json`。 失敗 124、既知不一致 1、未対応 116、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1554 行。
-- `lyra` / `Lyra (commit 388adebdc273)`: 4827/12332 (39.14%)。 計測元: `2026-12-30T03:32:49.738728+00:00` / `lyra.json`。 失敗 494、既知不一致 0、未対応 4830、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1411 行。
-- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 3935/12332 (31.91%)。 計測元: `2026-12-30T01:47:02.063064+00:00` / `verilator.json`。 失敗 14、既知不一致 6560、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1053 行。
-- `xezim` / `xezim version 0.11.8 (commit 2e105fd85fd1)`: 5022/12332 (40.72%)。 計測元: `2026-12-30T02:10:14.658105+00:00` / `xezim.json`。 失敗 5753、既知不一致 0、未対応 34、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 753 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)`: 2830/12332 (22.95%)。 計測元: `2026-12-30T07:31:52.584408+00:00` / `icarus.json`。 失敗 22、既知不一致 7544、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1166 行。
+- `kirimasim` / `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0`: 9772/12332 (79.24%)。 計測元: `2026-12-30T08:17:24.342482+00:00` / `kirimasim.json`。 失敗 117、既知不一致 1、未対応 116、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1554 行。
+- `lyra` / `Lyra (commit 388adebdc273)`: 4827/12332 (39.14%)。 計測元: `2026-12-30T07:46:54.142003+00:00` / `lyra.json`。 失敗 494、既知不一致 0、未対応 4830、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1411 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 3935/12332 (31.91%)。 計測元: `2026-12-30T08:04:50.958820+00:00` / `verilator.json`。 失敗 14、既知不一致 6560、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1053 行。
+- `xezim` / `xezim version 0.11.8 (commit 51ef873639f4)`: 5084/12332 (41.23%)。 計測元: `2026-12-30T07:49:53.049119+00:00` / `xezim.json`。 失敗 5687、既知不一致 0、未対応 34、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 757 行。
 - 不採用の結果ファイル: 0 件。
 
 <a id="by-chapter-and-annex-percentage-of-registered-items"></a>
@@ -101,7 +101,7 @@
 - 34 Protected envelopes: テスト対応 214/214 (100.00%)、実行確認 5/214 (2.34%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 5/214 (2.34%)、解釈保留 0 行。
 - 35 Direct programming interface: テスト対応 143/143 (100.00%)、実行確認 111/143 (77.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 82/143 (57.34%)、解釈保留 0 行。
 - 36 Programming language interface (PLI/VPI) overview: テスト対応 163/163 (100.00%)、実行確認 127/163 (77.91%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 43/163 (26.38%)、解釈保留 0 行。
-- 37 VPI object model diagrams: テスト対応 1753/1757 (99.77%)、実行確認 1650/1757 (93.91%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 74/1757 (4.21%)、解釈保留 4 行。
+- 37 VPI object model diagrams: テスト対応 1753/1757 (99.77%)、実行確認 1657/1757 (94.31%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 74/1757 (4.21%)、解釈保留 4 行。
 - 38 VPI routine definitions: テスト対応 348/348 (100.00%)、実行確認 320/348 (91.95%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 151/348 (43.39%)、解釈保留 0 行。
 - 39 Assertion API: テスト対応 95/95 (100.00%)、実行確認 95/95 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 2/95 (2.11%)、解釈保留 0 行。
 - 40 Code coverage control and API: テスト対応 128/128 (100.00%)、実行確認 126/128 (98.44%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 34/128 (26.56%)、解釈保留 0 行。

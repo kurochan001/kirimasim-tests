@@ -2,28 +2,28 @@
  "inputs": {
   "icarus": {
    "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
-   "time": "2026-12-30T03:33:18Z",
-   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
+   "time": "2026-12-30T08:18:26Z",
+   "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "verilator": {
    "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
-   "time": "2026-12-30T03:33:18Z",
-   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
+   "time": "2026-12-30T08:18:26Z",
+   "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "kirimasim": {
-   "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0",
-   "time": "2026-12-30T03:33:18Z",
-   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
+   "version": "kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0",
+   "time": "2026-12-30T08:18:26Z",
+   "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "lyra": {
    "version": "Lyra (commit 388adebdc273)",
-   "time": "2026-12-30T03:33:18Z",
-   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
+   "time": "2026-12-30T08:18:26Z",
+   "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "xezim": {
-   "version": "xezim version 0.11.8 (commit 2e105fd85fd1)",
-   "time": "2026-12-30T03:33:18Z",
-   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
+   "version": "xezim version 0.11.8 (commit 51ef873639f4)",
+   "time": "2026-12-30T08:18:26Z",
+   "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   }
  },
  "candidates": {
@@ -38,13 +38,7 @@
    "ch10/test_illegal_user_nettype_assignment_two_delays",
    "ch10/test_interconnect_array_declaration_delay_and_two_declarators",
    "ch10/test_net_declaration_delay_preserves_large_integral_tick",
-   "ch11/test_conditional_real_shortreal_branch_promotion",
    "ch11/test_illegal_stream_with_negative_index_on_dynamic_array",
-   "ch11/test_stream_item_order_struct_union_object_assoc",
-   "ch11/test_stream_unpack_below_declared_range_discards_only_prefix",
-   "ch11/test_stream_unpack_outside_fixed_array_updates_only_in_range_entries",
-   "ch11/test_stream_unpack_partial_fixed_extent_reports_runtime_error",
-   "ch11/test_stream_unpack_reports_fixed_range_overflow_and_preserves_overlap",
    "ch11/test_wide_stream_unpack_inverts_short_chunk_permutation",
    "ch11/test_wide_stream_unpacks_across_fields_and_converts_only_two_state_field",
    "ch13/test_discarded_function_return_warns_only_without_void_cast",
@@ -163,7 +157,6 @@
    "ch21/test_evcd_node_grammar_preserves_both_declared_range_directions",
    "ch21/test_evcd_port_node_declarations",
    "ch21/test_evcd_port_states_strengths_and_controls",
-   "ch21/test_fclose_cancels_fmonitor_fstrobe",
    "ch21/test_fread_unpacked_struct_union",
    "ch21/test_illegal_display_strength_vector_net",
    "ch21/test_illegal_value_plusargs_bad_format",
@@ -537,6 +530,7 @@
    "ch37/test_vpi_put_value_rejects_side_effect_in_bit_select_index",
    "ch37/test_vpi_put_value_side_effect",
    "ch37/test_vpi_ref_obj_actual",
+   "ch37/test_vpi_ref_obj_kinds_relations",
    "ch37/test_vpi_ref_port_simple_expression_use",
    "ch37/test_vpi_reg_array_scope_index",
    "ch37/test_vpi_resolved_net_type_strings_match_distinct_interconnect_merges",
@@ -951,24 +945,8 @@
    "gen/ch20/test_gen_cross_dpiquery_3_down_neg_varied_33_open_offset_switch_variable",
    "gen/ch20/test_gen_cross_dpiquery_3_mixed_neg_varied_33_sized_offset_same_literal",
    "gen/ch20/test_gen_cross_dpiquery_3_up_neg_one_4_open_offset_switch_literal",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_always",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_fork",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_function",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_generate",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_initial",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_interface",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_fd_task",
-   "gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_package",
    "gen/ch21/test_gen_comb_file_monitor_dynamic_mcd_program",
-   "gen/ch21/test_gen_comb_file_monitor_queue_fd_package",
    "gen/ch21/test_gen_comb_file_monitor_queue_fd_program",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_always",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_fork",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_function",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_generate",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_initial",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_interface",
-   "gen/ch21/test_gen_comb_file_monitor_queue_mcd_task",
    "gen/ch24/test_gen_cross_progmod_nested_one_absolute_default_none_none",
    "gen/ch24/test_gen_cross_progmod_nested_one_absolute_defparam_none_none",
    "gen/ch24/test_gen_cross_progmod_nested_one_upward_default_none_ignored",
@@ -1220,7 +1198,6 @@
    "gen/ch35/test_gen_legacy_dpi_w97_offset_up_word_cross_bit",
    "gen/ch35/test_gen_legacy_dpi_w97_offset_up_word_cross_logic",
    "imported/ch20/test_time_query_matrix",
-   "imported/ch21/test_file_close_fd",
    "imported/ch23/test_net_port_merge_kinds"
   ],
   "spec_no_pass": [
@@ -1274,7 +1251,6 @@
    "ch37/test_vpi_program_scalar_interface_port_relation",
    "ch37/test_vpi_ref_obj_actual_port_insts",
    "ch37/test_vpi_ref_obj_declared_cases",
-   "ch37/test_vpi_ref_obj_kinds_relations",
    "ch37/test_vpi_restart_releases_previous_handles",
    "ch37/test_vpi_sdf_delay_device_and_terminal_type_names",
    "ch37/test_vpi_tf_call_kinds_relations",
@@ -1289,11 +1265,9 @@
    "gen/ch21/test_gen_comb_fread_struct_multidimensional"
   ],
   "oracle_xezim_lyra": [
-   "ch11/test_constant_function_scalar_one_bit_update",
    "ch11/test_illegal_unsized_constant_in_concatenation",
    "ch13/test_constant_function_call_constant_argument_forms",
    "ch13/test_function_return_type_handle_categories",
-   "ch16/test_clocking_block_other_clock_assertion",
    "ch16/test_property_formal_cast_sum_width",
    "ch16/test_sequence_formal_cast_sum_width",
    "ch17/test_illegal_checker_writes_input",
