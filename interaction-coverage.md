@@ -6,9 +6,9 @@
 
 このレポートは登録した有限モデルだけを対象にします。要求カバレッジや全言語の 組合せ網羅率ではありません。計画上の網羅と、実行結果に基づく合格確認を分けます。 既存テストは削減していません。選択数の削減率は実行時間の削減率ではありません。
 
-生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/interaction-verification.md)を参照してください。
+生成元・利用手順・適用限界は[導入手順](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/interaction-verification.md)を参照してください。
 
-2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
+2因子100%で何を判断できるかは[4行の具体例](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q28-why-not-simply-cross-every-feature)、計画と実際のPASSの違いは[実行充足の説明](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution)を参照してください。
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/ghost.json
 
-- 環境: private build 7add36d71caa。
-- 実行日時: 2026-12-29T05:15:15.548943+00:00。
+- 環境: private build 43426de1fb0f。
+- 実行日時: 2026-12-30T01:35:17.033539+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -2947,8 +2947,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/icarus.json
 
-- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1852-g3541ac29)。
-- 実行日時: 2026-12-29T04:44:47.603996+00:00。
+- 環境: Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)。
+- 実行日時: 2026-12-30T01:14:32.377326+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -3517,8 +3517,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/kirimasim.json
 
-- 環境: kirimasim 0.7.5 (commit 47050bf6049c), built with GNU 13.3.0。
-- 実行日時: 2026-12-29T05:27:58.205032+00:00。
+- 環境: kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0。
+- 実行日時: 2026-12-30T02:09:31.830502+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -4087,8 +4087,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/lyra.json
 
-- 環境: Lyra (commit e5362eb42f56)。
-- 実行日時: 2026-12-29T06:34:22.101120+00:00。
+- 環境: Lyra (commit 388adebdc273)。
+- 実行日時: 2026-12-30T03:32:49.738728+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 111/126。
@@ -4390,10 +4390,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 4/4。
   - ケース状態: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - resolved_strength_format:
-  - 2因子の合格確認済み組合せ: 0/87。
-  - 3因子の合格確認済み組合せ: 0/78。
-  - 必須ケース: 0/4。
-  - ケース状態: pass=0, fail=0, known=0, unsupported=31, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 87/87。
+  - 3因子の合格確認済み組合せ: 78/78。
+  - 必須ケース: 4/4。
+  - ケース状態: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - class_array_shallow_copy:
   - 2因子の合格確認済み組合せ: 108/108。
   - 3因子の合格確認済み組合せ: 60/60。
@@ -4658,7 +4658,7 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 ### results/verilator.json
 
 - 環境: Verilator 5.055 devel rev v5.054-720-gcc0cb5ce。
-- 実行日時: 2026-12-29T04:51:40.787120+00:00。
+- 実行日時: 2026-12-30T01:47:02.063064+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -5227,8 +5227,8 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
 
 ### results/xezim.json
 
-- 環境: xezim version 0.11.8 (commit f82cf0c94fad)。
-- 実行日時: 2026-12-29T04:57:02.689638+00:00。
+- 環境: xezim version 0.11.8 (commit 2e105fd85fd1)。
+- 実行日時: 2026-12-30T02:10:14.658105+00:00。
 
 - scheduling_visibility:
   - 2因子の合格確認済み組合せ: 126/126。
@@ -5685,10 +5685,10 @@ programかmoduleが時刻5に、直接・interfaceのtask・#0の後に書くtas
   - 必須ケース: 7/8。
   - ケース状態: pass=65, fail=1, known=0, unsupported=0, stale=0, not_run=0。
 - gate_array_connection:
-  - 2因子の合格確認済み組合せ: 274/278。
-  - 3因子の合格確認済み組合せ: 129/135。
-  - 必須ケース: 5/6。
-  - ケース状態: pass=48, fail=3, known=0, unsupported=0, stale=0, not_run=0。
+  - 2因子の合格確認済み組合せ: 278/278。
+  - 3因子の合格確認済み組合せ: 135/135。
+  - 必須ケース: 6/6。
+  - ケース状態: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0。
 - macro_expansion_context:
   - 2因子の合格確認済み組合せ: 463/463。
   - 必須ケース: 9/9。

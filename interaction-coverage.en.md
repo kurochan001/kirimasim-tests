@@ -6,9 +6,9 @@
 
 This report covers only the registered finite models. It does not give requirement coverage or coverage of the combinations of the whole language. Coverage by the plan is kept apart from passes confirmed by results. No existing test was removed. A reduction in selected case count is not a measured reduction in runtime.
 
-See the [introduction guide](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/interaction-verification.en.md) for the generators, how to use them and the limits of this method.
+See the [introduction guide](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/interaction-verification.en.md) for the generators, how to use them and the limits of this method.
 
-See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/6b2105298d294ccf01641e5559e5010bf74393ce/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
+See [a 4-row example](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.en.md#q28-why-not-simply-cross-every-feature) for what 100% of 2-factor coverage establishes, and [passing-execution satisfaction](https://github.com/kurochan001/kirimasim-tests/blob/677d252b7543fcae87f3fc3c1c66d8e4e5317e22/docs/faq.en.md#q29-can-a-complete-plan-still-have-unsupported-or-failing-execution) for the difference between the plan and actual PASS.
 
 ## scheduling_visibility / model 1
 
@@ -2377,8 +2377,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/ghost.json
 
-- Environment: private build 7add36d71caa.
-- Execution timestamp: 2026-12-29T05:15:15.548943+00:00.
+- Environment: private build 43426de1fb0f.
+- Execution timestamp: 2026-12-30T01:35:17.033539+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/icarus.json
 
-- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1852-g3541ac29).
-- Execution timestamp: 2026-12-29T04:44:47.603996+00:00.
+- Environment: Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7).
+- Execution timestamp: 2026-12-30T01:14:32.377326+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.7.5 (commit 47050bf6049c), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-29T05:27:58.205032+00:00.
+- Environment: kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-30T02:09:31.830502+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -4087,8 +4087,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/lyra.json
 
-- Environment: Lyra (commit e5362eb42f56).
-- Execution timestamp: 2026-12-29T06:34:22.101120+00:00.
+- Environment: Lyra (commit 388adebdc273).
+- Execution timestamp: 2026-12-30T03:32:49.738728+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 111/126.
@@ -4390,10 +4390,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 4/4.
   - Case statuses: pass=13, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - resolved_strength_format:
-  - 2-factor combinations confirmed by a pass: 0/87.
-  - 3-factor combinations confirmed by a pass: 0/78.
-  - Mandatory cases: 0/4.
-  - Case statuses: pass=0, fail=0, known=0, unsupported=31, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 87/87.
+  - 3-factor combinations confirmed by a pass: 78/78.
+  - Mandatory cases: 4/4.
+  - Case statuses: pass=31, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - class_array_shallow_copy:
   - 2-factor combinations confirmed by a pass: 108/108.
   - 3-factor combinations confirmed by a pass: 60/60.
@@ -4658,7 +4658,7 @@ Each snapshot is evaluated independently. Partial successes of different version
 ### results/verilator.json
 
 - Environment: Verilator 5.055 devel rev v5.054-720-gcc0cb5ce.
-- Execution timestamp: 2026-12-29T04:51:40.787120+00:00.
+- Execution timestamp: 2026-12-30T01:47:02.063064+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -5227,8 +5227,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/xezim.json
 
-- Environment: xezim version 0.11.8 (commit f82cf0c94fad).
-- Execution timestamp: 2026-12-29T04:57:02.689638+00:00.
+- Environment: xezim version 0.11.8 (commit 2e105fd85fd1).
+- Execution timestamp: 2026-12-30T02:10:14.658105+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -5685,10 +5685,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 7/8.
   - Case statuses: pass=65, fail=1, known=0, unsupported=0, stale=0, not_run=0.
 - gate_array_connection:
-  - 2-factor combinations confirmed by a pass: 274/278.
-  - 3-factor combinations confirmed by a pass: 129/135.
-  - Mandatory cases: 5/6.
-  - Case statuses: pass=48, fail=3, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 278/278.
+  - 3-factor combinations confirmed by a pass: 135/135.
+  - Mandatory cases: 6/6.
+  - Case statuses: pass=51, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - macro_expansion_context:
   - 2-factor combinations confirmed by a pass: 463/463.
   - Mandatory cases: 9/9.

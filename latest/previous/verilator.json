@@ -1,9 +1,9 @@
 {
  "name": "Verilator",
- "version": "Verilator 5.055 devel rev v5.054-711-g90890076",
- "time": "2026-12-28T02:37:42Z",
+ "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
+ "time": "2026-12-29T06:34:52Z",
  "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52184622333",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52433672528",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5896,7 +5896,7 @@
   "ch6/test_enum_first_last": "pass",
   "ch6/test_enum_first_last_num": "pass",
   "ch6/test_enum_four_state_base_x_z_values": "known",
-  "ch6/test_enum_last_in_declaration_order": "pass",
+  "ch6/test_enum_last_in_declaration_order": "fail",
   "ch6/test_enum_method_edge": "pass",
   "ch6/test_enum_methods": "pass",
   "ch6/test_enum_methods_2": "pass",
@@ -19172,8 +19172,8 @@
   "gen/ch6/test_gen_cross_genenum_129_unsigned_if_dense_2_next_beyond": "pass",
   "gen/ch6/test_gen_cross_genenum_129_unsigned_if_descending_3_prev_one": "pass",
   "gen/ch6/test_gen_cross_genenum_1_signed_if_dense_2_next_zero": "pass",
-  "gen/ch6/test_gen_cross_genenum_1_signed_if_descending_2_next_one": "pass",
-  "gen/ch6/test_gen_cross_genenum_1_signed_if_high_2_next_zero": "pass",
+  "gen/ch6/test_gen_cross_genenum_1_signed_if_descending_2_next_one": "fail",
+  "gen/ch6/test_gen_cross_genenum_1_signed_if_high_2_next_zero": "fail",
   "gen/ch6/test_gen_cross_genenum_1_unsigned_case_dense_2_prev_cycle": "pass",
   "gen/ch6/test_gen_cross_genenum_1_unsigned_if_descending_2_prev_beyond": "pass",
   "gen/ch6/test_gen_cross_genenum_1_unsigned_if_high_2_next_zero": "pass",
@@ -22957,13 +22957,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 11901,
-   "fail": 29,
+   "pass": 11898,
+   "fail": 32,
    "known": 11018,
    "unsupported": 0,
    "not_run": 0
   },
-  "numerator": 11901,
+  "numerator": 11898,
   "denominator": 22948,
   "complete": true,
   "interpretation": {

@@ -1,39 +1,42 @@
 {
  "inputs": {
   "icarus": {
-   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1852-g3541ac29)",
-   "time": "2026-12-29T06:34:52Z",
-   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
+   "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
+   "time": "2026-12-30T03:33:18Z",
+   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
   },
   "verilator": {
    "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
-   "time": "2026-12-29T06:34:52Z",
-   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
+   "time": "2026-12-30T03:33:18Z",
+   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
   },
   "kirimasim": {
-   "version": "kirimasim 0.7.5 (commit 47050bf6049c), built with GNU 13.3.0",
-   "time": "2026-12-29T06:34:52Z",
-   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
+   "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0",
+   "time": "2026-12-30T03:33:18Z",
+   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
   },
   "lyra": {
-   "version": "Lyra (commit e5362eb42f56)",
-   "time": "2026-12-29T06:34:52Z",
-   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
+   "version": "Lyra (commit 388adebdc273)",
+   "time": "2026-12-30T03:33:18Z",
+   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
   },
   "ghost": {
-   "version": "private build 7add36d71caa",
-   "time": "2026-12-29T06:34:52Z",
-   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
+   "version": "private build 43426de1fb0f",
+   "time": "2026-12-30T03:33:18Z",
+   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
   },
   "xezim": {
-   "version": "xezim version 0.11.8 (commit f82cf0c94fad)",
-   "time": "2026-12-29T06:34:52Z",
-   "suite_commit": "6b2105298d294ccf01641e5559e5010bf74393ce"
+   "version": "xezim version 0.11.8 (commit 2e105fd85fd1)",
+   "time": "2026-12-30T03:33:18Z",
+   "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22"
   }
  },
  "candidates": {
   "spec_fail_all": [],
-  "kirimasim_only": [],
+  "kirimasim_only": [
+   "ch17/test_checker_assume_set_excludes_captured_formal_and_inactive_child",
+   "ch37/test_vpi_scope_lifetimes"
+  ],
   "spec_no_pass": [
    "ch37/test_vpi_program_array_interface_port_relation",
    "ch37/test_vpi_program_scalar_interface_port_relation"
@@ -480,10 +483,6 @@
    "tests": 4
   },
   {
-   "clause": "37.21",
-   "tests": 4
-  },
-  {
    "clause": "37.23",
    "tests": 4
   },
@@ -569,6 +568,10 @@
   },
   {
    "clause": "37.3.6",
+   "tests": 5
+  },
+  {
+   "clause": "37.21",
    "tests": 5
   },
   {
@@ -980,10 +983,6 @@
    "tests": 17
   },
   {
-   "clause": "37.47",
-   "tests": 17
-  },
-  {
    "clause": "39.5.2",
    "tests": 17
   },
@@ -993,6 +992,10 @@
   },
   {
    "clause": "37.32",
+   "tests": 18
+  },
+  {
+   "clause": "37.47",
    "tests": 18
   },
   {
@@ -1069,7 +1072,7 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "pass",
-    "lyra": "fail",
+    "lyra": "pass",
     "ghost": "pass",
     "xezim": "pass"
    }
@@ -1404,7 +1407,7 @@
    "kind": "contested",
    "status": "unresolved",
    "results": {
-    "icarus": "known",
+    "icarus": "fail",
     "verilator": "pass",
     "kirimasim": "pass",
     "lyra": "unsupported",
@@ -1868,6 +1871,19 @@
    }
   },
   {
+   "test": "ch37/test_vpi_scalar_continuous_load",
+   "kind": "contested",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "pass",
+    "lyra": "unsupported",
+    "ghost": "pass",
+    "xezim": "fail"
+   }
+  },
+  {
    "test": "ch37/test_vpi_select_objects_event_arrays",
    "kind": "contested",
    "status": "unresolved",
@@ -2070,7 +2086,7 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "pass",
-    "lyra": "unsupported",
+    "lyra": "pass",
     "ghost": "pass",
     "xezim": "fail"
    }
@@ -2082,10 +2098,10 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "unsupported",
-    "lyra": "fail",
-    "ghost": "pass",
-    "xezim": "fail"
+    "kirimasim": "pass",
+    "lyra": "pass",
+    "ghost": "fail",
+    "xezim": "pass"
    }
   },
   {

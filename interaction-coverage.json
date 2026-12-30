@@ -66245,8 +66245,8 @@
     {
       "source": "results/ghost.json",
       "simulator": "ghost",
-      "version": "private build 7add36d71caa",
-      "generated_at": "2026-12-29T05:15:15.548943+00:00",
+      "version": "private build 43426de1fb0f",
+      "generated_at": "2026-12-30T01:35:17.033539+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -69865,8 +69865,8 @@
     {
       "source": "results/icarus.json",
       "simulator": "icarus",
-      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1852-g3541ac29)",
-      "generated_at": "2026-12-29T04:44:47.603996+00:00",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
+      "generated_at": "2026-12-30T01:14:32.377326+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -73485,8 +73485,8 @@
     {
       "source": "results/kirimasim.json",
       "simulator": "kirimasim",
-      "version": "kirimasim 0.7.5 (commit 47050bf6049c), built with GNU 13.3.0",
-      "generated_at": "2026-12-29T05:27:58.205032+00:00",
+      "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0",
+      "generated_at": "2026-12-30T02:09:31.830502+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -77105,8 +77105,8 @@
     {
       "source": "results/lyra.json",
       "simulator": "lyra",
-      "version": "Lyra (commit e5362eb42f56)",
-      "generated_at": "2026-12-29T06:34:22.101120+00:00",
+      "version": "Lyra (commit 388adebdc273)",
+      "generated_at": "2026-12-30T03:32:49.738728+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -78961,33 +78961,33 @@
         },
         "resolved_strength_format": {
           "case_statuses": {
-            "pass": 0,
+            "pass": 31,
             "fail": 0,
             "known": 0,
-            "unsupported": 31,
+            "unsupported": 0,
             "stale": 0,
             "not_run": 0
           },
           "coverage": {
             "2": {
-              "passed": 0,
+              "passed": 87,
               "total": 87,
-              "missing": 87
+              "missing": 0
             },
             "3": {
-              "passed": 0,
+              "passed": 78,
               "total": 78,
-              "missing": 78
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
-            "tests/gen/ch21/test_gen_cross_strength_format_wire_equal_weak_ab_sformatf_normal.sv": "unsupported",
-            "tests/gen/ch21/test_gen_cross_strength_format_tri0_a_stronger_ba_display_inverse.sv": "unsupported",
-            "tests/gen/ch21/test_gen_cross_strength_format_tri1_b_stronger_ab_swrite_normal.sv": "unsupported",
-            "tests/gen/ch21/test_gen_cross_strength_format_wire_equal_strong_ba_display_normal.sv": "unsupported"
+            "tests/gen/ch21/test_gen_cross_strength_format_wire_equal_weak_ab_sformatf_normal.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_strength_format_tri0_a_stronger_ba_display_inverse.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_strength_format_tri1_b_stronger_ab_swrite_normal.sv": "pass",
+            "tests/gen/ch21/test_gen_cross_strength_format_wire_equal_strong_ba_display_normal.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "class_array_shallow_copy": {
           "case_statuses": {
@@ -80726,7 +80726,7 @@
       "source": "results/verilator.json",
       "simulator": "verilator",
       "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
-      "generated_at": "2026-12-29T04:51:40.787120+00:00",
+      "generated_at": "2026-12-30T01:47:02.063064+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -84345,8 +84345,8 @@
     {
       "source": "results/xezim.json",
       "simulator": "xezim",
-      "version": "xezim version 0.11.8 (commit f82cf0c94fad)",
-      "generated_at": "2026-12-29T04:57:02.689638+00:00",
+      "version": "xezim version 0.11.8 (commit 2e105fd85fd1)",
+      "generated_at": "2026-12-30T02:10:14.658105+00:00",
       "models": {
         "scheduling_visibility": {
           "case_statuses": {
@@ -87190,8 +87190,8 @@
         },
         "gate_array_connection": {
           "case_statuses": {
-            "pass": 48,
-            "fail": 3,
+            "pass": 51,
+            "fail": 0,
             "known": 0,
             "unsupported": 0,
             "stale": 0,
@@ -87199,26 +87199,26 @@
           },
           "coverage": {
             "2": {
-              "passed": 274,
+              "passed": 278,
               "total": 278,
-              "missing": 4
+              "missing": 0
             },
             "3": {
-              "passed": 129,
+              "passed": 135,
               "total": 135,
-              "missing": 6
+              "missing": 0
             }
           },
           "mandatory_witnesses": {
             "tests/gen/ch28/test_gen_cross_gatearray_and_down_whole_down_whole_down_scalar_none_known.sv": "pass",
             "tests/gen/ch28/test_gen_cross_gatearray_bufif1_up_whole_up_concat_vector_three_x.sv": "pass",
-            "tests/gen/ch28/test_gen_cross_gatearray_nmos_offset_part_scalar_vector_three_z.sv": "fail",
+            "tests/gen/ch28/test_gen_cross_gatearray_nmos_offset_part_scalar_vector_three_z.sv": "pass",
             "tests/gen/ch28/test_gen_cross_gatearray_not_up_concat_whole_up_none_two_x.sv": "pass",
             "tests/gen/ch28/test_gen_cross_gatearray_xnor_offset_concat_concat_vector_one_z.sv": "pass",
             "tests/gen/ch28/test_gen_cross_gatearray_and_up_part_scalar_vector_two_known.sv": "pass"
           },
           "provenance_problem": "",
-          "complete": false
+          "complete": true
         },
         "macro_expansion_context": {
           "case_statuses": {
