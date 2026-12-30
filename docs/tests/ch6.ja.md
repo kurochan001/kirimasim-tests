@@ -26,7 +26,7 @@
 | [`test_illegal_charge_strength_on_wand_net`](../../tests/ch6/test_illegal_charge_strength_on_wand_net.sv) |ワンドネットの宣言における電荷強度を拒否した。| 6.3.2 6.3.2.1 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_charge_strength_on_wire_net`](../../tests/ch6/test_illegal_charge_strength_on_wire_net.sv) |wire ネットの宣言における電荷強度は拒否される| 6.3.2 6.3.2.1 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_drive_strength_without_assignment`](../../tests/ch6/test_illegal_drive_strength_without_assignment.sv) |ドライブ強度があるが継続代入がないネット宣言は拒否されます| 6.3.2 10.3.4 | Icarus Verilog 13.0 |規格違反の設計|
-| [`test_charge_strength_and_vectored_net_declarations`](../../tests/ch6/test_charge_strength_and_vectored_net_declarations.sv) |wire packed 次元をベクトル化またはスカラー化したネットを作成するtriregキーワードで電荷強度を許容する。1は 5とAを 2本のワイヤーで運んでいます| 6.3.2.1 6.3.3 6.6.1 A.10 |規格のみ| x/z |
+| [`test_charge_strength_and_vectored_net_declarations`](../../tests/ch6/test_charge_strength_and_vectored_net_declarations.sv) |電荷を蓄える trireg には電荷強度を指定できる。vectored または scalared を指定した wire には少なくとも一つの packed 次元が必要になる。trireg の値は駆動された 1 で、2本の配線の値はそれぞれ A と 5 になる。| 6.3.2.1 6.7 6.9.2 6.6.1 10.3.1 A.10 |規格のみ| x/z |
 | [`test_trireg_retention_decay_and_recharge`](../../tests/ch6/test_trireg_retention_decay_and_recharge.sv) |triregは、分離後に未知の状態に減衰し、再充電できる。| 6.3.2.1 6.6.4.1 6.6.4.2 28.15.2 28.16.2.2 |規格のみ| x/z |
 | [`test_net_declaration_drive_strength`](../../tests/ch6/test_net_declaration_drive_strength.sv) |ネットを代入するネット宣言は、その継続代入の駆動の強度を与え、それがネットを駆動する。| 6.3.2.2 10.3.1 10.3.4 21.2.1.4 | Icarus Verilog 13.0 | x/z |
 | [`test_net_strength_and_scalared_select`](../../tests/ch6/test_net_strength_and_scalared_select.sv) |スケーラードネットパートは、非対称ドライバ強度を独立に解析する。| 6.3.2.2 6.9.2 | Icarus Verilog 13.0 ||

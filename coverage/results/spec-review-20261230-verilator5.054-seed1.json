@@ -1,0 +1,32 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch10/test_continuous_strength_on_individual_net_bits": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch10/test_continuous_strength_on_individual_net_bits.sv:18:32: Unsupported: Assignments with signal strength with LHS of type: SEL",
+   "inputs_sha256": "1c866cc5653e45c1c49f582f835da472f3453aaed45528805a75897659f812e2"
+  },
+  "ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'high weak=1 strong=1', expected 'high weak=0 strong=1'",
+   "inputs_sha256": "8bcd9761b13b96abb66440380dbb3cbd7009056fc65a1ae99ee11c67cd78f4e6"
+  },
+  "ch10/test_scalar_drive_strength_from_supply_sources": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'ground=St0  sample=St0 ', expected 'ground=Su0 sample=We0'",
+   "inputs_sha256": "11e7e3e78b7f6cc67d1a8aa12582efe9a9aa1219bd0998762ec0e25629417839"
+  },
+  "ch5/test_global_system_calls_and_object_methods": {
+   "status": "pass",
+   "inputs_sha256": "0be3d516ab1ef055b6b0d497dcf8f0e588a635c0146370ea1551962ebc8c0711"
+  }
+ },
+ "generated_at": "2026-12-30T00:21:20.422562+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

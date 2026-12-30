@@ -134,7 +134,6 @@ ch20/test_math_advanced width 2
 ch20/test_math_hyperbolic_special_values width 4
 ch20/test_math_special_values width 6
 ch20/test_math_system_functions width 4
-ch20/test_pla_async_array_plane fourstate 1
 ch20/test_real_bits_simple width 1
 ch20/test_real_math_basic width 1
 ch20/test_realtobits_bitstoreal width 2
@@ -235,7 +234,6 @@ ch6/test_cast_expr_2 width 1
 ch6/test_cast_function width 2
 ch6/test_cast_packed_struct_member width 1
 ch6/test_cast_shortreal_round_vs_bit_pattern lrm-clause 1
-ch6/test_charge_strength_and_vectored_net_declarations lrm-clause 1
 ch6/test_comb_string_compare width 4
 ch6/test_const_edge_cases width 5
 ch6/test_const_ops_edge_cases width 2

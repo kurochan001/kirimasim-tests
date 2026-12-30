@@ -460,7 +460,7 @@ The tests written for open requirements (see the [result report](gap-tests-20261
 | 6.21 | Accepts `assign w = h.value;`, which reads a member of a class object outside a procedural block. | `ch6/test_illegal_continuous_assign_reads_class_member` |
 | 6.21 | Accepts `force av = 1;` on a variable of an automatic task. | `ch6/test_illegal_force_automatic_variable` |
 | 7.12.3, 11.4.8 | Accepts `a.and with (real'(item))` on an int array, although the bitwise AND of and() is not defined for the real type of the with expression. | `ch7/test_illegal_reduction_and_with_real_expression` |
-| 8.19 | Accepts a second assignment to an instance constant (`const int k;`) in the constructor. | `ch8/test_illegal_instance_constant_assigned_twice` |
+| 8.19 | Accepts a second assignment to an instance constant (`k` or `size`) in the constructor. | `ch8/test_illegal_instance_constant_assigned_twice`, `ch8/test_illegal_const_property_assigned_twice` |
 | 8.19 | Accepts `const static int limit;` (an instance constant declared static) assigned in the constructor. | `ch8/test_illegal_const_static_instance_constant` |
 | 11.5.1 | Accepts `v[0:3]` for `logic [7:0] v` and runs the design. The first expression of a non-indexed part-select shall address a more significant bit than the second, so the design is illegal. | `ch11/test_illegal_part_select_reversed_bounds` |
 | 19.5.2 | Accepts `bins others[] = default sequence;`. | `ch19/test_illegal_cg_default_sequence_array` |
@@ -1310,6 +1310,8 @@ Until then the tests that list `verilator@5.052` keep it, and the Check runs the
 Tests added from 2026-11-14 are run with Verilator 5.054 at seeds 1 and 73 instead, and list `verilator@5.054` when both match and Icarus Verilog 13.0 does not; the job `verilator-5054` of the Check runs them with 5.054 and lists any non-passing JSON results in its step summary. See the [Check workflow notes](../README.md#workflows) for how to read its status.
 `tools/lint_metadata.py` allows one Verilator release in `:oracle:`, and the execution coverage counts an illegal test with a Verilator run only when the run is of the release that `:oracle:` names.
 In a first run on 5.054 at seed 1, 3,047 of the 3,060 tests then recorded with 5.052 matched; the 13 others are decided from their clauses at the migration, when every test runs again on 5.054.
+
+In `ch10/test_scalar_drive_strength_from_supply_sources` (§10.3.4), the supply net and the scalar assignment target have different strengths. At seeds 1 and 73, Verilator 5.054 printed `St0` for both on the first line. Icarus Verilog 13.0 printed the expected `Su0` and `We0`.
 
 The generated boundary tests added on 2026-11-29 include these observations.
 

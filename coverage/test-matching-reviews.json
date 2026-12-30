@@ -43045,9 +43045,9 @@
     },
     {
       "test": "tests/ch20/test_pla_async_array_plane.sv",
-      "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
-      "reviewed_on": "2026-10-26",
-      "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+      "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {
@@ -43056,8 +43056,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "候補は $async$and$array と $async$or$plane だけを呼び、$async$and$plane を一度も呼ばないため、そのタスクの存在も出力も観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43071,8 +43071,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$and$array と $async$or$plane だけを呼び、$async$nand$array を一度も呼ばないため、nand の配列形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43086,8 +43086,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$and$array と $async$or$plane だけを呼び、$async$nand$plane を一度も呼ばないため、nand のプレーン形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43101,8 +43101,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$and$array と $async$or$plane だけを呼び、$async$nor$array を一度も呼ばないため、nor の配列形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43116,8 +43116,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$and$array と $async$or$plane だけを呼び、$async$nor$plane を一度も呼ばないため、nor のプレーン形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43131,8 +43131,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$or$plane は呼ぶが $async$or$array は呼ばないため、or の配列形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43146,8 +43146,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の $async$and$array と $async$or$plane だけを呼び、$sync$and$array を一度も呼ばないため、同期形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43161,8 +43161,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の $async$and$array と $async$or$plane だけを呼び、$sync$and$plane を一度も呼ばないため、同期形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43176,8 +43176,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の 2 形式だけを呼び、$sync$nand$array を一度も呼ばないため、同期 nand の配列形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43191,8 +43191,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の 2 形式だけを呼び、$sync$nand$plane を一度も呼ばないため、同期 nand のプレーン形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43206,8 +43206,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の 2 形式だけを呼び、$sync$nor$array を一度も呼ばないため、同期 nor の配列形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43221,8 +43221,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の 2 形式だけを呼び、$sync$nor$plane を一度も呼ばないため、同期 nor のプレーン形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43236,8 +43236,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の $async$or$plane は呼ぶが $sync$or$array は呼ばないため、同期 or の配列形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43251,8 +43251,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期の $async$or$plane は呼ぶが $sync$or$plane は呼ばないため、同期 or のプレーン形式を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43266,8 +43266,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$and$array と $async$or$plane の 2 形式だけを呼び、sync/async・and/or/nand/nor・array/plane の 24 通りのうち 2 通りしか署名の構成要素を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43280,13 +43280,17 @@
             "SV2023-20.16.1-EXTRACT-PLA-NO-DELAY"
           ],
           "disposition": "partial_observation",
-          "explanation": "非同期形式が入力や personality の変化の直後に遅延なく出力を更新することは観測するが、同期形式を一度も呼ばないため、「両形式が遅延なく更新する」の同期側を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "explanation": "非同期の2形式で入力や設定を変え、1時間単位後の出力を照合する。更新が同じ時刻に起きたかどうかは識別できず、同期形式も呼ばない。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
               "contains": "    #1 $display(\"a = %b%b%b%b: b = %b%b%b\", a1, a2, a3, a4, b1, b2, b3);"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.sv",
+              "contains": "#1 $display(\"p = %b: c = %b\", p, c);"
             }
           ]
         },
@@ -43296,8 +43300,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "非同期タスクだけを呼び、$sync$... のタスクを一つも呼ばないため、同期形式がタスク実行時に評価・更新することを観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43311,8 +43315,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "$async$and$array と $async$or$plane だけで and と or の 2 論理を観測し、nand/nor の平面を呼ばないため、「すべての形式が and/or/nand/nor を支持する」を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43326,8 +43330,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "plane の personality に z は使うが ? は使わないため、? が z と同じドントケアになることを観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -43341,8 +43345,8 @@
           ],
           "disposition": "partial_observation",
           "explanation": "plane の personality に x を入れず、入力の worst case を取る動作を観測しない。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -55490,9 +55494,9 @@
     },
     {
       "test": "tests/ch3/test_element_and_block_name_spaces.sv",
-      "inputs_sha256": "940bf96ac815ca2ef4374bb29c1de1624912f3e1928a5305c564bc2e407928f2",
-      "reviewed_on": "2026-11-07",
-      "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
+      "inputs_sha256": "9dcf137e4051cd518b16ebb58a9e8e7a1c013c2697bd24126c0f0b026ba7b4bb",
+      "reviewed_on": "2026-12-30",
+      "reviewer": "Codex (AI)",
       "scope": "Listed requirement decisions only; this is not completion of every observation or requirement in the test.",
       "decisions": [
         {

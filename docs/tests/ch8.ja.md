@@ -206,7 +206,7 @@
 | [`test_illegal_protected_member_outside`](../../tests/ch8/test_illegal_protected_member_outside.sv) |protected プロパティは派生クラスからは見えるが、そのクラスと派生クラスの外のコードからは隠されているので、モジュールはハンドルを通してそれを読めない| 8.18 | Verilator 5.054 |規格違反の設計|
 | [`test_class_const_global_and_instance_properties`](../../tests/ch8/test_class_const_global_and_instance_properties.sv) |constクラスプロパティは、宣言時に値を指定すればグローバル定数で、staticにもできる。コンストラクタで1回代入する場合は、各オブジェクトに固有の値を持つインスタンス定数となる| 8.19 | Verilator 5.052 ||
 | [`test_class_const_properties`](../../tests/ch8/test_class_const_properties.sv) |定数は、定義の中で値を取る。| 8.19 8.9 | Verilator 5.052 ||
-| [`test_illegal_const_property_assigned_twice`](../../tests/ch8/test_illegal_const_property_assigned_twice.sv) |初期化子のない const クラスのプロパティは コンストラクタで一度だけ割り当てられます| 8.19 |規格のみ|規格違反の設計|
+| [`test_illegal_const_property_assigned_twice`](../../tests/ch8/test_illegal_const_property_assigned_twice.sv) |宣言時に初期化しない const プロパティには、コンストラクタ内で一度だけ代入できる。| 8.19 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_const_static_instance_constant`](../../tests/ch8/test_illegal_const_static_instance_constant.sv) |初期値がない const クラスのプロパティであるインスタンス定数は 静的に宣言できません| 8.19 8.9 |規格のみ|規格違反の設計|
 | [`test_illegal_global_constant_assigned_in_constructor`](../../tests/ch8/test_illegal_global_constant_assigned_in_constructor.sv) |初期値を持つクラス定数は、コンストラクタにおいても割り当てることができません。| 8.19 | Icarus Verilog 13.0 |規格違反の設計|
 | [`test_illegal_instance_constant_assigned_in_method`](../../tests/ch8/test_illegal_instance_constant_assigned_in_method.sv) |クラスのインスタンス定数へ代入できるのは、コンストラクタ内だけである| 8.19 | Icarus Verilog 13.0 |規格違反の設計|

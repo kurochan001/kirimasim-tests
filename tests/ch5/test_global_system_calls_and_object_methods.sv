@@ -4,7 +4,7 @@
 :tags: ch5
 :type: simulation
 :lrm: 1800-2023 5.13 20.2 20.3.1 7.10.2.4
-:oracle: spec
+:oracle: spec iverilog@13.0 verilator@5.054
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no

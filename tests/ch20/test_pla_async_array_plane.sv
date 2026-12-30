@@ -6,7 +6,7 @@
 :lrm: 1800-2023 20.16 20.16.1 20.16.2 20.16.3 20.16.4
 :oracle: spec
 :spec_check: ai
-:fourstate: no
+:fourstate: yes
 :nondeterministic: no
 :expected_stdout: @test_pla_async_array_plane.expected
 */
@@ -19,6 +19,8 @@
 // input term or the personality changes, and update the outputs without delay.
 // The tasks are called before the personalities are written, so writing them
 // evaluates both arrays; later, changing mem[3] makes b3 = a1.
+// At 011 only the ignored p2 could make c1 high. At 110 either ignored
+// input p1 or p2 could make c2 high. Both outputs must ignore those inputs.
 
 `timescale 1ns/1ns
 
@@ -49,6 +51,10 @@ module test_pla_async_array_plane;
     p = 3'b001;
     #1 $display("p = %b: c = %b", p, c);
     p = 3'b101;
+    #1 $display("p = %b: c = %b", p, c);
+    p = 3'b011;
+    #1 $display("p = %b: c = %b", p, c);
+    p = 3'b110;
     #1 $display("p = %b: c = %b", p, c);
   end
 endmodule

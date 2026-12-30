@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.23%, and execution coverage across all environments is 89.95%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.24%, and execution coverage across all environments is 89.96%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11093/12332 ( 89.95% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11094/12332 ( 89.96% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -97,8 +97,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3079/12332 execution checked; 550 entries refer to older inputs.
-- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9761/12332 execution checked; 4 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 execution checked; 566 entries refer to older inputs.
+- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 execution checked; 23 entries refer to older inputs.
 - `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -107,7 +107,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 execution checked; 0 entries refer to older inputs.
 - `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9829/12332 execution checked; 202 entries refer to older inputs.
+- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9813/12332 execution checked; 220 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 9/12332 execution checked; 10 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 14/12332 execution checked; 5 entries refer to older inputs.
 - `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 14/12332 execution checked; 5 entries refer to older inputs.
@@ -131,7 +131,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
-- `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 1/12332 execution checked; 2 entries refer to older inputs.
+- `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:38.736945+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-ab-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:27:28.862356+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -257,8 +257,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
-- `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
-- `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 execution checked; 0 entries refer to older inputs.
+- `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 execution checked; 1 entries refer to older inputs.
+- `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 execution checked; 1 entries refer to older inputs.
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pragma-reset-controls-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:48:24.171246+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `preprocessor-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:40:54.993218+00:00` / 0/12332 execution checked; 11 entries refer to older inputs.
@@ -301,6 +301,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 execution checked; 12 entries refer to older inputs.
+- `spec-review-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T00:27:18.315417+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
+- `spec-review-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T00:27:19.027034+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `spec-review-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-30T00:27:17.614012+00:00` / 18/12332 execution checked; 0 entries refer to older inputs.
+- `spec-review-20261230-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T00:27:24.425700+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `spec-review-20261230-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T00:27:26.635399+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `spec-review-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T00:21:20.422562+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `spec-review-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T00:21:22.115367+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
@@ -327,7 +334,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `test-fixes-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329802+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329805+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 4 entries refer to older inputs.
-- `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-fixes-20261206-ghost.json`: `private build baf6278d2f31` / `2026-12-05T18:46:28.381345+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
@@ -3271,7 +3278,7 @@ Acceptance criterion: Apply collision/lookup rules consistently to nested elemen
 
 Normative role: `definition`.
 
-- [test_element_and_block_name_spaces.sv](../tests/ch3/test_element_and_block_name_spaces.sv): module space_a, module space_b, interface space_if, and package space_pkg each declare the same names P (parameter), T (type), v (variable), n (net), f (function), t (task), and blk (named block), with modules additionally declaring instance u; each item prints its own value (space_a: 10/32bit / 11/12/13/14/15; space_b: 20/64bit / 21/22/23/24/25; space_if: 40/16bit / 41/42/43/44). Distinguishing observation: In a name-leaking wrong implementation where each module interface package does not have a single member namespace, either the P/T/v/n/f/t/u of the same name collides with the declaration of a different element and causes a compilation error, or $bits(T)·v·f() of space_a and space_b is the same. The fact that the rows 'space_a: P=10 $bits(T)=32 ... f=14 t=15' and 'space_b: P=20 $bits(T)=64 ...' and 'space_if: ...' of the expected output are different for each element indicates the independence of the element namespace.
+- [test_element_and_block_name_spaces.sv](../tests/ch3/test_element_and_block_name_spaces.sv): The two modules, package and interface each resolve P, T, v and f to their own declarations. Their P values are 10, 20, 30 and 40, respectively. The named block, unnamed block, function, task and module read 2, 3, 4, 5 and 1 for x, respectively.
 
 ### SV2023-3.13-EXTRACT-MACRO-NAME-SEPARATION
 
@@ -21770,7 +21777,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.19-EXTRACT-INSTANCE-CONSTRUCTOR-ONCE
 
-`8.19` / `error` / Test mapped; execution unconfirmed
+`8.19` / `error` / Execution confirmed
 
 A const class property without a declaration initializer may be assigned at runtime only once in its corresponding class constructor.
 
@@ -57940,7 +57947,7 @@ Acceptance criterion: In plane personality format, z marks the input irrelevant 
 
 Normative role: `definition`.
 
-- [test_pla_async_array_plane.sv](../tests/ch20/test_pla_async_array_plane.sv): The selection/deselecting of AND array and the true/complement/z of OR plane are independently derived from each input pattern. The re-evaluation of both the input change and the personality change is compared with the output. This is not allowed for readmem loading,?, x, all 16task and zero-time sequences.
+- [test_pla_async_array_plane.sv](../tests/ch20/test_pla_async_array_plane.sv): The OR plane ignores the inputs at the z positions in 1z0 and zz1. Inputs 011 and 110 yield 01 and 10, exposing any z treated as 1. Inputs 000 and 001 yield 10 and 01, exposing any z treated as 0.
 
 ### SV2023-20.16.4-EXTRACT-PLANE-ONE
 
@@ -61444,7 +61451,7 @@ Acceptance criterion: scope specifies variable scope using module for top/module
 
 Normative role: `mandatory`.
 
-- [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): The file declares a module scope, a begin scope for the named sequential block, a fork scope for the named parallel block and a task scope for the subroutine; each expected boolean records one type with its name. Distinguishing observation: A tool that used the wrong scope type, or omitted one of the named scopes, would print 0 on that line.
+- [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): The VCD scope types and names put named_begin and named_task directly under the module and named_fork directly under named_begin.
 
 ### SV2023-21.7.2.3-EXTRACT-SHARED-IDENTIFIER
 
@@ -61480,7 +61487,7 @@ Acceptance criterion: upscope moves to the next higher design hierarchy level.
 
 Normative role: `mandatory`.
 
-- [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): 21.7.2.3 - EXTRACT-UPSCOPE-COMMAND are observed in simulation. The reader counts one $upscope for every $scope and checks that the scopes nest and balance, so each upscope returns exactly one level in the design hierarchy. Distinguishing observation: The condition of the requirement is stimulated by reuse of existing test and compared with the expected value derived from the standard.
+- [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): The VCD reader saves the parent at each $scope and returns one level at each $upscope. It rejects a return without a parent. At the end of the declarations it checks that the command counts agree and the parent stack is empty.
 
 ### SV2023-21.7.2.3-EXTRACT-UWIRE-MAPPING
 
@@ -61504,7 +61511,7 @@ Acceptance criterion: var records names, printable identifiers and bit sizes; ms
 
 Normative role: `mandatory`.
 
-- [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): 21.7.2.3 - EXTRACT-VAR-COMMAND are observed in simulation. The $var entry for a 4 - bit vector is checked field by field: the type, the size, a printable identifier code, the reference name and the \[ 3:0 \] msb/lsb range; test_vcd_type_mappings adds the var_type mapping. Distinguishing observation: The condition of the requirement is stimulated by reuse of existing test and compared with the expected value derived from the standard.
+- [test_vcd_scope_commands_begin_fork_task.sv](../tests/ch21/test_vcd_scope_commands_begin_fork_task.sv): Each $var identifier code must consist of ASCII characters in the range 33 through 126. In named_begin, nib is a 4-bit reg. Its optional range has upper index 3 and lower index 0.
 - [test_vcd_vector_net_bits_keep_declared_indices.sv](../tests/ch21/test_vcd_vector_net_bits_keep_declared_indices.sv) : reads the msb and lsb indices of $var as declared, for nets with indices other than 0, the descending \[ 7:4 \] and the ascending \[ 2:5 \]. asc \[ 2 \] to asc \[ 5 \] copy drive \[ 4 \] to drive \[ 7 \], so reading a range in the wrong direction swaps the transitions of bus and asc. Distinguishing observation: An implementation that writes \[ N-1 : 0 \] whatever the declaration reports every bit of bus as missing.
 
 ### SV2023-21.7.2.3-EXTRACT-VCD-KEYWORD-INSERTION
@@ -129092,7 +129099,7 @@ Acceptance criterion: Charge strength requires trireg; vectored/scalared require
 
 Normative role: `mandatory`.
 
-- [test_charge_strength_and_vectored_net_declarations.sv](../tests/ch6/test_charge_strength_and_vectored_net_declarations.sv): trireg (large) t, use the charge strength large only for trireg, declare wire vectored \[ 3:0 \] and wire scalared \[ 3:0 \] with packed dimension, and output 1 and a and 5 on the charge line. Distinguishing observation: Implementations that allow charge strengths to be nets other than trireg, or that allow vectored or scalared without packed dimension, either reject this design or interpret it to another strength.
+- [test_charge_strength_and_vectored_net_declarations.sv](../tests/ch6/test_charge_strength_and_vectored_net_declarations.sv): The trireg with large charge strength and the vectored and scalared nets with packed dimensions carry 1, a and 5, respectively, while driven. This test does not check rejection of prohibited declarations.
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-17
 

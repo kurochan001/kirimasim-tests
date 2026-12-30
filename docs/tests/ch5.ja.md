@@ -126,7 +126,7 @@
 | [`test_builtin_method_forms_after_mutation`](../../tests/ch5/test_builtin_method_forms_after_mutation.sv) |括弧付きと引数なしの内蔵メソッドの形式は同じ更新オブジェクトを観察します。| 5.13 | Verilator 5.052 ||
 | [`test_builtin_method_optional_parens`](../../tests/ch5/test_builtin_method_optional_parens.sv) |引数なしで呼び出された内蔵メソッド、またはデフォルトの引数のみで呼び出されたメソッドは空の括弧を省略できます。| 5.13 7.5.2 7.9.1 6.16.1 6.19.5.3 7.10.2.3 | Verilator 5.052 ||
 | [`test_builtin_methods_unaffected_by_pli_systf`](../../tests/ch5/test_builtin_methods_unaffected_by_pli_systf.sv) |$size と $len を登録する VPI アプリケーションは、システム関数 $size を置き換えて $len を追加するが、動的配列とキューの組み込みメソッド size と文字列の len は自分の結果を保つ| 5.13 36.3.2 |規格のみ| VPI |
-| [`test_global_system_calls_and_object_methods`](../../tests/ch5/test_global_system_calls_and_object_methods.sv) |キューのメソッドは対象を更新し、timeとfinishは独立したプロセスにまたがって作用する| 5.13 20.2 20.3.1 7.10.2.4 |規格のみ||
+| [`test_global_system_calls_and_object_methods`](../../tests/ch5/test_global_system_calls_and_object_methods.sv) |キューのメソッドは呼び出し先のキューだけを更新する。$time はどのプロセスからも参照でき、$finish は他のプロセスも終了させる。| 5.13 20.2 20.3.1 7.10.2.4 | Icarus Verilog 13.0 ||
 | [`test_illegal_method_implicit_variable_without_parentheses`](../../tests/ch5/test_illegal_method_implicit_variable_without_parentheses.sv) |結果が暗黙変数として選択された括弧のない内蔵メソッドコールは拒否されます。| 5.13 13.4.1 6.16 |規格のみ|規格違反の設計|
 
 <a id="generated-by-generatorsinteraction_agglitpy"></a>

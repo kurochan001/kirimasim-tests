@@ -4,7 +4,7 @@
 :tags: ch21
 :type: simulation
 :lrm: 1800-2023 21.7.2.3 21.7.2.1
-:oracle: spec
+:oracle: spec iverilog@13.0
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
@@ -19,9 +19,9 @@
 // and Syntax 21-20 makes the index range of a reference optional.
 //
 // The design has a named begin block with a 4-bit variable, a named fork
-// block and a static task. The reader checks a $scope of each type and name,
-// the type and size of the reg 4 declaration — with the range [3:0] when it
-// is written — and that the scopes balance.
+// block and a static task. Check each scope under its declared parent.
+// The nib declaration in named_begin needs a printable code, type reg,
+// size 4 and, if present, range [3:0].
 
 `timescale 1ns/1ns
 
@@ -57,56 +57,88 @@ module test_vcd_scope_commands_begin_fork_task;
     return -1;
   endfunction
 
+  function automatic bit printable(string code);
+    if (code.len() == 0) return 0;
+    for (int i = 0; i < code.len(); i++)
+      if (code[i] < 33 || code[i] > 126) return 0;
+    return 1;
+  endfunction
+
+  // Keep the parent of every scope, including extra implementation scopes.
+  localparam int OTHER = 0, TOP_SCOPE = 1, BEGIN_SCOPE = 2;
+  int parents[$];
+
   task automatic read_dump();
-    int fd, size, depth = 0, max_depth = 0, bracket;
+    int fd, size, bracket, current = OTHER;
     string token, kind, code, reference, rng, var_text = "";
     bit module_ok = 0, begin_ok = 0, fork_ok = 0, task_ok = 0;
-    bit balanced = 0, ended = 0;
+    bit ended = 0;
     int scopes = 0, upscopes = 0;
 
     fd = $fopen("scopes.vcd", "r");
     if (fd == 0) $fatal(1, "the dump file is missing");
-    while ($fscanf(fd, "%s", token) == 1) begin
+    while (!ended) begin
+      if ($fscanf(fd, "%s", token) != 1)
+        $fatal(1, "missing $enddefinitions");
       if (token == "$scope") begin
-        void'($fscanf(fd, "%s %s", kind, reference));
-        depth++;
-        if (depth > max_depth) max_depth = depth;
-        if (kind == "module" && reference == "test_vcd_scope_commands_begin_fork_task")
+        if ($fscanf(fd, "%s %s", kind, reference) != 2)
+          $fatal(1, "incomplete $scope");
+        scopes++;
+        parents.push_back(current);
+        if (kind == "module" && reference == "test_vcd_scope_commands_begin_fork_task") begin
           module_ok = 1;
-        if (kind == "begin" && reference == "named_begin") begin_ok = 1;
-        if (kind == "fork" && reference == "named_fork") fork_ok = 1;
-        if (kind == "task" && reference == "named_task") task_ok = 1;
-        do void'($fscanf(fd, "%s", token)); while (token != "$end");
+          current = TOP_SCOPE;
+        end else if (kind == "begin" && reference == "named_begin" && current == TOP_SCOPE) begin
+          begin_ok = 1;
+          current = BEGIN_SCOPE;
+        end else begin
+          if (kind == "fork" && reference == "named_fork" && current == BEGIN_SCOPE)
+            fork_ok = 1;
+          if (kind == "task" && reference == "named_task" && current == TOP_SCOPE)
+            task_ok = 1;
+          current = OTHER;
+        end
       end else if (token == "$upscope") begin
-        depth--;
-        do void'($fscanf(fd, "%s", token)); while (token != "$end");
+        if (parents.size() == 0) $fatal(1, "$upscope without a parent");
+        current = parents.pop_back();
+        upscopes++;
       end else if (token == "$var") begin
-        void'($fscanf(fd, "%s %d %s %s", kind, size, code, reference));
+        if ($fscanf(fd, "%s %d %s %s", kind, size, code, reference) != 4)
+          $fatal(1, "incomplete $var");
+        if (!printable(code)) $fatal(1, "invalid VCD identifier code");
         rng = "-";
         bracket = bracket_at(reference);
         if (bracket >= 0) begin
+          if (reference[reference.len()-1] != "]") $fatal(1, "invalid range");
           rng = reference.substr(bracket + 1, reference.len() - 2);
           reference = reference.substr(0, bracket - 1);
-          void'($fscanf(fd, "%s", token));
         end else begin
-          void'($fscanf(fd, "%s", token));
+          if ($fscanf(fd, "%s", token) != 1) $fatal(1, "truncated $var");
           if (token != "$end") begin
+            if (token[0] != "[" || token[token.len()-1] != "]")
+              $fatal(1, "invalid range");
             rng = token.substr(1, token.len() - 2);
-            void'($fscanf(fd, "%s", token));
           end
         end
-        if (reference == "nib")
+        if (reference == "nib" && current == BEGIN_SCOPE)
           var_text = var_state(kind, "reg", size, 4, rng, "3:0");
       end else if (token == "$enddefinitions") begin
         ended = 1;
-        do void'($fscanf(fd, "%s", token)); while (token != "$end");
       end else if (token == "$comment" || token == "$date" || token == "$version" ||
                    token == "$timescale") begin
-        do void'($fscanf(fd, "%s", token)); while (token != "$end");
+        do begin
+          if ($fscanf(fd, "%s", token) != 1) $fatal(1, "truncated header");
+        end while (token != "$end");
+      end else begin
+        $fatal(1, "unexpected VCD declaration %s", token);
+      end
+      // A scalar $var or a free-form header may have consumed its $end.
+      if (token != "$end") begin
+        if ($fscanf(fd, "%s", token) != 1) $fatal(1, "truncated declaration");
+        if (token != "$end") $fatal(1, "missing $end");
       end
     end
     $fclose(fd);
-    balanced = depth == 0 && max_depth >= 3;
     if (var_text == "") var_text = "missing";
     $display("the module scope is named: %0d", module_ok);
     $display("the named begin block is a begin scope: %0d", begin_ok);
@@ -114,7 +146,7 @@ module test_vcd_scope_commands_begin_fork_task;
     $display("the task is a task scope: %0d", task_ok);
     $display("the vector var: %s", var_text);
     $display("one upscope for every scope: %0d", upscopes == scopes);
-    $display("the scopes nest and balance: %0d", balanced);
+    $display("the scopes nest and balance: %0d", parents.size() == 0);
     $display("enddefinitions ends the declarations: %0d", ended);
   endtask
 

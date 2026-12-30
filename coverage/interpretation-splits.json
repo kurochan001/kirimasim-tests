@@ -913,12 +913,12 @@
       ],
       "readings": {
         "ja": {
-          "a": "36.12.2.1はこのモードのシンボルを有効としていて、アプリケーションはスタートアップルーチンから表示します。",
-          "b": "36.10.2は、そこで二つの登録ルーチンしか認めません。また、L.2に載っているヘッダは、このシンボルではコンパイルできません。"
+          "a": "36.12.2.1 は `VPI_COMPATIBILITY_VERSION_1800v2017` によるモード選択を認めています。表 36-10 で共通の列を使う 2012 年版と同様に、14 個のルーチン名は 1800v2012 版に展開されます。",
+          "b": "L.2 の掲載例は `VPI_COMPATIBILITY_VERSION_1800v2012` を値なしで定義した後、`#if` の式でその値を使うため、プリプロセスに失敗します。"
         },
         "en": {
-          "a": "36.12.2.1 lists the mode symbol as valid, and the application prints from its startup routine.",
-          "b": "36.10.2 allows only the two registration routines there, and the header of L.2 as printed does not compile with this symbol."
+          "a": "36.12.2.1 permits selecting `VPI_COMPATIBILITY_VERSION_1800v2017`. The 14 routine names expand to their 1800v2012 variants, consistent with the shared column in Table 36-10.",
+          "b": "The listing in L.2 defines `VPI_COMPATIBILITY_VERSION_1800v2012` without a value and then uses it in a `#if` expression, so preprocessing fails."
         }
       },
       "expectation_follows": "a",
@@ -927,8 +927,8 @@
         "anchor": "contested-tests"
       },
       "proposal": {
-        "ja": "シミュレーション開始のコールバックから表示します。L.2の問題は、規格の中の食い違いとして記録します。",
-        "en": "Print from the start-of-simulation callback. Record the defect of L.2 as a conflict in the standard."
+        "ja": "36.10.2 に従い、現在のスタートアップルーチンはコールバックの登録だけを行い、表示は `cbStartOfSimulation` で行います。36.12.2.1 と L.2 の食い違いは保留します。",
+        "en": "Under 36.10.2 the startup routine now only registers a callback. Output comes from `cbStartOfSimulation`. The conflict between 36.12.2.1 and L.2 remains open."
       },
       "status": "unresolved",
       "resolution": null
@@ -943,12 +943,12 @@
       ],
       "readings": {
         "ja": {
-          "a": "36.12.2.1はこのモードのシンボルを有効としていて、アプリケーションはスタートアップルーチンから表示します。",
-          "b": "36.10.2は、そこで二つの登録ルーチンしか認めません。また、L.2に載っているヘッダは、このシンボルではコンパイルできません。"
+          "a": "36.12.2.1 は `VPI_COMPATIBILITY_VERSION_1800v2023` によるモード選択を認めています。表 36-10 で共通の列を使う 2012 年版と同様に、14 個のルーチン名は 1800v2012 版に展開されます。",
+          "b": "L.2 の掲載例は `VPI_COMPATIBILITY_VERSION_1800v2012` を値なしで定義した後、`#if` の式でその値を使うため、プリプロセスに失敗します。"
         },
         "en": {
-          "a": "36.12.2.1 lists the mode symbol as valid, and the application prints from its startup routine.",
-          "b": "36.10.2 allows only the two registration routines there, and the header of L.2 as printed does not compile with this symbol."
+          "a": "36.12.2.1 permits selecting `VPI_COMPATIBILITY_VERSION_1800v2023`. The 14 routine names expand to their 1800v2012 variants, consistent with the shared column in Table 36-10.",
+          "b": "The listing in L.2 defines `VPI_COMPATIBILITY_VERSION_1800v2012` without a value and then uses it in a `#if` expression, so preprocessing fails."
         }
       },
       "expectation_follows": "a",
@@ -957,8 +957,8 @@
         "anchor": "contested-tests"
       },
       "proposal": {
-        "ja": "シミュレーション開始のコールバックから表示します。L.2の問題は、規格の中の食い違いとして記録します。",
-        "en": "Print from the start-of-simulation callback. Record the defect of L.2 as a conflict in the standard."
+        "ja": "36.10.2 に従い、現在のスタートアップルーチンはコールバックの登録だけを行い、表示は `cbStartOfSimulation` で行います。36.12.2.1 と L.2 の食い違いは保留します。",
+        "en": "Under 36.10.2 the startup routine now only registers a callback. Output comes from `cbStartOfSimulation`. The conflict between 36.12.2.1 and L.2 remains open."
       },
       "status": "unresolved",
       "resolution": null
@@ -1898,12 +1898,15 @@
           "b": "`item` could be a row; the example of 7.12.3 reads as a row."
         }
       },
-      "expectation_follows": "a",
+      "expectation_follows": "b",
       "source": {
         "document": "docs/ghost-only-review-rest-20261113.md",
         "anchor": "contested"
       },
-      "proposal": null,
+      "proposal": {
+        "ja": "現在の期待値は行ごとに計算します。外側の `item.index(1)` と `item.index()` の和はそれぞれ 0 + 1 = 1 です。列の和は行ごとに `col.index()` を足して 2 × (0 + 1 + 2) = 6 になります。外側から直接 `item.index(2)` を使う場合の解釈は保留します。",
+        "en": "The current test iterates over rows. Both `item.index(1)` and `item.index()` sum to 0 + 1 = 1. Summing `col.index()` within each row gives 2 × (0 + 1 + 2) = 6. The meaning of a direct `item.index(2)` on the outer iterator remains open."
+      },
       "status": "unresolved",
       "resolution": null
     },

@@ -459,7 +459,7 @@ Icarus Verilog 13.0安定版（v13_0-dirty）は、連想配列またはunpacked
 | 6.21 | 手続きブロックの外でクラスのオブジェクトのメンバを読む`assign w = h.value;`を受理する。 | `ch6/test_illegal_continuous_assign_reads_class_member` |
 | 6.21 | automaticなtaskの変数への`force av = 1;`を受理する。 | `ch6/test_illegal_force_automatic_variable` |
 | 7.12.3, 11.4.8 | int配列への`a.and with (real'(item))`を受理する。with式の型はrealであり、ビット単位のANDは定義されていない。 | `ch7/test_illegal_reduction_and_with_real_expression` |
-| 8.19 | コンストラクタの中での、インスタンス定数（`const int k;`）への2回目の代入を受理する。 | `ch8/test_illegal_instance_constant_assigned_twice` |
+| 8.19 | コンストラクタでインスタンス定数（`k` または `size`）への2回目の代入を受理する。 | `ch8/test_illegal_instance_constant_assigned_twice`, `ch8/test_illegal_const_property_assigned_twice` |
 | 8.19 | コンストラクタの中で代入する`const static int limit;`（staticとして宣言したインスタンス定数）を受理する。 | `ch8/test_illegal_const_static_instance_constant` |
 | 11.5.1 | `logic [7:0] v`に対する`v[0:3]`を受理し、設計を実行する。添字付きでない部分選択では、最初の式が2番目の式より上位のビットを指さなければならないので、この設計は規格に違反する。 | `ch11/test_illegal_part_select_reversed_bounds` |
 | 19.5.2 | `bins others[] = default sequence;`を受理する。 | `ch19/test_illegal_cg_default_sequence_array` |
@@ -1309,6 +1309,8 @@ ch30/test_illegal_specify_path_to_input                           アサーシ�
 2026-11-14から追加するテストは、Verilator 5.054のseed 1と73で実行し、両方が一致してIcarus Verilog 13.0が一致しなければ`verilator@5.054`を付けます。Checkのジョブ`verilator-5054`が5.054で実行し、JSONで一致しなかったテストをステップのサマリーに表示します。ジョブの成功表示の読み方は[Checkの説明](../README.ja.md#workflows)を参照してください。
 `tools/lint_metadata.py`は、`:oracle:`にVerilatorのリリースを1つまで認めます。実行カバレッジでは、違反テストをVerilatorの実行で数えるのは、`:oracle:`に書いたリリースの実行の場合だけです。
 5.054のseed 1での最初の実行では、その時点で5.052を記録していた3,060本のうち3,047本が一致しました。残る13本は、移行で全件を5.054で実行し直すときに、条項から判断します。
+
+§10.3.4 の `ch10/test_scalar_drive_strength_from_supply_sources` では、電源ネットと代入先のスカラー線の強度を区別します。Verilator 5.054 は seed 1 と 73 の両方で、最初の行に `Su0` と `We0` の代わりにどちらも `St0` と表示しました。Icarus Verilog 13.0 は両方の強度を期待どおりに表示しました。
 
 2026-11-29に追加した生成テストでは次の動作を観測しました。
 

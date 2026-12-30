@@ -4,7 +4,7 @@
 :tags: ch3
 :type: simulation
 :lrm: 1800-2023 3.13
-:oracle: spec
+:oracle: spec iverilog@13.0 verilator@5.052
 :spec_check: ai
 :fourstate: no
 :nondeterministic: no
@@ -18,10 +18,10 @@
 // space for their own blocks, subroutines, parameters, events, variables and
 // types.
 // The modules space_a and space_b, the interface space_if and the package
-// space_pkg each declare a parameter P, a type T, a variable v, a net n, an
-// event e, a function f, a task t, a named block blk and, in the modules, an
-// instance u, all with the same names but different values. Each one prints
-// the values it sees. In the test module, the name x is declared in the
+// space_pkg each declare P, T, v and f. The modules and interface also
+// declare a net n, an event e and a task t. Only the modules declare a named
+// block blk and an instance u. The printed values distinguish the scopes.
+// In the test module, the name x is declared in the
 // module, in a named block, in an unnamed block, in a function and in a task;
 // each reference sees its own x.
 //

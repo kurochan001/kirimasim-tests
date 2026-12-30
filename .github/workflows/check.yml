@@ -86,6 +86,10 @@ jobs:
           path: ~/icarus
           key: icarus-v13_0-ubuntu-24.04
 
+      - name: Check valid and malformed VCD scope declarations
+        run: |
+          IVERILOG_BIN="$HOME/icarus/bin" python3 -m unittest discover -s tools -p 'test_vcd_scope_reader.py' -v
+
       # Every test runs; those not recorded with Icarus Verilog 13.0 are known
       # differences and do not fail the job.
       - name: Run the suite

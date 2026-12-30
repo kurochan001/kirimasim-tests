@@ -1,0 +1,45 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.052 2026-09-05 rev v5.052",
+ "tests": {
+  "ch20/test_pla_async_array_plane": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch20/test_pla_async_array_plane.sv:36:5: Unsupported or unknown PLI call: '$async$and$array'",
+   "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7"
+  },
+  "ch21/test_vcd_scope_commands_begin_fork_task": {
+   "status": "known",
+   "reason": "output differs: line 1 is '-Info: tests/ch21/test_vcd_scope_commands_begin_fork_task...', expected 'the module scope is named: 1'",
+   "inputs_sha256": "98430ec2cb8fa16e4b812fda690fac248a34a80b970389b7ae519f0a3b810905"
+  },
+  "ch23/test_23_extra_upward_data_stop": {
+   "status": "pass",
+   "inputs_sha256": "2e1921aa86d1aab3c3084ecb2650f5c711acb195d8d40fd100beb7be8b1c124b"
+  },
+  "ch3/test_element_and_block_name_spaces": {
+   "status": "pass",
+   "inputs_sha256": "9dcf137e4051cd518b16ebb58a9e8e7a1c013c2697bd24126c0f0b026ba7b4bb"
+  },
+  "ch3/test_include_text_joins_compilation_unit": {
+   "status": "pass",
+   "inputs_sha256": "70b7385f33c2cc84bf48827abc8803ef5fefc8805e1e6ce1c6acd25a20c5448a"
+  },
+  "ch6/test_charge_strength_and_vectored_net_declarations": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch6/test_charge_strength_and_vectored_net_declarations.sv:30:3: Unsupported: trireg",
+   "inputs_sha256": "2a2862b331afaee447ac60890cb6d523ed196b9aa6b1ec162340b6bdd8fdf8a1"
+  },
+  "ch8/test_illegal_const_property_assigned_twice": {
+   "status": "known",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "e78502b7d4fe82d807f8392482718aff1f7cc28765848d27bf5352aaf95151bd"
+  }
+ },
+ "generated_at": "2026-12-30T00:27:26.635399+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

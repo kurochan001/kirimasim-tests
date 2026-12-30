@@ -26,10 +26,10 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Oracle | Tests |
 | --- | ---: |
-| both releases | 1843 |
-| Icarus Verilog 13.0 only | 8736 |
+| both releases | 1846 |
+| Icarus Verilog 13.0 only | 8739 |
 | Verilator 5.052 or 5.054 only | 3678 |
-| standard only | 8966 |
+| standard only | 8960 |
 
 <a id="章別"></a>
 
@@ -37,14 +37,14 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 
 | Chapter | Title | Tests | In scope | Tests/clause | One test | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: |
-| 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 28 |
+| 3 | Design and verification building blocks | 166 | 17 | 9.8 | 0 | 27 |
 | 4 | Scheduling semantics | 487 | 32 | 15.2 | 0 | 33 |
-| 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 55 |
+| 5 | Lexical conventions | 533 | 16 | 33.3 | 0 | 54 |
 | 6 | Data types | 1883 | 76 | 24.8 | 0 | 830 |
 | 7 | Aggregate data types | 2575 | 49 | 52.6 | 0 | 1460 |
-| 8 | Classes | 648 | 43 | 15.1 | 0 | 277 |
+| 8 | Classes | 648 | 43 | 15.1 | 0 | 276 |
 | 9 | Processes | 777 | 25 | 31.1 | 0 | 83 |
-| 10 | Assignment statements | 1360 | 18 | 75.6 | 0 | 590 |
+| 10 | Assignment statements | 1360 | 18 | 75.6 | 0 | 589 |
 | 11 | Operators and expressions | 3774 | 42 | 89.9 | 0 | 1174 |
 | 12 | Procedural programming statements | 441 | 20 | 22.1 | 0 | 142 |
 | 13 | Tasks and functions (subroutines) | 813 | 15 | 54.2 | 0 | 178 |
@@ -55,9 +55,9 @@ These are citation counts, not passing behavior counts: [what two tests per clau
 | 18 | Constrained random value generation | 318 | 44 | 7.2 | 0 | 165 |
 | 19 | Functional coverage | 263 | 24 | 11.0 | 0 | 190 |
 | 20 | Utility system tasks and system functions | 1092 | 32 | 34.1 | 0 | 375 |
-| 21 | Input/output system tasks and system functions | 1298 | 48 | 27.0 | 0 | 345 |
+| 21 | Input/output system tasks and system functions | 1298 | 48 | 27.0 | 0 | 344 |
 | 22 | Compiler directives | 1332 | 22 | 60.5 | 0 | 45 |
-| 23 | Modules and hierarchy | 625 | 34 | 18.4 | 0 | 196 |
+| 23 | Modules and hierarchy | 625 | 34 | 18.4 | 0 | 195 |
 | 24 | Programs | 236 | 7 | 33.7 | 0 | 154 |
 | 25 | Interfaces | 289 | 12 | 24.1 | 0 | 68 |
 | 26 | Packages | 273 | 6 | 45.5 | 0 | 103 |
@@ -275,4 +275,4 @@ These clauses are cited by tests but carry a tag in `tools/clauses.txt` that say
 
 ## Cited clauses missing from tools/clauses.txt
 
-6.3.3, 6.12.2
+6.12.2

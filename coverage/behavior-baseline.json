@@ -28335,7 +28335,7 @@
     "SV2023-10.3.4-EXTRACT-ONE-STRENGTH-KEYWORDS": "a0b5f51283f2c49517c269e49fed9c361ac1a02280f552ca5784834202927b99",
     "SV2023-10.3.4-EXTRACT-STRENGTH-ORDER": "fd2e386180be4bc3d648402865a9fd20ec2b06d1b195cf10fc6ad04b71b44e30",
     "SV2023-10.3.4-EXTRACT-STRENGTH-POSITION": "9e806ac5ccb62386fb8ae6dcd234b0d8d507601dfb0356a4367a9a312085007b",
-    "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE": "b062ce40f07e90dd360f3e9b1489feee1297971b67a34c6625254ac4979d5be2",
+    "SV2023-10.3.4-EXTRACT-STRENGTH-SCOPE": "3b46769125cdb59dc833cc9a28a8ac65a392a38d8411739ae9d883906fbb6e4b",
     "SV2023-10.3.4-EXTRACT-ZERO-STRENGTH-KEYWORDS": "0998eae5f3435fd024a8d6a568d2b92ec67ea4a7ffc01b9f26af5e2a063aab6a",
     "SV2023-10.4.2-EXTRACT-NO-AUTOMATIC-DYNAMIC-NBA": "b28f69668dda957a9cc5e215564f858f8374221060c90af01bd4ab637f32fed0",
     "SV2023-10.6.1-EXTRACT-ASSIGN-TARGET": "64bdc32037ee21e2be788b1b88ac9331b94b2b7ee1bbfec48e992edf56fd8054",
@@ -44813,5 +44813,5 @@
     "P",
     "Q"
   ],
-  "reason": "Rechecked the collective evidence after moving assertion registration to simulation start (20.11), connecting timing-check terminals to module ports (31), correcting VPI object relations, storage lifetimes and delay controls (37–38), and separating coverage queries from the measured hierarchy (40). Rechecked the compatibility callback outputs (L.2). Added a 21.4 pair requiring a legal trailing slice to load as well as a slice followed by an index to be rejected, so rejecting all slices cannot qualify."
+  "reason": "Rechecked the three 10.3.4 drive-strength cases together after adding the Icarus 13.0 oracle for the scalar supply-source test. All three matched in a single run on each of kirimasim and Ghost. Group membership and acceptance criteria are unchanged."
 }

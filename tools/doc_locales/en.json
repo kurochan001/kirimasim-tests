@@ -25642,6 +25642,17 @@
     "すべてのスライスを拒否すると、この読み込みが失敗する。": "An implementation that rejects all slices fails this load.",
     "ZXQPH0QXZ : 幅 ZXQPH1QXZ の連続代入で、変数のビット v ZXQPH2QXZ ZXQPH3QXZ ZXQPH4QXZ と v ZXQPH5QXZ ZXQPH6QXZ ZXQPH7QXZ の負荷をそれぞれ ZXQPH8QXZ 件たどる。": "For a continuous assignment of width ZXQPH1QXZ, ZXQPH0QXZ finds ZXQPH8QXZ load each for variable bits vZXQPH2QXZZXQPH3QXZZXQPH4QXZ and vZXQPH5QXZZXQPH6QXZZXQPH7QXZ.",
     "両方とも ov への代入のビットで、位置は順に ZXQPH0QXZ と ZXQPH1QXZ になる。": "Both loads are bits of the assignment to ov, with offsets ZXQPH0QXZ and ZXQPH1QXZ respectively.",
-    "代入全体や別の親を返す場合、元の添字や常に ZXQPH0QXZ を返す場合、位置の問い合わせに失敗する場合は不一致になる。": "The test rejects a whole assignment, a bit with the wrong parent, the original variable index, a constant ZXQPH0QXZ or a failed offset query."
+    "代入全体や別の親を返す場合、元の添字や常に ZXQPH0QXZ を返す場合、位置の問い合わせに失敗する場合は不一致になる。": "The test rejects a whole assignment, a bit with the wrong parent, the original variable index, a constant ZXQPH0QXZ or a failed offset query.",
+    "ZXQPH0QXZ : 二つのモジュール、パッケージ、インタフェースが共有する名前 P、T、v、f はそれぞれの宣言に束縛され、P は順に ZXQPH1QXZ 、 ZXQPH2QXZ 、 ZXQPH3QXZ 、 ZXQPH4QXZ になる。": "ZXQPH0QXZ: The two modules, package and interface each resolve P, T, v and f to their own declarations. Their P values are ZXQPH1QXZ, ZXQPH2QXZ, ZXQPH3QXZ and ZXQPH4QXZ, respectively.",
+    "名前付きブロック、無名ブロック、関数、タスク、モジュールの x は順に ZXQPH0QXZ 、 ZXQPH1QXZ 、 ZXQPH2QXZ 、 ZXQPH3QXZ 、 ZXQPH4QXZ になる。": "The named block, unnamed block, function, task and module read ZXQPH0QXZ, ZXQPH1QXZ, ZXQPH2QXZ, ZXQPH3QXZ and ZXQPH4QXZ for x, respectively.",
+    "ZXQPH0QXZ : ZXQPH1QXZ プレーンの ZXQPH2QXZ 0 と ZXQPH3QXZ では、z の位置の入力を使わない。": "ZXQPH0QXZ: The ZXQPH1QXZ plane ignores the inputs at the z positions in ZXQPH2QXZ0 and ZXQPH3QXZ.",
+    "ZXQPH0QXZ と ZXQPH1QXZ に対する出力 ZXQPH2QXZ と ZXQPH3QXZ で各 z を ZXQPH4QXZ と扱う誤りを、 ZXQPH5QXZ と ZXQPH6QXZ に対する出力 ZXQPH7QXZ と ZXQPH8QXZ で各 z を ZXQPH9QXZ と扱う誤りを検出する。": "Inputs ZXQPH0QXZ and ZXQPH1QXZ yield ZXQPH2QXZ and ZXQPH3QXZ, exposing any z treated as ZXQPH4QXZ. Inputs ZXQPH5QXZ and ZXQPH6QXZ yield ZXQPH7QXZ and ZXQPH8QXZ, exposing any z treated as ZXQPH9QXZ.",
+    "ZXQPH0QXZ : ZXQPH1QXZ のモジュール直下に ZXQPH2QXZ と ZXQPH3QXZ があり、 ZXQPH4QXZ は ZXQPH5QXZ の直下にあることをスコープの種別と名前で照合する。": "ZXQPH0QXZ: The ZXQPH1QXZ scope types and names put ZXQPH2QXZ and ZXQPH3QXZ directly under the module and ZXQPH4QXZ directly under ZXQPH5QXZ.",
+    "ZXQPH0QXZ : ZXQPH1QXZ の ZXQPH2QXZ ごとに親を保存し、 ZXQPH3QXZ ごとに一段戻る。": "ZXQPH0QXZ: The ZXQPH1QXZ reader saves the parent at each ZXQPH2QXZ and returns one level at each ZXQPH3QXZ.",
+    "親がない場合はエラーとし、宣言終了時に両コマンドの回数が等しく、親のスタックが空であることを確認する。": "It rejects a return without a parent. At the end of the declarations it checks that the command counts agree and the parent stack is empty.",
+    "ZXQPH0QXZ : 各 ZXQPH1QXZ の識別コードが ZXQPH2QXZ の ZXQPH3QXZ から ZXQPH4QXZ までの文字で構成されることを確認する。": "ZXQPH0QXZ: Each ZXQPH1QXZ identifier code must consist of ZXQPH2QXZ characters in the range ZXQPH3QXZ through ZXQPH4QXZ.",
+    "ZXQPH0QXZ 内の nib は ZXQPH1QXZ ビットの ZXQPH2QXZ で、範囲を記す場合は上位が ZXQPH3QXZ 、下位が ZXQPH4QXZ になる。": "In ZXQPH0QXZ, nib is a ZXQPH1QXZ-bit ZXQPH2QXZ. Its optional range has upper index ZXQPH3QXZ and lower index ZXQPH4QXZ.",
+    "ZXQPH0QXZ : 電荷の強さ large を指定した trireg と、パック次元を持つ vectored と scalared の各ネットで、駆動中の値が順に ZXQPH1QXZ 、a、 ZXQPH2QXZ になる。": "ZXQPH0QXZ: The trireg with large charge strength and the vectored and scalared nets with packed dimensions carry ZXQPH1QXZ, a and ZXQPH2QXZ, respectively, while driven.",
+    "禁止された宣言の拒否はこのテストでは確認しない。": "This test does not check rejection of prohibited declarations."
   }
 }

@@ -327,7 +327,7 @@ tests/ch20/test_typename_alias_of_specialized_class.sv",Keep the plan and the ev
 6,Data types,9,Processes,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,665,"tests/ch12/test_foreach_index_shadows_outer.sv
 tests/ch13/test_local_var.sv
 tests/ch6/test_automatic_data_declarations_in_static_procedural_scopes.sv",Keep the plan and the evidence of runs of the existing model,,
-6,Data types,10,Assignment statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1772,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
+6,Data types,10,Assignment statements,M,Model registered,登録済み,2,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,1773,"tests/ch10/test_alias_undeclared_name_implicit_net.sv
 tests/ch10/test_array_pattern_index_type_default_keys.sv
 tests/ch10/test_assignment_like_contexts.sv",Keep the plan and the evidence of runs of the existing model,,
 6,Data types,11,Operators and expressions,M,Model registered,登録済み,14,Registered as a chapter pair of a finite model.,See the stimulus and the observations of the registered model,,See the details of the existing cross,0,,4213,"tests/ch11/test_A_extra_specparam_range.sv

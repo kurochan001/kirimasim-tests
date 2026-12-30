@@ -4602,9 +4602,9 @@
         {
           "test": "tests/ch3/test_include_text_joins_compilation_unit.sv",
           "observation": "どのスコープにも属さない位置で include したファイルが変数 inc_count=3、enum 型 inc_color_t、関数 inc_double を宣言し、取り込む側のコンパイル単位変数 after_include がその変数から 4 に初期化される。モジュールは $unit::inc_count と $unit::after_include を 3 と 4、取り込んだ型の変数 INC_BLUE=2、関数呼出し 42 として表示する。 区別: include したテキストを取り込む側とは別のコンパイル単位とする誤実装では、$unit::inc_count や after_include の初期化、型名と関数名が解決できずコンパイルエラーとなるか、別の値を表示する。",
-          "reviewed_on": "2026-12-03",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "56052f84d754c054827e19a9dfc0523f3cecc7e756f21d5df3c3aa319fb01ec6",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "70b7385f33c2cc84bf48827abc8803ef5fefc8805e1e6ce1c6acd25a20c5448a",
           "evidence": [
             {
               "file": "tests/ch3/test_include_text_joins_compilation_unit.sv",
@@ -5476,14 +5476,22 @@
       "checks": [
         {
           "test": "tests/ch3/test_element_and_block_name_spaces.sv",
-          "observation": "module space_a、module space_b、interface space_if、package space_pkg が、それぞれ同じ名前 P（パラメータ）、T（型）、v（変数）、n（ネット）、f（関数）、t（タスク）、blk（名前付きブロック）、module では更にインスタンス u を宣言し、各要素が自分の値（space_a は 10/32bit/11/12/13/14/15、space_b は 20/64bit/21/22/23/24/25、space_if は 40/16bit/41/42/43/44）を表示する。 区別: 各モジュール・インタフェース・パッケージが単一のメンバー名前空間を持たず名前が漏れる誤実装では、同名の P/T/v/n/f/t/u が別要素の宣言と衝突してコンパイルエラーになるか、space_a と space_b の $bits(T)・v・f() が同じ値になる。期待出力の 'space_a: P=10 $bits(T)=32 ... f=14 t=15' と 'space_b: P=20 $bits(T)=64 ...' および 'space_if: ...' の各行が要素ごとに異なることが、要素名前空間の独立を示す。",
-          "reviewed_on": "2026-11-07",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "940bf96ac815ca2ef4374bb29c1de1624912f3e1928a5305c564bc2e407928f2",
+          "observation": "二つのモジュール、パッケージ、インタフェースが共有する名前 P、T、v、f はそれぞれの宣言に束縛され、P は順に 10、20、30、40 になる。名前付きブロック、無名ブロック、関数、タスク、モジュールの x は順に 2、3、4、5、1 になる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "9dcf137e4051cd518b16ebb58a9e8e7a1c013c2697bd24126c0f0b026ba7b4bb",
           "evidence": [
             {
               "file": "tests/ch3/test_element_and_block_name_spaces.sv",
-              "contains": "module space_a;\n  parameter int P = 10;\n  typedef int T;"
+              "contains": "module space_a;\n  parameter int P = 10;"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.sv",
+              "contains": "module space_b;\n  parameter int P = 20;"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.sv",
+              "contains": "package space_pkg;\n  parameter int P = 30;"
             },
             {
               "file": "tests/ch3/test_element_and_block_name_spaces.sv",
@@ -5496,6 +5504,26 @@
             {
               "file": "tests/ch3/test_element_and_block_name_spaces.expected",
               "contains": "space_b: P=20 $bits(T)=64 v=21 n=22 u=23 f=24 t=25"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.expected",
+              "contains": "named block x=2"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.expected",
+              "contains": "unnamed block x=3"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.expected",
+              "contains": "function x=4 task x=5 module x=1"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.expected",
+              "contains": "space_if: P=40 $bits(T)=16 v=41 n=42 f=43 t=44"
+            },
+            {
+              "file": "tests/ch3/test_element_and_block_name_spaces.expected",
+              "contains": "space_pkg: P=30 $bits(T)=8 v=31 f=32"
             }
           ]
         }
@@ -20168,8 +20196,8 @@
           "test": "tests/ch5/test_global_system_calls_and_object_methods.sv",
           "observation": "キューのメソッドが対象だけを更新することを確認し、オブジェクトなしの時刻参照と、同じ実行の別プロセスまで終了するシステムタスクの効果を照合する。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-11-25",
-          "inputs_sha256": "6230400fd47e9544484cf91531c2d19cfbca46733d6d20a0bb7ef05f79698f4a",
+          "reviewed_on": "2026-12-30",
+          "inputs_sha256": "0be3d516ab1ef055b6b0d497dcf8f0e588a635c0146370ea1551962ebc8c0711",
           "evidence": [
             {
               "file": "tests/ch5/test_global_system_calls_and_object_methods.sv",
@@ -84223,9 +84251,9 @@
         {
           "test": "tests/ch8/test_illegal_const_property_assigned_twice.sv",
           "observation": "コンストラクタ内で const プロパティ size に 1 の後 2 を代入した 2 行目を刺激する。 区別: instance constant への 2 回目の代入を許す実装はこの設計を受け入れ、8.19 は 1 回に限る。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "1fe490e276a8dc4e5382a30b487810bd11f674ad7813dd74de90682eeb4748ee",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e78502b7d4fe82d807f8392482718aff1f7cc28765848d27bf5352aaf95151bd",
           "evidence": [
             {
               "file": "tests/ch8/test_illegal_const_property_assigned_twice.sv",
@@ -103379,9 +103407,9 @@
         {
           "test": "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",
           "observation": "電源ネットを入力にだけ使い、電源の強度が Su0 と Su1 のまま、スカラー出力の強度が We0 から Pu1 に変わることを確認する。",
-          "reviewed_on": "2026-12-16",
+          "reviewed_on": "2026-12-30",
           "reviewer": "Codex (AI)",
-          "inputs_sha256": "5d6d01869afe150d807e3a05f6923c0144a301f39ed9cce7652cdafd5c5d0cd0",
+          "inputs_sha256": "11e7e3e78b7f6cc67d1a8aa12582efe9a9aa1219bd0998762ec0e25629417839",
           "evidence": [
             {
               "file": "tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",
@@ -103419,7 +103447,7 @@
           "id": "continuous_user_strength_scalar_vector_supply",
           "observation": "同じ実行で、プル駆動との競合、独立したビットへの駆動、電源入力からのスカラー駆動の3通りを確認する。",
           "reviewer": "Codex (AI)",
-          "reviewed_on": "2026-12-16",
+          "reviewed_on": "2026-12-30",
           "tests": [
             "tests/ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver.sv",
             "tests/ch10/test_continuous_strength_on_individual_net_bits.sv",
@@ -236272,9 +236300,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -236528,17 +236556,33 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
               "contains": "$async$or$plane(pmem, p, c);"
             },
             {
+              "file": "tests/ch20/test_pla_async_array_plane.sv",
+              "contains": "p = 3'b011;"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.sv",
+              "contains": "p = 3'b110;"
+            },
+            {
               "file": "tests/ch20/test_pla_async_array_plane.expected",
               "contains": "p = 101: c = 11"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.expected",
+              "contains": "p = 011: c = 01"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.expected",
+              "contains": "p = 110: c = 10"
             }
           ]
         }
@@ -237018,9 +237062,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -237321,9 +237365,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "$async$and$array と $async$or$plane を呼んだ後、mem[1..3] と pmem[1..2] を手続き代入で書き、出力 b/c が次の評価に反映される。さらに mem[3] を 4'b0001 から 4'b1000 に変えると b3 が a4 から a1 に変わる。 区別: 手続き代入した personality を評価しない、または動的な mem の変更を次の評価に反映しない誤実装では、\"new mem[3]: b = 010\" や c の各行が変わる。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -237365,9 +237409,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -237401,9 +237445,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -237437,9 +237481,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -237472,18 +237516,34 @@
       "checks": [
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
-          "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "observation": "OR プレーンの 1z0 と zz1 では、z の位置の入力を使わない。011 と 110 に対する出力 01 と 10 で各 z を 1 と扱う誤りを、000 と 001 に対する出力 10 と 01 で各 z を 0 と扱う誤りを検出する。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
               "contains": "pmem[1] = 3'b1z0;"
             },
             {
+              "file": "tests/ch20/test_pla_async_array_plane.sv",
+              "contains": "pmem[2] = 3'bzz1;"
+            },
+            {
               "file": "tests/ch20/test_pla_async_array_plane.expected",
-              "contains": "p = 101: c = 11"
+              "contains": "p = 000: c = 10"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.expected",
+              "contains": "p = 001: c = 01"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.expected",
+              "contains": "p = 011: c = 01"
+            },
+            {
+              "file": "tests/ch20/test_pla_async_array_plane.expected",
+              "contains": "p = 110: c = 10"
             }
           ]
         }
@@ -237509,9 +237569,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -237637,9 +237697,9 @@
         {
           "test": "tests/ch20/test_pla_async_array_plane.sv",
           "observation": "AND arrayの選択/非選択とOR planeのtrue/complement/zを各入力patternから独立導出して確認。入力変更とpersonality変更の双方の再評価を出力照合する。readmem loading、?、x、全16taskやzero-time順序までは承認しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "4adb8e6672abfae80944ae8e3bafeb9c584b345ed791ea037308a8d2ce6441bb",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "e4dca222bc19ae8412c886b23bc34c437de0c2c9ffbf246ecd49dbc0bd9c93f7",
           "evidence": [
             {
               "file": "tests/ch20/test_pla_async_array_plane.sv",
@@ -251167,18 +251227,42 @@
       "checks": [
         {
           "test": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
-          "observation": "The file declares a module scope, a begin scope for the named sequential block, a fork scope for the named parallel block and a task scope for the subroutine; each expected boolean records one type with its name. 区別: A tool that used the wrong scope type, or omitted one of the named scopes, would print 0 on that line.",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "608d60cd4dec1058e4419a5b6cc1409b45475dad6c8a52c06fcab6ea656f68d6",
+          "observation": "VCD のモジュール直下に named_begin と named_task があり、named_fork は named_begin の直下にあることをスコープの種別と名前で照合する。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98430ec2cb8fa16e4b812fda690fac248a34a80b970389b7ae519f0a3b810905",
           "evidence": [
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
-              "contains": "$scope"
+              "contains": "kind == \"module\" && reference == \"test_vcd_scope_commands_begin_fork_task\""
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "kind == \"begin\" && reference == \"named_begin\" && current == TOP_SCOPE"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "kind == \"fork\" && reference == \"named_fork\" && current == BEGIN_SCOPE"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "kind == \"task\" && reference == \"named_task\" && current == TOP_SCOPE"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
+              "contains": "the module scope is named: 1"
             },
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
               "contains": "the named begin block is a begin scope: 1"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
+              "contains": "the named fork block is a fork scope: 1"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
+              "contains": "the task is a task scope: 1"
             }
           ]
         }
@@ -251280,18 +251364,34 @@
       "checks": [
         {
           "test": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
-          "observation": "シミュレーションで21.7.2.3-EXTRACT-UPSCOPE-COMMANDを観測する。The reader counts one $upscope for every $scope and checks that the scopes nest and balance, so each upscope returns exactly one level in the design hierarchy. 区別: 既存テストの再利用で要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "608d60cd4dec1058e4419a5b6cc1409b45475dad6c8a52c06fcab6ea656f68d6",
+          "observation": "VCD の $scope ごとに親を保存し、$upscope ごとに一段戻る。親がない場合はエラーとし、宣言終了時に両コマンドの回数が等しく、親のスタックが空であることを確認する。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98430ec2cb8fa16e4b812fda690fac248a34a80b970389b7ae519f0a3b810905",
           "evidence": [
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
-              "contains": ":name: test_vcd_scope_commands_begin_fork_task"
+              "contains": "parents.push_back(current);"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "if (parents.size() == 0) $fatal(1, \"$upscope without a parent\");"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "current = parents.pop_back();"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "upscopes++;"
             },
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
-              "contains": "the module scope is named: 1"
+              "contains": "one upscope for every scope: 1"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
+              "contains": "the scopes nest and balance: 1"
             }
           ]
         }
@@ -251352,18 +251452,30 @@
       "checks": [
         {
           "test": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
-          "observation": "シミュレーションで21.7.2.3-EXTRACT-VAR-COMMANDを観測する。The $var entry for a 4-bit vector is checked field by field: the type, the size, a printable identifier code, the reference name and the [3:0] msb/lsb range; test_vcd_type_mappings adds the var_type mapping. 区別: 既存テストの再利用で要求の条件を刺激し、規格から導いた期待値と比較する。",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "608d60cd4dec1058e4419a5b6cc1409b45475dad6c8a52c06fcab6ea656f68d6",
+          "observation": "各 $var の識別コードが ASCII の 33 から 126 までの文字で構成されることを確認する。named_begin 内の nib は 4 ビットの reg で、範囲を記す場合は上位が 3、下位が 0 になる。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "98430ec2cb8fa16e4b812fda690fac248a34a80b970389b7ae519f0a3b810905",
           "evidence": [
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
-              "contains": ":name: test_vcd_scope_commands_begin_fork_task"
+              "contains": "code[i] < 33 || code[i] > 126"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "if (!printable(code))"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "reference == \"nib\" && current == BEGIN_SCOPE"
+            },
+            {
+              "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.sv",
+              "contains": "var_text = var_state(kind, \"reg\", size, 4, rng, \"3:0\");"
             },
             {
               "file": "tests/ch21/test_vcd_scope_commands_begin_fork_task.expected",
-              "contains": "the module scope is named: 1"
+              "contains": "the vector var: reg 4 ok"
             }
           ]
         },
@@ -553585,22 +553697,26 @@
       "checks": [
         {
           "test": "tests/ch6/test_charge_strength_and_vectored_net_declarations.sv",
-          "observation": "trireg (large) t で電荷の強さ large を trireg にだけ使い、wire vectored [3:0] と wire scalared [3:0] を packed dimension 付きで宣言して、charge 行に 1 と a と 5 を出させる。 区別: 電荷の強さを trireg 以外の net に許す実装、または vectored や scalared を packed dimension なしで許す実装は、この設計を受理しないか別の強さに解釈する。",
-          "reviewed_on": "2026-10-26",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "dc69931ff0f85781410c8416346f78483b9d10cb1ec183edc3a83f7aa307d652",
+          "observation": "電荷の強さ large を指定した trireg と、パック次元を持つ vectored と scalared の各ネットで、駆動中の値が順に 1、a、5 になる。禁止された宣言の拒否はこのテストでは確認しない。",
+          "reviewed_on": "2026-12-30",
+          "reviewer": "Codex (AI)",
+          "inputs_sha256": "2a2862b331afaee447ac60890cb6d523ed196b9aa6b1ec162340b6bdd8fdf8a1",
           "evidence": [
             {
               "file": "tests/ch6/test_charge_strength_and_vectored_net_declarations.sv",
               "contains": "trireg (large) t;"
             },
             {
-              "file": "tests/ch6/test_charge_strength_and_vectored_net_declarations.expected",
-              "contains": "charge 1 vec a 5"
+              "file": "tests/ch6/test_charge_strength_and_vectored_net_declarations.sv",
+              "contains": "wire vectored [3:0] wv = 4'hA;"
             },
             {
               "file": "tests/ch6/test_charge_strength_and_vectored_net_declarations.sv",
-              "contains": "wire vectored [3:0] wv = 4'hA;"
+              "contains": "wire scalared [3:0] ws = 4'h5;"
+            },
+            {
+              "file": "tests/ch6/test_charge_strength_and_vectored_net_declarations.expected",
+              "contains": "charge 1 vec a 5"
             }
           ]
         }
