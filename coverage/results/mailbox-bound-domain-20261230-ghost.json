@@ -1,0 +1,25 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch15/test_mailbox_bound_domain_observation": {
+   "status": "pass",
+   "inputs_sha256": "fc7630fac0977a2ae81dd88967585bcc942f3055b2cab37db520d93229c81ab6"
+  }
+ },
+ "generated_at": "2026-12-30T02:33:44.337398+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "ghost-verilator-mailbox-bound-domain",
+  "checker_sha256": "93a0c16c0783158f0863b888ce9277785c401b7e3a1760345a69131f3872c904",
+  "artifact_sha256": {
+   "ghost": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59",
+   "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9"
+  },
+  "verilator_version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+  "verilator_runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}

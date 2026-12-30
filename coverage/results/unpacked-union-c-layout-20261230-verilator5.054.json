@@ -1,0 +1,30 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch7/test_unpacked_union_c_member_order": {
+   "status": "pass",
+   "inputs_sha256": "94b58815c38883fbf3ee81b41da8cc3b2a7240b4e39ffef10cc1068229123444"
+  }
+ },
+ "generated_at": "2026-12-30T02:26:24.952443+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "verilator-unpacked-union-c-layout",
+  "checker_sha256": "226fb5ae1303683c91995b2e78dde8dfacb886983e065daa58d931ac5071ecd5",
+  "artifact_sha256": {
+   "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "cc": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "cxx": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "verilated.h": "6a7461171978c893f50edaae440aaaca1f135aab979cf4b0a0cc342c46620da2",
+   "verilated_types.h": "cfefa84195f0ff462a5a35c1ee33fbc2e6146cc9855424eb6423268f43f51df4",
+   "verilator_backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  },
+  "seeds": [
+   1,
+   73
+  ]
+ }
+}

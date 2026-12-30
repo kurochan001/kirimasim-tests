@@ -20,8 +20,8 @@ This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. 
 | Measure | Requirements | Share |
 | --- | ---: | ---: |
 | Linked to reviewed test observations | 12,327 / 12,332 | 99.96% |
-| Confirmed by a passing run in at least one environment | 11,094 / 12,332 | 89.96% |
-| Confirmed with Icarus Verilog, Verilator or SymbiYosys | 3,606 / 12,332 | 29.24% |
+| Confirmed by a passing run in at least one environment | 11,349 / 12,332 | 92.03% |
+| Confirmed with Icarus Verilog, Verilator or SymbiYosys | 6,558 / 12,332 | 53.18% |
 
 The last row is a subset of the preceding row. Five requirements await interpretation. These provisional percentages describe the [requirement ledger](coverage/README.en.md). An AI model checked the tests against the standard. [Independent human review](docs/review-sample.en.md) is still pending.
 

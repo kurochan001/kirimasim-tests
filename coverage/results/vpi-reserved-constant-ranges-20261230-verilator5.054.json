@@ -1,0 +1,29 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch36/test_vpi_extension_reserved_constant_ranges": {
+   "status": "pass",
+   "inputs_sha256": "bc5100d958bf1d99ab0c87beed6d56f3c890860ecda0314b4ddeff8ed454e8cd"
+  }
+ },
+ "generated_at": "2026-12-30T02:27:13.984562+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "vpi-reserved-constant-ranges",
+  "checker_sha256": "0d7c7c6d5ab229580b0462a26a2c13c9e729e9d42d0753d84ab4de6e728f0bf6",
+  "binary_and_header_sha256": {
+   "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "c": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "c++": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "verilator/vpi_user.h": "b9f3fc98128296a9067b0a8b27e50cc0a7270cfa2cef36d92e473e0417aa43c7",
+   "verilator/sv_vpi_user.h": "57e8fbbc5d94c0de1b293d3e1f9cd41fda4acbebd88a564d0e937baa25079306"
+  },
+  "compilers": {
+   "c": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+   "c++": "Apple clang version 21.0.0 (clang-2100.5.3.3)"
+  }
+ }
+}

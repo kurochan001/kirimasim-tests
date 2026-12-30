@@ -1,0 +1,24 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch35/test_dpi_output_independent_of_initial_storage": {
+   "status": "pass",
+   "inputs_sha256": "71fa8887028036128d6ae6e2182ebe48de090614560a1a7373c5607c79b2e428"
+  }
+ },
+ "generated_at": "2026-12-30T02:25:58.360897+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "checker_sha256": "e085c9adb57d876057d3e37f8b3c14befadae0239a3bea92de4e7f2782080e0f",
+  "binary_sha256": {
+   "simulator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "lldb": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  },
+  "debugger_version": "lldb-2103.0.37.1",
+  "evidence_profile": "verilator-dpi-output-initial"
+ }
+}

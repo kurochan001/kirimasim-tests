@@ -1,0 +1,24 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch35/test_dpi_pure_call_optimization": {
+   "status": "pass",
+   "inputs_sha256": "0b3116d80eec800e94213af8b55636b30baf5171db387d1079fbfc8b27dd0d38"
+  }
+ },
+ "generated_at": "2026-12-30T02:27:20.113342+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "verilator-dpi-pure-calls",
+  "checker_sha256": "7d971ac302748040a8343775dc150c4bb1fdfd51de746f3a288b4bb8584fea4f",
+  "binary_sha256": {
+   "simulator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "lldb": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  },
+  "debugger_version": "lldb-2103.0.37.1"
+ }
+}

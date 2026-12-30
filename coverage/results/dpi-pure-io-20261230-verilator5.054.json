@@ -1,0 +1,28 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch35/test_dpi_pure_external_state_observation": {
+   "status": "pass",
+   "inputs_sha256": "96c33e60011365434eea403b2a6d50baa7b9e64985ce60dcce2825fa69b7072f"
+  },
+  "ch35/test_dpi_pure_file_access_observation": {
+   "status": "pass",
+   "inputs_sha256": "f93b40bb458237d52ec1b3b21b45af97c96cac9df9840c175a34100c9c3dd39c"
+  }
+ },
+ "generated_at": "2026-12-30T02:27:38.483230+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "verilator-dpi-pure-io",
+  "checker_sha256": "8cf52a0af492c5c24dc064e603c0a7d70f559aabab1da823fbaf2191896597db",
+  "binary_sha256": {
+   "simulator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "lldb": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  },
+  "debugger_version": "lldb-2103.0.37.1"
+ }
+}

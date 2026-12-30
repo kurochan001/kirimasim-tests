@@ -1,0 +1,27 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch35/test_dpi_unpacked_struct_native_layout": {
+   "status": "pass",
+   "inputs_sha256": "027a8d55a00c63357caab513e64e14b51d045d3b26e6372e2f5d893a4230d3b8"
+  }
+ },
+ "generated_at": "2026-12-30T02:33:39.234885+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "dpi-native-struct-layout",
+  "checker_sha256": "4a8ff7b29b591af46b97f76d21352d1635b5c6131c1d62b4f94d5c4af67e7878",
+  "artifact_sha256": {
+   "ghost": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59",
+   "clang": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "native_cc": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "svdpi.h": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506",
+   "profile": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+  },
+  "clang_version": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+  "native_cc_version": "Apple clang version 21.0.0 (clang-2100.5.3.3)"
+ }
+}

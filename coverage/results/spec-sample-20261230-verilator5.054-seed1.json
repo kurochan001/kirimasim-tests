@@ -1,0 +1,479 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch10/test_alias_overlapping_statements_accumulate": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch10/test_alias_overlapping_statements_accumulate.sv:31:12: Unsupported: Operand of alias statement is not a variable reference",
+   "inputs_sha256": "8843b2a6a8f31a502546b3193c8a3dacfe75d7f737a3ffa535be6be8b4a0330e"
+  },
+  "ch10/test_unpacked_concat_bounded_queue_overflow": {
+   "status": "pass",
+   "inputs_sha256": "a9f9781917a08e1ee84eea5d5a5cc3677ce5db31076b0c42401d07113e1c4abb"
+  },
+  "ch11/test_constant_primary_null_empty_arrays_and_operator_attributes": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch11/test_constant_primary_null_empty_arrays_and_operator_attributes.sv:18:35: Expecting expression to be constant, but can't convert a EMPTYQUEUE to constant.",
+   "inputs_sha256": "58d28482681840e6cf697291431174d102c1ce019ebc23ab15c04a9c670e9155"
+  },
+  "ch11/test_inside_associative_array_values": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch11/test_inside_associative_array_values.sv:30:37: Inside operator not specified on associative arrays (IEEE 1800-2023 11.4.13)",
+   "inputs_sha256": "505866d7fdc13cad16f04f9679a42f2efe134d76cfd0997a3ac0df6784348f38"
+  },
+  "ch12/test_case_qualifier_report_respects_assertcontrol": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch12/test_case_qualifier_report_respects_assertcontrol.sv:19:5: Unsupported: assert control assertion_type",
+   "inputs_sha256": "f6fd11c87c3ae5dbf395809a05f3e6994d88d524af579c77fea75a2af2da4a45"
+  },
+  "ch13/test_task_declaration_grammar_and_nesting": {
+   "status": "pass",
+   "inputs_sha256": "a703b8e1702165e62140fcc59c00d6a3dea958dbc4fd7f570040b11df489b362"
+  },
+  "ch14/test_clocking_block_event_after_nba_before_reactive": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'waiting for @(cb): q=1 pv=1', expected 'waiting for @(cb): q=1 pv=0'",
+   "inputs_sha256": "75f39adae8d8be3189e3a32e0cddd58085e9188e80a9b253a11b984604abb32c"
+  },
+  "ch14/test_clocking_interface_modport": {
+   "status": "pass",
+   "inputs_sha256": "84181c41bc7ca071d36fb605a4316cdc552d8e77a14e56035d67cc0fbe0f27ae"
+  },
+  "ch14/test_clocking_zero_skew_input_not_resampled": {
+   "status": "known",
+   "reason": "output differs: line 1 is 't=6 cb.d=1 d=1 changes of d=2', expected 't=6 cb.d=1 d=2 changes of d=2'",
+   "inputs_sha256": "bb9f317be6fa22791c9992ae1c1f978ab886a1ad417e3056de6943403a08a304"
+  },
+  "ch14/test_syntax_clocking_drive_forms": {
+   "status": "pass",
+   "inputs_sha256": "ef834812d4956a7fda33c6b10f009c5aa4f77a3b01277e02c69c1540affa45c2"
+  },
+  "ch15/test_delayed_nonblocking_event_preserves_large_integer_tick": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'before events=1', expected 'before events=0'",
+   "inputs_sha256": "752c57c7e20f5be63b27aea74a013e790b3e1c9142628d69dcc6f89d457a6667"
+  },
+  "ch15/test_event_nonblocking_trigger": {
+   "status": "known",
+   "reason": "output differs: line 1 is '1: e2', expected '1: e1, v = 1'",
+   "inputs_sha256": "982c7e3319808f2c9f7a5002fba59f3a9ca95ee1e9e888f91e72bfc7c77755e6"
+  },
+  "ch15/test_nonblocking_event_with_condition_uses_nba_of_enabled_edge": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'disabled fired=1', expected 'disabled fired=0'",
+   "inputs_sha256": "4c8b316002c694a4e336968a742a575324a80d1d7c337a4b829a8d70ada7db10"
+  },
+  "ch16/test_assertion_clock_expressions_global_clock": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch16/test_assertion_clock_expressions_global_clock.sv:53:39: syntax error, unexpected or, expecting ')'",
+   "inputs_sha256": "794ba1523444ebced2c755087db896f4b92462ba24583a1714efa3a88c3752e4"
+  },
+  "ch16/test_cover_property_restrict": {
+   "status": "pass",
+   "inputs_sha256": "05deaeae6dc6e5b2c803779670789f0a1452bb49f236c7ee1ccc727585bd35bf"
+  },
+  "ch16/test_deferred_assertion_default_error": {
+   "status": "known",
+   "reason": "no message matches '(?i)\\\\A(?![\\\\s\\\\S]*test_deferred_assertion_default_error\\\\.sv:34\\\\b)(?=[\\\\s\\\\S]*(?:error[^\\\\n]*(?:\\\\n[^\\\\n]*)?test_deferred_assertion_default_error\\\\.sv:43\\\\b|test_deferred_assertion_default_error\\\\.sv:43\\\\b[^\\\\n]*(?:\\\\n[^\\\\n]*)?error))(?=[\\\\s\\\\S]*(?:error[^\\\\n]*(?:\\\\n[^\\\\n]*)?test_deferred_assertion_default_error\\\\.sv:44\\\\b|test_deferred_assertion_default_error\\\\.sv:44\\\\b[^\\\\n]*(?:\\\\n[^\\\\n]*)?error))(?![\\\\s\\\\S]*test_deferred_assertion_default_error\\\\.sv:45\\\\b)'",
+   "inputs_sha256": "7d22870874322f7e1b968fd7eeda67a7f20fc189106dfa632bd529f87a30f10c"
+  },
+  "ch16/test_disable_iff_attempt_interval": {
+   "status": "pass",
+   "inputs_sha256": "8ec4a02c95018f073a1072327accecfda60fb8f32055311e5020a35a14236b30"
+  },
+  "ch16/test_global_clocking_sampled_functions": {
+   "status": "known",
+   "reason": "output differs: line 7 is '$changing_gclk, actions at: 25 55', expected '$changing_gclk, actions at: 15 25 35 55'",
+   "inputs_sha256": "e1ebb9e370dd4dbe98b42f3f2612db8f4cc88ae8fed013e04e68911f8b9c1517"
+  },
+  "ch16/test_immediate_assertion_statement_places": {
+   "status": "known",
+   "reason": "build failed: %Error: Internal Error: tests/ch16/test_immediate_assertion_statement_places.sv:53:7: ../V3Ast.h:1167: AstNode is not of expected type, but instead has type 'IF'",
+   "inputs_sha256": "80e6413b3335db87eb0a6c7f40bdcdbb42cad7a7195c38bb02e39bcb47937cca"
+  },
+  "ch16/test_property_binary_operator_forms": {
+   "status": "pass",
+   "inputs_sha256": "3ffa97ec95bf9de39cbcaafc01d63f146195078c65ccdc55c3b38ed65568524e"
+  },
+  "ch16/test_property_precedence_if_case_and_abort": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'accept=0/0 reject=2/2 if=1 case=0', expected 'accept=0/0 reject=1/1 if=1 case=0'",
+   "inputs_sha256": "054d8eaf260cb9dc546298b289919be74cb8d98f4731318fd0d738d7ca85e026"
+  },
+  "ch16/test_sampled_value_functions_with_clocking_event": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch16/test_sampled_value_functions_with_clocking_event.sv:42:16: Unsupported: $past expr2 and/or clock arguments",
+   "inputs_sha256": "2582d09fed3e756452b5f33ad4c5fbcdd0d6a2f7a797c011bf72d251bd407506"
+  },
+  "ch16/test_syntax_deferred_immediate_assertions": {
+   "status": "pass",
+   "inputs_sha256": "59a3d8bed3c03ac7a35a0935e9926dba242cce4026d45bb338a59f76b6a35bd8"
+  },
+  "ch18/test_constraint_bidirectional_solver": {
+   "status": "pass",
+   "inputs_sha256": "1d8da3c67de411615a432b1e5ef655a59ccc5c0085ad9cde54dce723a955d184"
+  },
+  "ch18/test_foreach_dynamic_multidim_constraint": {
+   "status": "pass",
+   "inputs_sha256": "a130c86d8b62d86b2841b0635fa4146645f2c3d64bd7e94f99685802df3d83ac"
+  },
+  "ch18/test_randomize_checker_state_only": {
+   "status": "pass",
+   "inputs_sha256": "18e460e1bf95d5ac3f9911ba6e4a21b6cc7f22c5f20a7c50054bd5ecbff54ce6"
+  },
+  "ch18/test_randomize_failure_keeps_values": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'contradiction: ok=0 p=5 post_calls=2', expected 'contradiction: ok=0 p=5 post_calls=1'",
+   "inputs_sha256": "3e48d8fbf526d1764d136c43db30ecd599fa8e05741ecdb4a5e243d71cd781bb"
+  },
+  "ch18/test_randsequence_production_arguments": {
+   "status": "pass",
+   "inputs_sha256": "2e465308acb4f54c72895b3d37eec5d89de9227dbb298edb070d0041ec44b2be"
+  },
+  "ch18/test_randsequence_recursive_code": {
+   "status": "pass",
+   "inputs_sha256": "969b4673bf49c341374fc1313210b8ad2d09c8df9e422e30b8f87b9d069fc6e5"
+  },
+  "ch18/test_scope_randomize_all_constraints": {
+   "status": "pass",
+   "inputs_sha256": "1320152ebac8f2407a081ea12e8f290e8daa043b6a1bc9eadbc96bb51488d713"
+  },
+  "ch18/test_scope_randomize_keeps_selected_variables_after_failure": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'failure=0 values=-1752252069,-1492035223 state=-23', expected 'failure=0 values=-9,42 state=-23'",
+   "inputs_sha256": "fa5d1bacfa9dd4f1e4a7b5eeeb7bf0215ce347db6c66e7217984db8876e4a944"
+  },
+  "ch18/test_solve_before_partial_order": {
+   "status": "pass",
+   "inputs_sha256": "e9fffa98a96f04d198efe042cc8953f956d1c5755a7c9624f0961cbec550ae94"
+  },
+  "ch18/test_solve_before_probability": {
+   "status": "pass",
+   "inputs_sha256": "9c2fb3b5017fac989ad3a09e1d283bb44bc47ba33a438d3889fea1c897a5dd34"
+  },
+  "ch18/test_uniqueness_constraint_forms": {
+   "status": "pass",
+   "inputs_sha256": "cb0392b9237afcf088df93e2fed89c4552db2ec2b2c10f4e23b89f449f79d15b"
+  },
+  "ch19/test_cg_at_least": {
+   "status": "pass",
+   "inputs_sha256": "1a72625ccd793a3a015d0fc7e1a9deddcad76e035c779c301404e9a3ff672e45"
+  },
+  "ch19/test_cg_auto_bins_illegal_ignore": {
+   "status": "pass",
+   "inputs_sha256": "b2c19e78de43b8b96f9896b7463ee431054de3e6d9ceb4179dc94577fcddaae8"
+  },
+  "ch19/test_cg_bin_hit_counts": {
+   "status": "pass",
+   "inputs_sha256": "5f5058b613ee863ece532fd68bc1e23d2e0aad6f5dd52f2a81ad580901ec8fbd"
+  },
+  "ch19/test_cg_bins_value_resolution": {
+   "status": "pass",
+   "inputs_sha256": "d59565be76fa6dda1cdcaa226d297003357ca8c46ae5fd92a18dfc1f6aa30866"
+  },
+  "ch19/test_cg_clocking_block_coverpoint": {
+   "status": "pass",
+   "inputs_sha256": "e6539da620e827d487c30643e4cc67471cd4407317b035fb3dcc8ef0a5dd8965"
+  },
+  "ch19/test_cg_constructor_arguments": {
+   "status": "pass",
+   "inputs_sha256": "513543c91c701cce8c2ab560856fa9241209b9e846160c08c73cac0b825a79a8"
+  },
+  "ch19/test_cg_cross_coverage": {
+   "status": "pass",
+   "inputs_sha256": "db2641f063bfbabc2b961b2a2cd79f093a16fee455ad70b0ca075ec0e8aaf02c"
+  },
+  "ch19/test_cg_enum_auto_bins": {
+   "status": "pass",
+   "inputs_sha256": "14a7be1930ec89b22629e474c54592ad40b565730abe0ee50c96df04753d1d2b"
+  },
+  "ch19/test_cg_fixed_count_bins": {
+   "status": "pass",
+   "inputs_sha256": "e848ba30928687203fafd1cc26098815ef5db6ff8dd22ca9cdafa21283601da7"
+  },
+  "ch19/test_cg_ignore_bins": {
+   "status": "pass",
+   "inputs_sha256": "02f07600793b05ca957f2668eb45d00f77910165b55d79b718e4fa361efee6ca"
+  },
+  "ch19/test_cg_illegal_bins_removed": {
+   "status": "pass",
+   "inputs_sha256": "de0982a3dac62a3d38593f1c5bfa7e527d995944b23b814a7e8d1bbd79926362"
+  },
+  "ch19/test_cg_item_weighted_average": {
+   "status": "pass",
+   "inputs_sha256": "41d27a261699a486e1cfccd0dba201e52a1100f12c044553ad8efdc456358a5f"
+  },
+  "ch19/test_default_coverpoint_bins_count_only_other_values": {
+   "status": "known",
+   "reason": "no message matches '(?im)^(?=[^\\\\n]*\\\\b(?:error|fatal)\\\\b)(?=[^\\\\n]*\\\\boutside_values\\\\b)[^\\\\n]+'",
+   "inputs_sha256": "5fc28961625402009b6fbb30463e0538f4b9d634bf60b7181d998678cca17265"
+  },
+  "ch20/test_typename_predefined_width_distinct": {
+   "status": "pass",
+   "inputs_sha256": "a057498d685b74542d90682c464d88376248f73f8d49b081a76d52393896c9fa"
+  },
+  "ch21/test_display_format": {
+   "status": "pass",
+   "inputs_sha256": "d3efc776a41b27082c2dd598fbc5ff7364acfb33a6ac2f7bd138576ebe328cc4"
+  },
+  "ch21/test_sscanf_eof_input_failure": {
+   "status": "pass",
+   "inputs_sha256": "08a3fbb6b7085e731e947537becc482d979ac5501569442de030383e5f90088e"
+  },
+  "ch21/test_sscanf_format_from_variables": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch21/test_sscanf_format_from_variables.sv:40:44: syntax error, unexpected IDENTIFIER, expecting STRING",
+   "inputs_sha256": "ab45bb89c62fee97049606c8d4c1f53b70bb32e30bfe9ff1bfa28e9cc1381837"
+  },
+  "ch21/test_writemem_dynamic_array_no_addresses": {
+   "status": "pass",
+   "inputs_sha256": "d159a029b115b5f469861f378a125f2760c7724b5a99f69f6a79d5210133e5c0"
+  },
+  "ch22/test_ifdef_directive_names_not_defined": {
+   "status": "pass",
+   "inputs_sha256": "7476abd95b66c24e17b0f6c9165cf1917874c5e6e78eca5d98a0ec322f6afe09"
+  },
+  "ch24/test_program_design_signals_in_package_unit_and_interface": {
+   "status": "known",
+   "reason": "output differs: line 1 is 't=5 stamp after the change of: package=0 unit=0 interface...', expected 't=5 stamp after the change of: package=7 unit=7 interface...'",
+   "inputs_sha256": "236541a9d1e38dac44bffaef7cd05957debfea05d3a21ac7eea291a4c59c1964"
+  },
+  "ch24/test_program_reactive_region_after_nba": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'program at 5: b=0', expected 'program at 5: b=1'",
+   "inputs_sha256": "4822406933c2623007fe901cf5715fcc910bf758969769cefe3438b7267a7173"
+  },
+  "ch24/test_program_reactive_sees_nba": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'time 0: a=0', expected 'time 0: a=5'",
+   "inputs_sha256": "0dbb9486a252e95888a95eb55150fd45dc2fb4ccd7347a52a28764f25db6e83d"
+  },
+  "ch24/test_program_stimulus_after_clock_edge": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'edge: q=0', expected 'edge: q=1'",
+   "inputs_sha256": "d395cb301764a933d38d636cc969887448915bc45375efcd7eb765f8ed0802c7"
+  },
+  "ch25/test_modport_access_unlisted_type_parameter_and_enum": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch25/test_modport_access_unlisted_type_parameter_and_enum.sv:48:69: Can't find definition of 'N' in dotted variable/method: 'i.N'",
+   "inputs_sha256": "48dcf0b79fdc6521b7b32d9a8c0d53fb2d5ce2f5144b32cafa01764a5539f52e"
+  },
+  "ch25/test_modport_clocking_block": {
+   "status": "pass",
+   "inputs_sha256": "bb10f2176d08007d022e6e9a330cbca3abbdbdd45ed39fefbd8bf83ab2d8d287"
+  },
+  "ch25/test_non_ansi_interface_port_declarations": {
+   "status": "pass",
+   "inputs_sha256": "7496bc195a7545cf7f9ca42baf45c8f7ec124b332b4fc371f6be7f0888d0faa9"
+  },
+  "ch27/test_genvar_hierarchical_reference": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch27/test_genvar_hierarchical_reference.sv:29:22: Genvar 'i' used outside generate for loop (IEEE 1800-2023 27.4)",
+   "inputs_sha256": "aa832f875c5f9e192cee08e7ee3d711e1ee35ffbc1b29f70b310e5159041c777"
+  },
+  "ch3/test_name_spaces": {
+   "status": "pass",
+   "inputs_sha256": "d7ef1b315e107c2f207259b2a3dbe1d2aa38616935dec2852cdd2a42a165da82"
+  },
+  "ch3/test_port_kinds_connect_two_name_spaces": {
+   "status": "pass",
+   "inputs_sha256": "df4da6e9267ebe02f443a0cebf8091fe570f6d9d49a524b86144ada6809bd838"
+  },
+  "ch3/test_program_runs_in_reactive_region_set": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'program t=0: a=0 b=0', expected 'program t=0: a=1 b=2'",
+   "inputs_sha256": "1d59a5678692e4f313b4e1f57c8553aa296bdbfd8d69b4217eeb0973df3572eb"
+  },
+  "ch3/test_seven_design_element_keywords_coexist_in_one_source_file": {
+   "status": "known",
+   "reason": "output differs: line 3 is 'program observed=1 after-nba=0', expected 'program observed=1 after-nba=1'",
+   "inputs_sha256": "e69348629811e0308779a6080a47fd5c9d73d004cc65b13d9157f8c06b757cdd"
+  },
+  "ch33/test_config_empty_liblist_parent_library": {
+   "status": "pass",
+   "inputs_sha256": "ee959e800949c3fb601fc8911b1d6d611413c2689a3d1fc0b9725d77d72725d4"
+  },
+  "ch35/test_a2_5_dpi_open_array_packed_dimension": {
+   "status": "pass",
+   "inputs_sha256": "aaf1c03931b9e7b75f835fa60fbe775f8941d4622634de9e04599bdbfe9b755f"
+  },
+  "ch35/test_dpi_context_and_noncontext_access_in_two_instances": {
+   "status": "pass",
+   "inputs_sha256": "8627cb3c348c69c6602a1fd378ac566d7bb77de77820a89a8f2577c6da6c0c8c"
+  },
+  "ch35/test_dpi_export_task_time": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch35/test_dpi_export_task_time.sv:29:5: Unsupported: Timing controls inside DPI-exported tasks",
+   "inputs_sha256": "4e6039508f52230cc7eb1d3a41ec688a8a748247c5139af5d64ffd9ba3019988"
+  },
+  "ch35/test_dpi_import_task_consumes_time": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch35/test_dpi_import_task_consumes_time.sv:43:5: Unsupported: Timing controls inside DPI-exported tasks",
+   "inputs_sha256": "2db1d81b1da36240810f4cf36f89b4f2fd6cd7789668ad0670ce716e61244082"
+  },
+  "ch35/test_dpi_import_task_reentrant": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch35/test_dpi_import_task_reentrant.sv:31:5: Unsupported: Timing controls inside DPI-exported tasks",
+   "inputs_sha256": "056f48839d176be509599c80521f31766765f1c4f671dabf7a1467fb8ecd06d9"
+  },
+  "ch35/test_dpi_import_task_reentrant_wait": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch35/test_dpi_import_task_reentrant_wait.sv:37:5: Unsupported: Timing controls inside DPI-exported tasks",
+   "inputs_sha256": "5314406da6ac391813e59556e74f7f53c178123bf0ea2f82de0d19bcefd017ee"
+  },
+  "ch35/test_dpi_unpacked_struct": {
+   "status": "pass",
+   "inputs_sha256": "a68b5c8c5f2593daecbbf56755ff1e6149dc8cb8c6d6e6e6a673a92229decadb"
+  },
+  "ch35/test_dpi_unpacked_types_c_layout_and_embedded_arrays": {
+   "status": "pass",
+   "inputs_sha256": "ce2b9b9b22dac5cd17d3c72a095c7e445195c234bbd6ca643b861387d2473356"
+  },
+  "ch35/test_dpi_wysiwyg_formal_types": {
+   "status": "pass",
+   "inputs_sha256": "4897a39176c9a9afdd50d1cc8310323b02487655041226413f635e4bd1103523"
+  },
+  "ch4/test_reactive_order_preserves_process_order_after_module_nba": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'reactive writes=1 sees module nba=0 valid observations=1', expected 'reactive writes=1 sees module nba=1 valid observations=1'",
+   "inputs_sha256": "22242094e4fda15cf0860f48ef469a788d7e1373bd3fb1cdcb49c9442eef3de8"
+  },
+  "ch4/test_sched_procedural_assign_deassign": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'd changed: q=2', expected 'd changed: q=6'",
+   "inputs_sha256": "38b4777023a2d9af4a24ba85f7595497109e48e67664279e41d20c90561ed0e9"
+  },
+  "ch5/test_system_call_argument_forms": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch5/test_system_call_argument_forms.sv:46:55: Unsupported: $past expr2 and/or clock arguments",
+   "inputs_sha256": "3ce050718c0ad53cb15e4fc195a7db32a5c66e6f1b4a40c6d0a621ba99d273af"
+  },
+  "ch6/test_aggregate_whole_copy_and_subroutine": {
+   "status": "pass",
+   "inputs_sha256": "d98783d8fbdd633a834308f1acabf8ee38987cfb6fb0ee5998560cdca9172041"
+  },
+  "ch6/test_bitstream_array_to_packed_order": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch6/test_bitstream_array_to_packed_order.sv:26:25: Unsupported: static cast to 'bit[23:0]' from 'bit[7:0]$[2:0]'",
+   "inputs_sha256": "844e593fa0c7464767f6f7709924030ebe60ddae95985e909f06056707bddbdf"
+  },
+  "ch6/test_cast_function_and_static_enum_coercion": {
+   "status": "pass",
+   "inputs_sha256": "daadc519cfdf3e63c14745f39b922426454a986cb3c997621664ccc800a43a38"
+  },
+  "ch6/test_enum_wider_than_64_bits_name": {
+   "status": "pass",
+   "inputs_sha256": "6345d3c1c2879ececb1d6a349ec8895fc4ebcb2f0d68f6be79eade44dda7e464"
+  },
+  "ch6/test_string_methods_on_array_elements_and_structure_members": {
+   "status": "known",
+   "reason": "build failed: %Error: Internal Error: tests/ch6/test_string_methods_on_array_elements_and_structure_members.sv:29:10: ../V3Ast.h:1167: AstNode is not of expected type, but instead has type 'ARRAYSEL'",
+   "inputs_sha256": "f07b985b87a8feecfe74ccc65294a84ecb771176a724639d9667dd0a3817ed9c"
+  },
+  "ch6/test_type_matching_rules_by_type_compare": {
+   "status": "pass",
+   "inputs_sha256": "808ef2f237b914219dad82defdbbd158e1aff563ed2350dedbf95b507c245c48"
+  },
+  "ch6/test_type_operator_matching_types": {
+   "status": "pass",
+   "inputs_sha256": "2b84611c56732bbadb638bda17be71040b5da562fd8dcbe7e0ea0de06095fd71"
+  },
+  "ch6/test_type_reference_declare_cast_compare": {
+   "status": "pass",
+   "inputs_sha256": "7a5b4b6abef781b9ef579e32d5356a7a94ecadcf2021314330b130ccc206a7c4"
+  },
+  "ch6/test_variable_categories_and_modifiers": {
+   "status": "pass",
+   "inputs_sha256": "fbfec1863957fafed51e4d4d946096de028eaeb6a5d521045006ab81b126c9d0"
+  },
+  "ch7/test_array_argument_fixed_dynamic_queue_compatibility": {
+   "status": "known",
+   "reason": "build failed: %Error: Internal Error: tests/ch7/test_array_argument_fixed_dynamic_queue_compatibility.sv:47:43: ../V3Decompose.cpp:282: dtypeComponents of non-aggregate type",
+   "inputs_sha256": "d26eb36e6e2bbd9d27058dd7c4294a9528ba262bf13d77cd7c9d6427c322c819"
+  },
+  "ch7/test_array_assign_resize_concat_source_slice_overlap": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch7/test_array_assign_resize_concat_source_slice_overlap.sv:47:11: Illegal range select; type already selected, or bad dimension: data type is 'int$[]'",
+   "inputs_sha256": "f36373d7bb7ce85f79fe58038059f8260b4ac22e969deabfa83856316bde827d"
+  },
+  "ch7/test_assoc_integral_index_cast_context": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'unsigned: size=3 one=20 sixteen=0 zero=1 ff=77', expected 'unsigned: size=3 one=20 sixteen=31 zero=0 ff=77'",
+   "inputs_sha256": "48b294abd08f1ef8f40e98e7e95690aa2fdcfd90ee9b38c678d812e033809114"
+  },
+  "ch7/test_associative_matrix_member_missing_update": {
+   "status": "known",
+   "reason": "output differs: line 2 is 'after 1 7 0 1 0', expected 'after 1 7 12 23 23'",
+   "inputs_sha256": "5f80d2ee6bab2173d0012895c6a17db3b4e196c071780563beda754a5295579f"
+  },
+  "ch7/test_bounded_queue_assign_discards_beyond_bound": {
+   "status": "pass",
+   "inputs_sha256": "91ed056eac904b8e044337d071b80302d603b3288f0b3659f98729089e04574c"
+  },
+  "ch7/test_dpi_open_and_unsized_packed": {
+   "status": "pass",
+   "inputs_sha256": "377878fa777a178e7bab91a00be995a9071e2709254c022b05c2b4a9e9b2fb21"
+  },
+  "ch7/test_integer_atom_types_match_vector_types": {
+   "status": "pass",
+   "inputs_sha256": "9711edae9a4def621f7c588c461fa57a327e9088b75c0451ad103a14bf7b6d73"
+  },
+  "ch7/test_queue_dimension_and_array_operations": {
+   "status": "known",
+   "reason": "build failed: %Error: Internal Error: tests/ch7/test_queue_dimension_and_array_operations.sv:31:8: ../V3Decompose.cpp:282: dtypeComponents of non-aggregate type",
+   "inputs_sha256": "aabbc007a0900ff22849cd6d1935d0103353da944e838f0ad9047fa680d28435"
+  },
+  "ch7/test_structure_matrix_member_defaults": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'default 7 0 0 0', expected 'default 7 11 22 23'",
+   "inputs_sha256": "b0e9d921826fb79f77b5239b151e24ee60f9892f75b0b504e00c756fa4e4ab65"
+  },
+  "ch8/test_class_inheritance": {
+   "status": "pass",
+   "inputs_sha256": "5a3262e2c24f2e9add6c9d4cbf2f0132da3e819f39887e457f15d01329b81af7"
+  },
+  "ch8/test_class_scope_base_members_from_derived": {
+   "status": "pass",
+   "inputs_sha256": "c323579b35cd3c76df7d249ab5c6df83efd298d533f29199a1d3ac4167127e1d"
+  },
+  "ch8/test_interface_class_cast": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'reader of a cast_reg to writer: 0', expected 'reader of a cast_reg to writer: 1'",
+   "inputs_sha256": "e05c5ac763f4591e80a8c44bf4035dc052ad2af35acab7539e83a009fb58c061"
+  },
+  "ch8/test_interface_class_inherited_virtual_implementation": {
+   "status": "pass",
+   "inputs_sha256": "955d28db2fa465fc03c829a858ba72138532a8bb81cad04775752c26078d7824"
+  },
+  "ch9/test_a6_5_event_trigger_forms": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'triggered 0 1 11', expected 'triggered 1 5 11'",
+   "inputs_sha256": "5c82167fbf1a1c79bcbe69f889d5e48ecb4e2c5192930755a084910fd8895e61"
+  },
+  "ch9/test_process_kill_self": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'self-killed: after_self=1 status=KILLED', expected 'self-killed: after_self=0 status=KILLED'",
+   "inputs_sha256": "9bd7ce3bbea5432585c771ab9a37ee004879658a579e99838eeca0fb2a6b2e83"
+  },
+  "ch9/test_process_kill_terminates_descendants": {
+   "status": "known",
+   "reason": "output differs: line 1 is 'before: p=WAITING c=WAITING g=WAITING p2=RUNNING c2=WAITING', expected 'before: p=WAITING c=WAITING g=WAITING p2=FINISHED c2=WAITING'",
+   "inputs_sha256": "c951e1475e28378f9cdd3c7be363e5a7735d5404b65549e813a48c5fb5e7fc28"
+  },
+  "imported/ch23/test_instance_arrays": {
+   "status": "pass",
+   "inputs_sha256": "c2d17cb7368f95745ad21be952da195ffd17fee482788d63fe7d762051baf1cc"
+  },
+  "imported/ch6/test_package_call_matrix": {
+   "status": "pass",
+   "inputs_sha256": "2115f3fc9ee27f8c14e5786cb0992834a53cbbdd9a3870c7c426f09fc8d995ef"
+  }
+ },
+ "generated_at": "2026-12-30T02:28:01.674344+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 1
+ }
+}

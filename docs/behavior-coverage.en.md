@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 29.24%, and execution coverage across all environments is 89.96%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 53.18%, and execution coverage across all environments is 92.03%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11094/12332 ( 89.96% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11349/12332 ( 92.03% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -32,6 +32,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
+- `annex-declaration-checks-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.501335+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `annex-legacy-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T07:27:08.774239+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `arithmetic-context-20261119e-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:40:23.690825+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `array-boundaries-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T10:09:35.250385+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -41,12 +42,14 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `artifact-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:37:26.495694+00:00` / 1/12332 execution checked; 7 entries refer to older inputs.
 - `assertion-port-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:41:20.264804+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `assignment-file-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:06:31.980186+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `automatic-bin-limit-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:57.279635+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `bitquery-20261119-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T16:18:16.466764+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 execution checked; 15 entries refer to older inputs.
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `class-collection-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:49.415379+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 20/12332 execution checked; 3 entries refer to older inputs.
 - `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 execution checked; 3 entries refer to older inputs.
 - `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 execution checked; 3 entries refer to older inputs.
@@ -74,15 +77,33 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `constant-function-ports-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T12:19:54.956799+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `constraint-calls-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:52.912691+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `coverage-bin-effects-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:49.471947+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 execution checked; 12 entries refer to older inputs.
+- `defparam-sources-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:27:02.283851+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-locations-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:06:44.915319+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-locations-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T21:06:45.565652+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `directive-extension-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:15.358762+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:24.011263+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-binary-compatibility-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:42.287916+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-chain-escape-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.663671+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-cxx-boundary-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.366826+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-disabled-values-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:41.205761+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-foreign-preconditions-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.877419+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-native-struct-layout-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:39.234885+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-output-initial-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:58.360897+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-packed-storage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:27.986678+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-prototype-guard-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:08.319732+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-pure-calls-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:26.862682+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-pure-calls-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:20.113342+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-pure-io-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:38.483230+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-versioned-dependencies-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.083683+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `dpi-vpi-boundaries-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:07.709179+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `external-regressions-20261225-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T13:32:20.425047+00:00` / 4/12332 execution checked; 2 entries refer to older inputs.
@@ -96,6 +117,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 execution checked; 0 entries refer to older inputs.
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `fsm-transition-coverage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.599886+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 execution checked; 566 entries refer to older inputs.
 - `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 execution checked; 23 entries refer to older inputs.
@@ -131,6 +153,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 execution checked; 0 entries refer to older inputs.
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `language-defaults-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:26:53.213022+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `language-defaults-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:09.635597+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `language-diagnostics-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:25:32.590193+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `language-diagnostics-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:31.994952+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `language-extension-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:26:43.463057+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
 - `language-gaps-a-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:38:50.431390+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-aa-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:20:38.736945+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -242,14 +268,23 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-z-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T23:18:02.210902+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-latitude-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:13:10.807964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `legal-strength-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T13:31:28.226463+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `libmap-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:00.281711+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
+- `libmap-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:28:57.483114+00:00` / 7/12332 execution checked; 0 entries refer to older inputs.
 - `library-database-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:24:49.046221+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
+- `mailbox-bound-domain-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.337398+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `managed-storage-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:34.647482+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `mapped-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:23:34.986848+00:00` / 226/12332 execution checked; 0 entries refer to older inputs.
 - `memory-file-boundaries-20261119k-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T02:39:43.830642+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 execution checked; 3 entries refer to older inputs.
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
+- `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `optional-features-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.756854+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `optional-headers-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.758013+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `optional-lexical-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.937204+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 execution checked; 15 entries refer to older inputs.
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -262,6 +297,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `pragma-reset-controls-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:48:24.171246+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `preprocessor-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:40:54.993218+00:00` / 0/12332 execution checked; 11 entries refer to older inputs.
+- `preprocessor-effects-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:57.233036+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `preprocessor-refresh-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:56:45.008600+00:00` / 67/12332 execution checked; 12 entries refer to older inputs.
 - `primitives-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T03:51:52.714029+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `product-constraints-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T09:01:32.204965+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -284,6 +320,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `reproducible-20261230-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:27:58.958429+00:00` / 2677/12332 execution checked; 0 entries refer to older inputs.
+- `reproducible-20261230-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:29:25.335963+00:00` / 2677/12332 execution checked; 0 entries refer to older inputs.
+- `reproducible-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:00.544167+00:00` / 77/12332 execution checked; 0 entries refer to older inputs.
+- `reproducible-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:24.679747+00:00` / 77/12332 execution checked; 0 entries refer to older inputs.
 - `reqgap-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:14:23.703451+00:00` / 4/12332 execution checked; 1 entries refer to older inputs.
 - `reqgap2-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T05:44:47.296047+00:00` / 5/12332 execution checked; 3 entries refer to older inputs.
 - `reqgap3-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T08:09:22.791456+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -296,7 +336,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `sdf-20261230-xezim-d79a26a4.json`: `xezim version 0.11.7 (commit d79a26a4fd0f)` / `2026-12-30T02:27:30.336032+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `sdf-20261230-xezim-f82cf0c9.json`: `xezim version 0.11.8 (commit f82cf0c94fad)` / `2026-12-30T02:43:35.350635+00:00` / 10/12332 execution checked; 0 entries refer to older inputs.
 - `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
+- `sequence-method-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:39.554658+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -308,6 +351,9 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `spec-review-20261230-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T00:27:26.635399+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `spec-review-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T00:21:20.422562+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `spec-review-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T00:21:22.115367+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
+- `spec-sample-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:26:12.895483+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `spec-sample-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:28:01.674344+00:00` / 121/12332 execution checked; 0 entries refer to older inputs.
+- `spec-sample-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:29:02.060960+00:00` / 121/12332 execution checked; 0 entries refer to older inputs.
 - `stacktrace-coverage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:34:10.975555+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `stream-boundaries-20261119a-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T22:45:24.324223+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `strength-events-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T01:33:38.989463+00:00` / 5/12332 execution checked; 0 entries refer to older inputs.
@@ -340,6 +386,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `test-side-fixes-20261206-ghost.json`: `private build baf6278d2f31` / `2026-12-05T18:46:28.381345+00:00` / 9/12332 execution checked; 0 entries refer to older inputs.
 - `test-side-fixes-20261206-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T18:46:28.481812+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `triggered-typed-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:58:33.750729+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `unconfirmed-20261230-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:23:50.142238+00:00` / 159/12332 execution checked; 0 entries refer to older inputs.
+- `unconfirmed-20261230-verilator5.052-seed73.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:23:55.532151+00:00` / 159/12332 execution checked; 0 entries refer to older inputs.
+- `unconfirmed-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:23:50.938984+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
+- `unconfirmed-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:23:53.549826+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
+- `unpacked-union-c-layout-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:24.952443+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-standalone-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T14:14:24.163875+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 0/12332 execution checked; 4 entries refer to older inputs.
@@ -348,11 +399,20 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `vpi-compatibility-scope-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:24.043129+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-covered-count-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:17:06.279863+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-delay-ownership-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:31:31.397763+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-dpi-bridge-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:42.348416+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-expression-traversal-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:28:35.445845+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-frame-start-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:25.872031+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-legacy-1364v1995-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.552996+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-legacy-1364v2001-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.554556+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-legacy-1364v2005-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.555458+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-legacy-1800v2005-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.556316+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-legacy-1800v2009-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.557204+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-legacy-1800v2023-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.558574+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-legacy-applicability-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:13:35.544322+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-live-handle-release-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:26:18.899826+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-loads-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:44:52.308348+00:00` / 4/12332 execution checked; 0 entries refer to older inputs.
@@ -362,10 +422,12 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `vpi-loads-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.080408+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-reserved-constant-ranges-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:13.984562+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-runtime-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:03:03.112774+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 execution checked; 6 entries refer to older inputs.
 - `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 execution checked; 4 entries refer to older inputs.
 - `vpi-subtypes-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:44:11.512512+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vpi-thread-start-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:25.870616+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-typespec-expressions-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:22:11.314750+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -383,6 +445,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `wide-scan-20261119g-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:27:22.963056+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-shifts-20261119p-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T04:22:06.868964+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `wide-values-20261119m-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:15:07.588812+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `width-diagnostics-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:38.265993+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - Not used: additions2023-20261109-icarus13.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-kirimasim-33cee3fa.json : legacy, unknown, or stale runner provenance.
 - Not used: additions2023-20261109-verilator5.052-seed1.json : legacy, unknown, or stale runner provenance.
@@ -2757,7 +2820,7 @@ Normative role: `definition`.
 
 ### SV2023-3.10-EXTRACT-LIBRARY-MAP-LOCATION
 
-`3.10` / `normal` / Test mapped; execution unconfirmed
+`3.10` / `normal` / Execution confirmed
 
 Library-map files associate library cells with source-code locations.
 
@@ -3097,7 +3160,7 @@ Normative role: `mandatory`.
 
 ### SV2023-3.12.1-EXTRACT-NO-UNIT-IMPORT
 
-`3.12.1` / `error` / Test mapped; execution unconfirmed
+`3.12.1` / `error` / Execution confirmed
 
 Compilation-unit scope cannot be named by an import declaration.
 
@@ -3589,7 +3652,7 @@ Normative role: `permission`.
 
 ### SV2023-3.14.2.2-EXTRACT-TIME-SCOPE-SETTINGS
 
-`3.14.2.2` / `error` / Test mapped; execution unconfirmed
+`3.14.2.2` / `error` / Execution confirmed
 
 A module, program, package, interface or compilation-unit scope is a time scope with at most one time unit and one time precision, so a later timeunit or timeprecision declaration in the same time scope that gives a different value is an error.
 
@@ -3602,7 +3665,7 @@ Normative role: `mandatory`.
 
 ### SV2023-3.14.2.3-EXTRACT-IMPLEMENTATION-TIME-DEFAULT
 
-`3.14.2.3` / `normal` / Test mapped; execution unconfirmed
+`3.14.2.3` / `normal` / Execution confirmed
 
 Default time unit and default precision are implementation-specific.
 
@@ -5512,7 +5575,7 @@ Normative role: `mandatory`.
 
 ### SV2023-5.6.4-EXTRACT-TOOL-DIRECTIVE-EXTENSION
 
-`5.6.4` / `normal` / Test mapped; execution unconfirmed
+`5.6.4` / `normal` / Execution confirmed
 
 An implementation may supply extra tool-specific directives beyond the standard set.
 
@@ -6114,7 +6177,7 @@ Normative role: `mandatory`.
 
 ### SV2023-5.9-EXTRACT-RAW-NONPRINTABLE-LATITUDE
 
-`5.9` / `normal` / Test mapped; execution unconfirmed
+`5.9` / `normal` / Execution confirmed
 
 Support for raw, unescaped nonprintable ASCII in a string literal is implementation-dependent.
 
@@ -6438,7 +6501,7 @@ Normative role: `mandatory`.
 
 ### SV2023-5.9.1-EXTRACT-OCTAL-ESCAPE-RANGE-LATITUDE
 
-`5.9.1` / `normal` / Test mapped; execution unconfirmed
+`5.9.1` / `normal` / Execution confirmed
 
 An implementation may report an error for an octal string escape whose character value exceeds octal 377.
 
@@ -6811,7 +6874,7 @@ Normative role: `permission`.
 
 ### SV2023-5.12-EXTRACT-NO-ATTRIBUTE-IN-VALUE
 
-`5.12` / `error` / Test mapped; execution unconfirmed
+`5.12` / `error` / Execution confirmed
 
 An attribute value expression must not contain an attribute instance.
 
@@ -7333,7 +7396,7 @@ Normative role: `definition`.
 
 ### SV2023-6.5-EXTRACT-INPUT-VARIABLE-DRIVER
 
-`6.5` / `error` / Test mapped; execution unconfirmed
+`6.5` / `error` / Execution confirmed
 
 An input-port variable has an implied continuous driving assignment and therefore cannot also be assigned independently.
 
@@ -9746,7 +9809,7 @@ Normative role: `definition`.
 
 ### SV2023-6.8-EXTRACT-NO-AUTOMATIC-OUTSIDE-PROCEDURE
 
-`6.8` / `error` / Test mapped; execution unconfirmed
+`6.8` / `error` / Execution confirmed
 
 A nonprocedural data declaration cannot use an explicit automatic lifetime keyword.
 
@@ -9977,7 +10040,7 @@ Normative role: `permission`.
 
 ### SV2023-6.9.1-EXTRACT-RANGE-KNOWN-ENDPOINTS
 
-`6.9.1` / `error` / Test mapped; execution unconfirmed
+`6.9.1` / `error` / Execution confirmed
 
 A vector range endpoint may not contain x or z bits.
 
@@ -11097,7 +11160,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.14-EXTRACT-NO-PACKED
 
-`6.14` / `error` / Test mapped; execution unconfirmed
+`6.14` / `error` / Execution confirmed
 
 Chandles cannot be used in packed types.
 
@@ -12476,7 +12539,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.18-EXTRACT-DEFERRED-PREFIX-CLASS
 
-`6.18` / `error` / Test mapped; execution unconfirmed
+`6.18` / `error` / Execution confirmed
 
 Such a class-scope selection prefix must resolve to a class type.
 
@@ -12586,7 +12649,7 @@ Normative role: `permission`.
 
 ### SV2023-6.18-EXTRACT-TYPE-BEFORE-USE
 
-`6.18` / `error` / Test mapped; execution unconfirmed
+`6.18` / `error` / Execution confirmed
 
 A user-defined data type declaration must appear before references to its type identifier.
 
@@ -12598,7 +12661,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.18-EXTRACT-TYPE-NAME-SCOPE
 
-`6.18` / `error` / Test mapped; execution unconfirmed
+`6.18` / `error` / Execution confirmed
 
 User type identifiers follow data-identifier scope rules, except that hierarchical references to them are forbidden.
 
@@ -13613,7 +13676,7 @@ Normative role: `definition`.
 
 ### SV2023-6.20.1-EXTRACT-SPECIALIZATION-MUST-OVERRIDE
 
-`6.20.1` / `error` / Test mapped; execution unconfirmed
+`6.20.1` / `error` / Execution confirmed
 
 Every specialization of a class with a parameter lacking a default must supply the required override.
 
@@ -13817,7 +13880,7 @@ Normative role: `permission`.
 
 ### SV2023-6.20.2-EXTRACT-TYPED-OVERRIDE-COMPATIBLE
 
-`6.20.2` / `error` / Test mapped; execution unconfirmed
+`6.20.2` / `error` / Execution confirmed
 
 The expression assigned to or overriding an explicitly typed parameter must be assignment compatible with its declared type.
 
@@ -13890,7 +13953,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.20.3-EXTRACT-PREFIX-RESOLVES-CLASS
 
-`6.20.3` / `error` / Test mapped; execution unconfirmed
+`6.20.3` / `error` / Execution confirmed
 
 A type parameter used as a class-scope selection prefix must resolve to a class type.
 
@@ -13914,7 +13977,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.20.3-EXTRACT-RESTRICTION-CONFORMANCE
 
-`6.20.3` / `error` / Test mapped; execution unconfirmed
+`6.20.3` / `error` / Execution confirmed
 
 An assigned type must conform to any declared basic-category type-parameter restriction.
 
@@ -14035,7 +14098,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.20.5-EXTRACT-NO-SPECPARAM-IN-PARAMETER
 
-`6.20.5` / `error` / Test mapped; execution unconfirmed
+`6.20.5` / `error` / Execution confirmed
 
 parameter and localparam value expressions cannot contain specparams.
 
@@ -14121,7 +14184,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.20.5-EXTRACT-SPECPARAM-USE-SCOPE
 
-`6.20.5` / `error` / Test mapped; execution unconfirmed
+`6.20.5` / `error` / Execution confirmed
 
 Specparams are usable only in their permitted module/specify context and cannot supply declaration range specifications.
 
@@ -14528,7 +14591,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.21-EXTRACT-NO-AUTOMATIC-NBA
 
-`6.21` / `error` / Test mapped; execution unconfirmed
+`6.21` / `error` / Execution confirmed
 
 Automatic variables and dynamically sized array elements cannot be written by nonblocking assignments.
 
@@ -15024,7 +15087,7 @@ Normative role: `mandatory`.
 
 ### SV2023-6.23-EXTRACT-TYPE-COMPARISON-OPERANDS
 
-`6.23` / `error` / Test mapped; execution unconfirmed
+`6.23` / `error` / Execution confirmed
 
 A type reference in ==, !=, === or !== can only be compared with another type reference.
 
@@ -15926,7 +15989,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.2.1-EXTRACT-NO-UNPACKED-SIGN
 
-`7.2.1` / `error` / Test mapped; execution unconfirmed
+`7.2.1` / `error` / Execution confirmed
 
 An unpacked structure cannot have an overall signing qualifier.
 
@@ -16318,7 +16381,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.3.1-EXTRACT-UNPACKED-C-ORDER
 
-`7.3.1` / `normal` / Test mapped; execution unconfirmed
+`7.3.1` / `normal` / Execution confirmed
 
 Unpacked unions of unpacked structures use C-compatible ascending-address member ordering subject to their implementation-dependent representation.
 
@@ -16697,7 +16760,7 @@ Normative role: `definition`.
 
 ### SV2023-7.4.2-EXTRACT-UNPACKED-RANGE-ENDPOINTS
 
-`7.4.2` / `error` / Test mapped; execution unconfirmed
+`7.4.2` / `error` / Execution confirmed
 
 A fixed unpacked dimension can use any known constant integer endpoints in either order, including negative values; x/z endpoints are forbidden.
 
@@ -16809,7 +16872,7 @@ Normative role: `permission`.
 
 ### SV2023-7.4.5-EXTRACT-CONSTANT-WIDTH
 
-`7.4.5` / `error` / Test mapped; execution unconfirmed
+`7.4.5` / `error` / Execution confirmed
 
 A slice or part-select must have constant size; its position may vary.
 
@@ -17185,7 +17248,7 @@ Normative role: `permission`.
 
 ### SV2023-7.4.6-EXTRACT-NO-ASSOCIATIVE-SLICE
 
-`7.4.6` / `error` / Test mapped; execution unconfirmed
+`7.4.6` / `error` / Execution confirmed
 
 Associative arrays cannot be sliced, but their whole values and elements support read/write/equality operations.
 
@@ -17339,7 +17402,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.5.1-EXTRACT-NEW-CONTEXT
 
-`7.5.1` / `error` / Test mapped; execution unconfirmed
+`7.5.1` / `error` / Execution confirmed
 
 Dynamic array new may be the RHS of a declaration assignment or blocking procedural assignment whose LHS denotes a dynamic array; grammar uses a nonrange variable lvalue.
 
@@ -17552,7 +17615,7 @@ Normative role: `definition`.
 
 ### SV2023-7.6-EXTRACT-ASSOCIATIVE-ONLY-ASSOCIATIVE
 
-`7.6` / `error` / Test mapped; execution unconfirmed
+`7.6` / `error` / Execution confirmed
 
 Associative arrays are assignment compatible only with suitable associative arrays under 7.9.9.
 
@@ -17590,7 +17653,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.6-EXTRACT-FIXED-TARGET-COUNT
 
-`7.6` / `error` / Test mapped; execution unconfirmed
+`7.6` / `error` / Execution confirmed
 
 An assignment to a fixed-size array or slice requires source and target element counts to agree.
 
@@ -17645,7 +17708,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.6-EXTRACT-OUTER-KIND-RELAXATION
 
-`7.6` / `error` / Test mapped; execution unconfirmed
+`7.6` / `error` / Execution confirmed
 
 Array assignment may differ in slowest-varying fixed/dynamic/queue kind, but all faster dimensions must meet type-equivalence rules; unpacked dimension counts must agree.
 
@@ -17888,7 +17951,7 @@ Normative role: `definition`.
 
 ### SV2023-7.8-EXTRACT-UNPACKED-ELEMENT-EXPRESSION
 
-`7.8` / `error` / Test mapped; execution unconfirmed
+`7.8` / `error` / Execution confirmed
 
 Associative array elements are unpacked, so other than for copying or comparing whole arrays an element has to be selected before the array is used in an expression; using a whole associative array as an operand of an arithmetic or bitwise operator is an error.
 
@@ -17937,7 +18000,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.8.1-EXTRACT-NO-NONINTEGRAL-WILDCARD
 
-`7.8.1` / `error` / Test mapped; execution unconfirmed
+`7.8.1` / `error` / Execution confirmed
 
 A nonintegral wildcard index is an error.
 
@@ -17949,7 +18012,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.8.1-EXTRACT-NO-WILDCARD-FOREACH
 
-`7.8.1` / `error` / Test mapped; execution unconfirmed
+`7.8.1` / `error` / Execution confirmed
 
 A wildcard-index associative array cannot be iterated with foreach.
 
@@ -17961,7 +18024,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.8.1-EXTRACT-NO-WILDCARD-RETURNING-METHOD
 
-`7.8.1` / `error` / Test mapped; execution unconfirmed
+`7.8.1` / `error` / Execution confirmed
 
 A wildcard-index associative array cannot use the specified array manipulation methods returning an index value or an array of values.
 
@@ -18631,7 +18694,7 @@ Acceptance criterion: At the empty-string key the status is 0 and the key remain
 
 ### SV2023-7.9.7-NO-WILDCARD
 
-`7.9.7` / `error` / Test mapped; execution unconfirmed
+`7.9.7` / `error` / Execution confirmed
 
 prev() is not allowed on a wildcard-indexed associative array.
 
@@ -19509,7 +19572,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12-EXTRACT-ITERATOR-REQUIRES-WITH
 
-`7.12` / `error` / Test mapped; execution unconfirmed
+`7.12` / `error` / Execution confirmed
 
 Specifying an iterator argument without a with clause is illegal.
 
@@ -19557,7 +19620,7 @@ Normative role: `permission`.
 
 ### SV2023-7.12-EXTRACT-WITH-PARENTHESES
 
-`7.12` / `error` / Test mapped; execution unconfirmed
+`7.12` / `error` / Execution confirmed
 
 An array manipulation with clause encloses an expression in parentheses, unlike the braced constraints of randomize.
 
@@ -19583,7 +19646,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12.1-EXTRACT-FIND-BOOLEAN-WITH
 
-`7.12.1` / `error` / Test mapped; execution unconfirmed
+`7.12.1` / `error` / Execution confirmed
 
 All find/find_index/find_first/find_first_index/find_last/find_last_index methods require a with expression evaluated as Boolean.
 
@@ -19801,7 +19864,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12.1-EXTRACT-NO-WILDCARD-LOCATOR
 
-`7.12.1` / `error` / Test mapped; execution unconfirmed
+`7.12.1` / `error` / Execution confirmed
 
 Wildcard-index associative arrays cannot use index locators.
 
@@ -19858,7 +19921,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12.2-EXTRACT-ORDERING-NO-ASSOCIATIVE
 
-`7.12.2` / `error` / Test mapped; execution unconfirmed
+`7.12.2` / `error` / Execution confirmed
 
 Ordering methods reorder fixed/dynamic unpacked array elements but cannot be applied to associative arrays.
 
@@ -19900,7 +19963,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12.2-EXTRACT-REVERSE-NO-WITH
 
-`7.12.2` / `error` / Test mapped; execution unconfirmed
+`7.12.2` / `error` / Execution confirmed
 
 Specifying a with clause on reverse() is a compilation error.
 
@@ -19949,7 +20012,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12.2-EXTRACT-SHUFFLE-NO-WITH
 
-`7.12.2` / `error` / Test mapped; execution unconfirmed
+`7.12.2` / `error` / Execution confirmed
 
 Specifying a with clause on shuffle() is a compilation error.
 
@@ -20216,7 +20279,7 @@ Normative role: `mandatory`.
 
 ### SV2023-7.12.5-EXTRACT-MAP-REQUIRED-WITH
 
-`7.12.5` / `error` / Test mapped; execution unconfirmed
+`7.12.5` / `error` / Execution confirmed
 
 map() requires a with expression specifying each returned element value.
 
@@ -20515,7 +20578,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.4-EXTRACT-NO-ARBITRARY-POINTER
 
-`8.4` / `error` / Test mapped; execution unconfirmed
+`8.4` / `error` / Execution confirmed
 
 Object handles/chandles do not act as unrestricted typed pointers to arbitrary SV data.
 
@@ -20589,7 +20652,7 @@ Normative role: `definition`.
 
 ### SV2023-8.4-EXTRACT-OBJECT-GARBAGE-COLLECTION
 
-`8.4` / `normal` / Test mapped; execution unconfirmed
+`8.4` / `normal` / Execution confirmed
 
 Unreferenced class objects are garbage collected; chandle-held foreign pointers do not acquire class-object garbage collection semantics.
 
@@ -20649,7 +20712,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.5-EXTRACT-NO-HANDLE-TYPE-ACCESS
 
-`8.5` / `error` / Test mapped; execution unconfirmed
+`8.5` / `error` / Execution confirmed
 
 A data type cannot be accessed through a class handle.
 
@@ -20687,7 +20750,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.6-EXTRACT-AUTOMATIC-METHOD-LIFETIME
 
-`8.6` / `error` / Test mapped; execution unconfirmed
+`8.6` / `error` / Execution confirmed
 
 A class method has automatic lifetime; an explicit static subroutine lifetime on a class method is illegal.
 
@@ -20827,7 +20890,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.7-EXTRACT-NO-STATIC-VIRTUAL-CONSTRUCTOR
 
-`8.7` / `error` / Test mapped; execution unconfirmed
+`8.7` / `error` / Execution confirmed
 
 A constructor cannot be static or virtual.
 
@@ -20985,7 +21048,7 @@ Normative role: `permission`.
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-INSTANCE-ACCESS
 
-`8.10` / `error` / Test mapped; execution unconfirmed
+`8.10` / `error` / Execution confirmed
 
 Direct nonstatic member access or this use in a static method is a compilation error.
 
@@ -20997,7 +21060,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.10-EXTRACT-NO-STATIC-VIRTUAL
 
-`8.10` / `error` / Test mapped; execution unconfirmed
+`8.10` / `error` / Execution confirmed
 
 A static method cannot be virtual.
 
@@ -21065,7 +21128,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.11-EXTRACT-THIS-CONTEXT
 
-`8.11` / `error` / Test mapped; execution unconfirmed
+`8.11` / `error` / Execution confirmed
 
 this is permitted only as type(this), or within nonstatic class methods, constraints, inlined constraint methods and class-embedded covergroups; other use is an error.
 
@@ -21200,7 +21263,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.13-EXTRACT-FINAL-CLASS
 
-`8.13` / `error` / Test mapped; execution unconfirmed
+`8.13` / `error` / Execution confirmed
 
 A class declared with colon final cannot be extended; attempting to derive from it is an error.
 
@@ -21596,7 +21659,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.17-EXTRACT-NO-DOUBLE-BASE-ARGUMENTS
 
-`8.17` / `error` / Test mapped; execution unconfirmed
+`8.17` / `error` / Execution confirmed
 
 When extends specifies constructor arguments, the subclass constructor must not explicitly call super.new; the compiler supplies the base call.
 
@@ -21741,7 +21804,7 @@ Normative role: `definition`.
 
 ### SV2023-8.18-EXTRACT-PROTECTED-NO-OUTSIDE-ACCESS
 
-`8.18` / `error` / Test mapped; execution unconfirmed
+`8.18` / `error` / Execution confirmed
 
 Like a local member, a protected member is hidden from code outside its class and subclasses, so referring to it from there is an error.
 
@@ -21849,7 +21912,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.20-EXTRACT-FINAL-NO-OVERRIDE
 
-`8.20` / `error` / Test mapped; execution unconfirmed
+`8.20` / `error` / Execution confirmed
 
 Any subclass override of a final method is an error whether or not the method is virtual.
 
@@ -21862,7 +21925,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.20-EXTRACT-INITIAL-EXTENDS-EXCLUSIVE
 
-`8.20` / `error` / Test mapped; execution unconfirmed
+`8.20` / `error` / Execution confirmed
 
 initial and extends are mutually exclusive, so a method declaration that specifies both is an error.
 
@@ -21887,7 +21950,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.20-EXTRACT-INITIAL-NO-VIRTUAL-OVERRIDE
 
-`8.20` / `error` / Test mapped; execution unconfirmed
+`8.20` / `error` / Execution confirmed
 
 A method specified colon initial must not override a virtual or pure virtual base method; doing so is an error.
 
@@ -22012,7 +22075,7 @@ Normative role: `permission`.
 
 ### SV2023-8.21-EXTRACT-CONCRETE-MUST-IMPLEMENT
 
-`8.21` / `error` / Test mapped; execution unconfirmed
+`8.21` / `error` / Execution confirmed
 
 A nonabstract class derived from an abstract hierarchy must provide overridden implementations for all inherited pure virtual methods.
 
@@ -22186,7 +22249,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.23-EXTRACT-SCOPE-PREFIX-CATEGORIES
 
-`8.23` / `error` / Test mapped; execution unconfirmed
+`8.23` / `error` / Execution confirmed
 
 A scope-resolution prefix must be a permitted class/package/covergroup/coverpoint/cross/typedef/type-parameter name; a type-name prefix must resolve to class or covergroup after elaboration.
 
@@ -22285,7 +22348,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.24-EXTRACT-ONE-EXTERN-BODY
 
-`8.24` / `error` / Test mapped; execution unconfirmed
+`8.24` / `error` / Execution confirmed
 
 An extern method cannot have multiple out-of-block definitions.
 
@@ -22321,7 +22384,7 @@ Normative role: `permission`.
 
 ### SV2023-8.25-EXTRACT-BASE-RESOLVES-CLASS
 
-`8.25` / `error` / Test mapped; execution unconfirmed
+`8.25` / `error` / Execution confirmed
 
 A typedef/type-parameter name used as a base must resolve to a class type after elaboration.
 
@@ -22384,7 +22447,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.25-EXTRACT-MISSING-DEFAULT-OVERRIDE
 
-`8.25` / `error` / Test mapped; execution unconfirmed
+`8.25` / `error` / Execution confirmed
 
 A class with missing parameter defaults has no applicable default specialization; every specialization must supply those parameters.
 
@@ -22432,7 +22495,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.25.1-EXTRACT-BARE-SCOPE-INTERNAL-ONLY
 
-`8.25.1` / `error` / Test mapped; execution unconfirmed
+`8.25.1` / `error` / Execution confirmed
 
 A bare parameterized class name may prefix :: only inside that class scope or its external method definitions, where it denotes current class members rather than its default specialization.
 
@@ -22469,7 +22532,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.25.1-EXTRACT-EXTERNAL-SPECIALIZATION
 
-`8.25.1` / `error` / Test mapped; execution unconfirmed
+`8.25.1` / `error` / Execution confirmed
 
 Outside the class/current external declaration context, :: requires an explicit specialization prefix and can access its value/type parameters and localparams.
 
@@ -22582,7 +22645,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.26-EXTRACT-NO-NESTED-INTERFACE-INTERFACE
 
-`8.26` / `error` / Test mapped; execution unconfirmed
+`8.26` / `error` / Execution confirmed
 
 An interface class cannot be nested inside another interface class.
 
@@ -22594,7 +22657,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.26-EXTRACT-NO-STRUCTURAL-IMPLEMENTS
 
-`8.26` / `error` / Test mapped; execution unconfirmed
+`8.26` / `error` / Execution confirmed
 
 Having matching method implementations alone does not implement an interface without the required implements relationship.
 
@@ -22618,7 +22681,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.26.1-EXTRACT-INTERFACE-BODY-LOCALPARAM
 
-`8.26.1` / `error` / Test mapped; execution unconfirmed
+`8.26.1` / `error` / Execution confirmed
 
 In an interface class body the parameter keyword declares a local parameter, so a specialization of the interface class cannot give it a value; a parameter value assignment that names it is an error.
 
@@ -22704,7 +22767,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.26.2-EXTRACT-NONINTERFACE-BASES
 
-`8.26.2` / `error` / Test mapped; execution unconfirmed
+`8.26.2` / `error` / Execution confirmed
 
 A class/virtual class may extend at most one noninterface class and implement zero or more interface classes simultaneously; it cannot extend an interface class or implement a noninterface class.
 
@@ -22816,7 +22879,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.26.5-EXTRACT-NO-INTERFACE-CONSTRUCTION
 
-`8.26.5` / `error` / Test mapped; execution unconfirmed
+`8.26.5` / `error` / Execution confirmed
 
 An interface class cannot be constructed as an object.
 
@@ -23010,7 +23073,7 @@ Normative role: `permission`.
 
 ### SV2023-8.26.9-EXTRACT-NO-INTERFACE-CONSTRAINT-COVERGROUP
 
-`8.26.9` / `error` / Test mapped; execution unconfirmed
+`8.26.9` / `error` / Execution confirmed
 
 Interface classes cannot declare constraint blocks or covergroups.
 
@@ -23084,7 +23147,7 @@ Normative role: `definition`.
 
 ### SV2023-8.27-EXTRACT-FORWARD-CLASS-LOCAL
 
-`8.27` / `error` / Test mapped; execution unconfirmed
+`8.27` / `error` / Execution confirmed
 
 A forward class definition must resolve in the same local scope or generate block.
 
@@ -23144,7 +23207,7 @@ Normative role: `definition`.
 
 ### SV2023-8.29-EXTRACT-AUTOMATIC-DYNAMIC-MEMORY
 
-`8.29` / `normal` / Test mapped; execution unconfirmed
+`8.29` / `normal` / Execution confirmed
 
 The runtime manages storage for objects, strings and dynamic/associative arrays automatically and reclaims objects no longer used; no particular reclamation instant is guaranteed.
 
@@ -23156,7 +23219,7 @@ Normative role: `mandatory`.
 
 ### SV2023-8.29-EXTRACT-GARBAGE-LIFECYCLE
 
-`8.29` / `normal` / Test mapped; execution unconfirmed
+`8.29` / `normal` / Execution confirmed
 
 Garbage collection transitions an object from strong reachability toward unreachability, possibly through weak reachability; storage becomes eligible for reclamation when unreachable.
 
@@ -23180,7 +23243,7 @@ Normative role: `definition`.
 
 ### SV2023-8.29-EXTRACT-UNREACHABLE
 
-`8.29` / `normal` / Test mapped; execution unconfirmed
+`8.29` / `normal` / Execution confirmed
 
 An object reachable by neither strong nor weak references is unreachable.
 
@@ -23590,7 +23653,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.2.2.2-EXTRACT-COMBINATIONAL-CHECK
 
-`9.2.2.2` / `normal` / Test mapped; execution unconfirmed
+`9.2.2.2` / `normal` / Execution confirmed
 
 Tools should check and warn when always_comb describes noncombinational behavior; this is a recommended diagnostic rather than a mandatory shall error.
 
@@ -23836,7 +23899,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.2.2.3-EXTRACT-LATCH-CHECK
 
-`9.2.2.3` / `normal` / Test mapped; execution unconfirmed
+`9.2.2.3` / `normal` / Execution confirmed
 
 Tools should warn when always_latch does not describe latched behavior, a recommendation rather than a mandatory compilation rejection.
 
@@ -23914,7 +23977,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.2.2.4-EXTRACT-SEQUENTIAL-CHECK
 
-`9.2.2.4` / `normal` / Test mapped; execution unconfirmed
+`9.2.2.4` / `normal` / Execution confirmed
 
 Tools should warn when always_ff does not describe sequential logic; this is a recommended diagnostic.
 
@@ -23962,7 +24025,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.2.3-EXTRACT-FINAL-FUNCTION-STATEMENTS
 
-`9.2.3` / `error` / Test mapped; execution unconfirmed
+`9.2.3` / `error` / Execution confirmed
 
 Only statements permitted in a function are allowed in a final procedure, so a time-controlling statement or a task enable in a final procedure is an error.
 
@@ -24111,7 +24174,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.3.2-EXTRACT-FUNCTION-FORK-RESTRICTIONS
 
-`9.3.2` / `error` / Test mapped; execution unconfirmed
+`9.3.2` / `error` / Execution confirmed
 
 Parallel block use within functions follows the restrictions of 13.4.
 
@@ -24383,7 +24446,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.3.5-EXTRACT-NO-CLOSER-LABEL
 
-`9.3.5` / `error` / Test mapped; execution unconfirmed
+`9.3.5` / `error` / Execution confirmed
 
 A statement label cannot precede end/join/join_any/join_none because those are not statements.
 
@@ -24398,7 +24461,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.3.5-EXTRACT-NO-DOUBLE-NAME
 
-`9.3.5` / `error` / Test mapped; execution unconfirmed
+`9.3.5` / `error` / Execution confirmed
 
 A begin/fork cannot have both a preceding statement label and a following block name.
 
@@ -25007,7 +25070,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.4.2.4-EXTRACT-STATIC-SEQUENCE-ARGUMENTS
 
-`9.4.2.4` / `error` / Test mapped; execution unconfirmed
+`9.4.2.4` / `error` / Execution confirmed
 
 Sequence event arguments must be static; automatic variables as such arguments are errors.
 
@@ -25526,7 +25589,7 @@ Normative role: `mandatory`.
 
 ### SV2023-9.7-EXTRACT-KILL-SIGNATURE
 
-`9.7` / `error` / Test mapped; execution unconfirmed
+`9.7` / `error` / Execution confirmed
 
 The process method kill returns void, so using a call of it as a value (an expression operand or an assignment source) is an error.
 
@@ -25865,7 +25928,7 @@ Normative role: `definition`.
 
 ### SV2023-10.2-EXTRACT-PROCEDURAL-LHS
 
-`10.2` / `error` / Test mapped; execution unconfirmed
+`10.2` / `error` / Execution confirmed
 
 A procedural LHS may be a variable, packed bit/part selection, memory word, array/element/slice or recursively nested concatenation of valid variable LHSs.
 
@@ -26521,7 +26584,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.4.2-EXTRACT-NO-AUTOMATIC-DYNAMIC-NBA
 
-`10.4.2` / `error` / Test mapped; execution unconfirmed
+`10.4.2` / `error` / Execution confirmed
 
 Nonblocking assignment cannot target an automatic variable or an element of a dynamically sized array.
 
@@ -26896,7 +26959,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.7-EXTRACT-SIZE-DIAGNOSTIC-OPTIONAL
 
-`10.7` / `normal` / Test mapped; execution unconfirmed
+`10.7` / `normal` / Execution confirmed
 
 A size mismatch/truncation warning or error is optional; a conforming test cannot require it absent another mandatory rule.
 
@@ -26957,7 +27020,7 @@ Normative role: `definition`.
 
 ### SV2023-10.8-EXTRACT-CLOSED-CONTEXT-LIST
 
-`10.8` / `error` / Test mapped; execution unconfirmed
+`10.8` / `error` / Execution confirmed
 
 No unlisted context is assignment-like, including pattern default correspondences, declaration port expressions, subroutine ref arguments and module/interface/program inout/ref port connections.
 
@@ -27065,7 +27128,7 @@ Normative role: `definition`.
 
 ### SV2023-10.9-EXTRACT-CONSTANT-PATTERN-MEMBERS
 
-`10.9` / `error` / Test mapped; execution unconfirmed
+`10.9` / `error` / Execution confirmed
 
 Every member expression of a constant assignment pattern expression must be constant.
 
@@ -27267,7 +27330,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.9.1-EXTRACT-DEFAULT-TYPE-CONSTRAINT
 
-`10.9.1` / `error` / Test mapped; execution unconfirmed
+`10.9.1` / `error` / Execution confirmed
 
 For a simple-vector, matching-self-type or nonarray/nonstruct target, the default evaluates in that target assignment context and must be castable; an inapplicable default type is erroneous.
 
@@ -27291,7 +27354,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.9.1-EXTRACT-NO-DUPLICATE-INDEX-KEY
 
-`10.9.1` / `error` / Test mapped; execution unconfirmed
+`10.9.1` / `error` / Execution confirmed
 
 The same index cannot appear twice in one array pattern.
 
@@ -27315,7 +27378,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.9.1-EXTRACT-REPLICATION-ONE-DIMENSION
 
-`10.9.1` / `error` / Test mapped; execution unconfirmed
+`10.9.1` / `error` / Execution confirmed
 
 Each replication in an array pattern represents exactly one full array dimension.
 
@@ -27351,7 +27414,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.9.2-EXTRACT-ALL-MEMBERS-COVERED
 
-`10.9.2` / `error` / Test mapped; execution unconfirmed
+`10.9.2` / `error` / Execution confirmed
 
 Every structure member must be covered by the assignment pattern rules.
 
@@ -27473,7 +27536,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-REPLICATION-COUNT
 
-`10.9.2` / `error` / Test mapped; execution unconfirmed
+`10.9.2` / `error` / Execution confirmed
 
 A structure pattern replication must supply exactly the required member count.
 
@@ -27571,7 +27634,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.10-EXTRACT-FIXED-COUNT-MATCH
 
-`10.10` / `error` / Test mapped; execution unconfirmed
+`10.10` / `error` / Execution confirmed
 
 The resulting count must equal a fixed destination array count.
 
@@ -27804,7 +27867,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.11-EXTRACT-NO-ALIAS-VARIABLE-HIERARCHICAL
 
-`10.11` / `error` / Test mapped; execution unconfirmed
+`10.11` / `error` / Execution confirmed
 
 Variables and hierarchical references are prohibited in aliases; violating alias width/type/target rules is fatal.
 
@@ -27939,7 +28002,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.2.2-EXTRACT-AGGREGATE-COMPARE-EQUIVALENCE
 
-`11.2.2` / `error` / Test mapped; execution unconfirmed
+`11.2.2` / `error` / Execution confirmed
 
 Aggregate comparison operands must have equivalent types; assignment uses the separate assignment-compatibility rules.
 
@@ -28877,7 +28940,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.3.6-EXTRACT-PARENTHESIZED-ASSIGNMENT
 
-`11.3.6` / `error` / Test mapped; execution unconfirmed
+`11.3.6` / `error` / Execution confirmed
 
 A blocking assignment without timing control may occur in an expression only when parenthesized.
 
@@ -28890,7 +28953,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.3.6-NO-TIMING-CONTROL
 
-`11.3.6` / `error` / Test mapped; execution unconfirmed
+`11.3.6` / `error` / Execution confirmed
 
 An assignment used within an expression may not contain timing control.
 
@@ -28900,7 +28963,7 @@ Acceptance criterion: Reject an intra-assignment delay inside an enclosing expre
 
 ### SV2023-11.3.6-PARENTHESES
 
-`11.3.6` / `error` / Test mapped; execution unconfirmed
+`11.3.6` / `error` / Execution confirmed
 
 An assignment within an expression must be enclosed in parentheses.
 
@@ -31821,7 +31884,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.4.12.1-EXTRACT-REPLICATION-CONSTANT-COUNT
 
-`11.4.12.1` / `error` / Test mapped; execution unconfirmed
+`11.4.12.1` / `error` / Execution confirmed
 
 Integral replication requires a nonnegative constant multiplier containing no x/z and produces that many copies of its inner concatenation.
 
@@ -32138,7 +32201,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.4.14-EXTRACT-NO-UNCAST-STREAM-OPERAND
 
-`11.4.14` / `error` / Test mapped; execution unconfirmed
+`11.4.14` / `error` / Execution confirmed
 
 Using a streaming concatenation as an expression operand without a prior bit-stream cast is an error.
 
@@ -32343,7 +32406,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.4.14.1-EXTRACT-UNSUPPORTED-STREAM-ERROR
 
-`11.4.14.1` / `error` / Test mapped; execution unconfirmed
+`11.4.14.1` / `error` / Execution confirmed
 
 An otherwise unsupported item is skipped and issues an error; an implementation need not continue after that error.
 
@@ -32773,7 +32836,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.5.1-EXTRACT-NO-SCALAR-REAL-SELECT
 
-`11.5.1` / `error` / Test mapped; execution unconfirmed
+`11.5.1` / `error` / Execution confirmed
 
 A scalar or real variable/parameter cannot be bit-selected or part-selected.
 
@@ -32790,7 +32853,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.5.1-EXTRACT-NONINDEXED-BOUNDS
 
-`11.5.1` / `error` / Test mapped; execution unconfirmed
+`11.5.1` / `error` / Execution confirmed
 
 Both nonindexed endpoints must be self-determined constant integer expressions, with the first addressing a more significant bit than the second under declared range direction.
 
@@ -33754,7 +33817,7 @@ Normative role: `definition`.
 
 ### SV2023-11.11-EXTRACT-TYPE-PRIMARY-OPERATORS
 
-`11.11` / `error` / Test mapped; execution unconfirmed
+`11.11` / `error` / Execution confirmed
 
 A type-reference constant primary may specify a static cast type, or participate in ==/!=/===/!==; other operators are prohibited.
 
@@ -33854,7 +33917,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.12-EXTRACT-LET-MISSING-CLOCK-ERROR
 
-`11.12` / `error` / Test mapped; execution unconfirmed
+`11.12` / `error` / Execution confirmed
 
 If a let sampled-value call requires a clock that cannot be inferred in the instantiation context, an error is required.
 
@@ -33914,7 +33977,7 @@ Normative role: `mandatory`.
 
 ### SV2023-11.12-EXTRACT-NO-RECURSIVE-LET
 
-`11.12` / `error` / Test mapped; execution unconfirmed
+`11.12` / `error` / Execution confirmed
 
 Recursive let instantiations are prohibited.
 
@@ -34391,7 +34454,7 @@ Normative role: `mandatory`.
 
 ### SV2023-12.5-EXTRACT-ONE-OPTIONAL-DEFAULT
 
-`12.5` / `error` / Test mapped; execution unconfirmed
+`12.5` / `error` / Execution confirmed
 
 A case default is optional and cannot occur more than once.
 
@@ -35308,7 +35371,7 @@ Normative role: `definition`.
 
 ### SV2023-12.8-EXTRACT-LOOP-ONLY-BREAK-CONTINUE
 
-`12.8` / `error` / Test mapped; execution unconfirmed
+`12.8` / `error` / Execution confirmed
 
 break/continue may occur only inside a loop.
 
@@ -35360,7 +35423,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.2-EXTRACT-CALL-TASK-RESTRICTION
 
-`13.2` / `error` / Test mapped; execution unconfirmed
+`13.2` / `error` / Execution confirmed
 
 A function cannot directly enable a task outside the background-process exception; a task may call tasks/functions.
 
@@ -35420,7 +35483,7 @@ Normative role: `permission`.
 
 ### SV2023-13.3-EXTRACT-CONST-REF-DIRECTION-INHERITED
 
-`13.3` / `error` / Test mapped; execution unconfirmed
+`13.3` / `error` / Execution confirmed
 
 The const qualifier of const ref is part of the inherited direction, so a task formal without a direction after a const ref formal is const ref too, and writing it in the task is an error.
 
@@ -36275,7 +36338,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.4.3-EXTRACT-INPUT-ONLY
 
-`13.4.3` / `error` / Test mapped; execution unconfirmed
+`13.4.3` / `error` / Execution confirmed
 
 A constant function cannot have output, inout or ref arguments.
 
@@ -36301,7 +36364,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.4.3-EXTRACT-NO-DPI
 
-`13.4.3` / `error` / Test mapped; execution unconfirmed
+`13.4.3` / `error` / Execution confirmed
 
 A constant function cannot be a DPI import.
 
@@ -36338,7 +36401,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.4.3-EXTRACT-NO-GENERATE-DECLARATION
 
-`13.4.3` / `error` / Test mapped; execution unconfirmed
+`13.4.3` / `error` / Execution confirmed
 
 A constant function cannot be declared inside generate.
 
@@ -36534,7 +36597,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.5.2-EXTRACT-CONST-REF-NO-WRITE
 
-`13.5.2` / `error` / Test mapped; execution unconfirmed
+`13.5.2` / `error` / Execution confirmed
 
 const ref exposes read-only actual-variable access; attempting to alter that variable in the subroutine is a compilation error.
 
@@ -36570,7 +36633,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.5.2-EXTRACT-NO-NET-REF
 
-`13.5.2` / `error` / Test mapped; execution unconfirmed
+`13.5.2` / `error` / Execution confirmed
 
 A net or net select cannot be passed by reference.
 
@@ -36671,7 +36734,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.5.2-EXTRACT-REF-DIRECTION-EXCLUSIVE
 
-`13.5.2` / `error` / Test mapped; execution unconfirmed
+`13.5.2` / `error` / Execution confirmed
 
 ref cannot combine with input/output/inout.
 
@@ -36685,7 +36748,7 @@ Normative role: `mandatory`.
 
 ### SV2023-13.5.2-EXTRACT-REF-EQUIVALENT-NO-CAST
 
-`13.5.2` / `error` / Test mapped; execution unconfirmed
+`13.5.2` / `error` / Execution confirmed
 
 A ref actual must have an equivalent type; casting is not permitted.
 
@@ -37003,7 +37066,7 @@ Normative role: `definition`.
 
 ### SV2023-14.3-EXTRACT-CLOCKING-NAME
 
-`14.3` / `error` / Test mapped; execution unconfirmed
+`14.3` / `error` / Execution confirmed
 
 An ordinary clocking block may be unnamed only if default; unnamed declarations cannot be referenced. Global clocking has the separate optional-name form of 14.14.
 
@@ -37052,7 +37115,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.3-EXTRACT-NO-INPUT-CLOCKVAR-WRITE
 
-`14.3` / `error` / Test mapped; execution unconfirmed
+`14.3` / `error` / Execution confirmed
 
 An input clockvar cannot be written.
 
@@ -37064,7 +37127,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.3-EXTRACT-NO-OUTPUT-CLOCKVAR-READ
 
-`14.3` / `error` / Test mapped; execution unconfirmed
+`14.3` / `error` / Execution confirmed
 
 An output-only clockvar cannot be read.
 
@@ -37164,7 +37227,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.4-EXTRACT-SKEW-CONSTANT-TIMESCALE
 
-`14.4` / `error` / Test mapped; execution unconfirmed
+`14.4` / `error` / Execution confirmed
 
 A skew is constant and may use a parameter; without explicit time units it uses the current scope time unit/timescale.
 
@@ -37287,7 +37350,7 @@ Normative role: `permission`.
 
 ### SV2023-14.7-EXTRACT-CLOCKING-ALLOWED-SCOPES
 
-`14.7` / `error` / Test mapped; execution unconfirmed
+`14.7` / `error` / Execution confirmed
 
 Clocking blocks can be declared only in modules/interfaces/checkers/programs, cannot nest and cannot be declared in subroutines/packages/compilation-unit outer scope.
 
@@ -37375,7 +37438,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.11-EXTRACT-CYCLE-DEFAULT-CLOCK-REQUIRED
 
-`14.11` / `error` / Test mapped; execution unconfirmed
+`14.11` / `error` / Execution confirmed
 
 Procedural cycle delay counts the current design element default clocking; missing default clocking is a compilation error.
 
@@ -37425,7 +37488,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.11-EXTRACT-NO-CYCLE-IN-ORDINARY-INTRA
 
-`14.11` / `error` / Test mapped; execution unconfirmed
+`14.11` / `error` / Execution confirmed
 
 Cycle controls cannot be intra-assignment timing on ordinary blocking/nonblocking assignments.
 
@@ -37475,7 +37538,7 @@ Normative role: `definition`.
 
 ### SV2023-14.12-EXTRACT-DEFAULT-IDENTIFIER-TYPE
 
-`14.12` / `error` / Test mapped; execution unconfirmed
+`14.12` / `error` / Execution confirmed
 
 A default clocking identifier must name a clocking block.
 
@@ -37499,7 +37562,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.12-EXTRACT-NO-DUPLICATE-DEFAULT
 
-`14.12` / `error` / Test mapped; execution unconfirmed
+`14.12` / `error` / Execution confirmed
 
 More than one default clocking specification in the same module/interface/program/checker is a compilation error.
 
@@ -37755,7 +37818,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.16-EXTRACT-DRIVE-CYCLE-ONLY-INTRA
 
-`14.16` / `error` / Test mapped; execution unconfirmed
+`14.16` / `error` / Execution confirmed
 
 No ordinary delay/event intra-assignment timing syntax is allowed on a synchronous drive.
 
@@ -37780,7 +37843,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.16-EXTRACT-DRIVE-RHS-COMPATIBILITY
 
-`14.16` / `error` / Test mapped; execution unconfirmed
+`14.16` / `error` / Execution confirmed
 
 The synchronous drive expression must be assignment compatible with the associated signal type.
 
@@ -37876,7 +37939,7 @@ Normative role: `mandatory`.
 
 ### SV2023-14.16-EXTRACT-ONLY-SYNCHRONOUS-WRITE
 
-`14.16` / `error` / Test mapped; execution unconfirmed
+`14.16` / `error` / Execution confirmed
 
 Clockvars can be written only by synchronous drive syntax; continuous and procedural assign/force writes are illegal.
 
@@ -38267,7 +38330,7 @@ Normative role: `definition`.
 
 ### SV2023-15.4.1-EXTRACT-NEGATIVE-BOUND-ILLEGAL
 
-`15.4.1` / `error` / Test mapped; execution unconfirmed
+`15.4.1` / `error` / Execution confirmed
 
 A negative mailbox bound is illegal with potentially indeterminate behavior; a warning is optional, so tests cannot require one defined negative-capacity queue.
 
@@ -40246,7 +40309,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.7-EXTRACT-RANGE-ORDER
 
-`16.7` / `error` / Test mapped; execution unconfirmed
+`16.7` / `error` / Execution confirmed
 
 For two explicit delay range bounds the upper bound shall be at least the lower bound.
 
@@ -40502,7 +40565,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.8.1-EXTRACT-DATA-CAST
 
-`16.8.1` / `error` / Test mapped; execution unconfirmed
+`16.8.1` / `error` / Execution confirmed
 
 Other typed formals require a cast-compatible self-determined actual type; non-lvalue actuals are cast to the formal type before substitution.
 
@@ -40972,7 +41035,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.9.2-EXTRACT-COUNT-ORDER
 
-`16.9.2` / `error` / Test mapped; execution unconfirmed
+`16.9.2` / `error` / Execution confirmed
 
 A constant repetition upper bound shall be greater than or equal to its constant lower bound.
 
@@ -42455,7 +42518,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.12-EXTRACT-NO-NESTED-DISABLE
 
-`16.12` / `error` / Test mapped; execution unconfirmed
+`16.12` / `error` / Execution confirmed
 
 disable iff clauses shall not be nested, whether directly or through property instances.
 
@@ -43482,7 +43545,7 @@ Normative role: `definition`.
 
 ### SV2023-16.12.16-EXTRACT-DEFAULT-UNIQUE
 
-`16.12.16` / `error` / Test mapped; execution unconfirmed
+`16.12.16` / `error` / Execution confirmed
 
 Property case may omit default, but more than one default is illegal.
 
@@ -45387,7 +45450,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.15-EXTRACT-ONE-DEFAULT
 
-`16.15` / `error` / Test mapped; execution unconfirmed
+`16.15` / `error` / Execution confirmed
 
 More than one default disable iff in the same module/interface/program/generate declaration scope is an error.
 
@@ -45510,7 +45573,7 @@ Normative role: `mandatory`.
 
 ### SV2023-16.16-EXTRACT-NO-CLOCK-FALLBACK
 
-`16.16` / `error` / Test mapped; execution unconfirmed
+`16.16` / `error` / Execution confirmed
 
 With no explicit, default or context-inferred assertion clock, the maximal property shall be a sequence/property instance with a uniquely determined leading clock event.
 
@@ -45911,7 +45974,7 @@ Normative role: `permission`.
 
 ### SV2023-17.1-EXTRACT-NO-NETS
 
-`17.1` / `error` / Test mapped; execution unconfirmed
+`17.1` / `error` / Execution confirmed
 
 Nets shall not be declared or assigned in checker bodies.
 
@@ -46019,7 +46082,7 @@ Normative role: `mandatory`.
 
 ### SV2023-17.2-EXTRACT-INPUT-READONLY
 
-`17.2` / `error` / Test mapped; execution unconfirmed
+`17.2` / `error` / Execution confirmed
 
 Checker input formals shall not be modified by the checker.
 
@@ -46237,7 +46300,7 @@ Normative role: `mandatory`.
 
 ### SV2023-17.3-EXTRACT-ONE-WILDCARD
 
-`17.3` / `error` / Test mapped; execution unconfirmed
+`17.3` / `error` / Execution confirmed
 
 The .* token pair shall appear at most once in checker port connections.
 
@@ -46468,7 +46531,7 @@ Normative role: `permission`.
 
 ### SV2023-17.7-EXTRACT-CHECKER-STATIC-NO-NETS
 
-`17.7` / `error` / Test mapped; execution unconfirmed
+`17.7` / `error` / Execution confirmed
 
 Checker-body variables have static lifetime; defining nets in checker bodies is illegal.
 
@@ -46869,7 +46932,7 @@ Normative role: `mandatory`.
 
 ### SV2023-17.8-EXTRACT-NO-FREE-FUNCTION-LOCALS
 
-`17.8` / `error` / Test mapped; execution unconfirmed
+`17.8` / `error` / Execution confirmed
 
 The formal arguments and internal variables of a function used in a checker shall not be declared as free variables, so declaring one with rand is an error.
 
@@ -47260,7 +47323,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.4-EXTRACT-UNPACKED-STRUCT
 
-`18.4` / `error` / Test mapped; execution unconfirmed
+`18.4` / `error` / Execution confirmed
 
 An unpacked structure may be rand with its random members solved concurrently; members may have rand/randc in their type declaration, but an unpacked structure shall not be randc.
 
@@ -47406,7 +47469,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5-EXTRACT-NO-RANDC-ORDER
 
-`18.5` / `error` / Test mapped; execution unconfirmed
+`18.5` / `error` / Execution confirmed
 
 randc variables shall not occur in solve-before ordering constraints.
 
@@ -47466,7 +47529,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5-EXTRACT-UNIQUE-BLOCK-NAME
 
-`18.5` / `error` / Test mapped; execution unconfirmed
+`18.5` / `error` / Execution confirmed
 
 Constraint blocks are class members and their names shall be unique within a class.
 
@@ -47478,7 +47541,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.1-EXTRACT-EXTERN-REQUIRED
 
-`18.5.1` / `error` / Test mapped; execution unconfirmed
+`18.5.1` / `error` / Execution confirmed
 
 An explicit extern constraint prototype without a corresponding external block is an error.
 
@@ -47588,7 +47651,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.2-EXTRACT-INITIAL-EXTENDS-EXCLUSIVE
 
-`18.5.2` / `error` / Test mapped; execution unconfirmed
+`18.5.2` / `error` / Execution confirmed
 
 initial and extends constraint specifiers are mutually exclusive.
 
@@ -47637,7 +47700,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.2-EXTRACT-PURE-CONSTRAINT
 
-`18.5.2` / `error` / Test mapped; execution unconfirmed
+`18.5.2` / `error` / Execution confirmed
 
 Only abstract classes may declare pure constraints, and concrete derived classes shall implement every inherited pure constraint.
 
@@ -47788,7 +47851,7 @@ Normative role: `definition`.
 
 ### SV2023-18.5.3-EXTRACT-NO-DIST-RANDC
 
-`18.5.3` / `error` / Test mapped; execution unconfirmed
+`18.5.3` / `error` / Execution confirmed
 
 dist shall not be applied to randc variables.
 
@@ -48105,7 +48168,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.7.1-EXTRACT-NO-IMPLICIT-CALL
 
-`18.5.7.1` / `error` / Test mapped; execution unconfirmed
+`18.5.7.1` / `error` / Execution confirmed
 
 A foreach constraint array identifier shall not include a function call as an implicit variable declaration under 13.4.1.
 
@@ -48462,7 +48525,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.11-EXTRACT-UNSPECIFIED-FUNCTION-CALLS
 
-`18.5.11` / `normal` / Test mapped; execution unconfirmed
+`18.5.11` / `normal` / Execution confirmed
 
 Functions in active constraints are called at least once but an unspecified number of times and in unspecified order.
 
@@ -49368,7 +49431,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.6.3-EXTRACT-CALLBACK-NONBLOCKING
 
-`18.6.3` / `error` / Test mapped; execution unconfirmed
+`18.6.3` / `error` / Execution confirmed
 
 pre_randomize/post_randomize are functions and shall not block.
 
@@ -49406,7 +49469,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.6.3-EXTRACT-NO-RANDOMIZE-OVERRIDE
 
-`18.6.3` / `error` / Test mapped; execution unconfirmed
+`18.6.3` / `error` / Execution confirmed
 
 The built-in randomize method shall not be overridden.
 
@@ -49661,7 +49724,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.8-EXTRACT-INVALID-MODE-VARIABLE
 
-`18.8` / `error` / Test mapped; execution unconfirmed
+`18.8` / `error` / Execution confirmed
 
 A nonexistent variable or one not declared rand/randc in the class hierarchy causes a compile error.
 
@@ -49711,7 +49774,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.8-EXTRACT-NO-MODE-OVERRIDE
 
-`18.8` / `error` / Test mapped; execution unconfirmed
+`18.8` / `error` / Execution confirmed
 
 The built-in rand_mode method cannot be overridden.
 
@@ -49843,7 +49906,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.9-EXTRACT-GETTER-NAME-REQUIRED
 
-`18.9` / `error` / Test mapped; execution unconfirmed
+`18.9` / `error` / Execution confirmed
 
 Omitting the constraint name is allowed only when constraint_mode() is called as a void function, so a call without an argument that names no constraint block is an error.
 
@@ -49855,7 +49918,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.9-EXTRACT-INVALID-CONSTRAINT-MODE
 
-`18.9` / `error` / Test mapped; execution unconfirmed
+`18.9` / `error` / Execution confirmed
 
 Naming a nonexistent constraint in the class hierarchy causes a compile error.
 
@@ -49867,7 +49930,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.9-EXTRACT-NO-CONSTRAINT-MODE-OVERRIDE
 
-`18.9` / `error` / Test mapped; execution unconfirmed
+`18.9` / `error` / Execution confirmed
 
 The built-in constraint_mode method cannot be overridden.
 
@@ -49916,7 +49979,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.11-EXTRACT-PROPERTY-NAMES-ONLY
 
-`18.11` / `error` / Test mapped; execution unconfirmed
+`18.11` / `error` / Execution confirmed
 
 Class randomize arguments resolve in the object class and shall be property names, not expressions; local members require caller access from their declaring class scope.
 
@@ -50453,7 +50516,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.17-EXTRACT-NO-HIERARCHICAL-CODE-VARIABLE
 
-`18.17` / `error` / Test mapped; execution unconfirmed
+`18.17` / `error` / Execution confirmed
 
 Hierarchical references to variables declared within randsequence code blocks are not allowed.
 
@@ -50599,7 +50662,7 @@ Normative role: `definition`.
 
 ### SV2023-18.17.3-EXTRACT-CASE-UNIQUE-DEFAULT
 
-`18.17.3` / `error` / Test mapped; execution unconfirmed
+`18.17.3` / `error` / Execution confirmed
 
 More than one default in a production case is illegal.
 
@@ -50960,7 +51023,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.3-EXTRACT-READONLY-ARGS
 
-`19.3` / `error` / Test mapped; execution unconfirmed
+`19.3` / `error` / Execution confirmed
 
 Covergroup constructor formals shall not be output/inout; ref is read-only as const ref and no formal may be accessed by hierarchical name.
 
@@ -51217,7 +51280,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5-EXTRACT-GROUP-FUNCTION-ARGS
 
-`19.5` / `error` / Test mapped; execution unconfirmed
+`19.5` / `error` / Execution confirmed
 
 A function called in a covergroup_expression shall not have output, inout or non-const ref formal arguments; such a call is an error.
 
@@ -51631,7 +51694,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5.1.1-EXTRACT-WITH-SIDE-EFFECTS
 
-`19.5.1.1` / `normal` / Test mapped; execution unconfirmed
+`19.5.1.1` / `normal` / Execution confirmed
 
 Side effects in a bin with expression make results unpredictable.
 
@@ -51827,7 +51890,7 @@ Normative role: `definition`.
 
 ### SV2023-19.5.3-EXTRACT-AUTO-IMPLEMENTATION-LIMIT
 
-`19.5.3` / `normal` / Test mapped; execution unconfirmed
+`19.5.3` / `normal` / Execution confirmed
 
 Implementations may limit the number of automatic bins.
 
@@ -52204,7 +52267,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.6-EXTRACT-CROSS-ITEMS
 
-`19.6` / `error` / Test mapped; execution unconfirmed
+`19.6` / `error` / Execution confirmed
 
 A cross has at least two items; an integral variable creates an implicit coverpoint, expressions need explicit coverpoints first, and real variables must be wrapped in explicit real coverpoints.
 
@@ -52264,7 +52327,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.6-EXTRACT-WITH-INTEGRAL-RESULT
 
-`19.6` / `error` / Test mapped; execution unconfirmed
+`19.6` / `error` / Execution confirmed
 
 The result of the with_covergroup_expression of a cross bin shall be assignment compatible with an integral type; a with clause whose expression has another type is an error.
 
@@ -52384,7 +52447,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.6.1.2-EXTRACT-CROSS-WITH-SIDE-EFFECTS
 
-`19.6.1.2` / `normal` / Test mapped; execution unconfirmed
+`19.6.1.2` / `normal` / Execution confirmed
 
 Side effects in cross with expressions make results unpredictable.
 
@@ -53592,7 +53655,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.8-EXTRACT-INSTANCE-NAME-GROUP-ONLY
 
-`19.8` / `error` / Test mapped; execution unconfirmed
+`19.8` / `error` / Execution confirmed
 
 Table 19-5 provides set_inst_name for a covergroup and not for a coverpoint or a cross, so calling it on a coverpoint or a cross is an error.
 
@@ -53701,7 +53764,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.8.1-EXTRACT-SAMPLE-SHARED-NAMESPACE
 
-`19.8.1` / `error` / Test mapped; execution unconfirmed
+`19.8.1` / `error` / Execution confirmed
 
 Constructor and custom sample formals share one lexical scope and shall not have duplicate names.
 
@@ -58108,7 +58171,7 @@ Normative role: `mandatory`.
 
 ### SV2023-21.2.1-EXTRACT-FORMAT-ARGUMENT
 
-`21.2.1` / `error` / Test mapped; execution unconfirmed
+`21.2.1` / `error` / Execution confirmed
 
 Every literal percent format except %m/%l/%% requires a corresponding following expression argument.
 
@@ -58325,7 +58388,7 @@ Normative role: `definition`.
 
 ### SV2023-21.2.1.1-EXTRACT-FORMAT-VALIDITY
 
-`21.2.1.1` / `error` / Test mapped; execution unconfirmed
+`21.2.1.1` / `error` / Execution confirmed
 
 An undefined format specifier in a string literal argument of a display or write task is an error.
 
@@ -62711,7 +62774,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.2-EXTRACT-DIRECTIVE-ONE-LINE
 
-`22.2` / `error` / Test mapped; execution unconfirmed
+`22.2` / `error` / Execution confirmed
 
 Unless specifically multiline, a compiler directive shall occupy one line.
 
@@ -63174,7 +63237,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.5.1-EXTRACT-MACRO-NO-SPLIT
 
-`22.5.1` / `error` / Test mapped; execution unconfirmed
+`22.5.1` / `error` / Execution confirmed
 
 Macro replacement text shall not split comments, numbers, string literals, identifiers, keywords or operators across lexical tokens.
 
@@ -63210,7 +63273,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.5.1-EXTRACT-MACRO-RECURSION
 
-`22.5.1` / `error` / Test mapped; execution unconfirmed
+`22.5.1` / `error` / Execution confirmed
 
 It is an error for a macro to expand, directly or through other macros, to text that contains another use of itself.
 
@@ -63312,7 +63375,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.5.2-EXTRACT-UNDEFINE-WARNING
 
-`22.5.2` / `normal` / Test mapped; execution unconfirmed
+`22.5.2` / `normal` / Execution confirmed
 
 Undefining a macro not previously defined may issue a warning.
 
@@ -63772,7 +63835,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.12-EXTRACT-LINE-PRODUCTION-OPTIONAL
 
-`22.12` / `normal` / Test mapped; execution unconfirmed
+`22.12` / `normal` / Execution confirmed
 
 Tools need not emit line directives; manually supplied directives are permitted.
 
@@ -63844,7 +63907,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.14-EXTRACT-KEYWORD-CUSTOM
 
-`22.14` / `error` / Test mapped; execution unconfirmed
+`22.14` / `error` / Execution confirmed
 
 Custom version specifiers are permitted, but an unrecognized specifier is an error.
 
@@ -63856,7 +63919,7 @@ Normative role: `mandatory`.
 
 ### SV2023-22.14-EXTRACT-KEYWORD-DEFAULT
 
-`22.14` / `normal` / Test mapped; execution unconfirmed
+`22.14` / `normal` / Execution confirmed
 
 Without begin_keywords, the implementation-dependent default keyword set applies; implementations may supply other mechanisms for selecting defaults.
 
@@ -68889,7 +68952,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.3.2-EXTRACT-ONE-WILDCARD
 
-`23.3.2` / `error` / Test mapped; execution unconfirmed
+`23.3.2` / `error` / Execution confirmed
 
 A port-connection list shall contain at most one wildcard token pair.
 
@@ -69093,7 +69156,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.3.2.4-EXTRACT-WILDCARD-POSITION
 
-`23.3.2.4` / `error` / Test mapped; execution unconfirmed
+`23.3.2.4` / `error` / Execution confirmed
 
 Wildcard may appear anywhere among named connections but at most once.
 
@@ -69156,7 +69219,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.3.3.1-EXTRACT-PORT-COERCION
 
-`23.3.3.1` / `normal` / Test mapped; execution unconfirmed
+`23.3.3.1` / `normal` / Execution confirmed
 
 An input/output used in another direction may be coerced to inout; absent coercion the implementation shall issue a warning.
 
@@ -69194,7 +69257,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.3.3.2-EXTRACT-VARIABLE-INPUT
 
-`23.3.3.2` / `error` / Test mapped; execution unconfirmed
+`23.3.3.2` / `error` / Execution confirmed
 
 A variable input accepts any compatible expression through an implied continuous assignment; assigning the declared input variable is illegal and an unconnected input has its type default initial value.
 
@@ -69231,7 +69294,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.3.3.2-EXTRACT-VARIABLE-REF
 
-`23.3.3.2` / `error` / Test mapped; execution unconfirmed
+`23.3.3.2` / `error` / Execution confirmed
 
 Ref requires an equivalent-type connected variable and treats accesses as hierarchical references; it cannot be unconnected.
 
@@ -69341,7 +69404,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.3.3.5-EXTRACT-INSTANCE-UNPACKED-DISTRIBUTION
 
-`23.3.3.5` / `error` / Test mapped; execution unconfirmed
+`23.3.3.5` / `error` / Execution confirmed
 
 Otherwise, an unpacked connection outermost dimensions shall exactly match the instance-array sizes and map left-to-left/right-to-right; mismatches are errors.
 
@@ -71079,7 +71142,7 @@ Normative role: `mandatory`.
 
 ### SV2023-23.10.3-EXTRACT-PARAMETER-TYPE-DEPENDENCE
 
-`23.10.3` / `error` / Test mapped; execution unconfirmed
+`23.10.3` / `error` / Execution confirmed
 
 Parameters may depend on other value/type parameters through types; changing those types recomputes dependent values, and an illegal resulting assignment fails elaboration.
 
@@ -71894,7 +71957,7 @@ Normative role: `mandatory`.
 
 ### SV2023-25.3.3-EXTRACT-GENERIC-ANSI-ONLY
 
-`25.3.3` / `error` / Test mapped; execution unconfirmed
+`25.3.3` / `error` / Execution confirmed
 
 Generic interface references require ANSI port-declaration syntax; non-ANSI is illegal.
 
@@ -72065,7 +72128,7 @@ Normative role: `mandatory`.
 
 ### SV2023-25.5.5-EXTRACT-MODPORT-CLOCKING-LOCAL
 
-`25.5.5` / `error` / Test mapped; execution unconfirmed
+`25.5.5` / `error` / Execution confirmed
 
 A modport clocking block must be declared by that same interface.
 
@@ -72269,7 +72332,7 @@ Normative role: `mandatory`.
 
 ### SV2023-25.9-EXTRACT-VARIABLE-DECLARATION-FOOTNOTE
 
-`25.9` / `error` / Test mapped; execution unconfirmed
+`25.9` / `error` / Execution confirmed
 
 A nonprocedural data declaration cannot use automatic, and omission of explicit data type requires var.
 
@@ -72282,7 +72345,7 @@ Normative role: `mandatory`.
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-ASSIGNMENT
 
-`25.9` / `error` / Test mapped; execution unconfirmed
+`25.9` / `error` / Execution confirmed
 
 Direct virtual-interface assignment permits same-type virtual interfaces, same-type actual instances or null, subject to the explicitly permitted modport narrowing.
 
@@ -72412,7 +72475,7 @@ Normative role: `mandatory`.
 
 ### SV2023-25.9-EXTRACT-VIRTUAL-PARAMETER-TYPE
 
-`25.9` / `error` / Test mapped; execution unconfirmed
+`25.9` / `error` / Execution confirmed
 
 Interface/virtual-interface type identity and assignment compatibility require matching actual parameter values/types, including defaults; a selected modport is part of the type.
 
@@ -72479,7 +72542,7 @@ Normative role: `mandatory`.
 
 ### SV2023-25.9.2-EXTRACT-VIRTUAL-CLOCKING-SCOPE-TEXT
 
-`25.9.2` / `error` / Test mapped; execution unconfirmed
+`25.9.2` / `error` / Execution confirmed
 
 When a virtual interface type selects no modport, its clocking blocks are referenced directly by dot notation. When the type selects a modport, a clocking block is reachable through that virtual interface only if the selected modport includes the clocking block (modport ... (clocking cb), 25.5.5). An interface that declares modports but whose virtual interface type selects none remains directly accessible.
 
@@ -72633,7 +72696,7 @@ Normative role: `mandatory`.
 
 ### SV2023-26.3-EXTRACT-IMPORT-NO-REEXPORT-PATH
 
-`26.3` / `error` / Test mapped; execution unconfirmed
+`26.3` / `error` / Execution confirmed
 
 Import makes the original declaration locally visible without copying it; it cannot be accessed externally by hierarchy or interface-port reference through the importing scope.
 
@@ -73155,7 +73218,7 @@ Normative role: `mandatory`.
 
 ### SV2023-27.3-EXTRACT-GENERATE-REGION-CONTAINER-TEXT
 
-`27.3` / `error` / Test mapped; execution unconfirmed
+`27.3` / `error` / Execution confirmed
 
 An explicit generate region (generate ... endgenerate) may occur only directly as an item of a module, interface, program, or checker body, the containers whose item grammars list generate_region; it cannot be placed in any other context, such as a package body or inside a generate block.
 
@@ -78542,7 +78605,7 @@ Normative role: `mandatory`.
 
 ### SV2023-29.3.2-EXTRACT-UDP-REG-REQUIREMENT
 
-`29.3.2` / `error` / Test mapped; execution unconfirmed
+`29.3.2` / `error` / Execution confirmed
 
 Sequential outputs require reg, separately with non-ANSI syntax or inline; combinational UDPs cannot declare reg.
 
@@ -78871,7 +78934,7 @@ Normative role: `mandatory`.
 
 ### SV2023-29.6-EXTRACT-UDP-ONE-EDGE
 
-`29.6` / `error` / Test mapped; execution unconfirmed
+`29.6` / `error` / Execution confirmed
 
 A sequential table entry can specify a parenthesized or symbolic transition on at most one input.
 
@@ -78907,7 +78970,7 @@ Normative role: `permission`.
 
 ### SV2023-29.7-EXTRACT-UDP-INITIAL-TARGET
 
-`29.7` / `error` / Test mapped; execution unconfirmed
+`29.7` / `error` / Execution confirmed
 
 A UDP initial assignment targets the reg named by its output port; module initial assignments are not restricted to an output identifier.
 
@@ -84563,7 +84626,7 @@ Normative role: `definition`.
 
 ### SV2023-32.9-EXTRACT-SDF-ANNOTATE-SYNTAX
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / Execution confirmed
 
 Sdf_annotate reads timing data for a design region and accepts filename followed by optional instance, config file, log file, min/typ/max selection, scale factors and scale type.
 
@@ -84575,7 +84638,7 @@ Normative role: `definition`.
 
 ### SV2023-32.9-EXTRACT-SDF-CONFIG-FILE
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / Execution confirmed
 
 Optional config-file character string selects detailed annotation configuration.
 
@@ -84635,7 +84698,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-FACTORS
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / Execution confirmed
 
 The scale-factor character string supplies minimum/typical/maximum multipliers, defaults to 1.0:1.0:1.0 and overrides configuration SCALE_FACTORS.
 
@@ -84649,7 +84712,7 @@ Normative role: `mandatory`.
 
 ### SV2023-32.9-EXTRACT-SDF-SCALE-TYPE
 
-`32.9` / `normal` / Test mapped; execution unconfirmed
+`32.9` / `normal` / Execution confirmed
 
 The optional scale-type string chooses the base triple members for scaling and overrides configuration SCALE_TYPE.
 
@@ -84772,7 +84835,7 @@ Normative role: `mandatory`.
 
 ### SV2023-33.3.1-EXTRACT-PATH-CURRENT
 
-`33.3.1` / `normal` / Test mapped; execution unconfirmed
+`33.3.1` / `normal` / Execution confirmed
 
 Library path token . denotes directory containing the current map.
 
@@ -84808,7 +84871,7 @@ Normative role: `definition`.
 
 ### SV2023-33.3.1-EXTRACT-PATH-ONE
 
-`33.3.1` / `normal` / Test mapped; execution unconfirmed
+`33.3.1` / `normal` / Execution confirmed
 
 Library path token ? denotes one character.
 
@@ -84820,7 +84883,7 @@ Normative role: `definition`.
 
 ### SV2023-33.3.1-EXTRACT-PATH-PARENT
 
-`33.3.1` / `normal` / Test mapped; execution unconfirmed
+`33.3.1` / `normal` / Execution confirmed
 
 Library path token .. denotes parent directory.
 
@@ -84845,7 +84908,7 @@ Unresolved interpretation: `kirimasim-tests#144` (mapping approval and section c
 
 ### SV2023-33.3.1.1-EXTRACT-MAP-CELLS-AVAILABLE
 
-`33.3.1.1` / `normal` / Test mapped; execution unconfirmed
+`33.3.1.1` / `normal` / Execution confirmed
 
 Uniquely mapped source cells become available for binding; an optional tool override may explicitly choose a library.
 
@@ -84869,7 +84932,7 @@ Normative role: `mandatory`.
 
 ### SV2023-33.3.1.1-EXTRACT-PATH-SPEC-PRIORITY
 
-`33.3.1.1` / `normal` / Test mapped; execution unconfirmed
+`33.3.1.1` / `normal` / Execution confirmed
 
 Potential path matches prefer explicit terminal filename, then wildcard filename, then directory specification.
 
@@ -84920,7 +84983,7 @@ Normative role: `mandatory`.
 
 ### SV2023-33.3.3-EXTRACT-SOURCE-CELL-MAPPING
 
-`33.3.3` / `normal` / Test mapped; execution unconfirmed
+`33.3.3` / `normal` / Execution confirmed
 
 Each parsed cell maps by its source filename against path specifications in every selected map file.
 
@@ -88251,7 +88314,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.2.2.1-EXTRACT-REPRESENTATION
 
-`35.2.2.1` / `normal` / Test mapped; execution unconfirmed
+`35.2.2.1` / `normal` / Execution confirmed
 
 DPI imposes no additional internal SV representation constraints; packed two/four-state array and structure layout is implementation/platform dependent.
 
@@ -88384,7 +88447,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.4-EXTRACT-MULTIPLE-EXPORTS
 
-`35.4` / `error` / Test mapped; execution unconfirmed
+`35.4` / `error` / Execution confirmed
 
 Multiple exports with one explicit/implicit c_identifier are permitted only in different scopes with equivalent type signatures; the same scope cannot repeat that c_identifier.
 
@@ -88435,7 +88498,7 @@ Normative role: `definition`.
 
 ### SV2023-35.5.1-EXTRACT-FOREIGN-PRECONDITIONS
 
-`35.5.1` / `normal` / Test mapped; execution unconfirmed
+`35.5.1` / `normal` / Execution confirmed
 
 Foreign code must obey shared and pure/context-specific semantic restrictions; compilers need not verify them, and violating them yields unpredictable call effects.
 
@@ -88483,7 +88546,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.1.2-EXTRACT-OUTPUT-INITIAL
 
-`35.5.1.2` / `normal` / Test mapped; execution unconfirmed
+`35.5.1.2` / `normal` / Execution confirmed
 
 Imported-function output formals have undetermined implementation-dependent initial values; foreign code must not depend on an initial value.
 
@@ -88594,7 +88657,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-EXTERNAL-IO
 
-`35.5.2` / `normal` / Test mapped; execution unconfirmed
+`35.5.2` / `normal` / Execution confirmed
 
 A pure function must not directly or indirectly read/write environment, OS/program/process objects, shared memory, sockets or other external state.
 
@@ -88606,7 +88669,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-FILES
 
-`35.5.2` / `normal` / Test mapped; execution unconfirmed
+`35.5.2` / `normal` / Execution confirmed
 
 A pure function must not directly or indirectly perform file operations.
 
@@ -88618,7 +88681,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-PERSISTENT
 
-`35.5.2` / `normal` / Test mapped; execution unconfirmed
+`35.5.2` / `normal` / Execution confirmed
 
 A pure function must not access persistent global/static data.
 
@@ -88630,7 +88693,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.2-EXTRACT-PURE-OPTIMIZATION
 
-`35.5.2` / `normal` / Test mapped; execution unconfirmed
+`35.5.2` / `normal` / Execution confirmed
 
 A simulator may eliminate unneeded pure calls or reuse prior results for identical input values.
 
@@ -88704,7 +88767,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.3-EXTRACT-CHAIN-UNWIND
 
-`35.5.3` / `normal` / Test mapped; execution unconfirmed
+`35.5.3` / `normal` / Execution confirmed
 
 Circumventing ordinary return/unwinding across an export call, such as by setjmp/longjmp, has undefined results.
 
@@ -88801,7 +88864,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.3-EXTRACT-OTHER-INTERFACE-ENABLE
 
-`35.5.3` / `normal` / Test mapped; execution unconfirmed
+`35.5.3` / `normal` / Execution confirmed
 
 context does not enable other simulator interfaces automatically: their implementation-defined enabling mechanism must still be used, and users supply/manage required handles and environment.
 
@@ -88813,7 +88876,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.3-EXTRACT-OTHER-INTERFACE-SCOPE
 
-`35.5.3` / `normal` / Test mapped; execution unconfirmed
+`35.5.3` / `normal` / Execution confirmed
 
 Scope APIs/export calls from non-DPI foreign interfaces require scope setup and have simulator-defined behavior outside the DPI specification.
 
@@ -88837,7 +88900,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.4-EXTRACT-ARRAY-FORMAL-NAME
 
-`35.5.4` / `error` / Test mapped; execution unconfirmed
+`35.5.4` / `error` / Execution confirmed
 
 In an import declaration, a formal argument name is required to separate the packed and the unpacked dimensions of an array formal, so an unnamed formal with an unpacked dimension after its data type is an error.
 
@@ -88933,7 +88996,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.4-EXTRACT-LINKAGE-NAME-ERROR
 
-`35.5.4` / `error` / Test mapped; execution unconfirmed
+`35.5.4` / `error` / Execution confirmed
 
 Explicit c_identifier or default SV name must obey C identifier syntax; invalid explicit or indirect linkage names cause an error.
 
@@ -88946,7 +89009,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.5.4-EXTRACT-LOCAL-IMPORT-UNIQUE
 
-`35.5.4` / `error` / Test mapped; execution unconfirmed
+`35.5.4` / `error` / Execution confirmed
 
 Multiple imported definitions of the same SV subroutine name in one scope are forbidden.
 
@@ -89368,7 +89431,7 @@ Normative role: `implementation_defined`.
 
 ### SV2023-35.5.6-EXTRACT-UNPACKED-STRUCT-LAYOUT
 
-`35.5.6` / `normal` / Test mapped; execution unconfirmed
+`35.5.6` / `normal` / Execution confirmed
 
 Unpacked struct packing is implementation-dependent, normally C-compatible; SV does not fix packed struct/array memory representations.
 
@@ -89612,7 +89675,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.7-EXTRACT-EXPORT-SCOPE
 
-`35.7` / `error` / Test mapped; execution unconfirmed
+`35.7` / `error` / Execution confirmed
 
 A foreign-callable SV function requires one export declaration in its definition scope; multiple exports of it in that scope are forbidden.
 
@@ -89649,7 +89712,7 @@ Normative role: `mandatory`.
 
 ### SV2023-35.7-EXTRACT-NO-CLASS-EXPORT
 
-`35.7` / `error` / Test mapped; execution unconfirmed
+`35.7` / `error` / Execution confirmed
 
 Class member functions cannot be exported; other SV functions may be exported subject to the other constraints.
 
@@ -90961,7 +91024,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-1995
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1364-1995 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is not applicable or absent, per Table 36-10.
 
@@ -90973,7 +91036,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-2001
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1364-2001 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is not applicable or absent, per Table 36-10.
 
@@ -90985,7 +91048,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1364-2005 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is not applicable or absent, per Table 36-10.
 
@@ -91033,7 +91096,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-1995
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1364-1995 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is not applicable or absent, per Table 36-10.
 
@@ -91045,7 +91108,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-2001
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1364-2001 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is not applicable or absent, per Table 36-10.
 
@@ -91057,7 +91120,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1364-2005 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is not applicable or absent, per Table 36-10.
 
@@ -91796,7 +91859,7 @@ Normative role: `mandatory`.
 
 ### SV2023-36.12.3-EXTRACT-UNSUPPORTED-CONSTRUCTS
 
-`36.12.3` / `normal` / Test mapped; execution unconfirmed
+`36.12.3` / `normal` / Execution confirmed
 
 Compatibility-mode behavior on unsupported design constructs is undefined; consistency checking extent is implementation discretion.
 
@@ -91808,7 +91871,7 @@ Normative role: `implementation_defined`.
 
 ### SV2023-36.12.3-EXTRACT-UPGRADE-RECOMMENDED
 
-`36.12.3` / `normal` / Test mapped; execution unconfirmed
+`36.12.3` / `normal` / Execution confirmed
 
 Use compatibility modes as a temporary measure and update applications to the latest VPI version; older modes may be phased out.
 
@@ -91820,7 +91883,7 @@ Normative role: `recommendation`.
 
 ### SV2023-36.12.3-EXTRACT-VERIFY-MODE-SCOPE
 
-`36.12.3` / `normal` / Test mapped; execution unconfirmed
+`36.12.3` / `normal` / Execution confirmed
 
 Users/providers should verify the target design/partition has no constructs unsupported by the selected VPI compatibility mode.
 
@@ -116108,7 +116171,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.36.1-EXTRACT-EVENT-CBSTARTOFTHREAD
 
-`38.36.1` / `normal` / Test mapped; execution unconfirmed
+`38.36.1` / `normal` / Execution confirmed
 
 cbStartOfThread invokes the registered callback when a thread is created.
 
@@ -118404,7 +118467,7 @@ Normative role: `mandatory`.
 
 ### SV2023-40.2.1-EXTRACT-REQUIRED-FSM-TRANSITION
 
-`40.2.1` / `normal` / Test mapped; execution unconfirmed
+`40.2.1` / `normal` / Execution confirmed
 
 The coverage API must support FSM transition coverage at minimum.
 
@@ -129308,7 +129371,7 @@ Normative role: `mandatory`.
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-32
 
-`A.10` / `normal` / Test mapped; execution unconfirmed
+`A.10` / `normal` / Execution confirmed
 
 The set_covergroup_expression at footnote 32 must satisfy the restrictions of 19.5.1.2.
 
@@ -132670,7 +132733,7 @@ Normative role: `definition`.
 
 ### SV2023-C.2.3-EXTRACT-TRIGGERED
 
-`C.2.3` / `normal` / Test mapped; execution unconfirmed
+`C.2.3` / `normal` / Execution confirmed
 
 triggered is permitted in sequence expressions; the former ended method is removed from current standard syntax.
 
@@ -132730,7 +132793,7 @@ Normative role: `recommendation`.
 
 ### SV2023-C.4.1-EXTRACT-MULTIPLE-UNDEFINED
 
-`C.4.1` / `normal` / Test mapped; execution unconfirmed
+`C.4.1` / `normal` / Execution confirmed
 
 Two defparams may target the same parameter with undefined results; do not assert a fixed winner.
 
@@ -136333,7 +136396,7 @@ Normative role: `definition`.
 
 ### SV2023-H.2-EXTRACT-BINARY
 
-`H.2` / `normal` / Test mapped; execution unconfirmed
+`H.2` / `normal` / Execution confirmed
 
 DPI object code compiled for a platform works without recompilation in any compliant SV implementation on that platform.
 
@@ -136454,7 +136517,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.4-EXTRACT-PORTABLE
 
-`H.4` / `normal` / Test mapped; execution unconfirmed
+`H.4` / `normal` / Execution confirmed
 
 DPI application object code compiled on a platform must work with every SV simulator on that platform.
 
@@ -136575,7 +136638,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.6.3-EXTRACT-INITIAL
 
-`H.6.3` / `normal` / Test mapped; execution unconfirmed
+`H.6.3` / `normal` / Execution confirmed
 
 Output formals have undetermined implementation-dependent initial values.
 
@@ -137437,7 +137500,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.9.2-EXTRACT-UNWIND
 
-`H.9.2` / `normal` / Test mapped; execution unconfirmed
+`H.9.2` / `normal` / Execution confirmed
 
 Context may be set/reset at SV/context-chain boundaries; bypassing normal export return with setjmp/longjmp yields undefined behavior.
 
@@ -137498,7 +137561,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.9.3-EXTRACT-KEY-ADVICE
 
-`H.9.3` / `normal` / Test mapped; execution unconfirmed
+`H.9.3` / `normal` / Execution confirmed
 
 Static symbol addresses are recommended as keys; arbitrary integer keys are unsafe.
 
@@ -137572,7 +137635,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.9.3-EXTRACT-UNIQUE-KEY
 
-`H.9.3` / `normal` / Test mapped; execution unconfirmed
+`H.9.3` / `normal` / Execution confirmed
 
 Users requiring unique storage must ensure key uniqueness across all C code including unrelated libraries.
 
@@ -137609,7 +137672,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.9.5-EXTRACT-HANDLE-TYPES
 
-`H.9.5` / `normal` / Test mapped; execution unconfirmed
+`H.9.5` / `normal` / Execution confirmed
 
 No generic DPI/VPI equivalence is defined; vpiHandle and svOpenArrayHandle are not interchangeable.
 
@@ -138764,7 +138827,7 @@ Normative role: `mandatory`.
 
 ### SV2023-H.14-EXTRACT-OPTIONAL
 
-`H.14` / `normal` / Test mapped; execution unconfirmed
+`H.14` / `normal` / Execution confirmed
 
 SV3.1a packed-data compatibility is deprecated and need not be implemented.
 
@@ -138776,7 +138839,7 @@ Normative role: `permission`.
 
 ### SV2023-H.14.1-EXTRACT-OPTIONAL-HEADER
 
-`H.14.1` / `normal` / Test mapped; execution unconfirmed
+`H.14.1` / `normal` / Execution confirmed
 
 IEEE implementation need not include deprecated prototypes/definitions; unsupported legacy application may fail to bind.
 
@@ -139964,7 +140027,7 @@ Normative role: `definition`.
 
 ### SV2023-I.3-EXTRACT-DEPRECATED
 
-`I.3` / `normal` / Test mapped; execution unconfirmed
+`I.3` / `normal` / Execution confirmed
 
 Delimited deprecated header portion is optional for IEEE implementations.
 
@@ -140602,7 +140665,7 @@ Normative role: `mandatory`.
 
 ### SV2023-I.3-EXTRACT-PROTOTYPES
 
-`I.3` / `normal` / Test mapped; execution unconfirmed
+`I.3` / `normal` / Execution confirmed
 
 Under DPI_PROTOTYPES guard XXTERN combines DPI_EXTERN/DPI_DLLISPEC and EETERN combines DPI_EXTERN/DPI_DLLESPEC.
 
@@ -140821,7 +140884,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.2-EXTRACT-SCOPE
 
-`J.2` / `normal` / Test mapped; execution unconfirmed
+`J.2` / `normal` / Execution confirmed
 
 Annex J inclusion rules apply to DPI-included code independent of source language, not VPI inclusion.
 
@@ -140873,7 +140936,7 @@ Normative role: `mandatory`.
 
 ### SV2023-J.4-EXTRACT-INTERFERENCE
 
-`J.4` / `normal` / Test mapped; execution unconfirmed
+`J.4` / `normal` / Execution confirmed
 
 Code provider avoids interference and ensures compatible dependencies/runtime,including conflicting versions/static initializers; application need load only objects referenced by SV or registration functions.
 
@@ -153513,7 +153576,7 @@ Normative role: `definition`.
 
 ### SV2023-M.2-EXTRACT-RESERVED
 
-`M.2` / `normal` / Test mapped; execution unconfirmed
+`M.2` / `normal` / Execution confirmed
 
 sv_vpi_user.h reserves 600..999, with 600..749 model extensions,750..779 coverage,800..899 future use; different identifier categories may share numbers.
 

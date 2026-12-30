@@ -37,6 +37,8 @@ python3 tools/interaction_coverage.py --model membership_container \
 
 12月18日に Verilator ランナーを修正したため、修正前の Verilator の証跡はクロス検証を含めて集計対象から外れます。[修正後の実行](results/fixture-review-20261218-verilator.json)はキュー、カバレッジ、DPI が対象です。[別シード](results/queue-20261218-verilator-seed73.json)でキューの3件を再実行しました。[kirimasim の実行](results/fixture-review-20261218-kirimasim-9559fb63.json)は C コードを伴わないテストが対象で、kirimasim のランナーを変えた後の12月19日に実行し直しました。[Icarus の記録](results/fixture-review-20261218-icarus.json)と [SDF の対照検査](../docs/sdf-annotation-grammar.md)も参照してください。
 
+12月30日の再実行では、[Icarus 13.0](results/mapped-20261230-icarus13.json) と [Verilator 5.052](results/unconfirmed-20261230-verilator5.052-seed1.json)・[5.054](results/unconfirmed-20261230-verilator5.054-seed1.json) を使いました。ファイル名の `unconfirmed` は再実行前に合格記録がなかった要求、`reproducible` は公開ツールでの確認を追加するための選択です。`spec-sample` は固定版の登録がないテストを別に実行した記録です。実行で一致しても、レビュー前に `:oracle:` は変更しません。各実行のテストは JSON の `tests` のキーを `tests/<キー>.sv` に戻すと特定できます。[実行条件と集計の変化](../docs/history.ja.md#2026-12-30)も参照してください。
+
 Nightlyは各シミュレータの開発版で実行し、`publish`が**その回の結果だけ**を使って `results`ブランチ直下の`behavior-coverage-summary.md`と関連JSON・履歴へ記録します。 Nightlyの`Match`割合はテスト出力の一致率であり、要求台帳に対する要求カバレッジ（テスト設計）・実行確認率とは別です。 対象コミット・版・実行範囲を確認してから結果を比較してください。
 
 Nightlyの開始予定は毎日04:23 JSTです。公開は全ジョブ終了後で、結果レポートの時刻はUTCです。 [日本時間への換算と更新状況の確認方法](../docs/nightly-results.md)を参照してください。

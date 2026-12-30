@@ -1,0 +1,329 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch10/test_assignment_like_continuous_and_procedural": {
+   "status": "pass",
+   "inputs_sha256": "770c5c4633019d8c7b8afd41f4d73199f690dc6edfc31d970516080c4b44f32d"
+  },
+  "ch10/test_assignment_like_parens_mintypmax_conditional": {
+   "status": "pass",
+   "inputs_sha256": "7c18cf03c1f36bde2d6712b0206475bd0ca6319570a60149e7cc785c132b1ad6"
+  },
+  "ch10/test_assignment_like_port_connections": {
+   "status": "pass",
+   "inputs_sha256": "84f19c5b15ea1896caf7b3fe1086ee4ffa5a992738057b5b7bf1f656d54b6626"
+  },
+  "ch10/test_assignment_like_subroutine_arguments": {
+   "status": "pass",
+   "inputs_sha256": "4216316a2b6e63cc225fc102881f3b3c310587acbae77a2806dfd16ef550dfe1"
+  },
+  "ch10/test_assignment_like_typed_parameters": {
+   "status": "pass",
+   "inputs_sha256": "9a6c52b5343993bb8e41cbf9320c843d59b636a358530c6a84437cd49483092c"
+  },
+  "ch10/test_procedural_lhs_forms_write_selected_parts": {
+   "status": "pass",
+   "inputs_sha256": "1def4719e3c0786e391ccb6e3b4d5393cb527811d62e4f67a1858030e86b527a"
+  },
+  "ch10/test_syntax_blocking_assignment_new_and_timed_forms": {
+   "status": "pass",
+   "inputs_sha256": "448522d5b57250d3ea223415b5dbdf5fcdf4491cc51558fbab58a694bede2292"
+  },
+  "ch11/test_class_handle_equality_base_on_left": {
+   "status": "pass",
+   "inputs_sha256": "54c8e953482c321b6f324dbf872284d842ea13d51f3ebdf4ee94f6fe9304b1a1"
+  },
+  "ch11/test_class_handle_equality_derived_on_left": {
+   "status": "pass",
+   "inputs_sha256": "71fe3eb28397c9cfdb2d062eb5de430f0b58fa89e1347a181e098dfcb13385e2"
+  },
+  "ch11/test_dist_integral_operand_kinds": {
+   "status": "pass",
+   "inputs_sha256": "e397e07517402a7d2de8d796a0298eda6886413af46a5e59425dd15c9700161c"
+  },
+  "ch11/test_let_substitution_preserves_actual_expression_and_result_precedence": {
+   "status": "pass",
+   "inputs_sha256": "20088ca98890ee380228e61f8877ec09961db82a09c371339264f30bccd7d919"
+  },
+  "ch11/test_operator_associativity_each_row": {
+   "status": "pass",
+   "inputs_sha256": "e23a681b8b7bb9bfba32bb36ebedc34f40202d8adc91bad6f447cf759d2fad8b"
+  },
+  "ch12/test_if_qualifiers_same_input_different_contracts": {
+   "status": "pass",
+   "inputs_sha256": "56c597d5aaee42224c9c7cd93fb6d7c73865367b524020c8297356d9cf14f398"
+  },
+  "ch13/test_function_declaration_lifetime_return_formal_forms": {
+   "status": "pass",
+   "inputs_sha256": "492a268e9a35f38085923da721e4f6b3a26a3bb92da3b57f4a134ca27ca74f3b"
+  },
+  "ch13/test_function_declaration_scoped_and_override_forms": {
+   "status": "pass",
+   "inputs_sha256": "e7effd45a23a36c1ac0573f63715cc0b05e6cc2a17b6181069846f3c18f6ad4a"
+  },
+  "ch13/test_function_formal_direction_default_and_inheritance": {
+   "status": "pass",
+   "inputs_sha256": "2474c2e67e62d85717de47b50f850c84fdf041414c43d260f2e51fb93ff608b2"
+  },
+  "ch13/test_function_return_type_handle_categories": {
+   "status": "pass",
+   "inputs_sha256": "e67ddfa653740036d98f42722e3003aa5ed951f608a01e59ee3897140104e7d3"
+  },
+  "ch13/test_function_return_type_value_categories": {
+   "status": "pass",
+   "inputs_sha256": "6c3b1054f321887b5c8674bf72b2e960e7429e59bd034a938d267318d2b04473"
+  },
+  "ch13/test_implicit_variable_from_each_call_category": {
+   "status": "pass",
+   "inputs_sha256": "da975252b18623a495829dc27b04df004322e56f1af97f73898bdc392f58b2d1"
+  },
+  "ch13/test_subroutine_call_scoped_attributed_and_randomize_forms": {
+   "status": "pass",
+   "inputs_sha256": "e9ef92889bd6c94a6eb9c2a30eba7c64e3904a4715ee5509bed32d8757d57742"
+  },
+  "ch13/test_task_formal_direction_default_and_inherited": {
+   "status": "pass",
+   "inputs_sha256": "7b09279f603910b4a8038a897de44b52cb292fe94b84a91cd1794ee88201f1de"
+  },
+  "ch15/test_bounded_mailboxes_complete_two_serial_round_trips": {
+   "status": "pass",
+   "inputs_sha256": "82b17b806c96b2510ddf59f6390b00d247330911923ab20069e02747fd89773d"
+  },
+  "ch15/test_event_array_index_changes_do_not_trigger": {
+   "status": "pass",
+   "inputs_sha256": "9a64000a9a2ff156f435774b4a77c5e0a4c46fb08e08d832ee90f26f34cd9ed4"
+  },
+  "ch15/test_semaphore_new_int_key_count_and_handle": {
+   "status": "pass",
+   "inputs_sha256": "678bef0f16139e419daf7fe3a436341c299bdc26664ea14244271ee1563207a1"
+  },
+  "ch15/test_semaphore_put_named_count_and_default_one": {
+   "status": "pass",
+   "inputs_sha256": "be1b2d6dfaec4a66ad76e9c45315b734896e9d005b68df93dd33cce3782aa569"
+  },
+  "ch18/test_constructor_seed_before_first_access": {
+   "status": "pass",
+   "inputs_sha256": "ab38119e11d90fbd568c21b990d136e9670409db4285c86126cab8f99182cf68"
+  },
+  "ch18/test_foreach_oob_constraints_need_guards": {
+   "status": "pass",
+   "inputs_sha256": "e705e4bde5e94ecfc49a388d2129f3794d0a53e67e34dd4b42e2689c1ad54e1b"
+  },
+  "ch18/test_inherited_randomize_hooks_call_defining_super_once": {
+   "status": "pass",
+   "inputs_sha256": "ed5429fa23041c78047143002ec5d86acc675b75f6bb12bc9f120b607032843f"
+  },
+  "ch18/test_product_constraint_zero_factor": {
+   "status": "pass",
+   "inputs_sha256": "cbd3f80f0fb2fe42adf0e8cb1c1d634d5c234d4ddac1392798d53456f750c815"
+  },
+  "ch18/test_rand_join_depth_one_nonterminals": {
+   "status": "pass",
+   "inputs_sha256": "fe5d662a4c01e78cb7c7334642c471a3d6ad62d2e627e88a5f988546b7c38bcc"
+  },
+  "ch18/test_std_randomize_int_return_type": {
+   "status": "pass",
+   "inputs_sha256": "c9e286e713cc08019d89153ef812795c26d00369099378a8849cc177c31349f0"
+  },
+  "ch19/test_cg_cross_matches_minimum_count": {
+   "status": "pass",
+   "inputs_sha256": "c845aabd182c00eb66ee717c1b73b4b2ed554f4ea3ceeb3f012adbd2c83f6a5b"
+  },
+  "ch20/test_typename_alias_of_specialized_class": {
+   "status": "pass",
+   "inputs_sha256": "cde6727980d708899f9e6f1ecf2572a89da83a832c85ed0ee92988b2b058d05e"
+  },
+  "ch20/test_typename_anonymous_type_names": {
+   "status": "pass",
+   "inputs_sha256": "258f2d93b448984da69e7e2c2d0f466dcc6a6459f0d98ffe36d44a84656a2383"
+  },
+  "ch20/test_typename_expression_not_evaluated": {
+   "status": "pass",
+   "inputs_sha256": "906d7e6e62627467492bc2a488b029238e605356d15c4e2b0e5146bba4f7b6f0"
+  },
+  "ch21/test_compact_pattern_formats_aggregate": {
+   "status": "pass",
+   "inputs_sha256": "324e9f9ce50e98750101212afa685df228a8ccda2b06af891d3de2ef73fab25c"
+  },
+  "ch21/test_file_binary_mode_matches_host_translation": {
+   "status": "pass",
+   "inputs_sha256": "ec32ced9143688103044fe3f830b7eb498a4d24f49b9cb943ef3fc7cbff346f7"
+  },
+  "ch21/test_format_field_width_override_and_zero": {
+   "status": "pass",
+   "inputs_sha256": "05d1ea7966ff505d564c85cc24062ca6709db9313e592f3ebeecc964c7b5731b"
+  },
+  "ch22/test_current_keyword_sets_nested_under_older_version": {
+   "status": "pass",
+   "inputs_sha256": "de604a3efa22c2d80be12e1f3d9f5089ebf2e9dcbbae539d59f7e12fb04e934c"
+  },
+  "ch22/test_macro_self_use_in_actual_and_default": {
+   "status": "pass",
+   "inputs_sha256": "95585c2c1189132acc38e0039913d0ddc2eafce61a07790cba083df248ee59ea"
+  },
+  "ch25/test_interface_variable_array_and_string_methods": {
+   "status": "pass",
+   "inputs_sha256": "88354297ff06286016c50d1ade0b6b75a97d366501e346af1cf11fb6a79e656b"
+  },
+  "ch25/test_interface_variable_methods_through_instance_names_and_ports": {
+   "status": "pass",
+   "inputs_sha256": "dee7f290654ba67e409d021abb30dd5ae4330a85550e8bdf864ea04964b3f45e"
+  },
+  "ch25/test_virtual_interface_clocking_read_after_forever_wait": {
+   "status": "pass",
+   "inputs_sha256": "c0715f19f0e3a67eb83dc108248d21eb65fe2c377c37b5ca9a8b878dfdf20e27"
+  },
+  "ch25/test_virtual_interface_subroutine_calls_reach_the_assigned_instance": {
+   "status": "pass",
+   "inputs_sha256": "5af56066ac8db9a7854e71634746c4863f39d4f32b3a1c73a2a52acdf7d277d3"
+  },
+  "ch25/test_virtual_modport_task_wait_selects_rebound_interface": {
+   "status": "pass",
+   "inputs_sha256": "656b698ad8f30e51fd1dc206d4956eddc838551ef37b3b4f465f1418972cba05"
+  },
+  "ch26/test_package_structures_with_dynamic_members_take_their_initializers": {
+   "status": "pass",
+   "inputs_sha256": "10bea014947b622a388eec39aba64c071856f51bef32228a390d887c364766fb"
+  },
+  "ch26/test_package_variable_initializers_of_containers_and_structures": {
+   "status": "pass",
+   "inputs_sha256": "3730da1b8eda655f31c08dfa2efe9869dcdd23d2efe9287e55745b749415da7c"
+  },
+  "ch3/test_config_binds_instances_through_library": {
+   "status": "pass",
+   "inputs_sha256": "ec570c1552669d367922976b5a460597d70bbb0ceedc2868a665930369c915e3"
+  },
+  "ch3/test_definitions_visible_from_other_file": {
+   "status": "pass",
+   "inputs_sha256": "0d99c14b108c7bcd1fd4084bc84cb31874f770aa5d731a71ecce4f76087dd981"
+  },
+  "ch3/test_step_is_global_time_precision": {
+   "status": "pass",
+   "inputs_sha256": "1c148fc7ce134af0bf0d7c42c7af2ed5fbdd825280857dfee700b74800555c6c"
+  },
+  "ch3/test_unit_scope_name_space_item_kinds": {
+   "status": "pass",
+   "inputs_sha256": "3e6c83d1f572d4a2ab31afc5bdb2aac607719926c2037828f6f93f0ac5b5d0ce"
+  },
+  "ch35/test_dpi_context_import_optimization_barrier": {
+   "status": "pass",
+   "inputs_sha256": "6536650cb6a67c12daaa20af8d1fb9f45008f64226fdf170e9604df6c13ca74a"
+  },
+  "ch35/test_dpi_resolves_imports_from_two_foreign_objects": {
+   "status": "pass",
+   "inputs_sha256": "0520d79b7dc1ea3fd7d72076c32252b966a091d039d995e0f63c38adb6de3acc"
+  },
+  "ch35/test_svdpi_h_partsel_get_put_bit_logic_width_32": {
+   "status": "pass",
+   "inputs_sha256": "806b41d5fe9caa9b8308bf3f804dd6522eeaa892df86f833ba7cd98bcf76c057"
+  },
+  "ch35/test_svdpi_h_supplies_empty_default_dpi_extern": {
+   "status": "pass",
+   "inputs_sha256": "3cd97d1b821658a471fd2e72e6b0b8a77b8a0a2b0cdfdc75015845268f46235f"
+  },
+  "ch35/test_svdpi_h_uses_application_dpi_extern_in_declarations": {
+   "status": "pass",
+   "inputs_sha256": "e8187b2537c213d22d3b3972b36e54a7e25b6f3444c42470d9d2ad5912540e5f"
+  },
+  "ch36/test_vpi_user_h_applies_application_dll_qualifiers": {
+   "status": "pass",
+   "inputs_sha256": "a9d2a4f811d0affd46f928d21cad81c40471b4110951c52aa5d4a8e737528ecd"
+  },
+  "ch36/test_vpi_user_h_supplies_default_external_linkage": {
+   "status": "pass",
+   "inputs_sha256": "06a18d8a003e44589da32e5e8f8db1909cdf80257c7c1e5c3df29639d7c61346"
+  },
+  "ch38/test_vpi_mcd_printf_signature_format": {
+   "status": "pass",
+   "inputs_sha256": "c975fcdaea9225019c2443740cdf2b15371323f190849d24e80336ad80f57b0c"
+  },
+  "ch38/test_vpi_readonly_callback_observes_latest_nonblocking_value": {
+   "status": "pass",
+   "inputs_sha256": "cdf51e4cc51febe2e6b6bf7b9678d9caf1262231d47515d099c918bb952b7531"
+  },
+  "ch4/test_active_order_preserves_each_process_write_before_read": {
+   "status": "pass",
+   "inputs_sha256": "a7fc2700621519ead5a78d3e5288002b457b3d17f2040a4f9a21d83463581dae"
+  },
+  "ch6/test_dollar_cross_bin_matches_all_tuples": {
+   "status": "pass",
+   "inputs_sha256": "14a8d8236c558dab8f36e921cbbdb707c49ec432fee017fce8d5e5587435bf13"
+  },
+  "ch6/test_dynamic_cast_into_associative_class_element": {
+   "status": "pass",
+   "inputs_sha256": "fcf9a676a4b441b0eda8920f88692b7d2a57db3857c2a46b1417b2a7484e176f"
+  },
+  "ch6/test_real_unary_minus_zero_keeps_sign": {
+   "status": "pass",
+   "inputs_sha256": "ae7ff1790640efc09be7bc4c97be9466bb44d8f335163097c915f58e4c4b4638"
+  },
+  "ch6/test_static_locals_of_automatic_functions_keep_containers_between_calls": {
+   "status": "pass",
+   "inputs_sha256": "4ba1ede6420c237b953f7c1e05e54fa19635038be62f22f1a966cbf8c09233e0"
+  },
+  "ch7/test_dynamic_array_new_size_discards_bit64": {
+   "status": "pass",
+   "inputs_sha256": "9783fd4bdd173d3ee47920e016c97876bb596fe5dc435a0699f06cd1aabfdd8a"
+  },
+  "ch7/test_fork_updates_inherited_associative_array_with_class_key": {
+   "status": "pass",
+   "inputs_sha256": "e247aa9ecf90197d519e3719f2bbfbd3d67a92fc1413c012b1947bbebfe351d0"
+  },
+  "ch8/test_class_property_initializers_of_containers_and_structures": {
+   "status": "pass",
+   "inputs_sha256": "ebe4e91b3a72ecc02e29e3a2787f4581fdbccfd12c2519db55ca7557b868bad1"
+  },
+  "ch8/test_class_property_queue_initializers_keep_element_types": {
+   "status": "pass",
+   "inputs_sha256": "a1d458a3ed6cd35c0c963af3ae210cd51b17730f78968a6e3a1f3ab2535ec176"
+  },
+  "ch8/test_class_protected_members_in_subclasses": {
+   "status": "pass",
+   "inputs_sha256": "e527723bcbf34fb009fb94774ac11eda5477c820f483ca6b63e0281405637b88"
+  },
+  "ch8/test_class_value_parameters_through_handles": {
+   "status": "pass",
+   "inputs_sha256": "aebc8451f1042f465415cdbc8adda0bcab84188bb56b93b0a234b2ebdec048a9"
+  },
+  "ch8/test_same_named_class_cast_preserves_package_identity": {
+   "status": "pass",
+   "inputs_sha256": "ddd4be10d5b02ba3c60961c2025bb47312aadc99cd7ed22d0317b0bb35786d7d"
+  },
+  "ch8/test_virtual_prototype_protected_and_const_reference": {
+   "status": "pass",
+   "inputs_sha256": "b3b275a4060725e28e9ca96064b2936693c4c6fb2b0ac5f22fe2cf8daf2d77f7"
+  },
+  "ch9/test_block_variable_static_and_automatic_lifetimes": {
+   "status": "pass",
+   "inputs_sha256": "6e288e067ee8bacccf0ab3477d2354a2adaf298931de18e69412496a957484d5"
+  },
+  "ch9/test_event_control_handle_change_only": {
+   "status": "pass",
+   "inputs_sha256": "9dd486ec40de3ea302d03125e42a0e2896ccce6e962d25e29ab8bf246d117a0a"
+  },
+  "ch9/test_process_await_normal_and_forced_termination": {
+   "status": "pass",
+   "inputs_sha256": "3458c4622a01d5e53b48ff8e8552b377ee3a90c8a24f1bc4300c207e4be032ec"
+  },
+  "ch9/test_process_state_enum_names_and_order": {
+   "status": "pass",
+   "inputs_sha256": "9d52b84231d9d38e0782b98ab3bb230ca5c225f0ab0dc43af82974a86a09d463"
+  },
+  "ch9/test_structured_procedure_forms_and_subroutine_lifetimes": {
+   "status": "pass",
+   "inputs_sha256": "4688aa53da8e5cbc99c54c88462b620274c25596eaeec9558300ea2ad2fa503c"
+  },
+  "ch9/test_timing_control_delay_event_wait_forms": {
+   "status": "pass",
+   "inputs_sha256": "6bb42539084e870904eef4004f394f7800a03105da4133d7ce3b628539c6d114"
+  }
+ },
+ "generated_at": "2026-12-30T02:26:24.679747+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

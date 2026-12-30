@@ -1,0 +1,22 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch23/test_defparam_migration_and_duplicate_observation": {
+   "status": "pass",
+   "inputs_sha256": "773f9f421a91738fab99f89707f35c52c34be38410051f8e41ce4e3180609da5"
+  }
+ },
+ "generated_at": "2026-12-30T02:27:02.283851+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {
+  "checker_sha256": "5cfeb95d673111733a7672d2fafbc738233e514377c316f5d4face28378056e1",
+  "binary_sha256": {
+   "iverilog": "2e15163a437002bf123b6af33610941cf684c672caf3ac71553d3d168389980c",
+   "vvp": "fec34d3f6ec95225b46b9660631f483c6a0bd44794a3c1bc68d4cab4e852d498"
+  },
+  "evidence_profile": "icarus-defparam-source-order"
+ }
+}

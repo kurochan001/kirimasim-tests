@@ -1,0 +1,23 @@
+{
+ "simulator": "xezim",
+ "name": "Xezim",
+ "version": "xezim version 0.11.8 (commit f82cf0c94fad)",
+ "tests": {
+  "ch32/test_sdf_empty_config_file_annotates_like_an_omitted_one": {
+   "status": "pass",
+   "inputs_sha256": "d163534cfbd69f32330d9c5c3a71a665a2f12325b1d5d2d42f403367a7126678"
+  },
+  "ch32/test_sdf_mtm_spec": {
+   "status": "pass",
+   "inputs_sha256": "584940a70903bf6a56ab6d1960abf8aa2f9df54f79d71b6673b5f85064b636fc"
+  },
+  "ch32/test_sdf_scale_type_members": {
+   "status": "pass",
+   "inputs_sha256": "2cb935ca79c17e17d459cdbe49127353c8b71be51bcdf24ccd2080a669fc70b5"
+  }
+ },
+ "generated_at": "2026-12-30T02:43:35.350635+00:00",
+ "runner_sha256": "e7016be56e7a130bc6c81b115f32759a2b921b0df6e059b8722811b9730838ec",
+ "runner_changed": false,
+ "configuration": {}
+}

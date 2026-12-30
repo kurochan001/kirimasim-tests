@@ -1,0 +1,24 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch36/test_vpi_legacy_class_interface_views": {
+   "status": "pass",
+   "inputs_sha256": "890c7e99a8cc1577322fa4c4a246133fb260223457edfd97c33c505f719f7f92"
+  },
+  "ch36/test_vpi_legacy_real_array_root_types": {
+   "status": "pass",
+   "inputs_sha256": "80a1084fed8dd885d09d4588fc95e801fcffb30269ab9660eb7aa5f444adec26"
+  }
+ },
+ "generated_at": "2026-12-30T02:33:37.554556+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "vpi-legacy-applicability-1364v2001",
+  "checker_sha256": "2ce3673866e523cfbab536edbe2d60db37f7c591f9ad974e8bf48d53dce52e54",
+  "binary_sha256": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59",
+  "profile_sha256": "41205c7791d27accf0d0523e277c8cb9dd60158741c6bdc022ab1cf06b617dae"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "simulator": "verilator",
+ "name": "verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch3/test_selected_defaults_set_time_unit_and_precision": {
+   "status": "pass",
+   "inputs_sha256": "aaa327d46dc991ee339386d182db53e38db57d2c0e791cd586153744a926d3ae"
+  }
+ },
+ "generated_at": "2026-12-30T02:26:09.635597+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "verilator-language-defaults",
+  "checker_sha256": "d34804cfb52e1a5379c7ce14196ca46fd42a506825f0d7d8da61c430a2654c4a",
+  "binary_sha256": {
+   "executable": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  }
+ }
+}

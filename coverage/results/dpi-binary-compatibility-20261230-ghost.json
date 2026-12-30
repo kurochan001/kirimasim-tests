@@ -1,0 +1,98 @@
+{
+ "simulator": "ghost",
+ "name": "Ghost",
+ "version": "private build 43e935ee35f2",
+ "tests": {
+  "ch35/test_dpi_library_keys_isolate_two_instances_in_reverse_order": {
+   "status": "pass",
+   "inputs_sha256": "a81dc5ad82c73353c850c7a27329fd73b8f353457f3bebc42fd93c37d93bfc0b"
+  },
+  "ch35/test_dpi_portable_logic_chunks_and_scalar_ports": {
+   "status": "pass",
+   "inputs_sha256": "ddc9f4ea98d8142101f0b1a2fcb21efec647cdd6396c7081359e743f0d82dc87"
+  },
+  "ch35/test_dpi_portable_multiword_bit_and_scalar": {
+   "status": "pass",
+   "inputs_sha256": "0502845a43054bf0aadfd3ea2264e2db8b8f98f18ff4dade4891e2ad2363b3d5"
+  },
+  "ch35/test_dpi_unrelated_libraries_private_and_numeric_keys": {
+   "status": "pass",
+   "inputs_sha256": "771ca3d5fc4b420070423bbb7f4f2aea67b81e200d03a98be8becd7f16f69439"
+  }
+ },
+ "generated_at": "2026-12-30T02:33:42.287916+00:00",
+ "runner_sha256": "68e8d896ee8450e407848fd5d36f176fa9318a2f7e06b23049bd1cc9d3d41e80",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "dpi-shared-binary",
+  "checker_sha256": "5f2c5c181fd70e3ea580134777bfcabe90d887901c1e365e9c5f85aa410ed7a5",
+  "sha256": {
+   "ghost": "43e935ee35f250966015e2ab1c97e3f48a4d90d9e6dd482fcf02d0c1698daa59",
+   "verilator_launcher": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "svdpi_header": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506",
+   "compiler_c": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "compiler_cxx": "0c2d1a7dffa9727e074befbde948a8bf517dbbf877c1b4f5ff8c068fe5c0914e",
+   "verilator_backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  },
+  "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+  "compiler_cxx": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+  "platform": "darwin",
+  "cases": {
+   "ch35/test_dpi_portable_multiword_bit_and_scalar": {
+    "interface": "packed bit and scalar inout",
+    "checks": {
+     "build_shared": "pass",
+     "ghost": "pass",
+     "verilator_build": "pass",
+     "verilator": "pass",
+     "same_binary": "pass"
+    },
+    "library_sha256": {
+     "portable_0.dylib": "cae2c42c3b928289e1d1e183240409ede7f3fb88b088805e0b992307b5c4ae26"
+    }
+   },
+   "ch35/test_dpi_portable_logic_chunks_and_scalar_ports": {
+    "interface": "canonical logic and signed byte output",
+    "checks": {
+     "build_shared": "pass",
+     "ghost": "pass",
+     "verilator_build": "pass",
+     "verilator": "pass",
+     "same_binary": "pass"
+    },
+    "library_sha256": {
+     "portable_0.dylib": "853f77c469075489c1a4bd29f9362621f36e26a1ba1af44822174e43e1a73b5d"
+    }
+   },
+   "ch35/test_dpi_unrelated_libraries_private_and_numeric_keys": {
+    "interface": "independent C and C++ context imports",
+    "checks": {
+     "build_shared": "pass",
+     "ghost": "pass",
+     "verilator_build": "pass",
+     "verilator": "pass",
+     "same_binary": "pass"
+    },
+    "library_sha256": {
+     "portable_0.dylib": "01349ea7a6bd1d0a8fa68ce17171fb26e6c84f671686fd30b13d33c51edf9fe0",
+     "portable_1.dylib": "c4d5422eb0c12f6783b28d82e94e3a03f3e1ae3af14430e34ad69ff27e4c3c2d"
+    }
+   },
+   "ch35/test_dpi_library_keys_isolate_two_instances_in_reverse_order": {
+    "interface": "same keys in separate scopes",
+    "checks": {
+     "build_shared": "pass",
+     "ghost": "pass",
+     "verilator_build": "pass",
+     "verilator": "pass",
+     "same_binary": "pass"
+    },
+    "library_sha256": {
+     "portable_0.dylib": "6e4fbc7e00165ef2a8dfc811620c746899cd37a19b68953d5763a4af3b4c5eb5",
+     "portable_1.dylib": "117ee44c430f334f32f749934d430e13525f9e6d338691c9095e536e9c9eaa45"
+    }
+   }
+  }
+ }
+}

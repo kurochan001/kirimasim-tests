@@ -1,0 +1,22 @@
+{
+ "simulator": "icarus",
+ "name": "icarus",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+ "tests": {
+  "ch22/test_selected_default_keyword_set_controls_bit": {
+   "status": "pass",
+   "inputs_sha256": "48fe97c8e851512bf33cb6d9e77bfab50ce3da8a1b43db7bac268ccf42d44e05"
+  }
+ },
+ "generated_at": "2026-12-30T02:26:53.213022+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "icarus-language-defaults",
+  "checker_sha256": "d34804cfb52e1a5379c7ce14196ca46fd42a506825f0d7d8da61c430a2654c4a",
+  "binary_sha256": {
+   "executable": "2e15163a437002bf123b6af33610941cf684c672caf3ac71553d3d168389980c",
+   "runtime": "fec34d3f6ec95225b46b9660631f483c6a0bd44794a3c1bc68d4cab4e852d498"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch35/test_dpi_context_requires_separate_vpi_activation": {
+   "status": "pass",
+   "inputs_sha256": "22ca66637964fbead9bcdb016b90de3af0c9c347bf4c4e695e9dd7c6da0a7c69"
+  },
+  "ch35/test_dpi_vpi_callback_selects_export_scope": {
+   "status": "pass",
+   "inputs_sha256": "8a0cebca041636b122d94e738fbe282b1ba13591681e8c03c7a63ca96dd3f5b0"
+  }
+ },
+ "generated_at": "2026-12-30T02:26:42.348416+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "evidence_profile": "verilator-vpi-dpi-bridge",
+  "checker_sha256": "9dac6609917229cfec36f927ee41af7962722704802da3aaed44188bc6a0cc00",
+  "binary_sha256": {
+   "launcher": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
+   "backend": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
+  }
+ }
+}
