@@ -11,6 +11,8 @@ those, see the README and the generated reports (the
 [behavior summary](behavior-coverage-summary.en.md), the
 [depth report](coverage-depth.md) and the [catalog](tests/README.md)).
 
+The [archived README and chapter notes](readme-records-20261230.md) preserve the December 17 and 19 comparisons, older matrix results, SVA checks and project list. For the current procedures use the [suite reference](suite-reference.md).
+
 ## 2026-10-21
 
 - The [inventory](inventory-20261021.md) records what the suite had before
@@ -1620,3 +1622,4 @@ The README describes only the current state, so the following text of README.md 
 - [#191](https://github.com/kurochan001/kirimasim-tests/issues/191) split [scalar load identity](vpi-continuous-load-interpretation.en.md#scalar-load) from assignment bit offsets. The interpretation ledger records both scalar readings. A two-bit assignment now checks the parent and offsets 1 and 0 for the §37.21 bit load. Both tests matched on [kirimasim](../coverage/results/vpi-loads-20261230-kirimasim-b6266ce0.json) and [Ghost](../coverage/results/vpi-loads-20261230-ghost.json). Neither test built on Icarus Verilog 13.0 or Verilator 5.054.
 - The review of tests backed only by the standard added [Icarus Verilog 13.0 evidence](../coverage/results/spec-review-20261230-icarus13.json) for six tests in clauses 3, 5, 8, 10, 21 and 23. This brought the count from 8,966 after #191 to 8,960. Verilator also matched at seeds 1 and 73 for clauses 3 and 23 on 5.052 and clause 5 on 5.054. For §8.19, Icarus rejected the second assignment on line 24 and accepted both controls with one assignment removed.
 - The [PLA test](../tests/ch20/test_pla_async_array_plane.sv) adds inputs 011 and 110. Its five inputs distinguish replacing any of the three ignored positions with 0 or 1. The [VCD reader controls](../tools/test_vcd_scope_reader.py) cover three valid headers and nine malformed or misplaced declarations. The review also corrected the clause 6 references and aligned the [interpretation ledger](interpretation-splits.en.md) with row reductions and the two VPI startup callbacks. All 11 selected tests, including three controls, matched on [kirimasim](../coverage/results/spec-review-20261230-kirimasim-b6266ce0.json) and [Ghost](../coverage/results/spec-review-20261230-ghost.json).
+- Separated the current [README](../README.md), [reference](suite-reference.md) and [archived measurements](readme-records-20261230.md). The [chapter matrix](chapter-cross-matrix.en.md) now documents the run used by the CSVs. All 115 models passed their full selections across 197 chapter pairs. The [December 29 Nightly](nightly-results.en.md#latest-verified-checkpoint) used a different suite revision with 23,221 tests.

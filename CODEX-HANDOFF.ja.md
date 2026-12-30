@@ -2,7 +2,15 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
-## 2026-12-19〜20 — C コードのテスト、Nightly の Lyra、Ghost の差（最優先でここから再開）
+## 現在の引き継ぎ（2026-12-30）
+
+[README](README.ja.md)、[実行・変更のリファレンス](docs/suite-reference.ja.md)、[12月30日の履歴](docs/history.ja.md#2026-12-30)から再開してください。以下の古い引き継ぎの実行状況と作業一覧は各時点の記録です。[所有者の決まりごと](#所有者の決まりごと)は引き続き適用します。
+
+- `main` の [0adf0549b](https://github.com/kurochan001/kirimasim-tests/commit/0adf0549b9af596b8d394f77253c6059410346a5) には23,223本を収録しています。VCDの読み取りとPLAの入力を強化し、6本に Icarus 13.0 の実行記録を追加しました。[要求集計](docs/behavior-coverage-summary.md)では12,332件のうち11,094件に合格の記録があります。
+- [章間表](docs/chapter-cross-matrix.md#execution-policy)は kirimasim `b6266ce0efea` の選択全件の実行を使い、4,583件すべてが一致しました。全件実行を比べるときは [results ブランチ](https://github.com/kurochan001/kirimasim-tests/tree/results)のスイートの版を確認してください。
+- [#130](https://github.com/kurochan001/kirimasim-tests/issues/130) は WCP と CDSP の連携が対象です。[#131](https://github.com/kurochan001/kirimasim-tests/issues/131) は Surfer への報告前に所有者のレビューが必要です。[#137](https://github.com/kurochan001/kirimasim-tests/issues/137) は将来の規格確認用として残し、外部への問い合わせは行いません。
+
+## 2026-12-19〜20 — C コードのテスト、Nightly の Lyra、Ghost の差
 
 Claude Code が `b199412ec` の後から main の `dd3aacc44` まで作業しました。コミットはすべて push 済みで、Check はどれも成功しています。この節と英語版は、書いた時点では未コミットです。公開できない情報（非公開 Issue の一覧、Ghost のビルドと実行方法、ローカルパス）は、リポジトリの外の `../kirimasim-tests-work/handoff-20261220/HANDOFF-PRIVATE.md` にあります。**作業の前に必ず読んでください。**
 

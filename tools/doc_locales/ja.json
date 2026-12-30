@@ -27046,6 +27046,10 @@
     "ZXQPH0QXZ : The constant kind property of the literal arguments of a call tells decimal, binary, hexadecimal, octal, string and real literals apart.": "ZXQPH0QXZ: 呼び出しのリテラルの引数について、定数の種類のプロパティが十進、二進、十六進、八進、文字列、実数のリテラルを区別する。",
     "The value change callback of an array reports the declared index of the element, after a blocking and after a nonblocking assignment and for every kind of range": "配列の値変化コールバックは、ブロッキング代入の後もノンブロッキング代入の後も、どの種類の範囲でも、要素の宣言どおりの添字を返す",
     "ZXQPH0QXZ : Callbacks on arrays with a descending, an ascending and a partly negative range report the declared index and the new value of the written element.": "ZXQPH0QXZ: 降順、昇順、負の添字を含む範囲を持つ配列のコールバックが、書かれた要素の宣言どおりの添字と新しい値を返す。",
-    "The sole load of a variable ZXQPH0QXZ identifies its scalar continuous assignment and only a ZXQPH1QXZ handle has an offset": "変数のZXQPH0QXZの唯一の負荷が対応するスカラの連続代入を指し、ZXQPH1QXZのハンドルだけが位置を持つ"
+    "The sole load of a variable ZXQPH0QXZ identifies its scalar continuous assignment and only a ZXQPH1QXZ handle has an offset": "変数のZXQPH0QXZの唯一の負荷が対応するスカラの連続代入を指し、ZXQPH1QXZのハンドルだけが位置を持つ",
+    "Each chapter lists the purpose ( ZXQPH0QXZ ), cited clauses ( ZXQPH1QXZ ) and recorded fixed release ( ZXQPH2QXZ ) for each test.": "各章のページでは、テストごとに目的（ZXQPH0QXZ）、引用条項（ZXQPH1QXZ）、期待結果を確認した固定版（ZXQPH2QXZ）を示します。",
+    "The label ZXQPH0QXZ means that no fixed release is recorded.": "「規格のみ」（ZXQPH0QXZ）は、固定版での確認が登録されていないことを示します。",
+    "The notes identify illegal designs, exit code checks, C code ( ZXQPH0QXZ , ZXQPH1QXZ ), multiple source files, macros, include directories, a named top module, plusargs and dependence on x or z values.": "備考には、規格違反の設計、終了コードの検査、Cコード（ZXQPH0QXZ、ZXQPH1QXZ）、複数のソース、マクロ、インクルードディレクトリ、トップモジュールの指定、plusargs の使用、x や z への依存を記載します。",
+    "The comment at the top of each test explains what the cited clauses require and how the test observes it.": "テスト冒頭のコメントで、条項が定める動作とその確認方法を説明しています。"
   }
 }

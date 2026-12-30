@@ -14,16 +14,22 @@
 
 ## 保存実行の概要
 
+[章間表](chapter-cross-matrix.md#execution-policy)は重複を除いて197組の章対を扱います。集計元の [kirimasim `b6266ce0efea` の保存実行](../coverage/interaction-results/full-20261230-kirimasim-b6266ce0.json)では、115モデルの選択4,583件がすべて一致しました。[12月29日のNightly](https://github.com/kurochan001/kirimasim-tests/blob/d8bd723173c4c7c5542dea6478ea34b117a0f072/latest/kirimasim.json)（`47050bf6049c`）でも同じテストIDを照合すると4,583件すべてが一致します。章間表には保存実行だけを使います。[Nightlyのクロス検証レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.md)は選択範囲外のケースも扱います。
+
+### 過去の版ごとの実行記録
+
+以下は各時点のモデルとビルドでの測定結果です。現在の対象は[選択計画](../coverage/interaction-summary/plan.json)で確認できます。
+
 2026-12-06に、kirimasim `683c3126d60d`で動いたサイクル遅延と同期ドライブを[サイクル遅延と同期ドライブ](#cycle-delay-drive)のモデルとして新しく加え、**115モデル・4,583件・197章対**になりました。
-最新のmainをビルドしたkirimasim `683c3126d60d`の[単一実行](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json)は、**4,343 pass・232 unsupported・8 fail**です。
+当時の `main` をビルドしたkirimasim `683c3126d60d`の[単一実行](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json)は、**4,343 pass・232 unsupported・8 fail**です。
 failは同じconfigのリセットの4件と、パラメータを持つ入れ子のprogramの4件です。全選択ケースPASSは97モデルです。
 
 2026-12-05に、kirimasim `c738e43d910d`で動いた並行アサーションを[アサーションの中のビットベクタ関数](#assertion-vector-query)へ加え、[アサーション制御](#assertion-control)のモデルを新しく加えて、**114モデル・4,552件・195章対**になりました。
-最新のmainをビルドしたkirimasim `c738e43d910d`の[単一実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)は、**4,306 pass・238 unsupported・8 fail**です。
+当時の `main` をビルドしたkirimasim `c738e43d910d`の[単一実行](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json)は、**4,306 pass・238 unsupported・8 fail**です。
 failはconfigのリセットの4件（[kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)）と、パラメータを持つ入れ子のprogramの4件（[kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)）です。全選択ケースPASSは95モデルです。
 
 2026-12-02に[programとinterfaceの間の領域](#program-interface-regions)へvirtual interfaceの経路を加え、113モデル・4,519件・193章対になりました。
-最新のmainをビルドしたkirimasim `7881392117fa`の[単一実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は、
+当時の `main` をビルドしたkirimasim `7881392117fa`の[単一実行](../coverage/interaction-results/full-20261202-kirimasim-78813921.json)は、
 4,019 pass・484 unsupported・16 failでした。failはconfigの4件、入れ子のprogramの4件、virtual interfaceを通してinterfaceのtaskやfunctionを呼ぶ8件です（[kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)）。
 変わったか新しい20件のうち12件がPASSで、ほかの4,499件の入力と状態は不変でした。全選択ケースPASSは86モデルでした。
 
@@ -36,19 +42,19 @@ Nightlyごとの実行確認は`results`ブランチの[機能間クロスの実
 以下の段落の「Nightlyでは未実行」は、それぞれの追加の時点の記録です。
 
 同じ日のprogramとinterfaceの間の書込みと反応の領域の追加で、**112モデル・4,485件・192章対**になりました。
-最新のmainをビルドしたkirimasim `77c27531437c`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)は、
+当時の `main` をビルドしたkirimasim `77c27531437c`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json)は、
 **3,997 pass・484 unsupported・4 fail**です。failは既存configの4件だけです。
 追加30件は全PASSで、従来4,455件の入力と状態は不変です。全選択ケースPASSは87モデルです。
 [programとinterfaceの間の書込みと反応の領域](#program-interface-regions)に独立検算と固定版比較を記録します。
 
 同じ日の終了を呼ぶ場所とシミュレーションの終わり方の追加で、**111モデル・4,455件・191章対**になりました。
-最新のmainをビルドしたkirimasim `afc7733c8167`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json)は、
+当時の `main` をビルドしたkirimasim `afc7733c8167`の[単一実行](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json)は、
 **3,967 pass・484 unsupported・4 fail**です。failは既存configの4件だけです。
 追加42件は全PASSです。前回failだった`defparam`の型と範囲の4件と、生成ブロックのクラスの6件がPASSになりました。従来4,413件の入力は不変です。全選択ケースPASSは86モデルです。
 [終了を呼ぶ場所とシミュレーションの終わり方](#simulation-end-sources)に独立検算と固定版比較を記録します。
 
 2026-11-08のmoduleとgenerateブロックで宣言したクラス・case項目のリテラルの桁・構造体リテラルのキーの追加で、**110モデル・4,416件・189章対**になりました。
-最新のmainをビルドしたkirimasim `f029ddd0eee1`の[単一実行](../coverage/interaction-results/cross110-kirimasim-f029ddd0-scopecaselit.json)は、
+当時の `main` をビルドしたkirimasim `f029ddd0eee1`の[単一実行](../coverage/interaction-results/cross110-kirimasim-f029ddd0-scopecaselit.json)は、
 **3,915 pass・487 unsupported・14 fail**です。failは既存configの4件、`defparam`の4件と、追加のクラスの6件です。
 追加120件のうち106件がPASSで、6件は条件の生成ブロックのクラスでkirimasimが内部エラーになり、8件は構造体のlocalparamが未実装です。
 従来4,296件の入力と状態は不変です。全選択ケースPASSは83モデルです。
@@ -69,35 +75,35 @@ kirimasim `28c6c1a1cb83`の[単一実行](../coverage/interaction-results/cross1
 追加126件は[`c229a05f`のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42435564931)で固定版比較が成功しました。Nightlyでは未実行です。
 
 2026-11-08の階層名によるプロセスの制御・%mの階層名・配列の問い合わせ関数とループの追加で、**104モデル・4,170件・181章対**になりました。
-最新のmainをビルドしたkirimasim `28c6c1a1cb83`の[単一実行](../coverage/interaction-results/cross104-kirimasim-28c6c1a1-hierloop.json)は、
+当時の `main` をビルドしたkirimasim `28c6c1a1cb83`の[単一実行](../coverage/interaction-results/cross104-kirimasim-28c6c1a1-hierloop.json)は、
 **3,683 pass・479 unsupported・8 fail**です。failは既存configの4件と、`defparam`の型と範囲を取り違える4件で、前回と同じです。
 追加147件は全PASSで、従来4,023件の入力と状態は不変です。全選択ケースPASSは79モデルです。
 [階層名によるプロセスの制御](#hierarchical-process-control)、[%mの階層名](#hierarchical-name-display)、[配列の問い合わせ関数とループ](#array-query-loop)に独立検算と固定版比較を記録します。
 追加147件は[`b091fd3a`のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42424091234)で固定版比較が成功しました。Nightlyでは未実行です。
 
 2026-11-07のパラメータの上書き・アサーションのビットベクタ関数・リテラルの引数の追加で、**101モデル・4,023件・177章対**になりました。
-最新のmainをビルドしたkirimasim `eee8cd16ba1d`の[単一実行](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json)は、
+当時の `main` をビルドしたkirimasim `eee8cd16ba1d`の[単一実行](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json)は、
 **3,536 pass・479 unsupported・8 fail**です。failは既存configの4件と、`defparam`の型と範囲を取り違える追加の4件です。
 追加136件のうち132件がPASSで、従来3,887件の入力と状態は不変です。全選択ケースPASSは76モデルです。
 [パラメータの上書きと型](#parameter-override-type)、[アサーションの中のビットベクタ関数](#assertion-vector-query)、[リテラルの引数と変換](#literal-argument-conversion)に独立検算と固定版比較を記録します。
 追加136件は[`76cb9785`のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42386486773)で固定版比較が成功しました。Nightlyでは未実行です。
 
 2026-11-07のインタフェースの式・ループの制御・リテラルの表示の追加で、**98モデル・3,887件・173章対**になりました。
-最新のmainをビルドしたkirimasim `6e32b04ed6ec`の[単一実行](../coverage/interaction-results/cross98-kirimasim-6e32b04e-ifexprloopfmt.json)は、
+当時の `main` をビルドしたkirimasim `6e32b04ed6ec`の[単一実行](../coverage/interaction-results/cross98-kirimasim-6e32b04e-ifexprloopfmt.json)は、
 **3,404 pass・479 unsupported・既存configの4 fail**です。追加195件は全PASSです。従来3,692件の入力は不変で、
 `inside`・範囲・`case inside`の50件がunsupportedからPASSになりました。全選択ケースPASSは74モデルです。
 [インタフェースのメンバ](#interface-member-expression)、[ループの制御とスケジューリング領域](#loop-control-scheduling)、[リテラルと表示の書式](#literal-format-display)に独立検算と固定版比較を記録します。
 追加195件は[`b81077b0`のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42377388671)で固定版比較が成功しました。Nightlyでは未実行です。
 
 2026-11-07のマクロ展開・force/release・暗黙の感度の追加で、**95モデル・3,692件・168章対**になりました。
-最新のmainをビルドしたkirimasim `97d5b0001e7c`の[単一実行](../coverage/interaction-results/cross95-kirimasim-97d5b000-macroforcesense.json)は、
+当時の `main` をビルドしたkirimasim `97d5b0001e7c`の[単一実行](../coverage/interaction-results/cross95-kirimasim-97d5b000-macroforcesense.json)は、
 **3,159 pass・529 unsupported・既存configの4 fail**です。追加247件は全PASSで、従来3,445件の入力・状態分類は不変です。
 全選択ケースPASSは68モデルです。
 [マクロ展開と文脈](#macro-expansion-context)、[forceとrelease](#force-release-visibility)、[暗黙の感度](#implicit-sensitivity-update)に独立検算と固定版比較を記録します。
 追加247件は[`6a0f260c`のCheck](https://github.com/kurochan001/kirimasim-tests/actions/runs/42352682135)で固定版比較が成功しました。Nightlyでは未実行です。
 
 2026-11-07の時間スコープ・リテラル・ゲート配列の追加で、**92モデル・3,445件・151章対**になりました。
-最新のmainをビルドしたkirimasim `60c26d7c8113`の[単一実行](../coverage/interaction-results/cross92-kirimasim-60c26d7c-timelitgate.json)は、
+当時の `main` をビルドしたkirimasim `60c26d7c8113`の[単一実行](../coverage/interaction-results/cross92-kirimasim-60c26d7c-timelitgate.json)は、
 **2,912 pass・529 unsupported・既存configの4 fail**です。追加165件は全PASSで、従来3,280件の入力・状態分類は不変です。
 全選択ケースPASSは65モデルです。第3章と第5章を主題とするモデルは初めてです。
 [時間スコープと遅延](#time-scope-delay)、[リテラルと式の文脈](#literal-context-extension)、[ゲート配列の接続](#gate-array-connection)に独立検算と固定版比較を記録します。

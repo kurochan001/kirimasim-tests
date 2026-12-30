@@ -4,7 +4,7 @@
 
 [English](changing-the-suite.md) / [README](../README.ja.md) / [資料一覧](README.ja.md)
 
-テスト・生成器・ランナー・資料を変えた後に、何を更新し、どの検査を実行するかをまとめた案内です。テスト自体の決まりは[変更への参加](../README.ja.md#contributing)、期待結果の決め方は[期待出力の決め方](../README.ja.md#where-the-expected-outputs-come-from)にあります。
+テスト・生成器・ランナー・資料を変えた後に、何を更新し、どの検査を実行するかをまとめた案内です。テスト自体の決まりは[変更への参加](suite-reference.ja.md#contributing)、期待結果の決め方は[期待出力の決め方](suite-reference.ja.md#where-the-expected-outputs-come-from)にあります。
 
 ![テストか生成器を変えたら、固定版で実行し、要求との対応付けをレビューする。資料を変えたら日英の両方を更新する。その後、報告を再生成し、検査を実行してからpushする。](diagrams/change-flow.ja.svg)
 
@@ -105,6 +105,8 @@ python3 tools/generator_catalog.py --update
 python3 tools/documentation_languages.py --update
 python3 tools/documentation_languages.py --record
 ```
+
+資料のダイジェストを記録する前に、日英のREADME本文の数値を[要求カバレッジ](../coverage/behavior-summary.json)と[章間表](chapter-cross-matrix.md)に照らして確認します。`suite_stats.py` が更新するのはマーカーに囲まれた表の部分です。日付ごとの測定記録は[履歴](history.ja.md)に残します。
 
 順番を変えないでください。少なくとも2か所は順番に依存します。`interaction_coverage.py`は、その集計を読む二つの章間ツールより先に実行します。`--record`は最後です。`suite_stats.py`がREADMEの表を書き換え、READMEもダイジェストを記録する資料だからです。
 

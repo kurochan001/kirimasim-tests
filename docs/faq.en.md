@@ -230,7 +230,7 @@ Finishing source review does not approve a denominator. Interpretation holds, du
 
 The registry has 12,332 requirements. AI review approved 12,298 on 2026-10-28, and later, with the owner's approval, rows that mixed an accepted and a rejected form were split (7 on 2026-11-14 and 27 on 2026-11-15). Five requirements remain on interpretation hold. Four concern program/interface ownership and one concerns [duplicate cell definitions](portable-fixtures-20261216.en.md#bindings). [Denominator review](denominator-review-20261028.en.md) · [Clause 37.9 interpretation](vpi-program-interface-port-interpretation.en.md)
 
-The requirement registry and the test interpretation ledger count different things. On 2026-12-06 the registry had zero rows on hold. The test ledger had 79 unresolved entries and one resolved entry. [Test interpretation ledger](interpretation-splits.en.md)
+The five holds above count requirements. The [test interpretation ledger](interpretation-splits.en.md) tracks individual tests separately. It records 292 tests, with 290 unresolved and two resolved. A test can have a documented expectation even when its interpretation is disputed.
 
 <a id="q19-複数シミュレータの成功を集めてand集合を合格にできますか"></a>
 

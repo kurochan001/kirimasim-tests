@@ -14,16 +14,22 @@ Before reading model counts, see [a three-way condition missing from 100% pairwi
 
 ## Saved-run summary
 
+The [matrix](chapter-cross-matrix.en.md#execution-policy) covers 197 distinct chapter pairs. In the [saved kirimasim run](../coverage/interaction-results/full-20261230-kirimasim-b6266ce0.json) on `b6266ce0efea` all 115 models passed their complete selection, totaling 4,583 tests. Matching those same test IDs against the [December 29 Nightly](https://github.com/kurochan001/kirimasim-tests/blob/d8bd723173c4c7c5542dea6478ea34b117a0f072/latest/kirimasim.json) on `47050bf6049c` gives 4,583 matches as well. The matrix uses only the saved run. The [Nightly interaction report](https://github.com/kurochan001/kirimasim-tests/blob/results/interaction-coverage.en.md) can also use cases outside the selection.
+
+### Earlier runs by revision
+
+The following measurements describe the models and simulator builds available at each checkpoint. For the current selection use the [plan](../coverage/interaction-summary/plan.json).
+
 On 2026-12-06 the cycle delays and synchronous drives that run on kirimasim `683c3126d60d` were added as a new model for [cycle delays and synchronous drives](#cycle-delay-drive), bringing totals to **115 models / 4,583 cases / 197 chapter pairs**.
-The [single run](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json) on kirimasim `683c3126d60d`, built from the latest main, records **4,343 pass / 232 unsupported / 8 fail**.
+The [single run](../coverage/interaction-results/full-20261206-kirimasim-683c3126.json) on kirimasim `683c3126d60d`, built from `main` at the time, records **4,343 pass / 232 unsupported / 8 fail**.
 The failures are the same four config resets and four nested programs with parameters. 97 models pass their entire selection.
 
 On 2026-12-05 the concurrent assertions that run on kirimasim `c738e43d910d` were added to [bit vector functions in assertions](#assertion-vector-query), and a new model for [assertion control](#assertion-control) was added, bringing totals to **114 models / 4,552 cases / 195 chapter pairs**.
-The [single run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) on kirimasim `c738e43d910d`, built from the latest main, records **4,306 pass / 238 unsupported / 8 fail**.
+The [single run](../coverage/interaction-results/full-20261205-kirimasim-c738e43d.json) on kirimasim `c738e43d910d`, built from `main` at the time, records **4,306 pass / 238 unsupported / 8 fail**.
 The failures are the four config resets ([kirimasim#188](https://github.com/kurochan001/kirimasim/issues/188)) and the four nested programs with parameters ([kirimasim#132](https://github.com/kurochan001/kirimasim/issues/132)). 95 models pass their entire selection.
 
 The 2026-12-02 virtual interface route for [the regions between a program and an interface](#program-interface-regions) brought totals to 113 models / 4,519 cases / 193 chapter pairs.
-The [single run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on kirimasim `7881392117fa`, built from the latest main, recorded
+The [single run](../coverage/interaction-results/full-20261202-kirimasim-78813921.json) on kirimasim `7881392117fa`, built from `main` at the time, recorded
 4,019 pass / 484 unsupported / 16 fail: the four config failures, the four nested-program cases, and eight cases that call an interface task or function through a virtual interface ([kirimasim#149](https://github.com/kurochan001/kirimasim/issues/149)).
 12 of the 20 changed or new cases passed, and the other 4,499 inputs and statuses were unchanged. 86 models passed their entire selection.
 
@@ -36,19 +42,19 @@ The execution check of each Nightly is in [Feature interaction execution](https:
 Where a paragraph below says that additions have not run in Nightly, it describes the time of that addition.
 
 The addition on the same day for the regions of writes and reactions between a program and an interface brought totals to **112 models / 4,485 cases / 192 chapter pairs**.
-The [single run](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json) on kirimasim `77c27531437c`, built from the latest main, records
+The [single run](../coverage/interaction-results/full-20261114-kirimasim-77c27531.json) on kirimasim `77c27531437c`, built from `main` at the time, records
 **3,997 pass / 484 unsupported / 4 fail**: only the four existing config failures.
 All 30 additions pass, and the preceding 4,455 inputs and statuses are unchanged. 87 models pass their entire selection.
 See [the regions of writes and reactions between a program and an interface](#program-interface-regions) for the independent check and the pinned comparisons.
 
 The addition on the same day for where the run is ended and how it ends brought totals to **111 models / 4,455 cases / 191 chapter pairs**.
-The [single run](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json) on kirimasim `afc7733c8167`, built from the latest main, records
+The [single run](../coverage/interaction-results/full-20261114-kirimasim-afc7733c.json) on kirimasim `afc7733c8167`, built from `main` at the time, records
 **3,967 pass / 484 unsupported / 4 fail**: only the four existing config failures.
 All 42 additions pass. The four `defparam` type and range cases and the six class cases in generate blocks, which failed before, now pass. The preceding 4,413 inputs are unchanged. 86 models pass their entire selection.
 See [where the run is ended and how it ends](#simulation-end-sources) for the independent check and the pinned comparisons.
 
 The 2026-11-08 additions for classes declared in modules and generate blocks, case item literal digits and structure literal keys bring totals to **110 models / 4,416 cases / 189 chapter pairs**.
-The [single run](../coverage/interaction-results/cross110-kirimasim-f029ddd0-scopecaselit.json) on kirimasim `f029ddd0eee1`, built from the latest main, records
+The [single run](../coverage/interaction-results/cross110-kirimasim-f029ddd0-scopecaselit.json) on kirimasim `f029ddd0eee1`, built from `main` at the time, records
 **3,915 pass / 487 unsupported / 14 fail**: the four existing config failures, the four `defparam` failures and six of the new class cases.
 106 of the 120 additions pass; six stop on a kirimasim internal error for a class in a conditional generate block, and eight use a structure localparam that kirimasim has not implemented.
 Preceding 4,296 inputs and statuses are unchanged. 83 models pass their entire selection.
@@ -69,35 +75,35 @@ See [how a delay value is written](#delay-value-form), [package name lookup](#pa
 The 126 additions passed the pinned comparisons in [Check on `c229a05f`](https://github.com/kurochan001/kirimasim-tests/actions/runs/42435564931); they have not run in Nightly.
 
 The 2026-11-08 hierarchical-process-control, %m and array-query-loop additions bring totals to **104 models / 4,170 cases / 181 chapter pairs**.
-The [single run](../coverage/interaction-results/cross104-kirimasim-28c6c1a1-hierloop.json) on kirimasim `28c6c1a1cb83`, built from the latest main, records
+The [single run](../coverage/interaction-results/cross104-kirimasim-28c6c1a1-hierloop.json) on kirimasim `28c6c1a1cb83`, built from `main` at the time, records
 **3,683 pass / 479 unsupported / eight fail**: the four existing config failures and the four where `defparam` gets the type and range wrong, as before.
 All 147 additions pass, and preceding 4,023 inputs and statuses are unchanged. 79 models pass their entire selection.
 See [process control through hierarchical names](#hierarchical-process-control), [hierarchical names printed by %m](#hierarchical-name-display) and [array query functions and loops](#array-query-loop) for the independent checks and pinned comparisons.
 The 147 additions passed the pinned comparisons in [Check on `b091fd3a`](https://github.com/kurochan001/kirimasim-tests/actions/runs/42424091234); they have not run in Nightly.
 
 The 2026-11-07 parameter-override, assertion-query and literal-argument additions bring totals to **101 models / 4,023 cases / 177 chapter pairs**.
-The [single run](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json) on kirimasim `eee8cd16ba1d`, built from the latest main, records
+The [single run](../coverage/interaction-results/cross101-kirimasim-eee8cd16-paramassertlit.json) on kirimasim `eee8cd16ba1d`, built from `main` at the time, records
 **3,536 pass / 479 unsupported / eight fail**: the four existing config failures and four additions where `defparam` gets the type and range wrong.
 132 of the 136 additions pass, and preceding 3,887 inputs and statuses are unchanged. 76 models pass their entire selection.
 See [parameter overrides and types](#parameter-override-type), [bit vector functions in assertions](#assertion-vector-query) and [literal arguments and conversion](#literal-argument-conversion) for the independent checks and pinned comparisons.
 The 136 additions passed the pinned comparisons in [Check on `76cb9785`](https://github.com/kurochan001/kirimasim-tests/actions/runs/42386486773); they have not run in Nightly.
 
 The 2026-11-07 interface-expression, loop-control and literal-format additions bring totals to **98 models / 3,887 cases / 173 chapter pairs**.
-The [single run](../coverage/interaction-results/cross98-kirimasim-6e32b04e-ifexprloopfmt.json) on kirimasim `6e32b04ed6ec`, built from the latest main, records
+The [single run](../coverage/interaction-results/cross98-kirimasim-6e32b04e-ifexprloopfmt.json) on kirimasim `6e32b04ed6ec`, built from `main` at the time, records
 **3,404 pass / 479 unsupported / four existing config failures**. All 195 additions pass. Preceding 3,692 inputs are unchanged,
 and 50 `inside`, range and `case inside` cases moved from unsupported to pass. 74 models pass their entire selection.
 See [interface members](#interface-member-expression), [loop control and scheduling regions](#loop-control-scheduling) and [literal forms and display formats](#literal-format-display) for the independent checks and pinned comparisons.
 The 195 additions passed the pinned comparisons in [Check on `b81077b0`](https://github.com/kurochan001/kirimasim-tests/actions/runs/42377388671); they have not run in Nightly.
 
 The 2026-11-07 macro, force/release and implicit-sensitivity additions bring totals to **95 models / 3,692 cases / 168 chapter pairs**.
-The [single run](../coverage/interaction-results/cross95-kirimasim-97d5b000-macroforcesense.json) on kirimasim `97d5b0001e7c`, built from the latest main, records
+The [single run](../coverage/interaction-results/cross95-kirimasim-97d5b000-macroforcesense.json) on kirimasim `97d5b0001e7c`, built from `main` at the time, records
 **3,159 pass / 529 unsupported / four existing config failures**. All 247 additions pass; preceding 3,445 inputs/statuses are unchanged.
 68 models pass their entire selection.
 See [macro expansion and context](#macro-expansion-context), [force and release](#force-release-visibility) and [implicit sensitivity](#implicit-sensitivity-update) for the independent checks and pinned comparisons.
 The 247 additions passed the pinned comparisons in [Check on `6a0f260c`](https://github.com/kurochan001/kirimasim-tests/actions/runs/42352682135); they have not run in Nightly.
 
 The 2026-11-07 time-scope, literal and gate-array additions bring totals to **92 models / 3,445 cases / 151 chapter pairs**.
-The [single run](../coverage/interaction-results/cross92-kirimasim-60c26d7c-timelitgate.json) on kirimasim `60c26d7c8113`, built from the latest main, records
+The [single run](../coverage/interaction-results/cross92-kirimasim-60c26d7c-timelitgate.json) on kirimasim `60c26d7c8113`, built from `main` at the time, records
 **2,912 pass / 529 unsupported / four existing config failures**. All 165 additions pass; preceding 3,280 inputs/statuses are unchanged.
 65 models pass their entire selection. These are the first models whose primary chapters are 3 and 5.
 See [time scopes and delays](#time-scope-delay), [literals and expression context](#literal-context-extension) and [gate-array connections](#gate-array-connection).

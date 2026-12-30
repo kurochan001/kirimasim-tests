@@ -35,6 +35,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Chapter interaction matrix | [English](chapter-cross-matrix.en.md) | [日本語](chapter-cross-matrix.md) |
 | Cross-verification failures and follow-up priorities | [English](cross-verification-followup.en.md) | [日本語](cross-verification-followup.md) |
 | kirimasim-tests FAQ | [English](faq.en.md) | [日本語](faq.md) |
+| Test format, runners and contribution rules | [English](suite-reference.md) | [日本語](suite-reference.ja.md) |
 | kirimasim-tests glossary | [English](glossary.en.md) | [日本語](glossary.md) |
 | Changing the suite | [English](changing-the-suite.md) | [日本語](changing-the-suite.ja.md) |
 | Checking combinations of SystemVerilog features | [English](composition.md) | [日本語](composition.ja.md) |
@@ -157,6 +158,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Existing-test requirement matching: VPI and 10% milestones reached (2026-10-23) | [English](existing-test-matching-vpi-20261023.en.md) | [日本語](existing-test-matching-vpi-20261023.md) |
 | Adding tests for observations missing from the expression review (2026-10-23) | [English](expression-gap-tests-20261023.en.md) | [日本語](expression-gap-tests-20261023.md) |
 | FST tests for the kirimasim waveform backend (2026-10-29) | [English](fst-tests-20261029.md) | [日本語](fst-tests-20261029.ja.md) |
+| Archived README and chapter matrix notes · 2026-12-30 | [English](readme-records-20261230.md) | [日本語](readme-records-20261230.ja.md) |
 | Waveform tests read with wellen (2026-12-01) | [English](wave-tests-20261201.md) | [日本語](wave-tests-20261201.ja.md) |
 | New tests for unmapped requirements, round 2 (2026-10-24) | [English](gap-tests-2-20261024.en.md) | [日本語](gap-tests-2-20261024.md) |
 | New tests for unmapped requirements (50% reached, 2026-10-24) | [English](gap-tests-20261024.en.md) | [日本語](gap-tests-20261024.md) |

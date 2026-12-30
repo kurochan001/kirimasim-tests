@@ -2,7 +2,15 @@
 
 [English](CODEX-HANDOFF.md) / [日本語](CODEX-HANDOFF.ja.md)
 
-## December 19–20, 2026 — tests with C code, Lyra in the Nightly and Ghost differences (resume here first)
+## Current work · 2026-12-30
+
+Resume from [the README](README.md), the [runner and contributor reference](docs/suite-reference.md) and the [December 30 history](docs/history.md#2026-12-30). Earlier handoffs describe past runs and follow-up lists. The [owner’s rules](#rules-of-the-owner) still apply.
+
+- `main` at [0adf0549b](https://github.com/kurochan001/kirimasim-tests/commit/0adf0549b9af596b8d394f77253c6059410346a5) has 23,223 tests. The VCD reader and PLA vectors were strengthened, and six tests gained Icarus 13.0 evidence. The [coverage summary](docs/behavior-coverage-summary.en.md) records 11,094 requirements with passing evidence out of 12,332.
+- The [chapter matrix](docs/chapter-cross-matrix.en.md#execution-policy) uses the full selection from kirimasim `b6266ce0efea`. All 4,583 selected cases passed. Check the suite revision on the [results branch](https://github.com/kurochan001/kirimasim-tests/tree/results) before comparing full runs.
+- [#130](https://github.com/kurochan001/kirimasim-tests/issues/130) tracks WCP and CDSP integration. [#131](https://github.com/kurochan001/kirimasim-tests/issues/131) needs owner review before any Surfer report. Keep [#137](https://github.com/kurochan001/kirimasim-tests/issues/137) open for future clarification. No external inquiry has been authorized.
+
+## December 19–20, 2026 — tests with C code, Lyra in the Nightly and Ghost differences
 
 Claude Code worked on main from after `b199412ec` to `dd3aacc44`. Every commit is pushed and every Check succeeded. This section and its Japanese version were uncommitted when written. What cannot be public (the private issues, how to build and run Ghost, local paths) is outside the repository in `../kirimasim-tests-work/handoff-20261220/HANDOFF-PRIVATE.md`. **Read it before any work.**
 

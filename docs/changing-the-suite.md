@@ -4,7 +4,7 @@
 
 [日本語](changing-the-suite.ja.md) / [README](../README.md) / [Document index](README.md)
 
-This guide lists what to update, and which checks to run, after a change to a test, a generator, a runner or a document. The rules for the test itself are in [Contributing](../README.md#contributing), and [expected outputs](../README.md#where-the-expected-outputs-come-from) explains how to decide the expected result.
+This guide lists what to update, and which checks to run, after a change to a test, a generator, a runner or a document. The rules for the test itself are in [Contributing](suite-reference.md#contributing), and [expected outputs](suite-reference.md#where-the-expected-outputs-come-from) explains how to decide the expected result.
 
 ![A changed test or generator is run on the fixed releases and its requirement mapping is reviewed. A changed document is updated in both languages. The reports are then regenerated and the checks run before the push.](diagrams/change-flow.en.svg)
 
@@ -105,6 +105,8 @@ python3 tools/generator_catalog.py --update
 python3 tools/documentation_languages.py --update
 python3 tools/documentation_languages.py --record
 ```
+
+Before recording the document digests, check the figures in both READMEs against [requirement coverage](../coverage/behavior-summary.json) and the [chapter matrix](chapter-cross-matrix.en.md). `suite_stats.py` updates only the marked tables. Move dated measurements to the [history](history.md).
 
 Keep the order. At least two places depend on it: `interaction_coverage.py` comes before the two chapter tools, which read its summary. `--record` comes last, because `suite_stats.py` changes the README tables and the README is a recorded document.
 

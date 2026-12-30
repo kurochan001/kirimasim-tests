@@ -230,7 +230,7 @@ mainは現在のテスト・ツールと保存済み証跡、resultsはNightly�
 
 台帳には12,332件の要求があります。2026-10-28のAIレビューで12,298要求を承認し、その後、所有者の承認を得て、受理される形と拒否される形が混ざった行を分けました（2026-11-14に7行、2026-11-15に27行）。program とインターフェースの所有関係を扱う4要件と、[同名セルの重複定義](portable-fixtures-20261216.md#bindings)を扱う1要件が解釈保留です。[分母レビュー](denominator-review-20261028.md)・[37.9の解釈](vpi-program-interface-port-interpretation.md)
 
-要求台帳の解釈保留と、個々のテストで期待値の読み方が割れる件数は別々に数えます。2026-12-06時点で要求台帳の保留は0行、テストの台帳は未解決79本・解決済み1本です。[テストの解釈台帳](interpretation-splits.md)
+上の5件は要求の件数です。[テスト別の解釈台帳](interpretation-splits.md)では、個々のテスト292本のうち290本が未解決、2本が解決済みです。解釈が分かれるテストでも、どの読み方に基づいて期待値を決めたかを記録しています。
 
 <a id="q19-can-partial-successes-from-different-simulators-satisfy-an-and-group"></a>
 

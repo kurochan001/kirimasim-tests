@@ -104,8 +104,8 @@ def verilator_release(fields: dict[str, str]) -> str | None:
 
 
 def oracle_kind(fields: dict[str, str]) -> str:
-    """icarus, verilator or spec: the simulator the expected output was
-    recorded with, Icarus Verilog first, or spec when neither produces it."""
+    """Return the recorded release category, giving Icarus Verilog priority.
+    A test counts as spec when it lists no pinned simulator release."""
     oracles = fields.get("oracle", "").split()
     if "iverilog@13.0" in oracles:
         return "icarus"

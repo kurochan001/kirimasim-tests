@@ -35,6 +35,7 @@
 | 章間クロス検証マトリクス | [日本語](chapter-cross-matrix.md) | [English](chapter-cross-matrix.en.md) |
 | クロス検証の不一致対応と次の優先順位 | [日本語](cross-verification-followup.md) | [English](cross-verification-followup.en.md) |
 | kirimasim-testsのFAQ | [日本語](faq.md) | [English](faq.en.md) |
+| テスト形式・実行方法・変更のルール | [日本語](suite-reference.ja.md) | [English](suite-reference.md) |
 | kirimasim-testsの用語集 | [日本語](glossary.md) | [English](glossary.en.md) |
 | スイートの変更手順 | [日本語](changing-the-suite.ja.md) | [English](changing-the-suite.md) |
 | SystemVerilog の機能を組み合わせた検証 | [日本語](composition.ja.md) | [English](composition.md) |
@@ -157,6 +158,7 @@
 | 既存テストの要求照合：VPIと10%到達（2026-10-23） | [日本語](existing-test-matching-vpi-20261023.md) | [English](existing-test-matching-vpi-20261023.en.md) |
 | 式のレビューで不足していた観測へのテスト追加（2026-10-23） | [日本語](expression-gap-tests-20261023.md) | [English](expression-gap-tests-20261023.en.md) |
 | kirimasimの波形バックエンド用のFSTテスト（2026-10-29） | [日本語](fst-tests-20261029.ja.md) | [English](fst-tests-20261029.md) |
+| 旧READMEと章間表の検証記録（2026-12-30移管） | [日本語](readme-records-20261230.ja.md) | [English](readme-records-20261230.md) |
 | wellen で読み戻す波形のテスト（2026-12-01） | [日本語](wave-tests-20261201.ja.md) | [English](wave-tests-20261201.md) |
 | 未対応要求への新規テスト、2回目（2026-10-24） | [日本語](gap-tests-2-20261024.md) | [English](gap-tests-2-20261024.en.md) |
 | 未対応要求への新規テスト（50%到達、2026-10-24） | [日本語](gap-tests-20261024.md) | [English](gap-tests-20261024.en.md) |

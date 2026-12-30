@@ -9,6 +9,8 @@
 現在の値はREADMEと、生成した集計（[要求カバレッジ集計](behavior-coverage-summary.md)、
 [条項別テスト数レポート](coverage-depth.ja.md)、[テストカタログ](tests/README.ja.md)）を参照してください。
 
+[旧READMEと章間表の記録](readme-records-20261230.ja.md)に、12月17日と19日の比較、過去の章間表、SVAの検証結果と当時の関連リポジトリ一覧を移しました。現行の手順は[リファレンス](suite-reference.ja.md)にあります。
+
 ## 2026-10-21
 
 - [拡充前の棚卸し](inventory-20261021.ja.md)に、2026-10-21の拡充作業の前の内容・計画と、
@@ -1244,3 +1246,4 @@ READMEには今の情報だけを書く決まりなので、README.ja.mdとREADM
 - [#191](https://github.com/kurochan001/kirimasim-tests/issues/191) では、[幅1の負荷の同一性](vpi-continuous-load-interpretation.md#scalar-load)と連続代入ビットの位置を別のテストにしました。幅1の表現は解釈台帳に残し、§37.21のビットの負荷は、幅2の代入で親と位置1・0を確認します。[kirimasim](../coverage/results/vpi-loads-20261230-kirimasim-b6266ce0.json)と[Ghost](../coverage/results/vpi-loads-20261230-ghost.json)で2本とも一致しました。Icarus Verilog 13.0とVerilator 5.054ではビルドできませんでした。
 - 「規格のみ」のレビューで、第3・5・8・10・21・23章の6本に [Icarus Verilog 13.0 の実行結果](../coverage/results/spec-review-20261230-icarus13.json)を登録し、#191 後の8,966本から8,960本になりました。Verilator でも第3・23章は5.052、第5章は5.054で seed 1 と 73 の両方が一致しました。§8.19 では、Icarus が24行目の2回目の代入を拒否し、どちらか一方の代入を削った対照2本を受理しました。
 - [PLA テスト](../tests/ch20/test_pla_async_array_plane.sv)に入力 011 と 110 を追加しました。5入力で、無視すべき3か所のどの位置を 0 または 1 に置き換えても検出できます。[VCD 読み取りの回帰テスト](../tools/test_vcd_scope_reader.py)では正常なヘッダー3例と階層や宣言に誤りがある9例を確認します。第6章の参照先を直し、[解釈台帳](interpretation-splits.md)を行ごとの集約と VPI の開始時コールバック2件の現状に合わせました。対照3本を含む11本すべてが [kirimasim](../coverage/results/spec-review-20261230-kirimasim-b6266ce0.json) と [Ghost](../coverage/results/spec-review-20261230-ghost.json) で一致しました。
+- 最新の集計と実行例を[README](../README.ja.md)、手順の詳細を[リファレンス](suite-reference.ja.md)、過去の測定を[別冊](readme-records-20261230.ja.md)に整理しました。[章間表](chapter-cross-matrix.md)の解説をCSVの集計元に合わせました。197組の章対を扱う115モデルすべてで選択全件が一致しました。[12月29日のNightly](nightly-results.md#latest-verified-checkpoint)は23,221本の別の版を使っています。
